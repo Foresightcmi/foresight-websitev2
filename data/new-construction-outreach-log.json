@@ -518,5 +518,45 @@
     "messageId": "<4d92349c-51d0-9fd8-526d-06cb3ce8db13@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856199.html",
     "sentAt": "2026-11-27T22:38:34.587Z"
+  },
+  {
+    "recordId": "NC-7855421",
+    "address": "2567 Riverside Road 39, Conyers, GA 30013",
+    "recipient": "devmckenzie11@gmail.com",
+    "messageId": "<3e2a7bdb-ff8b-7082-4254-935c8d59976e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855421.html",
+    "sentAt": "2026-11-28T21:39:21.040Z"
+  },
+  {
+    "recordId": "NC-7856204",
+    "address": "228 Lower Dogwood Court, Canton, GA 30114",
+    "recipient": "tavamurphy@gmail.com",
+    "messageId": "<4241c8b3-2a5e-dfd0-d0e0-c57b2e886264@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856204.html",
+    "sentAt": "2026-11-28T21:39:22.895Z"
+  },
+  {
+    "recordId": "NC-7856151",
+    "address": "68 Oakdale Road, Jefferson, GA 30549",
+    "recipient": "info@alphapropgroup.com",
+    "messageId": "<0cce051c-3383-260d-145b-0692776a2bd1@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856151.html",
+    "sentAt": "2026-11-28T21:39:24.106Z"
+  },
+  {
+    "recordId": "NC-7854889",
+    "address": "468 Corricella Court, Mcdonough, GA 30253",
+    "recipient": "shenell.dawson@starlighthomes.com",
+    "messageId": "<6defd72e-7c00-cfc6-0930-f771c55a9372@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854889.html",
+    "sentAt": "2026-11-28T21:39:26.852Z"
+  },
+  {
+    "recordId": "NC-7853942",
+    "address": "349 Yukon Drive, Conyers, GA 30094",
+    "recipient": "crissymcausland@gmail.com",
+    "messageId": "<6be72915-ccef-6b15-74b6-9a6365b4a2ce@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7853942.html",
+    "sentAt": "2026-11-28T21:39:27.923Z"
   }
 ]
