@@ -19,6 +19,7 @@ import {
 import { ingestHomeGaugeJobs, mergeCancellations, pollReviewOptOutReplies } from './lib/homegauge-intake.mjs';
 import { sendOpenSmsWithDhcpFallback } from './lib/opensms-fallback.mjs';
 import { scanAllHistoricalHr5Reports, mineWarmWarrantyAndFinalCohorts, buildWarrantyCheckinEmail, fourKeySet } from './lib/warranty-checkin.mjs';
+import { scanCompletedHr5BuyerRealtors, selectEligibleRealtorReviewBatch, buildRealtorReviewEmail } from './lib/realtor-review-track.mjs';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
 
 const ROOT = process.cwd();
@@ -470,6 +471,100 @@ async function runWarrantyCheckin(args, queue, cancels) {
   return { cohort11MonthCount: cohort11Month.length, cohortFinalCount: cohortFinal.length, sentCount, isDryRun: false };
 }
 
+async function runRealtorReviewTrack(args, queue, cancels) {
+  const isDryRun = !args.includes('--live') && !args.includes('--send');
+  const forceWindow = args.includes('--force-window');
+  const limitArg = args.find((a) => a.startsWith('--limit='))?.split('=')[1] || '4';
+  const limit = Math.min(6, Math.max(1, parseInt(limitArg, 10) || 4));
+  const netClock = await syncNetworkClock();
+  const now = netClock.ok ? netClock.nowDate : new Date();
+  const easternDate = netClock.ok ? netClock.easternDateStr : new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const isHoliday = new Set(['2026-11-26', '2026-11-27', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-31', '2027-01-01']).has(easternDate);
+  const day = netClock.ok ? netClock.easternWeekdayNum : now.getDay();
+  const mins = netClock.ok ? netClock.easternMinutes : now.getHours() * 60 + now.getMinutes();
+  const inWeekdayWindow = netClock.ok && !isHoliday && day >= 1 && day <= 5 && mins >= 600 && mins <= 990;
+
+  const statePath = path.join(PRIV, 'realtor-review-state.json');
+  const state = readJson(statePath, { updatedAt: now.toISOString(), totalSent: 0, sentEmails: [], optedOutEmails: [], reviewedEmails: [], history: [] });
+  const user = env('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
+  const pass = env('EMAIL_PASSWORD'); // ggignore
+
+  if (state.sentEmails?.length && pass) {
+    const replyRes = await pollReviewOptOutReplies(user, pass, state.sentEmails);
+    if (replyRes.optOuts.length) {
+      const cur = readJson(UNSUB, []);
+      const seen = new Set(cur.map((x) => String(typeof x === 'string' ? x : x?.email || '').toLowerCase().trim()));
+      for (const em of replyRes.optOuts) { if (!seen.has(em)) { cur.push(em); seen.add(em); } }
+      writeJson(UNSUB, cur);
+      state.optedOutEmails = [...new Set([...(state.optedOutEmails || []), ...replyRes.optOuts])];
+    }
+    if (replyRes.reviewed.length) state.reviewedEmails = [...new Set([...(state.reviewedEmails || []), ...replyRes.reviewed])];
+  }
+
+  const oneDayAgoMs = now.getTime() - 24 * 3600 * 1000;
+  let crossSent24h = 0;
+  const recentOutreachByEmail = new Map();
+  const noteOutreach = (emRaw, tsRaw) => {
+    const tsMs = tsRaw ? Date.parse(tsRaw) : NaN;
+    if (isNaN(tsMs)) return;
+    if (tsMs >= oneDayAgoMs) crossSent24h++;
+    const em = String(emRaw || '').toLowerCase().trim();
+    if (em && tsMs > (recentOutreachByEmail.get(em) || 0)) recentOutreachByEmail.set(em, tsMs);
+  };
+  const masterDb = readJson(path.resolve(ROOT, '..', 'email-campaign-engine', 'master_realtor_database.json'), { contacts: {} });
+  for (const [k, c] of Object.entries(masterDb.contacts || {})) {
+    for (const camp of Object.values(c?.campaigns || {})) if (camp?.sent) noteOutreach(c?.email || k, camp.timestamp);
+  }
+  for (const fn of ['due-diligence-outreach-log.json', 'permit-outreach-log.json', 'warranty-outreach-log.json', 'new-construction-outreach-log.json', 'new-construction-outreach.json', 'agent-reach-outreach-log.json']) {
+    const raw = readJson(path.join(ROOT, 'data', fn), []);
+    for (const r of (Array.isArray(raw) ? raw : (raw?.history || []))) noteOutreach(r?.email || r?.agentEmail || r?.to, r?.timestamp || r?.dispatchedAt || r?.sentAt);
+  }
+  const cloudSt = readJson(path.join(ROOT, 'data', 'cloud-realtor-nurture-state.json'), {});
+  for (const [em, ts] of Object.entries(cloudSt?.lastSentByEmail || {})) noteOutreach(em, ts);
+  const ledger = seedLedgerFromQueue(readJson(LEDGER, { byKey: {} }), queue);
+  for (const rec of Object.values(ledger.byKey || {})) {
+    for (const t of (rec?.touches || [])) if (t?.at && Array.isArray(t.channels) && t.channels.some((ch) => String(ch).startsWith('email')) && Date.parse(t.at) >= oneDayAgoMs) crossSent24h++;
+  }
+
+  const allRealtorJobs = scanCompletedHr5BuyerRealtors();
+  const sentSet = new Set((state.sentEmails || []).map((x) => String(x || '').toLowerCase().trim()));
+  const fullPool = selectEligibleRealtorReviewBatch({ records: allRealtorJobs, cancellations: cancels, suppressedSet: suppressed(), sentAgentEmails: sentSet, recentOutreachByEmail, now, limit: 1000 });
+  const batch = fullPool.slice(0, limit);
+
+  if (isDryRun || (!inWeekdayWindow && !forceWindow)) {
+    if (!fs.existsSync(statePath)) writeJson(statePath, state);
+    console.log(`[Realtor Review Track ${isDryRun ? 'Dry-Run' : 'Deferred Outside Mon-Fri 10:00-16:30'}] Completed Jobs w/ Buyer Agent: ${allRealtorJobs.length} | Unique Eligible Agents: ${fullPool.length} | Batch (limit <= 6): ${batch.length}`);
+    return { eligibleAgents: fullPool.length, batchCount: batch.length, sentCount: 0, isDryRun };
+  }
+
+  const cool = readJson(COOLDOWN, {});
+  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT, 1200);
+  if (!pass || !govAllow || crossSent24h >= max24hCap || (cool.cooldownUntil && new Date(cool.cooldownUntil) > now)) return { eligibleAgents: fullPool.length, batchCount: batch.length, sentCount: 0, isDryRun: false };
+
+  const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
+  let sentCount = 0;
+  for (const rec of batch) {
+    if (crossSent24h + sentCount >= max24hCap) break;
+    const mail = buildRealtorReviewEmail(rec, REVIEW_LINK);
+    try {
+      await transporter.sendMail({ from: `"Christopher Boykin, CMI" <${user}>`, to: rec.agentEmail, subject: mail.subject, text: mail.text, html: mail.html, headers: { 'List-Unsubscribe': `<mailto:${user}?subject=unsubscribe>` } });
+      const sentIso = now.toISOString();
+      state.sentEmails.push(rec.agentEmail);
+      state.totalSent = (state.totalSent || 0) + 1;
+      state.updatedAt = sentIso;
+      state.history.push({ reportId: rec.reportId, city: rec.city || '', sentAt: sentIso });
+      recordLedgerTouch(ledger, { id: `realtor_${rec.reportId}`, email: rec.agentEmail, phone: rec.agentPhone }, 'initial', sentIso, ['email_realtor_review']);
+      writeJson(LEDGER, ledger);
+      writeJson(statePath, state);
+      sentCount++;
+      await sleep(6000);
+    } catch (e) { console.warn('[Realtor Review Track] Send error:', e.message); break; }
+  }
+  transporter.close();
+  console.log(`[Realtor Review Track Live] Sent: ${sentCount}/${batch.length} | Remaining Unique Agents: ${fullPool.length - sentCount}`);
+  return { eligibleAgents: fullPool.length, batchCount: batch.length, sentCount, isDryRun: false };
+}
+
 async function main() {
   const [cmd = 'run', ...args] = process.argv.slice(2);
   const cfg = config();
@@ -508,6 +603,9 @@ async function main() {
     return;
   } else if (cmd === 'warranty-checkin') {
     await runWarrantyCheckin(args, queue, cancels);
+    return;
+  } else if (cmd === 'realtor-reviews') {
+    await runRealtorReviewTrack(args, queue, cancels);
     return;
   } else {
     const { added, sent, revoked = [] } = await run(cfg, queue, cmd === 'dry-run', cmd === 'run-now');
