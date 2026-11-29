@@ -558,5 +558,45 @@
     "messageId": "<6be72915-ccef-6b15-74b6-9a6365b4a2ce@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7853942.html",
     "sentAt": "2026-11-28T21:39:27.923Z"
+  },
+  {
+    "recordId": "NC-7857732",
+    "address": "1982 Catnap Ct, Chamblee, GA 30341",
+    "recipient": "golson@empirecommunities.com",
+    "messageId": "<3cde88c7-3a62-449c-274b-8fdb78602925@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7857732.html",
+    "sentAt": "2026-11-29T21:39:57.693Z"
+  },
+  {
+    "recordId": "NC-7861636",
+    "address": "1923 Repose Dr, Atlanta, GA 30341",
+    "recipient": "golson@empirecommunities.com",
+    "messageId": "<800c4812-d93b-df49-c7e7-130c68c89744@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7861636.html",
+    "sentAt": "2026-11-29T21:40:01.449Z"
+  },
+  {
+    "recordId": "NC-7862460",
+    "address": "2179 William Way, Atlanta, GA 30345",
+    "recipient": "cdfuqua@mindspring.com",
+    "messageId": "<48ce26bf-4f75-8924-f265-1dfb32abc5bb@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7862460.html",
+    "sentAt": "2026-11-29T21:40:03.897Z"
+  },
+  {
+    "recordId": "NC-7854009",
+    "address": "107 Vickers Point Drive, Fairburn, GA 30213",
+    "recipient": "bonji.hopson@directresidentialrealty.com",
+    "messageId": "<89db47e2-72e5-d129-5ab7-4071441145f6@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854009.html",
+    "sentAt": "2026-11-29T21:40:06.478Z"
+  },
+  {
+    "recordId": "NC-7854054",
+    "address": "11823 Neely Lane, Covington, GA 30014",
+    "recipient": "shehannie.wong@directresidentialrealty.com",
+    "messageId": "<6059c568-7351-88d9-4d80-e59b23df9b2e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854054.html",
+    "sentAt": "2026-11-29T21:40:09.057Z"
   }
 ]
