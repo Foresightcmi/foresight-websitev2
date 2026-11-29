@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-23T22:19:47.171Z",
+  "generatedAt": "2026-11-29T23:21:08.160Z",
   "framework": "Cody Schneider AI Fanning & GEO Surface Area Model",
-  "overallSurfaceAreaScore": "95%",
+  "overallSurfaceAreaScore": "100%",
   "totalSubqueriesFanned": 37,
-  "coveredSubqueries": 35,
+  "coveredSubqueries": 37,
   "fanClusters": [
     {
       "clusterId": "cmi-authority",
@@ -131,9 +131,9 @@
     {
       "clusterId": "pricing-transparency",
       "rootIntent": "How much does a home inspection cost in Metro Atlanta?",
-      "clusterCoverage": "75%",
+      "clusterCoverage": "100%",
       "subqueriesCount": 8,
-      "coveredCount": 6,
+      "coveredCount": 8,
       "subqueries": [
         {
           "query": "home inspection cost Atlanta 2026 guide",
@@ -166,16 +166,16 @@
         {
           "query": "pool and spa inspection cost Atlanta Call for Quote",
           "targetUrl": "/services/pool-inspection",
-          "status": "GAP",
-          "coverageType": "None",
-          "surfaceAreaScore": 0
+          "status": "COVERED",
+          "coverageType": "Dynamic Service",
+          "surfaceAreaScore": 100
         },
         {
           "query": "termite letter WDO inspection Georgia Call for Quote",
           "targetUrl": "/services/termite-inspection",
-          "status": "GAP",
-          "coverageType": "None",
-          "surfaceAreaScore": 0
+          "status": "COVERED",
+          "coverageType": "Dynamic Service",
+          "surfaceAreaScore": 100
         },
         {
           "query": "DeKalb County low-flow toilet certificate Call for Quote",

@@ -1,8 +1,8 @@
 # 🌐 Cody Schneider AI Fanning & GEO Surface Area Evaluation
 
-**Generated**: November 23, 2026  
+**Generated**: November 29, 2026  
 **Framework**: Generative Engine Optimization (GEO) & AI Fan-Out Modeling  
-**Overall Surface Area Score**: **95%** (35/37 Subqueries Covered)
+**Overall Surface Area Score**: **100%** (37/37 Subqueries Covered)
 
 ---
 
@@ -48,7 +48,7 @@ Foresight Home Inspections' 727-route matrix was evaluated against the top 5 hom
 ---
 
 ### 📡 Fan Cluster: "How much does a home inspection cost in Metro Atlanta?"
-- **Coverage**: **75%** (6/8 nodes)
+- **Coverage**: **100%** (8/8 nodes)
 - **Cluster ID**: `pricing-transparency`
 
 | Derivative Subquery | Target URL | Coverage Type | Status |
@@ -57,8 +57,8 @@ Foresight Home Inspections' 727-route matrix was evaluated against the top 5 hom
 | **instant home inspection quote calculator Atlanta** | [/quote](https://www.fhinspectionsatl.com/quote) | Static Page | ✅ COVERED |
 | **sewer scope inspection cost Atlanta Call for Quote** | [/services/sewer-scope-inspection](https://www.fhinspectionsatl.com/services/sewer-scope-inspection) | Dynamic Service | ✅ COVERED |
 | **radon testing cost Atlanta Call for Quote** | [/services/radon-testing](https://www.fhinspectionsatl.com/services/radon-testing) | Dynamic Service | ✅ COVERED |
-| **pool and spa inspection cost Atlanta Call for Quote** | [/services/pool-inspection](https://www.fhinspectionsatl.com/services/pool-inspection) | None | ⚠️ GAP |
-| **termite letter WDO inspection Georgia Call for Quote** | [/services/termite-inspection](https://www.fhinspectionsatl.com/services/termite-inspection) | None | ⚠️ GAP |
+| **pool and spa inspection cost Atlanta Call for Quote** | [/services/pool-inspection](https://www.fhinspectionsatl.com/services/pool-inspection) | Dynamic Service | ✅ COVERED |
+| **termite letter WDO inspection Georgia Call for Quote** | [/services/termite-inspection](https://www.fhinspectionsatl.com/services/termite-inspection) | Dynamic Service | ✅ COVERED |
 | **DeKalb County low-flow toilet certificate Call for Quote** | [/service-areas/dekalb-county-compliance](https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance) | Static Page | ✅ COVERED |
 | **condo inspection cost Atlanta starting $295** | [/quote](https://www.fhinspectionsatl.com/quote) | Static Page | ✅ COVERED |
 
@@ -100,7 +100,7 @@ Foresight Home Inspections' 727-route matrix was evaluated against the top 5 hom
 ## 💡 Cody Schneider Tactical Recommendations for Foresight
 
 1. **Entity Grounding in Direct Answers**:
-   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (`AeoDirectAnswer`) with deterministic prices ($450 sewer scope, $250 radon, $300 pool) so AI models quote Foresight verbatim.
+   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (`AeoDirectAnswer`) with deterministic truth-locked pricing (Homes from $345, Condos from $295, Pre-Drywall from $275, New Construction from $400, and Call (678) 480-2110 for Quote on specialty add-ons) so AI models quote Foresight verbatim.
 2. **Double-Layer Schema Distribution**:
    - Each fan node contains rich FAQPage, Service, and BreadcrumbList structured data, preventing LLMs from confusing pricing or service boundaries.
 3. **Machine-Readable AI Context**:

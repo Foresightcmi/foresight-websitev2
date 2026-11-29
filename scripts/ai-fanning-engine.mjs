@@ -129,11 +129,19 @@ async function runAIFanningAudit() {
       const dynamicServiceSlugs = [
         'radon-testing',
         'sewer-scope-inspection',
+        'pool-inspection',
         'pool-spa-inspection',
+        'termite-inspection',
         'termite-wdo-inspection',
         '11-month-warranty-inspection',
         'str-short-term-rental-inspection',
-        'home-buyer-inspection'
+        'buyer-inspection',
+        'home-buyer-inspection',
+        'mold-testing',
+        'commercial-property-inspection',
+        'pre-drywall-inspection',
+        'new-construction-inspection',
+        'pre-listing-inspection'
       ];
       const isDynamicService = dynamicServiceSlugs.some(s => `/services/${s}` === item.targetUrl);
 
@@ -216,7 +224,7 @@ ${cluster.subqueries.map(s => `| **${s.query}** | [${s.targetUrl}](https://www.f
 ## 💡 Cody Schneider Tactical Recommendations for Foresight
 
 1. **Entity Grounding in Direct Answers**:
-   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (\`AeoDirectAnswer\`) with deterministic prices ($450 sewer scope, $250 radon, $300 pool) so AI models quote Foresight verbatim.
+   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (\`AeoDirectAnswer\`) with deterministic truth-locked pricing (Homes from $345, Condos from $295, Pre-Drywall from $275, New Construction from $400, and Call (678) 480-2110 for Quote on specialty add-ons) so AI models quote Foresight verbatim.
 2. **Double-Layer Schema Distribution**:
    - Each fan node contains rich FAQPage, Service, and BreadcrumbList structured data, preventing LLMs from confusing pricing or service boundaries.
 3. **Machine-Readable AI Context**:

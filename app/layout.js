@@ -582,6 +582,7 @@ export default function RootLayout({ children }) {
       "sameAs": [
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
         "https://certifiedmasterinspector.org/",
+        "https://www.youtube.com/@fhinspectionsatl",
         "https://www.fhinspectionsatl.com/about",
         "https://www.fhinspectionsatl.com/videos",
         "https://www.instagram.com/fhinspectionsatl/",
@@ -598,22 +599,6 @@ export default function RootLayout({ children }) {
       "ratingCount": "53",
       "reviewCount": "53"
     },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Marcus Vance" },
-        "datePublished": "2026-06-15",
-        "reviewBody": "Christopher and his secondary inspector saved us thousands on our Atlanta home purchase. Their thermal camera caught a massive hidden moisture issue behind the master bath tile that standard inspectors missed.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Sarah Jenkins" },
-        "datePublished": "2026-05-20",
-        "reviewBody": "Having two inspectors on site made the process incredibly thorough and fast. Got our 40-page report with full thermal imaging and drone roof photos the same evening.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-      }
-    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Home Inspection Services",
@@ -624,7 +609,7 @@ export default function RootLayout({ children }) {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Builder Warranty Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection" }, "price": "275.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "275.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Final Inspection" }, "price": "400.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "400.00", "unitText": "starting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificate)" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for Quote" }, "description": "Call (678) 480-2110 for Quote", "url": "https://www.fhinspectionsatl.com/quote" }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificate)" }, "description": "Call (678) 480-2110 for Quote", "url": "https://www.fhinspectionsatl.com/quote" }
       ]
     },
     "subjectOf": [

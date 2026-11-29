@@ -469,23 +469,45 @@ export default async function ServiceCityPage({ params }) {
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a
-              href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-              style={{ padding: '1rem 2.5rem', fontSize: '1.1rem' }}
-            >
-              Schedule {serviceName}
-            </a>
-            <a
-              href="tel:6784802110"
-              className="btn btn-outline"
-              style={{ padding: '1rem 2.5rem', fontSize: '1.1rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}
-              data-call-source={`pseo_${serviceData.slug}_${resolvedParams.city}`}
-            >
-              Call 678-480-2110
-            </a>
+            {serviceData.price === 'Call for Quote' ? (
+              <>
+                <a
+                  href="tel:6784802110"
+                  className="btn btn-primary"
+                  style={{ padding: '1rem 2.5rem', fontSize: '1.1rem' }}
+                  data-call-source={`pseo_primary_${serviceData.slug}_${resolvedParams.city}`}
+                >
+                  Call (678) 480-2110 — Instant Quote
+                </a>
+                <a
+                  href={`sms:+16784802110?body=${encodeURIComponent(`Hi Christopher, I need a quote for ${serviceName} in ${cityName}, GA.`)}`}
+                  className="btn btn-outline"
+                  style={{ padding: '1rem 2.5rem', fontSize: '1.1rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}
+                >
+                  Text for Fast Quote
+                </a>
+              </>
+            ) : (
+              <>
+                <a
+                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary"
+                  style={{ padding: '1rem 2.5rem', fontSize: '1.1rem' }}
+                >
+                  Schedule {serviceName}
+                </a>
+                <a
+                  href="tel:6784802110"
+                  className="btn btn-outline"
+                  style={{ padding: '1rem 2.5rem', fontSize: '1.1rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}
+                  data-call-source={`pseo_${serviceData.slug}_${resolvedParams.city}`}
+                >
+                  Call 678-480-2110
+                </a>
+              </>
+            )}
           </div>
           {serviceData.slug !== 'buyer-inspection' && (
             <p style={{ marginTop: '1.25rem', fontSize: '0.95rem', color: '#E2E8F0' }}>

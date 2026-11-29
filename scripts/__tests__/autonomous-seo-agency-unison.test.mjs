@@ -56,11 +56,19 @@ test('[3] 87-city pSEO database has zero stale prices, YouTube sameAs & unique n
   assert.ok(maxDup <= 2, `City Seasonal Tip boilerplate repeated ${maxDup} times across 87 cities`);
 });
 
-test('[4] FTC 16 CFR 465.2 compliance: zero synthetic Marcus Vance/Sarah Jenkins reviews or physical shipping on services', () => {
+test('[4] FTC 16 CFR 465.2 compliance: zero synthetic Marcus Vance/Sarah Jenkins reviews, physical shipping, or fake $345 add-on schema across all layouts & hubs', () => {
   const sc = fs.readFileSync(path.join(WEB, 'app/services/[service]/[city]/page.js'), 'utf8');
+  const sh = fs.readFileSync(path.join(WEB, 'app/services/[service]/page.js'), 'utf8');
   const ct = fs.readFileSync(path.join(WEB, 'app/service-areas/[city]/page.js'), 'utf8');
-  assert.ok(!/Marcus Vance|Sarah Jenkins/.test(sc) && !/Marcus Vance|Sarah Jenkins/.test(ct));
+  const ly = fs.readFileSync(path.join(WEB, 'app/layout.js'), 'utf8');
+  const nc = fs.readFileSync(path.join(WEB, 'next.config.mjs'), 'utf8');
+  for (const [name, src] of [['service-city', sc], ['service-hub', sh], ['city-hub', ct], ['layout', ly]]) {
+    assert.ok(!/Marcus Vance|Sarah Jenkins/.test(src), `${name} still contains synthetic review`);
+    assert.ok(!/OfferShippingDetails|ReturnByMail/.test(src), `${name} still contains physical shipping/return schema`);
+  }
+  assert.ok(!sh.includes("|| ['345']"), 'service-hub must not fallback Call for Quote offers to 345');
   assert.ok(!sc.includes('buildServiceCityOfferSchema(serviceData, canonicalUrl, cityName, true)'));
+  assert.ok(nc.includes('/services/bmV3LWNvbn(.*)'), 'next.config.mjs must rescue truncated Base64 404 route');
 });
 
 test('[5] Unison automation: Email fallback on offline OpenSMS, PR dispatcher, GSC->GBP sync & outcome health monitor', () => {

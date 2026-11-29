@@ -87,7 +87,8 @@
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/QuoteResponse" } } }
           },
           "400": { "$ref": "#/components/responses/BadRequest" },
-          "405": { "$ref": "#/components/responses/MethodNotAllowed" }
+          "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
     },
@@ -114,7 +115,8 @@
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/CoverageResponse" } } }
           },
           "400": { "$ref": "#/components/responses/BadRequest" },
-          "405": { "$ref": "#/components/responses/MethodNotAllowed" }
+          "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
     },
@@ -130,7 +132,8 @@
             "description": "Official service catalog and base fee schedule",
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ServicesResponse" } } }
           },
-          "405": { "$ref": "#/components/responses/MethodNotAllowed" }
+          "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
     }
@@ -143,6 +146,10 @@
       },
       "MethodNotAllowed": {
         "description": "HTTP method not supported on this endpoint",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
+      },
+      "InternalServerError": {
+        "description": "Unexpected server-side calculation error",
         "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
       }
     },
@@ -215,7 +222,7 @@
           "detail": { "type": "string" },
           "message": { "type": "string" },
           "instance": { "type": "string" },
-          "code": { "type": "string", "enum": ["invalid_parameter", "invalid_enum_value", "method_not_allowed", "api_route_not_found"] },
+          "code": { "type": "string", "enum": ["invalid_parameter", "invalid_enum_value", "method_not_allowed", "api_route_not_found", "internal_error"] },
           "resolution": { "type": "string" },
           "documentation_url": { "type": "string", "format": "uri" }
         }

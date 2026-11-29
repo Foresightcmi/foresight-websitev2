@@ -307,6 +307,18 @@ const nextConfig = {
       { source: '/realtors.', destination: '/realtors', permanent: true },
       { source: '/contact.', destination: '/contact', permanent: true },
       { source: '/blog.', destination: '/blog', permanent: true },
+      // Base64-encoded / truncated service slug 301 rescue (GA4 caught 20 views / 16 users 404ing on /services/bmV3LWNvbn)
+      { source: '/services/bmV3LWNvbn(.*)', destination: '/services/new-construction-inspection', permanent: true },
+      { source: '/services/YnV5ZXItaW5z(.*)', destination: '/services/buyer-inspection', permanent: true },
+      { source: '/services/cHJlLWRyeXdh(.*)', destination: '/services/pre-drywall-inspection', permanent: true },
+      { source: '/services/MTEtbW9udGg(.*)', destination: '/services/11-month-warranty-inspection', permanent: true },
+      { source: '/services/Y29tbWVyY2lh(.*)', destination: '/services/commercial-property-inspection', permanent: true },
+      { source: '/services/c2V3ZXItc2Nv(.*)', destination: '/services/sewer-scope-inspection', permanent: true },
+      { source: '/services/bW9sZC10ZXN0(.*)', destination: '/services/mold-testing', permanent: true },
+      { source: '/services/cmFkb24tdGVz(.*)', destination: '/services/radon-testing', permanent: true },
+      { source: '/services/cG9vbC1pbnNw(.*)', destination: '/services/pool-inspection', permanent: true },
+      { source: '/services/dGVybWl0ZS1p(.*)', destination: '/services/termite-inspection', permanent: true },
+      { source: '/services/cHJlLWxpc3Rp(.*)', destination: '/services/pre-listing-inspection', permanent: true },
       // VIP Dispatch instant route
       {
         source: '/dispatch',

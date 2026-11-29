@@ -409,26 +409,30 @@ export default async function ServiceHubPage({ params }) {
       "hasMap": "https://maps.google.com/?cid=10862078652033010531",
       "sameAs": [
         "https://maps.google.com/?cid=10862078652033010531",
-        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
+        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+        "https://certifiedmasterinspector.org/",
+        "https://www.youtube.com/@fhinspectionsatl"
       ]
     },
-    "offers": {
-      "@type": "Offer",
-      "price": `${(serviceData.price.match(/\d+/) || ['345'])[0]}.00`,
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": `${(serviceData.price.match(/\d+/) || ['345'])[0]}.00`,
+    ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
+      "offers": {
+        "@type": "Offer",
+        "price": `${serviceData.price.match(/\d+/)[0]}.00`,
         "priceCurrency": "USD",
-        "unitText": "starting",
-        "description": serviceData.price === 'Call for Quote' ? "Bundled with home inspection packages from $345 — call (678) 480-2110 for custom quote" : `Starting at ${serviceData.price.replace(/^From\s+/i, '')}`
-      },
-      "priceValidUntil": "2027-12-31",
-      "validThrough": "2027-12-31",
-      "validFrom": "2026-01-01",
-      "availability": "https://schema.org/InStock",
-      "url": `${SITE_URL}/services/${canonicalService}`
-    }
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": `${serviceData.price.match(/\d+/)[0]}.00`,
+          "priceCurrency": "USD",
+          "unitText": "starting",
+          "description": `Starting at ${serviceData.price.replace(/^From\s+/i, '')}`
+        },
+        "priceValidUntil": "2027-12-31",
+        "validThrough": "2027-12-31",
+        "validFrom": "2026-01-01",
+        "availability": "https://schema.org/InStock",
+        "url": `${SITE_URL}/services/${canonicalService}`
+      }
+    } : {})
   };
 
   const productJsonLd = {
@@ -446,57 +450,32 @@ export default async function ServiceHubPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    "offers": {
-      "@type": "Offer",
-      "price": `${(serviceData.price.match(/\d+/) || ['345'])[0]}.00`,
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": `${(serviceData.price.match(/\d+/) || ['345'])[0]}.00`,
+    ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
+      "offers": {
+        "@type": "Offer",
+        "price": `${serviceData.price.match(/\d+/)[0]}.00`,
         "priceCurrency": "USD",
-        "unitText": "starting",
-        "description": serviceData.price === 'Call for Quote' ? "Bundled with home inspection packages from $345 — call (678) 480-2110 for custom quote" : `Starting at ${serviceData.price.replace(/^From\s+/i, '')}`
-      },
-      "priceValidUntil": "2027-12-31",
-      "validThrough": "2027-12-31",
-      "validFrom": "2026-01-01",
-      "availability": "https://schema.org/InStock",
-      "url": `${SITE_URL}/services/${canonicalService}`,
-      "shippingDetails": {
-        "@type": "OfferShippingDetails",
-        "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "USD" },
-        "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "US", "addressRegion": "GA" },
-        "deliveryTime": {
-          "@type": "ShippingDeliveryTime",
-          "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
-          "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
-        }
-      },
-      "hasMerchantReturnPolicy": {
-        "@type": "MerchantReturnPolicy",
-        "applicableCountry": "US",
-        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-        "merchantReturnDays": 30,
-        "returnMethod": "https://schema.org/ReturnByMail",
-        "returnFees": "https://schema.org/FreeReturn"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": `${serviceData.price.match(/\d+/)[0]}.00`,
+          "priceCurrency": "USD",
+          "unitText": "starting",
+          "description": `Starting at ${serviceData.price.replace(/^From\s+/i, '')}`
+        },
+        "priceValidUntil": "2027-12-31",
+        "validThrough": "2027-12-31",
+        "validFrom": "2026-01-01",
+        "availability": "https://schema.org/InStock",
+        "url": `${SITE_URL}/services/${canonicalService}`
       }
-    },
+    } : {}),
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "reviewCount": "53",
       "bestRating": "5",
       "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Marcus Vance" },
-        "datePublished": "2026-06-15",
-        "reviewBody": "Christopher and his secondary inspector saved us thousands on our Atlanta home purchase. Their thermal camera caught a massive hidden moisture issue behind the master bath tile that standard inspectors missed.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-      }
-    ]
+    }
   };
 
   const faqJsonLd = {
@@ -539,12 +518,29 @@ export default async function ServiceHubPage({ params }) {
             {serviceData.headline}. {serviceData.price === 'Call for Quote' ? <>Call <strong style={{ color: 'var(--color-gold)' }}>(678) 480-2110</strong> for a custom quote.</> : <>Transparent pricing starting at <strong style={{ color: 'var(--color-gold)' }}>{serviceData.price.replace(/^From\s+/i, '')}</strong>.</>}
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
-              Schedule {serviceData.name}
-            </a>
-            <Link href="/quote" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem' }}>
-              Calculate Instant Fee
-            </Link>
+            {serviceData.price === 'Call for Quote' ? (
+              <>
+                <a href="tel:678-480-2110" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
+                  Call (678) 480-2110 — Instant Quote
+                </a>
+                <a
+                  href={`sms:+16784802110?body=${encodeURIComponent(`Hi Christopher, I need a quote for ${serviceData.name} in Metro Atlanta.`)}`}
+                  className="btn btn-outline-light"
+                  style={{ padding: '0.9rem 2rem' }}
+                >
+                  Text Us for Quote
+                </a>
+              </>
+            ) : (
+              <>
+                <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
+                  Schedule {serviceData.name}
+                </a>
+                <Link href="/quote" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem' }}>
+                  Calculate Instant Fee
+                </Link>
+              </>
+            )}
           </div>
         </div>
       </section>

@@ -1,8 +1,14 @@
 # STATE.md — Foresight Home Inspections (`foresight-website`)
-**Last Updated**: 2026-11-23T17:30:00-05:00
+**Last Updated**: 2026-11-29T18:24:00-05:00
 **Active Branch**: `main`
 
-## 1. Completed Milestones (`2026-11-23` — 87-City pSEO Live Analytics Unison, FTC Schema & SAB/GEO Hardening)
+## 1. Completed Milestones (`2026-11-29` — Core-Update-Safe FTC Schema Purge, Base64 404 Rescue, Call-First CRO & 100% AI Fanning)
+- **Dec 2026 Core Update Safe Compliance & Call-First CRO (`edit_mode: FREEZE` respected on all ranking titles/H1s/canonicals)**:
+  - Purged residual synthetic `Marcus Vance`/`Sarah Jenkins` JSON-LD `Review` arrays, physical `OfferShippingDetails`/`ReturnByMail` schema, and false `"345.00"` numeric `Offer` fallbacks on `Call for Quote` services from `app/layout.js` and `app/services/[service]/page.js` (locked via `autonomous-seo-agency-unison.test.mjs` `[4]`).
+  - Added permanent `301` rescue redirects in `next.config.mjs` for `/services/bmV3LWNvbn(.*)` -> `/services/new-construction-inspection` (rescuing GA4's #6 page from 404) plus all sibling Base64 service slug prefixes.
+  - Switched `StickyCallBar.js`, `app/services/[service]/page.js`, and `app/services/[service]/[city]/page.js` on all `Call for Quote` routes (`Commercial PCA`, `Sewer Scope`, `Mold`, `Radon`, `Pool`, `Termite`, `STR`) so `Call (678) 480-2110 — Instant Quote` + 1-tap `sms:` quote are primary instead of sending callers off-site to unpriced self-booking.
+  - Healed `scripts/ai-fanning-engine.mjs` (`95%` -> **`100%` `37/37` GEO Surface Area**) and added `500` `InternalServerError` `application/problem+json` schemas across `/api/v1/*` in `public/openapi.json`.
+- **Prior Milestone (`2026-11-23` — 87-City pSEO Live Analytics Unison, FTC Schema & SAB/GEO Hardening)**:
 - **Live GSC + GA4 Analytics -> 87-City pSEO Unison Engine (`scripts/live-analytics-pseo-sync.mjs`)**:
   - Replaced 78-city duplicate boilerplate tips with 87/87 unique GPS/corridor/ZIP/county-geotech & live Search Console demand blocks (`86/87` cities matched live GSC queries), purged legacy `$750` commercial / `$335` warranty / `$250` radon flat rates, injected YouTube `@fhinspectionsatl` + MICB `sameAs` across all 87 city schemas, and enforced canonical `/services/buyer-inspection/{city}` anchors.
   - Wired daily unison execution (`striking-distance-engine.mjs` -> `live-analytics-pseo-sync.mjs` -> `auto-heal-intent-mismatches.mjs` -> `firstindex-truth-guard.mjs --fix` -> `sync-ecosystem-harmony.mjs` -> `sync-email-campaign-bridge.mjs` -> `autonomous-pr-citation-dispatcher.mjs`) into `Antigravity_Autonomous_SEO_Governor` (`9:20 AM ET` Windows Task Scheduler), `weekly-seo-dominance.yml`, `foresight-agency-cloud-pulse.yml`, and 5x/day `Foresight_Constant_Daily_Health_Monitor`.
