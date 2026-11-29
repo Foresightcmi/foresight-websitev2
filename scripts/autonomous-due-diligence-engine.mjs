@@ -479,9 +479,19 @@ async function main() {
   let transporter = null;
   let canSendEmail = false;
   const smtpCooldown = getSharedCooldown();
+  let localPcActiveRecently = false;
+  if (process.env.GITHUB_ACTIONS === 'true' && fs.existsSync(OUTREACH_LOG_FILE)) {
+    try {
+      const prevLog = JSON.parse(fs.readFileSync(OUTREACH_LOG_FILE, 'utf8'));
+      const latestMs = (Array.isArray(prevLog) ? prevLog : []).reduce((mx, r) => Math.max(mx, Date.parse(r?.timestamp || '') || 0), 0);
+      if (latestMs > 0 && (liveNowMs() - latestMs) < 5 * 3600 * 1000) localPcActiveRecently = true;
+    } catch {}
+  }
 
   if (!netClock.ok) {
     console.log('🛡️ [Due Diligence Engine] Network clock unavailable. Fail-closed: harvest synced; SMTP/SMS deferred.');
+  } else if (localPcActiveRecently) {
+    console.log('🛡️ [Due Diligence Engine] Local PC dispatched within last 5h; Cloud syncing FMLS & VIP Dispatch only (5h PC-offline failover armed).');
   } else if (!govCap.allowSend) {
     console.log(`🛡️ [Due Diligence Engine] Governor Safety Gate blocked sends (${govCap.reason}). Deferring SMTP.`);
   } else if (!isDaytimeWindow) {
@@ -792,9 +802,12 @@ async function main() {
     console.log(`🏦 [Due Diligence Engine] Priority #2: Loaded ${loanOfficers.length} Mortgage Loan Officers.`);
 
     if (canSendEmail && transporter && !isHolidayBlackout) {
+      const sentLoDomainsThisRun = new Set();
       for (const lo of loanOfficers) {
         if (quotaCeilingHit) break;
         const normEmail = String(lo.email || '').trim().toLowerCase();
+        const loDomain = normEmail.split('@')[1] || '';
+        if (loDomain && sentLoDomainsThisRun.has(loDomain)) continue;
         const normName = String(lo.name || '').trim().toLowerCase();
         const key = `LO_${lo.id}_${lo.email}`;
         if (contactedKeys.has(key) || (normEmail && recentlyContactedEmails14d.has(normEmail))) continue;
@@ -812,6 +825,7 @@ async function main() {
           });
 
           contactedKeys.add(key);
+          if (loDomain) sentLoDomainsThisRun.add(loDomain);
           if (normEmail) contactedEmails.add(normEmail);
           consumeBudget(normEmail);
           if (normName) contactedNames.add(normName);
@@ -998,14 +1012,9 @@ async function main() {
 
   try {
     execSync('node scripts/generate-due-diligence-dispatch.mjs', { cwd: ROOT_DIR, stdio: 'ignore' });
-    execSync('git add public/vip-dispatch.html data/under-contract-realtors.json data/archive-under-contract-realtors.json data/due-diligence-outreach-log.json', { cwd: ROOT_DIR, stdio: 'ignore' });
-    const diffStatus = execSync('git diff --cached --name-only', { cwd: ROOT_DIR, encoding: 'utf8' }).trim();
-    if (diffStatus) {
-      const todayIso = netClock.ok ? netClock.easternDateStr : liveIso().slice(0, 10);
-      execSync(`git commit -m "chore(dispatch): auto-sync ${todayIso} FMLS due diligence harvest & vip-dispatch.html"`, { cwd: ROOT_DIR, stdio: 'ignore' });
-      execSync('git pull --ff-only origin main', { cwd: ROOT_DIR, stdio: 'ignore' });
-      execSync('git push origin main', { cwd: ROOT_DIR, stdio: 'ignore' });
-      console.log('🚀 [Due Diligence Engine] Auto-deployed refreshed public/vip-dispatch.html to origin/main.');
+    if (process.env.GITHUB_ACTIONS !== 'true') {
+      execSync('node scripts/sync-cloud-ledgers.mjs --push', { cwd: ROOT_DIR, stdio: 'ignore' });
+      console.log('🚀 [Due Diligence Engine] Auto-synced lossless ledgers & refreshed public/vip-dispatch.html to origin/main.');
     }
   } catch (gitErr) {
     console.warn('⚠️ [Due Diligence Engine] Git auto-deploy warning:', gitErr.message);

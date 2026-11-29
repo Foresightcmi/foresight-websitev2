@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">3</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">4</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (3)</option>
+          <option value="ALL">📍 All Cities (4)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"},{"id":"fmls_pending_6243511de3","role":"BUYER_AGENT","name":"JOAN ARKINS","first":"JOAN","phone":"(404) 661-2500","clean_phone":"4046612500","brokerage":"Keller Williams Realty Intown ATL","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2617 Shadow Woods Circle NE","price":"$750,000","raw_price":750000,"date":"2026-11-28"},{"id":"fmls_pending_b91c076ae4","role":"LIST_AGENT","name":"JACQUELINE GALLO","first":"JACQUELINE","phone":"(404) 805-2737","clean_phone":"4048052737","brokerage":"Relocal Home Real Estate Services","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2617 Shadow Woods Circle NE","price":"$750,000","raw_price":750000,"date":"2026-11-28"}];
+    const underContractFilers = [{"id":"fmls_pending_cf4513dad8","role":"LIST_AGENT","name":"Nick Malone","first":"Nick","phone":"(678) 382-4395","clean_phone":"6783824395","brokerage":"Atlanta Fine Homes Sotheby's International","city":"Milton","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"16138 Belford Drive","price":"$3,335,000","raw_price":3335000,"date":"2026-11-28"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"},{"id":"fmls_pending_886dabd53e","role":"BUYER_AGENT","name":"Meg Fitzpatrick","first":"Meg","phone":"(404) 775-1114","clean_phone":"4047751114","brokerage":"Harry Norman Realtors","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"321 Somerset Lane SE","price":"$850,000","raw_price":850000,"date":"2026-11-28"},{"id":"fmls_pending_2249c1d393","role":"LIST_AGENT","name":"Annmarie Grenga","first":"Annmarie","phone":"(678) 848-8958","clean_phone":"6788488958","brokerage":"East Cobb Luxury, LLC","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"321 Somerset Lane SE","price":"$850,000","raw_price":850000,"date":"2026-11-28"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';

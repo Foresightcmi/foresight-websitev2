@@ -98,7 +98,12 @@ async function main() {
     return;
   }
   const existing = fs.existsSync(UNSUB_FILE) ? JSON.parse(fs.readFileSync(UNSUB_FILE, 'utf8')) : [];
-  const set = new Set((Array.isArray(existing) ? existing : []).map((e) => String(e).toLowerCase()));
+  const set = new Set();
+  for (const item of (Array.isArray(existing) ? existing : [])) {
+    const raw = typeof item === 'string' ? (item.match(/email=([^;\s}]+)/i)?.[1] || item) : item?.email;
+    const em = String(raw || '').trim().toLowerCase();
+    if (/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(em)) set.add(em);
+  }
   const before = set.size;
 
   const warmState = fs.existsSync(WARM_FILE) ? JSON.parse(fs.readFileSync(WARM_FILE, 'utf8')) : { alertedKeys: [], recentReplies: [] };

@@ -27,8 +27,12 @@ function syncUnsubscribes() {
         const raw = JSON.parse(fs.readFileSync(p, 'utf8'));
         const list = Array.isArray(raw) ? raw : (raw.emails || Object.keys(raw));
         list.forEach((e) => {
-          if (typeof e === 'string' && e.includes('@')) set.add(e.trim().toLowerCase());
-          else if (e && e.email) set.add(String(e.email).trim().toLowerCase());
+          if (typeof e === 'string' && e.includes('@')) {
+            const psMatch = e.match(/^@\{email=([^;}\s]+)/i);
+            set.add((psMatch ? psMatch[1] : e).trim().toLowerCase());
+          } else if (e && e.email) {
+            set.add(String(e.email).trim().toLowerCase());
+          }
         });
       } catch {}
     }
@@ -36,6 +40,9 @@ function syncUnsubscribes() {
 
   const merged = [...set].sort();
   fs.writeFileSync(webUnsubPath, JSON.stringify(merged, null, 2), 'utf8');
+  if (fs.existsSync(CAMPAIGN_ROOT)) {
+    fs.writeFileSync(campUnsubPath, JSON.stringify(merged, null, 2), 'utf8');
+  }
   return { totalSuppressedEmails: merged.length, set };
 }
 
@@ -47,7 +54,9 @@ function syncUnderContractToCampaign(unsubSet) {
   const ucRaw = JSON.parse(fs.readFileSync(ucPath, 'utf8'));
   const ucList = Array.isArray(ucRaw) ? ucRaw : (ucRaw.realtors || Object.values(ucRaw));
   const existing = fs.existsSync(activeFilersPath) ? JSON.parse(fs.readFileSync(activeFilersPath, 'utf8')) : [];
-  const existingArr = Array.isArray(existing) ? existing : [];
+  const existingArr = (Array.isArray(existing) ? existing : []).filter(
+    (r) => !unsubSet.has(String(r?.email || '').trim().toLowerCase())
+  );
   const seenEmails = new Set(existingArr.map((r) => String(r.email || '').toLowerCase()));
 
   let added = 0;

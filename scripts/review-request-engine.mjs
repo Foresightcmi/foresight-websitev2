@@ -251,7 +251,23 @@ async function reactivatePastClients(args, queue, cancels) {
   const inWeekdayWindow = netClock.ok && !isHoliday && day >= 1 && day <= 5 && mins >= 600 && mins <= 990;
   const statePath = path.join(PRIV, 'past-client-reactivation.json');
   const state = readJson(statePath, { updatedAt: now.toISOString(), totalReactivated: 0, sentIds: [], sentPhones: [], sentAddresses: [] });
-  const pastClients = readJson(path.join(ROOT, 'data', 'past-clients.json'), []);
+  const hr5EmailByAddr = new Map();
+  const hr5EmailByPhone = new Map();
+  for (const r of scanAllHistoricalHr5Reports()) {
+    const em = String(r?.email || '').toLowerCase().trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) continue;
+    const ak = normalizeAddressKey(r.address);
+    const ph = digits10(r.phone);
+    if (ak && !hr5EmailByAddr.has(ak)) hr5EmailByAddr.set(ak, em);
+    if (ph.length === 10 && !hr5EmailByPhone.has(ph)) hr5EmailByPhone.set(ph, em);
+  }
+  const pastClients = readJson(path.join(ROOT, 'data', 'past-clients.json'), []).map((c) => {
+    if (!c || (c.email && String(c.email).includes('@'))) return c;
+    const ak = normalizeAddressKey(c.address);
+    const ph = digits10(c.phone || c.raw_phone);
+    const enrichedEmail = (ak && hr5EmailByAddr.get(ak)) || (ph.length === 10 && hr5EmailByPhone.get(ph)) || '';
+    return enrichedEmail ? { ...c, email: enrichedEmail } : c;
+  });
   const sup = suppressed();
   const canceledIdx = buildCanceledIndex(cancels);
   const queuePhones = new Set(queue.map((q) => digits10(q.phone)).filter((p) => p.length === 10));
@@ -281,7 +297,8 @@ async function reactivatePastClients(args, queue, cancels) {
     if ((ph.length === 10 && canceledIdx.byPhone.get(ph)) || (em && canceledIdx.byEmail.get(em)) || (addrKey && canceledIdx.byAddress.get(addrKey))) return false;
     return canContactClient(ledger, { ...c, phone: ph, email: em }, 'initial', now, sup).allowed;
   });
-  const batch = eligible.slice(0, Math.min(limit, 8));
+  const maxBatch = Math.min(limit, 8);
+  const batch = eligible.slice(0, maxBatch);
   if (isDryRun || (!inWeekdayWindow && !forceWindow)) {
     if (!fs.existsSync(statePath)) writeJson(statePath, state);
     console.log(`[Past-Client Reactivation ${isDryRun ? 'Dry-Run' : 'Deferred Outside Mon-Fri 10:00-16:30'}] Historical: ${pastClients.length} | Eligible: ${eligible.length} | Batch (limit <= 8): ${batch.length} | InWindow(Mon-Fri 10:00-16:30): ${inWeekdayWindow}`);
@@ -296,10 +313,12 @@ async function reactivatePastClients(args, queue, cancels) {
   let sentCount = 0;
   let smsOffline = false;
   state.sentEmails = state.sentEmails || [];
-  for (const c of batch) {
+  for (const c of eligible) {
+    if (sentCount >= maxBatch) break;
     const ph = digits10(c.phone || c.raw_phone);
     const em = String(c.email || '').toLowerCase().trim();
     const validEmail = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) && !blockedDomRx.test(em);
+    if (smsOffline && !validEmail) continue;
     const candidate = { id: String(c.id || ''), name: c.first || c.name, city: c.city, address: c.address, phone: ph, email: em };
     if (!canContactClient(ledger, candidate, 'initial', now, sup).allowed) continue;
     const msg = `Hi ${c.first || c.name || 'there'}, Chris with Foresight Home Inspections checking in. Completely optional & zero pressure (no follow-ups will follow): an honest Google review helps local buyers find us: ${REVIEW_LINK} Reply STOP anytime to opt out.`;
@@ -310,7 +329,7 @@ async function reactivatePastClients(args, queue, cancels) {
       if (ph.length === 10) smsOffline = true;
       if (validEmail && transporter) {
         try {
-          const mail = buildEmail(candidate, 'initial', REVIEW_LINK);
+          const mail = buildEmail(candidate, REVIEW_LINK, 'initial');
           await transporter.sendMail({
             from: `"Christopher Boykin, CMI" <${user}>`,
             to: em,

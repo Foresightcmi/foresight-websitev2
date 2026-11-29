@@ -219,7 +219,7 @@ function buildSocialMarketHooks(mediaItems, threads, warrantyCohorts) {
       id: 'hook_red_clay_crawlspace_moisture',
       defect_category: 'crawlspace_moisture_and_drainage',
       theme_title: 'Georgia Red Clay Crawlspace & Drainage Negotiation Shield',
-      hook_headline: sanitizeForTruth(`Live Metro Atlanta Buyer Question: "${(topThread.title || 'Crawlspace Moisture & Foundation Checks').slice(0, 88)}" — How Calibrated FLIR Thermal Scanning Protects Georgia Due Diligence`, truth),
+      hook_headline: sanitizeForTruth(`Live Metro Atlanta Buyer Question: "${(topThread.title || 'Crawlspace Moisture & Foundation Checks').slice(0, 88)}" — How calibrated infrared thermal scanning protects Georgia Due Diligence`, truth),
       negotiation_leverage: '$3,500–$14,200+ in Georgia Repair Amendment seller credits for standing crawlspace water, negative grading, and subfloor fungal moisture',
       pricing_anchor: 'Two Certified Inspectors | Residential Homes From $345 | Condos From $295',
       source_url: topThread.source_url || 'https://fhinspectionsatl.com',
@@ -239,6 +239,48 @@ function buildSocialMarketHooks(mediaItems, threads, warrantyCohorts) {
   return rawHooks;
 }
 
+const RIVAL_INSPECTOR_RE = /\b(amerispec|bpg\s+inspections|harmony\s+home\s+inspection|atlanta\s+city\s+home\s+inspections|ally\s+property\s+inspections|atlanta\s+premier\s+home|residential\s+inspector\s+of\s+america|protech\s+home|top\s+to\s+bottom\s+inspection|property\s+inspectors\s+of\s+atlanta|providence\s+inspections|atlanta\s*metro\s*home\s*inspectors|uptown\s+home\s+inspections|goodlook\s*home\s*inspection|pillar\s+to\s+post|win\s+home\s+inspection|housemaster|brickkicker)\b/i;
+
+async function harvestMetroAtlantaRealtorSocial() {
+  const socialQueries = [
+    { platform: 'linkedin', q: 'site:linkedin.com/posts Atlanta realtor home inspection due diligence' },
+    { platform: 'linkedin', q: 'site:linkedin.com/posts Georgia realtor pre-listing OR new construction inspection' },
+    { platform: 'tiktok', q: 'site:tiktok.com Atlanta realtor home inspection' },
+    { platform: 'instagram', q: 'site:instagram.com/reel Atlanta realtor home inspection OR due diligence' },
+    { platform: 'facebook', q: 'site:facebook.com -inurl:groups Atlanta realtor due diligence OR pre-listing inspection' },
+    { platform: 'biggerpockets', q: 'site:biggerpockets.com/forums Atlanta home inspector' }
+  ];
+  const out = [];
+  const seen = new Set();
+  for (const sq of socialQueries) {
+    const res = await runAgentReach(['web', 'search', sq.q, '--limit', '5']);
+    for (const it of res.items || []) {
+      const url = it.url || '';
+      const blob = `${it.author || ''} ${it.title || ''} ${it.text || ''}`;
+      if (!url || seen.has(url)) continue;
+      if (/facebook\.com\/(?:groups|login|share|marketplace|events)\//i.test(url)) continue;
+      if (/(foresight-home-inspections|christopher-boykin|fhinspectionsatl)/i.test(`${url} ${blob}`)) continue;
+      if (it.published_at) {
+        const ms = Date.parse(it.published_at);
+        if (!Number.isNaN(ms) && (Date.now() - ms) > 2 * 86400000) continue;
+      }
+      if (isSuppressedEntity({ name: it.author || '', company: blob }, unsubSet)) continue;
+      if (RIVAL_INSPECTOR_RE.test(blob)) continue;
+      seen.add(url);
+      out.push({
+        platform: sq.platform,
+        author: it.author || '',
+        title: sanitizeForTruth(it.title || 'Metro Atlanta Realtor Social Thread', truth),
+        excerpt: sanitizeForTruth((it.text || '').replace(/\s+/g, ' ').slice(0, 340), truth),
+        source_url: url,
+        published_at: it.published_at || null,
+        retrieved_on: TODAY
+      });
+    }
+  }
+  return out;
+}
+
 async function main() {
   console.log('📡 [Agent-Reach Omni-Radar] Scanning 10 Metro Atlanta Demand & Referral Mediums ($0.00 / zero social cookies)...');
   const outreachLogPath = path.join(DATA_DIR, 'agent-reach-outreach-log.json');
@@ -246,6 +288,7 @@ async function main() {
 
   const youtubePromise = harvestYoutubeRealtors();
   const buyerIntentThreads = await harvestBuyerIntentThreads();
+  const realtorSocialSignals = await harvestMetroAtlantaRealtorSocial();
   const multiPack = await harvestNewsSubstacksAndShortForm();
   const youtubeRealtors = await youtubePromise;
 
@@ -271,11 +314,13 @@ async function main() {
       unseenBuyerThreads: unseenThreads.length,
       investigativeNewsAndSubstacks: multiPack.mediaItems.length,
       warrantySubdivisionCohorts: multiPack.warrantyCohorts.length,
-      socialMarketHooks: socialMarketHooks.length
+      socialMarketHooks: socialMarketHooks.length,
+      realtorSocialSignals: realtorSocialSignals.length
     },
     youtubeRealtors,
     instagramNewBuildTours: multiPack.igTours,
     buyerIntentThreads,
+    realtorSocialSignals,
     investigativeNewsAndSubstacks: multiPack.mediaItems,
     warrantySubdivisionCohorts: multiPack.warrantyCohorts,
     socialMarketHooks
