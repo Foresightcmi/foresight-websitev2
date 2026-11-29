@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
+import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -183,12 +184,22 @@ function buildWarrantyEmailHtml(lead) {
 
 async function main() {
   console.log('🚀 [Warranty Email Engine] Initializing Autonomous Email Dispatch (Homeowners Only)...');
+  const netClock = await syncNetworkClock();
+  const localStartMs = performance.now();
+  const liveIso = () => (netClock.ok ? new Date(netClock.nowMs + Math.round(performance.now() - localStartMs)).toISOString() : null);
 
   const { user, pass } = getEmailCredentials();
   let transporter = null;
   let canSendEmail = false;
+  const govCap = readGovernorCeiling(ROOT_DIR, 1200);
 
-  if (!pass) {
+  if (!netClock.ok) {
+    console.log('🛡️ [Warranty Email Engine] Network clock unavailable. Fail-closed: skipping SMTP.');
+  } else if (!netClock.isDaytimeWindow) {
+    console.log(`🛡️ [Warranty Email Engine] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP.`);
+  } else if (!govCap.allowSend) {
+    console.log(`🛡️ [Warranty Email Engine] Governor Safety Gate blocked sends (${govCap.reason}). Skipping SMTP.`);
+  } else if (!pass) {
     console.warn('⚠️ [Warranty Email Engine] EMAIL_PASSWORD not found in environment/secrets.'); // ggignore
     console.log('ℹ️ [Warranty Email Engine] Running in CRM Cohort Verification mode (email dispatch handled by authenticated local daemon).');
   } else {
@@ -277,7 +288,7 @@ async function main() {
           email: targetEmail,
           dossierUrl: lead.dossierUrl,
           type: 'permit_homeowner',
-          timestamp: new Date().toISOString()
+          timestamp: liveIso()
         });
 
         lead.emailAutomatedSent = true;

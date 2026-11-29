@@ -11,10 +11,17 @@
 
 import fs from 'fs';
 import path from 'path';
+import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const WEB_ROOT = process.cwd();
 const CAMPAIGN_ROOT = path.resolve(WEB_ROOT, '..', 'email-campaign-engine');
-const today = new Date().toISOString().split('T')[0];
+const netClock = await syncNetworkClock();
+if (!netClock.ok) {
+  console.warn('⚠️ [WEBSITE <-> CAMPAIGN BRIDGE] Authoritative network clock unavailable; aborting sync rather than trusting PC clock.');
+  process.exit(0);
+}
+const authNowMs = netClock.nowMs;
+const today = netClock.easternDateStr;
 
 function syncUnsubscribes() {
   const webUnsubPath = path.join(WEB_ROOT, 'data', 'unsubscribed_contacts.json');
@@ -105,8 +112,8 @@ function syncUnderContractToCampaign(unsubSet) {
     const dealDate = r.date || today;
     let isFresh = false;
     try {
-      const ageDays = (Date.now() - new Date(dealDate).getTime()) / (1000 * 60 * 60 * 24);
-      isFresh = ageDays >= 0 && ageDays <= 5;
+      const ageDays = (authNowMs - new Date(dealDate).getTime()) / (1000 * 60 * 60 * 24);
+      isFresh = ageDays >= -0.2 && ageDays <= 5;
     } catch {}
     existingArr.unshift({
       email,
@@ -126,8 +133,8 @@ function syncUnderContractToCampaign(unsubSet) {
     const d = item.retrieved_on || item.date;
     if (d) {
       try {
-        const age = (Date.now() - new Date(d).getTime()) / (1000 * 60 * 60 * 24);
-        if (age > 5 || age < 0) item.listing_address = '';
+        const age = (authNowMs - new Date(d).getTime()) / (1000 * 60 * 60 * 24);
+        if (age > 5 || age < -0.2) item.listing_address = '';
       } catch {
         item.listing_address = '';
       }
@@ -146,7 +153,7 @@ function syncUnderContractToCampaign(unsubSet) {
   if (fs.existsSync(masterDbPath)) {
     try {
       const mdb = JSON.parse(fs.readFileSync(masterDbPath, 'utf8'));
-      const cutoff = Date.now() - 14 * 24 * 60 * 60 * 1000;
+      const cutoff = authNowMs - 14 * 24 * 60 * 60 * 1000;
       for (const c of Object.values(mdb.contacts || {})) {
         const em = String(c.email || '').trim().toLowerCase();
         const sentRecently = Object.values(c.campaigns || {}).some((cp) => cp?.sent && cp?.timestamp && new Date(cp.timestamp).getTime() >= cutoff);

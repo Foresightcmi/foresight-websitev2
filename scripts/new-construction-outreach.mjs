@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
 import { buildConstructionEmail, LIST_UNSUBSCRIBE_HEADER } from './permit-email-templates.mjs';
+import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -113,6 +114,23 @@ async function main() {
     return;
   }
 
+  const netClock = await syncNetworkClock();
+  const localStartMs = performance.now();
+  const liveIso = () => new Date(netClock.nowMs + Math.round(performance.now() - localStartMs)).toISOString();
+  if (!netClock.ok) {
+    console.log('🛡️ [New Construction Outreach] Network clock unavailable. Fail-closed: skipping SMTP sends.');
+    return;
+  }
+  if (!netClock.isDaytimeWindow) {
+    console.log(`🛡️ [New Construction Outreach] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP sends.`);
+    return;
+  }
+  const govCap = readGovernorCeiling(ROOT_DIR, 1200);
+  if (!govCap.allowSend) {
+    console.log(`🛡️ [New Construction Outreach] Governor Safety Gate blocked sends (${govCap.reason}). Skipping SMTP.`);
+    return;
+  }
+
   // Load outreach log
   let outreachLog = [];
   if (fs.existsSync(OUTREACH_FILE)) {
@@ -188,7 +206,7 @@ async function main() {
         recipient: lead.ownerEmail,
         messageId: info.messageId,
         dossierUrl: emailData.dossierUrl,
-        sentAt: new Date().toISOString()
+        sentAt: liveIso()
       });
 
       // Only push per-email smartphone notification if --push is explicitly requested (radar + EOD already summarize)

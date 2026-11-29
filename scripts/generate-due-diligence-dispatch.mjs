@@ -1,5 +1,13 @@
 import fs from 'fs';
 import path from 'path';
+import { syncNetworkClock } from './lib/network-clock.mjs';
+
+const netClock = await syncNetworkClock();
+const authNowMs = netClock.ok ? netClock.nowMs : null;
+if (!netClock.ok) {
+  console.warn('⚠️ [VIP Dispatch] Network clock unavailable; skipping rebuild to avoid trusting skewed PC clock.');
+  process.exit(0);
+}
 
 const dataPath = path.resolve('data/under-contract-realtors.json');
 const fullFilers = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
@@ -53,8 +61,8 @@ for (const f of sortedFilers) {
   if (f.closed || f.close_date) continue;
 
   const dealTimestamp = new Date(f.pending_timestamp || f.date || 0).getTime();
-  const dealAgeDays = (Date.now() - dealTimestamp) / (1000 * 60 * 60 * 24);
-  if (isNaN(dealAgeDays) || dealAgeDays < 0 || dealAgeDays > 2.0) continue;
+  const dealAgeDays = (authNowMs - dealTimestamp) / (1000 * 60 * 60 * 24);
+  if (isNaN(dealAgeDays) || dealAgeDays < -0.1 || dealAgeDays > 2.0) continue;
 
   const normName = f.name.trim().toLowerCase();
   const normEmail = String(f.email || '').trim().toLowerCase();

@@ -18,6 +18,7 @@ import {
   runAgentReach,
   sanitizeForTruth
 } from './lib/agent-reach-client.mjs';
+import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_ROOT = path.resolve(__dirname, '..');
@@ -25,7 +26,14 @@ const DATA_DIR = path.join(WEB_ROOT, 'data');
 const INTEL_OUT = path.join(DATA_DIR, 'agent-reach-intel.json');
 const SEEN_LEDGER = path.join(DATA_DIR, 'agent-reach-seen-ledger.json');
 const NTFY_URL = 'https://ntfy.sh/fores-antigravity-alerts-77';
-const TODAY = new Date().toISOString().slice(0, 10);
+const netClock = await syncNetworkClock();
+if (!netClock.ok) {
+  console.warn('⚠️ [Agent-Reach Omni-Radar] Authoritative network clock unavailable; aborting rather than trusting PC clock.');
+  process.exit(0);
+}
+const AUTH_NOW_MS = netClock.nowMs;
+const AUTH_ISO_NOW = netClock.isoNow;
+const TODAY = netClock.easternDateStr;
 
 const truth = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'truth.json'), 'utf8'));
 const unsubSet = loadUnsubscribedSet(WEB_ROOT);
@@ -144,7 +152,7 @@ async function harvestBuyerIntentThreads() {
       if (!url || seen.has(url)) continue;
       seen.add(url);
       const publishedAt = it.published_at || null;
-      const ageHours = publishedAt ? Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3600000) : null;
+      const ageHours = publishedAt ? Math.max(0, (AUTH_NOW_MS - new Date(publishedAt).getTime()) / 3600000) : null;
       const mentionsForesight = /foresight\s+home\s+inspections|fhinspectionsatl/i.test(`${it.title || ''} ${it.text || ''}`);
       threads.push({
         platform: q.platform,
@@ -262,7 +270,7 @@ async function harvestMetroAtlantaRealtorSocial() {
       if (/(foresight-home-inspections|christopher-boykin|fhinspectionsatl)/i.test(`${url} ${blob}`)) continue;
       if (it.published_at) {
         const ms = Date.parse(it.published_at);
-        if (!Number.isNaN(ms) && (Date.now() - ms) > 2 * 86400000) continue;
+        if (!Number.isNaN(ms) && (AUTH_NOW_MS - ms) > 2 * 86400000) continue;
       }
       if (isSuppressedEntity({ name: it.author || '', company: blob }, unsubSet)) continue;
       if (RIVAL_INSPECTOR_RE.test(blob)) continue;
@@ -300,10 +308,10 @@ async function main() {
 
   for (const t of buyerIntentThreads) seenSet.add(t.source_url);
   for (const m of multiPack.mediaItems) seenSet.add(m.source_url);
-  fs.writeFileSync(SEEN_LEDGER, JSON.stringify({ updatedAt: new Date().toISOString(), seenUrls: [...seenSet].slice(-600) }, null, 2));
+  fs.writeFileSync(SEEN_LEDGER, JSON.stringify({ updatedAt: AUTH_ISO_NOW, seenUrls: [...seenSet].slice(-600) }, null, 2));
 
   const payload = {
-    generatedAt: new Date().toISOString(),
+    generatedAt: AUTH_ISO_NOW,
     retrieved_on: TODAY,
     cadence: 'twice_daily_0730_1230_ET',
     counts: {

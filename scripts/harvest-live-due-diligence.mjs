@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -131,6 +132,13 @@ function buildSmsCopy(first, address, city, role) {
 
 export async function harvestLiveDueDiligence(maxOffset = 1400) {
   console.log('🔍 [Live FMLS Due Diligence Harvester] Scanning live FMLS feed for Pending / Under-Contract homes...');
+  const netClock = await syncNetworkClock();
+  if (!netClock.ok) {
+    console.warn('⚠️ [Live FMLS Harvester] Network clock unavailable; skipping FMLS harvest rather than trusting PC clock.');
+    return { newPendingDeals: 0, totalRecords: 0 };
+  }
+  const authNowMs = netClock.nowMs;
+  const authIsoNow = netClock.isoNow;
 
   const suppressedEmails = new Set();
   const suppressedPhones = new Set(['6788780215', '0000000000']);
@@ -241,13 +249,12 @@ export async function harvestLiveDueDiligence(maxOffset = 1400) {
         // Purchase-Only Quality Gate: Reject rentals (<$75,000) and unpriced lots
         if (rawPrice < 75000) continue;
         const priceStr = `$${rawPrice.toLocaleString()}`;
-        const pendingTs = String(src.PurchaseContractDate || src.PendingTimestamp || src.StatusChangeTimestamp || new Date().toISOString());
+        const pendingTs = String(src.PurchaseContractDate || src.PendingTimestamp || src.StatusChangeTimestamp || authIsoNow);
         const pendingMs = new Date(pendingTs).getTime();
-        const nowMs = Date.now();
-        const ageDays = (nowMs - pendingMs) / (1000 * 60 * 60 * 24);
+        const ageDays = (authNowMs - pendingMs) / (1000 * 60 * 60 * 24);
 
-        // Strict 48-hour cutoff: Never harvest contracts older than 2 days or already closed
-        if (isNaN(ageDays) || ageDays < 0 || ageDays > 2) continue;
+        // Strict 48-hour cutoff on authoritative network time (allow -0.1d tolerance for FMLS server UTC date stamps)
+        if (isNaN(ageDays) || ageDays < -0.1 || ageDays > 2) continue;
         const dateStr = pendingTs.slice(0, 10);
 
         const feedName = String(src.OriginatingSystemName || (String(src.ListingId || '').startsWith('1') ? 'GeorgiaMLS' : 'FMLS'));
@@ -341,8 +348,8 @@ export async function harvestLiveDueDiligence(maxOffset = 1400) {
 
   const allDeals = Array.from(byKey.values());
 
-  // Strict 2-day (48-hour) rolling due diligence window (Georgia 0-48h rapid diligence outreach)
-  const nowMs = Date.now();
+  // Strict 2-day (48-hour) rolling due diligence window on authoritative network time
+  const nowMs = authNowMs;
   const maxAgeMs = 2 * 24 * 60 * 60 * 1000;
   const cutoffDateStr = new Date(nowMs - maxAgeMs).toISOString().slice(0, 10);
 
