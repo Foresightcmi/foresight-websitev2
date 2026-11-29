@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">4</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">3</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (4)</option>
+          <option value="ALL">📍 All Cities (3)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_33bc17b825","role":"LIST_AGENT","name":"Nicole Hudson","first":"Nicole","phone":"(770) 883-2333","clean_phone":"7708832333","brokerage":"Bush Real Estate","city":"Fayetteville","quadrant":"SOUTH","mlsFeed":"FMLS","address":"110 Seawright Drive","price":"$480,000","raw_price":480000,"date":"2026-11-27"},{"id":"fmls_pending_6d1ed1b243","role":"LIST_AGENT","name":"Heidi Baxter","first":"Heidi","phone":"(678) 859-4462","clean_phone":"6788594462","brokerage":"Keller Williams Realty ATL Part","city":"Mcdonough","quadrant":"SOUTH","mlsFeed":"FMLS","address":"326 Dylan Way","price":"$329,900","raw_price":329900,"date":"2026-11-27"},{"id":"fmls_pending_569ebc067a","role":"LIST_AGENT","name":"Johnisha Thomas","first":"Johnisha","phone":"(404) 218-9122","clean_phone":"4042189122","brokerage":"HomeSmart","city":"Jonesboro","quadrant":"SOUTH","mlsFeed":"FMLS","address":"332 ENDEAVOR Drive","price":"$320,000","raw_price":320000,"date":"2026-11-27"},{"id":"fmls_pending_bdf11b67d4","role":"LIST_AGENT","name":"Mike McLeod","first":"Mike","phone":"(678) 222-8919","clean_phone":"6782228919","brokerage":"Keller Williams Realty ATL Part","city":"Stockbridge","quadrant":"SOUTH","mlsFeed":"FMLS","address":"50 Glenn Burnie Drive","price":"$215,000","raw_price":215000,"date":"2026-11-27"}];
+    const underContractFilers = [{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"},{"id":"fmls_pending_6243511de3","role":"BUYER_AGENT","name":"JOAN ARKINS","first":"JOAN","phone":"(404) 661-2500","clean_phone":"4046612500","brokerage":"Keller Williams Realty Intown ATL","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2617 Shadow Woods Circle NE","price":"$750,000","raw_price":750000,"date":"2026-11-28"},{"id":"fmls_pending_b91c076ae4","role":"LIST_AGENT","name":"JACQUELINE GALLO","first":"JACQUELINE","phone":"(404) 805-2737","clean_phone":"4048052737","brokerage":"Relocal Home Real Estate Services","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2617 Shadow Woods Circle NE","price":"$750,000","raw_price":750000,"date":"2026-11-28"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
