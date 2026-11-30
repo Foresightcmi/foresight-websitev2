@@ -1,6 +1,14 @@
 # STATE.md — Foresight Home Inspections (`foresight-website`)
-**Last Updated**: 2026-11-29T18:24:00-05:00
+**Last Updated**: 2026-12-01T00:22:00Z (`2026-11-30` `7:22 PM ET`)
 **Active Branch**: `main`
+
+## 0. Completed Milestones (`2026-11-30` — 90-Min Review Delay, 1,700/24h Quota Sync, Shadow Repeat-Agent Relationship Track, DD MX Gate & Competitor Review Recon)
+- **90-Min Post-View Review Delay & Owner-Confirmed `1,700/24h` Quota (`905da001`, `9edd22ef`)**:
+  - Updated `HOMEGAUGE_INITIAL_DELAY_MS` in `scripts/lib/review-requests.mjs` from `4h` to `1.5h` (`90 min`), aligned `GEMINI.md` <-> `AGENTS.md` to the owner-confirmed `1,700/24h` Foresight ceiling (`300/day` Workspace reserve), and centralized `FORESIGHT_DAILY_EMAIL_CEILING`.
+- **Shadow Repeat-Agent Relationship Track (`scripts/lib/repeat-agent-track.mjs`, `scripts/repeat-agent-track.mjs`)**:
+  - Mined `444` completed `.hr5` buyer-agent jobs into `70` ranked repeat agents (`68` ready after 30-day cooldown; `10` excluded across unsubscribes, non-agent rehab programs, and permanent blocks), enforcing RESPA Section 8, `<=1/30d` per agent, `<=5/weekday`, `9–6 ET` network clock, Tri-Logo `.png` headers, and `liveLocked: true` shadow drafts (`data/private/repeat-agent-preview.md`) awaiting owner copy approval (`7/7` unit tests passing).
+- **Pre-Send 7-Day MX Gate & Competitor Review Dataset (`scripts/autonomous-due-diligence-engine.mjs`, `data/competitor-google-reviews.json`)**:
+  - Added 7-day disk-cached DNS MX + syntax verification across all 6 `autonomous-due-diligence-engine.mjs` streams, mirrored `62` historical hard bounces into `data/unsubscribed_contacts.json`, and captured sourced competitor review counts in `data/competitor-google-reviews.json`.
 
 ## 1. Completed Milestones (`2026-11-29` — Core-Update-Safe FTC Schema Purge, Base64 404 Rescue, Call-First CRO & 100% AI Fanning)
 - **Dec 2026 Core Update Safe Compliance & Call-First CRO (`edit_mode: FREEZE` respected on all ranking titles/H1s/canonicals)**:

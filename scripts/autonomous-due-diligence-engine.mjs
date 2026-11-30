@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import net from 'node:net';
 import os from 'node:os';
+import dns from 'node:dns/promises';
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
@@ -23,6 +24,35 @@ const ENV_LOCAL_FILE = path.join(ROOT_DIR, '.env.local');
 const LOCAL_UNSUB_FILE = path.join(ROOT_DIR, 'data', 'unsubscribed_contacts.json');
 const LEGACY_UNSUB_FILE = path.resolve(ROOT_DIR, '..', 'email-campaign-engine', 'unsubscribed_contacts.json');
 const UNSUBSCRIBED_FILE = fs.existsSync(LOCAL_UNSUB_FILE) ? LOCAL_UNSUB_FILE : LEGACY_UNSUB_FILE;
+const MX_CACHE_FILE = path.join(ROOT_DIR, 'data', 'private', 'mx-cache.json');
+const MX_TTL_MS = 7 * 86400 * 1000;
+const EMAIL_SYNTAX_RX = /^([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})$/;
+let ddMxCache = null;
+
+async function isDeliverableRecipient(rawEmail, nowMs) {
+  const m = String(rawEmail || '').trim().toLowerCase().match(EMAIL_SYNTAX_RX);
+  if (!m) return false;
+  const domain = m[2];
+  if (!ddMxCache) {
+    try { ddMxCache = fs.existsSync(MX_CACHE_FILE) ? JSON.parse(fs.readFileSync(MX_CACHE_FILE, 'utf8')) : {}; } catch { ddMxCache = {}; }
+  }
+  const hit = ddMxCache[domain];
+  if (hit && typeof hit.valid === 'boolean' && Number.isFinite(hit.checkedMs) && (nowMs - hit.checkedMs) < MX_TTL_MS) return hit.valid;
+  try {
+    const recs = await dns.resolveMx(domain);
+    const valid = Array.isArray(recs) && recs.length > 0;
+    ddMxCache[domain] = { valid, checkedMs: nowMs };
+    fs.mkdirSync(path.dirname(MX_CACHE_FILE), { recursive: true });
+    fs.writeFileSync(MX_CACHE_FILE, JSON.stringify(ddMxCache, null, 2), 'utf8');
+    return valid;
+  } catch (err) {
+    if (['ENOTFOUND', 'ENODATA', 'NXDOMAIN'].includes(String(err?.code || ''))) {
+      ddMxCache[domain] = { valid: false, checkedMs: nowMs };
+      try { fs.mkdirSync(path.dirname(MX_CACHE_FILE), { recursive: true }); fs.writeFileSync(MX_CACHE_FILE, JSON.stringify(ddMxCache, null, 2), 'utf8'); } catch {}
+    }
+    return false;
+  }
+}
 const NTFY_TOPIC = 'fores-antigravity-alerts-77';
 
 function getOpenSmsConfig() {
@@ -683,6 +713,10 @@ async function main() {
           console.log(`  🛡️ [Suppression Gate] Bypassed suppressed contact: ${r.name} (${r.email}) [Ansley / Unsubscribed Lockout]`);
           continue;
         }
+        if (!(await isDeliverableRecipient(r.email, liveNowMs()))) {
+          console.log(`  🛡️ [MX Gate] Skipped non-deliverable recipient: ${r.email}`);
+          continue;
+        }
 
         console.log(`📤 [Due Diligence Engine] Dispatching Active Due Diligence Dossier to ${r.name} (${r.address}) <${r.email}>...`);
         const { subject, text, html } = buildUnderContractEmail(r);
@@ -822,7 +856,7 @@ async function main() {
         const normName = String(lo.name || '').trim().toLowerCase();
         const key = `LO_${lo.id}_${lo.email}`;
         if (contactedKeys.has(key) || (normEmail && recentlyContactedEmails14d.has(normEmail))) continue;
-        if (isSuppressed(lo.email, lo.name, lo.company)) continue;
+        if (isSuppressed(lo.email, lo.name, lo.company) || !(await isDeliverableRecipient(lo.email, liveNowMs()))) continue;
 
         console.log(`📤 [Due Diligence Engine] Dispatching Lender Dossier to ${lo.name} (${lo.company}) <${lo.email}>...`);
         const { subject, html } = buildLoanOfficerEmail(lo);
@@ -871,7 +905,7 @@ async function main() {
         const normEmail = String(p.email || '').trim().toLowerCase();
         const normName = String(p.name || '').trim().toLowerCase();
         const key = `B2B_${p.id}_${normEmail}`;
-        if (contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(p.email, p.name, p.company)) continue;
+        if (contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(p.email, p.name, p.company) || !(await isDeliverableRecipient(p.email, liveNowMs()))) continue;
         let subject = `4-Point, Roof Drone & Moisture Verification for ${p.company} Policyholders`;
         let pitchLine = `When ${p.company} clients in ${p.city || 'Metro Atlanta'} need independent roof/4K drone condition documentation, polybutylene or electrical panel safety checks, or full residential inspections (Homes From $345 / Condos From $295; specialty evaluations Call for Quote), our Two Certified Master Inspectors deliver same-day reports backed by $35,000 in client protection.`;
         let partnerCta = '';
@@ -948,7 +982,7 @@ async function main() {
       const normEmail = String(pd.email || '').trim().toLowerCase();
       const normName = String(pd.name || '').trim().toLowerCase();
       const key = `PRICEDROP_${pd.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(pd.email, pd.name, pd.brokerage)) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(pd.email, pd.name, pd.brokerage) || !(await isDeliverableRecipient(pd.email, liveNowMs()))) continue;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">${pd.pitch_body}</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; Reply stop anytime to opt out.</span></p></div></div>`;
       try {
         await transporter.sendMail({ from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`, to: pd.email, subject: pd.subject, text: pd.pitch_body, html });
@@ -977,7 +1011,7 @@ async function main() {
       const normEmail = String(ml.email || '').trim().toLowerCase();
       const normName = String(ml.name || '').trim().toLowerCase();
       const key = `MICRO_${ml.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(ml.email, ml.name, ml.brokerage)) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(ml.email, ml.name, ml.brokerage) || !(await isDeliverableRecipient(ml.email, liveNowMs()))) continue;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">${ml.pitch_body}</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; Reply stop anytime to opt out.</span></p></div></div>`;
       try {
         await transporter.sendMail({ from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`, to: ml.email, subject: ml.subject, text: ml.pitch_body, html });
@@ -1008,7 +1042,7 @@ async function main() {
       const normEmail = String(w.buyerAgentEmail || '').trim().toLowerCase();
       const normName = String(w.buyerAgentName || '').trim().toLowerCase();
       const key = `WARRANTY11M_${w.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(w.buyerAgentEmail, w.buyerAgentName, w.buyerOfficeName)) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(w.buyerAgentEmail, w.buyerAgentName, w.buyerOfficeName) || !(await isDeliverableRecipient(w.buyerAgentEmail, liveNowMs()))) continue;
       const quoteUrl = `https://www.fhinspectionsatl.com/quote?prop=${encodeURIComponent(w.address || '')}&service=11-month-warranty`;
       const subject = `11-Month Builder Warranty Cutoff for Your Buyers at ${w.address} (${w.city})`;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">Hi <strong>${w.buyerAgentFirst || 'there'}</strong>,</p><p style="font-size:15px;line-height:1.6;color:#1e293b;">Your buyers at <strong>${w.address}</strong> in ${w.city} (closed ${w.closeDate}) are approaching their 1-year builder warranty cutoff (${w.warrantyExpirationDate}). Reaching out with an <strong>11-Month Builder Warranty Inspection (From $345)</strong> is a $0 client-for-life touchpoint before builder structural, flashing, attic duct, and cold-weather thermal insulation coverage expires.</p><p style="font-size:15px;line-height:1.6;color:#1e293b;">Our Two Certified Master Inspectors evaluate structural and mechanical systems in parallel with calibrated infrared thermal imaging, 4K aerial roof drone scans, and same-day photo-documented punch-lists (11-Month Warranty From $345, Phase 1 Pre-Drywall From $275, Final New Construction From $400; specialty services Call (678) 480-2110 for Quote) backed by $35,000 combined zero-deductible protection ($10,000 $0-deductible Elite Master Warranty + $25,000 InterNACHI Honor Guarantee). A -$25 courtesy discount applies strictly for Verified Licensed Georgia Realtors (Active GREC License # required).</p><p style="font-size:15px;line-height:1.6;color:#1e293b;"><a href="${quoteUrl}" style="display:inline-block;background:#0f172a;color:#d4af37;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;">Book 11-Month Warranty Inspection</a> &nbsp; or call <strong>(678) 480-2110</strong> (Mon&ndash;Sat; Sunday By Appointment Only).</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; RESPA Section 8 (12 U.S.C. 2607): Zero referral fees or kickbacks; homebuyers are free to choose any qualified inspector. Reply stop anytime to opt out.</span></p></div></div>`;
