@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">4</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (2)</option>
+          <option value="ALL">📍 All Cities (4)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_9a1fb65446","role":"BUYER_AGENT","name":"Lila Hardy","first":"Lila","phone":"(678) 551-3888","clean_phone":"6785513888","brokerage":"Keller Williams Realty Atl Partners","city":"Norcross","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"586 E Glochester Place NW","price":"$325,000","raw_price":325000,"date":"2026-11-29"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"}];
+    const underContractFilers = [{"id":"fmls_pending_9a1fb65446","role":"BUYER_AGENT","name":"Lila Hardy","first":"Lila","phone":"(678) 551-3888","clean_phone":"6785513888","brokerage":"Keller Williams Realty Atl Partners","city":"Norcross","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"586 E Glochester Place NW","price":"$325,000","raw_price":325000,"date":"2026-11-29"},{"id":"fmls_pending_c11435b504","role":"LIST_AGENT","name":"Hunter Smith","first":"Hunter","phone":"(404) 617-0181","clean_phone":"4046170181","brokerage":"Atlanta Fine Homes Sotheby's International","city":"Brookhaven","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"1531 Dresden Drive NE","price":"$1,695,000","raw_price":1695000,"date":"2026-11-29"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"},{"id":"fmls_pending_93ecddaab0","role":"LIST_AGENT","name":"GREGG LENG","first":"GREGG","phone":"(678) 634-2252","clean_phone":"6786342252","brokerage":"Piedmont Residential Realty, LLC.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"5222 Trace View Drive","price":"$372,900","raw_price":372900,"date":"2026-11-29"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
