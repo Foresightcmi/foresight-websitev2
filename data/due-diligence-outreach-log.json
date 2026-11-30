@@ -30400,5 +30400,398 @@
     "city": "Conyers",
     "email": "sandria@homesbysandria.com",
     "timestamp": "2026-11-30T14:48:35.344Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_c9cd415772_kate.valor@kw.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Kathryn Valor",
+    "brokerage": "Keller Williams Realty Partners",
+    "address": "260 Augusta Walk",
+    "city": "Canton",
+    "email": "kate.valor@kw.com",
+    "phone": "2148082166",
+    "date": "2026-11-29",
+    "timestamp": "2026-11-30T16:04:32.763Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_6acfa310bc_sandra.daniels@harrynorman.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "Sandra Daniels",
+    "brokerage": "Harry Norman Realtors",
+    "address": "3200 Lynwood Drive NE",
+    "city": "Brookhaven",
+    "email": "sandra.daniels@harrynorman.com",
+    "phone": "7709779500",
+    "date": "2026-11-29",
+    "timestamp": "2026-11-30T16:04:53.101Z"
+  },
+  {
+    "key": "LO_lo_lower_terri_cagle_tcagle@lower.com",
+    "type": "LOAN_OFFICER",
+    "targetName": "Terri Cagle",
+    "company": "Lower, LLC",
+    "email": "tcagle@lower.com",
+    "city": "Atlanta",
+    "timestamp": "2026-11-30T16:05:22.084Z"
+  },
+  {
+    "key": "LO_lo_swbc_shane_siniard_teamshane@swbc.com",
+    "type": "LOAN_OFFICER",
+    "targetName": "Shane Siniard",
+    "company": "SWBC Mortgage Corporation",
+    "email": "teamshane@swbc.com",
+    "city": "Atlanta / North Metro",
+    "timestamp": "2026-11-30T16:05:42.297Z"
+  },
+  {
+    "key": "LO_lo_element_home_loans_arrita_reece_brown_areece@elementhl.com",
+    "type": "LOAN_OFFICER",
+    "targetName": "Arrita Reece Brown",
+    "company": "Element Home Loans",
+    "email": "areece@elementhl.com",
+    "city": "Covington",
+    "timestamp": "2026-11-30T16:06:02.233Z"
+  },
+  {
+    "key": "B2B_team_atlanta_fine_homes_sotheby_s_international_paile_paileynooromid@atlantafinehomes.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Pailey Nooromid",
+    "company": "Atlanta Fine Homes Sotheby's International",
+    "email": "paileynooromid@atlantafinehomes.com",
+    "city": "Atlanta",
+    "timestamp": "2026-11-30T16:06:21.892Z"
+  },
+  {
+    "key": "B2B_team_homesmart_soby_tadjalli_soby@sobytrealestate.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Soby Tadjalli",
+    "company": "HomeSmart",
+    "email": "soby@sobytrealestate.com",
+    "city": "Johns Creek",
+    "timestamp": "2026-11-30T16:06:42.177Z"
+  },
+  {
+    "key": "B2B_team_compass_tyler_stanley_tylerbrownstanley@gmail.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Tyler Stanley",
+    "company": "Compass",
+    "email": "tylerbrownstanley@gmail.com",
+    "city": "Smyrna",
+    "timestamp": "2026-11-30T16:07:01.726Z"
+  },
+  {
+    "key": "B2B_team_engel_volkers_atlanta_tammie_carter_tammie.carter@evrealestate.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Tammie Carter",
+    "company": "Engel & Volkers Atlanta",
+    "email": "tammie.carter@evrealestate.com",
+    "city": "Ball Ground",
+    "timestamp": "2026-11-30T16:07:23.907Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7869493_misty@heartlandga.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Misty Mathis",
+    "brokerage": "Heartland Real Estate, LLC",
+    "address": "984 Creek Nation Road",
+    "city": "Jefferson",
+    "email": "misty@heartlandga.com",
+    "timestamp": "2026-11-30T16:07:43.478Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7845345_robin.mcwalters@cbrealty.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "ROBIN MCWALTERS",
+    "brokerage": "Coldwell Banker Realty",
+    "address": "149 Witter Way",
+    "city": "Woodstock",
+    "email": "robin.mcwalters@cbrealty.com",
+    "timestamp": "2026-11-30T16:08:03.138Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7770148_blakeglover@communitiesre.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Blake Glover",
+    "brokerage": "Communities Real Estate",
+    "address": "1605 Jackson Trace Court",
+    "city": "Atlanta",
+    "email": "blakeglover@communitiesre.com",
+    "timestamp": "2026-11-30T16:08:22.551Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7867545_jenniferblackrealtor@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Jennifer Black",
+    "brokerage": "Atlanta Communities",
+    "address": "355 Oliver Court",
+    "city": "Douglasville",
+    "email": "jenniferblackrealtor@gmail.com",
+    "timestamp": "2026-11-30T16:08:42.091Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7760061_rettrogroup@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Rettro Group",
+    "brokerage": "Century 21 Novus Realty",
+    "address": "575 Liberty Church Road",
+    "city": "Carrollton",
+    "email": "rettrogroup@gmail.com",
+    "timestamp": "2026-11-30T16:09:01.649Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7861167_tony@georgiaviewsrealty.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Tony Hicks",
+    "brokerage": "Georgia Views Realty, LLC.",
+    "address": "411 McElroy Mountain Drive",
+    "city": "Jasper",
+    "email": "tony@georgiaviewsrealty.com",
+    "timestamp": "2026-11-30T16:09:21.246Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7871014_joymyrick@atlantafinehomes.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Joy Myrick",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "address": "1150 Rosedale Drive",
+    "city": "Atlanta",
+    "email": "joymyrick@atlantafinehomes.com",
+    "timestamp": "2026-11-30T16:09:41.838Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7843774_harvin@heydossier.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Harvin Greene",
+    "brokerage": "Dossier",
+    "address": "785 Clifton Road NE",
+    "city": "Atlanta",
+    "email": "harvin@heydossier.com",
+    "timestamp": "2026-11-30T16:10:01.436Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_7840210_thecorleyteam@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "STACY CORLEY",
+    "brokerage": "Atlanta Communities",
+    "address": "3036 Langley Close NW",
+    "city": "Kennesaw",
+    "email": "thecorleyteam@gmail.com",
+    "timestamp": "2026-11-30T16:10:21.061Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7852960_tariza@youneedresults.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Tabitha Ariza",
+    "brokerage": "Century 21 Results",
+    "address": "768 Swan Lake Road",
+    "city": "Stockbridge",
+    "email": "tariza@youneedresults.com",
+    "timestamp": "2026-11-30T16:10:40.635Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7755101_dominic@bamfordandcompany.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Dominic Bamford",
+    "brokerage": "Atlanta Communities Real Estate Brokerage",
+    "address": "29 Bridgestone Way SE",
+    "city": "Cartersville",
+    "email": "dominic@bamfordandcompany.com",
+    "timestamp": "2026-11-30T16:11:00.320Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7771397_teshuwahprice@gmail.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Teshuwah Price",
+    "brokerage": "Homesmart Realty Partners",
+    "address": "3994 E Hilda Circle",
+    "city": "Decatur",
+    "email": "teshuwahprice@gmail.com",
+    "timestamp": "2026-11-30T16:11:19.812Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7668042_manuelmoya9494@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Jose Moya Chavez",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "3106 Westchester Drive",
+    "city": "Gainesville",
+    "email": "manuelmoya9494@gmail.com",
+    "timestamp": "2026-11-30T16:11:39.666Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7660385_overtonteam@johnscreekhomes.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Heidi H Overton",
+    "brokerage": "RE/MAX Center",
+    "address": "5059 Shirley Oak Drive 309",
+    "city": "Peachtree Corners",
+    "email": "overtonteam@johnscreekhomes.com",
+    "timestamp": "2026-11-30T16:11:59.223Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7653360_akl@c21connectrealty.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Ashlee Lindsay",
+    "brokerage": "Century 21 Connect Realty",
+    "address": "2 Silver Leaf Trail",
+    "city": "Douglasville",
+    "email": "akl@c21connectrealty.com",
+    "timestamp": "2026-11-30T16:12:18.779Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7649252_sungaelim@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "SungAe Lim",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "address": "4489 Watervale Way 282",
+    "city": "Peachtree Corners",
+    "email": "sungaelim@gmail.com",
+    "timestamp": "2026-11-30T16:12:38.364Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7685706_tashebatherealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tasheba Fulcher",
+    "brokerage": "Elite23 Property Consultants, LLC",
+    "address": "4432 Manor Hill Drive",
+    "city": "Union City",
+    "email": "tashebatherealtor@gmail.com",
+    "timestamp": "2026-11-30T16:12:58.447Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7682221_csmiley@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Candace Smiley",
+    "brokerage": "Keller Williams Realty Cityside",
+    "address": "5381 Tuscany Drive",
+    "city": "Douglasville",
+    "email": "csmiley@kw.com",
+    "timestamp": "2026-11-30T16:13:18.050Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7628936_marktahsler@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Mark Tahsler",
+    "brokerage": "Keller Williams Realty Signature Partners",
+    "address": "446 Majestic Oak Circle",
+    "city": "Dallas",
+    "email": "marktahsler@kw.com",
+    "timestamp": "2026-11-30T16:13:37.586Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7674407_inbox@estherchongrealty.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Esther Chong",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "5134 Bandolino Lane 320",
+    "city": "Peachtree Corners",
+    "email": "inbox@estherchongrealty.com",
+    "timestamp": "2026-11-30T16:13:57.124Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7578672_richzongo@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Richard Zongo",
+    "brokerage": "Atlanta Communities",
+    "address": "2335 Portrush Way (Lot 26)",
+    "city": "Atlanta",
+    "email": "richzongo@yahoo.com",
+    "timestamp": "2026-11-30T16:14:16.812Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7593695_todd.kroupa@bhhsgeorgia.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Todd Kroupa",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "address": "615 Claxton Lane",
+    "city": "Milton",
+    "email": "todd.kroupa@bhhsgeorgia.com",
+    "timestamp": "2026-11-30T16:14:36.382Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7592439_shellystevens3@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Evelyn Stevens",
+    "brokerage": "HomeSmart",
+    "address": "11 Brownson Court",
+    "city": "Acworth",
+    "email": "shellystevens3@yahoo.com",
+    "timestamp": "2026-11-30T16:14:55.967Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7641834_kellyevensre@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Kelly Evens",
+    "brokerage": "RE/MAX Tru",
+    "address": "162 Mountainview Lane",
+    "city": "Jefferson",
+    "email": "kellyevensre@gmail.com",
+    "timestamp": "2026-11-30T16:15:15.477Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7661910_natasha@natashasellshome.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Natasha Walters",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "2949 Champions Way",
+    "city": "Loganville",
+    "email": "natasha@natashasellshome.com",
+    "timestamp": "2026-11-30T16:15:35.823Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7609094_tocarra@bwalkrealty.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tocarra Morris",
+    "brokerage": "Boardwalk Realty Associates, Inc.",
+    "address": "5110 Black Bear Trail",
+    "city": "Douglasville",
+    "email": "tocarra@bwalkrealty.com",
+    "timestamp": "2026-11-30T16:15:57.148Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7585681_callrailey@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "ELRIER RAILEY",
+    "brokerage": "iBuyiSell Realty",
+    "address": "1262 Riverstone Road",
+    "city": "Jonesboro",
+    "email": "callrailey@gmail.com",
+    "timestamp": "2026-11-30T16:16:17.762Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7681888_jackie.boonesellsgeorgia@aol.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "JACQUELINE BOONE",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "1255 Meadowbrook Drive",
+    "city": "Jonesboro",
+    "email": "jackie.boonesellsgeorgia@aol.com",
+    "timestamp": "2026-11-30T16:16:37.363Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7682124_yasicha90@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Yasmin Howell",
+    "brokerage": "Maximum One Realty Greater ATL.",
+    "address": "377 Waterbluff Drive",
+    "city": "Mableton",
+    "email": "yasicha90@gmail.com",
+    "timestamp": "2026-11-30T16:16:56.969Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7678606_tyronia.realestate@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "TYRONIA Lavender",
+    "brokerage": "Your Home Sold Guaranteed Realty Heritage Oaks",
+    "address": "5829 Wild Herrin Trail",
+    "city": "Douglasville",
+    "email": "tyronia.realestate@gmail.com",
+    "timestamp": "2026-11-30T16:17:16.485Z"
   }
 ]
