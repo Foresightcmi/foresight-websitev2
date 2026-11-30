@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">7</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (7)</option>
+          <option value="ALL">📍 All Cities (2)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_4d749b72ac","role":"BUYER_AGENT","name":"WILLIAM HARRIS","first":"WILLIAM","phone":"(770) 630-8723","clean_phone":"7706308723","brokerage":"EXP Realty, LLC.","city":"Mcdonough","quadrant":"SOUTH","mlsFeed":"FMLS","address":"520 Coventry Way","price":"$475,000","raw_price":475000,"date":"2026-11-29"},{"id":"fmls_pending_76be070d5f","role":"BUYER_AGENT","name":"Stephanie Sticker","first":"Stephanie","phone":"(404) 583-9389","clean_phone":"4045839389","brokerage":"RE/MAX Town & Country","city":"Alpharetta","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"451 Old Brown Road","price":"$360,000","raw_price":360000,"date":"2026-11-29"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"},{"id":"fmls_pending_51d0a5c3e8","role":"LIST_AGENT","name":"Heather Sabb","first":"Heather","phone":"(813) 477-5750","clean_phone":"8134775750","brokerage":"Coldwell Banker Realty","city":"Mcdonough","quadrant":"SOUTH","mlsFeed":"FMLS","address":"520 Coventry Way","price":"$475,000","raw_price":475000,"date":"2026-11-29"},{"id":"fmls_pending_cf4513dad8","role":"LIST_AGENT","name":"Nick Malone","first":"Nick","phone":"(678) 382-4395","clean_phone":"6783824395","brokerage":"Atlanta Fine Homes Sotheby's International","city":"Milton","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"16138 Belford Drive","price":"$3,335,000","raw_price":3335000,"date":"2026-11-28"},{"id":"fmls_pending_886dabd53e","role":"BUYER_AGENT","name":"Meg Fitzpatrick","first":"Meg","phone":"(404) 775-1114","clean_phone":"4047751114","brokerage":"Harry Norman Realtors","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"321 Somerset Lane SE","price":"$850,000","raw_price":850000,"date":"2026-11-28"},{"id":"fmls_pending_2249c1d393","role":"LIST_AGENT","name":"Annmarie Grenga","first":"Annmarie","phone":"(678) 848-8958","clean_phone":"6788488958","brokerage":"East Cobb Luxury, LLC","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"321 Somerset Lane SE","price":"$850,000","raw_price":850000,"date":"2026-11-28"}];
+    const underContractFilers = [{"id":"fmls_pending_36ee94a3be","role":"LIST_AGENT","name":"Liz Carr","first":"Liz","phone":"(404) 273-4379","clean_phone":"4042734379","brokerage":"Keller Williams Realty Atl North","city":"Roswell","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"4850 Grandview Trace NE","price":"$800,000","raw_price":800000,"date":"2026-11-29"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
