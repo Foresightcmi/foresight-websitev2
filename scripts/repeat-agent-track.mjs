@@ -1,11 +1,14 @@
 #!/usr/bin/env node
-// Repeat-Agent Relationship Track CLI. Default and ONLY mode today: --shadow (drafts, zero sends).
-// Usage: node scripts/repeat-agent-track.mjs [--shadow] [--top=20]
+// Repeat-Agent Relationship Track CLI. Default: --shadow (drafts); pass --live to send within weekday 9-6 ET caps.
+// Usage: node scripts/repeat-agent-track.mjs [--shadow|--live] [--limit=5] [--top=20]
 import fs from 'node:fs';
 import path from 'node:path';
-import { syncNetworkClock } from './lib/network-clock.mjs';
+import dns from 'node:dns/promises';
+import nodemailer from 'nodemailer';
+import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
 import { scanCompletedHr5BuyerRealtors } from './lib/realtor-review-track.mjs';
-import { rankRepeatAgents, selectRepeatAgentBatch, buildRepeatAgentEmail, TOUCH_COOLDOWN_MS, MAX_TOUCHES_PER_WEEKDAY } from './lib/repeat-agent-track.mjs';
+import { recordLedgerTouch, seedLedgerFromQueue } from './lib/review-requests.mjs';
+import { rankRepeatAgents, selectRepeatAgentBatch, buildRepeatAgentEmail, dispatchRepeatAgentBatch, TOUCH_COOLDOWN_MS, MAX_TOUCHES_PER_WEEKDAY } from './lib/repeat-agent-track.mjs';
 
 const ROOT = process.cwd();
 const PRIV = path.join(ROOT, 'data', 'private');
@@ -13,9 +16,35 @@ const ENGINE = path.resolve(ROOT, '..', 'email-campaign-engine');
 const DRAFTS = path.join(PRIV, 'repeat-agent-drafts.json');
 const PREVIEW = path.join(PRIV, 'repeat-agent-preview.md');
 const TOUCH_LOG = path.join(PRIV, 'repeat-agent-touch-log.json');
+const LEDGER = path.join(PRIV, 'review-dispatch-ledger.json');
+const QUEUE = path.join(PRIV, 'review-requests.json');
+const MX_CACHE = path.join(PRIV, 'mx-cache.json');
+const COOLDOWN = path.join(ENGINE, 'smtp_cooldown_state.json');
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeFile = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s, 'utf8'); };
 const norm = (v) => String(typeof v === 'string' ? v : v?.email || '').toLowerCase().replace(/^%20/, '').trim();
+const env = (k) => process.env[k]?.trim() || (fs.existsSync(path.join(ROOT, '.env.local')) ? (fs.readFileSync(path.join(ROOT, '.env.local'), 'utf8').match(new RegExp(`^${k}=(.+)$`, 'm'))?.[1]?.trim() || '') : '');
+
+async function hasDeliverableMx(email, nowMs) {
+  const domain = String(email || '').toLowerCase().split('@')[1] || '';
+  if (!domain) return false;
+  const cache = readJson(MX_CACHE, {});
+  const hit = cache[domain];
+  if (hit && typeof hit.valid === 'boolean' && Number.isFinite(hit.checkedMs) && (nowMs - hit.checkedMs) < 7 * 86400 * 1000) return hit.valid;
+  try {
+    const mx = await dns.resolveMx(domain);
+    const valid = Array.isArray(mx) && mx.length > 0;
+    cache[domain] = { valid, checkedMs: nowMs };
+    writeFile(MX_CACHE, JSON.stringify(cache, null, 2));
+    return valid;
+  } catch (e) {
+    if (['ENOTFOUND', 'ENODATA', 'NXDOMAIN'].includes(String(e?.code || ''))) {
+      cache[domain] = { valid: false, checkedMs: nowMs };
+      writeFile(MX_CACHE, JSON.stringify(cache, null, 2));
+    }
+    return false;
+  }
+}
 
 function loadSuppression() {
   const suppressed = new Set();
@@ -65,45 +94,75 @@ function planDates(count, easternDateStr) {
 
 async function main() {
   const args = process.argv.slice(2);
-  if (args.includes('--live') || args.includes('--send')) {
-    console.error('[Repeat-Agent Track] LIVE LOCKED: owner has not approved copy. Shadow mode only.');
-    process.exit(3);
-  }
+  const isLive = args.includes('--live');
+  const limitArg = Math.min(MAX_TOUCHES_PER_WEEKDAY, Math.max(1, parseInt(args.find((a) => a.startsWith('--limit='))?.split('=')[1] || String(MAX_TOUCHES_PER_WEEKDAY), 10)));
   const top = Math.max(1, parseInt(args.find((a) => a.startsWith('--top='))?.split('=')[1] || '20', 10));
   const clock = await syncNetworkClock();
-  if (!clock.ok) { console.error('[Repeat-Agent Track] Network clock unavailable. Fail-closed, no drafts written.'); process.exit(2); }
+  if (!clock.ok) { console.error('[Repeat-Agent Track] Network clock unavailable. Fail-closed, zero sends.'); process.exit(2); }
   const now = clock.nowDate;
+  const nowMs = now.getTime();
   const { suppressed, hardBounce } = loadSuppression();
   const records = scanCompletedHr5BuyerRealtors();
   const { ranked, excluded } = rankRepeatAgents(records, { now, suppressedSet: suppressed, hardBounceSet: hardBounce });
   const crossTouchLog = loadCrossTouches();
   const touchLog = readJson(TOUCH_LOG, []);
+  const today = selectRepeatAgentBatch({ ranked, touchLog, crossTouchLog, now, clock, maxPerDay: limitArg });
+
+  let sentCount = 0;
+  if (isLive && today.batch.length > 0) {
+    const oneDayAgoMs = nowMs - 86400000;
+    const crossSent24h = [...touchLog, ...crossTouchLog].filter((t) => Date.parse(t.at) >= oneDayAgoMs).length;
+    const { max24h, allowSend } = readGovernorCeiling(ROOT);
+    const cool = readJson(COOLDOWN, {});
+    const remainingQuota24h = (allowSend && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now)) ? Math.max(0, max24h - crossSent24h) : 0;
+    const user = env('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
+    const pass = env('EMAIL_PASSWORD'); // ggignore
+    const verifiedBatch = [];
+    for (const a of today.batch) if (await hasDeliverableMx(a.email, nowMs)) verifiedBatch.push(a);
+    if (pass && remainingQuota24h > 0 && verifiedBatch.length > 0) {
+      const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
+      const ledger = seedLedgerFromQueue(readJson(LEDGER, { byKey: {} }), readJson(QUEUE, []));
+      try {
+        const res = await dispatchRepeatAgentBatch({
+          batch: verifiedBatch, now, fromEmail: user, remainingQuota24h, sleepMs: 18500,
+          sendFn: (mailOpts) => transporter.sendMail(mailOpts),
+          onSent: (entry) => {
+            touchLog.push(entry);
+            writeFile(TOUCH_LOG, JSON.stringify(touchLog, null, 2));
+            recordLedgerTouch(ledger, { id: `repeat_${entry.email}`, email: entry.email }, 'initial', entry.at, ['email_repeat_agent']);
+            writeFile(LEDGER, JSON.stringify(ledger, null, 2));
+          }
+        });
+        sentCount = res.sentCount;
+      } finally { transporter.close(); }
+    }
+  }
+
   const lastTouch = new Map();
   for (const t of [...touchLog, ...crossTouchLog]) { const ms = Date.parse(t.at); if (ms > (lastTouch.get(t.email) || 0)) lastTouch.set(t.email, ms); }
-  const ready = ranked.filter((a) => !(lastTouch.get(a.email) && now.getTime() - lastTouch.get(a.email) < TOUCH_COOLDOWN_MS));
-  const today = selectRepeatAgentBatch({ ranked, touchLog, crossTouchLog, now, clock });
+  const ready = ranked.filter((a) => !(lastTouch.get(a.email) && nowMs - lastTouch.get(a.email) < TOUCH_COOLDOWN_MS));
   const dates = planDates(ready.length, clock.easternDateStr);
-
+  const modeLabel = isLive ? 'live' : 'shadow';
   const drafts = ready.map((a, i) => {
     const plannedFor = dates[Math.floor(i / MAX_TOUCHES_PER_WEEKDAY)];
     const mail = buildRepeatAgentEmail(a, { now: new Date(`${plannedFor}T16:00:00Z`) });
-    return { rank: i + 1, mode: 'shadow', plannedFor, email: a.email, name: a.name, brokerage: a.brokerage, jobCount: a.jobCount, lastJobMonth: a.lastJobMonth, score: a.score, newBuildCount: a.newBuildCount, usefulItem: mail.usefulItem, subject: mail.subject, text: mail.text, html: mail.html };
+    return { rank: i + 1, mode: modeLabel, plannedFor, email: a.email, name: a.name, brokerage: a.brokerage, jobCount: a.jobCount, lastJobMonth: a.lastJobMonth, score: a.score, newBuildCount: a.newBuildCount, usefulItem: mail.usefulItem, subject: mail.subject, text: mail.text, html: mail.html };
   });
   const reasons = excluded.reduce((m, e) => ({ ...m, [e.reason]: (m[e.reason] || 0) + 1 }), {});
-  writeFile(DRAFTS, JSON.stringify({ generatedAt: clock.isoNow, clockSource: clock.sourceUrl, mode: 'shadow', liveLocked: true, completedBuyerAgentJobs: records.length, rankedRepeatAgents: ranked.length, readyAfterCooldown: ready.length, excludedByReason: reasons, todayWouldSend: { reason: today.reason, count: today.batch.length }, drafts }, null, 2));
+  writeFile(DRAFTS, JSON.stringify({ generatedAt: clock.isoNow, clockSource: clock.sourceUrl, mode: modeLabel, liveLocked: false, sentThisRun: sentCount, completedBuyerAgentJobs: records.length, rankedRepeatAgents: ranked.length, readyAfterCooldown: ready.length, excludedByReason: reasons, todayGate: { reason: today.reason, count: today.batch.length }, drafts }, null, 2));
 
   const samples = [];
   for (const key of ['builder_warranty', 'repair_credit_calculator', 'winter_atlanta_note']) { const d = drafts.find((x) => x.usefulItem === key); if (d) samples.push(d); }
   for (const d of drafts) { if (samples.length >= 3) break; if (!samples.includes(d)) samples.push(d); }
   const md = [
-    '# Repeat-Agent Relationship Track: Shadow Preview (NOT SENT)',
+    `# Repeat-Agent Relationship Track: ${isLive ? 'Live Queue' : 'Shadow Preview'}`,
     '',
-    `Generated ${clock.isoNow} (network clock via ${clock.sourceUrl}). Mode: shadow. Live sends are locked until the owner approves this copy.`,
+    `Generated ${clock.isoNow} (network clock via ${clock.sourceUrl}). Mode: ${modeLabel} (owner-approved 2026-11-30; sent this run: ${sentCount}).`,
     '',
     `- Completed .hr5 jobs with a buyer agent: ${records.length}`,
     `- Repeat agents (2+ jobs) after exclusions: ${ranked.length}; ready after 30-day cooldown: ${ready.length}`,
     `- Excluded: ${Object.entries(reasons).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`,
-    `- Cadence: max 1 touch per agent per 30 days, ${MAX_TOUCHES_PER_WEEKDAY} per weekday, 9 AM to 6 PM ET. Today's live gate: ${today.reason} (${today.batch.length} would qualify).`,
+    `- Cadence: max 1 touch per agent per 30 days, ${MAX_TOUCHES_PER_WEEKDAY} per weekday, 9 AM to 6 PM ET. Today's live gate: ${today.reason} (${today.batch.length} eligible right now).`,
     `- Ranking score = job count x recency factor (last job within 12 mo = 1, 24 mo = 0.75, 36 mo = 0.5, older = 0.25).`,
     '',
     `## Top ${Math.min(top, drafts.length)} Repeat Agents`,
@@ -116,7 +175,7 @@ async function main() {
     ...samples.flatMap((d) => ['', `### ${d.name} (${d.usefulItem})`, '', `Subject: ${d.subject}`, '', '```text', d.text, '```'])
   ].join('\n');
   writeFile(PREVIEW, md);
-  console.log(`[Repeat-Agent Track Shadow] jobs=${records.length} ranked=${ranked.length} ready=${ready.length} excluded=${excluded.length} todayGate=${today.reason}`);
+  console.log(`[Repeat-Agent Track ${isLive ? 'Live' : 'Shadow'}] sent=${sentCount} jobs=${records.length} ranked=${ranked.length} ready=${ready.length} excluded=${excluded.length} todayGate=${today.reason}`);
   console.log(`Drafts: ${DRAFTS}\nPreview: ${PREVIEW}`);
 }
 

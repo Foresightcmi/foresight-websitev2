@@ -5,8 +5,8 @@
 ## 0. Completed Milestones (`2026-11-30` — 90-Min Review Delay, 1,700/24h Quota Sync, Shadow Repeat-Agent Relationship Track, DD MX Gate & Competitor Review Recon)
 - **90-Min Post-View Review Delay & Owner-Confirmed `1,700/24h` Quota (`905da001`, `9edd22ef`)**:
   - Updated `HOMEGAUGE_INITIAL_DELAY_MS` in `scripts/lib/review-requests.mjs` from `4h` to `1.5h` (`90 min`), aligned `GEMINI.md` <-> `AGENTS.md` to the owner-confirmed `1,700/24h` Foresight ceiling (`300/day` Workspace reserve), and centralized `FORESIGHT_DAILY_EMAIL_CEILING`.
-- **Shadow Repeat-Agent Relationship Track (`scripts/lib/repeat-agent-track.mjs`, `scripts/repeat-agent-track.mjs`)**:
-  - Mined `444` completed `.hr5` buyer-agent jobs into `70` ranked repeat agents (`68` ready after 30-day cooldown; `10` excluded across unsubscribes, non-agent rehab programs, and permanent blocks), enforcing RESPA Section 8, `<=1/30d` per agent, `<=5/weekday`, `9–6 ET` network clock, Tri-Logo `.png` headers, and `liveLocked: true` shadow drafts (`data/private/repeat-agent-preview.md`) awaiting owner copy approval (`7/7` unit tests passing).
+- **Live Repeat-Agent Relationship Track (`scripts/lib/repeat-agent-track.mjs`, `scripts/repeat-agent-track.mjs`)**:
+  - Owner-approved copy unlocked for `--live` weekday dispatches (`<=5/weekday`, `<=1/30d` per agent, `9–6 ET` network clock, holiday blackouts, 7-day cached DNS MX check, `18.5s` trickle pacing, `List-Unsubscribe`, RESPA Section 8 clean, Tri-Logo `.png` headers, and Barracuda/MetroBrokers/Ansley/opt-out/hard-bounce exclusions: `66` ranked repeat agents, `64` ready, `18` excluded; `8/8` unit tests passing).
 - **Pre-Send 7-Day MX Gate & Competitor Review Dataset (`scripts/autonomous-due-diligence-engine.mjs`, `data/competitor-google-reviews.json`)**:
   - Added 7-day disk-cached DNS MX + syntax verification across all 6 `autonomous-due-diligence-engine.mjs` streams, mirrored `62` historical hard bounces into `data/unsubscribed_contacts.json`, and captured sourced competitor review counts in `data/competitor-google-reviews.json`.
 

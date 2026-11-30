@@ -1,4 +1,4 @@
-// Repeat-Agent Relationship Track — pure helpers (no I/O). SHADOW/DRAFT ONLY until the owner approves copy.
+// Repeat-Agent Relationship Track — pure helpers (no I/O). Owner-approved copy unlocked 2026-11-30.
 // RESPA Section 8 (12 U.S.C. 2607): no gifts, incentives, kickbacks, referral fees, or anything of value for referrals.
 // Cadence: max 1 touch per agent per 30 days, <= 5 per weekday, 9:00 AM - 6:00 PM ET on the network clock.
 
@@ -10,9 +10,10 @@ export const WINDOW_START_MIN = 9 * 60;
 export const WINDOW_END_MIN = 18 * 60;
 export const CALCULATOR_URL = 'https://www.fhinspectionsatl.com/repair-credit-calculator';
 export const POSTAL_FOOTER = 'Foresight Home Inspections, LLC, 1816 S Deshon Rd, Lithonia, GA 30058';
+export const HOLIDAYS = new Set(['2026-11-26', '2026-11-27', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-31', '2027-01-01']);
 
 const EMAIL_RX = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-const BLOCKED_DOMAIN_RX = /@(ansleyre\.com|ansleyatlanta\.com)$/i;
+const BLOCKED_DOMAIN_RX = /@(ansleyre\.com|ansleyatlanta\.com|metrobrokers\.com|cbcmetrobrokers\.com|peachtreetc\.com)$/i;
 const BLOCKED_BROKER_RX = /ansley|chapman\s+group|amy\s+fuchs|joe\s+chapman/i;
 const LISTING_ROLE_RX = /listing|seller/i;
 const NON_AGENT_RX = /\b(county|city of|program|cdbg|rehab\w*|housing authority|naca)\b/i;
@@ -105,9 +106,10 @@ export function rankRepeatAgents(records = [], { now = new Date(), suppressedSet
   return { ranked, excluded: [...excluded.values()] };
 }
 
-/** Pick today's touches: fail closed without network clock; weekday 9-6 ET; <=5/weekday; 30-day per-agent cooldown. */
+/** Pick today's touches: fail closed without network clock; weekday 9-6 ET; holiday blackout; <=5/weekday; 30-day per-agent cooldown. */
 export function selectRepeatAgentBatch({ ranked = [], touchLog = [], crossTouchLog = [], now = new Date(), clock = null, maxPerDay = MAX_TOUCHES_PER_WEEKDAY } = {}) {
   if (!clock?.ok) return { batch: [], reason: 'network_clock_unavailable' };
+  if (HOLIDAYS.has(clock.easternDateStr)) return { batch: [], reason: 'holiday_blackout' };
   if (clock.easternWeekdayNum < 1 || clock.easternWeekdayNum > 5) return { batch: [], reason: 'weekend' };
   if (clock.easternMinutes < WINDOW_START_MIN || clock.easternMinutes >= WINDOW_END_MIN) return { batch: [], reason: 'outside_9_to_6_et' };
   const nowMs = now.getTime();
@@ -195,4 +197,33 @@ export function buildRepeatAgentEmail(agent = {}, { now = new Date(), fromEmail 
   const problems = [...respaViolations(`${subject}\n${text}`), ...bannedWordHits(`${subject}\n${text}`)];
   if (problems.length || /\*/.test(text + html)) throw new Error(`Repeat-agent copy guard failed: ${problems.join(', ') || 'asterisk'}`);
   return { subject, text, html, usefulItem: item.key };
+}
+
+/** Dispatch an eligible repeat-agent batch within remaining 24h quota, persisting each touch immediately. */
+export async function dispatchRepeatAgentBatch({
+  batch = [], now = new Date(), fromEmail = 'inspect@foresightcmi.com',
+  remainingQuota24h = Infinity, sleepMs = 6000, sendFn, onSent = () => {}
+} = {}) {
+  let sentCount = 0;
+  const sentEmails = [];
+  for (const agent of batch) {
+    if (sentCount >= remainingQuota24h) break;
+    const mail = buildRepeatAgentEmail(agent, { now, fromEmail });
+    await sendFn({
+      from: `"Christopher Boykin, CMI" <${fromEmail}>`,
+      to: agent.email,
+      subject: mail.subject,
+      text: mail.text,
+      html: mail.html,
+      headers: { 'List-Unsubscribe': `<mailto:${fromEmail}?subject=unsubscribe>` }
+    });
+    const sentIso = now.toISOString();
+    onSent({ email: agent.email, name: agent.name || '', brokerage: agent.brokerage || '', jobCount: agent.jobCount, usefulItem: mail.usefulItem, at: sentIso });
+    sentEmails.push(agent.email);
+    sentCount += 1;
+    if (sleepMs > 0 && sentCount < batch.length && sentCount < remainingQuota24h) {
+      await new Promise((r) => setTimeout(r, sleepMs));
+    }
+  }
+  return { sentCount, sentEmails };
 }

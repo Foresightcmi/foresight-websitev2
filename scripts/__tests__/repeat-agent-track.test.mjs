@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  rankRepeatAgents, selectRepeatAgentBatch, buildRepeatAgentEmail, respaViolations, bannedWordHits,
+  rankRepeatAgents, selectRepeatAgentBatch, buildRepeatAgentEmail, dispatchRepeatAgentBatch, respaViolations, bannedWordHits,
   exclusionReason, MAX_TOUCHES_PER_WEEKDAY, CALCULATOR_URL
 } from '../lib/repeat-agent-track.mjs';
 
@@ -116,4 +116,33 @@ test('cleans .hr5 XML entities and ALL-CAPS names; recent prior season reads "th
   const m = buildRepeatAgentEmail(a, { now: NOW });
   assert.ok(m.text.startsWith('Hi Tamiko,'));
   assert.ok(m.text.includes('2 times this past fall'), m.text.split('\n')[2]);
+});
+
+test('excludes MetroBrokers/Barracuda domains, blocks holidays, and dispatches live batch with List-Unsubscribe + quota cap', async () => {
+  assert.equal(exclusionReason(job('n@metrobrokers.com', '2026-10-01')), 'ansley_or_permanent_block');
+  assert.equal(exclusionReason(job('n@cbcmetrobrokers.com', '2026-10-01')), 'ansley_or_permanent_block');
+  assert.equal(exclusionReason(job('n@peachtreetc.com', '2026-10-01')), 'ansley_or_permanent_block');
+  assert.equal(selectRepeatAgentBatch({ ranked: [AGENT], now: NOW, clock: { ...WEEKDAY_11AM, easternDateStr: '2026-12-25' } }).reason, 'holiday_blackout');
+
+  const sent = [];
+  const persisted = [];
+  const batch = [
+    { ...AGENT, email: 'one@samplerealty.example', name: 'One Sample' },
+    { ...AGENT, email: 'two@samplerealty.example', name: 'Two Sample' },
+    { ...AGENT, email: 'three@samplerealty.example', name: 'Three Sample' }
+  ];
+  const res = await dispatchRepeatAgentBatch({
+    batch,
+    now: NOW,
+    fromEmail: 'inspect@foresightcmi.com',
+    remainingQuota24h: 2,
+    sleepMs: 0,
+    sendFn: async (opts) => { sent.push(opts); },
+    onSent: (entry) => { persisted.push(entry); }
+  });
+  assert.equal(res.sentCount, 2, 'stops at remainingQuota24h=2');
+  assert.equal(sent.length, 2);
+  assert.equal(sent[0].headers['List-Unsubscribe'], '<mailto:inspect@foresightcmi.com?subject=unsubscribe>');
+  assert.equal(persisted.length, 2);
+  assert.equal(persisted[0].email, 'one@samplerealty.example');
 });
