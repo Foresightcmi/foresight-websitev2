@@ -2,7 +2,7 @@
 /**
  * Source-Map Citation & IndexNow Dispatcher (Bot 4 + Rule 13)
  * 1. Scrapes live publisher/directory pages for verified editorial contact emails or form URLs
- * 2. Enforces Rule 13 (9:00 AM - 6:00 PM local time guard & Workspace 1,200/24h quota reserve)
+ * 2. Enforces Rule 13 (9:00 AM - 6:00 PM local time guard & Foresight 1,700/24h Workspace ceiling, 300/day reserve)
  * 3. Submits all 26 /faq/[slug], 18 /compare/[slug], and 20 county hubs to IndexNow
  * 4. Sends real-time completion alert to ntfy.sh/fores-antigravity-alerts-77
  */
@@ -102,7 +102,7 @@ async function main() {
         rule13TimeGuardActive: true,
         currentLocalHour: localHour,
         within9amTo6pmWindow: withinSendWindow,
-        dailyWorkspaceCap: 1200,
+        dailyWorkspaceCap: 1700,
         ansleySuppressionEnforced: true,
         totalTargets: dispatchQueue.length,
         targetsWithScrapedEmails: dispatchQueue.filter((d) => d.verifiedEmails.length > 0).length,

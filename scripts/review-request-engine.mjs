@@ -196,7 +196,7 @@ async function run(cfg, queue, dryRun = false, forceWindow = false) {
       if (t?.at && Array.isArray(t.channels) && t.channels.includes('email') && new Date(t.at).getTime() >= oneDayAgoMs) crossSent24h++;
     }
   }
-  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT, 1200);
+  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT);
   let remainingEmailQuota = govAllow ? Math.max(0, max24hCap - crossSent24h) : 0;
   const cool = readJson(COOLDOWN, {});
   const emailOk = remainingEmailQuota > 0 && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now);
@@ -308,7 +308,7 @@ async function reactivatePastClients(args, queue, cancels) {
   const user = env('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
   const pass = env('EMAIL_PASSWORD'); // ggignore
   const cool = readJson(COOLDOWN, {});
-  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT, 1200);
+  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT);
   const canEmailFallback = Boolean(pass && govAllow && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now));
   const transporter = canEmailFallback ? nodemailer.createTransport({ service: 'gmail', auth: { user, pass } }) : null;
   let sentCount = 0;
@@ -445,7 +445,7 @@ async function runWarrantyCheckin(args, queue, cancels) {
       if (t?.at && Array.isArray(t.channels) && t.channels.some((ch) => String(ch).startsWith('email')) && new Date(t.at).getTime() >= oneDayAgoMs) crossSent24h++;
     }
   }
-  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT, 1200);
+  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT);
   if (!govAllow || crossSent24h >= max24hCap) return { cohort11MonthCount: cohort11Month.length, cohortFinalCount: cohortFinal.length, sentCount: 0, isDryRun: false };
 
   const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
@@ -538,7 +538,7 @@ async function runRealtorReviewTrack(args, queue, cancels) {
   }
 
   const cool = readJson(COOLDOWN, {});
-  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT, 1200);
+  const { max24h: max24hCap, allowSend: govAllow } = readGovernorCeiling(ROOT);
   if (!pass || !govAllow || crossSent24h >= max24hCap || (cool.cooldownUntil && new Date(cool.cooldownUntil) > now)) return { eligibleAgents: fullPool.length, batchCount: batch.length, sentCount: 0, isDryRun: false };
 
   const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });

@@ -174,7 +174,7 @@ async function main() {
     console.log(`🛡️ [Outreach Engine] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP sends.`);
     return;
   }
-  const govCap = readGovernorCeiling(ROOT_DIR, 1200);
+  const govCap = readGovernorCeiling(ROOT_DIR);
   if (!govCap.allowSend) {
     console.log(`🛡️ [Outreach Engine] Governor Safety Gate blocked sends (${govCap.reason}). Skipping SMTP sends.`);
     return;

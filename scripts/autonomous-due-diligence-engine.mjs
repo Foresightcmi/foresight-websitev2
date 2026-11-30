@@ -481,7 +481,7 @@ async function main() {
       }
     } catch {}
   }
-  const govCap = readGovernorCeiling(ROOT_DIR, 1200);
+  const govCap = readGovernorCeiling(ROOT_DIR);
   const max24hCap = govCap.max24h;
   let remaining24hBudget = govCap.allowSend ? Math.max(0, max24hCap - rolling24hSent) : 0;
 
@@ -508,7 +508,7 @@ async function main() {
   } else if (!isDaytimeWindow) {
     console.log(`🛡️ [Due Diligence Engine] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${easternHour}). Harvest synced; SMTP/SMS deferred to daytime.`);
   } else if (remaining24hBudget <= 0) {
-    console.log(`🛡️ [Due Diligence Engine] Rolling 24h cap reached (${rolling24hSent}/${max24hCap}). Preserving 800-email Workspace buffer.`);
+    console.log(`🛡️ [Due Diligence Engine] Rolling 24h cap reached (${rolling24hSent}/${max24hCap}). Preserving 300-email cross-venture Workspace reserve (1,700/24h owner-confirmed 2026-11-30).`);
   } else if (smtpCooldown.active) {
     console.log(`🛡️ [Due Diligence Engine] Shared SMTP Circuit Breaker active until ${smtpCooldown.cooldownUntil}. Skipping SMTP.`);
   } else if (!pass) {

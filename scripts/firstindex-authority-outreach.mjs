@@ -5,7 +5,7 @@
  *
  * 1. Performs live HTTP verification on citation directories & interactive link-magnet tools
  * 2. Generates brokerage resource-page embed pitches for /due-diligence & /risk-scanner
- * 3. Dispatches within 9 AM - 6 PM ET window respecting the shared 1,200/24h quota guard
+ * 3. Dispatches within 9 AM - 6 PM ET window respecting the Foresight 1,700/24h ceiling (owner-confirmed 2026-11-30)
  */
 
 import fs from 'fs';
@@ -36,7 +36,7 @@ function isWithinBusinessHours() {
 }
 
 function getRemainingDailyQuota() {
-  return 1200;
+  return 1700; // FORESIGHT_DAILY_EMAIL_CEILING, owner-confirmed 2026-11-30
 }
 
 const LINK_MAGNET_ASSETS = [

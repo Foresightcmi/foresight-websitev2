@@ -5,7 +5,7 @@
  *
  * Safely trickles <= 4 verified B2B brokerage resource & publisher directory pitches per weekday run:
  * - Enforces 9:00 AM - 6:00 PM ET network-clock window & Holiday Blackout (Nov 26-27, Dec 24-26, Dec 31-Jan 1)
- * - Enforces <= 1,200 / 24h shared Workspace quota + atomic PID lock
+ * - Enforces <= 1,700 / 24h Foresight Workspace ceiling (owner-confirmed 2026-11-30) + atomic PID lock
  * - 0% leakage to @ansleyre.com, @ansleyatlanta.com, Chapman, MetroBrokers, rival inspectors, or opt-outs
  * - Renders official #FFFFFF Tri-Logo .png header (Logopng.png + 78px CMI + 78px CPI) + CAN-SPAM unsubscribe
  */
@@ -78,7 +78,7 @@ export async function runAutonomousPrCitationDispatch({ dryRun = !process.argv.i
 
   const user = readEnv('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
   const pass = readEnv('EMAIL_PASSWORD'); // ggignore
-  const { allowSend } = readGovernorCeiling(ROOT, 1200);
+  const { allowSend } = readGovernorCeiling(ROOT);
   if (!pass || !allowSend || fs.existsSync(LOCK_PATH)) return { dryRun: false, inWindow, eligibleCount: candidates.length, sentCount: 0 };
 
   fs.writeFileSync(LOCK_PATH, String(process.pid), 'utf8');

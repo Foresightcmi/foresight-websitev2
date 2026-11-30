@@ -253,19 +253,19 @@ export function auditAndSyncEcosystemHarmony() {
     console.log(`  ✅ [HARMONIZED] GitGuardian Zero-Leak & Purchase-Only Due Diligence Quality Gate (>= $75,000, listing_ref)`);
   }
 
-  // Enforce 1,200/day Shared Workspace Quota Cap & HomeGauge Auto-Intake Wiring
+  // Enforce 1,700/day Foresight Workspace Ceiling (owner-confirmed 2026-11-30) & HomeGauge Auto-Intake Wiring
   const watchdogPath = path.join(EMAIL_ENGINE_DIR, 'catchup_nurture_watchdog.js');
   const loopPath = path.join(EMAIL_ENGINE_DIR, 'run_master_nurture_loop.js');
   if (fs.existsSync(watchdogPath) && fs.existsSync(loopPath)) {
     const wRaw = fs.readFileSync(watchdogPath, 'utf8');
     const lRaw = fs.readFileSync(loopPath, 'utf8');
-    const validWatchdogCap = wRaw.includes('MAX_24H_GLOBAL_LIMIT = 1200') || wRaw.includes('capCfg.effective24hCeiling');
-    const validLoopCap = lRaw.includes('MAX_24H_GLOBAL_LIMIT = 1200') || lRaw.includes('capCfg.effective24hCeiling');
+    const validWatchdogCap = /MAX_24H_GLOBAL_LIMIT = 1[27]00\b/.test(wRaw) || wRaw.includes('capCfg.effective24hCeiling');
+    const validLoopCap = /MAX_24H_GLOBAL_LIMIT = 1[27]00\b/.test(lRaw) || lRaw.includes('capCfg.effective24hCeiling');
     if (!validWatchdogCap || !validLoopCap) {
       issues += 1;
-      console.error('  ❌ [DRIFT] email-campaign-engine MAX_24H_GLOBAL_LIMIT drifted from 1200/day!');
+      console.error('  ❌ [DRIFT] email-campaign-engine MAX_24H_GLOBAL_LIMIT drifted above the 1,700/day Foresight ceiling!');
     } else {
-      console.log('  ✅ [HARMONIZED] Shared Google Workspace Quota Guard (1,200/day cap + 800/day reserve buffer)');
+      console.log('  ✅ [HARMONIZED] Shared Google Workspace Quota Guard (1,700/day Foresight ceiling + 300/day cross-venture reserve, owner-confirmed 2026-11-30)');
     }
   }
   const hgIntakePath = path.join(WEBSITE_ROOT, 'scripts', 'lib', 'homegauge-intake.mjs');

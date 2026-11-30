@@ -62,3 +62,21 @@ test('readGovernorCeiling reads governor_dispatch_plan.json when present and fal
 
   fs.rmSync(tmp, { recursive: true, force: true });
 });
+
+
+test('Foresight daily email ceiling is owner-confirmed 1,700/24h (2026-11-30) and clamps any higher governor plan', async () => {
+  const { FORESIGHT_DAILY_EMAIL_CEILING, WORKSPACE_DAILY_LIMIT } = await import('../lib/network-clock.mjs');
+  assert.equal(FORESIGHT_DAILY_EMAIL_CEILING, 1700);
+  assert.equal(WORKSPACE_DAILY_LIMIT - FORESIGHT_DAILY_EMAIL_CEILING, 300, '300/day reserve for other ventures');
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fhi-govcap17-'));
+  const webRoot = path.join(tmp, 'foresight-website');
+  const engRoot = path.join(tmp, 'email-campaign-engine');
+  fs.mkdirSync(webRoot, { recursive: true });
+  fs.mkdirSync(engRoot, { recursive: true });
+  assert.equal(readGovernorCeiling(webRoot).max24h, 1700, 'standalone default uses 1,700');
+
+  fs.writeFileSync(path.join(engRoot, 'governor_dispatch_plan.json'), JSON.stringify({ effective24hCeiling: 5000, safety: {} }), 'utf8');
+  assert.equal(readGovernorCeiling(webRoot).max24h, 1700, 'governor plan above ceiling is clamped');
+  fs.rmSync(tmp, { recursive: true, force: true });
+});

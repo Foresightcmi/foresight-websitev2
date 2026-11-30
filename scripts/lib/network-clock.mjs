@@ -70,16 +70,21 @@ export async function syncNetworkClock({
   };
 }
 
-/** Read Governor dispatch ceiling and safety allowSend flag if present; fallback standalone. */
-export function readGovernorCeiling(rootDir, fallbackCap = 1200) {
+/** Owner-confirmed 2026-11-30: Foresight may send up to 1,700/24h of the 2,000/24h Workspace limit (300/day reserve for other ventures). */
+export const WORKSPACE_DAILY_LIMIT = 2000;
+export const FORESIGHT_DAILY_EMAIL_CEILING = 1700;
+
+/** Read Governor dispatch ceiling and safety allowSend flag if present; fallback standalone. Never exceeds FORESIGHT_DAILY_EMAIL_CEILING. */
+export function readGovernorCeiling(rootDir, fallbackCap = FORESIGHT_DAILY_EMAIL_CEILING) {
   const planPath = path.resolve(rootDir, '..', 'email-campaign-engine', 'governor_dispatch_plan.json');
+  const clamp = (n) => Math.min(Number(n), FORESIGHT_DAILY_EMAIL_CEILING);
   try {
-    if (!fs.existsSync(planPath)) return { max24h: fallbackCap, allowSend: true, reason: 'STANDALONE_DEFAULT' };
+    if (!fs.existsSync(planPath)) return { max24h: clamp(fallbackCap), allowSend: true, reason: 'STANDALONE_DEFAULT' };
     const plan = JSON.parse(fs.readFileSync(planPath, 'utf8'));
     const max24h = Number.isFinite(Number(plan?.effective24hCeiling)) ? Number(plan.effective24hCeiling) : fallbackCap;
     const allowSend = plan?.safety?.allowColdSend !== false;
-    return { max24h, allowSend, reason: plan?.safety?.reason || 'OK' };
+    return { max24h: clamp(max24h), allowSend, reason: plan?.safety?.reason || 'OK' };
   } catch {
-    return { max24h: fallbackCap, allowSend: true, reason: 'PLAN_READ_FALLBACK' };
+    return { max24h: clamp(fallbackCap), allowSend: true, reason: 'PLAN_READ_FALLBACK' };
   }
 }

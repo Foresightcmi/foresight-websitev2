@@ -191,7 +191,7 @@ async function main() {
   const { user, pass } = getEmailCredentials();
   let transporter = null;
   let canSendEmail = false;
-  const govCap = readGovernorCeiling(ROOT_DIR, 1200);
+  const govCap = readGovernorCeiling(ROOT_DIR);
 
   if (!netClock.ok) {
     console.log('🛡️ [Warranty Email Engine] Network clock unavailable. Fail-closed: skipping SMTP.');
