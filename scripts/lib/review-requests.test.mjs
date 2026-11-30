@@ -1,7 +1,7 @@
 // Run: node --test scripts/lib/review-requests.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseIntake, upsert, dueActions, buildEmail, buildSms, seedLedgerFromQueue, recordLedgerTouch, canContactClient } from './review-requests.mjs';
+import { parseIntake, upsert, dueActions, buildEmail, buildSms, seedLedgerFromQueue, recordLedgerTouch, canContactClient, HOMEGAUGE_INITIAL_DELAY_MS } from './review-requests.mjs';
 
 test('parses pipe intake with email, phone, city, service', () => {
   const e = parseIntake('Jane Doe | Jane@Example.com | (404) 555-1234 | Lithonia | Radon Testing');
@@ -88,7 +88,7 @@ test('rejects pre-inspection, agreement, deposit, bounce, guide, BuildFax, and R
   }
 });
 
-test('accepts genuine completed Inspection Report Viewed by Customer (email OR HomeGauge username) and enforces 4h post-view delay', () => {
+test('accepts genuine completed Inspection Report Viewed by Customer (email OR HomeGauge username) and enforces 90-min post-view delay', () => {
   const subj = 'Inspection Report for 200 Sample Pine Ave Viewed';
   const body = 'Dear CHRISTOPHER, Inspection Report uploaded on 2026-10-27 17:15:27 EDT for 200 Sample Pine Ave has been viewed by Customer Alex Buyer/alex@example.com You can turn off these notifications.';
   const job = parseHomeGaugeNotificationEmail(body, subj, 'Tue, 27 Oct 2026 22:00:00 +0000');
@@ -109,11 +109,12 @@ test('accepts genuine completed Inspection Report Viewed by Customer (email OR H
   assert.equal(uJob.customerViewedReport, true);
   assert.equal(uJob.reportViewedAt, '2026-11-02T23:34:22.000Z');
 
-  // 4-hour post-view delay check
+  // 90-minute post-view delay check (GEMINI.md §3: dispatch 1 to 2 hours after the customer views the report)
+  assert.equal(HOMEGAUGE_INITIAL_DELAY_MS, 90 * 60000, 'Initial delay must be 1.5h (90 min)');
   const q = [];
   upsert(q, { ...uJob, email: 'buyer@example.com', phone: '4045550199' }, new Date('2026-11-02T23:35:00Z'));
-  assert.equal(dueActions(q, new Date('2026-11-03T01:05:00Z')).length, 0, 'Too soon (1.5h after viewing)');
-  assert.equal(dueActions(q, new Date('2026-11-03T03:40:00Z')).length, 1, 'Due >= 4h after viewing (~4h05m after viewing)');
+  assert.equal(dueActions(q, new Date('2026-11-03T00:54:00Z')).length, 0, 'Too soon (~1h20m after viewing)');
+  assert.equal(dueActions(q, new Date('2026-11-03T01:10:00Z')).length, 1, 'Due >= 90 min after viewing (~1h36m after viewing)');
 });
 
 test('extracts cancellation details from HomeGauge Inspection Canceled email (including spaced area code)', () => {

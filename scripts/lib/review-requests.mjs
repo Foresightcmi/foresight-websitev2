@@ -5,7 +5,7 @@
 export const REMINDER_AFTER_DAYS = 7;
 export const CLOSING_CHECK_AFTER_DAYS = 7; // Deprecated alias preserved only for backwards import compatibility; max 2 touches total
 export const MAX_TOUCHES_PER_CLIENT = 2;
-export const HOMEGAUGE_INITIAL_DELAY_MS = 4 * 3600000; // 4h after customer views completed report
+export const HOMEGAUGE_INITIAL_DELAY_MS = 90 * 60000; // 1.5h (90 min) after customer views completed report (GEMINI.md §3: 1 to 2 hours)
 const DAY_MS = 86400000;
 export const MIN_GAP_BETWEEN_TOUCHES_MS = 6 * DAY_MS;
 const RECENT_WINDOW_MS = 180 * DAY_MS;
