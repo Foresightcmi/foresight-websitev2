@@ -31,7 +31,19 @@ function firstNameOrGreeting(name) {
 }
 
 function cleanAddress(address) {
-  return String(address || '').replace(/,\s*DeKalb County, GA$/i, '').replace(/,\s*Atlanta, GA$/i, '').trim();
+  return String(address || '')
+    .replace(/,\s*(DeKalb County|Cobb County|Atlanta|Sandy Springs|Alpharetta|Johns Creek|Forsyth County|Cumming),?\s*GA(\s*\d{5})?$/i, '')
+    .trim();
+}
+
+function resolveAgencyName(jurisdiction = '') {
+  if (jurisdiction.includes('DeKalb')) return 'DeKalb County';
+  if (jurisdiction.includes('Cobb')) return 'Cobb County';
+  if (jurisdiction.includes('Sandy Springs')) return 'the City of Sandy Springs';
+  if (jurisdiction.includes('Forsyth')) return 'Forsyth County';
+  if (jurisdiction.includes('Alpharetta')) return 'the City of Alpharetta';
+  if (jurisdiction.includes('Johns Creek')) return 'the City of Johns Creek';
+  return 'the City of Atlanta or Fulton County';
 }
 
 function disclosureText(agencyName) {
@@ -78,7 +90,7 @@ function wrapHtml(paragraphsHtml, agencyName) {
 export function buildConstructionEmail(lead) {
   const greeting = firstNameOrGreeting(lead.ownerName);
   const addr = cleanAddress(lead.address);
-  const agencyName = (lead.jurisdiction || '').includes('DeKalb') ? 'DeKalb County' : 'the City of Atlanta or Fulton County';
+  const agencyName = resolveAgencyName(lead.jurisdiction || '');
 
   const subject = `Independent pre-drywall & new construction inspection for ${addr} - Foresight Home Inspections`;
 
@@ -98,7 +110,7 @@ Straightforward pricing:
 - Pre-drywall framing inspection: From $275
 - New construction final walkthrough inspection: From $400
 - 11-month builder warranty evaluation (before Day 365): From $345
-- DeKalb County Low-Flow Plumbing Fixture Certificate (Official CMI Sign-Off): Call (678) 480-2110 for Quote
+- DeKalb County Low-Flow Plumbing Fixture Certificate (Unincorporated DeKalb pre-1993 homes): Call (678) 480-2110 for Quote
 
 If you already have an independent inspector on board or have already completed your inspections, congratulations on your new build and please feel free to disregard this note!
 
@@ -130,7 +142,7 @@ ${disclosureText(agencyName)}`;
       <li>Pre-drywall framing inspection: From $275</li>
       <li>New construction final walkthrough inspection: From $400</li>
       <li>11-month builder warranty evaluation (before Day 365): From $345</li>
-      <li><strong>DeKalb County Low-Flow Plumbing Fixture Certificate: Call (678) 480-2110 for Quote</strong></li>
+      <li><strong>DeKalb County Low-Flow Plumbing Fixture Certificate (unincorporated DeKalb pre-1993 homes): Call (678) 480-2110 for Quote</strong></li>
     </ul>
     <p style="margin:0 0 14px;">If you already have an independent inspector on board or have already completed your inspections, congratulations on your new build and please feel free to disregard this note!</p>
     <p style="margin:0 0 14px;">If you would like to talk through your build schedule or lock in an evaluation, simply reply to this email or call me directly at <a href="tel:6784802110" style="color:#0f172a;font-weight:600;">${PHONE}</a>. Full details are also available at <a href="${SITE}/services/new-construction-inspection" style="color:#0f172a;">fhinspectionsatl.com/services/new-construction-inspection</a>.</p>

@@ -91,7 +91,18 @@ function sleep(ms) {
 // 1. Dossier Email Builder: Mortgage Loan Officers
 // -------------------------------------------------------------
 function buildLoanOfficerEmail(lo) {
-  const subject = `⚡ Mortgage Originator Due Diligence SLA: Zero Closing Delays | Foresight Home Inspections`;
+  let subject = `⚡ Mortgage Originator Due Diligence SLA: Zero Closing Delays | Foresight Home Inspections`;
+  let specialtyCallout = '';
+  if (lo.specialty === 'georgia_dream_dpa') {
+    subject = `Georgia Dream & DPA Borrower Protection: 24-Hr Inspection SLA | Foresight Home Inspections`;
+    specialtyCallout = `<div style="background:#f0f9ff;border-left:4px solid #0284c7;padding:14px 16px;margin:16px 0;border-radius:4px;font-size:14px;color:#0f172a;"><strong>Georgia Dream &amp; Down Payment Assistance Focus:</strong> First-time DPA borrowers rarely hold extra post-closing cash reserves for surprise HVAC or roof failures. Our Two Certified Master Inspectors inspect in parallel (Homes From $345 / Condos From $295) with same-day reports and $35,000 in combined warranty and guarantee protection so DPA files reach the closing table without last-minute panic.</div>`;
+  } else if (lo.specialty === 'va_construction') {
+    subject = `VA Purchase & One-Time-Close MPR Pre-Appraisal Visibility | Foresight Home Inspections`;
+    specialtyCallout = `<div style="background:#f0f9ff;border-left:4px solid #0284c7;padding:14px 16px;margin:16px 0;border-radius:4px;font-size:14px;color:#0f172a;"><strong>VA Purchase &amp; One-Time-Close Construction Support:</strong> Catching VA Minimum Property Requirement killers early in Georgia Due Diligence (peeling exterior paint on pre-1978 homes, roof life, moisture intrusion, GFCI and handrail safety) prevents VA Tidewater and re-inspection closing delays. For custom builds, we also provide borrower-selected Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) evaluations (independent private home inspection firm, separate from VA fee appraisers).</div>`;
+  } else if (lo.specialty === 'renovation_203k') {
+    subject = `FHA Limited 203(k) & HomeStyle Baseline Inspections (24-Hr SLA) | Foresight Home Inspections`;
+    specialtyCallout = `<div style="background:#f0f9ff;border-left:4px solid #0284c7;padding:14px 16px;margin:16px 0;border-radius:4px;font-size:14px;color:#0f172a;"><strong>FHA Limited 203(k) &amp; Renovation Loan Baseline:</strong> On non-structural FHA Limited 203(k) files (up to $75,000 rehab where no HUD 203(k) Consultant is required) and Conventional HomeStyle purchases, our Two Certified Master Inspectors deliver same-day baseline structural, mechanical, roof drone, and infrared thermal evaluations (Homes From $345 / Condos From $295). Note: Standard structural 203(k) files still require a separate HUD-rostered 203(k) Consultant Work Write-Up.</div>`;
+  }
   const dossierUrl = `https://www.fhinspectionsatl.com/dossiers/lender-partner-dossier.html`;
   const quoteUrl = `https://www.fhinspectionsatl.com/quote?partner=${encodeURIComponent(lo.company)}`;
 
@@ -126,7 +137,7 @@ function buildLoanOfficerEmail(lo) {
       <p>As a mortgage originator at <strong>${lo.company}</strong> in ${lo.city}, you know that <strong>the 5-to-7 day Georgia due diligence period</strong> is where purchase files face the greatest risk of appraisal delays, rate-lock expirations, and repair negotiation fallout.</p>
 
       <p>When buyers hire slow solo inspectors who take 3 days to deliver reports, or when repair disputes stall the contract, your closing calendar is on the line.</p>
-
+      ${specialtyCallout}
       <div class="highlight-box">
         <strong>The Foresight CMI® Lender Protection Standard:</strong>
         <ul style="margin: 8px 0 0 0; padding-left: 20px; color: #334155;">
@@ -897,8 +908,16 @@ async function main() {
           partnerCta = `<p style="font-size:15px;line-height:1.6;color:#1e293b;">View our <a href="https://www.fhinspectionsatl.com/dossiers/tc-partner-dossier.html" style="color:#0f52ba;font-weight:700;">TC &amp; Buyer Team Partner Dossier</a> (with a copy-paste Day-1 Buyer Onboarding Snippet) or share our <a href="https://www.fhinspectionsatl.com/list-of-3" style="color:#0f52ba;font-weight:700;">Recommended List of 3</a> directly with your contract-to-close agents.</p>`;
         } else if (p.category === 'buyer_lead_team') {
           subject = `2-Inspector CMI Team + Day-1 SUPRA Access for ${p.company} Buyers`;
-          pitchLine = `When ${p.company} moves buyers from binding agreement through Georgia Due Diligence, our Two Certified Master Inspectors evaluate structural and mechanical systems in parallel—eliminating solo-inspector fatigue—with active SUPRA eKEY access and same-day Digital Repair Request Builder reports (Single-Family From $345, Condos/Townhomes From $295, Pre-Drywall From $275, New Construction From $400; specialty services Call (678) 480-2110 for Quote) backed by $35,000 combined protection.`;
+          pitchLine = `When ${p.company} moves buyers from binding agreement through Georgia Due Diligence, our Two Certified Master Inspectors evaluate structural and mechanical systems in parallel, eliminating solo-inspector fatigue, with active SUPRA eKEY access and same-day Digital Repair Request Builder reports (Single-Family From $345, Condos/Townhomes From $295, Pre-Drywall From $275, New Construction From $400; specialty services Call (678) 480-2110 for Quote) backed by $35,000 combined protection.`;
           partnerCta = `<p style="font-size:15px;line-height:1.6;color:#1e293b;">See the <a href="https://www.fhinspectionsatl.com/dossiers/tc-partner-dossier.html" style="color:#0f52ba;font-weight:700;">TC &amp; Buyer Team Partner Dossier</a> (includes -$25 Verified Licensed GA Realtor courtesy terms with Active GREC License # and Day-1 buyer onboarding copy) or keep our card ready via <a href="https://www.fhinspectionsatl.com/list-of-3" style="color:#0f52ba;font-weight:700;">fhinspectionsatl.com/list-of-3</a>.</p>`;
+        } else if (p.category === 'dscr_bridge_lender') {
+          subject = `24-Hr CapEx & Property Condition Inspections for ${p.company} Investor Borrowers`;
+          pitchLine = `When ${p.company} borrowers are closing Metro Atlanta DSCR rentals, bridge acquisitions, or fix-and-flip properties on a 7-to-14 day timeline, our Two Certified Master Inspectors evaluate roof (4K aerial drone), structure, HVAC, electrical, plumbing, and infrared thermal moisture in parallel (Residential Homes From $345 / Condos From $295; Pre-Drywall From $275; 5+ unit multifamily, sewer scope &amp; radon Call (678) 480-2110 for Quote) with same-day photo-documented reports.`;
+          partnerCta = `<p style="font-size:15px;line-height:1.6;color:#1e293b;">Review our <a href="https://www.fhinspectionsatl.com/dossiers/lender-partner-dossier.html" style="color:#0f52ba;font-weight:700;">Lender Closing-Protection Dossier</a> (RESPA Section 8 compliant: zero referral fees or kickbacks; borrowers are always free to choose any inspector).</p>`;
+        } else if (p.category === 'hud_housing_counselor') {
+          subject = `First-Time Homebuyer Inspection Education Resource for ${p.company} Graduates`;
+          pitchLine = `As ${p.company} prepares Metro Atlanta families and Down Payment Assistance homebuyers for purchase, understanding Georgia's tight 5-to-7 day Due Diligence window is essential to avoiding surprise post-closing roof, HVAC, or plumbing expenses. Our Two Certified Master Inspectors provide same-day educational home evaluations (Homes From $345 / Condos From $295; auxiliary testing Call (678) 480-2110 for Quote) backed by $35,000 in combined warranty and guarantee protection.`;
+          partnerCta = `<p style="font-size:15px;line-height:1.6;color:#1e293b;">Counselors are welcome to share our neutral, non-exclusive <a href="https://www.fhinspectionsatl.com/list-of-3" style="color:#0f52ba;font-weight:700;">Metro Atlanta Buyer Inspector Comparison Sheet (List of 3)</a> in pre-purchase workshops (zero referral fees; homebuyers are always free to select any inspector of their choice).</p>`;
         }
         const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">Hi <strong>${p.first || 'there'}</strong>,</p><p style="font-size:15px;line-height:1.6;color:#1e293b;">${pitchLine}</p>${partnerCta}<p style="font-size:15px;line-height:1.6;color:#1e293b;">If your office ever needs priority 24-hour scheduling across Metro Atlanta, feel free to share our direct desk at <strong>(678) 480-2110</strong> or <a href="https://www.fhinspectionsatl.com" style="color:#0f52ba;font-weight:600;">www.fhinspectionsatl.com</a>.</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; Reply stop anytime to opt out.</span></p></div></div>`;
         try {

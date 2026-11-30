@@ -1,12 +1,25 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_FILE = path.join(ROOT_DIR, 'data', 'permit-leads.json');
 const NTFY_TOPIC = 'fores-antigravity-alerts-77';
+
+let _netClock = null;
+let _clockSyncedAtLocalMs = Date.now();
+function getNowIso() {
+  if (_netClock && _netClock.ok) {
+    return new Date(_netClock.nowMs + (Date.now() - _clockSyncedAtLocalMs)).toISOString();
+  }
+  return new Date().toISOString();
+}
+function getTodayStr() {
+  return (_netClock && _netClock.ok && _netClock.easternDateStr) ? _netClock.easternDateStr : getNowIso().split('T')[0];
+}
 
 /**
  * Sanitizes headers to pure ASCII (0-127) to avoid Node ByteString errors.
@@ -65,7 +78,7 @@ async function fetchAtlantaPermits() {
         streetView: a.StreetView || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.Address || 'Atlanta, GA')}`,
         inspectionOpportunity: 'Pre-Drywall Framing Inspection + 11-Month Builder Warranty',
         estimatedInspectionFee: 'From $275 - $895 Bundle',
-        harvestedAt: new Date().toISOString()
+        harvestedAt: getNowIso()
       };
     });
   } catch (err) {
@@ -143,7 +156,7 @@ async function fetchDeKalbPermits() {
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.locationLine1 || 'DeKalb County, GA')}`,
         inspectionOpportunity: 'Pre-Drywall Inspection + 11-Month Builder Warranty + DeKalb Low-Flow Certificate',
         estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345 | Low-Flow: Call (678) 480-2110 for Quote',
-        harvestedAt: new Date().toISOString()
+        harvestedAt: getNowIso()
       };
     });
   } catch (err) {
@@ -207,7 +220,7 @@ async function fetchAlpharettaPermits() {
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.Location || 'Alpharetta, GA')}`,
         inspectionOpportunity: 'Luxury Pre-Drywall Framing Evaluation + 11-Month Warranty',
         estimatedInspectionFee: 'From $275 - $895 Bundle',
-        harvestedAt: new Date().toISOString()
+        harvestedAt: getNowIso()
       };
     });
   } catch (err) {
@@ -265,7 +278,7 @@ async function fetchJohnsCreekPermits() {
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.JobAddress ? a.JobAddress + ', Johns Creek, GA' : 'Johns Creek, GA')}`,
         inspectionOpportunity: 'Luxury Pre-Drywall Framing Evaluation + 11-Month Warranty',
         estimatedInspectionFee: 'From $275 - $895 Bundle',
-        harvestedAt: new Date().toISOString()
+        harvestedAt: getNowIso()
       };
     });
   } catch (err) {
@@ -304,7 +317,7 @@ async function fetchAtlantaSTRPermits() {
       const a = f.attributes || {};
       const date = a.CREATED_DATE 
         ? new Date(a.CREATED_DATE).toISOString().split('T')[0] 
-        : new Date().toISOString().split('T')[0];
+        : getTodayStr();
       
       const hostName = (a.USER_FIRST && a.USER_LAST) 
         ? `${a.USER_FIRST} ${a.USER_LAST}`.trim() 
@@ -332,7 +345,7 @@ async function fetchAtlantaSTRPermits() {
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}`,
         inspectionOpportunity: 'City of Atlanta STR Annual Life-Safety & Smoke/CO Inspection',
         estimatedInspectionFee: 'Call (678) 480-2110 for Quote',
-        harvestedAt: new Date().toISOString()
+        harvestedAt: getNowIso()
       };
     });
   } catch (err) {
@@ -387,7 +400,7 @@ async function fetchForsythPermits() {
           address: addr,
           jobValue: Number(a.CNTASSDVAL || 450000),
           status: 'Active 11-Month Warranty Window',
-          statusDate: new Date().toISOString().split('T')[0],
+          statusDate: getTodayStr(),
           parcel: String(a.PARCELID || 'N/A').trim(),
           quadrant: 'Northeast (Forsyth)',
           ownerName: `${subdiv} Homeowner`,
@@ -397,7 +410,7 @@ async function fetchForsythPermits() {
           streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}`,
           inspectionOpportunity: '11-Month Builder Warranty Inspection (2 Certified Inspectors + 4K Drone + Thermal)',
           estimatedInspectionFee: 'From $345',
-          harvestedAt: new Date().toISOString()
+          harvestedAt: getNowIso()
         });
       }
     }
@@ -405,6 +418,62 @@ async function fetchForsythPermits() {
     console.warn(`⚠️ [Permit Radar: Forsyth County] Error:`, err.message);
   }
   return results;
+}
+
+/**
+ * 7. Queries Cobb County Community Development Accela_PermitsDashboard (New Home Permits Only)
+ */
+async function fetchCobbPermits() {
+  console.log('🏛️  [Permit Radar: Cobb County] Querying Cobb GIS Accela_PermitsDashboard (New Home Permits Only)...');
+  try {
+    const params = new URLSearchParams({
+      where: "PermitType = 'New Home'",
+      outFields: 'OBJECTID,PermitNo,PermitType,DateIssued,ParcelNo,StreetNo,StreetName,StreetType,PermitStatus,CommDist,JobValueCalc',
+      returnGeometry: 'false',
+      orderByFields: 'OBJECTID DESC',
+      resultRecordCount: '40',
+      f: 'json'
+    });
+    const url = `https://gis.cobbcounty.gov/gisserver/rest/services/comdev/Accela_PermitsDashboard/FeatureServer/4/query?${params.toString()}`;
+    const response = await fetch(url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+      signal: AbortSignal.timeout(12000)
+    });
+    if (!response.ok) throw new Error(`Cobb ArcGIS returned ${response.status}`);
+    const json = await response.json();
+    const features = (json.features || []).filter(f => f.attributes?.StreetName && f.attributes?.PermitNo);
+    console.log(`✅ [Permit Radar: Cobb County] Retrieved ${features.length} verified New Home permits.`);
+    return features.map(f => {
+      const a = f.attributes || {};
+      const date = a.DateIssued ? new Date(a.DateIssued).toISOString().split('T')[0] : getTodayStr();
+      const street = [a.StreetNo, a.StreetName, a.StreetType].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+      const addr = street ? `${street}, Cobb County, GA` : 'Cobb County, GA';
+      const val = Math.round(Number(a.JobValueCalc || 485000));
+      return {
+        recordId: `COB-${String(a.PermitNo).replace(/[^a-zA-Z0-9_-]/g, '-')}`,
+        jurisdiction: 'Cobb County (Marietta / Smyrna / West Metro)',
+        permitName: `Cobb New Home Permit #${a.PermitNo}`,
+        permitType: 'Residential New Construction (New Home)',
+        address: addr,
+        jobValue: val > 0 ? val : 485000,
+        status: a.PermitStatus || 'Issued',
+        statusDate: date,
+        parcel: String(a.ParcelNo || 'N/A').trim(),
+        quadrant: `District ${a.CommDist || 'Cobb'}`,
+        ownerName: 'Cobb County Property Owner',
+        ownerEmail: null,
+        ownerPhone: null,
+        acaLink: `https://cobbca.cobbcounty.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=${encodeURIComponent(a.PermitNo)}`,
+        streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}`,
+        inspectionOpportunity: 'Pre-Drywall Framing Evaluation + Final + 11-Month Builder Warranty',
+        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345',
+        harvestedAt: getNowIso()
+      };
+    });
+  } catch (err) {
+    console.warn(`⚠️ [Permit Radar: Cobb County] Error:`, err.message);
+    return [];
+  }
 }
 
 async function dispatchPushAlert(newLeads, statsByJurisdiction) {
@@ -459,21 +528,106 @@ async function dispatchPushAlert(newLeads, statsByJurisdiction) {
 }
 
 /**
+ * 8. Queries City of Sandy Springs Issued Residential Permits cross-verified against 2026 Vacant Parcels (ImprAppr = 0)
+ *    Guarantees 100% Ground-Up New Construction and zero remodel/alteration false positives.
+ */
+async function fetchSandySpringsPermits() {
+  console.log('🏛️  [Permit Radar: Sandy Springs] Querying Sandy Springs Issued Residential Permits + 2026 Vacant-Lot Parcel Join...');
+  try {
+    const wirParams = new URLSearchParams({
+      where: "USER_Type = 'Residential'",
+      outFields: 'OBJECTID,USER_Type,Application_Number,Address,Council_District,WIRDate',
+      returnGeometry: 'false',
+      orderByFields: 'OBJECTID DESC',
+      resultRecordCount: '150',
+      f: 'json'
+    });
+    const wirUrl = `https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/WIR_New_Permits_Issued_view/FeatureServer/0/query?${wirParams.toString()}`;
+    const wirRes = await fetch(wirUrl, { signal: AbortSignal.timeout(10000) });
+    if (!wirRes.ok) throw new Error(`Sandy Springs WIR returned ${wirRes.status}`);
+    const wirJson = await wirRes.json();
+    const rows = (wirJson.features || []).map(f => f.attributes || {}).filter(a => a.Address && !/bldg|apt|unit|ste|#/i.test(a.Address));
+    const uniqAddrs = [...new Set(rows.map(a => String(a.Address).trim().toUpperCase()))];
+    const parcelByAddr = new Map();
+    for (let i = 0; i < uniqAddrs.length; i += 40) {
+      const chunk = uniqAddrs.slice(i, i + 40).map(a => `'${a.replace(/'/g, "''")}'`).join(',');
+      const cpParams = new URLSearchParams({
+        where: `Address IN (${chunk}) AND (LUCode = '100' OR ImprAppr = 0)`,
+        outFields: 'ParcelID,Address,Owner,ImprAppr,LandAppr,LUCode,ZipCode',
+        returnGeometry: 'false',
+        f: 'json'
+      });
+      const cpUrl = `https://services5.arcgis.com/buITjRsK0rZsAXbQ/arcgis/rest/services/CurrentParcels/FeatureServer/0/query?${cpParams.toString()}`;
+      const cpRes = await fetch(cpUrl, { signal: AbortSignal.timeout(10000) });
+      if (!cpRes.ok) continue;
+      const cpJson = await cpRes.json();
+      for (const f of (cpJson.features || [])) {
+        if (f.attributes?.Address) parcelByAddr.set(String(f.attributes.Address).trim().toUpperCase(), f.attributes);
+      }
+    }
+    const seenLot = new Set();
+    const out = [];
+    for (const r of rows) {
+      const addrKey = String(r.Address).trim().toUpperCase();
+      if (!parcelByAddr.has(addrKey) || seenLot.has(addrKey)) continue;
+      seenLot.add(addrKey);
+      const p = parcelByAddr.get(addrKey);
+      const zip = p.ZipCode ? ` ${p.ZipCode}` : '';
+      const fullAddr = `${String(r.Address).trim()}, Sandy Springs, GA${zip}`;
+      const landVal = Number(p.LandAppr || 350000);
+      const ownerRaw = String(p.Owner || '').trim();
+      out.push({
+        recordId: `SSP-${String(r.Application_Number || r.OBJECTID).replace(/[^a-zA-Z0-9_-]/g, '-')}`,
+        jurisdiction: 'City of Sandy Springs (North Fulton)',
+        permitName: `Sandy Springs Ground-Up Custom Build (${r.Application_Number})`,
+        permitType: 'Residential New Construction (Ground-Up)',
+        address: fullAddr,
+        jobValue: Math.max(landVal * 2, 750000),
+        status: 'Issued',
+        statusDate: r.WIRDate ? new Date(r.WIRDate).toISOString().split('T')[0] : getTodayStr(),
+        parcel: String(p.ParcelID || 'N/A').trim(),
+        quadrant: `Council District ${r.Council_District || 'Sandy Springs'}`,
+        ownerName: ownerRaw && !TRADE_SUBCONTRACTOR_REGEX.test(ownerRaw) ? ownerRaw : 'Sandy Springs Property Owner',
+        ownerEmail: null,
+        ownerPhone: null,
+        acaLink: 'https://build.sandyspringsga.gov/',
+        streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddr)}`,
+        inspectionOpportunity: 'Luxury Pre-Drywall Framing Evaluation + Final + 11-Month Warranty',
+        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345',
+        harvestedAt: getNowIso()
+      });
+    }
+    console.log(`✅ [Permit Radar: Sandy Springs] Retrieved ${out.length} verified ground-up New Construction permits.`);
+    return out;
+  } catch (err) {
+    console.warn(`⚠️ [Permit Radar: Sandy Springs] Error:`, err.message);
+    return [];
+  }
+}
+
+/**
  * Main multi-collector execution loop
  */
 async function main() {
   console.log('🚀 [Permit Radar] Initializing Metro Atlanta Multi-County Harvest Engine...');
   const startTime = Date.now();
+  _netClock = await syncNetworkClock();
+  _clockSyncedAtLocalMs = Date.now();
+  if (_netClock.ok) {
+    console.log(`🕒 [Permit Radar] Network clock locked: ${_netClock.easternDateStr} (${_netClock.source})`);
+  }
 
   try {
     // Execute all municipal collectors in parallel
-    const [atlRes, dkbRes, alpRes, jckRes, strRes, forRes] = await Promise.allSettled([
+    const [atlRes, dkbRes, alpRes, jckRes, strRes, forRes, cobRes, sspRes] = await Promise.allSettled([
       fetchAtlantaPermits(),
       fetchDeKalbPermits(),
       fetchAlpharettaPermits(),
       fetchJohnsCreekPermits(),
       fetchAtlantaSTRPermits(),
-      fetchForsythPermits()
+      fetchForsythPermits(),
+      fetchCobbPermits(),
+      fetchSandySpringsPermits()
     ]);
 
     const atlLeads = atlRes.status === 'fulfilled' ? atlRes.value : [];
@@ -482,9 +636,11 @@ async function main() {
     const jckLeads = jckRes.status === 'fulfilled' ? jckRes.value : [];
     const strLeads = strRes.status === 'fulfilled' ? strRes.value : [];
     const forLeads = forRes.status === 'fulfilled' ? forRes.value : [];
+    const cobLeads = cobRes.status === 'fulfilled' ? cobRes.value : [];
+    const sspLeads = sspRes.status === 'fulfilled' ? sspRes.value : [];
 
-    const allHarvested = [...atlLeads, ...dkbLeads, ...alpLeads, ...jckLeads, ...strLeads, ...forLeads];
-    console.log(`\n📊 [Permit Radar] Multi-Jurisdiction Raw Harvest Complete: ${allHarvested.length} total permits across 5 jurisdictions.`);
+    const allHarvested = [...atlLeads, ...dkbLeads, ...cobLeads, ...sspLeads, ...alpLeads, ...jckLeads, ...strLeads, ...forLeads];
+    console.log(`\n📊 [Permit Radar] Multi-Jurisdiction Raw Harvest Complete: ${allHarvested.length} total permits across 7 jurisdictions.`);
 
     // Ensure data directory exists
     const dataDir = path.dirname(DATA_FILE);

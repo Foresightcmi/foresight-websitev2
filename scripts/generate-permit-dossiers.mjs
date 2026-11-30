@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -8,6 +9,17 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const LEADS_FILE = path.join(ROOT_DIR, 'data', 'permit-leads.json');
 const CRM_FILE = path.join(ROOT_DIR, 'data', 'permit-leads-crm.json');
 const DOSSIERS_DIR = path.join(ROOT_DIR, 'public', 'dossiers');
+
+let _netClock = null;
+function getNowIso() {
+  return _netClock?.ok ? new Date(_netClock.nowMs).toISOString() : new Date().toISOString();
+}
+function getTodayStr() {
+  return _netClock?.ok && _netClock.easternDateStr ? _netClock.easternDateStr : getNowIso().split('T')[0];
+}
+function getNowYear() {
+  return Number(getTodayStr().slice(0, 4)) || 2026;
+}
 
 function addDays(dateStr, days) {
   const d = new Date(dateStr);
@@ -17,7 +29,7 @@ function addDays(dateStr, days) {
 }
 
 function generateBrandDossierHtml(lead) {
-  const permitDate = lead.statusDate && lead.statusDate !== 'Unknown' ? lead.statusDate : new Date().toISOString().split('T')[0];
+  const permitDate = lead.statusDate && lead.statusDate !== 'Unknown' ? lead.statusDate : getTodayStr();
   const framingStart = addDays(permitDate, 30);
   const framingEnd = addDays(permitDate, 75);
   const finalStart = addDays(permitDate, 150);
@@ -666,7 +678,7 @@ function generateBrandDossierHtml(lead) {
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; ${new Date().getFullYear()} Foresight Home Inspections, LLC. A private company, not affiliated with any county, city, or government agency. Prepared from publicly available permit records. To opt out, email inspect@foresightcmi.com with "unsubscribe".</p>
+      <p>&copy; ${getNowYear()} Foresight Home Inspections, LLC. A private company, not affiliated with any county, city, or government agency. Prepared from publicly available permit records. To opt out, email inspect@foresightcmi.com with "unsubscribe".</p>
       <a href="https://www.fhinspectionsatl.com/dashboard" style="color: #64748B;">🔒 Owner Command Center</a>
     </div>
   </footer>
@@ -674,7 +686,19 @@ function generateBrandDossierHtml(lead) {
 </html>`;
 }
 
+function inferJurisdictionFromId(recId = '') {
+  if (recId.startsWith('DKB-')) return 'DeKalb County';
+  if (recId.startsWith('COB-')) return 'Cobb County (Marietta / Smyrna / West Metro)';
+  if (recId.startsWith('SSP-')) return 'City of Sandy Springs (North Fulton)';
+  if (recId.startsWith('FOR-')) return 'Forsyth County (Cumming / North Metro)';
+  if (recId.startsWith('ALP-')) return 'City of Alpharetta (North Fulton)';
+  if (recId.startsWith('JCK-')) return 'City of Johns Creek (North Fulton)';
+  if (recId.startsWith('STR-')) return 'City of Atlanta (Short-Term Rental)';
+  return 'City of Atlanta (Fulton County)';
+}
+
 async function main() {
+  _netClock = await syncNetworkClock();
   if (!fs.existsSync(LEADS_FILE)) {
     console.error('❌ [Dossier Generator] Permit leads file not found:', LEADS_FILE);
     process.exit(1);
@@ -692,10 +716,10 @@ async function main() {
       leadMap.set(entry.recordId, {
         recordId: entry.recordId,
         address: entry.address || 'Metro Atlanta, GA',
-        jurisdiction: entry.recordId.startsWith('DKB-') ? 'DeKalb County' : entry.recordId.startsWith('STR-') ? 'City of Atlanta (Short-Term Rental)' : 'Metro Atlanta',
+        jurisdiction: inferJurisdictionFromId(entry.recordId),
         permitType: entry.inspectionTarget || 'Residential Permit',
         jobValue: entry.jobValue || 0,
-        statusDate: (entry.dispatchedAt || new Date().toISOString()).split('T')[0],
+        statusDate: (entry.dispatchedAt || getNowIso()).split('T')[0],
       });
     }
   }
@@ -703,17 +727,17 @@ async function main() {
     for (const file of fs.readdirSync(DOSSIERS_DIR)) {
       if (!file.endsWith('.html')) continue;
       const recId = file.replace(/\.html$/, '');
-      if (/^(ALP|BB|DKB|JCK|STR)-/.test(recId) && !leadMap.has(recId)) {
+      if (/^(ALP|BB|COB|DKB|FOR|JCK|SSP|STR)-/.test(recId) && !leadMap.has(recId)) {
         const oldHtml = fs.readFileSync(path.join(DOSSIERS_DIR, file), 'utf8');
         const h1Match = oldHtml.match(/<h1>([^<]+)<\/h1>/);
         const addr = h1Match ? h1Match[1].trim() : 'Metro Atlanta, GA';
         leadMap.set(recId, {
           recordId: recId,
           address: addr,
-          jurisdiction: recId.startsWith('DKB-') ? 'DeKalb County' : recId.startsWith('STR-') ? 'City of Atlanta (Short-Term Rental)' : recId.startsWith('ALP-') ? 'City of Alpharetta (North Fulton)' : recId.startsWith('JCK-') ? 'City of Johns Creek (North Fulton)' : 'City of Atlanta (Fulton County)',
+          jurisdiction: inferJurisdictionFromId(recId),
           permitType: recId.startsWith('STR-') ? 'Short-Term Rental License' : 'Residential New Construction',
           jobValue: 0,
-          statusDate: new Date().toISOString().split('T')[0],
+          statusDate: getTodayStr(),
         });
       }
     }
@@ -734,7 +758,7 @@ async function main() {
 
     fs.writeFileSync(filepath, html, 'utf8');
 
-    const permitDate = lead.statusDate && lead.statusDate !== 'Unknown' ? lead.statusDate : new Date().toISOString().split('T')[0];
+    const permitDate = lead.statusDate && lead.statusDate !== 'Unknown' ? lead.statusDate : getTodayStr();
     crmRecords.push({
       recordId: lead.recordId,
       address: lead.address,
@@ -746,7 +770,7 @@ async function main() {
       dossierUrl: `https://www.fhinspectionsatl.com/dossiers/${filename}`,
       acaLink: lead.acaLink,
       status: 'Active Pipeline',
-      generatedAt: new Date().toISOString()
+      generatedAt: getNowIso()
     });
   }
 
