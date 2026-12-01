@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">10</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (2)</option>
+          <option value="ALL">📍 All Cities (10)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_9a1fb65446","role":"BUYER_AGENT","name":"Lila Hardy","first":"Lila","phone":"(678) 551-3888","clean_phone":"6785513888","brokerage":"Keller Williams Realty Atl Partners","city":"Norcross","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"586 E Glochester Place NW","price":"$325,000","raw_price":325000,"date":"2026-11-29"},{"id":"fmls_pending_a52775ef4e","role":"LIST_AGENT","name":"Sarah Oldham","first":"Sarah","phone":"(404) 587-1457","clean_phone":"4045871457","brokerage":"Dwelli Inc.","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1311 Timuquana Trail","price":"$370,000","raw_price":370000,"date":"2026-11-29"}];
+    const underContractFilers = [{"id":"fmls_pending_27768d7fff","role":"BUYER_AGENT","name":"Derece Williams","first":"Derece","phone":"(678) 315-1337","clean_phone":"6783151337","brokerage":"Foundation Partners Realty, LLC","city":"Snellville","quadrant":"EAST","mlsFeed":"FMLS","address":"4387 Wheaton Way","price":"$315,000","raw_price":315000,"date":"2026-11-30"},{"id":"fmls_pending_89ce380ff0","role":"LIST_AGENT","name":"JABARI JONES","first":"JABARI","phone":"(678) 741-5348","clean_phone":"6787415348","brokerage":"SoldByJones Realty, Inc.","city":"Locust Grove","quadrant":"SOUTH","mlsFeed":"FMLS","address":"137 Brix Drive","price":"$306,000","raw_price":306000,"date":"2026-11-30"},{"id":"fmls_pending_cf0af09a2a","role":"BUYER_AGENT","name":"Carrie Horner","first":"Carrie","phone":"(770) 841-3841","clean_phone":"7708413841","brokerage":"Local Realty","city":"Villa Rica","quadrant":"WEST","mlsFeed":"FMLS","address":"221 Glen Ridge Drive","price":"$298,000","raw_price":298000,"date":"2026-11-30"},{"id":"fmls_pending_05e4ed386c","role":"BUYER_AGENT","name":"Aaron Hopewell","first":"Aaron","phone":"(770) 617-0269","clean_phone":"7706170269","brokerage":"Virtual Properties Realty.com","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"2700 Pine Tree Road NE 2104","price":"$179,000","raw_price":179000,"date":"2026-11-30"},{"id":"fmls_pending_a083a3c246","role":"BUYER_AGENT","name":"BRANDI WIMBERLY","first":"BRANDI","phone":"(678) 615-4192","clean_phone":"6786154192","brokerage":"Independent Realty Co","city":"Conyers","quadrant":"EAST","mlsFeed":"FMLS","address":"3662 Sweet Briar Lane SE","price":"$293,000","raw_price":293000,"date":"2026-11-30"},{"id":"fmls_pending_813cbaac65","role":"BUYER_AGENT","name":"Brenda Loya","first":"Brenda","phone":"(404) 992-1597","clean_phone":"4049921597","brokerage":"LPT Realty, LLC","city":"Lithia Springs","quadrant":"WEST","mlsFeed":"FMLS","address":"6366 Gordon Street","price":"$129,000","raw_price":129000,"date":"2026-11-30"},{"id":"fmls_pending_de416ded25","role":"LIST_AGENT","name":"Tina Wiggins","first":"Tina","phone":"(770) 315-5989","clean_phone":"7703155989","brokerage":"EAH Brokerage, LP","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"1285 Felix Court NW 2","price":"$440,000","raw_price":440000,"date":"2026-11-30"},{"id":"fmls_pending_4d84147e6e","role":"LIST_AGENT","name":"Eva Hockenberry","first":"Eva","phone":"(704) 859-2176","clean_phone":"7048592176","brokerage":"Mainstay Brokerage LLC","city":"Snellville","quadrant":"EAST","mlsFeed":"FMLS","address":"4387 Wheaton Way","price":"$315,000","raw_price":315000,"date":"2026-11-30"},{"id":"fmls_pending_7d9cf331b0","role":"LIST_AGENT","name":"Kristal Elam","first":"Kristal","phone":"(470) 343-8470","clean_phone":"4703438470","brokerage":"Elated Real Estate Corporation","city":"Lithia Springs","quadrant":"WEST","mlsFeed":"FMLS","address":"6366 Gordon Street","price":"$129,000","raw_price":129000,"date":"2026-11-30"},{"id":"fmls_pending_719a68f513","role":"LIST_AGENT","name":"Ken Adcox","first":"Ken","phone":"(770) 597-9711","clean_phone":"7705979711","brokerage":"NorthGroup Real Estate","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"2700 Pine Tree Road NE 2104","price":"$179,000","raw_price":179000,"date":"2026-11-30"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
