@@ -280,5 +280,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/blog/crawlspace-moisture-silent-threat-georgia-foundations"
+  },
+  {
+    "postId": 4,
+    "title": "EPA Radon Zone 1 Warning for North Metro Atlanta",
+    "publishedAt": "2026-12-01T07:11:12.930Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/radon-testing"
   }
 ]
