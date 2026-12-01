@@ -24,9 +24,30 @@
     "no-reply@updates.email.nextdoor.com|If you're disabled and no family support...",
     "gfellove3@gmail.com|=?UTF-8?Q?Re=3A_Homeowner_Rehabilitation_Program_=E2=80=93_Inspection_?=",
     "thomas.sobeck@gmail.com|Re: Home Inspection: 1074 Fleming St from FORESIGHT HOME INSPECTIONS,",
-    "auricpbasmund@gmail.com|Re: Google Analytics"
+    "auricpbasmund@gmail.com|Re: Google Analytics",
+    "newsletters@clark.com|Warning: Mystery Amazon deliveries, How often you should re-shop your",
+    "aws-marketing-email-replies@amazon.com|Watch AWS re:Invent live this week",
+    "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!"
   ],
   "recentReplies": [
+    {
+      "email": "hannah.tipping@danads.se",
+      "subject": "Re: Welcome to Zillow Media Manager!",
+      "snippet": "ng <hannah.tipping@danads.se> Message-ID: <CA+S2wVQoj9By_Sh0GBxd1Aq6fReE8k--Jqmu68mXp3q7P3n1TQ@mail.gmail.com> Subject: Re: Welcome to Zillow Media Manager! ) A4 OK Success",
+      "detectedAt": "2026-12-01T03:54:55.823Z"
+    },
+    {
+      "email": "aws-marketing-email-replies@amazon.com",
+      "subject": "Watch AWS re:Invent live this week",
+      "snippet": "keting-email-replies@amazon.com> Message-ID: <010001a22d286110-50e4f6ad-2905-4e10-aba9-a35157222a7b-000000@email.amazonses.com> Subject: Watch AWS re:Invent live this week )",
+      "detectedAt": "2026-12-01T03:54:55.648Z"
+    },
+    {
+      "email": "newsletters@clark.com",
+      "subject": "Warning: Mystery Amazon deliveries, How often you should re-shop your",
+      "snippet": "d <newsletters@clark.com> Message-ID: <Ybk42FvpToSNgPzZ7u92ng@geopod-ismtpd-152> Subject: Warning: Mystery Amazon deliveries, How often you should re-shop your insurance )",
+      "detectedAt": "2026-12-01T03:54:55.425Z"
+    },
     {
       "email": "auricpbasmund@gmail.com",
       "subject": "Re: Google Analytics",
