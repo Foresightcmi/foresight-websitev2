@@ -1,40 +1,55 @@
 {
-  "lastRunAt": "2026-11-29T16:06:04.452364+00:00",
-  "topic": "When Trying to Save on Inspection Day Leaves a Homebuyer Stranded",
-  "commercial": "FINAL_You_Get_What_You_Pay_For.mp4",
+  "lastRunAt": "2026-12-01T16:14:07.768360+00:00",
+  "topic": "The Fresh Paint & Cupping Hardwood Illusion (First-Time Buyer Rescue)",
+  "commercial": "FINAL_Cinema_01_Fresh_Paint_and_Cupping_Floors.mp4",
   "jobsCreated": 1,
-  "firstJobId": "job-comm-20261129-160006-d02b",
+  "firstJobId": "job-comm-20261201-160014-cbcc",
   "livePublish": true,
   "publishedPlatforms": [
+    "linkedin",
     "tiktok",
     "facebook_reels",
     "instagram_reels",
     "youtube",
-    "threads",
     "pinterest"
   ],
   "authChallenges": [],
   "dispatch": {
+    "linkedin": {
+      "ok": true,
+      "platform": "linkedin",
+      "published": true,
+      "personal": {
+        "published": true,
+        "uploaded_video": true,
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\linkedin_personal_after_post.png",
+        "url": "https://www.linkedin.com/feed/foryou/"
+      },
+      "company": {
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Next\", exact=True).first\n    - locator resolved to <button id=\"ember429\" type=\"button\" aria-label=\"Next\" class=\"share-box-footer__primary-btn artdeco-button artdeco-button--2 artdeco-button--primary ember-view\">\u2026</button>\n  - attempting click action\n    - scrolling into view if needed\n    - done scrolling\n    - forcing action\n    - performing click action\n    - click action done\n    - waiting for scheduled navigations to finish\n"
+      },
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\linkedin_personal_after_post.png"
+    },
     "tiktok": {
       "ok": true,
       "platform": "tiktok",
       "published": true,
       "confirmed_redirect": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\tiktok_after_post.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\tiktok_after_post.png",
       "url": "https://www.tiktok.com/tiktokstudio/content"
     },
     "facebook_reels": {
       "ok": true,
       "platform": "meta_reels_fb_ig",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\meta_reels_after_share.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\meta_reels_after_share.png",
       "url": "https://business.facebook.com/latest/reels_composer?asset_id=1988493077836707&business_id=301890663979294&ir_qe_exposed=1"
     },
     "instagram_reels": {
       "ok": true,
       "platform": "meta_reels_fb_ig",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\meta_reels_after_share.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\meta_reels_after_share.png",
       "url": "https://business.facebook.com/latest/reels_composer?asset_id=1988493077836707&business_id=301890663979294&ir_qe_exposed=1"
     },
     "youtube": {
@@ -42,34 +57,34 @@
       "platform": "youtube",
       "published": true,
       "clicked_done": true,
-      "video_url": "https://youtube.com/shorts/cJ97452OIWs",
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\youtube_after_done.png",
+      "video_url": "https://youtube.com/shorts/XBkmjJN4aM8",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\youtube_after_done.png",
       "url": "https://studio.youtube.com/channel/UC1XFbPYDJ5uJYhjY4w3D1iw/videos/upload?d=ud&filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D"
     },
     "threads": {
-      "ok": true,
+      "ok": false,
       "platform": "threads",
-      "published": true,
+      "published": false,
       "uploaded_media": true,
-      "text_verified": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\threads_after_post.png",
+      "error": "Threads Lexical composer textbox remained empty after text insertion",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\threads_empty_lexical_textbox.png",
       "url": "https://www.threads.com/"
     },
     "pinterest": {
       "ok": true,
       "platform": "pinterest",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\pinterest_after_publish.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\pinterest_after_publish.png",
       "url": "https://www.pinterest.com/pin-creation-tool/"
     },
     "google_business_profile_real_hg_companion": {
-      "story_file": "FINAL_HG_Inspection_Day_84_Saved_3100_10600.mp4",
+      "story_file": "FINAL_HG_Inspection_Day_86_Saved_3200_11200.mp4",
       "gbp_result": {
         "ok": true,
         "platform": "google_business_profile",
         "published": true,
         "uploaded_media": true,
-        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261129-160006-d02b\\gbp_after_upload.png",
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261201-160014-cbcc\\gbp_after_upload.png",
         "url": "https://business.google.com/local/business/13295917577711269956/promote/updates?hl=en&dcs=0&ih=gmbweb&origin=https%3A%2F%2Fbusiness.google.com"
       }
     }
