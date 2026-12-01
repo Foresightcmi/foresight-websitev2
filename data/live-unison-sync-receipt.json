@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-01T05:57:16.118Z",
+  "syncedAt": "2026-12-01T14:21:25.184Z",
   "retrieved_on": "2026-12-01",
   "source_url": "https://www.fhinspectionsatl.com",
-  "gscQueryPageRowsSynced": 5350,
-  "citiesWithLiveGscSignals": 86,
+  "gscQueryPageRowsSynced": 4299,
+  "citiesWithLiveGscSignals": 85,
   "ga4SnapshotPresent": true,
   "citiesUpdated": 87
 }
