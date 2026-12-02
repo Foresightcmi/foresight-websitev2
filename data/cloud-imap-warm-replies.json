@@ -27,9 +27,30 @@
     "auricpbasmund@gmail.com|Re: Google Analytics",
     "newsletters@clark.com|Warning: Mystery Amazon deliveries, How often you should re-shop your",
     "aws-marketing-email-replies@amazon.com|Watch AWS re:Invent live this week",
-    "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!"
+    "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!",
+    "rehab@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+    "brandy.wozniak@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+    "brandy.wozniak@gwinnettcounty.com|RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,"
   ],
   "recentReplies": [
+    {
+      "email": "brandy.wozniak@gwinnettcounty.com",
+      "subject": "RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
+      "snippet": "Homestretch Inspection Opportunity: 4153 Potomac Walk Court, Loganville GA Message-ID: <FT1PR09MB135455D0B057F199AD4C94586F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:59.018Z"
+    },
+    {
+      "email": "brandy.wozniak@gwinnettcounty.com",
+      "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+      "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB135451E5E057C4B1324767CF7F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:58.859Z"
+    },
+    {
+      "email": "rehab@gwinnettcounty.com",
+      "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+      "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB13545E1D4F20F292F84DE94EAF04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:58.623Z"
+    },
     {
       "email": "hannah.tipping@danads.se",
       "subject": "Re: Welcome to Zillow Media Manager!",
