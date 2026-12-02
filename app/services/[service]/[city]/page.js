@@ -268,7 +268,7 @@ function getCountyContext(county, cityName, serviceName) {
     case 'Coweta':
       return `Coweta County blends historic Newnan-area mill architecture with high-velocity I-85 corridor new construction. Our two-inspector ${serviceName.toLowerCase()} in ${cityName} evaluates historic pier-and-curtain foundation movement, subterranean termite shelter tubes, and builder framing compliance.`;
     case 'Douglas':
-      return `Douglas County's Sweetwater Creek basin and steep Piedmont ridges subject residential foundations to heavy stormwater runoff and hydrostatic soil pressure. During ${serviceName.toLowerCase()} in ${cityName}, we closely evaluation crawlspace vapor barriers, floor joist moisture levels, and electrical grounding systems.`;
+      return `Douglas County's Sweetwater Creek basin and steep Piedmont ridges subject residential foundations to heavy stormwater runoff and hydrostatic soil pressure. During ${serviceName.toLowerCase()} in ${cityName}, we closely evaluate crawlspace vapor barriers, floor joist moisture levels, and electrical grounding systems.`;
     case 'Paulding':
       return `Paulding County is one of Metro Atlanta's fastest-growing new construction markets, where tight builder schedules frequently result in missing kickout flashings, disconnected attic ductwork, and crushed PVC sewer laterals. Our ${serviceName.toLowerCase()} in ${cityName} protects buyers before closing or 11-month builder warranty expiration.`;
     case 'Rockdale':
@@ -364,7 +364,12 @@ export default async function ServiceCityPage({ params }) {
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
         "https://certifiedmasterinspector.org/",
         "https://www.youtube.com/@fhinspectionsatl",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/"
+        "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
+        "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
+        "https://www.linkedin.com/company/foresight-home-inspections-llc/",
+        "https://www.facebook.com/fhinspectionsatl/",
+        "https://www.instagram.com/fhinspectionsatl/",
+        "https://www.tiktok.com/@fhinspectionsatl"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -400,7 +405,7 @@ export default async function ServiceCityPage({ params }) {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `${serviceName} Package in ${cityName}, GA`,
-    "description": `Comprehensive ${serviceName.toLowerCase()} in ${cityName}, GA by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes professional testing equipment, full digital report within 24 hours, and $10,000 warranty protection.`,
+    "description": `Comprehensive ${serviceName.toLowerCase()} in ${cityName}, GA by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes two certified inspectors, professional diagnostic equipment, digital report within 24 hours, and up to $35,000 in combined warranty protection on qualifying residential inspections ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible).`,
     "image": [
       primaryProductImage,
       `${SITE_URL}/images/luxury-home.jpg`,
@@ -550,7 +555,10 @@ export default async function ServiceCityPage({ params }) {
                 <Link href={`/services/buyer-inspection/${resolvedParams.city}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline' }}>
                   Home Inspection &amp; Home Inspector in {cityName}, GA (From $345)
                 </Link>{' '}
-                guide.{resolvedParams.city !== 'atlanta' && (<> • Looking for City of Atlanta coverage? See our <Link href={`/services/${serviceData.slug}/atlanta`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Atlanta, GA {serviceName}</Link> hub.</>)}
+                guide. • Need regional multi-county coverage? Visit our{' '}
+                <Link href={`/services/${serviceData.slug}`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>
+                  Metro Atlanta &amp; Georgia {serviceName} Hub
+                </Link>.
               </div>
             )}
           </div>

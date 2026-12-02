@@ -4,6 +4,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -14,6 +15,38 @@ SEARCH_STATUS_URL = "https://status.search.google.com/incidents.json"
 PSI_API_URL = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed"
 GSC_SCOPES = ["https://www.googleapis.com/auth/webmasters.readonly"]
 GA4_SCOPES = ["https://www.googleapis.com/auth/analytics.readonly"]
+
+_PREANNOUNCE_RE = re.compile(
+    r"\b(pre-?announc\w*|upcoming\s+(?:core|spam|ranking)\s+update|"
+    r"scheduled\s+to\s+(?:be\s+released|roll\s*out|begin|start)|will\s+roll\s*out)\b",
+    re.IGNORECASE,
+)
+_ACTIVE_ROLLOUT_RE = re.compile(
+    r"(?:^\s*released\b|\bwe(?:'ve|\s+have)?\s+released\b|"
+    r"\brollout\s+(?:has\s+(?:begun|started)|is\s+(?:now\s+)?(?:in\s+progress|underway)|may\s+take)\b|"
+    r"\brolling\s+out\s+now\b|\bnow\s+rolling\s+out\b)",
+    re.IGNORECASE,
+)
+
+
+def _build_update_hashtag(title: str) -> str:
+    m = re.match(r"^\s*([A-Za-z]+)\s+(20\d{2})\s+(.+?)\s*$", title)
+    if m:
+        month, year, kind = m.group(1).capitalize(), m.group(2), "".join(w.capitalize() for w in re.findall(r"[A-Za-z0-9]+", m.group(3)))
+        return f"#{month}{kind}{year}"
+    words = [w.capitalize() for w in re.findall(r"[A-Za-z0-9]+", title)]
+    return "#" + "".join(words) if words else "#GoogleRankingUpdate"
+
+
+def _latest_incident_text(inc: dict[str, Any]) -> str:
+    mru = inc.get("most_recent_update")
+    if isinstance(mru, dict) and mru.get("text"):
+        return str(mru["text"]).strip()
+    updates = [u for u in (inc.get("updates") or []) if isinstance(u, dict) and u.get("text")]
+    if updates:
+        newest = max(updates, key=lambda u: str(u.get("when") or u.get("created") or ""))
+        return str(newest["text"]).strip()
+    return str(inc.get("external_desc") or "").strip()
 
 
 def _parse_iso(ts: str | None) -> dt.datetime | None:
@@ -29,9 +62,10 @@ def evaluate_core_update_window(
     now_iso: str | None = None,
     cooldown_days: int = 7,
 ) -> dict[str, Any]:
-    """Enforce Rule 11.10 Core Update Freeze Gate: block title/H1 panic edits during rollouts."""
+    """Enforce Rule 11.10 Freeze Gate while honoring UK CMA Pre-Rollout Notice windows."""
     now = _parse_iso(now_iso) or dt.datetime.now(dt.timezone.utc)
     blocking: list[dict[str, Any]] = []
+    preannounced: list[dict[str, Any]] = []
     recent: list[dict[str, Any]] = []
     active_flag = False
 
@@ -42,26 +76,47 @@ def evaluate_core_update_window(
             continue
         begin_dt = _parse_iso(inc.get("begin"))
         end_dt = _parse_iso(inc.get("end"))
+        latest_txt = _latest_incident_text(inc)
+        hashtag = _build_update_hashtag(desc)
+        is_pre_only = bool(
+            latest_txt
+            and _PREANNOUNCE_RE.search(latest_txt)
+            and not _ACTIVE_ROLLOUT_RE.search(latest_txt)
+        )
         item = {
             "id": inc.get("id"),
             "title": desc,
+            "hashtag": hashtag,
             "begin": inc.get("begin"),
             "end": inc.get("end"),
+            "latest_status_text": latest_txt[:320],
             "source_url": SEARCH_STATUS_URL,
             "retrieved_on": now.date().isoformat(),
         }
         recent.append(item)
         if begin_dt and begin_dt <= now:
             if end_dt is None:
-                active_flag = True
-                blocking.append({**item, "reason": "ACTIVE_ROLLOUT_IN_PROGRESS"})
-            elif (now - end_dt).total_seconds() <= cooldown_days * 86400:
-                blocking.append({**item, "reason": f"WITHIN_{cooldown_days}D_POST_ROLLOUT_COOLDOWN"})
+                if is_pre_only:
+                    preannounced.append({**item, "stage": "PRE_ROLLOUT_NOTICE"})
+                else:
+                    active_flag = True
+                    blocking.append({**item, "reason": "ACTIVE_ROLLOUT_IN_PROGRESS"})
+            elif not re.search(r"\bcancell?ed\b", latest_txt, re.IGNORECASE):
+                if (now - end_dt).total_seconds() <= cooldown_days * 86400:
+                    blocking.append({**item, "reason": f"WITHIN_{cooldown_days}D_POST_ROLLOUT_COOLDOWN"})
 
+    edit_mode = "FREEZE" if blocking else "NORMAL"
+    readiness = (
+        "FREEZE_LOCKED"
+        if blocking
+        else ("PRE_ROLLOUT_PREP_WINDOW" if preannounced else "STEADY_STATE")
+    )
     return {
-        "edit_mode": "FREEZE" if blocking else "NORMAL",
+        "edit_mode": edit_mode,
+        "readiness_mode": readiness,
         "active_rollout": active_flag,
         "blocking_updates": blocking,
+        "preannounced_updates": preannounced,
         "recent_ranking_updates": recent[:8],
         "source_url": SEARCH_STATUS_URL,
         "retrieved_on": now.date().isoformat(),
@@ -296,6 +351,6 @@ def fetch_ga4_landing_pages(
         cnt = int(float(r.get("metricValues", [{"value": "0"}])[0].get("value", "0")))
         dt_s, lp, src = _fmt_dt(dims[0]), (dims[1] or "/"), dims[2].lower()
         rec = by_key.get((dt_s, lp))
-        if rec and any(ai in src for ai in AI_ASSISTANT_SOURCES):
+        if rec and (any(ai in src for ai in AI_ASSISTANT_SOURCES) or "googsrc=ai" in lp.lower()):
             rec["ai_assistant_sessions"] += cnt
     return list(by_key.values())

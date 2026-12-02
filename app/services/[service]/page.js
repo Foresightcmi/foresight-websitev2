@@ -24,7 +24,7 @@ const SERVICE_MAP = {
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
       'Aerial camera drone roof scanning for high or steep roofs',
-      'Up to $35,000 in combined warranty protection ($10,000 Elite Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
+      'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
   },
@@ -40,7 +40,7 @@ const SERVICE_MAP = {
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
       'Aerial camera drone roof scanning for high or steep roofs',
-      'Up to $35,000 in combined warranty protection ($10,000 Elite Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
+      'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
   },
@@ -145,7 +145,7 @@ const SERVICE_MAP = {
     included: [
       'Pre-drywall framing, rough plumbing, electrical and HVAC evaluation',
       'Final phase complete mechanical, structural and cosmetic evaluation',
-      'infrared thermal imaging to verify attic and wall insulation integrity',
+      'Calibrated infrared thermal imaging to verify attic and wall insulation integrity',
       'Builder-ready digital punch list with photos and technical citations'
     ]
   },
@@ -159,7 +159,7 @@ const SERVICE_MAP = {
     description: 'When a buyer inspector finds unexpected major defects, negotiations stall or contracts fall through. A Pre-Listing Seller Inspection by Foresight gives you total transparency into your home condition before hitting the MLS, letting you make targeted repairs on your timeline.',
     included: [
       'Complete two-inspector evaluation of roof, HVAC, electrical, plumbing & foundation',
-      'infrared thermal scan to catch hidden moisture or insulation gaps',
+      'Calibrated infrared thermal scan to catch hidden moisture or insulation gaps',
       'Prioritized repair roadmap to eliminate buyer negotiation leverage',
       'Shareable inspection report to build buyer confidence and justify asking price'
     ]
@@ -174,7 +174,7 @@ const SERVICE_MAP = {
     description: 'Most new construction homes include a 1-year builder warranty covering materials and workmanship. Over the first year, homes settle, framing contracts, roof shingles experience storm cycles, and HVAC ductwork can detach. Our two-inspector team provides a comprehensive punch list backed by thermal imaging to submit directly to your builder.',
     included: [
       'Two certified inspectors on site for complete dual coverage',
-      'infrared thermal imaging to verify attic and wall insulation integrity',
+      'Calibrated infrared thermal imaging to verify attic and wall insulation integrity',
       'Roof, flashing, attic truss, and structural movement verification',
       'Digital punch-list report with photos formatted for builder warranty submissions'
     ]
@@ -354,12 +354,30 @@ export default async function ServiceHubPage({ params }) {
     }
   ];
 
-  const activeFaqs = (pseoMatch?.faqs && pseoMatch.faqs.length > 0)
-    ? pseoMatch.faqs.map(f => ({
-        q: f.q.replace(/{city}/g, 'Metro Atlanta'),
-        a: f.a.replace(/{city}/g, 'Metro Atlanta')
-      }))
-    : defaultFaqs;
+  const complexFanOutFaq = canonicalService === 'commercial-property-inspection'
+    ? {
+        q: 'What is included in commercial real estate due diligence inspection services across Georgia, and how fast do SBA buyers receive capital reserve tables?',
+        a: 'Our ASTM E2018-15 Property Condition Assessments evaluate retail storefronts, office suites, medical buildings, flex spaces, light industrial warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect TPO and EPDM flat roof membranes via thermal drone, 3-phase electrical switchgear, rooftop HVAC package units, plumbing mains, and ADA Title III access, delivering immediate repair and 1-to-5 year capital reserve tables within 24 to 48 hours. Call (678) 480-2110 for a custom quote.'
+      }
+    : canonicalService === '11-month-warranty-inspection'
+    ? {
+        q: 'When should Georgia new construction homeowners book an eleven-month builder warranty inspection, and how is the report formatted for builder portals?',
+        a: 'Book during Month 10 or early Month 11 so you have 2 to 4 weeks before Day 365 to upload findings to your builder warranty portal. Starting From $345 (Condos From $295), two certified inspectors check attic truss settlement, roof flashing seals via 4K drone, HVAC static airflow, crawlspace or slab moisture, and hidden insulation gaps with calibrated infrared thermal cameras, delivering a photo-documented punch list within 24 hours.'
+      }
+    : {
+        q: `How do I combine ${serviceData.name.toLowerCase()} with other due diligence checks during a tight Georgia inspection contingency window?`,
+        a: `Call (678) 480-2110 or book online to schedule ${serviceData.name.toLowerCase()} (${serviceData.price === 'Call for Quote' ? 'Call for Quote' : serviceData.price}) alongside sewer camera scoping, 48-hour electronic radon monitoring, mold air testing, or WDO termite clearance in a single coordinated visit with interactive digital reporting within 24 hours.`
+      };
+
+  const activeFaqs = [
+    ...((pseoMatch?.faqs && pseoMatch.faqs.length > 0)
+      ? pseoMatch.faqs.map(f => ({
+          q: f.q.replace(/{city}/g, 'Metro Atlanta'),
+          a: f.a.replace(/{city}/g, 'Metro Atlanta')
+        }))
+      : defaultFaqs),
+    complexFanOutFaq
+  ];
 
   const serviceImages = {
     'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.png`,
@@ -411,7 +429,13 @@ export default async function ServiceHubPage({ params }) {
         "https://maps.google.com/?cid=10862078652033010531",
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
         "https://certifiedmasterinspector.org/",
-        "https://www.youtube.com/@fhinspectionsatl"
+        "https://www.youtube.com/@fhinspectionsatl",
+        "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
+        "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
+        "https://www.linkedin.com/company/foresight-home-inspections-llc/",
+        "https://www.facebook.com/fhinspectionsatl/",
+        "https://www.instagram.com/fhinspectionsatl/",
+        "https://www.tiktok.com/@fhinspectionsatl"
       ]
     },
     ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
@@ -439,7 +463,7 @@ export default async function ServiceHubPage({ params }) {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `${serviceData.name} Package in Metro Atlanta`,
-    "description": `Comprehensive ${serviceData.name.toLowerCase()} in Metro Atlanta by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes professional testing equipment, full digital report within 24 hours, and up to $35,000 in warranty protection.`,
+    "description": `Comprehensive ${serviceData.name.toLowerCase()} in Metro Atlanta by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes two certified inspectors, professional diagnostic equipment, full digital report within 24 hours, and up to $35,000 in combined warranty protection on qualifying residential inspections.`,
     "image": [
       primaryProductImage,
       `${SITE_URL}/images/luxury-home.jpg`,
@@ -565,6 +589,10 @@ export default async function ServiceHubPage({ params }) {
                 <>Foresight Home Inspections conducts <strong>EPA-protocol 48-hour continuous electronic radon gas testing</strong> across North Georgia and 20 Metro Atlanta counties (call <strong>(678) 480-2110</strong> for quote; standalone or bundled with full home inspections from <strong>$345</strong>). Because Metro Atlanta sits over uranium-bearing Piedmont granite bedrock (EPA Zone 1 and Zone 2), passive charcoal canisters often miss hourly swings; our calibrated continuous electronic monitors log hourly pCi/L concentrations, barometric pressure, temperature, and tamper sensors against the <strong>4.0 pCi/L EPA action threshold</strong>, delivering a certified hourly graph report the same day retrieval finishes.</>
               ) : canonicalService === 'mold-testing' ? (
                 <>Foresight Home Inspections provides <strong>certified spore-trap indoor air quality and mold laboratory testing</strong> across 20 Metro Atlanta counties (call <strong>(678) 480-2110</strong> for quote; standalone or bundled with full home inspections from <strong>$345</strong>). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), every evaluation pairs calibrated infrared thermal moisture mapping of walls, ceilings, and crawlspaces with calibrated air cassette sampling (indoor living zones compared against an outdoor control baseline, plus optional surface swabs) analyzed by an independent accredited microbiology laboratory in <strong>24 to 48 hours</strong>—backed by up to $2,250 in mold remediation coverage within our included $10,000 Elite Master Warranty.</>
+              ) : canonicalService === 'commercial-property-inspection' ? (
+                <>Foresight Home Inspections delivers <strong>ASTM E2018-15 commercial real estate due diligence inspection services and Property Condition Assessments (PCA)</strong> across 20 Metro Atlanta counties and North Georgia (call <strong>(678) 480-2110</strong> for a custom quote). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), two certified inspectors evaluate retail centers, offices, medical suites, industrial warehouses, and multi-family assets—covering thermal drone flat-roof scans, rooftop HVAC units, 3-phase electrical panels, plumbing, and ADA Title III checklists—with 1-to-5 year capital reserve tables delivered in <strong>24 to 48 hours</strong>.</>
+              ) : canonicalService === '11-month-warranty-inspection' ? (
+                <>Foresight Home Inspections performs independent <strong>11-month (eleven-month) builder warranty inspections</strong> across 20 Metro Atlanta counties starting <strong>From $345</strong> for single-family homes (Condos <strong>From $295</strong>). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), two certified inspectors examine roof flashings via 4K drone, attic truss movement, foundation settlement, HVAC duct connections, and wall insulation voids with calibrated infrared thermal cameras—delivering a builder-portal punch list within <strong>24 hours</strong> backed by up to <strong>$35,000 in combined warranty protection</strong> ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible).</>
               ) : (
                 <>Foresight Home Inspections delivers certified <strong>{serviceData.name.toLowerCase()}</strong> across 20 Metro Atlanta counties ({serviceData.price === 'Call for Quote' ? <>call <strong>(678) 480-2110</strong> for quote</> : <>starting at <strong>{serviceData.price.replace(/^From\s+/i, '')}</strong></>}). Led by board-certified Certified Master Inspector® (CMI #MICB-1082, InterNACHI #NACHI18051119) Christopher Boykin, every inspection features two certified inspectors working simultaneously, dividing structural and mechanical systems in parallel for double verification and zero solo-inspector fatigue. Reports are delivered digitally in under 24 hours backed by up to <strong>$35,000 in combined warranty protection</strong> ($10,000 Elite Master Warranty with $0 deductible + InterNACHI $25,000 Honor Guarantee).</>
               )}
@@ -658,6 +686,27 @@ export default async function ServiceHubPage({ params }) {
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div style={{ marginTop: '2rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '1rem' }}>
+              <div style={{ background: '#0F172A', color: '#FFFFFF', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(212,175,55,0.35)' }}>
+                <div style={{ fontSize: '0.8rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Foresight 2-Inspector Team</div>
+                <p style={{ margin: 0, fontSize: '0.92rem', color: '#E2E8F0', lineHeight: 1.55 }}>
+                  Two certified inspectors divide structural and mechanical checks in parallel with calibrated infrared thermal scans and 4K drone roof views included.
+                </p>
+              </div>
+              <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
+                <div style={{ fontSize: '0.8rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Typical Solo Inspector</div>
+                <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.55 }}>
+                  One inspector covers every system alone, often charging extra fees for thermal cameras or skipping steep roof elevations without a drone.
+                </p>
+              </div>
+              <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
+                <div style={{ fontSize: '0.8rem', color: '#0F172A', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Fee &amp; Turnaround</div>
+                <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.55 }}>
+                  {serviceData.price === 'Call for Quote' ? 'Call (678) 480-2110 for Quote' : `${serviceData.price} starting rate`} • Interactive digital report within 24 hours.
+                </p>
+              </div>
             </div>
           </div>
         </div>

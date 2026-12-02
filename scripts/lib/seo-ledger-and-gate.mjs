@@ -12,6 +12,19 @@ export function loadGovernorBrief(rootDir) {
   }
 }
 
+const PREANNOUNCE_RE = /\b(pre-?announc\w*|upcoming\s+(?:core|spam|ranking)\s+update|scheduled\s+to\s+(?:be\s+released|roll\s*out|begin|start)|will\s+roll\s*out)\b/i;
+const ACTIVE_ROLLOUT_RE = /(?:^\s*released\b|\bwe(?:'ve|\s+have)?\s+released\b|\brollout\s+(?:has\s+(?:begun|started)|is\s+(?:now\s+)?(?:in\s+progress|underway)|may\s+take)\b|\brolling\s+out\s+now\b|\bnow\s+rolling\s+out\b)/i;
+
+function getLatestIncidentText(inc) {
+  if (inc?.most_recent_update?.text) return String(inc.most_recent_update.text).trim();
+  const updates = Array.isArray(inc?.updates) ? inc.updates.filter((u) => u?.text) : [];
+  if (updates.length > 0) {
+    const newest = [...updates].sort((a, b) => String(b.when || b.created || '').localeCompare(String(a.when || a.created || '')))[0];
+    return String(newest.text).trim();
+  }
+  return String(inc?.external_desc || '').trim();
+}
+
 export async function evaluateLiveCoreUpdateGate(rootDir, cooldownDays = 7) {
   const brief = loadGovernorBrief(rootDir);
   try {
@@ -22,18 +35,28 @@ export async function evaluateLiveCoreUpdateGate(rootDir, cooldownDays = 7) {
       const incidents = await res.json();
       const nowMs = Date.now();
       const cooldownMs = cooldownDays * 86400 * 1000;
+      const preannounced = [];
       const blocking = incidents.filter((inc) => {
         if (String(inc.service_name || '').toLowerCase() !== 'ranking') return false;
-        if (!inc.end) return true;
+        const latestText = getLatestIncidentText(inc);
+        if (!inc.end) {
+          if (latestText && PREANNOUNCE_RE.test(latestText) && !ACTIVE_ROLLOUT_RE.test(latestText)) {
+            preannounced.push(inc.external_desc || inc.id);
+            return false;
+          }
+          return true;
+        }
+        if (/\bcancell?ed\b/i.test(latestText)) return false;
         const endMs = Date.parse(inc.end);
         return !Number.isNaN(endMs) && nowMs - endMs < cooldownMs;
       });
       const editMode = blocking.length > 0 ? 'FREEZE' : 'NORMAL';
-      return { editMode, blockingCount: blocking.length, brief, source: 'live-status' };
+      const readinessMode = blocking.length > 0 ? 'FREEZE_LOCKED' : (preannounced.length > 0 ? 'PRE_ROLLOUT_PREP_WINDOW' : 'STEADY_STATE');
+      return { editMode, readinessMode, blockingCount: blocking.length, preannounced, brief, source: 'live-status' };
     }
   } catch {}
   const fallbackMode = brief?.core_update_gate?.edit_mode || 'NORMAL';
-  return { editMode: fallbackMode, blockingCount: fallbackMode === 'FREEZE' ? 1 : 0, brief, source: 'cached-brief' };
+  return { editMode: fallbackMode, readinessMode: brief?.core_update_gate?.readiness_mode || 'STEADY_STATE', blockingCount: fallbackMode === 'FREEZE' ? 1 : 0, preannounced: [], brief, source: 'cached-brief' };
 }
 
 export function extractTemplateCohort(urlPath) {

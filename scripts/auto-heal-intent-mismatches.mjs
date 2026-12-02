@@ -40,6 +40,22 @@ function buildTruthLockedSentence(targetUrl, cityName) {
   if (targetUrl.startsWith('/services/pre-drywall-inspection/')) {
     return `<p>Building from the ground up? Book a Phase 1 <a href="${targetUrl}">${cityName} pre-drywall framing inspection</a> (From $275) before drywall conceals framing and rough-ins.</p>`;
   }
+  if (targetUrl === '/services/commercial-property-inspection' || targetUrl.startsWith('/services/commercial-property-inspection/')) {
+    const label = targetUrl === '/services/commercial-property-inspection' ? 'commercial real estate due diligence inspection services across Georgia' : `${cityName} commercial property condition assessment`;
+    return `<p>Acquiring a retail, office, warehouse, or multi-family building? Review our ASTM E2018-15 <a href="${targetUrl}">${label}</a> — Call (678) 480-2110 for Quote.</p>`;
+  }
+  if (targetUrl === '/services/11-month-warranty-inspection' || targetUrl.startsWith('/services/11-month-warranty-inspection/')) {
+    const label = targetUrl === '/services/11-month-warranty-inspection' ? 'Metro Atlanta 11-month builder warranty inspection' : `${cityName} 11-month builder warranty inspection`;
+    return `<p>Approaching Month 11 in a newly built home? Schedule an independent <a href="${targetUrl}">${label}</a> (From $345) before your one-year builder warranty expires.</p>`;
+  }
+  if (targetUrl === '/services/pre-listing-inspection' || targetUrl.startsWith('/services/pre-listing-inspection/')) {
+    const label = targetUrl === '/services/pre-listing-inspection' ? 'Metro Atlanta pre-listing seller home inspection' : `${cityName} pre-listing seller home inspection`;
+    return `<p>Preparing to list your home on the market? Book a two-inspector <a href="${targetUrl}">${label}</a> (From $345) to spot repair surprises ahead of buyer due diligence.</p>`;
+  }
+  if (targetUrl === '/services/radon-testing' || targetUrl.startsWith('/services/radon-testing/')) {
+    const label = targetUrl === '/services/radon-testing' ? '48-hour continuous electronic radon testing' : `${cityName} 48-hour electronic radon testing`;
+    return `<p>Buying over North Georgia granite soil? Add <a href="${targetUrl}">${label}</a> — Call (678) 480-2110 for Quote.</p>`;
+  }
   if (targetUrl.startsWith('/defects/stucco-eifs-moisture-inspection')) {
     return `<p>Evaluating stucco or EIFS cladding? Review our <a href="${targetUrl}">stucco and EIFS moisture evaluation guide</a> before due diligence expires.</p>`;
   }
@@ -72,6 +88,27 @@ export function autoHealIntentMismatches({ write = !DRY_RUN } = {}) {
       candidateUrls.push(p.url);
     }
   }
+  for (const s of govBrief?.complex_query_opportunities?.spoke_dilution_alerts || []) {
+    const qLower = String(s.query || '').toLowerCase();
+    let matchedCitySlug = null;
+    for (const [slug, info] of citySlugToInfo.entries()) {
+      if (slug && info.name && qLower.includes(info.name.toLowerCase())) {
+        matchedCitySlug = slug;
+        break;
+      }
+    }
+    const cand = String(s.recommended_hub_candidate || '');
+    const parts = cand.split('/').filter(Boolean);
+    let resolvedUrl = cand;
+    if (parts[0] === 'services' && parts.length >= 2) {
+      resolvedUrl = matchedCitySlug ? `/services/${parts[1]}/${matchedCitySlug}` : `/services/${parts[1]}`;
+    } else if (!matchedCitySlug && cand === '/videos/11-month-warranty-inspection') {
+      resolvedUrl = '/services/11-month-warranty-inspection';
+    }
+    if (resolvedUrl && (resolvedUrl.startsWith('/services/') || resolvedUrl.startsWith('/defects/')) && !candidateUrls.includes(resolvedUrl)) {
+      candidateUrls.push(resolvedUrl);
+    }
+  }
 
   // Global href index across all posts for 100% idempotency across daily runs
   const globallyLinkedUrls = new Set();
@@ -82,7 +119,8 @@ export function autoHealIntentMismatches({ write = !DRY_RUN } = {}) {
   }
 
   const healedTargets = [];
-  for (const targetUrl of candidateUrls.slice(0, 10)) {
+  for (const targetUrl of candidateUrls) {
+    if (healedTargets.length >= 8) break;
     if (globallyLinkedUrls.has(targetUrl)) continue; // Already linked -> 0 duplicate churn
 
     const segs = targetUrl.split('/').filter(Boolean);
