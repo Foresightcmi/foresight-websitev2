@@ -329,5 +329,25 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3191282.html",
     "type": "permit_homeowner",
     "timestamp": "2026-11-05T21:21:41.108Z"
+  },
+  {
+    "leadId": "ext_ALP-BR260016",
+    "name": "Argosy Lot 41",
+    "address": "467 Argosy Park Circle, Alpharetta, GA, 30005",
+    "city": "City of Alpharetta (North Fulton)",
+    "email": "stesfa@empirehomes.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_ALP-BR260016.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-03T16:57:50.882Z"
+  },
+  {
+    "leadId": "ext_DKB-3191003",
+    "name": "DEXTER B BANKS",
+    "address": "4035 SMITHFIELD LN, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "dexman6253@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3191003.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-03T16:57:54.882Z"
   }
 ]
