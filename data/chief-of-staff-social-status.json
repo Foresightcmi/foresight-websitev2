@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2026-12-02T16:09:01.373907+00:00",
-  "topic": "Touring a Remodeled Home: Checking Underneath the New Kitchen",
-  "commercial": "FINAL_Cinema_02_Flipped_House_Pipe_To_Nowhere.mp4",
+  "lastRunAt": "2026-12-03T16:10:18.562183+00:00",
+  "topic": "Divide and Conquer: 48 Hours Left on Georgia Due Diligence",
+  "commercial": "FINAL_Cinema_03_Divide_and_Conquer_48_Hours_Left.mp4",
   "jobsCreated": 1,
-  "firstJobId": "job-comm-20261202-160017-e80d",
+  "firstJobId": "job-comm-20261203-160011-d489",
   "livePublish": true,
   "publishedPlatforms": [
     "linkedin",
@@ -11,8 +11,6 @@
     "facebook_reels",
     "instagram_reels",
     "youtube",
-    "nextdoor",
-    "threads",
     "pinterest"
   ],
   "authChallenges": [],
@@ -24,37 +22,37 @@
       "personal": {
         "published": true,
         "uploaded_video": true,
-        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\linkedin_personal_after_post.png",
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\linkedin_personal_after_post.png",
         "url": "https://www.linkedin.com/feed/foryou/"
       },
       "company": {
         "published": true,
         "uploaded_video": true,
-        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\linkedin_company_after_post.png",
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\linkedin_company_after_post.png",
         "url": "https://www.linkedin.com/company/107206117/admin/page-posts/published/"
       },
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\linkedin_personal_after_post.png"
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\linkedin_personal_after_post.png"
     },
     "tiktok": {
       "ok": true,
       "platform": "tiktok",
       "published": true,
       "confirmed_redirect": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\tiktok_after_post.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\tiktok_after_post.png",
       "url": "https://www.tiktok.com/tiktokstudio/content"
     },
     "facebook_reels": {
       "ok": true,
       "platform": "meta_reels_fb_ig",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\meta_reels_after_share.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\meta_reels_after_share.png",
       "url": "https://business.facebook.com/latest/reels_composer?asset_id=1988493077836707&business_id=301890663979294&ir_qe_exposed=1"
     },
     "instagram_reels": {
       "ok": true,
       "platform": "meta_reels_fb_ig",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\meta_reels_after_share.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\meta_reels_after_share.png",
       "url": "https://business.facebook.com/latest/reels_composer?asset_id=1988493077836707&business_id=301890663979294&ir_qe_exposed=1"
     },
     "youtube": {
@@ -62,42 +60,34 @@
       "platform": "youtube",
       "published": true,
       "clicked_done": true,
-      "video_url": "https://youtube.com/shorts/L1jfn6_htkE",
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\youtube_after_done.png",
+      "video_url": "https://youtube.com/shorts/C41U6TK_x8c",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\youtube_after_done.png",
       "url": "https://studio.youtube.com/channel/UC1XFbPYDJ5uJYhjY4w3D1iw/videos/upload?d=ud&filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D"
     },
-    "nextdoor": {
-      "ok": true,
-      "platform": "nextdoor",
-      "published": true,
-      "uploaded_media": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\nextdoor_after_post.png",
-      "url": "https://nextdoor.com/page-admin/feed/?profile_id=164000702"
-    },
     "threads": {
-      "ok": true,
+      "ok": false,
       "platform": "threads",
-      "published": true,
+      "published": false,
       "uploaded_media": true,
-      "text_verified": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\threads_after_post.png",
+      "error": "Threads Lexical composer textbox remained empty after text insertion",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\threads_empty_lexical_textbox.png",
       "url": "https://www.threads.com/"
     },
     "pinterest": {
       "ok": true,
       "platform": "pinterest",
       "published": true,
-      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\pinterest_after_publish.png",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\pinterest_after_publish.png",
       "url": "https://www.pinterest.com/pin-creation-tool/"
     },
     "google_business_profile_real_hg_companion": {
-      "story_file": "FINAL_HG_Inspection_Day_87_Saved_3700_12800.mp4",
+      "story_file": "FINAL_HG_Inspection_Day_88_Saved_2700_9600.mp4",
       "gbp_result": {
         "ok": true,
         "platform": "google_business_profile",
         "published": true,
         "uploaded_media": true,
-        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261202-160017-e80d\\gbp_after_upload.png",
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261203-160011-d489\\gbp_after_upload.png",
         "url": "https://business.google.com/local/business/13295917577711269956/promote/updates?hl=en&dcs=0&ih=gmbweb&origin=https%3A%2F%2Fbusiness.google.com"
       }
     }
