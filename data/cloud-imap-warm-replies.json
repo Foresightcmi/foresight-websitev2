@@ -30,9 +30,23 @@
     "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!",
     "rehab@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
     "brandy.wozniak@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
-    "brandy.wozniak@gwinnettcounty.com|RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,"
+    "brandy.wozniak@gwinnettcounty.com|RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
+    "scott.ford@trunorthpest.com|Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
+    "ltgates2012@gmail.com|Re: Your Home Inspection has been Scheduled - Action Required"
   ],
   "recentReplies": [
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Your Home Inspection has been Scheduled - Action Required",
+      "snippet": "ates2012@gmail.com> Message-ID: <CAGhYXGMPpX-5gByWCPN-=KBW_r27uGHRK7DoKfprwqrWSbqe5Q@mail.gmail.com> Subject: Re: Your Home Inspection has been Scheduled - Action Required )",
+      "detectedAt": "2026-12-03T15:54:38.160Z"
+    },
+    {
+      "email": "scott.ford@trunorthpest.com",
+      "subject": "Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
+      "snippet": "<scott.ford@trunorthpest.com> Subject: Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way Message-Id: <2DE54767-38E7-466B-847D-08701F53195A@trunorthpest.com> )",
+      "detectedAt": "2026-12-03T15:54:37.974Z"
+    },
     {
       "email": "brandy.wozniak@gwinnettcounty.com",
       "subject": "RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
