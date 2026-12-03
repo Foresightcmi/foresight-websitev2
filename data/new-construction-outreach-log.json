@@ -598,5 +598,45 @@
     "messageId": "<6059c568-7351-88d9-4d80-e59b23df9b2e@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854054.html",
     "sentAt": "2026-11-29T21:40:09.057Z"
+  },
+  {
+    "recordId": "NC-7847635",
+    "address": "318 Sandy Springs Cir #270, Atlanta, GA 30328",
+    "recipient": "doylegoodrowe@compass.com",
+    "messageId": "<272dc62c-9d4f-38a3-af80-7a8062cc0490@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7847635.html",
+    "sentAt": "2026-12-03T16:27:48.024Z"
+  },
+  {
+    "recordId": "NC-7849839",
+    "address": "4550 Jolyn Pl, Sandy Springs, GA 30342",
+    "recipient": "gwenmckinley@bellsouth.net",
+    "messageId": "<1f3edc98-79bb-2d11-b5b4-0397535e22ba@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7849839.html",
+    "sentAt": "2026-12-03T16:27:49.377Z"
+  },
+  {
+    "recordId": "NC-7863862",
+    "address": "991 Courtenay Dr NE, Atlanta, GA 30306",
+    "recipient": "jason.wieloch@compass.com",
+    "messageId": "<e3f6a8e9-85d8-6273-8935-20f9896bc94a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7863862.html",
+    "sentAt": "2026-12-03T16:27:50.915Z"
+  },
+  {
+    "recordId": "NC-7855815",
+    "address": "172 Cherokee Drive S, Waleska, GA 30183",
+    "recipient": "carolinem@lakearrowheadga.com",
+    "messageId": "<196ad313-cfc7-1a73-e7b7-00e52d5d821f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855815.html",
+    "sentAt": "2026-12-03T16:27:52.355Z"
+  },
+  {
+    "recordId": "NC-7855817",
+    "address": "104 Waterview Court, Waleska, GA 30183",
+    "recipient": "alanc@lakearrowheadga.com",
+    "messageId": "<8ef0d95e-c134-73dd-fa5d-5fdcd4e28b74@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855817.html",
+    "sentAt": "2026-12-03T16:27:53.798Z"
   }
 ]
