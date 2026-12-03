@@ -310,22 +310,6 @@ export default async function CityPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    "offers": {
-      "@type": "Offer",
-      "price": "345.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "345.00",
-        "priceCurrency": "USD",
-        "unitText": "starting"
-      },
-      "priceValidUntil": "2027-12-31",
-      "validThrough": "2027-12-31",
-      "validFrom": "2026-01-01",
-      "availability": "https://schema.org/InStock",
-      "url": `${SITE_URL}/services/buyer-inspection/${slug}`
-    },
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",

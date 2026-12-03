@@ -400,7 +400,6 @@ export default async function ServiceCityPage({ params }) {
       : {})
   };
 
-  const productOffer = buildServiceCityOfferSchema(serviceData, canonicalUrl, cityName, false);
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -416,7 +415,6 @@ export default async function ServiceCityPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections, LLC"
     },
-    ...(productOffer ? { "offers": productOffer } : {}),
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",

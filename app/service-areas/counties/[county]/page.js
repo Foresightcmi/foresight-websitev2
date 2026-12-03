@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../../components/GooglePreferredSource';
 
@@ -133,74 +132,13 @@ export default async function CountyPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    "offers": {
-      "@type": "Offer",
-      "price": "345.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "345.00",
-        "priceCurrency": "USD",
-        "unitText": "starting"
-      },
-      "priceValidUntil": "2027-12-31",
-      "validThrough": "2027-12-31",
-      "validFrom": "2026-01-01",
-      "availability": "https://schema.org/InStock",
-      "url": "https://www.fhinspectionsatl.com/quote",
-      "shippingDetails": {
-        "@type": "OfferShippingDetails",
-        "shippingRate": {
-          "@type": "MonetaryAmount",
-          "value": "0",
-          "currency": "USD"
-        },
-        "shippingDestination": {
-          "@type": "DefinedRegion",
-          "addressCountry": "US",
-          "addressRegion": "GA"
-        },
-        "deliveryTime": {
-          "@type": "ShippingDeliveryTime",
-          "handlingTime": {
-            "@type": "QuantitativeValue",
-            "minValue": 0,
-            "maxValue": 0,
-            "unitCode": "DAY"
-          },
-          "transitTime": {
-            "@type": "QuantitativeValue",
-            "minValue": 0,
-            "maxValue": 0,
-            "unitCode": "DAY"
-          }
-        }
-      },
-      "hasMerchantReturnPolicy": {
-        "@type": "MerchantReturnPolicy",
-        "applicableCountry": "US",
-        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-        "merchantReturnDays": 30,
-        "returnMethod": "https://schema.org/ReturnByMail",
-        "returnFees": "https://schema.org/FreeReturn"
-      }
-    },
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "reviewCount": "53",
       "bestRating": "5",
       "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Marcus Vance" },
-        "datePublished": "2026-06-15",
-        "reviewBody": "Christopher and his secondary inspector saved us thousands on our Atlanta home purchase. Their thermal camera caught a massive hidden moisture issue behind the master bath tile that standard inspectors missed.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-      }
-    ]
+    }
   };
 
   const countyJsonLd = {
@@ -249,6 +187,32 @@ export default async function CountyPage({ params }) {
       "reviewCount": "53",
       "bestRating": "5",
       "worstRating": "1"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": `${county.name}, GA Home Inspection Services`,
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "price": "345.00",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "345.00",
+            "priceCurrency": "USD",
+            "unitText": "starting"
+          },
+          "priceValidUntil": "2027-12-31",
+          "validThrough": "2027-12-31",
+          "validFrom": "2026-01-01",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.fhinspectionsatl.com/quote",
+          "itemOffered": {
+            "@type": "Service",
+            "name": `Two-Inspector Home Inspection - ${county.name}, GA`
+          }
+        }
+      ]
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -302,22 +266,22 @@ export default async function CountyPage({ params }) {
 
   return (
     <>
-      <Script
+      <script
         id={`county-jsonld-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(countyJsonLd) }}
       />
-      <Script
+      <script
         id={`county-product-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
       />
-      <Script
+      <script
         id={`county-faq-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <Script
+      <script
         id={`county-breadcrumbs-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}

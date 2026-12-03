@@ -474,25 +474,6 @@ export default async function ServiceHubPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
-      "offers": {
-        "@type": "Offer",
-        "price": `${serviceData.price.match(/\d+/)[0]}.00`,
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": `${serviceData.price.match(/\d+/)[0]}.00`,
-          "priceCurrency": "USD",
-          "unitText": "starting",
-          "description": `Starting at ${serviceData.price.replace(/^From\s+/i, '')}`
-        },
-        "priceValidUntil": "2027-12-31",
-        "validThrough": "2027-12-31",
-        "validFrom": "2026-01-01",
-        "availability": "https://schema.org/InStock",
-        "url": `${SITE_URL}/services/${canonicalService}`
-      }
-    } : {}),
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
