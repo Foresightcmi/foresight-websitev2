@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">12</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">0</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (12)</option>
+          <option value="ALL">📍 All Cities (0)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_f989509b33","role":"BUYER_AGENT","name":"Andrew Miller","first":"Andrew","phone":"(470) 262-2285","clean_phone":"4702622285","brokerage":"Atlanta Communities","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"2406 Lakeshore Lane SE","price":"$299,900","raw_price":299900,"date":"2026-12-01"},{"id":"fmls_pending_2a6e6d7dc1","role":"BUYER_AGENT","name":"JOAN M SCHLOEGEL","first":"JOAN","phone":"(404) 822-6173","clean_phone":"4048226173","brokerage":"Berkshire Hathaway HomeServices Georgia Properties","city":"Sharpsburg","quadrant":"SOUTH","mlsFeed":"FMLS","address":"20 Bartlett Drive","price":"$299,900","raw_price":299900,"date":"2026-12-01"},{"id":"fmls_pending_1a6912205e","role":"BUYER_AGENT","name":"Serlin Bakotic","first":"Serlin","phone":"(954) 288-0096","clean_phone":"9542880096","brokerage":"Atlanta Communities","city":"Alpharetta","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"12430 Stevens Creek Drive","price":"$775,000","raw_price":775000,"date":"2026-12-01"},{"id":"fmls_pending_285d2de6b8","role":"BUYER_AGENT","name":"Dayqana Kelly","first":"Dayqana","phone":"(678) 435-3984","clean_phone":"6784353984","brokerage":"Watch Realty Co Gwinnett","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"1006 Mill Haven Drive","price":"$395,990","raw_price":395990,"date":"2026-12-01"},{"id":"fmls_pending_20d251bd1f","role":"BUYER_AGENT","name":"Kathleen Brownlee","first":"Kathleen","phone":"(404) 277-7067","clean_phone":"4042777067","brokerage":"Coldwell Banker Realty","city":"Dallas","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"151 Landin Valley Way","price":"$719,359","raw_price":719359,"date":"2026-12-01"},{"id":"fmls_pending_20f849d099","role":"LIST_AGENT","name":"PAMELA SAUNDERS","first":"PAMELA","phone":"(404) 299-1355","clean_phone":"4042991355","brokerage":"ERA Towne Square Realty, Inc.","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"2406 Lakeshore Lane SE","price":"$299,900","raw_price":299900,"date":"2026-12-01"},{"id":"fmls_pending_ae9e983689","role":"BUYER_AGENT","name":"Marlicia Thomas","first":"Marlicia","phone":"(404) 717-6870","clean_phone":"4047176870","brokerage":"Real Broker, LLC.","city":"Rex","quadrant":"SOUTH","mlsFeed":"FMLS","address":"3536 Stonefield Court","price":"$275,000","raw_price":275000,"date":"2026-12-01"},{"id":"fmls_pending_f13dbb6880","role":"LIST_AGENT","name":"Ken Adcox","first":"Ken","phone":"(770) 597-9711","clean_phone":"7705979711","brokerage":"NorthGroup Real Estate","city":"Alpharetta","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"12430 Stevens Creek Drive","price":"$775,000","raw_price":775000,"date":"2026-12-01"},{"id":"fmls_pending_0e4e86a8fc","role":"BUYER_AGENT","name":"Sarah Perez","first":"Sarah","phone":"(209) 915-1677","clean_phone":"2099151677","brokerage":"Zach Taylor Real Estate","city":"Carrollton","quadrant":"WEST","mlsFeed":"FMLS","address":"103 Meadowview Court","price":"$368,990","raw_price":368990,"date":"2026-12-01"},{"id":"fmls_pending_7138bf663d","role":"LIST_AGENT","name":"Janice VanLoozen","first":"Janice","phone":"(770) 778-7688","clean_phone":"7707787688","brokerage":"Traton Homes Realty, Inc.","city":"Smyrna","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2741 Bell Drive","price":"$795,066","raw_price":795066,"date":"2026-12-01"},{"id":"fmls_pending_e5e789923a","role":"LIST_AGENT","name":"Rodney Tookes","first":"Rodney","phone":"(470) 429-0714","clean_phone":"4704290714","brokerage":"Vylla Home","city":"Rex","quadrant":"SOUTH","mlsFeed":"FMLS","address":"3536 Stonefield Court","price":"$275,000","raw_price":275000,"date":"2026-12-01"},{"id":"fmls_pending_dff33d9fe4","role":"LIST_AGENT","name":"Tiffany Lee","first":"Tiffany","phone":"(470) 295-3858","clean_phone":"4702953858","brokerage":"Property Experts","city":"Canton","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"520 Andes Lane","price":"$500,000","raw_price":500000,"date":"2026-12-01"}];
+    const underContractFilers = [];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';

@@ -31660,5 +31660,252 @@
     "city": "Powder Springs",
     "email": "lynn@floydra.com",
     "timestamp": "2026-11-30T22:20:49.555Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_fdbd0eae6f_keokelley@comcast.net",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Kelly OKelley",
+    "brokerage": "Kelly O'Kelley RE Consultants",
+    "address": "1468 Briarwood Road NE 902",
+    "city": "Brookhaven",
+    "email": "keokelley@comcast.net",
+    "phone": "6786186029",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:49:01.185Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_453db7cea2_carolinerussell@kw.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Caroline Wallace",
+    "brokerage": "Keller Williams Realty Community Partners",
+    "address": "102 Creekwood Drive",
+    "city": "Woodstock",
+    "email": "carolinerussell@kw.com",
+    "phone": "6789208244",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:49:20.785Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_d0c6189029_levi.ohanenye@maxonepartners.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Levi Ohanenye",
+    "brokerage": "Maximum One Realtor Partners",
+    "address": "6936 Red Bone Way",
+    "city": "Lithonia",
+    "email": "levi.ohanenye@maxonepartners.com",
+    "phone": "6782165772",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:49:40.406Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_63e0847111_theresaerkard@kw.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Theresa Erkard",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "3485 Bethesda Park Court",
+    "city": "Lawrenceville",
+    "email": "theresaerkard@kw.com",
+    "phone": "6784595214",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:50:00.020Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_8792fb28b9_kathie.lyons@harrynorman.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "Kathie Lyons",
+    "brokerage": "Harry Norman Realtors",
+    "address": "1468 Briarwood Road NE 902",
+    "city": "Brookhaven",
+    "email": "kathie.lyons@harrynorman.com",
+    "phone": "6787784573",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:50:19.605Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_ff9e3e965a_lrossrawls@joinsanders.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "Lunaria Ross",
+    "brokerage": "Sanders RE, LLC",
+    "address": "102 Creekwood Drive",
+    "city": "Woodstock",
+    "email": "lrossrawls@joinsanders.com",
+    "phone": "6787903886",
+    "date": "2026-12-02",
+    "timestamp": "2026-12-03T16:50:39.178Z"
+  },
+  {
+    "key": "LO_lo_element_home_loans_clairissa_pequignot_cpequignot@elementhl.com",
+    "type": "LOAN_OFFICER",
+    "targetName": "Clairissa Pequignot",
+    "company": "Element Home Loans",
+    "email": "cpequignot@elementhl.com",
+    "city": "Monroe",
+    "timestamp": "2026-12-03T16:51:04.939Z"
+  },
+  {
+    "key": "B2B_team_engel_volkers_atlanta_tammy_bult_tammybult@evatlanta.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Tammy Bult",
+    "company": "Engel & Volkers Atlanta",
+    "email": "tammybult@evatlanta.com",
+    "city": "Atlanta",
+    "timestamp": "2026-12-03T16:51:24.396Z"
+  },
+  {
+    "key": "B2B_team_harry_norman_realtors_sherry_wren_sherry.wren@harrynorman.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Sherry Wren",
+    "company": "Harry Norman Realtors",
+    "email": "sherry.wren@harrynorman.com",
+    "city": "Atlanta",
+    "timestamp": "2026-12-03T16:51:43.990Z"
+  },
+  {
+    "key": "B2B_team_dorsey_alston_realtors_elizabeth_cadenhead_elizabethcadenhead@dorseyalston.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Elizabeth Cadenhead",
+    "company": "Dorsey Alston Realtors",
+    "email": "elizabethcadenhead@dorseyalston.com",
+    "city": "Sandy Springs",
+    "timestamp": "2026-12-03T16:52:03.557Z"
+  },
+  {
+    "key": "B2B_team_engel_volkers_atlanta_susie_proffitt_susie.proffitt@evatlanta.com",
+    "type": "B2B_PARTNER",
+    "category": "buyer_lead_team",
+    "targetName": "Susie Proffitt",
+    "company": "Engel & Volkers Atlanta",
+    "email": "susie.proffitt@evatlanta.com",
+    "city": "Atlanta",
+    "timestamp": "2026-12-03T16:52:23.278Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7795227_anderba@comcast.net",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "BLAIR A ANDERSON",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "10565 Cauley Creek Drive",
+    "city": "Johns Creek",
+    "email": "anderba@comcast.net",
+    "timestamp": "2026-12-03T16:52:42.953Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7831155_yanmail2010@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Yan Zhao",
+    "brokerage": "Crye-Leike Commercial Inc.",
+    "address": "5260 Cresslyn Ridge",
+    "city": "Johns Creek",
+    "email": "yanmail2010@gmail.com",
+    "timestamp": "2026-12-03T16:53:02.496Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7787279_gail@laneygroup.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "GAIL S LANEY",
+    "brokerage": "REMAX Around Atlanta",
+    "address": "10985 Wilshire Chase Drive",
+    "city": "Johns Creek",
+    "email": "gail@laneygroup.com",
+    "timestamp": "2026-12-03T16:53:22.160Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7840340_dusty@youneedresults.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Dusty LaBossiere",
+    "brokerage": "Century 21 Results",
+    "address": "10995 Indian Village Drive",
+    "city": "Johns Creek",
+    "email": "dusty@youneedresults.com",
+    "timestamp": "2026-12-03T16:53:41.710Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7781529_ann.jensen@harrynorman.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "ANN JENSEN",
+    "brokerage": "Harry Norman Realtors",
+    "address": "11147 Brookhavenclub Drive",
+    "city": "Johns Creek",
+    "email": "ann.jensen@harrynorman.com",
+    "timestamp": "2026-12-03T16:54:01.355Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7846721_alan.dubrinsky@orchard.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "ALAN DUBRINSKY",
+    "brokerage": "Orchard Brokerage LLC",
+    "address": "450 Findley Way",
+    "city": "Johns Creek",
+    "email": "alan.dubrinsky@orchard.com",
+    "timestamp": "2026-12-03T16:54:20.923Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10896467_stephanie@stephaniekull.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Stephanie Kull",
+    "brokerage": "Anchor Realty Partners",
+    "address": "4804 Liberty PLZ",
+    "city": "Acworth",
+    "email": "stephanie@stephaniekull.com",
+    "timestamp": "2026-12-03T16:54:40.430Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10896377_robinteichert@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Robin Teichert",
+    "brokerage": "HomeSmart",
+    "address": "2192 Dering CIR NE",
+    "city": "Atlanta",
+    "email": "robinteichert@gmail.com",
+    "timestamp": "2026-12-03T16:55:00.017Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10896563_mike@funkliving.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Michael Funk",
+    "brokerage": "Atlanta Communities",
+    "address": "2941 Spotted Pony CT NW",
+    "city": "Acworth",
+    "email": "mike@funkliving.com",
+    "timestamp": "2026-12-03T16:55:19.564Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10896146_egroves@kw.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Liz Groves",
+    "brokerage": "Keller Williams Lanier Partners",
+    "address": "1228 Highway 17",
+    "city": "Clarkesville",
+    "email": "egroves@kw.com",
+    "timestamp": "2026-12-03T16:55:39.016Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10884576_triniedavis@kw.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Trinie Davis",
+    "brokerage": "Keller Williams Northwest",
+    "address": "2173 Blacks Bluff RD SW",
+    "city": "Rome",
+    "email": "triniedavis@kw.com",
+    "timestamp": "2026-12-03T16:55:58.516Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_7845688_mary@mevhomes.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "MARYELLEN VANAKEN",
+    "brokerage": "Keller Williams North Atlanta",
+    "address": "500 Mount Washington Lane",
+    "city": "Johns Creek",
+    "email": "mary@mevhomes.com",
+    "timestamp": "2026-12-03T16:56:18.320Z"
   }
 ]
