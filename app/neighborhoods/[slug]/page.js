@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
     return { title: 'Neighborhood Not Found | Foresight Home Inspections' };
   }
 
-  const title = `${hood.name} Home & Condo Inspections (${hood.county} Co. GA) | Foresight`;
+  const title = `${hood.name} Home & Condo Inspections (${hood.county} Co. GA)`;
   const description = `Two-inspector home and condo inspections in ${hood.name} (${hood.city}, GA) From $345 ($295 condos). Focused checks for ${hood.era} homes, ${hood.type.toLowerCase()} risks, infrared thermal scans, and $35,000 combined warranty protection.`;
   const canonicalUrl = `${SITE_URL}/neighborhoods/${resolvedParams.slug}`;
 
