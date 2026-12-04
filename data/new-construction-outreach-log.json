@@ -598,5 +598,85 @@
     "messageId": "<6059c568-7351-88d9-4d80-e59b23df9b2e@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854054.html",
     "sentAt": "2026-11-29T21:40:09.057Z"
+  },
+  {
+    "recordId": "NC-7847635",
+    "address": "318 Sandy Springs Cir #270, Atlanta, GA 30328",
+    "recipient": "doylegoodrowe@compass.com",
+    "messageId": "<272dc62c-9d4f-38a3-af80-7a8062cc0490@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7847635.html",
+    "sentAt": "2026-12-03T16:27:48.024Z"
+  },
+  {
+    "recordId": "NC-7849839",
+    "address": "4550 Jolyn Pl, Sandy Springs, GA 30342",
+    "recipient": "gwenmckinley@bellsouth.net",
+    "messageId": "<1f3edc98-79bb-2d11-b5b4-0397535e22ba@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7849839.html",
+    "sentAt": "2026-12-03T16:27:49.377Z"
+  },
+  {
+    "recordId": "NC-7863862",
+    "address": "991 Courtenay Dr NE, Atlanta, GA 30306",
+    "recipient": "jason.wieloch@compass.com",
+    "messageId": "<e3f6a8e9-85d8-6273-8935-20f9896bc94a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7863862.html",
+    "sentAt": "2026-12-03T16:27:50.915Z"
+  },
+  {
+    "recordId": "NC-7855815",
+    "address": "172 Cherokee Drive S, Waleska, GA 30183",
+    "recipient": "carolinem@lakearrowheadga.com",
+    "messageId": "<196ad313-cfc7-1a73-e7b7-00e52d5d821f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855815.html",
+    "sentAt": "2026-12-03T16:27:52.355Z"
+  },
+  {
+    "recordId": "NC-7855817",
+    "address": "104 Waterview Court, Waleska, GA 30183",
+    "recipient": "alanc@lakearrowheadga.com",
+    "messageId": "<8ef0d95e-c134-73dd-fa5d-5fdcd4e28b74@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855817.html",
+    "sentAt": "2026-12-03T16:27:53.798Z"
+  },
+  {
+    "recordId": "NC-7856531",
+    "address": "198 Birch Way, Fairburn, GA 30213",
+    "recipient": "imani.frith@directresidentialrealty.com",
+    "messageId": "<c9a72be0-7f86-1c01-2494-6a5113521ace@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856531.html",
+    "sentAt": "2026-12-04T21:56:13.719Z"
+  },
+  {
+    "recordId": "NC-7848655",
+    "address": "1117 Hodgepodge Way Lot 8, Atlanta, GA 30316",
+    "recipient": "cwilliams@mckinleyhomes.com",
+    "messageId": "<9ea86aae-c207-895b-9e21-f8f2da1e89f5@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7848655.html",
+    "sentAt": "2026-12-04T21:56:15.046Z"
+  },
+  {
+    "recordId": "NC-7851187",
+    "address": "1880 Smarty Jones Drive, Dacula, GA 30019",
+    "recipient": "tglasco@kmhomes.com",
+    "messageId": "<ff8a9009-2818-132c-9ceb-9e398c5e7eb1@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7851187.html",
+    "sentAt": "2026-12-04T21:56:16.361Z"
+  },
+  {
+    "recordId": "NC-7852849",
+    "address": "153 Fort Gibson Court, Waleska, GA 30183",
+    "recipient": "alanc@lakearrowheadga.com",
+    "messageId": "<1675d80f-e831-0baf-c29b-ad96734aad0a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852849.html",
+    "sentAt": "2026-12-04T21:56:20.151Z"
+  },
+  {
+    "recordId": "NC-7851673",
+    "address": "600 Lipari Court, Mcdonough, GA 30253",
+    "recipient": "shenell.dawson@starlighthomes.com",
+    "messageId": "<5dbd39e1-d2d3-ed8c-b33d-18ae89e40daa@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7851673.html",
+    "sentAt": "2026-12-04T21:56:21.994Z"
   }
 ]

@@ -376,6 +376,136 @@ class TrafficAnalyzer:
         out.sort(key=lambda x: x["click_delta"])
         return out[:20]
 
+    def ai_referral_velocity(
+        self, cur_start: str, cur_end: str, prev_start: str, prev_end: str
+    ) -> dict[str, Any]:
+        """Track GA4 AI assistant referral velocity (ChatGPT, Perplexity, Claude, Gemini, Copilot)."""
+        cur_rows = self.store.query_all(
+            """SELECT url, SUM(ai_assistant_sessions) AS ai_sess, SUM(sessions) AS sess,
+                      SUM(key_events) AS ke, SUM(call_clicks) AS calls
+               FROM ga4_daily WHERE date BETWEEN ? AND ? GROUP BY url""",
+            (cur_start, cur_end),
+        )
+        prev_total = int(self.store.query_all(
+            "SELECT COALESCE(SUM(ai_assistant_sessions), 0) AS n FROM ga4_daily WHERE date BETWEEN ? AND ?",
+            (prev_start, prev_end),
+        )[0]["n"])
+        cur_total = sum(int(r["ai_sess"] or 0) for r in cur_rows)
+        top_pages = [
+            {
+                "url": r["url"],
+                "ai_sessions": int(r["ai_sess"]),
+                "total_sessions": int(r["sess"]),
+                "intent_events": round(float(r["ke"] or 0) + float(r["calls"] or 0), 1),
+            }
+            for r in cur_rows if int(r["ai_sess"] or 0) > 0
+        ]
+        top_pages.sort(key=lambda x: (x["ai_sessions"], x["intent_events"]), reverse=True)
+        return {
+            "prev_ai_sessions": prev_total,
+            "cur_ai_sessions": cur_total,
+            "ai_session_delta": cur_total - prev_total,
+            "pct_change": _pct_change(float(cur_total), float(prev_total)),
+            "top_ai_landing_pages": top_pages[:10],
+        }
+
+    def complex_query_opportunities(self, cur_start: str, cur_end: str) -> dict[str, Any]:
+        """Detect 5+ word complex queries & multi-URL spoke dilution (Dec 2026 Core Update focus)."""
+        min_words = int(self.config.get("complex_query_min_words", 5))
+        min_impr = int(self.config.get("min_complex_impressions", self.config.get("min_striking_impressions", 20)))
+        min_split_urls = int(self.config.get("complex_spoke_split_min_urls", 3))
+        rows = self.store.query_all(
+            """SELECT query, url, SUM(clicks) AS c, SUM(impressions) AS i,
+                      SUM(position * impressions) / MAX(SUM(impressions), 1) AS pos
+               FROM gsc_daily WHERE date BETWEEN ? AND ? AND query != '(all)' GROUP BY query, url""",
+            (cur_start, cur_end),
+        )
+        call_protected = {
+            r["url"]
+            for r in self.store.query_all(
+                """SELECT url, SUM(sessions) AS s, SUM(call_clicks) AS calls
+                   FROM ga4_daily WHERE date BETWEEN ? AND ? GROUP BY url
+                   HAVING s > 0 AND (CAST(calls AS REAL) / s) >= 0.03""",
+                (cur_start, cur_end),
+            )
+        }
+        by_q: dict[str, list[dict[str, Any]]] = {}
+        striking_complex: list[dict[str, Any]] = []
+        for r in rows:
+            q = str(r["query"]).strip()
+            if len(q.split()) < min_words or self._is_branded_query(q):
+                continue
+            by_q.setdefault(q, []).append(r)
+            impr, pos, clicks = float(r["i"]), float(r["pos"]), float(r["c"])
+            if impr >= min_impr and 3.5 <= pos <= 30.0:
+                striking_complex.append({
+                    "query": q, "word_count": len(q.split()), "url": r["url"],
+                    "impressions": round(impr, 1), "clicks": round(clicks, 1), "avg_position": round(pos, 2),
+                })
+        striking_complex.sort(key=lambda x: (x["impressions"], -x["avg_position"]), reverse=True)
+
+        spoke_splits: list[dict[str, Any]] = []
+        for q, items in by_q.items():
+            tot_impr = sum(float(x["i"]) for x in items)
+            if len(items) >= min_split_urls and tot_impr >= min_impr:
+                items.sort(key=lambda x: (float(x["c"]), float(x["i"]), -float(x["pos"])), reverse=True)
+                spoke_splits.append({
+                    "query": q,
+                    "word_count": len(q.split()),
+                    "url_count": len(items),
+                    "total_impressions": round(tot_impr, 1),
+                    "total_clicks": round(sum(float(x["c"]) for x in items), 1),
+                    "recommended_hub_candidate": items[0]["url"],
+                    "urls": [
+                        {
+                            "url": x["url"],
+                            "impressions": round(float(x["i"]), 1),
+                            "clicks": round(float(x["c"]), 1),
+                            "avg_position": round(float(x["pos"]), 2),
+                            "protected_from_301": float(x["pos"]) <= 3.5 or x["url"] in call_protected,
+                        }
+                        for x in items[:8]
+                    ],
+                })
+        spoke_splits.sort(key=lambda x: x["total_impressions"], reverse=True)
+        return {
+            "spoke_dilution_alerts": spoke_splits[:15],
+            "complex_striking_queries": striking_complex[:20],
+        }
+
+    def generate_gsc_ranking_feedback_packet(
+        self, diag: dict[str, Any], update_title: str = "Google core update", min_drop_pct: float = 20.0
+    ) -> dict[str, Any] | None:
+        """Build copy-paste Search Console Submit Feedback packet (Ranking Hub / UK CMA CR) on >=20% non-deploy drops."""
+        from scripts.google_connectors import _build_update_hashtag
+
+        unexplained = [
+            d for d in diag.get("segment_anomalies", [])
+            if not d.get("correlated_deploys")
+            and d.get("click_delta", 0) <= -10.0
+            and d.get("pct_change") is not None
+            and float(d["pct_change"]) <= -abs(min_drop_pct)
+        ]
+        if not unexplained:
+            return None
+        tag = _build_update_hashtag(update_title)
+        win = diag.get("window", {})
+        lines = [
+            f"{tag} Ranking Change Feedback (Search Console -> Submit Feedback)",
+            f"Comparison Window: {win.get('previous')} vs {win.get('current')}",
+        ]
+        for d in unexplained[:5]:
+            lines.append(
+                f"- Cohort {d['template']} [{d['locale']}]: {d['prev_clicks']} -> {d['cur_clicks']} clicks ({d['pct_change']}%)"
+            )
+        return {
+            "hashtag": tag,
+            "update_title": update_title,
+            "affected_cohorts": unexplained[:5],
+            "submission_text": "\n".join(lines),
+            "guide_url": "https://developers.google.com/search/docs/ranking/submit-feedback",
+        }
+
     def full_diagnostic(self, cur_start: str, cur_end: str, prev_start: str, prev_end: str) -> dict[str, Any]:
         striking, cannibal = self.striking_distance_and_cannibalization(cur_start, cur_end)
         min_impr = int(self.config.get("min_striking_impressions", 100))
@@ -386,6 +516,8 @@ class TrafficAnalyzer:
             "leaky_traffic_pages": self.leaky_traffic_pages(cur_start, cur_end),
             "striking_distance": striking,
             "cannibalization": cannibal,
+            "complex_query_opportunities": self.complex_query_opportunities(cur_start, cur_end),
+            "ai_referral_velocity": self.ai_referral_velocity(cur_start, cur_end, prev_start, prev_end),
             "url_intent_mismatches": self.url_intent_mismatches(cur_start, cur_end),
             "climbed_rank_lost_clicks": self.climbed_rank_lost_clicks(cur_start, cur_end, prev_start, prev_end, min_impressions=min_impr),
         }
@@ -394,10 +526,13 @@ class TrafficAnalyzer:
 def format_numbered_triage(diag: dict[str, Any], core_status: dict[str, Any]) -> str:
     """Format top cross-source findings into a human-gated [1]..[N] triage queue."""
     freeze = core_status.get("edit_mode") == "FREEZE"
-    header = (
-        "[CORE UPDATE FREEZE ACTIVE — DIAGNOSTICS ONLY; HOLD LIVE TITLE/H1 REWRITES]"
-        if freeze else "[EDIT MODE: NORMAL — HUMAN APPROVAL REQUIRED]"
-    )
+    pre_list = core_status.get("preannounced_updates") or []
+    if freeze:
+        header = "[CORE UPDATE FREEZE ACTIVE — DIAGNOSTICS ONLY; HOLD LIVE TITLE/H1 REWRITES]"
+    elif pre_list:
+        header = f"[EDIT MODE: NORMAL | PRE-ROLLOUT PREP WINDOW FOR {pre_list[0].get('title', 'UPCOMING UPDATE')} — HUMAN APPROVAL REQUIRED]"
+    else:
+        header = "[EDIT MODE: NORMAL — HUMAN APPROVAL REQUIRED]"
     items: list[str] = []
     for d in diag.get("segment_anomalies", [])[:2]:
         if d["click_delta"] <= -10.0:
@@ -411,6 +546,8 @@ def format_numbered_triage(diag: dict[str, Any], core_status: dict[str, Any]) ->
         items.append(f"{l['url']} [{l['locale']}]: {l['sessions']} sessions, {l['conversion_rate_pct']}% CVR -> Audit above-fold CTA & mobile CWV")
     for c in diag.get("cannibalization", [])[:1]:
         items.append(f"Query '{c['query']}': {c['competing_pages']} URLs competing -> Consolidate/canonical to {c['recommended_owner']}")
+    for s in (diag.get("complex_query_opportunities") or {}).get("spoke_dilution_alerts", [])[:1]:
+        items.append(f"Complex query '{s['query']}' ({s['total_impressions']} impr): split across {s['url_count']} spokes -> Consolidate hub link to {s['recommended_hub_candidate']}")
     if not items:
         return f"{header}\nNo statistically significant anomalies or bottlenecks above sample thresholds."
     numbered = "\n".join(f"[{idx}] {line}" for idx, line in enumerate(items, 1))

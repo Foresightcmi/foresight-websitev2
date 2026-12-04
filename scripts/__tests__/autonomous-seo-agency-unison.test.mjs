@@ -6,7 +6,10 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB = path.resolve(__dirname, '..', '..');
-const AGENCY = path.resolve(WEB, '..', 'foresight-promotion-agency');
+const AGENCY = [
+  path.resolve(WEB, '..', 'foresight-promotion-agency'),
+  path.resolve(WEB, '..', '..', 'foresight-promotion-agency'),
+].find((p) => fs.existsSync(p)) || path.resolve(WEB, '..', 'foresight-promotion-agency');
 
 test('[1] llms.txt, llms-full.txt & FAQ hide SAB street address, strip HomeGauge/asterisks & disambiguate FH brand', () => {
   const llms = fs.readFileSync(path.join(WEB, 'public', 'llms.txt'), 'utf8');
@@ -56,18 +59,40 @@ test('[3] 87-city pSEO database has zero stale prices, YouTube sameAs & unique n
   assert.ok(maxDup <= 2, `City Seasonal Tip boilerplate repeated ${maxDup} times across 87 cities`);
 });
 
-test('[4] FTC 16 CFR 465.2 compliance: zero synthetic Marcus Vance/Sarah Jenkins reviews, physical shipping, or fake $345 add-on schema across all layouts & hubs', () => {
+test('[4] FTC 16 CFR 465.2 & GSC Merchant Listings compliance: zero synthetic reviews, physical shipping/return markup, or Offer inside Product JSON-LD', () => {
+  const productFiles = [
+    ['service-city', 'app/services/[service]/[city]/page.js'],
+    ['service-hub', 'app/services/[service]/page.js'],
+    ['city-hub', 'app/service-areas/[city]/page.js'],
+    ['services-index', 'app/services/page.js'],
+    ['county-hub', 'app/service-areas/counties/[county]/page.js'],
+  ];
   const sc = fs.readFileSync(path.join(WEB, 'app/services/[service]/[city]/page.js'), 'utf8');
   const sh = fs.readFileSync(path.join(WEB, 'app/services/[service]/page.js'), 'utf8');
-  const ct = fs.readFileSync(path.join(WEB, 'app/service-areas/[city]/page.js'), 'utf8');
   const ly = fs.readFileSync(path.join(WEB, 'app/layout.js'), 'utf8');
+  const pm = fs.readFileSync(path.join(WEB, 'lib/pseoMetadata.js'), 'utf8');
   const nc = fs.readFileSync(path.join(WEB, 'next.config.mjs'), 'utf8');
-  for (const [name, src] of [['service-city', sc], ['service-hub', sh], ['city-hub', ct], ['layout', ly]]) {
+
+  for (const [name, rel] of [...productFiles, ['layout', 'app/layout.js'], ['pseoMetadata', 'lib/pseoMetadata.js']]) {
+    const src = fs.readFileSync(path.join(WEB, rel), 'utf8');
     assert.ok(!/Marcus Vance|Sarah Jenkins/.test(src), `${name} still contains synthetic review`);
-    assert.ok(!/OfferShippingDetails|ReturnByMail/.test(src), `${name} still contains physical shipping/return schema`);
+    assert.ok(!/OfferShippingDetails|ReturnByMail|hasMerchantReturnPolicy/.test(src), `${name} still contains physical shipping/return schema`);
   }
+
+  for (const [name, rel] of productFiles) {
+    const src = fs.readFileSync(path.join(WEB, rel), 'utf8');
+    const blockMatch = src.match(/const\s+(?:productJsonLd|productSchema)\s*=\s*\{([\s\S]*?)\n\s*\};/);
+    assert.ok(blockMatch, `${name} missing productJsonLd/productSchema block`);
+    const block = blockMatch[1];
+    assert.ok(block.includes('"@type": "Product"'), `${name} Product block missing @type Product`);
+    assert.ok(block.includes('"image":'), `${name} Product block missing image`);
+    assert.ok(block.includes('"reviewCount": "53"'), `${name} Product block missing reviewCount 53`);
+    assert.ok(!/"offers"\s*:|productOffer/.test(block), `${name} Product block must omit offers to prevent GSC Merchant Listings shipping/return warnings`);
+  }
+
   assert.ok(!sh.includes("|| ['345']"), 'service-hub must not fallback Call for Quote offers to 345');
   assert.ok(!sc.includes('buildServiceCityOfferSchema(serviceData, canonicalUrl, cityName, true)'));
+  assert.ok(!ly.includes('OfferShippingDetails') && !pm.includes('OfferShippingDetails'));
   assert.ok(nc.includes('/services/bmV3LWNvbn(.*)'), 'next.config.mjs must rescue truncated Base64 404 route');
 });
 

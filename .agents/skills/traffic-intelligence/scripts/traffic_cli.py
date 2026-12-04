@@ -144,6 +144,31 @@ def default_windows(window_days: int = 28) -> tuple[str, str, str, str]:
     return cur_start.isoformat(), cur_end.isoformat(), prev_start.isoformat(), prev_end.isoformat()
 
 
+def audit_pseo_folder_uniqueness(folder_path: str | Path, max_sample: int = 12) -> dict[str, Any]:
+    """Enforce Nov/Dec 2026 Core Update programmatic SEO gate (<30% unique = HARD_STOP, <40% = WARNING)."""
+    import re
+    folder = Path(folder_path).resolve()
+    files = [f for f in sorted(folder.glob("*.html")) if f.name.lower() != "index.html"]
+    sample = files[:max_sample]
+    if len(sample) < 2:
+        return {"folder": str(folder), "page_count": len(files), "verdict": "SKIP_UNDER_2_PAGES"}
+    parsed = []
+    for f in sample:
+        raw = f.read_text(encoding="utf-8", errors="ignore")
+        clean = re.sub(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+        words = re.findall(r"[a-z0-9$%]+", re.sub(r"<[^>]+>", " ", clean).lower())
+        parsed.append((f.name, words, set(words)))
+    boilerplate = set.intersection(*(p[2] for p in parsed))
+    avg_words = round(sum(len(p[1]) for p in parsed) / len(parsed), 1)
+    uniq_pcts = [round((1.0 - sum(1 for w in p[1] if w in boilerplate) / max(len(p[1]), 1)) * 100.0, 1) for p in parsed]
+    min_uniq = min(uniq_pcts)
+    verdict = "HARD_STOP_DOORWAY_RISK" if min_uniq < 30.0 else ("WARNING_THIN_PSEO" if (min_uniq < 40.0 or avg_words < 300) else "PASS")
+    return {
+        "folder": str(folder), "page_count": len(files), "sampled": len(sample),
+        "avg_body_words": avg_words, "min_unique_content_pct": min_uniq, "verdict": verdict,
+    }
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description="Antigravity $0 Cross-Source Traffic Intelligence CLI")
     p.add_argument("--workspace", default=".", help="Target venture workspace directory (Rule 8 isolated)")
@@ -168,6 +193,9 @@ def main() -> None:
     tri_p.add_argument("--window-days", type=int, default=28)
     tri_p.add_argument("--ntfy-topic", default="")
 
+    pseo_p = sub.add_parser("pseo-audit", help="Audit static programmatic HTML folder against <30%/<40% doorway gates")
+    pseo_p.add_argument("folder")
+
     args = p.parse_args()
     ws, db_path, cfg = resolve_venture_paths(args.workspace)
 
@@ -175,6 +203,11 @@ def main() -> None:
         print(json.dumps(run_doctor(ws), indent=2))
     elif args.cmd == "core-updates":
         print(json.dumps(fetch_core_updates_live(), indent=2))
+    elif args.cmd == "pseo-audit":
+        res = audit_pseo_folder_uniqueness(args.folder)
+        print(json.dumps(res, indent=2))
+        if res.get("verdict") == "HARD_STOP_DOORWAY_RISK":
+            sys.exit(2)
     elif args.cmd == "pagespeed":
         snap = fetch_pagespeed_live(args.url, strategy=args.strategy)
         AnalyticsStore(db_path).upsert_psi_snapshot(snap, source_url=snap["source_url"])

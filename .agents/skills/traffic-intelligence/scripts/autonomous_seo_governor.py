@@ -144,6 +144,15 @@ def run_governor_cycle(
             win = 28 if age_days >= 28 else 14
             did_checks.append(analyzer.verify_experiment_did(int(exp["id"]), window_days=win))
 
+    latest_completed_title = next(
+        (u["title"] for u in core.get("recent_ranking_updates", []) if u.get("end")),
+        "Google core update",
+    )
+    feedback_packet = (
+        analyzer.generate_gsc_ranking_feedback_packet(diag, update_title=latest_completed_title)
+        if core["edit_mode"] == "NORMAL"
+        else None
+    )
     triage_text = format_numbered_triage(diag, core)
     brief = {
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
@@ -155,10 +164,13 @@ def run_governor_cycle(
         "protected_top_urls": protected_urls,
         "priority_internal_link_targets": deep_money_targets or diag["starving_money_pages"][:10],
         "safe_topic_gaps": safe_topic_gaps,
+        "complex_query_opportunities": diag.get("complex_query_opportunities", {}),
+        "ai_referral_velocity": diag.get("ai_referral_velocity", {}),
         "url_intent_mismatches": diag["url_intent_mismatches"][:15],
         "leaky_funnel_pages": diag["leaky_traffic_pages"][:10],
         "cannibalization_alerts": diag["cannibalization"][:10],
         "aio_ctr_compressed_queries": diag["climbed_rank_lost_clicks"][:10],
+        "gsc_ranking_feedback_packet": feedback_packet,
         "experiment_did_verifications": did_checks,
         "staged_human_triage": triage_text,
     }

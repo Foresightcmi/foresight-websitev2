@@ -138,16 +138,21 @@ class AnalyticsStore:
 
     def upsert_ga4_rows(self, rows: list[dict[str, Any]], source_url: str) -> int:
         retrieved = self._today()
-        payload = []
+        agg: dict[tuple[str, str], list[Any]] = {}
         for r in rows:
+            dt_s = str(r["date"])[:10]
             u = normalize_url(str(r.get("landing_page") or r.get("url") or "/"))
-            payload.append((
-                str(r["date"])[:10], u, extract_template_cohort(u), extract_locale(u),
-                int(r.get("sessions", 0)), int(r.get("engaged_sessions", 0)),
-                float(r.get("key_events", 0)), float(r.get("revenue", 0.0)),
-                int(r.get("call_clicks", 0)), int(r.get("ai_assistant_sessions", 0)),
-                source_url, retrieved,
-            ))
+            key = (dt_s, u)
+            if key not in agg:
+                agg[key] = [dt_s, u, extract_template_cohort(u), extract_locale(u), 0, 0, 0.0, 0.0, 0, 0, source_url, retrieved]
+            cur = agg[key]
+            cur[4] += int(r.get("sessions", 0))
+            cur[5] += int(r.get("engaged_sessions", 0))
+            cur[6] += float(r.get("key_events", 0))
+            cur[7] += float(r.get("revenue", 0.0))
+            cur[8] += int(r.get("call_clicks", 0))
+            cur[9] += int(r.get("ai_assistant_sessions", 0))
+        payload = [tuple(v) for v in agg.values()]
         with self._conn() as con:
             con.executemany(
                 """INSERT INTO ga4_daily VALUES (?,?,?,?,?,?,?,?,?,?,?,?)

@@ -1,52 +1,52 @@
-# 🚀 Foresight LinkedIn Growth Engine: Post #4
+# 🚀 Foresight LinkedIn Growth Engine: Post #6
 
-**Schedule Slot:** Thursday - Deposit (The Georgia Red Clay Enemy) (10:00 AM Weekday Cadence)  
+**Schedule Slot:** Monday - Deposit (The Odorless Killer Enemy) (10:00 AM Weekday Cadence)  
 **Strategy Type:** DEPOSIT (4:1 Value Deposit (Against The Enemy))  
-**Topic:** Atlanta Foundation & Crawlspace Inspection: Hydrostatic Red Clay Deflection  
-**Image Asset:** `https://www.fhinspectionsatl.com/images/crawlspace-inspection.webp`  
-**Generated At:** 2026-12-01T07:11:12.959Z  
+**Topic:** Atlanta Radon Testing (Call for Quote): Silent Radon Spike in Alpharetta  
+**Image Asset:** `https://www.fhinspectionsatl.com/images/radon-testing-banner.webp`  
+**Generated At:** 2026-12-03T18:24:17.453Z  
 
 ---
 
 ## 📱 Mobile Above-The-Fold Preview (Before "...see more")
 ```text
-Atlanta Foundation & Crawlspace Inspection: Georgia red clay looks solid until it drinks 1,000 gallons of rain.
+Atlanta Radon Testing (Call for Quote): This 2023 home on a hill in Alpharetta tested at nearly 3X the EPA action limit.
 
-Then it acts like an expanding hydraulic jack against your basement walls.
+The buyer assumed high elevation meant zero environmental risk.
 
-Last w... [see more]
+We place... [see more]
 ```
 
 ---
 
 ## ✍️ Full Post Text (Copy & Paste to LinkedIn)
 ```text
-Atlanta Foundation & Crawlspace Inspection: Georgia red clay looks solid until it drinks 1,000 gallons of rain.
+Atlanta Radon Testing (Call for Quote): This 2023 home on a hill in Alpharetta tested at nearly 3X the EPA action limit.
 
-Then it acts like an expanding hydraulic jack against your basement walls.
+The buyer assumed high elevation meant zero environmental risk.
 
-Last week in Marietta, a buyer was told 'that small hairline crack is just settling.'
+We placed our continuous electronic radon monitor in the basement for 48 hours.
 
-We put laser levels and digital moisture meters on the stem wall.
+The reading came back at 11.4 pCi/L.
 
-The foundation wall was deflecting inward by 1.75 inches.
+The EPA action guideline is 4.0 pCi/L.
 
-Hydrostatic clay pressure had sheared the mortar joints below the grade.
+11.4 pCi/L is equivalent to smoking half a pack of cigarettes inside the home every day.
 
-Cost to install carbon fiber reinforcement straps: $16,500.
+North Georgia sits on granite bedrock loaded with decaying uranium.
 
-Hairline cracks are rarely 'just settling' in Atlanta's Piedmont soil.
+You cannot smell radon. You cannot see it. You cannot taste it.
 
-Always measure the deflection before your due diligence expires.
+The seller paid $1,800 to install an active sub-slab mitigation system before closing.
 
-Building science doesn't guess.
+Never waive an environmental radon screen in North Metro Atlanta.
 ```
 
 ---
 
 ## 💬 First Comment (Drop Immediately After Posting)
 ```text
-Read our building science guide on Georgia clay & foundations: https://www.fhinspectionsatl.com/blog/crawlspace-moisture-silent-threat-georgia-foundations
+Learn about EPA Radon Zone 1 risks & 48-hour continuous electronic testing (Call for Quote): https://www.fhinspectionsatl.com/services/radon-testing
 ```
 
 ---

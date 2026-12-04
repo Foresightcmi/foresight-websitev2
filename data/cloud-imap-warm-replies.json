@@ -27,9 +27,72 @@
     "auricpbasmund@gmail.com|Re: Google Analytics",
     "newsletters@clark.com|Warning: Mystery Amazon deliveries, How often you should re-shop your",
     "aws-marketing-email-replies@amazon.com|Watch AWS re:Invent live this week",
-    "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!"
+    "hannah.tipping@danads.se|Re: Welcome to Zillow Media Manager!",
+    "rehab@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+    "brandy.wozniak@gwinnettcounty.com|=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+    "brandy.wozniak@gwinnettcounty.com|RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
+    "scott.ford@trunorthpest.com|Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
+    "ltgates2012@gmail.com|Re: Your Home Inspection has been Scheduled - Action Required",
+    "elizabethcadenhead@dorseyalston.com|Re: 2-Inspector CMI Team + Day-1 SUPRA Access for Dorsey Alston",
+    "hutchings26@aol.com|Re: Eli Hutchings     (TEXT)",
+    "info@taxesdavid.com|Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and",
+    "aws-marketing-email-replies@amazon.com|Find out what everyone is still talking about from re:Invent"
   ],
   "recentReplies": [
+    {
+      "email": "aws-marketing-email-replies@amazon.com",
+      "subject": "Find out what everyone is still talking about from re:Invent",
+      "snippet": "-ID: <010001a2424d11af-5a43fe2e-fb5d-44ce-a47a-8a39805ed061-000000@email.amazonses.com> Subject: Find out what everyone is still talking about from re:Invent ) A4 OK Success",
+      "detectedAt": "2026-12-04T21:30:22.748Z"
+    },
+    {
+      "email": "info@taxesdavid.com",
+      "subject": "Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and",
+      "snippet": "essage-ID: <CAAXSg_Vk0NAZQNY0YQEAozD=hej3WQCK3pQbPxY2w-wV1fQc1Q@mail.gmail.com> Subject: Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and first opening? )",
+      "detectedAt": "2026-12-04T21:30:22.466Z"
+    },
+    {
+      "email": "hutchings26@aol.com",
+      "subject": "Re: Eli Hutchings     (TEXT)",
+      "snippet": "SAGE-ID)] {145} From: Eli Hutchings <hutchings26@aol.com> Message-ID: <618227908.828195.1796368525738@mail.yahoo.com> Subject: Re: Eli Hutchings (TEXT) ) A4 OK Success",
+      "detectedAt": "2026-12-04T09:14:16.685Z"
+    },
+    {
+      "email": "elizabethcadenhead@dorseyalston.com",
+      "subject": "Re: 2-Inspector CMI Team + Day-1 SUPRA Access for Dorsey Alston",
+      "snippet": "ubject: Re: 2-Inspector CMI Team + Day-1 SUPRA Access for Dorsey Alston Realtors Buyers Message-ID: <607987EC-160E-4D94-AC61-053C57AAF331@dorseyalston.com> ) A4 OK Success",
+      "detectedAt": "2026-12-03T17:24:00.739Z"
+    },
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Your Home Inspection has been Scheduled - Action Required",
+      "snippet": "ates2012@gmail.com> Message-ID: <CAGhYXGMPpX-5gByWCPN-=KBW_r27uGHRK7DoKfprwqrWSbqe5Q@mail.gmail.com> Subject: Re: Your Home Inspection has been Scheduled - Action Required )",
+      "detectedAt": "2026-12-03T15:54:38.160Z"
+    },
+    {
+      "email": "scott.ford@trunorthpest.com",
+      "subject": "Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
+      "snippet": "<scott.ford@trunorthpest.com> Subject: Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way Message-Id: <2DE54767-38E7-466B-847D-08701F53195A@trunorthpest.com> )",
+      "detectedAt": "2026-12-03T15:54:37.974Z"
+    },
+    {
+      "email": "brandy.wozniak@gwinnettcounty.com",
+      "subject": "RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
+      "snippet": "Homestretch Inspection Opportunity: 4153 Potomac Walk Court, Loganville GA Message-ID: <FT1PR09MB135455D0B057F199AD4C94586F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:59.018Z"
+    },
+    {
+      "email": "brandy.wozniak@gwinnettcounty.com",
+      "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+      "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB135451E5E057C4B1324767CF7F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:58.859Z"
+    },
+    {
+      "email": "rehab@gwinnettcounty.com",
+      "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
+      "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB13545E1D4F20F292F84DE94EAF04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-02T11:50:58.623Z"
+    },
     {
       "email": "hannah.tipping@danads.se",
       "subject": "Re: Welcome to Zillow Media Manager!",

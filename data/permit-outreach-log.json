@@ -1,5 +1,44 @@
 [
   {
+    "recordId": "JCK-BLDR-26-0394",
+    "recipientName": "KERRI BRIANT PEEK",
+    "recipientEmail": "kpeek@empirehomes.com",
+    "address": "108 Lyric Lane, Johns Creek, GA",
+    "jobValue": 373330,
+    "subject": "Independent pre-drywall & new construction inspection for 108 Lyric Lane - Foresight Home Inspections",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/JCK-BLDR-26-0394.html",
+    "messageId": "<6abd8c9d-34bb-6425-79b6-304f72267b9f@foresightcmi.com>",
+    "status": "SENT",
+    "dispatchedAt": "2026-12-04T21:56:28.817Z",
+    "inspectionTarget": "Optional Construction Inspection (Pre-Drywall from $275)"
+  },
+  {
+    "recordId": "ALP-BR260016",
+    "recipientName": "Argosy Lot 41",
+    "recipientEmail": "stesfa@empirehomes.com",
+    "address": "467 Argosy Park Circle, Alpharetta, GA, 30005",
+    "jobValue": 275000,
+    "subject": "Independent pre-drywall & new construction inspection for 467 Argosy Park Circle, Alpharetta, GA, 30005 - Foresight Home Inspections",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/ALP-BR260016.html",
+    "messageId": "<fbfed418-b85b-946a-d7a2-8c40b9bc06fa@foresightcmi.com>",
+    "status": "SENT",
+    "dispatchedAt": "2026-12-03T16:28:19.753Z",
+    "inspectionTarget": "Optional Construction Inspection (Pre-Drywall from $275)"
+  },
+  {
+    "recordId": "DKB-3191003",
+    "recipientName": "DEXTER B BANKS",
+    "recipientEmail": "dexman6253@gmail.com",
+    "address": "4035 SMITHFIELD LN, DeKalb County, GA",
+    "jobValue": 7200,
+    "subject": "Independent pre-drywall & new construction inspection for 4035 SMITHFIELD LN - Foresight Home Inspections",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/DKB-3191003.html",
+    "messageId": "<00f142ec-9e4d-b509-5ef2-42fbd1f8ac70@foresightcmi.com>",
+    "status": "SENT",
+    "dispatchedAt": "2026-12-03T16:27:58.718Z",
+    "inspectionTarget": "Optional Construction Inspection (Pre-Drywall from $275)"
+  },
+  {
     "recordId": "ALP-BR250640",
     "recipientName": "295 Karen Drive Building Permit",
     "recipientEmail": "andrea@armontre.com",

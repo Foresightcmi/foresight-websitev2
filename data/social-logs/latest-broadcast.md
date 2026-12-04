@@ -1,9 +1,9 @@
-# 📣 Active Multi-Channel Broadcast: Post #4
-**Title:** EPA Radon Zone 1 Warning for North Metro Atlanta  
-**Topic:** Radon Testing Add-On  
-**Generated At:** 2026-12-01T07:11:12.930Z  
-**Target Booking Link:** [https://www.fhinspectionsatl.com/services/radon-testing](https://www.fhinspectionsatl.com/services/radon-testing)  
-**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/radon-testing-banner.webp](https://www.fhinspectionsatl.com/images/radon-testing-banner.webp)  
+# 📣 Active Multi-Channel Broadcast: Post #6
+**Title:** 4K Aerial Drone Roof Diagnostics Included Free  
+**Topic:** 4K Aerial Drone Roof Scans  
+**Generated At:** 2026-12-03T18:24:17.405Z  
+**Target Booking Link:** [https://www.fhinspectionsatl.com/quote](https://www.fhinspectionsatl.com/quote)  
+**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/drone-2.webp](https://www.fhinspectionsatl.com/images/drone-2.webp)  
 **Webhook Status:** `skipped`
 
 ---
@@ -12,22 +12,24 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-Did you know that Fulton, DeKalb, Cobb, Gwinnett, and Cherokee counties sit squarely inside EPA Radon Zone 1?
+When a solo inspector arrives at a steep 2-story roof in Atlanta, what happens? Most mark the roof as 'Viewed from ground with binoculars', leaving you blind to hidden roof damage.
 
-This means homes have a high predicted average indoor radon screening level above the EPA action guideline of 4.0 pCi/L.
+At Foresight Home Inspections:
+• 4K Aerial Drone Roof Scans are INCLUDED FREE on every full inspection.
+• We capture 4K ultra-high-definition imaging of every roof plane, chimney cap, and plumbing penetration.
+• Two Certified Inspectors on every job.
+• Up to $35,000 in Combined Warranty & Guarantee Protection included.
 
-Radon is an odorless, invisible, radioactive gas produced by the natural decay of Georgia granite bedrock. It is the #1 cause of lung cancer among non-smokers.
+Don't buy a home with an uninspected roof. Choose the thoroughness your investment deserves.
 
-Foresight Home Inspections deploys calibrated 48-hour continuous electronic radon monitors that capture hourly air samples, pressure readings, and tamper sensor data.
+Serving Atlanta, Alpharetta, Sandy Springs, Marietta, Decatur, and 87+ Georgia cities.
 
-Call 678-480-2110 for a quote to add EPA certified radon gas testing to your Atlanta home inspection package.
-
-Call 678-480-2110 or book online 24/7.
+Call 678-480-2110 or get your instant quote online 24/7.
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
-**Link:** https://www.fhinspectionsatl.com/services/radon-testing  
-**Photo:** Attach `https://www.fhinspectionsatl.com/images/radon-testing-banner.webp`
+**Link:** https://www.fhinspectionsatl.com/quote  
+**Photo:** Attach `https://www.fhinspectionsatl.com/images/drone-2.webp`
 
 ---
 
@@ -35,24 +37,24 @@ Call 678-480-2110 or book online 24/7.
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-EPA Zone 1 Alert: Why Radon Testing is Non-Negotiable in North Georgia ☢️🏡
+When a solo inspector arrives at a steep 2-story roof in Atlanta, what happens? 🚁👀
 
-Did you know that Fulton, Cobb, Gwinnett, Cherokee, and DeKalb counties sit in EPA Radon Zone 1?
+Most inspectors mark the roof section as "Viewed from ground with binoculars" or "Too steep to inspect safely", leaving you completely blind to damaged architectural shingles, missing valley flashings, and cracked plumbing boots.
 
-This means indoor radon screening levels frequently exceed the EPA action limit of 4.0 pCi/L.
+At Foresight Home Inspections:
+✅ 4K Aerial Drone Roof Scans are INCLUDED FREE on every full inspection.
+✅ We capture 4K ultra-high-definition imaging of every roof plane, chimney cap, and plumbing penetration.
+✅ Two Certified Inspectors on every job.
+✅ Up to $35,000 in Combined Warranty & Guarantee Protection included ($0 deductible).
 
-Because radon is completely odorless, tasteless, and invisible, you cannot detect it without specialized diagnostic equipment. It is the leading cause of lung cancer in non-smokers, responsible for over 21,000 deaths annually in the U.S.
-
-Foresight deploys professional 48-hour continuous electronic monitors that track radon levels hourly with precision digital reporting.
-
-Call (678) 480-2110 for a quote to add professional radon testing to your home inspection package today.
+Don’t buy a home with an uninspected roof. Choose the technology and thoroughness your investment deserves.
 
 "Hindsight is expensive... Choose Foresight!"
 
-👉 Learn more & book your test online:
-https://www.fhinspectionsatl.com/services/radon-testing
+👉 Get your instant price online 24/7:
+https://www.fhinspectionsatl.com/quote
 
-#RadonTesting #AtlantaRealEstate #HomeSafety #EPAZone1 #AtlantaHomes #CertifiedMasterInspector
+#DroneRoofInspection #AtlantaHomeInspection #RoofingInspection #CertifiedMasterInspector #ForesightHomeInspections
 ```
 
 ---
@@ -61,23 +63,23 @@ https://www.fhinspectionsatl.com/services/radon-testing
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-Atlanta Radon Testing (Call for Quote): Environmental due diligence is a critical component of residential and commercial property risk management in Georgia. The Piedmont geological province across North Metro Atlanta features extensive granite bedrock formations (e.g., Stone Mountain and Lithonia granite gneiss) containing natural uranium deposits that decay into Radium-226 and gaseous Radon-222.
+Atlanta Drone Roof Inspection: Steep roof pitches and 3-story eaves represent one of the highest liability zones in Georgia real estate due diligence. Steep pitches (>8/12), 3-story eaves, and wet weather frequently force solo inspectors to disclaim the roof covering under standard SOP exclusions ('Viewed from ground level with binoculars').
 
-As a result, counties including Fulton, Gwinnett, Cobb, DeKalb, and Cherokee are classified as EPA Zone 1 (predicted indoor screening average >4.0 pCi/L).
+This creates unacceptable risk exposure for buyers and investors. Compromised step flashings, hail bruising, unsealed pipe boots, and deteriorated chimney crowns are nearly impossible to assess accurately from the street.
 
-Foresight Home Inspections utilizes state-of-the-art continuous electronic radon monitors (CRM) operating on 48-hour protocols. Our devices measure:
-• Hourly Radon Concentrations (pCi/L)
-• Barometric Pressure Fluctuations
-• Temperature & Relative Humidity Controls
-• Anti-Tamper Accelerometer Logging
+Foresight Home Inspections integrates 4K Aerial Drone Telemetry and 4K optical telemetry standard across all property inspections:
+• Sub-millimeter Shingle Defect Resolution
+• Chimney Crown, Spark Arrestor & Counter-Flashing Inspection
+• Gutter Slope & Hidden Eaves Flashing Verification
+• High-Definition Aerial Video Delivered Inside the Report
 
-Accurate radon data during the due diligence window enables buyer agents to request seller-paid active soil depressurization (radon mitigation) systems ($1,200 to $2,500 value) prior to closing.
+All inspection packages include our Two-Inspector Protocol and up to $35,000 in combined warranty protection.
 
-Review our radon diagnostic standards:
-https://www.fhinspectionsatl.com/services/radon-testing
+Explore our inspection standards:
+https://www.fhinspectionsatl.com/quote
 
-#EnvironmentalDueDiligence #RadonTesting #BuildingSafety #AtlantaRealEstate #CommercialRealEstate #RiskMitigation
+#AviationInTech #DroneSurvey #RealEstateTech #BuildingDiagnostics #CommercialInspection #AssetManagement
 ```
 
 ---
-*Next post in rotation:* **Post #5: "11-Month Builder Warranty Expiration Alert"**
+*Next post in rotation:* **Post #7: "Up to $35,000 in Combined Warranty & Guarantee Protection"**

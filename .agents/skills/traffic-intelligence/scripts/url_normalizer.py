@@ -6,7 +6,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit
 STRIP_QUERY_PARAMS = {
     "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
     "utm_id", "gclid", "gbraid", "wbraid", "fbclid", "msclkid", "srsltid",
-    "mc_cid", "mc_eid", "_ga", "_gl", "ref",
+    "googsrc", "mc_cid", "mc_eid", "_ga", "_gl", "ref",
 }
 
 KNOWN_LOCALES = {

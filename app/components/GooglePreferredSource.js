@@ -100,7 +100,7 @@ export default function GooglePreferredSource({
             <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
           </svg>
           <span style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0f172a', letterSpacing: '-0.01em' }}>
-            {customTitle || 'Prefer Foresight in Your Google AI Search Results'}
+            {customTitle || 'Add Foresight to Your Google Search Favorites'}
           </span>
         </div>
 
@@ -113,7 +113,7 @@ export default function GooglePreferredSource({
         }}>
           {customText || (
             <>
-              Click below to make Foresight Home Inspections a preferred source in your <strong>Google AI search results</strong>. You will see our certified home inspection guides and due diligence advisories prioritized whenever you search for property diagnostics, contract rights, or Atlanta real estate topics.
+              Save Foresight Home Inspections to your <strong>Google Search Favorites &amp; Preferred Sources</strong>. Google prioritizes your saved sources across personalized Search, AI Mode, and Discover whenever you research Atlanta home inspections, builder warranties, or due diligence.
             </>
           )}
         </p>
