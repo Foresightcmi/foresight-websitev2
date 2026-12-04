@@ -38,15 +38,18 @@ const SLUG_TO_CITY_LABEL = Object.entries(METRO_ATLANTA_SLUGS).reduce((acc, [lab
   return acc;
 }, {});
 
+const formatSlugLabel = (slug) => slug.replace(/-/g, ' ').trim();
+
 export default function GeoCityClientUpdater() {
   const pathname = usePathname();
 
   useEffect(() => {
-    const applyCity = (cityObj) => {
+    const applyLocation = ({ label, href }) => {
       const pill = document.getElementById('geo-trust-city-pill');
-      if (pill && cityObj?.slug && cityObj?.name) {
-        pill.setAttribute('href', `/service-areas/${cityObj.slug}`);
-        pill.textContent = `ACTIVE IN ${cityObj.name.toUpperCase()}, GA \u2192`;
+      const labelEl = document.getElementById('geo-trust-city-label') || pill;
+      if (pill && labelEl && href && label) {
+        pill.setAttribute('href', href);
+        labelEl.textContent = label;
       }
     };
 
@@ -54,40 +57,69 @@ export default function GeoCityClientUpdater() {
       const segments = pathname.split('/').filter(Boolean);
       const routeCitySlug =
         (segments[0] === 'services' && segments.length === 3 ? segments[2] : null) ||
-        (segments[0] === 'service-areas' && segments.length === 2 ? segments[1] : null);
+        (segments[0] === 'service-areas' && segments.length === 2 && segments[1] !== 'counties' ? segments[1] : null);
       if (routeCitySlug && SLUG_TO_CITY_LABEL[routeCitySlug]) {
-        applyCity({ name: SLUG_TO_CITY_LABEL[routeCitySlug], slug: routeCitySlug });
+        applyLocation({
+          label: `ACTIVE IN ${SLUG_TO_CITY_LABEL[routeCitySlug].toUpperCase()}, GA \u2192`,
+          href: `/services/buyer-inspection/${routeCitySlug}`,
+        });
+        return;
+      }
+      if (segments[0] === 'service-areas' && segments[1] === 'counties' && segments[2]) {
+        applyLocation({
+          label: `ACTIVE IN ${formatSlugLabel(segments[2]).toUpperCase()}, GA \u2192`,
+          href: `/service-areas/counties/${segments[2]}`,
+        });
+        return;
+      }
+      if (segments[0] === 'neighborhoods' && segments[1]) {
+        applyLocation({
+          label: `ACTIVE IN ${formatSlugLabel(segments[1]).toUpperCase()} \u2192`,
+          href: `/neighborhoods/${segments[1]}`,
+        });
         return;
       }
     }
 
     try {
-      const cached = sessionStorage.getItem('foresight_geo_city');
+      const cached = sessionStorage.getItem('foresight_geo_city_v2');
       if (cached) {
-        applyCity(JSON.parse(cached));
+        applyLocation(JSON.parse(cached));
         return;
       }
     } catch {}
 
+    if (typeof navigator !== 'undefined' && /Googlebot|bingbot|bot|crawl|spider|slurp|lighthouse|pagespeed|headless/i.test(navigator.userAgent || '')) {
+      return;
+    }
+
+    let cancelled = false;
     const fetchLocation = async () => {
       try {
         const res = await fetch('/api/geo');
-        if (!res.ok) return;
+        if (!res.ok || cancelled) return;
         const data = await res.json();
         if (data && data.region === 'GA' && data.city) {
           const rawCity = data.city.toLowerCase().replace(/%20/g, ' ').replace(/-/g, ' ').trim();
           const slug = METRO_ATLANTA_SLUGS[rawCity];
-          if (slug) {
-            const matched = { name: rawCity, slug };
-            applyCity(matched);
-            try { sessionStorage.setItem('foresight_geo_city', JSON.stringify(matched)); } catch {}
+          if (slug && !cancelled) {
+            const matched = {
+              label: `ACTIVE IN ${rawCity.toUpperCase()}, GA \u2192`,
+              href: `/services/buyer-inspection/${slug}`,
+            };
+            applyLocation(matched);
+            try { sessionStorage.setItem('foresight_geo_city_v2', JSON.stringify(matched)); } catch {}
           }
         }
       } catch {}
     };
 
-    const timer = setTimeout(fetchLocation, 8500);
-    return () => clearTimeout(timer);
+    if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+      const idleId = window.requestIdleCallback(fetchLocation, { timeout: 1200 });
+      return () => { cancelled = true; window.cancelIdleCallback(idleId); };
+    }
+    const timer = setTimeout(fetchLocation, 900);
+    return () => { cancelled = true; clearTimeout(timer); };
   }, [pathname]);
 
   return null;

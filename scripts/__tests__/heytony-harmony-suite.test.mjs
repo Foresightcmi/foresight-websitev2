@@ -38,11 +38,22 @@ test('[2] All published blog posts have contextual /services/ money links + exte
 
 test('[3] Striking-Distance Engine enforces Top-3 Freeze Lock + HeyTony AIO/Three-Kings scoring', () => {
   const qPath = path.join(ROOT, 'data', 'striking-distance-queue.json');
+  const gscPath = path.join(ROOT, 'data', 'analytics', 'gsc-query-page-latest.json');
   assert.ok(fs.existsSync(qPath));
   const q = JSON.parse(fs.readFileSync(qPath, 'utf8'));
-  assert.ok(Number(q.freezeLockedTop3Count) >= 100, 'Must freeze-lock 100+ Pos <=3.9 GSC winners');
+  const gscRaw = JSON.parse(fs.readFileSync(gscPath, 'utf8'));
+  const gscRows = gscRaw.rows || gscRaw.queryPageRows || (Array.isArray(gscRaw) ? gscRaw : []);
+  const liveTop3Count = gscRows.filter((r) => Number(r.position || 99) <= 3.9 && Number(r.impressions || 0) >= 5).length;
+  assert.equal(Number(q.freezeLockedTop3Count), liveTop3Count, `Must freeze-lock 100% of live Pos <=3.9 GSC winners (expected ${liveTop3Count}, got ${q.freezeLockedTop3Count})`);
+  assert.ok(Number(q.freezeLockedTop3Count) > 0, 'Must freeze-lock active Pos <=3.9 GSC winners');
   assert.ok(Array.isArray(q.freezeLockedUrls) && q.freezeLockedUrls.length > 0);
   assert.ok(q.opportunities.length > 0);
+  const frozenSet = new Set(q.freezeLockedUrls);
+  for (const opp of q.opportunities) {
+    if (frozenSet.has(opp.targetPage) || opp.targetPage.startsWith('/service-areas/')) {
+      assert.equal(opp.heytonyAudit?.titleH1Frozen, true, `Frozen URL ${opp.targetPage} must set titleH1Frozen=true`);
+    }
+  }
   const sample = q.opportunities[0];
   assert.ok(sample.heytonyAudit, 'Opportunity must carry heytonyAudit object');
   assert.equal(typeof sample.heytonyAudit.titleH1Frozen, 'boolean');

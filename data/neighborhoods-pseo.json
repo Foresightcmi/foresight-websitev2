@@ -26,7 +26,11 @@
         "description": "Dense lath-and-plaster walls can mask slow roof and chimney leaks. Our calibrated infrared thermal cameras scan wall cavities to pinpoint hidden moisture intrusion behind vintage trim and historic chimneys."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "termite-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "What are the most common inspection findings in Inman Park historic homes?",
@@ -70,14 +74,18 @@
       },
       {
         "title": "Subterranean Termite Vulnerability",
-        "description": "Georgia red clay combined with damp crawlspaces creates prime termite habitat. Foresight provides Official Georgia Wood Infestation Clearance Reports (WDO) on every qualifying inspection."
+        "description": "Georgia red clay combined with damp crawlspaces creates prime termite habitat. Foresight coordinates Official Georgia Wood Destroying Organism (WDO) clearance inspections — Call (678) 480-2110 for Quote."
       }
     ],
-    "recommendedServices": ["termite-inspection", "sewer-scope-inspection", "radon-testing"],
+    "recommendedServices": [
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "Are crawlspace issues common in Grant Park?",
-        "answer": "Yes. Over 65% of Grant Park homes have crawlspace foundations. Common findings include inadequate vapor barriers, missing crawlspace ventilation, wood-destroying insect damage, and uninsulated subflooring."
+        "answer": "Yes. Many Grant Park homes sit on crawlspace foundations. Common findings include inadequate vapor barriers, missing crawlspace ventilation, wood-destroying insect damage, and uninsulated subflooring."
       },
       {
         "question": "Do your inspectors check unpermitted basement finishes in Grant Park?",
@@ -85,11 +93,11 @@
       },
       {
         "question": "Can infrared thermal imaging detect hidden plumbing leaks in Grant Park bungalows?",
-        "answer": "Absolutely. Our infrared thermal cameras detect subtle temperature differentials caused by moisture behind tile tub surrounds, beneath toilet seals, and inside ceiling drywall."
+        "answer": "Yes. Our infrared thermal cameras detect subtle temperature differentials caused by moisture behind tile tub surrounds, beneath toilet seals, and inside ceiling drywall."
       },
       {
-        "question": "What is included with Foresight's $10,000 Master Warranty in Grant Park?",
-        "answer": "Every full single-family home buyer inspection includes $10,000 in aggregate post-closing warranty protection ($0 deductible) covering major appliances, structural framing, HVAC, electrical, plumbing, mold remediation, and roof leak repairs for 90 days from closing."
+        "question": "What warranty protection comes with a Foresight inspection in Grant Park?",
+        "answer": "Every full single-family buyer inspection includes $35,000 in combined protection ($10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee). Ask us for the coverage sheet before closing so you know exactly which post-closing repairs qualify."
       }
     ]
   },
@@ -101,7 +109,7 @@
     "type": "Historic & Walkable Enclave",
     "tagline": "Master-Level Inspections for Craftsman Bungalows & Modern Infill in VaHi",
     "era": "1920s – 1950s (Plus Modern Infill)",
-    "intro": "Virginia-Highland (VaHi) is one of Atlanta's most coveted Intown neighborhoods, boasting picturesque 1920s bungalows, English vernacular revivals, and high-end modern custom builds. Whether evaluating a century-old bungalow or a multimillion-dollar new build, Foresight's dual-inspector team delivers the precise technical reporting needed to negotiate effectively.",
+    "intro": "Virginia-Highland (VaHi) is one of Atlanta's most loved Intown neighborhoods, with picturesque 1920s bungalows, English vernacular revivals, and high-end modern custom builds. Whether evaluating a century-old bungalow or a multimillion-dollar new build, Foresight's dual-inspector team delivers the precise technical reporting needed to negotiate effectively.",
     "keyDefects": [
       {
         "title": "Aluminum Branch Circuit Wiring in Mid-Century Renovations",
@@ -120,7 +128,11 @@
         "description": "Multi-story historic home additions often suffer from poorly balanced HVAC airflow, inadequate return duct sizing, and uneven upper-floor climate control."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "new-construction-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "new-construction-inspection"
+    ],
     "faqs": [
       {
         "question": "Is radon testing recommended in Virginia-Highland?",
@@ -132,7 +144,7 @@
       },
       {
         "question": "How fast do realtors and buyers receive reports in Virginia-Highland?",
-        "answer": "Guaranteed within 24 hours (usually same evening). This rapid turnaround is essential for navigating competitive 5-day Due Diligence windows in Virginia-Highland."
+        "answer": "Within 24 hours (usually same evening). This rapid turnaround is essential for navigating competitive 5-day Due Diligence windows in Virginia-Highland."
       },
       {
         "question": "Can I attend the inspection in Virginia-Highland?",
@@ -146,7 +158,7 @@
     "city": "Atlanta",
     "county": "DeKalb",
     "type": "Historic Estate District",
-    "tagline": "Elite Architectural & Mechanical Evaluations in Olmsted-Designed Druid Hills",
+    "tagline": "Careful Architectural & Mechanical Evaluations in Olmsted-Designed Druid Hills",
     "era": "1910s – 1950s",
     "intro": "Designed by legendary landscape architect Frederick Law Olmsted, Druid Hills is distinguished by its expansive parkways, historic stone estates, and stately architecture adjacent to Emory University. Inspecting properties of this scale requires advanced diagnostic equipment, deep understanding of historic materials, and multi-system mechanical expertise.",
     "keyDefects": [
@@ -167,7 +179,11 @@
         "description": "Druid Hills homes located in unincorporated DeKalb County must meet mandatory low-flow plumbing fixture conservation laws before property title transfer. We provide official compliance certificates."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "pool-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "pool-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you provide DeKalb County Low-Flow Plumbing Certificates in Druid Hills?",
@@ -193,7 +209,7 @@
     "city": "Atlanta",
     "county": "Fulton",
     "type": "Luxury Estate Enclave",
-    "tagline": "White-Glove Estate & Architectural Inspections for Buckhead's Premier Residences",
+    "tagline": "Careful Estate & Architectural Inspections for Buckhead's Sought-After Residences",
     "era": "1930s – Present (Custom Estates)",
     "intro": "Tuxedo Park and the greater Buckhead estate corridor represent the pinnacle of Atlanta luxury real estate. Sprawling multi-acre parcels, 6,000+ sq ft architectural masterworks, smart home automation, and heated resort-style pools require an inspection service that operates at a master-level benchmark. Foresight's Estate Tier delivers complete diagnostic thoroughness with CMI leadership.",
     "keyDefects": [
@@ -214,7 +230,11 @@
         "description": "Automated pool heaters, salt chlorinators, infinity edge weir walls, and underwater lighting require thorough safety and bonding evaluation according to APSP standards."
       }
     ],
-    "recommendedServices": ["pool-inspection", "sewer-scope-inspection", "radon-testing"],
+    "recommendedServices": [
+      "pool-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "What is included in Foresight's Estate & Luxury Tier in Buckhead?",
@@ -261,7 +281,11 @@
         "description": "Mid-century renovations in the neighborhood often installed Stab-Lok breakers that fail to trip during electrical overloads, posing recognized fire hazards."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "termite-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "Why is attic framing inspection critical in Candler Park bungalows?",
@@ -308,7 +332,11 @@
         "description": "Properties on Lake Windward require specialized evaluation of elevated deck ledger boards, joist hangers, and shoreline retaining structures."
       }
     ],
-    "recommendedServices": ["radon-testing", "pool-inspection", "termite-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "pool-inspection",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "Do Windward homes often have polybutylene piping?",
@@ -334,9 +362,9 @@
     "city": "Duluth",
     "county": "Gwinnett",
     "type": "Gated Golf & Country Club Community",
-    "tagline": "Executive Due Diligence Evaluations in Gwinnett's Premier TPC Golf Community",
+    "tagline": "Executive Due Diligence Evaluations in Gwinnett's Sought-After TPC Golf Community",
     "era": "1990s – 2010s",
-    "intro": "Sugarloaf Country Club is Gwinnett County's premier gated luxury development, built around the Greg Norman-designed TPC Sugarloaf golf course. Featuring sprawling custom estates, finished terrace levels, and resort amenities, Sugarloaf purchases require rigorous, CMI-led inspection to protect high-value capital investments.",
+    "intro": "Sugarloaf Country Club is Gwinnett County's well-known gated luxury development, built around the Greg Norman-designed TPC Sugarloaf golf course. Featuring sprawling custom estates, finished terrace levels, and resort amenities, Sugarloaf purchases require rigorous, CMI-led inspection to protect high-value capital investments.",
     "keyDefects": [
       {
         "title": "Finished Terrace Level Moisture & Hydrostatic Infiltration",
@@ -355,7 +383,11 @@
         "description": "Custom outdoor kitchens, gas fire pits, and pool heating systems demand careful combustible gas leak detection and GFCI circuit verification."
       }
     ],
-    "recommendedServices": ["pool-inspection", "radon-testing", "sewer-scope-inspection"],
+    "recommendedServices": [
+      "pool-inspection",
+      "radon-testing",
+      "sewer-scope-inspection"
+    ],
     "faqs": [
       {
         "question": "How do your inspectors handle security clearance for Sugarloaf Country Club?",
@@ -402,7 +434,11 @@
         "description": "New construction homes in East Cobb often develop drywall settlement cracks, uninsulated attic baffles, and HVAC duct leaks before the 1-year builder warranty expires."
       }
     ],
-    "recommendedServices": ["radon-testing", "termite-inspection", "new-construction-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "termite-inspection",
+      "new-construction-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you perform 11-Month Builder Warranty inspections in East Cobb?",
@@ -414,7 +450,7 @@
       },
       {
         "question": "How quickly can you schedule an inspection in East Cobb?",
-        "answer": "With our dual-inspector team, we offer guaranteed 48-hour scheduling windows and 24-hour report delivery to keep your Due Diligence period protected."
+        "answer": "With our dual-inspector team, we usually offer 48-hour scheduling windows and 24-hour report delivery to keep your Due Diligence period protected."
       },
       {
         "question": "Do you check crawlspaces under older East Cobb homes?",
@@ -449,7 +485,11 @@
         "description": "Vintage double-hung windows often suffer from broken sash cords, glazing failure, and severe air infiltration detected by our infrared thermal imaging."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "termite-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "Why should I get a sewer scope in Peachtree Hills or Brookwood Hills?",
@@ -496,7 +536,11 @@
         "description": "Properties along the Decatur border in unincorporated DeKalb County require signed Low-Flow Plumbing Certificates (toilets 1.6 GPF max) before water service transfer."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "termite-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you issue signed DeKalb County Low-Flow Plumbing Certificates near Decatur?",
@@ -505,6 +549,14 @@
       {
         "question": "Do you perform 11-Month Builder Warranty inspections on new Decatur infill homes?",
         "answer": "Yes. Our two-inspector CMI team documents roof, stucco/hardie flashing, crawlspace, and HVAC defects before your 1-year builder warranty expires."
+      },
+      {
+        "question": "How much does an inspection cost for an Oakhurst or Winnona Park bungalow?",
+        "answer": "Single-family homes start From $345. Most bungalows here are 50 years or older and many sit over crawlspaces, so expect $75 for each of those that applies. Townhomes and condos start From $295."
+      },
+      {
+        "question": "Do big oaks in Decatur really damage sewer lines?",
+        "answer": "They can. Roots follow moisture into joints of old clay and cast iron laterals, which leads to slow drains and backups. A camera scope before closing shows the line condition. Call (678) 480-2110 for Quote."
       }
     ]
   },
@@ -516,7 +568,7 @@
     "type": "Mid-Century Custom Estates & Granite Ridge Subdivisions",
     "tagline": "Comprehensive Structural, Radon & Low-Flow Inspections Across Tucker, Stone Mountain & Brookhaven",
     "era": "1950s – 1990s (Plus New Townhomes)",
-    "intro": "Stretching from Lavista Park and Briarmoor Manor to the wooded acre lots of Smoke Rise in Tucker and Stone Mountain, East DeKalb's premier neighborhoods sit directly atop the Lithonia-Stone Mountain granite formation. Proper due diligence demands granite-zone radon monitoring, mid-century electrical panel evaluations, and DeKalb watershed compliance.",
+    "intro": "Stretching from Lavista Park and Briarmoor Manor to the wooded acre lots of Smoke Rise in Tucker and Stone Mountain, East DeKalb's long-loved neighborhoods sit directly atop the Lithonia-Stone Mountain granite formation. Proper due diligence demands granite-zone radon monitoring, mid-century electrical panel evaluations, and DeKalb watershed compliance.",
     "keyDefects": [
       {
         "title": "Stone Mountain Granite Bedrock Radon Gas",
@@ -535,7 +587,11 @@
         "description": "Wooded rolling lots in Smoke Rise and Lavista Park often channel surface runoff against CMU block foundation walls, causing efflorescence and hydrostatic moisture intrusion."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "termite-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "Why is radon testing essential in Tucker, Stone Mountain, and Lithonia?",
@@ -544,6 +600,14 @@
       {
         "question": "How fast are inspection reports delivered for Tucker and Stone Mountain buyers?",
         "answer": "Same-day digital reports with high-resolution photos, infrared thermal scans, and repair request summaries are delivered within 24 hours."
+      },
+      {
+        "question": "What do you look for in a mid-century Smoke Rise or LaVista Park panel?",
+        "answer": "We note the panel brand and age, check for Federal Pacific or Zinsco equipment that insurers often question, and look for double-tapped breakers, scorch marks, and missing grounding."
+      },
+      {
+        "question": "How much is a home inspection in Tucker or Stone Mountain?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and an unfinished basement or crawlspace adds $75. Licensed Georgia Realtors receive a $25 courtesy discount."
       }
     ]
   },
@@ -553,7 +617,7 @@
     "city": "Peachtree City",
     "county": "Fayette",
     "type": "Master-Planned Golf Cart & Lake Villages",
-    "tagline": "Buyer, Pre-Listing & 11-Month Warranty Inspections in Fayette County's Premier Villages",
+    "tagline": "Buyer, Pre-Listing & 11-Month Warranty Inspections in Fayette County's Sought-After Villages",
     "era": "1970s – Present (Master-Planned Villages)",
     "intro": "Peachtree City's five interconnected villages—Aberdeen, Braelin, Glenloch, Kedron, and Wilksmoor—feature over 100 miles of multi-use golf cart paths, lakes, and wooded subdivisions across Fayette County. Inspecting homes here requires attention to 1980s–1990s polybutylene plumbing, wooded crawlspace humidity, and 11-month builder warranties in newer Cresswind and Everton enclaves.",
     "keyDefects": [
@@ -574,7 +638,11 @@
         "description": "Newer communities in Peachtree City, Fayetteville, and Tyrone frequently exhibit attic insulation gaps, truss uplift, and grading settlement prior to the 1-year builder warranty deadline."
       }
     ],
-    "recommendedServices": ["termite-inspection", "sewer-scope-inspection", "11-month-warranty-inspection"],
+    "recommendedServices": [
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "11-month-warranty-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you inspect all five villages in Peachtree City and surrounding Fayette County?",
@@ -583,6 +651,14 @@
       {
         "question": "Do you offer 11-Month Builder Warranty inspections in Peachtree City and Fayetteville?",
         "answer": "Yes. We provide a complete photo-documented builder repair punch list before your 12-month new home warranty expires."
+      },
+      {
+        "question": "Do older Peachtree City homes still have polybutylene pipe?",
+        "answer": "Some 1970s through mid-1990s homes do. Gray polybutylene supply pipe can fail at fittings without warning, and some insurers ask about it. We identify the visible pipe type and note it plainly."
+      },
+      {
+        "question": "How much is an inspection in Peachtree City?",
+        "answer": "Single-family homes start From $345, scaled by square footage. Condos and townhomes start From $295. Pre-Drywall inspections start From $275 and New Construction finals From $400."
       }
     ]
   },
@@ -594,7 +670,7 @@
     "type": "Gated Country Club, Lake & New Build Communities",
     "tagline": "Dual-Inspector CMI Evaluations Across McDonough, Stockbridge, Locust Grove & Hampton",
     "era": "1990s – Present (Country Club Estates & New Subdivisions)",
-    "intro": "Eagle's Landing Country Club, Lake Dow, and Heron Bay anchor the South Metro luxury and family subdivision market across Henry County. From custom golf course estates with finished terrace levels in Stockbridge and McDonough to fast-growing new construction corridors in Locust Grove and Hampton, Foresight delivers two-inspector precision on every home.",
+    "intro": "Eagle's Landing Country Club, Lake Dow, and Heron Bay lead the South Metro luxury and family subdivision market across Henry County. From custom golf course estates with finished terrace levels in Stockbridge and McDonough to fast-growing new construction corridors in Locust Grove and Hampton, Foresight delivers two-inspector precision on every home.",
     "keyDefects": [
       {
         "title": "New Construction Phase 1 Pre-Drywall & Final Walkthrough Omissions",
@@ -613,7 +689,11 @@
         "description": "Large two-story Henry County homes often suffer from disconnected flex ducts in hot attics and improperly balanced upstairs heat pump zones."
       }
     ],
-    "recommendedServices": ["new-construction-inspection", "11-month-warranty-inspection", "pre-drywall-inspection"],
+    "recommendedServices": [
+      "new-construction-inspection",
+      "11-month-warranty-inspection",
+      "pre-drywall-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you perform Pre-Drywall and 11-Month Warranty inspections in McDonough and Locust Grove?",
@@ -622,6 +702,14 @@
       {
         "question": "How fast can buyers schedule a due diligence inspection in Stockbridge or McDonough?",
         "answer": "We offer 24-to-48 hour priority scheduling with two Certified Master Inspectors on site and same-day digital report delivery."
+      },
+      {
+        "question": "Do you check stucco and stone veneer on Eagles Landing homes?",
+        "answer": "Yes. We look at weep screeds, window and roof flashing, and cracks, and scan walls with our infrared camera for hidden moisture. If readings point to trapped water, we recommend invasive stucco testing by a specialist."
+      },
+      {
+        "question": "How much is a home inspection in McDonough?",
+        "answer": "Single-family homes start From $345. Pre-Drywall inspections start From $275, New Construction finals start From $400, and 11-Month Builder Warranty inspections start From $345."
       }
     ]
   },
@@ -652,7 +740,11 @@
         "description": "Sloped parcels in SummerGrove and Senoia require careful assessment of French drains, downspout discharge extensions, and retaining wall stability."
       }
     ],
-    "recommendedServices": ["11-month-warranty-inspection", "new-construction-inspection", "radon-testing"],
+    "recommendedServices": [
+      "11-month-warranty-inspection",
+      "new-construction-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "Do you perform 11-Month Builder Warranty inspections in Newnan, Senoia, and Sharpsburg?",
@@ -661,6 +753,14 @@
       {
         "question": "Do you inspect custom homes in Serenbe (Chattahoochee Hills) and Trilith?",
         "answer": "Yes. We regularly inspect custom residences across Chattahoochee Hills, Fayetteville, Senoia, and Newnan with 4K drone and calibrated thermal imaging included."
+      },
+      {
+        "question": "How do you inspect a conditioned crawlspace?",
+        "answer": "We check the sealed liner, dehumidifier operation, supply air or drain setup, and moisture readings on framing. A conditioned crawlspace only helps when it stays dry, so we confirm it is working."
+      },
+      {
+        "question": "How much does an inspection cost in Newnan?",
+        "answer": "Single-family homes start From $345. Townhomes and condos start From $295. An unfinished basement or crawlspace adds $75."
       }
     ]
   },
@@ -691,7 +791,11 @@
         "description": "Large two-story and three-story family homes require full supply/return temperature-split testing across all HVAC zones and thermal expansion tank verification."
       }
     ],
-    "recommendedServices": ["11-month-warranty-inspection", "new-construction-inspection", "radon-testing"],
+    "recommendedServices": [
+      "11-month-warranty-inspection",
+      "new-construction-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "Do you perform 11-Month Builder Warranty inspections in Dacula, Hoschton, and Buford?",
@@ -700,6 +804,14 @@
       {
         "question": "How fast can you inspect a home under due diligence in Lawrenceville, Suwanee, or Duluth?",
         "answer": "Our Two Certified Master Inspectors offer 24-to-48 hour scheduling with same-day digital report delivery and active SUPRA eKEY access."
+      },
+      {
+        "question": "Should I test for radon in a Hamilton Mill terrace level?",
+        "answer": "Yes. Granite runs under much of Gwinnett, and finished terrace levels sit right against the soil. A 48-hour continuous test is the only way to know your level. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "How much is a home inspection in Dacula?",
+        "answer": "Single-family homes start From $345, scaled by square footage. An unfinished basement adds $75. New Construction finals start From $400."
       }
     ]
   },
@@ -730,7 +842,11 @@
         "description": "Subdivisions constructed during Stonecrest's 1980s and 1990s growth waves frequently retain grey polybutylene water mains or aging breaker panels with loose lugs detected via thermal scans."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "termite-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "How close is Foresight Home Inspections to Arabia Mountain and Stonecrest listings?",
@@ -777,7 +893,11 @@
         "description": "Historic Main Street cottages and 1970s crawlspace homes often exhibit elevated wood moisture content above 19%, missing vapor barriers, and mortar erosion along stone or brick piers."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "termite-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "What defects appear most often in Historic Stone Mountain Village homes?",
@@ -789,7 +909,7 @@
       },
       {
         "question": "Do you provide Georgia Repair Amendment repair estimates for Stone Mountain negotiations?",
-        "answer": "Residential home inspections are strictly visual, non-invasive evaluations per InterNACHI guidelines, and Foresight offers optional Itemized Contractor Repair Cost Estimates (Call (678) 480-2110 for Quote) calibrated to Metro Atlanta trade rates to support $1,250–$14,200+ in typical repair credit leverage."
+        "answer": "Residential home inspections are strictly visual, non-invasive evaluations per InterNACHI guidelines, and Foresight offers optional Itemized Contractor Repair Cost Estimates (Call (678) 480-2110 for Quote) calibrated to Metro Atlanta trade rates to support $1,250–$14,200+ in typical repair credit negotiating power."
       },
       {
         "question": "How fast are reports delivered for short Georgia due diligence windows?",
@@ -805,7 +925,7 @@
     "type": "Lakefront Enclaves, Golf Communities & Historic District",
     "tagline": "Ring-1 Rockdale County Inspections for Lakefront, Golf & Historic Conyers Homes",
     "era": "1920s – Present (Historic Core, 1980s Lake Homes & Newer Subdivisions)",
-    "intro": "Just minutes east of our Lithonia office via I-20, Conyers anchors Rockdale County with Olde Town Victorian streets, wooded Honey Creek golf fairways, and lakeside properties surrounding Lake Capri and Highland Golf Club. Buying across these diverse eras demands experienced evaluation of lakeside crawlspace humidity, polybutylene water lines, and red clay foundation drainage.",
+    "intro": "Just minutes east of our Lithonia office via I-20, Conyers is the hub of Rockdale County with Olde Town Victorian streets, wooded Honey Creek golf fairways, and lakeside properties surrounding Lake Capri and Highland Golf Club. Buying across these diverse eras demands experienced evaluation of lakeside crawlspace humidity, polybutylene water lines, and red clay foundation drainage.",
     "keyDefects": [
       {
         "title": "Lakeside Crawlspace Humidity & Subfloor Wood Rot",
@@ -824,7 +944,11 @@
         "description": "Historic residences in Olde Town Conyers often show notched floor joists from past plumbing retrofits and uneven brick pier settling requiring laser-level evaluation."
       }
     ],
-    "recommendedServices": ["termite-inspection", "sewer-scope-inspection", "radon-testing"],
+    "recommendedServices": [
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "Does Foresight inspect both older lake homes and newer subdivisions in Conyers?",
@@ -871,7 +995,11 @@
         "description": "Four-decade-old tree canopies across established Snellville streets routinely crack and infiltrate underground sewer pipes between the foundation and street main."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "termite-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
     "faqs": [
       {
         "question": "What makes Brookwood and Summit Chase homes unique to inspect?",
@@ -899,7 +1027,7 @@
     "type": "Executive River Corridor & Luxury Custom Estates",
     "tagline": "CMI-Led Estate, EIFS Moisture & Chattahoochee Corridor Inspections in Sandy Springs",
     "era": "1960s – Present (Mid-Century Ranches & Custom Million-Dollar Builds)",
-    "intro": "Running along the Chattahoochee River between Riverside Drive, Heards Ferry, and North Chastain Park, this premier Sandy Springs corridor pairs mid-century brick estates on wooded ravines with multimillion-dollar custom infill homes. High property values, hillside water tables, complex multi-zone mechanicals, and synthetic stucco envelopes call for CMI-led dual-inspector precision.",
+    "intro": "Running along the Chattahoochee River between Riverside Drive, Heards Ferry, and North Chastain Park, this sought-after Sandy Springs corridor pairs mid-century brick estates on wooded ravines with multimillion-dollar custom infill homes. High property values, hillside water tables, complex multi-zone mechanicals, and synthetic stucco envelopes call for CMI-led dual-inspector precision.",
     "keyDefects": [
       {
         "title": "Chattahoochee Hillside Basement Moisture & Retaining Walls",
@@ -918,7 +1046,11 @@
         "description": "Heated gunite pools, outdoor kitchens, and backyard spas across North Chastain and Heards Ferry demand specialized bonding, GFCI, and gas-leak inspection."
       }
     ],
-    "recommendedServices": ["pool-inspection", "sewer-scope-inspection", "radon-testing"],
+    "recommendedServices": [
+      "pool-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
     "faqs": [
       {
         "question": "Why choose Foresight's dual-inspector CMI team for Sandy Springs luxury homes?",
@@ -934,7 +1066,7 @@
       },
       {
         "question": "How does Foresight protect buyers on $1M+ Sandy Springs purchases?",
-        "answer": "Beyond catching $1,250–$14,200+ in repair credit leverage before Georgia due diligence expires, every qualifying inspection includes our $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee."
+        "answer": "Beyond catching $1,250–$14,200+ in repair credit negotiating power before Georgia due diligence expires, every qualifying inspection includes our $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee."
       }
     ]
   },
@@ -944,7 +1076,7 @@
     "city": "Johns Creek",
     "county": "Fulton",
     "type": "Gated Country Club & Luxury Golf Estates",
-    "tagline": "Executive Dual-Inspector Evaluations in Johns Creek's Premier Gated Golf Communities",
+    "tagline": "Executive Dual-Inspector Evaluations in Johns Creek's Sought-After Gated Golf Communities",
     "era": "1980s – Present (Custom Brick, Stucco & Estate Renovations)",
     "intro": "Country Club of the South, St Ives Country Club, and The River Club along Old Alabama Road and the Chattahoochee River represent North Fulton's highest concentration of gated executive estates. Because these residences combine 1990s construction eras, multi-gable slate or architectural roofs, finished terrace levels, and resort pools, buyers trust Foresight's two-inspector CMI team for exhaustive due diligence.",
     "keyDefects": [
@@ -965,7 +1097,11 @@
         "description": "Deep finished basements and wine cellars along the Johns Creek river corridor require 48-hour continuous radon monitoring and foundation waterproofing checks."
       }
     ],
-    "recommendedServices": ["pool-inspection", "radon-testing", "sewer-scope-inspection"],
+    "recommendedServices": [
+      "pool-inspection",
+      "radon-testing",
+      "sewer-scope-inspection"
+    ],
     "faqs": [
       {
         "question": "How does Foresight coordinate gate entry at Country Club of the South, St Ives, and River Club?",
@@ -1012,7 +1148,11 @@
         "description": "Fractured North Georgia granite bedrock elevates indoor radon potential in basements, while three-level Woodstock townhomes require supply-return delta-T balancing across all zones."
       }
     ],
-    "recommendedServices": ["radon-testing", "mold-testing", "sewer-scope-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "mold-testing",
+      "sewer-scope-inspection"
+    ],
     "faqs": [
       {
         "question": "How much does a home or townhome inspection cost in Towne Lake and Downtown Woodstock?",
@@ -1059,10 +1199,14 @@
         "description": "Newer Acworth and Kennesaw builds routinely exhibit compressed attic insulation, unsealed ductwork boots, and nail pops that builders repair free when documented before Month 12."
       }
     ],
-    "recommendedServices": ["termite-inspection", "radon-testing", "11-month-warranty-inspection"],
+    "recommendedServices": [
+      "termite-inspection",
+      "radon-testing",
+      "11-month-warranty-inspection"
+    ],
     "faqs": [
       {
-        "question": "What is included with a standard Buyer Home Inspection in Acworth, GA?",
+        "question": "What is included with a typical Buyer Home Inspection in Acworth, GA?",
         "answer": "Every Acworth single-family home inspection (From $345; Condos/Townhomes From $295) includes two certified inspectors on site, calibrated infrared thermal scanning, 4K drone roof photography, same-day digital reporting, and $35,000 in combined warranty and guarantee protection."
       },
       {
@@ -1106,7 +1250,11 @@
         "description": "Active builder communities along the Silver Comet and Macland corridors often display over-notched joists, missing truss hardware, and negative side-yard drainage."
       }
     ],
-    "recommendedServices": ["radon-testing", "sewer-scope-inspection", "pre-drywall-inspection"],
+    "recommendedServices": [
+      "radon-testing",
+      "sewer-scope-inspection",
+      "pre-drywall-inspection"
+    ],
     "faqs": [
       {
         "question": "How much do home and new-build inspections cost in Powder Springs and Lost Mountain?",
@@ -1132,7 +1280,7 @@
     "city": "Peachtree Corners",
     "county": "Gwinnett",
     "type": "Chattahoochee River Estates, Swim-Tennis Enclaves & Tech-Corridor Townhomes",
-    "tagline": "Certified Master Inspector Evaluations in Peachtree Corners' Premier River & Town Center Communities",
+    "tagline": "Certified Master Inspector Evaluations in Peachtree Corners' Sought-After River & Town Center Communities",
     "era": "1972 – Present (Riverfront Estates, 1980s–1990s Executive Homes & Town Center Townhomes)",
     "intro": "Bordered by the Chattahoochee River and anchored by Technology Park and the Peachtree Corners Town Center, neighborhoods such as Amberfield, River Station, Neely Farm, and Linfield feature mature wooded lots, 1980s–1990s executive brick and stucco architecture, and luxury multi-level townhomes. Foresight deploys two certified inspectors on every property to uncover concealed envelope, plumbing, and mechanical liabilities.",
     "keyDefects": [
@@ -1153,7 +1301,11 @@
         "description": "Peachtree Corners townhomes and commercial flex properties require 4K aerial drone roof inspection and multi-zone HVAC delta-T testing across three and four stories."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "commercial-property-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "commercial-property-inspection"
+    ],
     "faqs": [
       {
         "question": "Do you inspect both residential homes and commercial properties in Peachtree Corners?",
@@ -1169,7 +1321,7 @@
       },
       {
         "question": "What warranty protection backs Foresight inspections in Peachtree Corners?",
-        "answer": "Every residential home inspection includes $35,000 in combined protection—our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee."
+        "answer": "Every residential home inspection includes $35,000 in combined protection—our $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee."
       }
     ]
   },
@@ -1200,7 +1352,11 @@
         "description": "Newer Lawrenceville townhomes and single-family builds routinely show missing attic insulation rulers, disconnected bath exhaust vents, and unsealed HVAC plenums."
       }
     ],
-    "recommendedServices": ["buyer-inspection", "11-month-warranty-inspection", "sewer-scope-inspection"],
+    "recommendedServices": [
+      "buyer-inspection",
+      "11-month-warranty-inspection",
+      "sewer-scope-inspection"
+    ],
     "faqs": [
       {
         "question": "How much does a home inspection cost in Lawrenceville, GA?",
@@ -1247,7 +1403,11 @@
         "description": "Large custom Brookhaven homes with dual tankless water heaters, 400A panels, resort pools, and finished basements over DeKalb granite require thermal load checks and 48-hour radon monitoring."
       }
     ],
-    "recommendedServices": ["sewer-scope-inspection", "radon-testing", "pool-inspection"],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "pool-inspection"
+    ],
     "faqs": [
       {
         "question": "Why should buyers of renovated or custom infill homes in Ashford Park still order a sewer scope?",
@@ -1264,6 +1424,1566 @@
       {
         "question": "How does Foresight inspect steep slate, tile, or three-story infill roofs in Historic Brookhaven?",
         "answer": "Our two-inspector team deploys a 4K aerial inspection drone (weather and airspace permitting) alongside attic thermal moisture scanning so fragile slate, tile, and high parapet flashings are documented safely at $0 extra charge."
+      }
+    ]
+  },
+  {
+    "slug": "midtown-atlanta",
+    "name": "Midtown Atlanta",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "High-Rise Condos & Historic Garden District Homes",
+    "tagline": "Condo, Loft & Bungalow Inspections Between Piedmont Park and the Peachtree Street Towers",
+    "era": "1900s Bungalows – 2020s Glass Towers",
+    "intro": "Buying in Midtown usually means one of two very different homes: a condo in a tower along Peachtree or West Peachtree, or an early 1900s house on the leafy historic Garden District streets near Piedmont Park. Condo inspections start From $295, and we tailor the visit to what you actually own. In a tower, that is the unit's HVAC, water heater, windows, and plumbing stacks. On a historic street, it means the crawlspace, the old wiring, and a roof that has seen a century of storms.",
+    "keyDefects": [
+      {
+        "title": "Fan Coil Units & Condensate Drain Backups",
+        "description": "Many Midtown towers heat and cool each unit with a fan coil or water-source heat pump tucked in a closet. When the condensate pan or drain line clogs, water shows up in the ceiling below you. We open the access panel, check the pan, and trace the drain path."
+      },
+      {
+        "title": "Window Wall Seal Failures in Glass Towers",
+        "description": "Floor-to-ceiling glass looks great until the gaskets dry out. We look for stained sills, fogged insulated panes, and moisture at the base of the window wall with our infrared camera, then note which repairs fall to the HOA and which fall to you."
+      },
+      {
+        "title": "Knob-and-Tube Remnants in Garden District Houses",
+        "description": "Some early 1900s Midtown homes still hide original cloth-wrapped wiring in attics and walls, often spliced into newer circuits. Insurers ask about it. We flag what we can see and where an electrician should look further."
+      },
+      {
+        "title": "Settled Brick Piers Under Bungalows",
+        "description": "Older Midtown houses rest on brick piers over red clay. Decades of wet and dry seasons cause piers to lean or sink, which shows up as sloped floors and sticking doors. We crawl the space and photograph each problem pier."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "mold-testing",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "How much is a condo inspection in Midtown Atlanta?",
+        "answer": "Condos and townhomes start From $295 for up to 1,000 square feet and $325 above that. Single-family homes in the historic Garden District start From $345, with a $75 adjustment for homes 50 years or older or with an unfinished crawlspace."
+      },
+      {
+        "question": "What do you look at inside a Midtown high-rise unit?",
+        "answer": "Everything inside your walls: the fan coil or heat pump, water heater, electrical panel, plumbing fixtures, dryer vent, windows, doors, and appliances. Shared parts like the roof, elevators, and garage belong to the association, so we point you to its reserve study for those."
+      },
+      {
+        "question": "Should I get a sewer scope on an older Midtown house?",
+        "answer": "Yes, on most pre-1980 homes. Original clay or cast iron lines under the yard can crack or fill with roots from mature street trees. A camera run shows the condition before you own the repair. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Can you get into a Midtown building with a concierge desk?",
+        "answer": "Usually, yes. We coordinate with the listing agent and building management ahead of time for elevator access, parking, and any move-in rules so your inspection window is not lost at the front desk."
+      }
+    ]
+  },
+  {
+    "slug": "old-fourth-ward",
+    "name": "Old Fourth Ward",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Historic Victorians, Beltline Townhomes & Loft Conversions",
+    "tagline": "Victorian, Shotgun & New Townhome Inspections Along the Eastside Beltline Trail",
+    "era": "1890s Victorians – 2020s Beltline Infill",
+    "intro": "Old Fourth Ward changes from block to block. A restored Victorian sits next to a three-story townhome that went up last year, and a loft in an old warehouse is around the corner. If you are buying here, the worry is usually the same: did the renovation or the builder cut corners you can't see? We look behind the fresh paint, check how new work ties into old framing, and tell you plainly what needs attention before your due diligence runs out.",
+    "keyDefects": [
+      {
+        "title": "Flip Renovations Over Original Framing",
+        "description": "Many Old Fourth Ward houses were gutted and refinished quickly. We often find new drywall over sagging joists, notched beams under bathrooms, and missing permits for moved walls. We trace the structure from the crawlspace up."
+      },
+      {
+        "title": "Townhome Firewall & Roof Deck Leaks",
+        "description": "Newer townhomes near the Beltline often have rooftop decks and shared firewalls. Poor flashing at deck doors and parapet caps lets water into the top floor. We check every penetration and scan for hidden moisture with the infrared camera."
+      },
+      {
+        "title": "Loft Conversion Ventilation & Old Masonry",
+        "description": "Warehouse lofts have thick brick walls that can wick moisture and shed mortar. We look at tuckpointing, window lintels, exhaust fan routing, and whether bath fans actually vent outside."
+      },
+      {
+        "title": "Sloped Lots & Stormwater Runoff",
+        "description": "The neighborhood drops toward Historic Fourth Ward Park, and heavy rain moves fast across hard surfaces. We check grading, gutters, and downspout outlets so water heads away from your foundation, not into it."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "11-month-warranty-inspection",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Is a new Old Fourth Ward townhome worth inspecting?",
+        "answer": "Yes. New does not mean finished right. We regularly find missing insulation, loose deck railings, and HVAC ducts left disconnected in brand-new builds. If you already closed, our 11-Month Builder Warranty inspection starts From $345 and gives you a list to send the builder before coverage ends."
+      },
+      {
+        "question": "How do you tell good renovation work from a cosmetic flip?",
+        "answer": "We look at what a flip skips: crawlspace framing, electrical panel labeling and bonding, plumbing under sinks, and the attic. Clean finishes with problems underneath is the most common Old Fourth Ward pattern we report."
+      },
+      {
+        "question": "Do you inspect Old Fourth Ward lofts and condos?",
+        "answer": "We do. Condos and lofts start From $295 up to 1,000 square feet. We focus on your unit and note anything shared, like the roof or brick exterior, for you to raise with the association."
+      },
+      {
+        "question": "How fast will I get the report?",
+        "answer": "Same day in most cases. You get an interactive digital report with photos and a Digital Repair Request Builder, so you and your agent can turn findings into a repair request quickly."
+      }
+    ]
+  },
+  {
+    "slug": "kirkwood",
+    "name": "Kirkwood",
+    "city": "Atlanta",
+    "county": "DeKalb",
+    "type": "Early 1900s Bungalows & Renovated Cottages",
+    "tagline": "Bungalow and Cottage Inspections Near Bessie Branham Park and Pullman Yards",
+    "era": "1900s – 1940s Bungalows, 2000s Infill",
+    "intro": "Kirkwood is full of front-porch bungalows that have been rescued, renovated, and resold more than once. That history is the reason to inspect carefully. A house may have had three owners and three different contractors, and each one touched the wiring, the plumbing, or the crawlspace in their own way. We sort out which parts are sound, which are tired, and which were patched, so you know what you are really buying on the DeKalb side of Intown Atlanta.",
+    "keyDefects": [
+      {
+        "title": "Layered Electrical From Several Renovations",
+        "description": "It is common to find a modern panel feeding a few original circuits, plus extensions added by a past owner. We open the panel, check breaker sizing against wire size, and test outlets for grounding and reverse polarity."
+      },
+      {
+        "title": "Vented Crawlspaces With Wet Soil",
+        "description": "Kirkwood bungalows sit low on clay soil. Without a good vapor barrier, floor joists stay damp and attract fungus and termites. We measure wood moisture and photograph sagging insulation and standing water."
+      },
+      {
+        "title": "Aging Cast Iron Drain Lines",
+        "description": "Original cast iron drains rust from the inside and crack along the bottom. You may not see it until a slow drain or a sewer smell shows up. We run water through fixtures and recommend a camera scope on older homes."
+      },
+      {
+        "title": "Porch Columns & Rotted Decking",
+        "description": "Those deep wood porches take a beating from Georgia rain. We probe column bases, porch beams, and tongue-and-groove decking for soft wood and check porch roof flashing where it meets the house."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "termite-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Does Kirkwood fall under DeKalb rules for selling a home?",
+        "answer": "Kirkwood sits in the City of Atlanta but inside DeKalb County, so ask your agent whether the DeKalb low-flow plumbing fixture certificate applies to your sale. We can check fixtures for it. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "How much does an inspection cost for a Kirkwood bungalow?",
+        "answer": "Single-family homes start From $345. Most Kirkwood bungalows are 50 years or older, and many have crawlspaces, so expect a $75 adjustment for each of those that applies. Our online quote tool shows the exact number."
+      },
+      {
+        "question": "Are renovated Kirkwood houses still risky?",
+        "answer": "They can be. A fresh kitchen tells you little about the joists under it. We look past the finishes at framing, drainage, and mechanical systems, which is where renovation shortcuts usually hide."
+      },
+      {
+        "question": "Do two inspectors really make a difference on a small house?",
+        "answer": "They do. One inspector stays on the structure, roof, and crawlspace while the other handles electrical, plumbing, and HVAC. Each system gets full attention, and nobody is rushing through the last room tired."
+      }
+    ]
+  },
+  {
+    "slug": "west-end-adair-park",
+    "name": "West End & Adair Park",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Victorian & Craftsman Historic Districts",
+    "tagline": "Victorian and Craftsman Inspections Near the Westside Beltline Trail",
+    "era": "1880s Victorians – 1930s Craftsman",
+    "intro": "West End and Adair Park hold some of the oldest houses in the city, from tall Queen Anne Victorians near the Wren's Nest to rows of Craftsman bungalows in Adair Park. Many have been empty, rented, or partially restored at some point. If you are a first-time buyer or an investor here, the big question is how much the house will cost after closing. We give you a clear picture of the structure, roof, and systems so you can budget honestly or negotiate before you sign.",
+    "keyDefects": [
+      {
+        "title": "Foundation Movement in Century-Old Homes",
+        "description": "Brick piers and stacked-stone foundations shift over time. We look for cracked plaster, out-of-level floors, and gaps between the chimney and siding, then explain whether it looks like old settling or active movement worth a structural engineer."
+      },
+      {
+        "title": "Roof Framing Sag & Multiple Shingle Layers",
+        "description": "Older roofs were sometimes re-shingled over the top of earlier layers. The extra weight can bow rafters. We use our drone and attic walk to check ridge lines, decking, and any daylight showing through."
+      },
+      {
+        "title": "Vacancy Damage: Pests, Plumbing & Theft",
+        "description": "Houses that sat empty may have chewed wiring, missing copper pipe, or frozen plumbing. We test water pressure, look for rodent signs, and check that the HVAC actually runs on both heat and cool."
+      },
+      {
+        "title": "Lead Paint & Old Window Sashes",
+        "description": "Homes built before 1978 likely have lead-based paint somewhere. We note peeling paint and painted-shut windows, since both matter for families with young children and for rental compliance."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "I'm buying a West End fixer-upper. Is an inspection still worth it?",
+        "answer": "Yes, maybe more than ever. You already expect repairs, but the inspection tells you which ones are urgent, which are expensive, and which can wait. That keeps a renovation budget from doubling after closing."
+      },
+      {
+        "question": "Do you inspect investment and rental properties in Adair Park?",
+        "answer": "We do, and investors are a big part of our work here. We focus on the items that drive cost: roof, foundation, HVAC age, plumbing, and electrical safety for tenants."
+      },
+      {
+        "question": "How much is an inspection for a 100-year-old West End home?",
+        "answer": "Single-family homes start From $345, with $75 added for a home 50 years or older and $75 more for an unfinished crawlspace or basement. Licensed Georgia Realtors receive a $25 courtesy discount when they book."
+      },
+      {
+        "question": "Can you check for termite damage in old wood framing?",
+        "answer": "Yes. We look for mud tubes, damaged sills, and past treatment marks during every inspection, and we coordinate Official Georgia WDO clearance letters. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "morningside-lenox-park",
+    "name": "Morningside-Lenox Park",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Brick Tudors, Cottages & Wooded Creek Lots",
+    "tagline": "Tudor Revival and Cottage Inspections Near the Morningside Nature Preserve",
+    "era": "1920s – 1950s, Modern Additions",
+    "intro": "Morningside-Lenox Park is known for brick Tudor Revival homes, cottages on rolling lots, and big trees along the South Fork of Peachtree Creek. Families love it, and houses here rarely sit long, so buyers often feel pressure to move fast. Our job is to slow the decision down just enough. We check the basement and crawlspace for water, review how rear additions connect to the original house, and look closely at slate, clay, and older shingle roofs.",
+    "keyDefects": [
+      {
+        "title": "Basement Water on Sloped Wooded Lots",
+        "description": "Many Morningside homes step down a hill, with a partial basement on the low side. Hydrostatic pressure pushes water through block walls after big rains. We look for efflorescence, stained baseboards, and sump pump condition."
+      },
+      {
+        "title": "Rear Additions Tied Into Original Brick",
+        "description": "Kitchens and primary suites added to the back of 1930s homes can settle at a different rate than the original structure. We check the joint where old meets new for cracks, roof valley leaks, and sloping floors."
+      },
+      {
+        "title": "Tree Roots & Clay Sewer Laterals",
+        "description": "Mature oaks are part of the charm, but their roots find their way into old clay sewer pipes. A camera scope tells you if a lateral replacement is coming."
+      },
+      {
+        "title": "Steep Roofs With Original Flashing",
+        "description": "Tudor rooflines have tall gables and valleys. Original copper or lead flashing can split at chimneys and dormers. Our drone captures the slopes that are unsafe to walk."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "radon-testing",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "What problems show up most in Morningside Tudors?",
+        "answer": "Water management is the big one: basement seepage, gutters overflowing into window wells, and grading that slopes toward the house. Old electrical and aging cast iron drains come next."
+      },
+      {
+        "question": "Is radon a concern in Morningside basements?",
+        "answer": "Radon can collect in any Georgia home with a basement or slab, and you cannot see or smell it. A 48-hour continuous test is the only way to know your level. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Can you inspect a home with a bid deadline this weekend?",
+        "answer": "Often, yes. Our two-inspector team and SUPRA eKEY access help us fit inspections into tight Intown timelines, and the report usually arrives the same day."
+      },
+      {
+        "question": "What warranty comes with the inspection?",
+        "answer": "Qualifying home inspections include $35,000 in combined protection: our $10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee."
+      }
+    ]
+  },
+  {
+    "slug": "ansley-park",
+    "name": "Ansley Park",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Historic Residential District",
+    "tagline": "Historic Home Inspections Along Piedmont Avenue, The Prado, and the Winding Streets of Ansley Park",
+    "era": "1900s – 1930s Historic Residences",
+    "intro": "Ansley Park was laid out in the early 1900s with curving streets, small pocket parks, and grand homes along Piedmont Avenue and The Prado. Owning one of these houses is a joy, and a responsibility. Plaster walls, original windows, and heavy masonry age differently than modern materials. Buyers here want to know two things: what is original and worth protecting, and what has worn out. We answer both in plain language, room by room.",
+    "keyDefects": [
+      {
+        "title": "Plaster Cracks & Hidden Structural Movement",
+        "description": "Hairline cracks in old plaster are normal. Wide, stepped, or recurring cracks can point to settling footings or overloaded beams. We map them and tell you which ones deserve a structural engineer."
+      },
+      {
+        "title": "Original Steam & Hot Water Boilers",
+        "description": "Some larger Ansley Park homes still use boilers and radiators. We check the burner, expansion tank, relief valve, and visible piping, and note age so you can plan for service or replacement."
+      },
+      {
+        "title": "Masonry Chimneys & Fireplace Flues",
+        "description": "Tall brick chimneys need sound mortar, caps, and liners. We look at the crown, flashing, and firebox, and recommend a chimney sweep evaluation when the flue cannot be seen."
+      },
+      {
+        "title": "Ravine Lots & Low-Lying Park Drainage",
+        "description": "Parts of Ansley Park slope toward wooded ravines and park land. Downspouts that dump next to the foundation and retaining walls that lean are common on these lots. We trace where water goes."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "termite-inspection",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you have experience with historic Ansley Park homes?",
+        "answer": "Yes. Older homes are a large share of our Intown work. We know the difference between normal century-old wear and a real defect, and we explain it without scaring you off a good house."
+      },
+      {
+        "question": "How long does an Ansley Park inspection take?",
+        "answer": "It depends on the size and condition of the home. Large historic houses take longer, and we stay as long as the house needs. Two inspectors working in parallel keep it thorough without dragging into the evening."
+      },
+      {
+        "question": "What does it cost to inspect a large historic home?",
+        "answer": "Single-family homes start From $345 and scale with square footage. Homes 50 years or older add $75, and an unfinished basement or crawlspace adds $75. Use our online quote tool for an exact price."
+      },
+      {
+        "question": "Can thermal imaging help in a house with plaster walls?",
+        "answer": "Yes. Our calibrated infrared camera picks up temperature differences from moisture and missing insulation behind plaster and trim, without cutting into historic finishes."
+      }
+    ]
+  },
+  {
+    "slug": "chastain-park",
+    "name": "Chastain Park",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Mid-Century Ranches & Custom Rebuilds",
+    "tagline": "Ranch, Teardown Rebuild and Custom Home Inspections Around Chastain Park and Nancy Creek",
+    "era": "1940s – 1960s Ranches, 2000s – Present Custom Builds",
+    "intro": "Around Chastain Park, a 1950s brick ranch on a big lot often sits beside a brand-new custom home. Buyers here are usually choosing between keeping an older house or paying more for new construction. Both carry risk. The ranch may need a new sewer line and electrical update. The new build may have rushed framing or a roof that was never flashed right. We inspect either one with the same care, and if you are building, we can check framing before the walls close.",
+    "keyDefects": [
+      {
+        "title": "Mid-Century Electrical Panels & Undersized Service",
+        "description": "Original 1950s ranches may still have older panels or 60 to 100 amp service that struggles with modern kitchens and EV chargers. We note panel brand, capacity, and any overheating or double-tapped breakers."
+      },
+      {
+        "title": "New Custom Build Punch List Gaps",
+        "description": "Even expensive custom homes leave the site with missed details: unsealed attic penetrations, loose stair balusters, reversed hot and cold lines. We write them up clearly so your builder can fix them before closing."
+      },
+      {
+        "title": "Nancy Creek Floodplain & Yard Drainage",
+        "description": "Some streets near Nancy Creek and its tributaries sit low. We look for silt lines, damp crawlspaces, and poorly sloped driveways that send water to the garage."
+      },
+      {
+        "title": "Large Trees Over Roofs & Foundations",
+        "description": "Old hardwoods shade many Chastain lots. Overhanging limbs damage shingles and clog gutters, and roots can lift walkways. Our drone gets a clear view of roof wear under the canopy."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "pre-drywall-inspection",
+      "new-construction-inspection",
+      "pool-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Should I inspect a brand-new custom home near Chastain Park?",
+        "answer": "Yes. New homes pass city code inspections, but those checks are quick and limited. Our New Construction inspection starts From $400 and looks at everything we can reach, from the roof to the crawlspace."
+      },
+      {
+        "question": "Can you inspect during construction, before drywall?",
+        "answer": "We can. Pre-Drywall inspections start From $275 and catch framing, plumbing, and wiring problems while they are still easy and cheap to fix."
+      },
+      {
+        "question": "Do you inspect pools at Chastain-area homes?",
+        "answer": "Yes. We look at the pump, filter, heater, electrical bonding, and safety barriers on pools and spas. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Is an older Chastain ranch worth keeping or a teardown?",
+        "answer": "That's your call, but the inspection gives you the facts to make it. We tell you the age and condition of the roof, HVAC, sewer, electrical, and foundation so you can compare repair cost to rebuild cost."
+      }
+    ]
+  },
+  {
+    "slug": "east-atlanta-ormewood-park",
+    "name": "East Atlanta & Ormewood Park",
+    "city": "Atlanta",
+    "county": "DeKalb",
+    "type": "Bungalows, Cottages & Renovated Ranches",
+    "tagline": "Bungalow and Ranch Inspections From East Atlanta Village to Ormewood Park",
+    "era": "1910s – 1950s, Recent Renovations",
+    "intro": "East Atlanta Village and Ormewood Park draw first-time buyers who want character without Inman Park prices. You'll see 1920s bungalows, 1940s cottages, and post-war brick ranches, many freshly renovated. The catch is that renovations vary a lot in quality. We help you separate a careful restoration from a fast flip, and we walk you through the systems that matter most to your monthly budget: roof, HVAC, water heater, and sewer line.",
+    "keyDefects": [
+      {
+        "title": "Converted Attics & Finished Basements Without Permits",
+        "description": "Added bedrooms upstairs or downstairs may lack egress windows, smoke alarms, or proper ceiling height. We note what looks unpermitted so you can ask the seller for records."
+      },
+      {
+        "title": "Undersized HVAC on Expanded Houses",
+        "description": "When a 900-square-foot cottage grows to 1,800, the original furnace and condenser often stay. We check unit age, temperature split, and duct runs to rooms that feel too hot or cold."
+      },
+      {
+        "title": "Clay Sewer Laterals & Root Intrusion",
+        "description": "Many East Atlanta homes still connect to the street with original clay pipe. Roots and offset joints cause backups that are expensive to excavate and replace. A camera scope shows the condition."
+      },
+      {
+        "title": "Crawlspace Vapor Barriers & Wood Rot",
+        "description": "Torn or missing vapor barriers keep crawlspaces damp. We measure joist moisture and look for fungal growth, sagging insulation, and termite mud tubes."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "termite-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Is East Atlanta a good area for first-time buyers to inspect carefully?",
+        "answer": "Yes. Many homes here are your first big purchase, and many have been renovated. We take time to explain each finding so you understand what's urgent and what is normal upkeep."
+      },
+      {
+        "question": "What does an East Atlanta inspection include?",
+        "answer": "Roof, attic, structure, crawlspace or basement, electrical, plumbing, HVAC, water heater, windows, doors, and built-in appliances, plus thermal imaging and a drone roof scan. Single-family homes start From $345."
+      },
+      {
+        "question": "Do you offer a Realtor discount?",
+        "answer": "Licensed Georgia Realtors get a $25 courtesy discount with an active GREC license number and brokerage. We do not offer other promotional discounts."
+      },
+      {
+        "question": "What if the house has an unfinished crawlspace?",
+        "answer": "We crawl it. That is where many of the costly problems hide in this part of town. Unfinished crawlspaces add $75 to the fee because they take more time and gear to inspect safely."
+      }
+    ]
+  },
+  {
+    "slug": "poncey-highland-cabbagetown",
+    "name": "Poncey-Highland & Cabbagetown",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Mill Village Cottages, Shotgun Houses & Craftsman Bungalows",
+    "tagline": "Mill Cottage, Shotgun and Bungalow Inspections Near Oakland Cemetery and Freedom Park",
+    "era": "1880s Mill Housing – 1920s Bungalows",
+    "intro": "Cabbagetown grew up around the Fulton Bag and Cotton Mill, and its narrow shotgun houses and one-story mill cottages still line the streets near Oakland Cemetery. Poncey-Highland, just north, leans toward 1910s and 1920s bungalows near Freedom Park. These homes are small, old, and often renovated in tight spaces. Buyers worry about what is under the floor and inside the walls. We check the piers, the wiring, the plumbing, and how well the house sheds water on narrow lots.",
+    "keyDefects": [
+      {
+        "title": "Shallow Crawlspaces Under Mill Cottages",
+        "description": "Many Cabbagetown houses sit just inches above the dirt. Low clearance hides rotted sills, termite damage, and leaking drains. We get under there with lights and cameras where it is safe and report what we can and cannot reach."
+      },
+      {
+        "title": "Narrow Lots & Shared Drainage",
+        "description": "Houses built close together often send roof water toward a neighbor or into a shared side yard. We look for splash damage at the foundation and siding rot low on the walls."
+      },
+      {
+        "title": "Undersized Electrical in Small Historic Homes",
+        "description": "Original mill houses were built with very little electrical capacity. Later upgrades vary. We check service size, panel condition, grounding, and GFCI protection in kitchens and baths."
+      },
+      {
+        "title": "Retrofitted Bathrooms in Tight Spaces",
+        "description": "Bathrooms squeezed into old floor plans may lack exhaust fans or have drains with poor slope. We look for soft subfloor around toilets and tubs and scan walls for hidden leaks."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Are Cabbagetown shotgun houses hard to inspect?",
+        "answer": "They take patience. Crawlspaces can be tight and attics are small. We bring the right tools, and two inspectors let one focus on the structure underneath while the other covers the systems inside."
+      },
+      {
+        "question": "Does Cabbagetown have special historic rules?",
+        "answer": "Cabbagetown is a City of Atlanta landmark district, so exterior changes usually need review. We do not handle permits, but we note exterior items like windows and siding that might need approved repairs."
+      },
+      {
+        "question": "How much does a Poncey-Highland inspection cost?",
+        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75, which covers most houses in both neighborhoods."
+      },
+      {
+        "question": "Will the report help me ask the seller for repairs?",
+        "answer": "Yes. Every report includes a Digital Repair Request Builder so your agent can pick findings and turn them into a Georgia Repair Amendment request without retyping."
+      }
+    ]
+  },
+  {
+    "slug": "west-midtown-collier-hills",
+    "name": "West Midtown & Collier Hills",
+    "city": "Atlanta",
+    "county": "Fulton",
+    "type": "Loft Conversions, New Townhomes & Post-War Brick Ranches",
+    "tagline": "Loft, Townhome and Brick Ranch Inspections From Howell Mill Road to Tanyard Creek",
+    "era": "1940s Ranches – 2020s Townhomes",
+    "intro": "West Midtown turned old warehouses and rail yards into lofts, restaurants, and rows of new townhomes along Howell Mill and Marietta Street. Just north, Collier Hills is quieter, with 1940s and 1950s brick ranches on wooded lots near Tanyard Creek and the Atlanta Memorial Park greenway. Two different buyers, two different worries. Townhome buyers want to know the builder did it right. Ranch buyers want to know what 70 years of use has done to the bones.",
+    "keyDefects": [
+      {
+        "title": "Townhome Roof Decks & Parapet Flashing",
+        "description": "Flat roof sections and rooftop decks are common in West Midtown townhomes. Poor seams and clogged scuppers send water into the top floor. We inspect accessible roof areas and scan ceilings with thermal imaging."
+      },
+      {
+        "title": "Creekside Moisture in Collier Hills",
+        "description": "Homes close to Tanyard Creek and Peachtree Creek can deal with high groundwater and wet crawlspaces. We look for standing water, sump pumps, and signs of past flooding."
+      },
+      {
+        "title": "Original Ranch Plumbing & Galvanized Lines",
+        "description": "Post-war ranches may still have galvanized supply pipe that rusts inside and loses pressure. We test flow at multiple fixtures at once and note any visible corrosion."
+      },
+      {
+        "title": "Shared Walls & Sound or Fire Separation",
+        "description": "In attached townhomes, gaps in the firewall at the attic or garage can let fire and smoke spread. We look at what is visible and flag anything that needs the builder or HOA."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "11-month-warranty-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect West Midtown townhomes before closing?",
+        "answer": "Yes. Townhomes start From $295 up to 1,000 square feet and $325 above that. Our online quote tool shows the exact price for your unit."
+      },
+      {
+        "question": "My West Midtown townhome is almost a year old. What should I do?",
+        "answer": "Book an 11-Month Builder Warranty inspection, From $345, before your coverage ends. We document defects so your builder fixes them at their cost, not yours."
+      },
+      {
+        "question": "What do you watch for in Collier Hills ranches?",
+        "answer": "Drainage near the creeks, original plumbing and electrical, crawlspace moisture, and roof age. These houses are solid brick, but the systems inside have usually been replaced in pieces over the years."
+      },
+      {
+        "question": "Do loft conversions need anything extra?",
+        "answer": "Lofts get the same full inspection, plus extra attention to old masonry, large windows, exhaust venting, and how HVAC was fitted into an industrial shell."
+      }
+    ]
+  },
+  {
+    "slug": "dunwoody-club-forest-georgetown",
+    "name": "Dunwoody Club Forest & Georgetown",
+    "city": "Dunwoody",
+    "county": "DeKalb",
+    "type": "Swim-Tennis Subdivisions, Townhomes & Perimeter Condos",
+    "tagline": "Two-Story Traditional, Townhome and Condo Inspections From Dunwoody Club Drive to Perimeter Center",
+    "era": "1970s – 1990s, Recent Infill",
+    "intro": "Most Dunwoody homes were built in the 1970s and 1980s, and that era shows up in the inspection. Dunwoody Club Forest is full of two-story traditionals with swim and tennis clubs, while Georgetown near Perimeter Center has older townhomes, condos, and newer infill. Buyers come for the schools and the short commute. What they need from us is a straight answer on roof age, HVAC age, windows, siding, and the original plumbing that may be nearing the end of its life.",
+    "keyDefects": [
+      {
+        "title": "Polybutylene & Early CPVC Supply Lines",
+        "description": "Some homes from this era were plumbed with gray polybutylene pipe, which can fail at fittings without warning. We identify visible supply pipe types and flag any that insurers may ask about."
+      },
+      {
+        "title": "Hardboard Siding & Window Trim Rot",
+        "description": "Pressed hardboard siding and wood trim from the 1980s swell and rot where paint fails. We probe the lower courses, window sills, and door frames for soft spots."
+      },
+      {
+        "title": "Aging HVAC Paired With Original Ductwork",
+        "description": "Systems are often on their second or third replacement, but the ductwork in the attic may be original. We look for crushed, disconnected, or poorly insulated ducts that waste energy."
+      },
+      {
+        "title": "Georgetown Condo & Townhome Shared Systems",
+        "description": "In older Georgetown complexes, roofs, siding, and sewer lines are often shared. We cover your unit fully and note shared items for the HOA, and suggest asking for reserve fund records."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "radon-testing",
+      "sewer-scope-inspection",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "What does an inspection cost in Dunwoody?",
+        "answer": "Single-family homes start From $345. Condos and townhomes in Georgetown start From $295 up to 1,000 square feet. Homes 50 years or older add $75, which now includes some of the earliest 1970s Dunwoody houses."
+      },
+      {
+        "question": "Is radon common in Dunwoody homes?",
+        "answer": "DeKalb County sits on granite-rich ground, and basements are common in Dunwoody. Radon varies house to house, so a 48-hour continuous test is the only way to know. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Does the DeKalb low-flow certificate apply in Dunwoody?",
+        "answer": "Dunwoody is in DeKalb County, so ask your closing attorney whether the low-flow plumbing fixture certificate is required for your sale. We can check fixtures and provide it. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do you check basements in Dunwoody Club Forest homes?",
+        "answer": "Yes. Many homes here have full or partial basements. We check walls for cracks and water, look at sump pumps, and note any finished basement work that may need permit records."
+      }
+    ]
+  },
+  {
+    "slug": "whitewater-creek-starrs-mill",
+    "name": "Whitewater Creek & Starr's Mill",
+    "city": "Fayetteville",
+    "county": "Fayette",
+    "type": "Family Subdivisions Near Historic Starr's Mill",
+    "tagline": "Family Home and New Build Inspections in Fayetteville's Whitewater and Starr's Mill School Areas",
+    "era": "1990s – Present",
+    "intro": "South Fayette County draws families to the Whitewater and Starr's Mill school areas, with subdivisions spread among the woods near the old red mill on Whitewater Creek. Most homes are 1990s and 2000s two-stories, with a steady stream of new builds. Families buying here want to know the house is safe and the big systems will last. We check roof and HVAC age, look for moisture in basements and crawlspaces, and tell you what to budget for in the first few years.",
+    "keyDefects": [
+      {
+        "title": "Builder-Grade Roofs Nearing Replacement",
+        "description": "Many 1990s and early 2000s homes still have their first or second roof. We check shingle wear, flashing, and decking from the drone and the attic, and give you an honest sense of remaining life."
+      },
+      {
+        "title": "Septic Systems on Larger Lots",
+        "description": "Some homes in south Fayette rely on private septic. We note signs of trouble like soggy drain fields and slow drains, and recommend a licensed septic pumping and inspection before closing."
+      },
+      {
+        "title": "Wet Basements on Wooded Slopes",
+        "description": "Walk-out basements on sloped lots collect water when gutters or grading fail. We look for staining, mildew, and sump pump function."
+      },
+      {
+        "title": "Deck Ledger & Railing Connections",
+        "description": "Large rear decks are common here. Missing flashing at the ledger board and loose railing posts are safety issues we see often. We check fasteners, footings, and stair stringers."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "11-month-warranty-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "How much is a home inspection in Fayetteville's Starr's Mill area?",
+        "answer": "Single-family homes start From $345, scaled by square footage. An unfinished basement or crawlspace adds $75. Our quote tool gives you the exact fee in about a minute."
+      },
+      {
+        "question": "Do you inspect new construction in south Fayette?",
+        "answer": "Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $400. If you already moved in, an 11-Month Builder Warranty inspection starts From $345."
+      },
+      {
+        "question": "Do you inspect septic systems?",
+        "answer": "We look for visible warning signs during the home inspection, but a full septic evaluation needs a licensed septic contractor to pump and open the tank. We tell you when that step makes sense."
+      },
+      {
+        "question": "Will someone explain the report to me?",
+        "answer": "Yes. We walk you through the findings and stay available for questions afterward. The report is written in plain language with photos, so you can share it with family and your agent."
+      }
+    ]
+  },
+  {
+    "slug": "klondike-arabia-corridor-lithonia",
+    "name": "Klondike Road & Arabia Mountain Corridor",
+    "city": "Lithonia",
+    "county": "DeKalb",
+    "type": "Granite-Country Subdivisions & Slab Ranches",
+    "tagline": "Home Inspections Along Klondike Road and the Arabia Mountain Granite Outcrops",
+    "era": "1980s – 2010s Subdivisions",
+    "intro": "The Klondike Road corridor runs through the granite country near Arabia Mountain, where Lithonia's quarry history still shapes the ground under your house. Subdivisions here went up from the 1980s through the 2000s, with ranches, split-foyers, and two-story homes on slab, crawlspace, and basement foundations. Buyers want an affordable home that will not surprise them. We focus on radon, foundation movement on rocky soil, water heater and HVAC age, and the plumbing that may be due for attention.",
+    "keyDefects": [
+      {
+        "title": "Radon Over Granite Bedrock",
+        "description": "Granite can release radon gas, and this corridor sits on it. Levels vary a lot between neighbors, so we recommend testing every home with a basement or slab-on-grade living space."
+      },
+      {
+        "title": "Shallow Rock & Uneven Foundation Settling",
+        "description": "Builders sometimes set footings partly on rock and partly on fill. That can cause uneven settling, cracked slabs, and diagonal drywall cracks. We map cracks and note where a structural engineer should look."
+      },
+      {
+        "title": "Split-Foyer Lower Levels & Moisture",
+        "description": "Split-foyer homes put bedrooms partly below grade. Poor grading and short downspouts push water toward those walls. We check for staining, musty odors, and mildew behind furniture."
+      },
+      {
+        "title": "Builder-Grade Water Heaters & HVAC at End of Life",
+        "description": "Many 2000s homes still run original water heaters and condensers. We record manufacture dates from data plates so you can budget for replacement."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "radon-testing",
+      "termite-inspection",
+      "sewer-scope-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Is radon a real concern near Arabia Mountain?",
+        "answer": "It is worth testing. The granite under eastern DeKalb can raise radon levels, and only a test tells you your number. Our 48-hour continuous monitor gives you hourly readings. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "How much does an inspection cost in Lithonia?",
+        "answer": "Single-family homes start From $345, and condos and townhomes start From $295. A crawlspace or unfinished basement adds $75. Licensed Georgia Realtors get a $25 courtesy discount."
+      },
+      {
+        "question": "Do you serve Lithonia often?",
+        "answer": "Yes. Lithonia is part of our core eastern DeKalb service area, so scheduling here is usually quick and flexible."
+      },
+      {
+        "question": "What does a split-foyer inspection focus on?",
+        "answer": "The lower level gets extra attention for water entry, egress windows in bedrooms, and the joint where the upper floor framing sits on the foundation walls."
+      }
+    ]
+  },
+  {
+    "slug": "bay-creek-sharon-church-loganville",
+    "name": "Bay Creek & Sharon Church Road",
+    "city": "Loganville",
+    "county": "Walton",
+    "type": "Growing Subdivisions on the Walton–Gwinnett Line",
+    "tagline": "Family Home and New Build Inspections From Bay Creek Park to Sharon Church Road",
+    "era": "1990s – Present",
+    "intro": "Loganville straddles the Walton and Gwinnett county line, and the area around Bay Creek Park and Sharon Church Road has grown fast. You will find 1990s ranches, 2000s two-stories, and new subdivisions still under construction. Buyers here often stretch to get more house and yard for the money, so a surprise repair hurts. We look hard at what tends to fail in fast-built homes: grading, roofs, attic ventilation, and septic or sewer connections.",
+    "keyDefects": [
+      {
+        "title": "Fast-Build Grading & Drainage",
+        "description": "In rapidly built subdivisions, final grading sometimes slopes toward the house or leaves low spots that hold water. We check where every downspout drains and look for erosion along the foundation."
+      },
+      {
+        "title": "Septic Systems in Older Walton Neighborhoods",
+        "description": "Many Loganville homes on the Walton side use septic. We look for wet drain fields and slow drains, and point you to a licensed septic contractor for a full evaluation."
+      },
+      {
+        "title": "Attic Ventilation & Insulation Gaps",
+        "description": "Missing baffles and uneven blown insulation make upstairs rooms hot in summer. Our thermal camera shows cold and hot spots across ceilings."
+      },
+      {
+        "title": "Vinyl Siding & Window Flashing on Newer Homes",
+        "description": "Loose J-channel and missing window flashing let water behind siding. We look for warped panels, stained sheathing in the attic, and gaps at trim."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "new-construction-inspection",
+      "11-month-warranty-inspection",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect homes on both the Walton and Gwinnett sides of Loganville?",
+        "answer": "Yes. We cover all of Loganville, and the fee is the same either side of the county line."
+      },
+      {
+        "question": "How much is a Loganville home inspection?",
+        "answer": "Single-family homes start From $345. New construction finals start From $400, Pre-Drywall from $275, and 11-Month Builder Warranty inspections start From $345."
+      },
+      {
+        "question": "My new Loganville home looks perfect. Why inspect?",
+        "answer": "Because some problems take months to show, and others are hidden from the start. We find missed items like loose railings, unsealed ducts, and missing insulation while the builder still has to fix them."
+      },
+      {
+        "question": "Can you look for termites?",
+        "answer": "Yes. We check for signs of termites and moisture damage on every inspection and coordinate Official Georgia WDO letters when your lender or contract calls for one. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "camp-creek-arcado-old-town-lilburn",
+    "name": "Camp Creek, Arcado Road & Old Town Lilburn",
+    "city": "Lilburn",
+    "county": "Gwinnett",
+    "type": "Split-Levels, Ranches & Walkable Old Town Homes",
+    "tagline": "Split-Level and Ranch Inspections From the Camp Creek Greenway to Old Town Lilburn",
+    "era": "1960s – 1990s, Old Town Infill",
+    "intro": "Lilburn is known for 1970s split-levels and ranches, especially off Arcado Road and along the Camp Creek Greenway. Old Town Lilburn adds a walkable core with newer townhomes and a few older cottages. These houses are solid, but they are now 40 to 50 years old, and original parts are wearing out together. We tell you plainly which systems have been updated, which are original, and what that means for your first five years of ownership.",
+    "keyDefects": [
+      {
+        "title": "Original Aluminum Branch Wiring Risk",
+        "description": "Some homes from the late 1960s and early 1970s used aluminum branch circuit wiring, which can overheat at connections. We look for it at the panel and outlets and recommend an electrician review if found."
+      },
+      {
+        "title": "Split-Level Grade Transitions & Moisture",
+        "description": "The lower level of a split-level sits partly in the ground. Failing grading, window wells, and gutters push water into finished rooms. We check walls, carpet edges, and baseboards for water staining."
+      },
+      {
+        "title": "Cast Iron Drains & Clay Sewer Laterals",
+        "description": "Homes of this age often have cast iron drains inside and clay or Orangeburg pipe outside. A camera scope shows cracks, roots, and collapse before you buy."
+      },
+      {
+        "title": "Creekside Lots Along the Greenway",
+        "description": "Homes backing up to Camp Creek can see higher groundwater and soggy yards. We look at crawlspace moisture, sump pumps, and yard drainage paths."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "What should I know about buying a 1970s split-level in Lilburn?",
+        "answer": "Expect some systems to be original or near the end of their life: water heater, electrical panel, windows, and sewer line are the common ones. The inspection shows which have already been replaced."
+      },
+      {
+        "question": "How much is a home inspection in Lilburn?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, which applies to a growing number of Lilburn houses. Townhomes in Old Town start From $295 up to 1,000 square feet."
+      },
+      {
+        "question": "Is a sewer scope worth it on an older Lilburn home?",
+        "answer": "For a house this age, yes. Replacing a failed sewer lateral costs far more than the scope. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Can you inspect on short notice?",
+        "answer": "Usually. Two inspectors and SUPRA eKEY access give us flexible scheduling across Gwinnett, and most reports arrive the same day."
+      }
+    ]
+  },
+  {
+    "slug": "wheatfields-rosebud-grayson",
+    "name": "Wheatfields & Rosebud Road",
+    "city": "Grayson",
+    "county": "Gwinnett",
+    "type": "Family Subdivisions & New Construction",
+    "tagline": "Family Home and New Build Inspections in the Grayson Cluster Along Rosebud Road",
+    "era": "1990s – Present",
+    "intro": "Grayson has grown from farmland into family subdivisions around the Grayson school cluster, with homes along Rosebud Road and neighborhoods like Wheatfields mixing in older ranches and newer two-stories. A lot of buyers here are moving up from a starter home and want space for kids. That makes the big-ticket items the main worry: roof, HVAC, foundation, and septic. We check each one and explain what it means for your budget, not just whether it passes.",
+    "keyDefects": [
+      {
+        "title": "Septic Tanks & Drain Fields",
+        "description": "Many Grayson homes are on private septic. We look for soggy ground, odors, and slow drains, and recommend a licensed septic inspection when signs point to trouble."
+      },
+      {
+        "title": "Two-Story Foyer Framing & Drywall Cracks",
+        "description": "Tall foyers and great rooms are common in 2000s Grayson homes. Long wall spans can show cracks at corners and above windows. We note patterns that suggest framing movement versus normal shrinkage."
+      },
+      {
+        "title": "HVAC Zoning & Upstairs Comfort",
+        "description": "Upstairs rooms in large two-stories often run hot. We check whether each floor has its own system or zoning, measure temperature splits, and look for leaky attic ducts."
+      },
+      {
+        "title": "New Construction Punch List Items",
+        "description": "In newer sections, we regularly find unsealed attic penetrations, missing insulation, and grading that still needs work. We document it all before your walk-through."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "pre-drywall-inspection",
+      "new-construction-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect new construction in Grayson?",
+        "answer": "Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $400. Both catch problems while the builder is still responsible."
+      },
+      {
+        "question": "How much does a Grayson home inspection cost?",
+        "answer": "Single-family homes start From $345, scaled by square footage. An unfinished basement or crawlspace adds $75."
+      },
+      {
+        "question": "Do you test for radon in Grayson?",
+        "answer": "We offer 48-hour continuous radon testing anywhere in Gwinnett. Homes with basements especially benefit. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "What protection comes with the inspection?",
+        "answer": "Qualifying inspections include $35,000 in combined protection: a $10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee."
+      }
+    ]
+  },
+  {
+    "slug": "historic-roswell-canton-street",
+    "name": "Historic Roswell & Canton Street",
+    "city": "Roswell",
+    "county": "Fulton",
+    "type": "Antebellum Homes, Mill Cottages & Walkable Infill",
+    "tagline": "Historic Home, Mill Cottage and Townhome Inspections Near Canton Street and the Roswell Mill",
+    "era": "1830s Antebellum – 2020s Townhomes",
+    "intro": "Historic Roswell sits on a bluff above Vickery Creek, where the old Roswell Mill once ran and homes like Bulloch Hall and Barrington Hall still stand. Around Canton Street, you'll find restored mill cottages, Victorian houses, and new townhomes built to fit the historic look. Buyers here love the walkability but worry about old bones and new shortcuts. We give older homes a careful structural and systems review and hold new infill to the same close look.",
+    "keyDefects": [
+      {
+        "title": "Old Mill Cottage Framing & Foundations",
+        "description": "Mill-era cottages were built quickly on simple piers. Over time, sills rot and piers shift. We inspect the crawlspace closely and photograph damaged framing."
+      },
+      {
+        "title": "Steep Bluff Lots & Retaining Walls",
+        "description": "Homes near Vickery Creek sit on slopes that rely on retaining walls. We look for leaning, bulging, or cracked walls and check that weep holes and drains are clear."
+      },
+      {
+        "title": "Historic Windows & Exterior Wood Rot",
+        "description": "Original wood windows, trim, and porches need steady paint. Where paint fails, rot follows. We probe sills and lower siding courses and note any lead paint concerns on pre-1978 homes."
+      },
+      {
+        "title": "Infill Townhome Balconies & Waterproofing",
+        "description": "Newer Canton Street townhomes often have balconies over living space. Poor membrane and door flashing let water inside. Our thermal camera checks ceilings below."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "11-month-warranty-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect historic homes in Roswell?",
+        "answer": "Yes. We regularly inspect older homes and explain the difference between normal age and real defects, so you can plan upkeep instead of panicking about every crack."
+      },
+      {
+        "question": "Are Canton Street townhomes worth inspecting if they are new?",
+        "answer": "Yes. New townhomes still come with builder misses. Condos and townhomes start From $295 up to 1,000 square feet, and 11-Month Builder Warranty inspections start From $345."
+      },
+      {
+        "question": "What's the fee for a single-family home in Historic Roswell?",
+        "answer": "Single-family homes start From $345 and scale with square footage. Homes 50 years or older add $75, and so does an unfinished crawlspace or basement."
+      },
+      {
+        "question": "Do you check sewer lines in Old Roswell?",
+        "answer": "We recommend a camera scope on older homes because original lines can crack or fill with roots. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "vinings-paces-smyrna-market",
+    "name": "Vinings, Paces & Smyrna Market Village",
+    "city": "Smyrna",
+    "county": "Cobb",
+    "type": "Hillside Townhomes, Condos & Established Brick Homes",
+    "tagline": "Townhome, Condo and Brick Home Inspections From Vinings Hill to Smyrna Market Village",
+    "era": "1960s – 2020s",
+    "intro": "Vinings and the Paces corridor sit on hills above the Chattahoochee, with condos, townhomes, and older brick homes tucked onto steep lots. A few minutes away, Smyrna Market Village sits at the center of a walkable downtown ringed with newer homes. Many buyers here are commuters who want low upkeep. Low upkeep starts with knowing the condition of the roof, siding, and shared systems. We check your unit or home fully and point out anything that belongs to the HOA.",
+    "keyDefects": [
+      {
+        "title": "Hillside Foundations & Retaining Walls",
+        "description": "Steep Vinings lots depend on retaining walls and stepped foundations. We look for cracking, tilting walls, and soil washing out below decks."
+      },
+      {
+        "title": "Stucco & Fiber Cement Water Intrusion",
+        "description": "Many townhomes here use stucco or fiber cement siding. Poor sealing at windows and roof lines lets water get behind it. We scan walls with infrared and look for staining and soft trim."
+      },
+      {
+        "title": "Condo Plumbing Stacks & Shared Leaks",
+        "description": "In stacked condos, a leak from the unit above becomes your problem. We look for ceiling stains, check water heater pans, and note shared plumbing for the association."
+      },
+      {
+        "title": "Older Ranch Systems Near Smyrna Downtown",
+        "description": "1960s ranches near Smyrna Market Village may still have original ductwork, galvanized pipe, or older panels. We note each one so you can plan updates."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "sewer-scope-inspection",
+      "mold-testing",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "How much is a Vinings condo inspection?",
+        "answer": "Condos and townhomes start From $295 up to 1,000 square feet and $325 above that. Single-family homes start From $345."
+      },
+      {
+        "question": "Do you inspect the whole building or just my unit?",
+        "answer": "We inspect your unit and anything you are responsible for. We also note visible issues with shared parts like roofs, siding, and parking so you can ask the HOA about repair plans."
+      },
+      {
+        "question": "Can moisture testing help in a Vinings townhome?",
+        "answer": "Yes. Our calibrated infrared camera finds hidden moisture behind walls. If we see signs of mold, we offer lab-tested air sampling. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "How quickly can I get the report?",
+        "answer": "Most reports are delivered the same day as an interactive digital report with photos and a repair request tool."
+      }
+    ]
+  },
+  {
+    "slug": "crabapple-white-columns-milton",
+    "name": "Crabapple & White Columns",
+    "city": "Milton",
+    "county": "Fulton",
+    "type": "Equestrian Estates, Golf Community & Crossroads Village",
+    "tagline": "Estate, Golf and Horse Country Inspections From Crabapple Crossroads to White Columns",
+    "era": "1990s – Present Custom Estates",
+    "intro": "Milton still feels like horse country, with white board fences, pastures, and big custom homes on acreage. Crabapple has a small-town crossroads center, and White Columns surrounds a private golf course. Many homes here have private wells, septic systems, pools, and outbuildings. That means more to check and more that can go wrong. We inspect the main house and the extras, and help you understand the systems a city lot never has.",
+    "keyDefects": [
+      {
+        "title": "Private Wells & Water Treatment Equipment",
+        "description": "Many Milton estates draw water from private wells. We check the pressure tank, visible wiring, and treatment gear, and recommend a lab water test for bacteria and minerals."
+      },
+      {
+        "title": "Septic Systems on Large Lots",
+        "description": "Septic systems serve much of Milton. We look for warning signs at the surface and inside the house and recommend a licensed septic evaluation before closing."
+      },
+      {
+        "title": "Complex Rooflines on Custom Estates",
+        "description": "Large custom homes have many valleys, dormers, and turrets that trap debris and leak at flashing. Our drone covers every slope, and we follow up with an attic walk."
+      },
+      {
+        "title": "Barns, Guest Houses & Detached Garages",
+        "description": "Outbuildings often get less attention than the main home. We can inspect detached structures for roof, electrical, and foundation issues so nothing is left out of your purchase decision."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "pool-inspection",
+      "radon-testing",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect large estates in Milton?",
+        "answer": "Yes. Large homes take more time, and our two-inspector team lets us cover them fully in one visit. Fees scale with square footage starting From $345."
+      },
+      {
+        "question": "Can you inspect the pool and spa too?",
+        "answer": "We can. We look at pumps, filters, heaters, bonding, and safety barriers. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do you test well water?",
+        "answer": "We check visible well equipment and can tell you when a lab water test is a good idea. The water sample itself is analyzed by a certified lab."
+      },
+      {
+        "question": "What protection comes with a Milton inspection?",
+        "answer": "Qualifying home inspections include $35,000 in combined protection: a $10,000 Elite Master Warranty with a $0 deductible and InterNACHI's $25,000 Honor Guarantee."
+      }
+    ]
+  },
+  {
+    "slug": "vickery-polo-fields-lanier-cumming",
+    "name": "Vickery, Polo Fields & Lake Lanier",
+    "city": "Cumming",
+    "county": "Forsyth",
+    "type": "Walkable Village, Golf Community & Lakefront Homes",
+    "tagline": "Village, Golf and Lakefront Home Inspections Across Forsyth County",
+    "era": "1990s – Present",
+    "intro": "Forsyth County buyers often pick between three lifestyles: a walkable village like Vickery, a golf community like The Polo Fields, or a home near the shores of Lake Lanier. Each comes with its own inspection needs. Village homes are newer and tightly built. Golf homes are larger and often have finished basements. Lake homes deal with slopes, moisture, and docks. We adjust our focus to the house you are buying and explain everything in plain words.",
+    "keyDefects": [
+      {
+        "title": "Lakefront Slopes & Basement Moisture",
+        "description": "Homes near Lake Lanier often sit on steep lots with walk-out basements. We check drainage, retaining walls, and basement walls for water entry."
+      },
+      {
+        "title": "Finished Basements in Golf Community Homes",
+        "description": "Polo Fields homes often have finished basements. We look for moisture behind walls, egress windows, and electrical work that may have been added without permits."
+      },
+      {
+        "title": "Tight Lot Drainage in Village Homes",
+        "description": "Close-set homes in Vickery and similar villages rely on careful grading between houses. We check gutters, downspouts, and side yards for water pooling near foundations."
+      },
+      {
+        "title": "Builder-Grade Windows & Sealant Breakdown",
+        "description": "Windows from the late 1990s and 2000s can fog and leak as seals age. We look for condensation between panes and staining at sills."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "radon-testing",
+      "pool-inspection",
+      "11-month-warranty-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect boat docks on Lake Lanier?",
+        "answer": "Our home inspection covers the house and its systems. Docks on Lanier fall under U.S. Army Corps of Engineers permits, so ask the seller for the dock permit and consider a marine contractor review."
+      },
+      {
+        "question": "How much is a Cumming home inspection?",
+        "answer": "Single-family homes start From $345, scaled by size. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75."
+      },
+      {
+        "question": "Do you inspect new Forsyth County construction?",
+        "answer": "Yes. Pre-Drywall from $275 and New Construction from $400. Forsyth keeps building, and these inspections catch problems while the builder is still on the hook."
+      },
+      {
+        "question": "Should I test for radon in a Forsyth basement?",
+        "answer": "Yes, testing is the only way to know. Our 48-hour continuous monitors give hourly readings. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "lake-spivey-jodeco-jonesboro",
+    "name": "Lake Spivey & Jodeco Road",
+    "city": "Jonesboro",
+    "county": "Clayton",
+    "type": "Private Lake Homes & Established Subdivisions",
+    "tagline": "Lake Home and Subdivision Inspections From Lake Spivey to the Jodeco Road Corridor",
+    "era": "1960s – 2000s",
+    "intro": "Lake Spivey is a private lake community in Clayton County, with homes ranging from 1960s ranches to large newer houses along the water. Nearby, the Jodeco Road corridor has subdivisions from the 1980s through the 2000s. Buyers here get more house for the money than closer to the city, and they want to keep it that way. We look closely at what lake living and older construction bring: moisture, drainage, aging systems, and foundation movement.",
+    "keyDefects": [
+      {
+        "title": "Lakefront Moisture & Wood Rot",
+        "description": "Homes close to the water face high humidity and splashing from poor gutters. We look for rot at decks, sills, and trim, and check crawlspaces for standing water."
+      },
+      {
+        "title": "1960s Ranch Electrical & Plumbing",
+        "description": "Older lake homes may still have original panels, ungrounded outlets, and galvanized supply lines. We test outlets and note systems that need updates."
+      },
+      {
+        "title": "Seawalls, Decks & Stairs to the Water",
+        "description": "Long stairways and decks down to the lake take a beating. We check railings, stringers, and footings for safety."
+      },
+      {
+        "title": "Subdivision Roofs & HVAC Due for Replacement",
+        "description": "Many Jodeco-area homes are on their original or second roof and HVAC. We give you the ages so you can budget or negotiate."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect lake homes at Lake Spivey?",
+        "answer": "Yes. We inspect the house, attached decks, and stairways, and note shoreline items like seawalls that may need a specialist."
+      },
+      {
+        "question": "How much does a Jonesboro inspection cost?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and so does an unfinished crawlspace or basement."
+      },
+      {
+        "question": "Can you check for mold in a lake house?",
+        "answer": "We look for moisture and visible growth during every inspection and offer lab-tested air sampling when there are signs of trouble. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do you serve all of Clayton County?",
+        "answer": "Yes, including Jonesboro, Morrow, Forest Park, and the areas around Lake Spivey."
+      }
+    ]
+  },
+  {
+    "slug": "tributary-chapel-hills-douglasville",
+    "name": "Tributary & Chapel Hills",
+    "city": "Douglasville",
+    "county": "Douglas",
+    "type": "Newer Master-Planned Homes & Established Golf Subdivisions",
+    "tagline": "New Build and Golf Community Inspections From Tributary to Chapel Hills",
+    "era": "1990s – Present",
+    "intro": "Douglasville offers two very different kinds of neighborhoods. Tributary is a newer master-planned community near Sweetwater Creek State Park, while Chapel Hills is an established golf subdivision with homes from the 1990s and 2000s. New-home buyers want to know the builder got it right. Resale buyers want to know what 20 or 30 years has done to the roof, windows, and HVAC. We cover both with the same plain, careful approach.",
+    "keyDefects": [
+      {
+        "title": "New Build Framing & Insulation Misses",
+        "description": "Fast production building leaves gaps: missing attic insulation, loose stair rails, and unsealed duct joints. We document each one before your builder walk-through."
+      },
+      {
+        "title": "Golf Course Lot Drainage",
+        "description": "Homes on golf course lots often sit below fairways that shed water toward the house. We check grading, French drains, and basement walls."
+      },
+      {
+        "title": "Aging Windows & Sliding Doors",
+        "description": "Builder-grade windows from the 1990s lose their seals and let in drafts. We look for fogging, failed weatherstripping, and water staining at sills."
+      },
+      {
+        "title": "Deck Rot & Ledger Flashing",
+        "description": "Wood decks on resale homes often lack proper flashing at the house. We probe framing and check for loose fasteners and footings."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "new-construction-inspection",
+      "11-month-warranty-inspection",
+      "termite-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect new homes in Tributary?",
+        "answer": "Yes. Pre-Drywall inspections start From $275, and New Construction finals start From $400. If you closed recently, an 11-Month Builder Warranty inspection starts From $345."
+      },
+      {
+        "question": "How much is an inspection in Chapel Hills?",
+        "answer": "Single-family homes start From $345 and scale with square footage. An unfinished basement adds $75."
+      },
+      {
+        "question": "What should I expect on a 25-year-old Douglasville home?",
+        "answer": "Most original systems are near replacement age by now: roof, HVAC, water heater, and windows. The inspection shows which ones are original and which have been updated."
+      },
+      {
+        "question": "Do you coordinate termite letters?",
+        "answer": "Yes. We check for signs of termites on every inspection and coordinate Official Georgia WDO letters. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "seven-hills-bentwater-dallas",
+    "name": "Seven Hills & Bentwater",
+    "city": "Dallas",
+    "county": "Paulding",
+    "type": "Amenity-Rich Master-Planned Communities",
+    "tagline": "Family Home and Resale Inspections in Paulding County's Seven Hills and Bentwater",
+    "era": "2000s – Present",
+    "intro": "Seven Hills and Bentwater are large Paulding County communities built mostly in the 2000s, with pools, golf, and lots of family homes. Many buyers here are moving from Cobb for more space at a lower price. These homes are not old, but they are old enough for builder-grade parts to start failing. We focus on roofs, water heaters, HVAC, decks, and the drainage on rolling lots that sends water where it should not go.",
+    "keyDefects": [
+      {
+        "title": "Builder-Grade Components at 15 to 20 Years",
+        "description": "Original roofs, water heaters, and HVAC systems in 2000s homes are reaching the end of their typical life. We record ages so you can budget or negotiate."
+      },
+      {
+        "title": "Rolling Lots & Basement Water Entry",
+        "description": "Paulding terrain is hilly. Homes with basements on sloped lots see water at foundation walls when grading or gutters fail. We check walls and sump pumps."
+      },
+      {
+        "title": "Hardboard & Fiber Cement Siding Gaps",
+        "description": "Siding seams and trim joints open up as caulk ages. We look for swelling, gaps, and stained sheathing."
+      },
+      {
+        "title": "Attic Ventilation & Hot Upstairs Rooms",
+        "description": "Large two-story homes often run hot upstairs. We check insulation depth, baffles, and duct leakage with the thermal camera."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "radon-testing",
+      "termite-inspection",
+      "pre-listing-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "How much is a home inspection in Dallas, GA?",
+        "answer": "Single-family homes start From $345. An unfinished basement or crawlspace adds $75. Our online quote tool shows the exact number."
+      },
+      {
+        "question": "I am selling in Seven Hills. Should I inspect first?",
+        "answer": "A Pre-Listing inspection, From $345, shows you what a buyer will find. You can fix items on your schedule or price the home with confidence."
+      },
+      {
+        "question": "Do you inspect pools at these communities?",
+        "answer": "Community pools belong to the HOA, but if your home has a private pool, we can inspect it. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do two inspectors come to every Paulding home?",
+        "answer": "Yes. Every home gets two inspectors, one focused on the structure and roof and one on the electrical, plumbing, and HVAC systems."
+      }
+    ]
+  },
+  {
+    "slug": "historic-covington-oxford-alcovy",
+    "name": "Historic Covington, Oxford & Alcovy",
+    "city": "Covington",
+    "county": "Newton",
+    "type": "Antebellum & Victorian Homes, College Town & River Acreage",
+    "tagline": "Historic Home and Acreage Inspections From the Covington Square to Oxford and the Alcovy River",
+    "era": "1830s Antebellum – Present",
+    "intro": "Covington's courthouse square shows up in plenty of movies and TV shows, and the streets around it hold antebellum and Victorian homes. Oxford, a short drive away, is a small college town built around Oxford College of Emory. Out toward the Alcovy River, homes sit on more land with wells and septic. Buyers here range from history lovers to families wanting space. We inspect each home for what its age and setting demand.",
+    "keyDefects": [
+      {
+        "title": "Antebellum Framing & Foundation Repairs",
+        "description": "Very old homes often have hand-hewn beams, mixed foundation repairs, and sistered joists. We check how well past repairs are holding and where new movement shows."
+      },
+      {
+        "title": "Old Wiring Behind Plaster Walls",
+        "description": "Historic homes may still have knob-and-tube or early cloth wiring in places. We trace what we can see and recommend an electrician where it continues out of view."
+      },
+      {
+        "title": "Wells & Septic on Alcovy Acreage",
+        "description": "Rural homes near the Alcovy River often rely on wells and septic. We look at visible equipment and recommend specialist testing."
+      },
+      {
+        "title": "Tall Windows, Porches & Exterior Paint",
+        "description": "Big porches and tall wood windows need steady upkeep. We probe for rot and note lead paint concerns on pre-1978 homes."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "radon-testing",
+      "mold-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect historic homes in Covington and Oxford?",
+        "answer": "Yes. We know older homes, and we explain which findings come with age and which need real money soon."
+      },
+      {
+        "question": "How much is an inspection on an old Covington home?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and an unfinished crawlspace adds $75."
+      },
+      {
+        "question": "Can you inspect rural homes with wells?",
+        "answer": "Yes. We check visible well and septic equipment and tell you when lab water testing and septic evaluations make sense."
+      },
+      {
+        "question": "Do you inspect homes in Porterdale and Mansfield too?",
+        "answer": "We do. We serve all of Newton County, including Porterdale, Mansfield, Newborn, and Oxford."
+      }
+    ]
+  },
+  {
+    "slug": "historic-monroe-mill-alcovy",
+    "name": "Historic Monroe & Mill Village",
+    "city": "Monroe",
+    "county": "Walton",
+    "type": "Victorian Downtown, Mill Village Cottages & Rural Homesteads",
+    "tagline": "Victorian, Mill Cottage and Country Home Inspections Around Downtown Monroe",
+    "era": "1880s – Present",
+    "intro": "Downtown Monroe has a strong collection of Victorian homes, plus small mill village cottages from its textile days. Head out of town and Walton County turns rural, with farmhouses, newer subdivisions, and homes on acreage. Buyers here want small-town charm without inheriting a money pit. We look at old foundations, wiring, and plumbing in town, and wells, septic, and outbuildings in the country.",
+    "keyDefects": [
+      {
+        "title": "Mill Cottage Piers & Termite Damage",
+        "description": "Small mill cottages sit on brick piers with low crawlspaces. Termites and moisture damage sills and joists over decades. We crawl and photograph what we find."
+      },
+      {
+        "title": "Victorian Roofs & Chimneys",
+        "description": "Steep Victorian roofs and multiple chimneys leak at flashing. Our drone captures the slopes, and we check the attic for staining."
+      },
+      {
+        "title": "Rural Wells, Septic & Outbuildings",
+        "description": "Country homes often have wells, septic, and barns. We note visible issues and point you to specialists for water testing and septic evaluation."
+      },
+      {
+        "title": "Older Plumbing & Water Pressure",
+        "description": "Galvanized supply lines in older homes rust inside and lose pressure. We run several fixtures at once to see how the system holds up."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "sewer-scope-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect Victorian homes in Monroe?",
+        "answer": "Yes. We take extra time on older homes, especially the crawlspace, roof, and electrical, where age shows most."
+      },
+      {
+        "question": "How much does a Monroe inspection cost?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and an unfinished crawlspace adds $75."
+      },
+      {
+        "question": "Do you serve rural Walton County?",
+        "answer": "Yes, including Monroe, Loganville, Social Circle, Walnut Grove, Between, Good Hope, and Jersey."
+      },
+      {
+        "question": "Can you check a sewer line in downtown Monroe?",
+        "answer": "Yes. Older homes on city sewer often have clay or cast iron laterals. A camera scope shows their condition. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "sterling-on-the-lake-lanier-gainesville",
+    "name": "Sterling on the Lake & Lanier Shores",
+    "city": "Gainesville",
+    "county": "Hall",
+    "type": "Lake Lanier Master-Planned Community & Lakeside Homes",
+    "tagline": "Lake Community and Lakeside Home Inspections Around Sterling on the Lake and Lake Lanier",
+    "era": "2000s – Present",
+    "intro": "Sterling on the Lake is a master-planned community on the Flowery Branch side of Hall County, built with village-style streets and lake access. Around Gainesville and the Lanier shoreline, homes range from older lake cabins to big newer houses. Buyers here are often relocating or retiring and want a home that will not demand weekend repairs. We check the roof, systems, and drainage, and pay extra attention to lake humidity and sloped lots.",
+    "keyDefects": [
+      {
+        "title": "Lake Humidity & Crawlspace Moisture",
+        "description": "Homes near Lanier deal with higher humidity. We measure crawlspace and attic moisture and look for mildew, condensation on ducts, and failing vapor barriers."
+      },
+      {
+        "title": "Sloped Lots & Walk-Out Basements",
+        "description": "Lake lots often slope to the water. Basement walls on the uphill side take water pressure. We check for cracks, efflorescence, and sump pump operation."
+      },
+      {
+        "title": "Village-Style Homes With Tight Side Yards",
+        "description": "Close-set homes depend on good drainage between houses. We check gutters, downspout outlets, and side-yard grading."
+      },
+      {
+        "title": "Older Lake Cabins & Updated Systems",
+        "description": "Older cabins on the lake may have DIY electrical and plumbing updates. We look at panel work and visible wiring and flag anything unsafe."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "radon-testing",
+      "mold-testing",
+      "11-month-warranty-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect homes at Sterling on the Lake?",
+        "answer": "Yes. We inspect resale and newer homes throughout the community and across Hall County."
+      },
+      {
+        "question": "How much is a Gainesville home inspection?",
+        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75."
+      },
+      {
+        "question": "Can you test for mold in a lake home?",
+        "answer": "We look for moisture on every inspection and offer lab-analyzed air sampling when signs point to mold. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do you inspect boat docks?",
+        "answer": "Docks are outside the home inspection. On Lake Lanier, ask for the Corps of Engineers dock permit and consider a marine contractor."
+      }
+    ]
+  },
+  {
+    "slug": "chateau-elan-fort-yargo-winder",
+    "name": "Chateau Elan & Fort Yargo Area",
+    "city": "Winder",
+    "county": "Barrow",
+    "type": "Resort Golf Community, Lakeside Homes & Growing Subdivisions",
+    "tagline": "Golf, Lake and Family Home Inspections From Chateau Elan to Fort Yargo State Park",
+    "era": "1990s – Present",
+    "intro": "Barrow County has seen a lot of new building in recent years, and Winder sits at its center. Near Braselton, Chateau Elan wraps homes around a winery resort and golf courses. Closer to town, neighborhoods around Fort Yargo State Park offer lake views and family subdivisions. Many homes are newer, which is good news, but newer does not mean flawless. We check builder work closely and give older resale homes a full look at aging systems.",
+    "keyDefects": [
+      {
+        "title": "Golf Course Homes & Large Rooflines",
+        "description": "Chateau Elan homes often have big, complex roofs. We check valleys, flashing, and gutters with our drone and look for leaks in the attic."
+      },
+      {
+        "title": "Production Build Shortcuts",
+        "description": "Fast-growing subdivisions can mean rushed framing, missing insulation, and sloppy grading. We document each item for your builder."
+      },
+      {
+        "title": "Basement Moisture on Rolling Lots",
+        "description": "Barrow County lots roll, and basements on slopes see water when grading fails. We check walls and sump pumps."
+      },
+      {
+        "title": "Septic Systems Outside Town",
+        "description": "Homes outside city sewer often use septic. We look for warning signs and point you to a licensed septic contractor when needed."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "new-construction-inspection",
+      "pre-drywall-inspection",
+      "pool-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect homes in Chateau Elan?",
+        "answer": "Yes. We inspect homes throughout Chateau Elan and the rest of Barrow County, including Winder, Statham, and Auburn."
+      },
+      {
+        "question": "Do you inspect new construction in Barrow County?",
+        "answer": "Yes. Pre-Drywall from $275 and New Construction from $400. Both help you catch builder mistakes while they are still easy to fix."
+      },
+      {
+        "question": "How much is a Winder home inspection?",
+        "answer": "Single-family homes start From $345. An unfinished basement or crawlspace adds $75."
+      },
+      {
+        "question": "Can you inspect my pool?",
+        "answer": "Yes. We check pumps, filters, heaters, bonding, and barriers. Call (678) 480-2110 for Quote."
+      }
+    ]
+  },
+  {
+    "slug": "carter-grove-etowah-cartersville",
+    "name": "Carter Grove & Etowah River Area",
+    "city": "Cartersville",
+    "county": "Bartow",
+    "type": "Family Subdivisions, Historic Downtown Homes & River Acreage",
+    "tagline": "Subdivision, Historic and River-Area Home Inspections Across Cartersville and Bartow County",
+    "era": "1900s Downtown – Present Subdivisions",
+    "intro": "Cartersville blends a historic downtown with growing subdivisions and rural land along the Etowah River. You might be looking at a 1920s house near Main Street, a 2000s two-story in a family subdivision, or a home on acreage near the Etowah Indian Mounds. Each needs a different focus. Buyers moving up I-75 for more space want to know the house is sound. We give you a clear read on structure, roof, systems, and drainage.",
+    "keyDefects": [
+      {
+        "title": "Etowah River Area Moisture & Flood Risk",
+        "description": "Low-lying lots near the river and its creeks can see high groundwater. We check crawlspaces and basements for water lines, silt, and damp framing."
+      },
+      {
+        "title": "Downtown Historic Homes & Old Wiring",
+        "description": "Early 1900s homes near downtown may have older wiring and plumbing. We check panels, outlets, and supply lines and recommend specialists where needed."
+      },
+      {
+        "title": "Subdivision Roof & HVAC Age",
+        "description": "Many 2000s subdivision homes still run original HVAC and roofs. We note ages and condition so you can plan."
+      },
+      {
+        "title": "Wells & Septic on Rural Bartow Land",
+        "description": "Acreage homes often use wells and septic. We look at visible equipment and suggest lab water tests and septic evaluations."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "radon-testing",
+      "sewer-scope-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect homes in Cartersville and Bartow County?",
+        "answer": "Yes. We cover Cartersville and the surrounding Bartow County communities."
+      },
+      {
+        "question": "How much is a Cartersville home inspection?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and an unfinished basement or crawlspace adds $75."
+      },
+      {
+        "question": "Should I test for radon in Bartow County?",
+        "answer": "Radon levels vary from house to house across north Georgia. Testing is the only way to know. Call (678) 480-2110 for Quote."
+      },
+      {
+        "question": "Do you work with relocating buyers?",
+        "answer": "Yes. Many Cartersville buyers are moving from out of town. We send an interactive digital report with photos and walk you through it by phone if you cannot attend."
+      }
+    ]
+  },
+  {
+    "slug": "oak-mountain-sunset-hills-carrollton",
+    "name": "Oak Mountain & Sunset Hills",
+    "city": "Carrollton",
+    "county": "Carroll",
+    "type": "Golf Community, Established Neighborhoods & College-Area Homes",
+    "tagline": "Golf, Established Home and Rental Inspections Around Carrollton and the University of West Georgia",
+    "era": "1950s – Present",
+    "intro": "Carrollton is a college town with real neighborhoods. Oak Mountain wraps homes around a championship golf course, established neighborhoods like Sunset Hills hold mid-century and later homes, and streets near the University of West Georgia are full of rentals. The Carrollton GreenBelt trail loops through much of it. Buyers range from families to investors buying student rentals. We tailor each inspection to how you will use the home.",
+    "keyDefects": [
+      {
+        "title": "Mid-Century Homes & Original Systems",
+        "description": "Older Carrollton homes may still have original panels, cast iron drains, and ductwork. We note each and explain the likely cost to update."
+      },
+      {
+        "title": "Student Rental Wear & Safety Items",
+        "description": "Rentals near campus take heavy use. We check smoke alarms, egress windows, handrails, and electrical safety items that matter for tenants."
+      },
+      {
+        "title": "Golf Course Lot Drainage",
+        "description": "Oak Mountain homes on sloped golf lots can get runoff from the course. We check grading, gutters, and basement walls."
+      },
+      {
+        "title": "Crawlspace Moisture & Termite Activity",
+        "description": "West Georgia clay holds water, and damp crawlspaces attract termites. We measure moisture and look for mud tubes and damaged wood."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "termite-inspection",
+      "radon-testing",
+      "pre-listing-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect rental properties near UWG?",
+        "answer": "Yes. We inspect investment and rental homes and focus on safety, durability, and the big-ticket systems that affect your returns."
+      },
+      {
+        "question": "How much is a Carrollton home inspection?",
+        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75."
+      },
+      {
+        "question": "Do you inspect homes in Oak Mountain?",
+        "answer": "Yes. We inspect homes across Oak Mountain and the rest of Carroll County."
+      },
+      {
+        "question": "Should I inspect before listing my Carrollton home?",
+        "answer": "A Pre-Listing inspection, From $345, lets you see what a buyer will see and fix things on your terms."
+      }
+    ]
+  },
+  {
+    "slug": "sun-city-peachtree-historic-griffin",
+    "name": "Sun City Peachtree & Historic Griffin",
+    "city": "Griffin",
+    "county": "Spalding",
+    "type": "55+ Active Adult Community & Historic Downtown Homes",
+    "tagline": "Active Adult and Historic Home Inspections From Sun City Peachtree to Downtown Griffin",
+    "era": "1880s Historic – 2020s Active Adult",
+    "intro": "Sun City Peachtree is a Del Webb active adult community in Griffin, with single-level homes built for easy living. Downtown Griffin, a few miles away, holds Victorian and early 1900s homes on tree-lined streets. Buyers at Sun City want a low-maintenance home with no surprises in retirement. Buyers downtown want historic character without a money pit. We check both carefully and explain every finding in plain terms.",
+    "keyDefects": [
+      {
+        "title": "Active Adult Home Accessibility & Safety",
+        "description": "Single-level homes still need safe entries, secure handrails, and slip-resistant showers. We note trip hazards and grab bar blocking where visible."
+      },
+      {
+        "title": "Slab Foundations & Settlement Cracks",
+        "description": "Many newer Sun City homes sit on slabs. We look for cracks in floors, walls, and the garage, and note patterns that suggest movement."
+      },
+      {
+        "title": "Historic Griffin Roofs & Chimneys",
+        "description": "Older downtown homes have steep roofs and masonry chimneys that leak at flashing. Our drone and attic walk check both."
+      },
+      {
+        "title": "Victorian Crawlspaces & Old Plumbing",
+        "description": "Historic homes often sit over damp crawlspaces with aging galvanized or cast iron plumbing. We crawl, measure moisture, and test water flow."
+      }
+    ],
+    "recommendedServices": [
+      "buyer-inspection",
+      "11-month-warranty-inspection",
+      "termite-inspection",
+      "radon-testing"
+    ],
+    "faqs": [
+      {
+        "question": "Do you inspect homes in Sun City Peachtree?",
+        "answer": "Yes. We inspect resale and newer homes throughout Sun City Peachtree. If your home is new, an 11-Month Builder Warranty inspection starts From $345."
+      },
+      {
+        "question": "How much is a Griffin home inspection?",
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, and an unfinished crawlspace adds $75."
+      },
+      {
+        "question": "Can you inspect a historic Griffin home?",
+        "answer": "Yes. We focus on structure, roof, and old systems, and explain which findings are typical for the age and which need attention soon."
+      },
+      {
+        "question": "What protection comes with the inspection?",
+        "answer": "Qualifying home inspections include $35,000 in combined protection: a $10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee."
       }
     ]
   }

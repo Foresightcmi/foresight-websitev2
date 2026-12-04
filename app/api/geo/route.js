@@ -34,7 +34,10 @@ export async function GET(request) {
     success: true,
   }, {
     headers: {
-      'Cache-Control': 'public, max-age=86400, s-maxage=86400',
+      'Cache-Control': 'private, max-age=3600, must-revalidate',
+      'CDN-Cache-Control': 'private, no-store',
+      'Vercel-CDN-Cache-Control': 'private, no-store',
+      'Vary': 'x-vercel-ip-country-region, x-vercel-ip-city',
     },
   });
 }

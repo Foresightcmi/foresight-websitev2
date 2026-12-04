@@ -1,9 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../../components/GooglePreferredSource';
+import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -20,6 +20,15 @@ function loadCities() {
   const filePath = path.join(process.cwd(), 'data', 'cities.json');
   const fileContents = fs.readFileSync(filePath, 'utf8');
   return JSON.parse(fileContents);
+}
+
+function loadNeighborhoods() {
+  try {
+    const filePath = path.join(process.cwd(), 'data', 'neighborhoods-pseo.json');
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return [];
+  }
 }
 
 export async function generateStaticParams() {
@@ -76,11 +85,14 @@ export default async function CountyPage({ params }) {
   const canonicalUrl = `${SITE_URL}/service-areas/counties/${resolvedParams.county}`;
 
   // Find all cities in data/cities.json that belong to this county
+  const cleanCountyName = county.name.replace(/\s+County$/i, '').trim();
   const countyCities = allCities.filter(c => {
     const rawCounty = c.County || '';
-    const cleanCountyName = county.name.replace(' County', '').trim();
     return rawCounty.toLowerCase() === cleanCountyName.toLowerCase();
   });
+  const countyNeighborhoods = loadNeighborhoods().filter(
+    n => n.county && n.county.toLowerCase() === cleanCountyName.toLowerCase()
+  );
 
   const faqs = [
     {
@@ -133,74 +145,13 @@ export default async function CountyPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    "offers": {
-      "@type": "Offer",
-      "price": "345.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "345.00",
-        "priceCurrency": "USD",
-        "unitText": "starting"
-      },
-      "priceValidUntil": "2027-12-31",
-      "validThrough": "2027-12-31",
-      "validFrom": "2026-01-01",
-      "availability": "https://schema.org/InStock",
-      "url": "https://www.fhinspectionsatl.com/quote",
-      "shippingDetails": {
-        "@type": "OfferShippingDetails",
-        "shippingRate": {
-          "@type": "MonetaryAmount",
-          "value": "0",
-          "currency": "USD"
-        },
-        "shippingDestination": {
-          "@type": "DefinedRegion",
-          "addressCountry": "US",
-          "addressRegion": "GA"
-        },
-        "deliveryTime": {
-          "@type": "ShippingDeliveryTime",
-          "handlingTime": {
-            "@type": "QuantitativeValue",
-            "minValue": 0,
-            "maxValue": 0,
-            "unitCode": "DAY"
-          },
-          "transitTime": {
-            "@type": "QuantitativeValue",
-            "minValue": 0,
-            "maxValue": 0,
-            "unitCode": "DAY"
-          }
-        }
-      },
-      "hasMerchantReturnPolicy": {
-        "@type": "MerchantReturnPolicy",
-        "applicableCountry": "US",
-        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-        "merchantReturnDays": 30,
-        "returnMethod": "https://schema.org/ReturnByMail",
-        "returnFees": "https://schema.org/FreeReturn"
-      }
-    },
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
       "reviewCount": "53",
       "bestRating": "5",
       "worstRating": "1"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Marcus Vance" },
-        "datePublished": "2026-06-15",
-        "reviewBody": "Christopher and his secondary inspector saved us thousands on our Atlanta home purchase. Their thermal camera caught a massive hidden moisture issue behind the master bath tile that standard inspectors missed.",
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }
-      }
-    ]
+    }
   };
 
   const countyJsonLd = {
@@ -249,6 +200,32 @@ export default async function CountyPage({ params }) {
       "reviewCount": "53",
       "bestRating": "5",
       "worstRating": "1"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": `${county.name}, GA Home Inspection Services`,
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "price": "345.00",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "345.00",
+            "priceCurrency": "USD",
+            "unitText": "starting"
+          },
+          "priceValidUntil": "2027-12-31",
+          "validThrough": "2027-12-31",
+          "validFrom": "2026-01-01",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.fhinspectionsatl.com/quote",
+          "itemOffered": {
+            "@type": "Service",
+            "name": `Two-Inspector Home Inspection - ${county.name}, GA`
+          }
+        }
+      ]
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -302,22 +279,22 @@ export default async function CountyPage({ params }) {
 
   return (
     <>
-      <Script
+      <script
         id={`county-jsonld-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(countyJsonLd) }}
       />
-      <Script
+      <script
         id={`county-product-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
       />
-      <Script
+      <script
         id={`county-faq-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <Script
+      <script
         id={`county-breadcrumbs-${county.slug}`}
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
@@ -458,6 +435,8 @@ export default async function CountyPage({ params }) {
             </ul>
           </div>
 
+          <LocalDispatchTelemetryCard countyName={cleanCountyName} />
+
           {/* Cities Grid within this County */}
           <div style={{ marginBottom: '3.5rem' }}>
             <h2 style={{ fontSize: '1.75rem', marginBottom: '0.5rem', color: '#0f172a', textAlign: 'center' }}>
@@ -470,28 +449,31 @@ export default async function CountyPage({ params }) {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '1rem' }}>
               {countyCities.length > 0 ? (
                 countyCities.map(city => (
-                  <Link
+                  <div
                     key={city.Slug}
-                    href={`/service-areas/${city.Slug}`}
                     style={{
                       display: 'block',
                       background: '#f8fafc',
                       border: '1px solid #e2e8f0',
                       borderRadius: 'var(--radius-md)',
                       padding: '1rem',
-                      textDecoration: 'none',
                       color: '#0f172a',
                       fontWeight: 600,
-                      transition: 'all 0.2s',
                       boxShadow: '0 1px 3px rgba(0,0,0,0.02)'
                     }}
                   >
                     <span className="font-mono text-xs text-primary font-bold mr-2">[ZONE]</span>
                     {city['City Name']}
                     <span style={{ display: 'block', fontSize: '0.75rem', color: '#64748b', marginTop: '0.25rem', fontWeight: 400 }}>
-                      Zip: {city.Zip} • View Page &rarr;
+                      Zip: {city.Zip}
                     </span>
-                  </Link>
+                    <Link href={`/services/buyer-inspection/${city.Slug}`} style={{ display: 'block', marginTop: '0.6rem', fontSize: '0.82rem', color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>
+                      {city['City Name']} Buyer Inspection (From $345) &rarr;
+                    </Link>
+                    <Link href={`/service-areas/${city.Slug}`} style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.78rem', color: '#475569', fontWeight: 600, textDecoration: 'underline' }}>
+                      Local Risk Guide
+                    </Link>
+                  </div>
                 ))
               ) : (
                 county.cities.map(cityName => (
@@ -514,6 +496,28 @@ export default async function CountyPage({ params }) {
             </div>
           </div>
 
+          {countyNeighborhoods.length > 0 && (
+            <div style={{ marginBottom: '3.5rem' }}>
+              <h2 style={{ fontSize: '1.75rem', marginBottom: '0.5rem', color: '#0f172a', textAlign: 'center' }}>
+                Neighborhoods &amp; Communities We Inspect in {county.name}
+              </h2>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '1rem', marginTop: '1.5rem' }}>
+                {countyNeighborhoods.map(hood => (
+                  <Link
+                    key={hood.slug}
+                    href={`/neighborhoods/${hood.slug}`}
+                    style={{ display: 'block', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-md)', padding: '1rem', textDecoration: 'none', color: '#0f172a', fontWeight: 600 }}
+                  >
+                    {hood.name}
+                    <span style={{ display: 'block', fontSize: '0.75rem', color: '#64748b', marginTop: '0.25rem', fontWeight: 400 }}>
+                      {hood.city}{hood.type ? ` • ${hood.type}` : ''} &rarr;
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Two-Inspector & $10k Warranty Card */}
           <div style={{
             background: 'linear-gradient(135deg, #0f172a 0%, #1e293b 100%)',
@@ -527,7 +531,7 @@ export default async function CountyPage({ params }) {
               The Foresight Dual-Inspector Standard in {county.name}
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '1.05rem', lineHeight: 1.7, textAlign: 'center', maxWidth: '750px', margin: '0 auto 1.5rem' }}>
-              Unlike ordinary single-inspector companies in {county.name} that take 3.5 to 5 hours on site, Foresight sends <strong>two certified inspectors</strong> on every residential property. Led by Certified Master Inspector Christopher Boykin, you get double the thoroughness with zero solo-inspector fatigue.
+              Unlike ordinary single-inspector companies in {county.name}, Foresight sends <strong>two certified inspectors</strong> on every residential property. Led by Certified Master Inspector Christopher Boykin, you get double the thoroughness with zero solo-inspector fatigue.
             </p>
             <div style={{
               background: 'rgba(255,255,255,0.06)',
@@ -537,7 +541,7 @@ export default async function CountyPage({ params }) {
               border: '1px solid rgba(255,255,255,0.1)'
             }}>
               <p style={{ color: '#ffffff', margin: 0, fontSize: '0.95rem', fontWeight: 600 }}>
-                <strong>Zero Extra Cost:</strong> Every inspection includes our $10,000 Elite Master Warranty ($0 deductible), infrared thermal imaging scans, and same-day digital reports within 24 hours.
+                <strong>Zero Extra Cost:</strong> Every inspection includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible), infrared thermal imaging scans, and same-day digital reports within 24 hours.
               </p>
             </div>
           </div>

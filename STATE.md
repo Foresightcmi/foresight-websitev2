@@ -1,8 +1,21 @@
 # STATE.md — Foresight Home Inspections (`foresight-website`)
-**Last Updated**: 2026-12-01T00:22:00Z (`2026-11-30` `7:22 PM ET`)
+**Last Updated**: 2026-12-04T21:35:00Z (`2026-12-04` `4:35 PM ET`)
 **Active Branch**: `main`
 
-## 0. Completed Milestones (`2026-11-30` — 90-Min Review Delay, 1,700/24h Quota Sync, Shadow Repeat-Agent Relationship Track, DD MX Gate & Competitor Review Recon)
+## 0. Completed Milestones (`2026-12-04` — Live Geo CDN Fix, 20-County 58-Neighborhood Expansion, Scrubbed Field Telemetry & GSC Intent Healing)
+- **Live Geo-Personalization & Lowercase Base64 Redirect Rescue (`app/api/geo/route.js`, `next.config.mjs`, `GeoTrustBanner.js`, `GeoCityClientUpdater.js`)**:
+  - Overrode `next.config.mjs` catch-all `CDN-Cache-Control`/`Vercel-CDN-Cache-Control` (`public, s-maxage=31536000`) on `/api/geo` with `private, no-store` + `Vary: x-vercel-ip-country-region, x-vercel-ip-city`, eliminating the stale `"Roanoke, VA"` global cache leak.
+  - Added lowercase Base64 service prefix 301 redirects for all 11 services (rescuing `/services/bmv3lwnvbn` 404s) while preserving mixed-case rules and zero root middleware.
+  - Updated `GeoCityClientUpdater.js` for synchronous city/county/neighborhood route matching, bot skip, `requestIdleCallback` lookup, and mobile CLS-locked `#geo-trust-city-pill`.
+- **20-County Neighborhood Expansion (`28 -> 58` Hubs, `17` Atlanta Clusters) & Anti-Cannibalization (`data/neighborhoods-pseo.json`, `app/neighborhoods/[slug]/page.js`)**:
+  - Added 30 unique architecture-grounded hubs covering all 20 counties and 6 Page-2 priority suburbs (`<= 0.293` max Jaccard similarity, zero banned copy, `$35,000` combined warranty parity, `/quote` + `tel:6784802110` CTAs).
+  - Retitled `/neighborhoods/[slug]` to `${hood.name} Home & Condo Inspections (${hood.county} Co. GA) | Foresight` so `/services/buyer-inspection/{city}` retains sole ownership of `"home inspection {city}"`.
+- **Privacy-Scrubbed Local Field Telemetry & Intent-Mismatch Mesh (`data/local-field-telemetry.json`, `LocalDispatchTelemetryCard.js`, `[city]/page.js`, `[county]/page.js`, `[service]/[city]/page.js`, `auto-heal-intent-mismatches.mjs`)**:
+  - Aggregated `582` completed reports across `94` cities (`39` cities `>= 3`, `17` counties `>= 3`, zero PII/dates/addresses) into `LocalDispatchTelemetryCard` across city, county, neighborhood, and service-city templates.
+  - Updated `counties/[county]/page.js` to link county cities directly to `/services/buyer-inspection/{city}` + county neighborhoods, scrubbed `[city]/page.js` buyer keyword cannibalization and `"miles from Lithonia HQ"` friction, and ran `auto-heal-intent-mismatches.mjs` (6 targets healed in `data/posts.json`).
+  - Verified `47/47` unit tests, `15/15` `firstindex-truth-guard`, `6/6` `page1-guard.py`, `27/27` `audit-ai-citations`, `8/8` `performance-guard`, `0` drift in `sync-ecosystem-harmony`, and `1,305/1,305` pages built via `npm run build`.
+
+## 1. Prior Milestones (`2026-11-30` — 90-Min Review Delay, 1,700/24h Quota Sync, Shadow Repeat-Agent Relationship Track, DD MX Gate & Competitor Review Recon)
 - **90-Min Post-View Review Delay & Owner-Confirmed `1,700/24h` Quota (`905da001`, `9edd22ef`)**:
   - Updated `HOMEGAUGE_INITIAL_DELAY_MS` in `scripts/lib/review-requests.mjs` from `4h` to `1.5h` (`90 min`), aligned `GEMINI.md` <-> `AGENTS.md` to the owner-confirmed `1,700/24h` Foresight ceiling (`300/day` Workspace reserve), and centralized `FORESIGHT_DAILY_EMAIL_CEILING`.
 - **Live Repeat-Agent Relationship Track (`scripts/lib/repeat-agent-track.mjs`, `scripts/repeat-agent-track.mjs`)**:

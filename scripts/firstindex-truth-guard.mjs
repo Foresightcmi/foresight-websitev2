@@ -202,7 +202,47 @@ if (missingServices.length > 0 && FIX_MODE) {
   fixedItems += missingServices.length;
   missingServices = services.filter((s) => !llmsContent.includes(`/services/${s.slug}`));
 }
-const emptyLlmsDescriptions = (llmsContent.match(/^- \[.+\]\(https:\/\/www\.fhinspectionsatl\.com\/(blog|services)\/[^)]+\):[ \t]*\r?$/gm) || []).length;
+const hoodsPath = path.join(ROOT, 'data', 'neighborhoods-pseo.json');
+const hoods = JSON.parse(fs.readFileSync(hoodsPath, 'utf8'));
+const getHoodSummary = (h) => {
+  const defects = (h.keyDefects || []).slice(0, 4).map((d) => d.title).join(', ');
+  const era = (h.era || '').trim();
+  const base = defects
+    ? `${era ? `${era} ` : ''}${h.type ? `${h.type.toLowerCase()} ` : ''}evaluations covering ${defects}.`
+    : `${era ? `${era} ` : ''}${h.tagline || h.intro || ''}`;
+  return base.replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+};
+let missingHoods = hoods.filter((h) => !llmsContent.includes(`/neighborhoods/${h.slug})`));
+const hoodHeaderRe1 = /Metro Atlanta Neighborhood & Subdivision Inspection Directory \(\d+ Clusters\)/;
+const hoodHeaderRe2 = /across \d+ Metro Atlanta residential clusters/;
+if (FIX_MODE) {
+  if (hoodHeaderRe1.test(llmsContent) && !llmsContent.includes(`(${hoods.length} Clusters)`)) {
+    llmsContent = llmsContent.replace(hoodHeaderRe1, `Metro Atlanta Neighborhood & Subdivision Inspection Directory (${hoods.length} Clusters)`);
+    fixedItems++;
+  }
+  if (hoodHeaderRe2.test(llmsContent) && !llmsContent.includes(`across ${hoods.length} Metro Atlanta residential clusters`)) {
+    llmsContent = llmsContent.replace(hoodHeaderRe2, `across ${hoods.length} Metro Atlanta residential clusters`);
+    fixedItems++;
+  }
+  if (missingHoods.length > 0) {
+    const hoodLines = missingHoods.map(
+      (h) => `- [${h.name.replace(/\*/g, '')} Home Inspection Guide (${h.city}, ${h.county} County)](https://www.fhinspectionsatl.com/neighborhoods/${h.slug}): ${getHoodSummary(h)}`
+    );
+    const eol = llmsContent.includes('\r\n') ? '\r\n' : '\n';
+    const hoodLineMatches = [...llmsContent.matchAll(/^- \[.+\]\(https:\/\/www\.fhinspectionsatl\.com\/neighborhoods(?:\/[^)]+)?\):[^\r\n]*/gm)];
+    if (hoodLineMatches.length > 0) {
+      const last = hoodLineMatches[hoodLineMatches.length - 1];
+      const insertPos = last.index + last[0].length;
+      llmsContent = `${llmsContent.slice(0, insertPos)}${eol}${hoodLines.join(eol)}${llmsContent.slice(insertPos)}`;
+    } else {
+      llmsContent = `${llmsContent.trimEnd()}${eol}${hoodLines.join(eol)}${eol}`;
+    }
+    fixedItems += missingHoods.length;
+    missingHoods = hoods.filter((h) => !llmsContent.includes(`/neighborhoods/${h.slug})`));
+  }
+}
+const hoodCountSynced = llmsContent.includes(`(${hoods.length} Clusters)`) && llmsContent.includes(`across ${hoods.length} Metro Atlanta residential clusters`);
+const emptyLlmsDescriptions = (llmsContent.match(/^- \[.+\]\(https:\/\/www\.fhinspectionsatl\.com\/(blog|services|neighborhoods)\/[^)]+\):[ \t]*\r?$/gm) || []).length;
 
 const llmsFullPath = path.join(ROOT, 'public', 'llms-full.txt');
 let llmsFullContent = fs.existsSync(llmsFullPath) ? fs.readFileSync(llmsFullPath, 'utf8') : '';
@@ -232,6 +272,7 @@ const aiDocClean = !/1816\s+S(outh)?\s+Deshon|HomeGauge|\*/i.test(`${llmsContent
 record('AI corpus SAB street-address privacy, zero HomeGauge/asterisks & FH entity disambiguation (llms.txt + llms-full.txt)', aiDocClean);
 record(`100% of canonical blog articles (${posts.length}/${posts.length}) indexed in public/llms.txt`, missingPosts.length === 0 && emptyLlmsDescriptions === 0, `${posts.length - missingPosts.length}/${posts.length} indexed, ${emptyLlmsDescriptions} empty descriptions`);
 record(`100% of canonical services (${services.length}/${services.length}) indexed in public/llms.txt`, missingServices.length === 0 && emptyLlmsDescriptions === 0, `${services.length - missingServices.length}/${services.length} indexed`);
+record(`100% of canonical neighborhoods (${hoods.length}/${hoods.length}) indexed in public/llms.txt`, missingHoods.length === 0 && hoodCountSynced && emptyLlmsDescriptions === 0, `${hoods.length - missingHoods.length}/${hoods.length} indexed, header synced=${hoodCountSynced}`);
 
 // Step 3: Validate Link Counts & Zero Asterisks in data/posts.json (Pigford Link-Density Guard)
 const maxLinks = truth.guardrails.maxInternalLinksPerPost || 20;

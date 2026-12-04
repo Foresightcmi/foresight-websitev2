@@ -49,10 +49,14 @@ export default function GeoTrustBanner() {
               fontSize: '0.75rem',
               fontWeight: 700,
               textDecoration: 'none',
-              letterSpacing: '0.04em'
+              letterSpacing: '0.04em',
+              whiteSpace: 'nowrap',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              maxWidth: '280px'
             }}
           >
-            <span>METRO ATLANTA &bull; 87+ CITIES &rarr;</span>
+            <span id="geo-trust-city-label">METRO ATLANTA &bull; 87+ CITIES &rarr;</span>
           </Link>
 
           <span style={{ color: '#E2E8F0', fontWeight: 500, fontSize: '0.82rem' }}>

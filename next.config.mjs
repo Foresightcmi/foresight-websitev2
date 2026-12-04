@@ -143,6 +143,27 @@ const nextConfig = {
         ],
       },
       {
+        source: '/api/geo',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'private, max-age=3600, must-revalidate',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'private, no-store',
+          },
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: 'private, no-store',
+          },
+          {
+            key: 'Vary',
+            value: 'x-vercel-ip-country-region, x-vercel-ip-city',
+          },
+        ],
+      },
+      {
         source: '/api/((?!geo|markdown|v1/services|v1/coverage).*)',
         headers: [
           {
@@ -319,6 +340,18 @@ const nextConfig = {
       { source: '/services/cG9vbC1pbnNw(.*)', destination: '/services/pool-inspection', permanent: true },
       { source: '/services/dGVybWl0ZS1p(.*)', destination: '/services/termite-inspection', permanent: true },
       { source: '/services/cHJlLWxpc3Rp(.*)', destination: '/services/pre-listing-inspection', permanent: true },
+      // Lowercase Base64-encoded service slug 301 rescue (fixes GA4 leaky /services/bmv3lwnvbn 404s)
+      { source: '/services/bmv3lwnvbn(.*)', destination: '/services/new-construction-inspection', permanent: true },
+      { source: '/services/ynv5zxitaw5z(.*)', destination: '/services/buyer-inspection', permanent: true },
+      { source: '/services/chjllwryexdh(.*)', destination: '/services/pre-drywall-inspection', permanent: true },
+      { source: '/services/mtetbw9udgg(.*)', destination: '/services/11-month-warranty-inspection', permanent: true },
+      { source: '/services/y29tbwvyy2lh(.*)', destination: '/services/commercial-property-inspection', permanent: true },
+      { source: '/services/c2v3zxitc2nv(.*)', destination: '/services/sewer-scope-inspection', permanent: true },
+      { source: '/services/bw9szc10zxn0(.*)', destination: '/services/mold-testing', permanent: true },
+      { source: '/services/cmfkb24tdgvz(.*)', destination: '/services/radon-testing', permanent: true },
+      { source: '/services/cg9vbc1pbnnw(.*)', destination: '/services/pool-inspection', permanent: true },
+      { source: '/services/dgvybwl0zs1p(.*)', destination: '/services/termite-inspection', permanent: true },
+      { source: '/services/chjllwxpc3rp(.*)', destination: '/services/pre-listing-inspection', permanent: true },
       // VIP Dispatch instant route
       {
         source: '/dispatch',

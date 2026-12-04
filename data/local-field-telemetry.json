@@ -1,0 +1,168 @@
+{
+  "generatedYear": 2026,
+  "totalCompletedInspections": 582,
+  "distinctCitiesInspected": 94,
+  "countyCorridors": {
+    "Fulton": {
+      "highwayCorridors": "I-75 / I-85 / I-285 / GA-400",
+      "primaryHousingEras": "1890s historic to modern infill",
+      "topSystemFocus": "masonry piers, multi-zone HVAC, granite radon",
+      "inspectedCount": 101
+    },
+    "DeKalb": {
+      "highwayCorridors": "I-285 / I-20 / I-85 / US-78",
+      "primaryHousingEras": "1920s bungalows to 1990s suburbs",
+      "topSystemFocus": "clay sewer laterals, crawlspace moisture, granite radon",
+      "inspectedCount": 113
+    },
+    "Gwinnett": {
+      "highwayCorridors": "I-85 / I-985 / GA-316 / US-78",
+      "primaryHousingEras": "1980s–2020s subdivisions",
+      "topSystemFocus": "polybutylene supply piping, EIFS moisture, new builds",
+      "inspectedCount": 69
+    },
+    "Cobb": {
+      "highwayCorridors": "I-75 / I-285 / I-575 / East-West Connector",
+      "primaryHousingEras": "1960s ranches to 2020s estates",
+      "topSystemFocus": "red clay foundation deflection, basement seepage, radon",
+      "inspectedCount": 43
+    },
+    "Cherokee": {
+      "highwayCorridors": "I-575 / GA-20 / GA-92",
+      "primaryHousingEras": "1990s–2020s foothill builds",
+      "topSystemFocus": "steep-lot retaining drainage, crawlspace humidity, radon",
+      "inspectedCount": 3
+    },
+    "Forsyth": {
+      "highwayCorridors": "GA-400 / GA-20 / Peachtree Pkwy",
+      "primaryHousingEras": "2000s–2020s custom & lake homes",
+      "topSystemFocus": "multi-zone HVAC airflow, steep roof flashings, radon",
+      "inspectedCount": null
+    },
+    "Henry": {
+      "highwayCorridors": "I-75 / I-675 / US-23 / GA-155",
+      "primaryHousingEras": "1990s–2020s master-planned builds",
+      "topSystemFocus": "post-tension slabs, attic truss bracing, sewer compaction",
+      "inspectedCount": 53
+    },
+    "Fayette": {
+      "highwayCorridors": "GA-74 / GA-54 / GA-85",
+      "primaryHousingEras": "1980s–2010s golf & acreage estates",
+      "topSystemFocus": "stucco cladding moisture, septic transitions, multi-HVAC",
+      "inspectedCount": 8
+    },
+    "Clayton": {
+      "highwayCorridors": "I-75 / I-285 / I-675 / US-19",
+      "primaryHousingEras": "1950s–1990s ranches & split-levels",
+      "topSystemFocus": "legacy electrical panels, galvanized supply pipes, clay drains",
+      "inspectedCount": 36
+    },
+    "Douglas": {
+      "highwayCorridors": "I-20 / GA-92 / Thornton Rd",
+      "primaryHousingEras": "1980s–2020s ridge subdivisions",
+      "topSystemFocus": "hillside runoff, crawlspace vapor barriers, grounding",
+      "inspectedCount": 22
+    },
+    "Coweta": {
+      "highwayCorridors": "I-85 / US-29 / GA-34",
+      "primaryHousingEras": "1900s historic to 2020s new builds",
+      "topSystemFocus": "pier-and-beam movement, termite vectors, new framing",
+      "inspectedCount": null
+    },
+    "Paulding": {
+      "highwayCorridors": "US-278 / GA-92 / GA-120",
+      "primaryHousingEras": "2000s–2020s production builds",
+      "topSystemFocus": "kickout roof flashings, attic duct sealing, builder warranties",
+      "inspectedCount": 5
+    },
+    "Rockdale": {
+      "highwayCorridors": "I-20 / GA-138 / GA-20",
+      "primaryHousingEras": "1970s–2020s granite-belt homes",
+      "topSystemFocus": "granite bedrock radon, perched water tables, roof valleys",
+      "inspectedCount": 26
+    },
+    "Newton": {
+      "highwayCorridors": "I-20 / US-278 / GA-81",
+      "primaryHousingEras": "1900s historic to 2020s builds",
+      "topSystemFocus": "high crawlspace humidity, joist decay, roof flashing",
+      "inspectedCount": 25
+    },
+    "Walton": {
+      "highwayCorridors": "US-78 / GA-138 / GA-11",
+      "primaryHousingEras": "1980s–2020s suburban & acreage",
+      "topSystemFocus": "red clay settlement, drainage slope, well & septic lines",
+      "inspectedCount": 4
+    },
+    "Hall": {
+      "highwayCorridors": "I-985 / US-129 / GA-53",
+      "primaryHousingEras": "1970s–2020s Lake Lanier homes",
+      "topSystemFocus": "lakefront moisture, deck ledger attachment, steep roofs",
+      "inspectedCount": 11
+    },
+    "Barrow": {
+      "highwayCorridors": "GA-316 / I-85 / US-29",
+      "primaryHousingEras": "2000s–2020s corridor builds",
+      "topSystemFocus": "shingle fastening, HVAC static pressure, exterior sealing",
+      "inspectedCount": 17
+    },
+    "Bartow": {
+      "highwayCorridors": "I-75 / US-41 / US-411",
+      "primaryHousingEras": "1960s–2020s valley & ridge homes",
+      "topSystemFocus": "clay-and-limestone settling, attic bypasses, panels",
+      "inspectedCount": null
+    },
+    "Carroll": {
+      "highwayCorridors": "I-20 / US-27 / GA-166",
+      "primaryHousingEras": "1950s–2020s west-metro homes",
+      "topSystemFocus": "red clay shrink-swell, termite pressure, brick lintels",
+      "inspectedCount": 5
+    },
+    "Spalding": {
+      "highwayCorridors": "US-19 / US-41 / GA-16",
+      "primaryHousingEras": "1920s historic to 2020s infill",
+      "topSystemFocus": "aging drain stacks, branch wiring updates, crawlspace rot",
+      "inspectedCount": 6
+    }
+  },
+  "cityCounts": {
+    "atlanta": 62,
+    "woodstock": 3,
+    "lithonia": 33,
+    "decatur": 24,
+    "hampton": 15,
+    "locust-grove": 10,
+    "fairburn": 18,
+    "smyrna": 8,
+    "stonecrest": 21,
+    "loganville": 14,
+    "conyers": 26,
+    "covington": 22,
+    "gainesville": 5,
+    "winder": 11,
+    "griffin": 6,
+    "dallas": 4,
+    "lawrenceville": 16,
+    "marietta": 6,
+    "snellville": 10,
+    "stockbridge": 8,
+    "mcdonough": 20,
+    "jonesboro": 11,
+    "stone-mountain": 20,
+    "buford": 4,
+    "dacula": 5,
+    "monroe": 3,
+    "tucker": 6,
+    "powder-springs": 5,
+    "east-point": 6,
+    "douglasville": 19,
+    "college-park": 4,
+    "kennesaw": 4,
+    "grayson": 12,
+    "austell": 5,
+    "morrow": 5,
+    "fayetteville": 6,
+    "norcross": 4,
+    "union-city": 5,
+    "chamblee": 3
+  }
+}

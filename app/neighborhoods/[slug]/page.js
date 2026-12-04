@@ -3,6 +3,7 @@ import path from 'path';
 import Link from 'next/link';
 import Script from 'next/script';
 import { notFound } from 'next/navigation';
+import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -28,8 +29,8 @@ export async function generateMetadata({ params }) {
     return { title: 'Neighborhood Not Found | Foresight Home Inspections' };
   }
 
-  const title = `Home Inspection in ${hood.name}, ${hood.city} GA | Foresight Dual-Inspector Team`;
-  const description = `Certified Master Inspector home inspections in ${hood.name} (${hood.city}, GA). Specialized diagnostics for ${hood.era} architecture, ${hood.type.toLowerCase()} risks, infrared thermal, and $10k warranty.`;
+  const title = `${hood.name} Home & Condo Inspections (${hood.county} Co. GA) | Foresight`;
+  const description = `Two-inspector home and condo inspections in ${hood.name} (${hood.city}, GA) From $345 ($295 condos). Focused checks for ${hood.era} homes, ${hood.type.toLowerCase()} risks, infrared thermal scans, and $35,000 combined warranty protection.`;
   const canonicalUrl = `${SITE_URL}/neighborhoods/${resolvedParams.slug}`;
 
   return {
@@ -41,7 +42,7 @@ export async function generateMetadata({ params }) {
       `${hood.name} Atlanta home inspector`,
       `historic home inspection ${hood.name}`,
       `luxury home inspection ${hood.name}`,
-      `Certified Master Inspector ${hood.city} GA`
+      `${hood.name} condo and townhome inspection`
     ],
     openGraph: {
       title,
@@ -187,30 +188,28 @@ export default async function NeighborhoodPage({ params }) {
           </div>
 
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2.2rem, 4vw, 3.25rem)', fontWeight: 800, marginBottom: '1.25rem', lineHeight: 1.15, textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
-            Expert Home Inspections in <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.45)' }}>{hood.name}</span>
+            Home &amp; Condo Inspections in <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.45)' }}>{hood.name}</span>
           </h1>
 
           <p style={{ color: '#F1F5F9', maxWidth: '780px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, aerial drones, and our complimentary $10,000 warranty.
+            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, aerial drones, and $35K combined warranty protection. From $345 ($295 condos).
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a
-              href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/quote"
               className="btn btn-primary"
               style={{ padding: '0.9rem 2rem', fontSize: '1.05rem', fontWeight: 700 }}
             >
               Schedule {hood.name} Inspection
-            </a>
-            <Link
-              href="/quote"
+            </Link>
+            <a
+              href="tel:6784802110"
               className="btn btn-outline"
               style={{ padding: '0.9rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}
             >
-              Calculate Instant Fee
-            </Link>
+              Call (678) 480-2110
+            </a>
           </div>
         </div>
       </section>
@@ -287,15 +286,15 @@ export default async function NeighborhoodPage({ params }) {
             </div>
           </div>
 
-          {/* Real Defect Negotiation Leverage & Verified Google Reviews Strip */}
+          {/* Real Defect Negotiation Power & Verified Google Reviews Strip */}
           <div style={{ marginTop: '2.5rem', background: '#0F172A', color: '#FFFFFF', borderRadius: '12px', padding: '2rem', border: '1px solid rgba(212, 175, 55, 0.35)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.75rem', alignItems: 'center' }}>
             <div>
               <span className="badge" style={{ marginBottom: '0.65rem' }}>Verified Client ROI &amp; Trust</span>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.45rem', fontWeight: 800, marginBottom: '0.5rem' }}>
-                $1,250–$14,200+ Typical Repair Credit Leverage vs. From $345 Inspection
+                $1,250–$14,200+ Typical Repair Credits vs. From $345 Inspection
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.96rem', lineHeight: 1.6, margin: 0 }}>
-                Metro Atlanta contractor trade defects uncovered before closing routinely power $1,250–$14,200+ in Georgia Repair Amendment seller credits. Decode red-flag symptoms or estimate your negotiation leverage before due diligence expires.
+                Metro Atlanta contractor trade defects uncovered before closing routinely power $1,250–$14,200+ in Georgia Repair Amendment seller credits. Decode red-flag symptoms or estimate your negotiating room before due diligence expires.
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
@@ -319,6 +318,9 @@ export default async function NeighborhoodPage({ params }) {
           </div>
         </div>
       </section>
+
+      {/* Local Dispatch Field Telemetry */}
+      <LocalDispatchTelemetryCard cityName={hood.city} citySlug={citySlug} countyName={hood.county} />
 
       {/* Hyper-Local Defect Risk Matrix */}
       <section className="section bg-light">
@@ -363,7 +365,7 @@ export default async function NeighborhoodPage({ params }) {
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Recommended Diagnostic Add-Ons</span>
             <h2 style={{ fontSize: '2.2rem', fontWeight: 800 }}>
-              Essential Specialized Services for {hood.name}
+              Recommended Add-On Services for {hood.name}
             </h2>
           </div>
 
@@ -398,7 +400,7 @@ export default async function NeighborhoodPage({ params }) {
                     {titles[srv] || srv.replace(/-/g, ' ')}
                   </h3>
                   <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.92rem', lineHeight: 1.6, flexGrow: 1 }}>
-                    {descriptions[srv] || 'Specialized diagnostic service tailored for this housing stock.'}
+                    {descriptions[srv] || 'Add-on service matched to this housing stock.'}
                   </p>
                   <div style={{ marginTop: '1rem' }}>
                     <Link href={`/services/${srv}/${citySlug}`} style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.9rem' }}>
@@ -503,18 +505,16 @@ export default async function NeighborhoodPage({ params }) {
             Protect Your {hood.name} Investment
           </h2>
           <p style={{ color: '#F1F5F9', fontSize: '1.15rem', lineHeight: 1.6, marginBottom: '2rem', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Schedule with Georgia's premier two-inspector team led by Certified Master Inspector Christopher Boykin. Reports delivered within 24 hours with the Digital Repair Request List Builder repair tool included.
+            Book with Georgia's two-inspector team led by Certified Master Inspector Christopher Boykin. Same-day interactive digital reports with the Digital Repair Request Builder included.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a
-              href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/quote"
               className="btn btn-primary"
               style={{ padding: '0.9rem 2.25rem', fontSize: '1.1rem', fontWeight: 700 }}
             >
-              Book Online 24/7
-            </a>
+              Get Your Quote & Book
+            </Link>
             <a
               href="tel:6784802110"
               className="btn btn-outline"
