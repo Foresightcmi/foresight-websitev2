@@ -34,9 +34,23 @@
     "scott.ford@trunorthpest.com|Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
     "ltgates2012@gmail.com|Re: Your Home Inspection has been Scheduled - Action Required",
     "elizabethcadenhead@dorseyalston.com|Re: 2-Inspector CMI Team + Day-1 SUPRA Access for Dorsey Alston",
-    "hutchings26@aol.com|Re: Eli Hutchings     (TEXT)"
+    "hutchings26@aol.com|Re: Eli Hutchings     (TEXT)",
+    "info@taxesdavid.com|Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and",
+    "aws-marketing-email-replies@amazon.com|Find out what everyone is still talking about from re:Invent"
   ],
   "recentReplies": [
+    {
+      "email": "aws-marketing-email-replies@amazon.com",
+      "subject": "Find out what everyone is still talking about from re:Invent",
+      "snippet": "-ID: <010001a2424d11af-5a43fe2e-fb5d-44ce-a47a-8a39805ed061-000000@email.amazonses.com> Subject: Find out what everyone is still talking about from re:Invent ) A4 OK Success",
+      "detectedAt": "2026-12-04T21:30:22.748Z"
+    },
+    {
+      "email": "info@taxesdavid.com",
+      "subject": "Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and",
+      "snippet": "essage-ID: <CAAXSg_Vk0NAZQNY0YQEAozD=hej3WQCK3pQbPxY2w-wV1fQc1Q@mail.gmail.com> Subject: Re: Moisture survey of 2 bathrooms in Dunwoody (30338) - price and first opening? )",
+      "detectedAt": "2026-12-04T21:30:22.466Z"
+    },
     {
       "email": "hutchings26@aol.com",
       "subject": "Re: Eli Hutchings     (TEXT)",
