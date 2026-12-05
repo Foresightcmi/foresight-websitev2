@@ -678,5 +678,37 @@
     "messageId": "<5dbd39e1-d2d3-ed8c-b33d-18ae89e40daa@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7851673.html",
     "sentAt": "2026-12-04T21:56:21.994Z"
+  },
+  {
+    "recordId": "NC-7848903",
+    "address": "95 Old Town Road, Dacula, GA 30019",
+    "recipient": "aahmed@psponline.com",
+    "messageId": "<bae1389c-8260-5349-a4ee-855d236b66fa@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7848903.html",
+    "sentAt": "2026-12-05T21:50:58.033Z"
+  },
+  {
+    "recordId": "NC-7849120",
+    "address": "97 Old Town Road, Dacula, GA 30019",
+    "recipient": "aahmed@psponline.com",
+    "messageId": "<c6d4cce4-319a-876e-3ed4-dbcd7042a9ad@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7849120.html",
+    "sentAt": "2026-12-05T21:51:00.400Z"
+  },
+  {
+    "recordId": "NC-7852862",
+    "address": "104 Cherokee Cove, Waleska, GA 30183",
+    "recipient": "alanc@lakearrowheadga.com",
+    "messageId": "<2fdf543a-0aa0-2f64-57e1-1dd4169cf115@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852862.html",
+    "sentAt": "2026-12-05T21:51:03.824Z"
+  },
+  {
+    "recordId": "NC-7853292",
+    "address": "1488 Barlow Road, Lithonia, GA 30058",
+    "recipient": "confidencerose83@gmail.com",
+    "messageId": "<23e8a7be-c0ab-953e-07bd-1f258c2778c4@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7853292.html",
+    "sentAt": "2026-12-05T21:51:07.184Z"
   }
 ]
