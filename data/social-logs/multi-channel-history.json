@@ -310,5 +310,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/quote"
+  },
+  {
+    "postId": 7,
+    "title": "Up to $35,000 in Combined Warranty & Guarantee Protection",
+    "publishedAt": "2026-12-05T22:46:34.680Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/quote"
   }
 ]
