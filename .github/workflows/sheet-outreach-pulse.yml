@@ -1,0 +1,56 @@
+name: 8-County Sheet Outreach Pulse (Realtor Boards, Apartment Managers, Realtors)
+
+on:
+  schedule:
+    # 10:50 AM and 2:50 PM EST (15:50, 19:50 UTC), weekdays only.
+    # Sits in the gaps between the permit, due-diligence, warranty, backlink, agent-reach and nurture runs.
+    - cron: '50 15,19 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: foresight-main-branch-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sheet-outreach-pulse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Scan Inbox for Opt-Out Replies Before Sending
+        run: node scripts/cloud-imap-unsubscribe-guard.mjs
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+
+      - name: Execute 8-County Sheet Outreach Pulse
+        run: node scripts/sheet-outreach-pulse.mjs
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          SHEET_OUTREACH_LIMIT: '12'
+          SHARED_DAILY_CEILING: '1700'
+
+      - name: Commit and Push Outreach State
+        run: |
+          git config user.name "Foresight Sheet Outreach Bot"
+          git config user.email "bot@fhinspectionsatl.com"
+          git add data/unsubscribed_contacts.json data/sheet-outreach-state.json
+          git diff --cached --quiet || (git commit -m "chore(outreach): 8-county sheet outreach state sync [skip ci]" && git pull --rebase -X theirs origin main && git push origin main) || echo "Clean"
