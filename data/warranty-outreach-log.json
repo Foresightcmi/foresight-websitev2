@@ -349,5 +349,15 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3191003.html",
     "type": "permit_homeowner",
     "timestamp": "2026-12-03T16:57:54.882Z"
+  },
+  {
+    "leadId": "ext_JCK-BLDR-26-0394",
+    "name": "KERRI BRIANT PEEK",
+    "address": "108 Lyric Lane, Johns Creek, GA",
+    "city": "City of Johns Creek (North Fulton)",
+    "email": "kpeek@empirehomes.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_JCK-BLDR-26-0394.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-06T22:12:11.093Z"
   }
 ]
