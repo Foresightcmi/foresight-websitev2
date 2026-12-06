@@ -39,9 +39,16 @@
     "aws-marketing-email-replies@amazon.com|Find out what everyone is still talking about from re:Invent",
     "shawtaproperties@gmail.com|Re: HOME INSPECTOR CREDENTIALS: 1027 LAKEVIEW OAKS COURT GRAYSON, GA",
     "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add weekday",
-    "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add"
+    "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add",
+    "info@email.citywinery.com|The wine you're still talking about after dessert"
   ],
   "recentReplies": [
+    {
+      "email": "info@email.citywinery.com",
+      "subject": "The wine you're still talking about after dessert",
+      "snippet": "6@i-00691368cd5de1b17.mta1vrest.sd.prd.sparkpost> Subject: The wine you're still talking about after dessert From: \"City Winery\" <info@email.citywinery.com> ) A4 OK Success",
+      "detectedAt": "2026-12-06T21:19:10.293Z"
+    },
     {
       "email": "notifications@github.com",
       "subject": "Re: [Foresightcmi/foresight-websitev2] feat(outreach): add",
