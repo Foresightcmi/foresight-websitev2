@@ -1,0 +1,56 @@
+name: County Records Outreach Pulse (Priority 1/2 Residential First)
+
+on:
+  schedule:
+    # 1:10 PM and 4:20 PM EDT (17:10 and 20:20 UTC) Monday to Friday. The script also enforces 9:00 AM to 6:00 PM ET.
+    - cron: '10 17 * * 1-5'
+    - cron: '20 20 * * 1-5'
+  workflow_dispatch:
+
+concurrency:
+  group: foresight-main-branch-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  county-records-outreach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Scan Inbox for Opt-Out Replies Before Sending
+        run: node scripts/cloud-imap-unsubscribe-guard.mjs
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+
+      - name: Execute County Records Outreach Pulse
+        run: node scripts/county-records-outreach-pulse.mjs --refresh-on-monday
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          COUNTY_OUTREACH_LIMIT: '12'
+          SHARED_DAILY_CEILING: '1700'
+
+      - name: Commit and Push Outreach State
+        run: |
+          git config user.name "Foresight County Outreach Bot"
+          git config user.email "bot@fhinspectionsatl.com"
+          git add data/unsubscribed_contacts.json data/county-records-outreach-queue.json data/county-records-outreach-state.json
+          git diff --cached --quiet || (git commit -m "chore(outreach): county records outreach pulse state sync [skip ci]" && git pull --rebase -X theirs origin main && git push origin main) || echo "Clean"
