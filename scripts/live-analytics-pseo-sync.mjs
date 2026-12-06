@@ -58,8 +58,20 @@ function sanitizeCityHtml(str = '') {
     .replace(/handles it from \$750|available from \$750|from \$750/gi, 'is custom-quoted per property (Call (678) 480-2110 for Quote)')
     .replace(/from \$335/gi, 'from $345')
     .replace(/\(\$(450|250|125|165)\)/g, '(Call for Quote)')
-    .replace(/\$(450|250|125|165)\b/g, 'Call (678) 480-2110 for Quote');
+    .replace(/\$(450|250|125|165)\b/g, 'Call (678) 480-2110 for Quote')
+    .replace(/Gwinnett County's premier construction guidelines/gi, "Gwinnett County's local construction guidelines")
+    .replace(/\bthe\s+premier\s+economic/gi, 'the main economic')
+    .replace(/\ba\s+premier\b/gi, 'an established')
+    .replace(/\bpremier\b/gi, 'established')
+    .replace(/\bwhite-glove\b/gi, 'Dedicated')
+    .replace(/\bmeticulously\b/gi, 'thoroughly')
+    .replace(/\bmeticulous\b/gi, 'thorough')
+    .replace(/\bpremium\b/gi, 'certified')
+    .replace(/\bbest practices\b/gi, 'preservation practices');
 }
+
+const AUX_OR_COMMERCIAL_QUERY_RE = /\b(commercial|radon|mold|sewer|termite|pool|spa|wdo|air quality|low[- ]flow|short[- ]term|str|airbnb|vrbo|rehab)\b/i;
+const RESIDENTIAL_INTENT_RE = /\b(home|house|residential|buyer|property|pre-listing|pre-drywall|warranty|new construction|condo|townhome)\b/i;
 
 export function runLiveAnalyticsPseoSync() {
   const citiesPath = path.join(ROOT, 'data', 'cities.json');
@@ -72,15 +84,30 @@ export function runLiveAnalyticsPseoSync() {
   const hoods = fs.existsSync(hoodsPath) ? JSON.parse(fs.readFileSync(hoodsPath, 'utf8')) : [];
   const today = new Date().toISOString().slice(0, 10);
 
-  const cityGscMap = new Map();
-  for (const r of gscRows) {
+  const allCityNamesLower = cities.map((c) => c['City Name'].toLowerCase());
+  const cityResGscMap = new Map();
+  const cityCommGscMap = new Map();
+  const sortedGscRows = [...gscRows].sort((a, b) => (b.impressions || 0) - (a.impressions || 0));
+
+  for (const r of sortedGscRows) {
     const [q = '', u = ''] = r.keys || [];
+    const ql = q.toLowerCase();
     for (const c of cities) {
-      const slug = c.Slug || c['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
-      if (u.endsWith(`/${slug}`) || q.toLowerCase().includes(c['City Name'].toLowerCase())) {
-        const list = cityGscMap.get(slug) || [];
+      const nameLower = c['City Name'].toLowerCase();
+      const slug = c.Slug || nameLower.replace(/[^a-z0-9]+/g, '-');
+      const queryMentionsSelf = ql.includes(nameLower);
+      const urlMatchesSelf = u.endsWith(`/${slug}`);
+      if (!queryMentionsSelf && !urlMatchesSelf) continue;
+      if (!queryMentionsSelf && allCityNamesLower.some((other) => other !== nameLower && ql.includes(other))) continue;
+
+      if (!AUX_OR_COMMERCIAL_QUERY_RE.test(q) && RESIDENTIAL_INTENT_RE.test(q)) {
+        const list = cityResGscMap.get(slug) || [];
         if (list.length < 3 && !list.some((x) => x.q === q)) list.push({ q, impr: r.impressions || 0, pos: r.position || 0, u });
-        cityGscMap.set(slug, list);
+        cityResGscMap.set(slug, list);
+      } else if (/\bcommercial\b/i.test(q) && (queryMentionsSelf || u.includes(`/commercial-property-inspection/${slug}`))) {
+        const list = cityCommGscMap.get(slug) || [];
+        if (list.length < 3 && !list.some((x) => x.q === q)) list.push({ q, impr: r.impressions || 0, pos: r.position || 0, u });
+        cityCommGscMap.set(slug, list);
       }
     }
   }
@@ -91,15 +118,19 @@ export function runLiveAnalyticsPseoSync() {
     const county = c.County || 'Metro Atlanta';
     const zip = c.Zip || '30058';
     const milesAtl = haversineMiles(33.749, -84.388, c.Latitude, c.Longitude);
-    const milesHub = haversineMiles(33.7258, -84.0955, c.Latitude, c.Longitude);
     const corridor = compassCorridor(c.Latitude, c.Longitude);
     const focus = COUNTY_FOCUS[county] || 'Piedmont red-clay foundation grading, roof flashing, and full MEP diagnostics';
     const localHoods = hoods.filter((h) => String(h.city || '').toLowerCase() === name.toLowerCase()).map((h) => h.name).slice(0, 2);
-    const gscTop = cityGscMap.get(slug) || [];
-    const demandNote = gscTop.length > 0
-      ? `Active ${name} buyer demand centers on "${gscTop[0].q}" — book your dedicated <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> early in Georgia due diligence.`
+    const gscResTop = cityResGscMap.get(slug) || [];
+    const gscCommTop = cityCommGscMap.get(slug) || [];
+    const demandNote = gscResTop.length > 0
+      ? `Active ${name} buyer demand centers on "${gscResTop[0].q}" — book your dedicated <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> early in Georgia due diligence.`
+      : gscCommTop.length > 0
+      ? `Active ${name} commercial demand centers on "${gscCommTop[0].q}" — request a custom <a href="/services/commercial-property-inspection/${slug}">Commercial Property Inspection in ${name}, GA</a> (Call (678) 480-2110 for Quote).`
       : `Schedule your two-inspector <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> with same-day interactive digital reporting before due diligence closes.`;
-    const hoodClause = localHoods.length ? ` including ${localHoods.join(' and ')} subdivisions,` : '';
+    const hoodText = localHoods.join(' and ');
+    const hasAreaNoun = /(subdivisions?|communities|corridor|estates|villages|area)\b/i.test(hoodText);
+    const hoodClause = localHoods.length ? ` including ${hoodText}${hasAreaNoun ? '' : ' subdivisions'},` : '';
 
     for (const field of ['Intro', 'Local Risks HTML', 'Services HTML', 'Benefits HTML', 'CTA HTML', 'Nearby Cities HTML', 'Meta Description']) {
       if (c[field]) c[field] = sanitizeCityHtml(c[field]);
@@ -107,13 +138,14 @@ export function runLiveAnalyticsPseoSync() {
     if (!c['Services HTML'].includes(`/services/buyer-inspection/${slug}`)) {
       c['Services HTML'] = c['Services HTML'].replace('</ul>', `<li data-gsc="home"><a href="/services/buyer-inspection/${slug}">Home inspection in ${name}, GA</a> starts From $345 ($295 condos) with two certified inspectors, infrared thermal scans, and $35,000 combined protection.</li></ul>`);
     }
-    c['Seasonal Tip'] = `<strong>${name}, GA (${county} County ZIP ${zip} • ${milesAtl} mi from Downtown Atlanta, ${corridor} — ${milesHub} mi dispatch):</strong> Across ${name}${hoodClause} our two-inspector CMI team prioritizes ${focus}, documenting $1,250–$14,200+ in typical regional contractor repair credit leverage. ${demandNote}`;
+    c['Seasonal Tip'] = `<strong>${name}, GA (${county} County ZIP ${zip} • ${milesAtl} mi from Downtown Atlanta, ${corridor}):</strong> Across ${name}${hoodClause} our two-inspector CMI team prioritizes ${focus}, documenting $1,250–$14,200+ in typical regional contractor repair credit leverage. ${demandNote}`;
     c['Last Refreshed'] = today;
 
     if (c['JSON-LD Schema']) {
       const ld = typeof c['JSON-LD Schema'] === 'string' ? JSON.parse(c['JSON-LD Schema']) : c['JSON-LD Schema'];
       const sameAs = new Set([...(ld.sameAs || []), 'https://www.youtube.com/@fhinspectionsatl', 'https://certifiedmasterinspector.org/']);
       ld.sameAs = [...sameAs].map((u) => u.replace('https://facebook.com/', 'https://www.facebook.com/'));
+      ld.priceRange = '$295 - $985';
       c['JSON-LD Schema'] = JSON.stringify(ld);
     }
   }
@@ -124,7 +156,7 @@ export function runLiveAnalyticsPseoSync() {
     retrieved_on: today,
     source_url: 'https://www.fhinspectionsatl.com',
     gscQueryPageRowsSynced: gscRows.length,
-    citiesWithLiveGscSignals: cityGscMap.size,
+    citiesWithLiveGscSignals: new Set([...cityResGscMap.keys(), ...cityCommGscMap.keys()]).size,
     ga4SnapshotPresent: Object.keys(ga4).length > 0,
     citiesUpdated: cities.length
   };

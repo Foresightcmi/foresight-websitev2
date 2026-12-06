@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -42,8 +41,10 @@ export default function DefectsHubPage() {
     "name": "Red-Flag Property Defect Diagnostic Guides",
     "description": "Engineering and inspection guides for identifying dangerous or costly property defects in Georgia homes.",
     "url": `${SITE_URL}/defects`,
+    "dateModified": "2026-12-05",
     "provider": {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "telephone": "+1-678-480-2110",
       "url": SITE_URL
@@ -57,10 +58,10 @@ export default function DefectsHubPage() {
 
   return (
     <>
-      <Script
+      <script
         id="defects-hub-jsonld"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
@@ -96,7 +97,7 @@ export default function DefectsHubPage() {
               >
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
-                    <span style={{ fontSize: '2rem' }}>'INSPECT'</span>
+                    <span className="font-mono text-xs font-bold text-primary">[DIAGNOSTIC]</span>
                     <span style={{ fontSize: '0.75rem', fontWeight: 700, background: 'rgba(211, 47, 47, 0.1)', color: 'var(--color-red)', padding: '0.25rem 0.65rem', borderRadius: '1rem' }}>
                       {d.badge || 'Defect Alert'}
                     </span>

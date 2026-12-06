@@ -2,7 +2,6 @@ import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 
@@ -87,6 +86,7 @@ export default async function DefectPage({ params }) {
     "headline": defect.title,
     "description": defect.metaDescription,
     "url": canonicalUrl,
+    "dateModified": "2026-12-05",
     "image": {
       "@type": "ImageObject",
       "@id": `${canonicalUrl}#primaryimage`,
@@ -118,11 +118,12 @@ export default async function DefectPage({ params }) {
       {
         "@type": "Thing",
         "name": "Home Inspection",
-        "sameAs": "https://www.wikidata.org/wiki/Q5888746"
+        "sameAs": "https://www.wikidata.org/wiki/Q5888806"
       }
     ],
     "author": {
       "@type": "Person",
+      "@id": `${SITE_URL}/#person-christopher-boykin`,
       "name": "Christopher Boykin",
       "jobTitle": "Certified Master Inspector",
       "honorificSuffix": "CMI",
@@ -130,6 +131,7 @@ export default async function DefectPage({ params }) {
     },
     "publisher": {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "url": SITE_URL,
       "logo": {
@@ -164,20 +166,20 @@ export default async function DefectPage({ params }) {
 
   return (
     <>
-      <Script
+      <script
         id={`defect-article-${defect.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }}
       />
-      <Script
+      <script
         id={`defect-faq-${defect.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
-      <Script
+      <script
         id={`defect-breadcrumbs-${defect.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* Breadcrumb Navigation Bar */}
@@ -287,6 +289,14 @@ export default async function DefectPage({ params }) {
             marginBottom: '2.5rem',
             boxShadow: '0 4px 12px rgba(0,0,0,0.04)'
           }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem', fontSize: '0.82rem', color: '#475569' }}>
+              <span style={{ fontWeight: 700, color: '#0f172a' }}>
+                Reviewed by Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082)
+              </span>
+              <span style={{ background: '#ffffff', border: '1px solid #cbd5e1', padding: '0.18rem 0.6rem', borderRadius: '4px', fontWeight: 600, color: '#334155' }}>
+                Last updated: December 2026
+              </span>
+            </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.85rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 800 }}>
                 What causes {defect.badge || defect.title} in Metro Atlanta homes and how is it inspected?
@@ -542,7 +552,7 @@ export default async function DefectPage({ params }) {
               Need an Inspection in Metro Atlanta?
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '1.1rem', marginBottom: '1.75rem', maxWidth: '650px', margin: '0 auto 1.75rem' }}>
-              Protect your home investment with Georgia&rsquo;s leading two-inspector team, infrared thermal imaging, and our $10,000 Elite Warranty.
+              Protect your home investment with our Certified Master Inspector-led two-inspector team, calibrated infrared thermal imaging, and the $10,000 Elite Master Warranty.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a

@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -223,19 +222,10 @@ export default async function ServiceVideoWatchPage({ params }) {
         contentUrl: `${SITE_URL}${video.videoUrl}`,
         inLanguage: 'en-US',
         author: {
-          '@type': 'Person',
-          name: 'Christopher Boykin',
-          jobTitle: 'Certified Master Inspector® (CMI)',
-          url: `${SITE_URL}/about`,
+          '@id': `${SITE_URL}/#person-christopher-boykin`,
         },
         publisher: {
-          '@type': 'Organization',
-          name: 'Foresight Home Inspections, LLC',
-          url: SITE_URL,
-          logo: {
-            '@type': 'ImageObject',
-            url: `${SITE_URL}/images/Logopng.png`,
-          },
+          '@id': `${SITE_URL}/#business`,
         },
       },
       {
@@ -251,10 +241,10 @@ export default async function ServiceVideoWatchPage({ params }) {
 
   return (
     <main style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3.5rem 0 5rem' }}>
-      <Script
+      <script
         id={`video-watch-schema-${video.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(watchPageSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(watchPageSchema).replace(/</g, '\\u003c') }}
       />
 
       <div className="container" style={{ maxWidth: '960px', margin: '0 auto', padding: '0 1.25rem' }}>

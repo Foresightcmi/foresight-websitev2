@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
 
@@ -98,10 +97,11 @@ export default async function NeighborhoodPage({ params }) {
     },
     provider: {
       '@type': 'HomeAndConstructionBusiness',
+      '@id': `${SITE_URL}/#business`,
       name: 'Foresight Home Inspections, LLC',
       image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       telephone: '+1-678-480-2110',
-      priceRange: '$$$',
+      priceRange: '$295 - $985',
       address: {
         '@type': 'PostalAddress',
         streetAddress: '1816 South Deshon Road',
@@ -110,6 +110,12 @@ export default async function NeighborhoodPage({ params }) {
         postalCode: '30058',
         addressCountry: 'US',
       },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      dateModified: '2026-12-05',
     },
     areaServed: {
       '@type': 'AdministrativeArea',
@@ -146,20 +152,20 @@ export default async function NeighborhoodPage({ params }) {
 
   return (
     <>
-      <Script
+      <script
         id={`hood-breadcrumbs-${hood.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd).replace(/</g, '\\u003c') }}
       />
-      <Script
+      <script
         id={`hood-service-${hood.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
-      <Script
+      <script
         id={`hood-faq-${hood.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* Breadcrumb Navigation Bar */}
@@ -219,7 +225,15 @@ export default async function NeighborhoodPage({ params }) {
         <div className="container">
           <div className="grid grid-2" style={{ gap: '3rem', alignItems: 'center' }}>
             <div>
-              <span className="badge" style={{ marginBottom: '1rem' }}>Architectural Insight</span>
+              <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '0.85rem', fontSize: '0.82rem' }}>
+                <span className="badge" style={{ margin: 0 }}>Architectural Insight</span>
+                <span style={{ fontWeight: 700, color: '#0f172a' }}>
+                  Reviewed by Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082)
+                </span>
+                <span style={{ background: '#f1f5f9', border: '1px solid #cbd5e1', padding: '0.18rem 0.6rem', borderRadius: '4px', fontWeight: 600, color: '#334155' }}>
+                  Last updated: December 2026
+                </span>
+              </div>
               <h2 style={{ fontSize: '2.2rem', fontWeight: 800, marginBottom: '1.25rem' }}>
                 What should homebuyers inspect in {hood.name} ({hood.city}, GA) and what does an inspection cost?
               </h2>

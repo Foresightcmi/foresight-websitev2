@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import QuoteClient from './QuoteClient';
 
 export const metadata = {
@@ -17,49 +16,82 @@ export const metadata = {
 
 const webAppSchema = {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Foresight Home Inspection Fee & Leverage Calculator",
-  "url": "https://www.fhinspectionsatl.com/quote",
-  "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "All",
-  "description": "Interactive fee estimator and buyer negotiation leverage calculator for Metro Atlanta home inspections.",
-  "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "USD",
-    "priceSpecification": {
-      "@type": "UnitPriceSpecification",
-      "price": "0.00",
-      "priceCurrency": "USD"
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.fhinspectionsatl.com/quote#webpage",
+      "url": "https://www.fhinspectionsatl.com/quote",
+      "name": "Atlanta Home Inspection Quote Calculator | From $345",
+      "description": "Official Metro Atlanta home inspection square-footage fee schedule and instant pricing calculator.",
+      "dateModified": "2026-12-05",
+      "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
+      "about": { "@id": "https://www.fhinspectionsatl.com/#business" }
     },
-    "priceValidUntil": "2027-12-31",
-    "validThrough": "2027-12-31",
-    "validFrom": "2026-01-01"
-  },
-  "author": {
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Foresight Home Inspections, LLC",
-    "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
-    "telephone": "+1-678-480-2110",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "1816 South Deshon Road",
-      "addressLocality": "Lithonia",
-      "addressRegion": "GA",
-      "postalCode": "30058",
-      "addressCountry": "US"
+    {
+      "@type": "WebApplication",
+      "name": "Foresight Home Inspection Fee & Leverage Calculator",
+      "url": "https://www.fhinspectionsatl.com/quote",
+      "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "description": "Interactive fee estimator and buyer negotiation leverage calculator for Metro Atlanta home inspections.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "0.00",
+          "priceCurrency": "USD"
+        },
+        "priceValidUntil": "2027-12-31",
+        "validThrough": "2027-12-31",
+        "validFrom": "2026-01-01"
+      },
+      "author": { "@id": "https://www.fhinspectionsatl.com/#business" }
+    },
+    {
+      "@type": "Service",
+      "name": "Metro Atlanta Residential Home Inspection",
+      "provider": { "@id": "https://www.fhinspectionsatl.com/#business" },
+      "offers": {
+        "@type": "Offer",
+        "price": "345.00",
+        "priceCurrency": "USD",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "345.00",
+          "priceCurrency": "USD",
+          "unitText": "starting"
+        },
+        "priceValidUntil": "2027-12-31",
+        "validThrough": "2027-12-31",
+        "validFrom": "2026-01-01"
+      }
     }
-  }
+  ]
 };
+
+const SF_FEE_TIERS = [
+  ['<= 1,000 sq ft', '$345', '<= 1,800 sq ft', '$400'],
+  ['1,001 – 1,500 sq ft', '$375', '1,801 – 2,500 sq ft', '$455'],
+  ['1,501 – 2,000 sq ft', '$425', '2,501 – 3,000 sq ft', '$485'],
+  ['2,001 – 2,500 sq ft', '$475', '3,001 – 3,500 sq ft', '$515'],
+  ['2,501 – 3,000 sq ft', '$525', '3,501 – 4,000 sq ft', '$545'],
+  ['3,001 – 3,500 sq ft', '$575', '4,001 – 4,500 sq ft', '$585'],
+  ['3,501 – 4,000 sq ft', '$625', '4,501 – 5,000 sq ft', '$625'],
+  ['4,001 – 4,500 sq ft', '$675', '5,001 – 7,000 sq ft', '$935'],
+  ['4,501 – 5,000 sq ft', '$775', '7,001+ sq ft', '$985'],
+  ['5,001 – 5,500 sq ft', '$875', 'Phase 1 Pre-Drywall (<= 2,500 / 2,501+)', '$275 / $300'],
+  ['5,501+ sq ft', '$985', 'Condos & Townhomes (<= 1,000 / > 1,000)', '$295 / $325'],
+];
 
 export default function QuotePage() {
   return (
     <>
-      <Script
-        id="webapp-calculator-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema).replace(/</g, '\\u003c') }}
       />
       <section style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.25)', padding: '1rem 1.5rem' }}>
         <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
@@ -69,6 +101,57 @@ export default function QuotePage() {
         </div>
       </section>
       <QuoteClient />
+      <section style={{ background: '#0F172A', color: '#F8FAFC', padding: '3.5rem 1.5rem', borderTop: '1px solid rgba(212, 175, 55, 0.25)' }}>
+        <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.25rem' }}>
+            <div>
+              <h2 style={{ fontSize: '1.65rem', fontWeight: 800, color: '#FFFFFF', margin: '0 0 0.35rem' }}>
+                Official Metro Atlanta Square-Footage Fee Schedule
+              </h2>
+              <p style={{ margin: 0, color: '#CBD5E1', fontSize: '0.94rem' }}>
+                Every primary inspection deploys two certified inspectors led by CMI Christopher Boykin (#MICB-1082) with free thermal imaging, 4K roof drone scans, and $35,000 combined protection.
+              </p>
+            </div>
+            <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#D4AF37' }}>Last updated: December 2026</span>
+          </div>
+          <div style={{ overflowX: 'auto', borderRadius: '12px', border: '1px solid #334155', background: '#1E293B', marginBottom: '1.5rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.9rem', minWidth: '640px' }}>
+              <thead>
+                <tr style={{ background: '#0B1120', color: '#D4AF37', borderBottom: '1px solid #334155' }}>
+                  <th style={{ padding: '0.8rem 1rem' }}>Single-Family Size (Buyer / Pre-Listing / 11-Mo Warranty)</th>
+                  <th style={{ padding: '0.8rem 1rem' }}>Base Fee</th>
+                  <th style={{ padding: '0.8rem 1rem' }}>New Construction / Condo / Pre-Drywall Tier</th>
+                  <th style={{ padding: '0.8rem 1rem' }}>Base Fee</th>
+                </tr>
+              </thead>
+              <tbody>
+                {SF_FEE_TIERS.map(([sfSize, sfPrice, ncSize, ncPrice]) => (
+                  <tr key={sfSize} style={{ borderBottom: '1px solid #334155' }}>
+                    <td style={{ padding: '0.68rem 1rem', color: '#F8FAFC', fontWeight: 600 }}>{sfSize}</td>
+                    <td style={{ padding: '0.68rem 1rem', color: '#4ADE80', fontWeight: 700 }}>{sfPrice}</td>
+                    <td style={{ padding: '0.68rem 1rem', color: '#E2E8F0' }}>{ncSize}</td>
+                    <td style={{ padding: '0.68rem 1rem', color: '#FDE047', fontWeight: 700 }}>{ncPrice}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1rem', fontSize: '0.88rem', color: '#CBD5E1' }}>
+            <div style={{ background: '#1E293B', border: '1px solid #334155', borderRadius: '10px', padding: '1rem 1.25rem' }}>
+              <strong style={{ color: '#FFFFFF', display: 'block', marginBottom: '0.3rem' }}>Complexity Adjustments &amp; Re-Inspections</strong>
+              Unfinished crawlspace: +$75. Unfinished basement: +$75. Vintage home (50+ years old): +$75. Repair Re-Inspection: $200.
+            </div>
+            <div style={{ background: '#1E293B', border: '1px solid #334155', borderRadius: '10px', padding: '1rem 1.25rem' }}>
+              <strong style={{ color: '#D4AF37', display: 'block', marginBottom: '0.3rem' }}>Verified Georgia Realtor Courtesy Discount</strong>
+              -$25 courtesy discount strictly for Verified Licensed Georgia Realtors only (active GREC License # and brokerage required).
+            </div>
+            <div style={{ background: '#1E293B', border: '1px solid #334155', borderRadius: '10px', padding: '1rem 1.25rem' }}>
+              <strong style={{ color: '#4ADE80', display: 'block', marginBottom: '0.3rem' }}>Specialty &amp; Commercial Add-Ons</strong>
+              Sewer Scope, 48-Hr Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, Unincorporated DeKalb Low-Flow Certificate, Commercial PCA, and Repair Cost Estimates: Call (678) 480-2110 for Quote.
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

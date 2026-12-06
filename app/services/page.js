@@ -275,11 +275,12 @@ export default function Services() {
     },
     "provider": {
       "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.fhinspectionsatl.com/#business",
       "name": "Foresight Home Inspections, LLC",
       "image": "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
-      "priceRange": "$$$",
+      "priceRange": "$295 - $985",
       "hasMap": "https://maps.google.com/?cid=10862078652033010531",
       "sameAs": [
         "https://maps.google.com/?cid=10862078652033010531",
@@ -299,8 +300,8 @@ export default function Services() {
       "@type": "GeoCircle",
       "geoMidpoint": {
         "@type": "GeoCoordinates",
-        "latitude": "33.7462",
-        "longitude": "-84.1031"
+        "latitude": "33.7258",
+        "longitude": "-84.0955"
       },
       "geoRadius": "80467"
     },
@@ -314,13 +315,13 @@ export default function Services() {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection", "description": "Independent third-party structural framing, rough plumbing, electrical, and HVAC evaluation before drywall installation." }, "price": "275.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "275.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Inspection", "description": "Independent third-party quality assurance for your newly built home with complete builder punch list." }, "price": "400.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "400.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Warranty Inspection", "description": "Professional code-referenced punch list before your 1-year builder warranty expires." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool & Spa Inspection", "description": "Evaluation of pumps, filters, heaters, electrical, plumbing, shell integrity, and safety boundaries. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Termite & WDO Inspection", "description": "Official Georgia Wood Infestation Report by licensed pest control specialists. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Radon Gas Testing", "description": "Professional 48-hour continuous monitor radon testing. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HD Sewer Scope Camera Inspection", "description": "Fiber-optic video inspection of main underground lateral sewer line from house to municipal street main. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mold & Indoor Air Quality Testing", "description": "Certified mold inspection, calibrated spore trap air sampling, and accredited independent microbiology laboratory analysis. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Short-Term Rental (STR) Compliance Inspection", "description": "Professional safety Inspections, egress route checks, and alarm pre-screening mapped to Metro Atlanta county guidelines. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Contractor Repair Cost & Due Diligence Estimates", "description": "Optional empirical contractor repair estimates and trade schedules formatted for Georgia repair amendment negotiation. Call (678) 480-2110 for quote." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting", "description": "Bundled with home inspection packages from $345 — call (678) 480-2110 for quote" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" }
+        { "@type": "Service", "name": "Pool & Spa Inspection", "url": "https://www.fhinspectionsatl.com/services/pool-inspection", "description": "Evaluation of pumps, filters, heaters, electrical, plumbing, shell integrity, and safety boundaries. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Termite & WDO Inspection", "url": "https://www.fhinspectionsatl.com/services/termite-inspection", "description": "Official Georgia Wood Infestation Report by licensed pest control specialists. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Radon Gas Testing", "url": "https://www.fhinspectionsatl.com/services/radon-testing", "description": "48-hour continuous electronic monitor radon testing following EPA protocols. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "HD Sewer Scope Camera Inspection", "url": "https://www.fhinspectionsatl.com/services/sewer-scope-inspection", "description": "Fiber-optic video inspection of main underground lateral sewer line from house to municipal street main. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Mold & Indoor Air Quality Testing", "url": "https://www.fhinspectionsatl.com/services/mold-testing", "description": "Certified mold inspection, calibrated spore trap air sampling, and accredited independent microbiology laboratory analysis. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Short-Term Rental (STR) Compliance Inspection", "url": "https://www.fhinspectionsatl.com/services/str-short-term-rental-inspection", "description": "Safety evaluations, egress route checks, and alarm pre-screening mapped to Metro Atlanta county guidelines. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Contractor Repair Cost & Due Diligence Estimates", "url": "https://www.fhinspectionsatl.com/repair-credit-calculator", "description": "Optional contractor repair estimates and trade schedules formatted for Georgia repair amendment negotiation. Call (678) 480-2110 for Quote." }
       ]
     }
   };
@@ -366,7 +367,7 @@ export default function Services() {
         "name": "What areas do you serve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Foresight Home Inspections proudly serves over 163 cities across the Metro Atlanta area and greater Georgia. This includes major areas such as Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and many more. Visit our Service Areas page for a complete list of cities we cover."
+          "text": "Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia. This includes Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and surrounding communities. Visit our Service Areas page for the full list of cities we cover."
         }
       },
       {
@@ -374,7 +375,7 @@ export default function Services() {
         "name": "Does Foresight Home Inspections do mold testing in Atlanta?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline testing protocol includes calibrated spore-trap air sampling (2 indoor living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered within 24 to 48 hours. In addition, our included $10,000 Elite Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a custom quote."
+          "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline testing protocol includes calibrated spore-trap air sampling (2 indoor living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered within 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a custom quote."
         }
       }
     ]
@@ -408,15 +409,15 @@ export default function Services() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
       />
 
       <section className="section bg-dark text-white text-center" style={{ padding: '6rem 0' }}>
@@ -536,14 +537,14 @@ export default function Services() {
             ))}
           </div>
 
-          <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Why Choose Foresight Premium Inspections?</h2>
+          <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Why Choose Foresight Home Inspections?</h2>
           <div style={{ overflowX: 'auto', marginBottom: '4rem', padding: '0 1rem' }}>
             <table className="comparison-table" style={{ width: '100%', maxWidth: '900px', margin: '0 auto', borderCollapse: 'collapse', background: 'var(--color-white)', borderRadius: 'var(--radius-lg)', overflow: 'hidden', boxShadow: 'var(--shadow-md)' }}>
               <thead>
                 <tr style={{ background: 'var(--color-dark)', color: 'var(--color-white)' }}>
                   <th style={{ padding: '1.5rem', textAlign: 'left', width: '40%' }}>Feature</th>
                   <th style={{ padding: '1.5rem', textAlign: 'center', width: '30%', borderLeft: '1px solid var(--color-gray-dark)' }}>Typical Competitor</th>
-                  <th style={{ padding: '1.5rem', textAlign: 'center', width: '30%', background: 'var(--color-red)', color: 'var(--color-white)' }}>Foresight Premium</th>
+                  <th style={{ padding: '1.5rem', textAlign: 'center', width: '30%', background: 'var(--color-red)', color: 'var(--color-white)' }}>Foresight CMI Team</th>
                 </tr>
               </thead>
               <tbody>
@@ -624,7 +625,7 @@ export default function Services() {
           </div>
 
           <div style={{ textAlign: 'center', marginTop: '3rem', padding: '2rem', background: 'var(--color-red-light)', borderRadius: 'var(--radius-lg)' }}>
-            <p style={{ fontWeight: 600, fontSize: '1.125rem', marginBottom: '1rem' }}>Proudly serving over 163 cities across Metro Atlanta</p>
+            <p style={{ fontWeight: 600, fontSize: '1.125rem', marginBottom: '1rem' }}>Serving 87 cities across 20 Metro Atlanta counties</p>
             <Link href="/service-areas" className="btn btn-outline">View All Service Areas</Link>
           </div>
         </div>
@@ -639,7 +640,7 @@ export default function Services() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Metro Atlanta Short-Term Rental (STR) Support</span>
             <h2>Short-Term Rental (STR) Compliance Assist</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '800px', margin: '1rem auto 0', fontSize: '1.1rem', lineHeight: 1.6 }}>
-              Surrounding counties and cities across the Metro Atlanta area (including DeKalb, Fulton, Gwinnett, Cobb, and more) are requiring active compliance inspections for short-term rental (STR) operators on Airbnb and Vrbo. Since every county features unique local ordinances, zoning requirements, and safety checklists, Foresight provides standard third-party safety Inspections starting at our base rate to ensure your property remains active and compliant.
+              Surrounding counties and cities across the Metro Atlanta area (including DeKalb, Fulton, Gwinnett, Cobb, and more) require active compliance inspections for short-term rental (STR) operators on Airbnb and Vrbo. Since every county has its own local ordinances, zoning rules, and safety checklists, Foresight provides third-party safety evaluations (Call (678) 480-2110 for Quote) to help keep your property active and compliant.
             </p>
           </div>
 
@@ -698,7 +699,7 @@ export default function Services() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Equipment</span>
             <h2>Our High-Tech Diagnostic Suite</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We don't just perform a physical inspection. Foresight equips every two person inspection team team with state-of-the-art diagnostic technology to see the invisible and protect your home investment.
+              We don't just perform a physical inspection. Foresight equips every two-inspector team with calibrated diagnostic technology to see hidden issues and protect your home investment.
             </p>
           </div>
 
@@ -834,7 +835,7 @@ export default function Services() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Foresight Client & Agent Perks</span>
             <h2>Added Value & Realtor Conveniences</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We partner with elite service providers and equip our inspectors with the right tools to make every transaction smooth.
+              We partner with trusted service providers and equip our inspectors with the right tools to make every transaction smooth.
             </p>
           </div>
 
@@ -854,7 +855,7 @@ export default function Services() {
               <div>
                 <h3 style={{ marginBottom: '0.75rem', fontWeight: 700 }}>Complimentary Utility Concierge Service</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '0.975rem', lineHeight: 1.6 }}>
-                  Moving is stressful enough. That's why every Foresight Home Inspection includes an exclusive partnership with <a href="https://utilities-plus.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. Once your inspection is booked and paid for, you'll receive a VIP email introduction to their concierge team. With one phone call, their experts will help you find the best rates and smoothly set up your electricity, water, gas, internet, and home security at no further charge (with an easy opt-out if you prefer to handle utilities yourself).
+                  Moving is stressful enough. That's why every Foresight Home Inspection includes an exclusive partnership with <a href="https://utilities-plus.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. Once your inspection is booked and paid for, you'll receive a VIP email introduction to their concierge team. With one phone call, their team helps you compare local rates and set up your electricity, water, gas, internet, and home security at no further charge (with an easy opt-out if you prefer to handle utilities yourself).
                 </p>
               </div>
             </div>
@@ -944,7 +945,7 @@ export default function Services() {
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>What areas do you serve?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Foresight Home Inspections proudly serves over 163 cities across the Metro Atlanta area and greater Georgia. This includes major areas such as Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and many more. Visit our <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Service Areas</Link> page for a complete list of cities we cover.
+              Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia. This includes Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and surrounding communities. Visit our <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Service Areas</Link> page for the full list of cities we cover.
             </p>
           </details>
 
@@ -979,7 +980,7 @@ export default function Services() {
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>Do you provide mold testing and indoor air quality assessments in Atlanta?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline protocol includes calibrated spore-trap air sampling (2 interior living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered in 24 to 48 hours. In addition, our included $10,000 Elite Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a quote.
+              Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline protocol includes calibrated spore-trap air sampling (2 interior living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a quote.
             </p>
           </details>
 

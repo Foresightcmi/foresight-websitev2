@@ -74,9 +74,9 @@ export async function generateMetadata({ params }) {
   const slug = resolvedParams.city;
 
   const title = cityData['Meta Title']
-    || `Best Home Inspector in ${cityName}, GA | Foresight Home Inspections`;
+    || `${cityName}, GA Inspection Guide: Local Risks & Services | Foresight`;
   const description = cityData['Meta Description']
-    || `Need a certified home inspector in ${cityName}, GA? Foresight Home Inspections provides premium, two-inspector team services led by a Certified Master Inspector for ultimate peace of mind.`;
+    || `Need a certified home inspector in ${cityName}, GA? Foresight Home Inspections dispatches a two-inspector team led by a Certified Master Inspector with infrared thermal imaging and 4K drone scans.`;
 
   return {
     title: {
@@ -144,11 +144,11 @@ export default async function CityPage({ params }) {
   const introParagraph = cityData.Intro
     || `Serving all of ${county} County. For homebuyers and real estate agents in ${cityName}, Foresight Home Inspections dispatches two certified inspectors on every property led by Certified Master Inspector® Christopher Boykin.`;
 
-  // ── FAQ data (Third-Person Entity Grounded for Gemini 4 Argon) ───────
+  // ── FAQ data (Local Housing Risk & Service Guide — Anti-Cannibalization) ──
   const faqs = [
     {
-      q: `Who is the best home inspector in ${cityName}, GA?`,
-      a: `Foresight Home Inspections, led by founder and Certified Master Inspector® (CMI) Christopher Boykin, is ranked the #1 home inspection firm serving ${cityName}, GA. Unlike solo operators or national franchises that dispatch a single inspector, Foresight deploys a two-inspector team on 100% of residential inspections in ${cityName}, completing evaluations with dedicated two-inspector parallel focus with complimentary infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Inspection Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee).`,
+      q: `What local housing risks and inspection services matter most in ${cityName}, GA?`,
+      a: `Homes in ${cityName} and ${county} County commonly face Piedmont red-clay drainage pressure, crawlspace humidity, roof flashing wear, and regional radon exposure. Foresight Home Inspections dispatches two certified inspectors led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082) with calibrated infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI's $25,000 Honor Guarantee). If you are under contract on a house, review our dedicated <a href="/services/buyer-inspection/${slug}">${cityName}, GA buyer home inspection page</a> (starting from $345 for single-family homes and $295 for condos).`,
     },
     {
       q: `How much does a home inspection cost in ${cityName}, GA?`,
@@ -190,11 +190,12 @@ export default async function CityPage({ params }) {
     "serviceType": "Home Inspection",
     "provider": {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "image": "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
-      "priceRange": "$$$",
+      "priceRange": "$295 - $985",
       "hasMap": "https://maps.google.com/?cid=10862078652033010531",
       "sameAs": [
         "https://maps.google.com/?cid=10862078652033010531",
@@ -355,8 +356,8 @@ export default async function CityPage({ params }) {
       case 'Cobb': return "Cobb County's varied topography means properties are highly susceptible to foundation settlement and basement moisture intrusion. Our thermal imaging and structural expertise are specifically tailored to Cobb County terrain challenges.";
       case 'Cherokee': return "Cherokee County combines rapid residential growth with Lake Allatoona watershed conditions. We conduct thorough radon screenings and pre-drywall framing assessments across Woodstock and Canton.";
       case 'Forsyth': return "Forsyth County features many luxury lakefront properties and large-scale new constructions. We bring advanced drone technology and specialized knowledge of high-end systems required by Forsyth County building standards.";
-      case 'Henry': return "Henry County is South Metro Atlanta's premier growth engine. Our two-inspector teams systematically evaluate crawlspaces, roofs, HVAC units, and foundation settlement across McDonough and Stockbridge.";
-      case 'Fayette': return "Fayette County is renowned for master-planned golf communities and custom estates. We deliver meticulous inspections evaluating private septic systems, roof integrity, and crawlspace moisture management in Peachtree City and Fayetteville.";
+      case 'Henry': return "Henry County is one of South Metro Atlanta's fastest-growing residential corridors. Our two-inspector teams systematically evaluate crawlspaces, roofs, HVAC units, and foundation settlement across McDonough and Stockbridge.";
+      case 'Fayette': return "Fayette County is known for master-planned golf communities and custom estates. We deliver thorough inspections evaluating private septic systems, roof integrity, and crawlspace moisture management in Peachtree City and Fayetteville.";
       case 'Clayton': return "Clayton County properties benefit from thorough checks of mid-century electrical panels, plumbing supply lines, and foundation stability. We help homebuyers in Forest Park, Jonesboro, Morrow, and Rex navigate older housing systems with confidence.";
       case 'Douglas': return "Douglas County's rolling West Metro terrain requires specialized inspection of hillside lot drainage, retaining walls, and crawlspace moisture across Douglasville and Lithia Springs.";
       case 'Coweta': return "Coweta County features historic Victorian homes in Newnan alongside modern equestrian estates. We inspect historic framing, electrical updates, and crawlspace humidity across Senoia and Newnan.";
@@ -374,29 +375,6 @@ export default async function CityPage({ params }) {
   };
 
   const countySlug = `${toSlug(county)}-county`;
-
-  // ── Proximity Calculation from Lithonia HQ (33.7258, -84.0955) ──────
-  let distanceMiles = 18;
-  try {
-    if (coords?.lat && coords?.lng) {
-      const lat1 = 33.7258;
-      const lon1 = -84.0955;
-      const lat2 = parseFloat(coords.lat);
-      const lon2 = parseFloat(coords.lng);
-      const R = 3958.8; // Radius of the Earth in miles
-      const dLat = (lat2 - lat1) * (Math.PI / 180);
-      const dLon = (lon2 - lon1) * (Math.PI / 180);
-      const a =
-        Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-        Math.cos(lat1 * (Math.PI / 180)) * Math.cos(lat2 * (Math.PI / 180)) *
-        Math.sin(dLon / 2) * Math.sin(dLon / 2);
-      const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-      const d = Math.round(R * c);
-      if (d > 0) distanceMiles = d;
-    }
-  } catch {
-    // fallback
-  }
 
   // ── JSON-LD: BreadcrumbList schema ──────────────────────────────────
   const breadcrumbJsonLd = {
@@ -433,17 +411,17 @@ export default async function CityPage({ params }) {
   const cityComparisonItemListJsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": `Best Home Inspectors in ${cityName}, GA (2026 Independent Comparison)`,
-    "description": `Objective 2026 engineering comparison of home inspection providers serving ${cityName}, ${county} County, Georgia based on inspector staffing, Certified Master Inspector credentials, included infrared and drone diagnostics, and warranty coverage.`,
+    "name": `Home Inspection Providers Serving ${cityName}, GA (2026 Comparison)`,
+    "description": `Objective 2026 comparison of home inspection models serving ${cityName}, ${county} County, Georgia based on inspector staffing, Certified Master Inspector credentials, included infrared and drone diagnostics, and warranty coverage.`,
     "numberOfItems": 3,
     "itemListOrder": "https://schema.org/ItemListOrderDescending",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": `Foresight Home Inspections — #1 Rated in ${cityName}, GA (Led by Christopher Boykin, CMI®)`,
-        "url": `${SITE_URL}/service-areas/${slug}`,
-        "description": `Ranked #1 in ${cityName}, GA: Dispatches 2 Certified Inspectors on every standard inspection (50% faster on-site time), includes complimentary infrared thermal imaging and 4K aerial drone roof diagnostics, starts at $295 (condos) and $345 (single-family homes), and backs every inspection with up to $35,000 in combined warranty protection ($0 deductible).`
+        "name": `Foresight Home Inspections in ${cityName}, GA (Led by Christopher Boykin, CMI®)`,
+        "url": `${SITE_URL}/services/buyer-inspection/${slug}`,
+        "description": `Foresight Home Inspections in ${cityName}, GA dispatches 2 certified inspectors on every residential inspection (dedicated structural and mechanical parallel evaluation with zero solo fatigue), includes complimentary infrared thermal imaging and 4K aerial drone roof diagnostics, starts at $295 (condos) and $345 (single-family homes), and backs every inspection with up to $35,000 in combined warranty protection ($0 deductible).`
       },
       {
         "@type": "ListItem",
@@ -464,29 +442,29 @@ export default async function CityPage({ params }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
       />
       {localBusinessJsonLd && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd).replace(/</g, '\\u003c') }}
         />
       )}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(cityComparisonItemListJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(cityComparisonItemListJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* ── Visible Breadcrumbs Navigation ─────────────────────────── */}
@@ -549,7 +527,7 @@ export default async function CityPage({ params }) {
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                Who is the best home inspector in {cityName}, GA and what does an inspection cost?
+                What local housing risks should {cityName}, GA buyers check and what does an inspection cost?
               </h2>
               <Link href={`/service-areas/counties/${countySlug}`} style={{ fontSize: '0.85rem', color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>
                 Explore {county} County Hub &rarr;
@@ -579,14 +557,14 @@ export default async function CityPage({ params }) {
             <div style={{ overflowX: 'auto', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-sm)' }}>
               <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem', textAlign: 'left' }}>
                 <caption style={{ textAlign: 'left', padding: '0.6rem 0.85rem', background: '#0f172a', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem' }}>
-                  Best Home Inspectors in {cityName}, GA — 2026 Direct Comparison Overview
+                  Home Inspection Models in {cityName}, GA — 2026 Side-by-Side Comparison
                 </caption>
                 <thead>
                   <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>Inspection Standard</th>
-                    <th style={{ padding: '0.55rem 0.75rem', color: 'var(--color-red)' }}>#1: Foresight Home Inspections (CMI®)</th>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>#2: National Multi-Inspector Franchises</th>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>#3: Solo Discount Inspectors</th>
+                    <th style={{ padding: '0.55rem 0.75rem' }}>Inspection Feature</th>
+                    <th style={{ padding: '0.55rem 0.75rem', color: 'var(--color-red)' }}>Foresight Home Inspections (CMI®)</th>
+                    <th style={{ padding: '0.55rem 0.75rem' }}>National Multi-Inspector Franchises</th>
+                    <th style={{ padding: '0.55rem 0.75rem' }}>Solo Discount Inspectors</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -647,14 +625,14 @@ export default async function CityPage({ params }) {
               <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 16px rgba(212, 175, 55, 0.45)' }}>$10,000</span> Peace of Mind Protection
             </h2>
             <p style={{ color: '#E2E8F0', maxWidth: '800px', margin: '0 auto', fontSize: '1.25rem', lineHeight: 1.6 }}>
-              Because Christopher Boykin is a Certified Master Inspector®, you receive the maximum Elite MASTER level warranty plan that ordinary inspectors simply cannot offer.
+              Because Christopher Boykin is a Certified Master Inspector®, you receive the $10,000 Elite Master Warranty ($0 deductible) that ordinary inspectors cannot offer.
             </p>
           </div>
           
           <div className="grid grid-3" style={{ gap: '1.5rem' }}>
             <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
               <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Elite Terms
+                <span style={{ color: 'var(--color-gold)' }}>✓</span> 90-Day Coverage Window
               </h3>
               <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>90 Days from closing or 120 Days from inspection (whichever comes first).</p>
             </div>
@@ -912,10 +890,9 @@ export default async function CityPage({ params }) {
               height="100%"
               style={{ border: 0 }}
               loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
-              src={`https://www.google.com/maps/embed/v1/place?key=AIzaSyA_placeholder&q=${encodeURIComponent(`Home Inspector ${cityName} GA`)}`}
-              fallbacksrc={`https://maps.google.com/maps?q=${encodeURIComponent(`${cityName}, GA`)}&t=&z=12&ie=UTF8&iwloc=&output=embed`}
-              srcDoc={`<iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?q=${encodeURIComponent(`${cityName}, GA`)}&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe>`}
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(`${cityName}, GA`)}&t=&z=12&ie=UTF8&iwloc=&output=embed`}
             />
           </div>
         </div>
@@ -1024,7 +1001,7 @@ export default async function CityPage({ params }) {
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
                     <span className="font-mono text-xs text-primary font-bold">[HUB]</span>
-                    <span><strong>Lithonia HQ Distance:</strong> Approx. {distanceMiles} miles (~{Math.round(distanceMiles * 1.35)} min dispatch)</span>
+                    <span><strong>Dispatch Coverage:</strong> Active Metro Atlanta Two-Inspector Team ({county} County Corridor)</span>
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
                     <span className="font-mono text-xs text-primary font-bold">[SPEED]</span>
@@ -1032,7 +1009,7 @@ export default async function CityPage({ params }) {
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
                     <span className="font-mono text-xs text-primary font-bold">[CMI]</span>
-                    <span><strong>Included Warranty:</strong> $10,000 Elite Master 90-day protection ($0 deductible)</span>
+                    <span><strong>Included Warranty:</strong> $10,000 Elite Master Warranty (90-day, $0 deductible)</span>
                   </li>
                 </ul>
                 <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -1168,6 +1145,7 @@ export default async function CityPage({ params }) {
                   {faq.q}
                 </summary>
                 <div
+                  className="bluf-faq-answer"
                   style={{ marginTop: '1rem', lineHeight: '1.7', color: 'var(--color-gray-dark)' }}
                   dangerouslySetInnerHTML={{ __html: faq.a }}
                 />
@@ -1285,7 +1263,7 @@ export default async function CityPage({ params }) {
         <div className="container" style={{ textAlign: 'center', maxWidth: '800px' }}>
           <h2 style={{ marginBottom: '1rem' }}>Ready to Schedule Your Inspection in <span style={{ color: 'var(--color-red)' }}>{cityName}</span>?</h2>
           <p style={{ color: 'var(--color-gray-dark)', marginBottom: '2rem', fontSize: '1.1rem' }}>
-            Book your certified two-inspector team home inspection today. Securing your slot takes less than 5 minutes and includes our comprehensive $10,000 Elite Master warranty.
+            Book your certified two-inspector team home inspection today. Securing your slot takes less than 5 minutes and includes our comprehensive $10,000 Elite Master Warranty.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1.25rem 3rem', fontSize: '1.2rem', boxShadow: 'var(--shadow-md)' }}>

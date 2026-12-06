@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 
 export const metadata = {
   title: {
@@ -46,9 +45,9 @@ export default function FAQPage() {
     {
       category: 'Inspection Process',
       questions: [
-        { q: 'Why do you send two inspectors?', a: 'Two certified inspectors split the work (exterior/interior), doubling coverage and cutting time to under 2.5 hours.' },
+        { q: 'Why do you send two inspectors?', a: 'Two certified inspectors split the property—one handles the roof, structure, foundation, and exterior while the second checks electrical, plumbing, HVAC, and interior systems—delivering 2x diagnostic focus with zero solo-inspector fatigue.' },
         { q: 'What does a home inspection include?', a: 'Roof, structure, foundation, HVAC, electrical, plumbing, appliances, water heater, insulation, ventilation, exterior, drainage. Plus infrared thermal and drone scans included free.' },
-        { q: 'How long does the inspection take?', a: 'Typically 2-3 hours for standard homes thanks to our dual-inspector model.' },
+        { q: 'How long does the inspection take?', a: 'On-site time scales naturally with your home\'s square footage, age, and foundation so nothing is rushed, while two certified inspectors working in parallel keep appointments smooth and thorough.' },
         { q: 'Will I receive photos in the report?', a: 'Yes, HD photos, thermal imaging captures, and drone footage are included.' },
         { q: 'How quickly do I get my report?', a: 'Most of the time the very same day, and definitely within 24 hours of inspection completion.' },
       ],
@@ -57,7 +56,7 @@ export default function FAQPage() {
       category: 'Warranty & Protection',
       questions: [
         { q: 'What warranties and guarantees are included with an inspection?', a: 'Every standard buyer inspection includes up to $35,000 in combined protection: (1) Our $10,000 Elite Master Inspection Warranty ($0 deductible, 90 days) covering appliances ($2,250), structural ($2,250), HVAC/plumbing/electrical ($2,250), mold remediation ($2,250), and roof leaks ($1,000); and (2) InterNACHI\'s $25,000 Honor Guarantee backing member integrity with up to $25,000 in property replacement.' },
-        { q: 'What is a Certified Master Inspector (CMI®) and why is it crucial in Georgia?', a: 'Georgia has zero state licensing requirements for home inspectors—anyone can legally buy a flashlight and inspect a property without passing an exam. A Certified Master Inspector® (CMI) is the highest professional designation in North America, awarded by the Master Inspector Certification Board only to inspectors with 1,000+ verified fee-paid inspections, years of field experience, a clean criminal record, and continuous peer-reviewed education. Christopher Boykin is a board-certified CMI (top 1% to 3% nationwide).' },
+        { q: 'What is a Certified Master Inspector (CMI®) and why does it matter in Georgia?', a: 'Georgia has zero state licensing requirements for home inspectors—anyone can legally buy a flashlight and inspect a property without passing an exam. A Certified Master Inspector® (CMI) is the highest professional designation in North America, awarded by the Master Inspector Certification Board only to inspectors with 1,000+ verified fee-paid inspections, years of field experience, a clean criminal record, and continuous peer-reviewed education. Christopher Boykin is a board-certified CMI (top 1% to 3% nationwide).' },
         { q: 'What are the two possibilities when hiring a home inspector in Georgia?', a: 'Because Georgia does not license inspectors, buyers face two distinct possibilities: Possibility A is the Unvetted Solo Inspector Gamble—an unregulated solo operator working alone for 4+ hours, suffering inspection fatigue, skipping thermal imaging, delivering a slow 48–72 hour report that burns your due diligence period, and offering $0 warranty. Possibility B is the Certified Master Inspector Dual-Team Standard—Foresight dispatches two certified inspectors led by a board-certified CMI, delivering double the diagnostic depth with zero solo-inspector fatigue, including complimentary infrared thermal imaging and 4K drone scans, same-day reporting with 1-click GAR repair list generation, and up to $35,000 in combined warranty and guarantee protection.' },
       ],
     },
@@ -67,7 +66,7 @@ export default function FAQPage() {
         { q: 'What areas do you serve?', a: '87 cities across 20 Metro Atlanta counties including Fulton, DeKalb, Gwinnett, Cobb, Forsyth, Clayton, Henry, and Rockdale counties.' },
         { q: 'Do you inspect luxury and estate homes?', a: 'Yes, our Estate & Luxury Tier includes extended 4+ hour evaluation, CMI-led team, full drone scanning, and a private strategy call.' },
         { q: 'What add-on services do you offer?', a: 'We coordinate HD sewer scope camera inspections, 48-hour continuous radon gas testing, swimming pool & spa evaluations, Official Georgia Termite / WDO inspections, certified mold & indoor air quality lab testing, DeKalb Low-Flow certificates, and itemized contractor repair cost estimates. Call (678) 480-2110 for a quote on any specialty add-on.' },
-        { q: 'Do you offer free utility setup?', a: 'Yes, complimentary Utilities Plus concierge sets up all utilities (power, gas, water, internet, security) at best market rates.' },
+        { q: 'Do you offer free utility setup?', a: 'Yes, complimentary Utilities Plus concierge sets up all utilities (power, gas, water, internet, security) at competitive local market rates.' },
       ],
     },
   ];
@@ -87,7 +86,7 @@ export default function FAQPage() {
 
   return (
     <main>
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       
       {/* Hero Section */}
       <section style={{ backgroundColor: 'var(--color-dark)', color: 'var(--color-white)', padding: '6rem 2rem', textAlign: 'center' }}>

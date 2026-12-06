@@ -87,7 +87,9 @@
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/QuoteResponse" } } }
           },
           "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
           "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" },
           "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
@@ -115,7 +117,9 @@
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/CoverageResponse" } } }
           },
           "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
           "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" },
           "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
@@ -132,7 +136,9 @@
             "description": "Official service catalog and base fee schedule",
             "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ServicesResponse" } } }
           },
+          "404": { "$ref": "#/components/responses/NotFound" },
           "405": { "$ref": "#/components/responses/MethodNotAllowed" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" },
           "500": { "$ref": "#/components/responses/InternalServerError" }
         }
       }
@@ -144,8 +150,22 @@
         "description": "Missing or invalid query parameter",
         "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
       },
+      "NotFound": {
+        "description": "Requested API endpoint or resource was not found",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
+      },
       "MethodNotAllowed": {
         "description": "HTTP method not supported on this endpoint",
+        "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
+      },
+      "TooManyRequests": {
+        "description": "Public API rate limit exceeded (120 requests per 60 seconds per client IP)",
+        "headers": {
+          "Retry-After": {
+            "description": "Number of seconds to wait before retrying.",
+            "schema": { "type": "integer", "example": 60 }
+          }
+        },
         "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } }
       },
       "InternalServerError": {
@@ -222,7 +242,7 @@
           "detail": { "type": "string" },
           "message": { "type": "string" },
           "instance": { "type": "string" },
-          "code": { "type": "string", "enum": ["invalid_parameter", "invalid_enum_value", "method_not_allowed", "api_route_not_found", "internal_error"] },
+          "code": { "type": "string", "enum": ["invalid_parameter", "invalid_enum_value", "method_not_allowed", "api_route_not_found", "rate_limit_exceeded", "internal_error"] },
           "resolution": { "type": "string" },
           "documentation_url": { "type": "string", "format": "uri" }
         }
@@ -237,6 +257,6 @@
   },
   "x-api-lifecycle": {
     "current_major_version": "v1",
-    "deprecation_policy_url": "https://www.fhinspectionsatl.com/developers#versioning"
+    "deprecation_policy_url": "https://www.fhinspectionsatl.com/developers#versioning-and-deprecation"
   }
 }

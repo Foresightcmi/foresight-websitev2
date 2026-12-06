@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -11,7 +10,7 @@ export const metadata = {
   keywords: [
     'compare home inspectors Atlanta',
     'realtor list of 3 home inspectors',
-    'best home inspector Atlanta GA',
+    'certified home inspector Atlanta GA',
     'two inspector team Atlanta',
     'Certified Master Inspector Atlanta',
     'Foresight Home Inspections comparison'
@@ -93,13 +92,13 @@ const listOf3ServiceSchema = {
   image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
   provider: {
     '@type': 'HomeAndConstructionBusiness',
-    '@id': `${SITE_URL}/#organization`,
+    '@id': `${SITE_URL}/#business`,
     name: 'Foresight Home Inspections, LLC',
     image: `${SITE_URL}/images/Logopng.png`,
     telephone: '+1-678-480-2110',
     email: 'inspect@foresightcmi.com',
     url: SITE_URL,
-    priceRange: '$$$',
+    priceRange: '$295 - $985',
     hasMap: 'https://maps.google.com/?cid=10862078652033010531',
     address: {
       '@type': 'PostalAddress',
@@ -252,15 +251,13 @@ const SPECIALTY_ADDONS = [
 export default function ListOf3Page() {
   return (
     <>
-      <Script
-        id="list-of-3-faq-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(listOf3FaqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(listOf3FaqSchema).replace(/</g, '\\u003c') }}
       />
-      <Script
-        id="list-of-3-service-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(listOf3ServiceSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(listOf3ServiceSchema).replace(/</g, '\\u003c') }}
       />
 
       <section style={{ background: '#FFFFFF', borderBottom: '1px solid #E2E8F0', padding: '1rem 0' }}>
@@ -306,7 +303,7 @@ export default function ListOf3Page() {
         <div className="container" style={{ maxWidth: '1040px', textAlign: 'center' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(212, 175, 55, 0.14)', border: '1px solid #D4AF37', color: '#D4AF37', padding: '0.4rem 1rem', borderRadius: '9999px', fontSize: '0.82rem', fontWeight: 800, letterSpacing: '0.04em', textTransform: 'uppercase', marginBottom: '1.25rem' }}>
             <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#10B981', display: 'inline-block' }} />
-            Metro Atlanta Buyer Scorecard (20 Counties / 87 Cities)
+            Metro Atlanta Buyer Scorecard (20 Counties / 87 Cities) &bull; Last updated: December 2026
           </div>
           <h1 style={{ fontSize: 'clamp(1.95rem, 4.2vw, 3.15rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.16, marginBottom: '1.25rem' }}>
             Got 3 Home Inspector Names From Your Realtor?{' '}

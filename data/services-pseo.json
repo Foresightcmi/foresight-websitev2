@@ -132,7 +132,7 @@
       },
       {
         "q": "How much is a new build inspection in {city}, GA?",
-        "a": "New construction final phase inspections in {city} start From $400 for single-family homes (From $275 for pre-drywall framing inspections). Every final inspection includes two certified inspectors, infrared thermal imaging, 4K drone roof scanning, and up to $35,000 in combined warranty protection ($10,000 Elite Warranty + $25,000 InterNACHI Honor Guarantee, vs. the $10,000 cap offered by national competitors)."
+        "a": "New construction final phase inspections in {city} start From $400 for single-family homes (From $275 for pre-drywall framing inspections). Every final inspection includes two certified inspectors, infrared thermal imaging, 4K drone roof scanning, and up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, vs. the $10,000 cap offered by national competitors)."
       }
     ],
     "riskContext": "Rapid development in {city} often results in unsealed roof penetration flashings, missing attic baffles, and improper grading that directs rainwater toward fresh foundations.",
@@ -285,7 +285,7 @@
     "metaTitle": "4.8★ Pre-Drywall Inspection {city}, GA | From $275",
     "metaDescription": "4.8★ Independent CMI pre-drywall framing inspections in {city}, GA From $275. 2 certified inspectors check load paths, rough plumbing, electrical & HVAC.",
     "price": "From $275",
-    "priceDetails": "From $275 up to 1,500 sq ft | $300 for 1,501–2,500 sq ft | $350 for 2,501–3,500 sq ft | $400 for 3,501+ sq ft",
+    "priceDetails": "From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft",
     "icon": "📐",
     "badge": "Phase 2 Framing Evaluation",
     "heroSub": "Drywall permanently hides structural, electrical, and plumbing defects. Inspect the bare bones of your new {city} home before walls are closed.",
@@ -299,7 +299,7 @@
       },
       {
         "q": "How much does a pre-drywall inspection cost in {city}, GA?",
-        "a": "Independent pre-drywall framing inspections in {city}, GA follow a transparent 4-tier rate: From $275 up to 1,500 sq ft, $300 for 1,501–2,500 sq ft, $350 for 2,501–3,500 sq ft, and $400 for 3,501+ sq ft. Every pre-drywall evaluation dispatches two certified inspectors and includes a builder-ready punch list delivered within 24 hours."
+        "a": "Independent pre-drywall framing inspections in {city}, GA follow a simple 2-tier schedule: From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft. Every pre-drywall evaluation dispatches two certified inspectors led by Certified Master Inspector Christopher Boykin and includes a builder-ready punch list delivered within 24 hours."
       },
       {
         "q": "Will the builder allow an independent inspector for pre-drywall in {city}?",

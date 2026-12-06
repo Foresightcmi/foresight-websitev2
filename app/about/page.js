@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import TwoPossibilities from '../components/TwoPossibilities';
 
 export const metadata = {
@@ -12,7 +11,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'About Foresight Home Inspections | Certified Master Inspector Atlanta',
-    description: 'Christopher Boykin, CMI, founded Foresight Home Inspections with a mission to deliver unparalleled thoroughness. Two inspectors, advanced tech, and up to $35,000 in warranty & guarantee protection on every job.',
+    description: 'Christopher Boykin, CMI, founded Foresight Home Inspections to deliver dedicated two-inspector thoroughness. Two certified inspectors, infrared thermal scans, and up to $35,000 in warranty & guarantee protection on every job.',
     url: 'https://www.fhinspectionsatl.com/about',
     type: 'website',
   },
@@ -24,7 +23,7 @@ export default function About() {
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://www.fhinspectionsatl.com/about#christopher-boykin",
+        "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin",
         "name": "Christopher Boykin",
         "jobTitle": "Certified Master Inspector",
         "honorificSuffix": "CMI",
@@ -34,7 +33,7 @@ export default function About() {
         "telephone": "+1-678-480-2110",
         "email": "inspect@foresightcmi.com",
         "worksFor": {
-          "@id": "https://www.fhinspectionsatl.com/#organization"
+          "@id": "https://www.fhinspectionsatl.com/#business"
         },
         "hasCredential": [
           {
@@ -99,7 +98,7 @@ export default function About() {
       },
       {
         "@type": "HomeAndConstructionBusiness",
-        "@id": "https://www.fhinspectionsatl.com/#organization",
+        "@id": "https://www.fhinspectionsatl.com/#business",
         "name": "Foresight Home Inspections, LLC",
         "url": "https://www.fhinspectionsatl.com",
         "logo": "https://www.fhinspectionsatl.com/images/Logopng.png",
@@ -115,13 +114,13 @@ export default function About() {
           "addressCountry": "US"
         },
         "founder": {
-          "@id": "https://www.fhinspectionsatl.com/about#christopher-boykin"
+          "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin"
         },
         "areaServed": {
           "@type": "State",
           "name": "Georgia"
         },
-        "priceRange": "$295 - $890+",
+        "priceRange": "$295 - $985",
         "description": "Certified Master Inspector-led home inspection company in Metro Atlanta. Two certified inspectors on every job with infrared thermal imaging, drones, and a $10,000 Elite Master Inspection Warranty included.",
         "memberOf": {
           "@type": "Organization",
@@ -137,22 +136,21 @@ export default function About() {
         "@id": "https://www.fhinspectionsatl.com/about#webpage",
         "url": "https://www.fhinspectionsatl.com/about",
         "name": "About Foresight Home Inspections | Certified Master Inspector Atlanta",
-        "description": "Meet the Certified Master Inspector leading Metro Atlanta's premium two-inspector home inspection company.",
+        "description": "Meet the Certified Master Inspector leading Metro Atlanta's two-inspector home inspection company.",
         "dateCreated": "2024-09-01T08:00:00-04:00",
-        "dateModified": "2026-10-27T00:00:00-04:00",
+        "dateModified": "2026-12-05T00:00:00-05:00",
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
-        "mainEntity": { "@id": "https://www.fhinspectionsatl.com/about#christopher-boykin" },
-        "about": { "@id": "https://www.fhinspectionsatl.com/about#christopher-boykin" }
+        "mainEntity": { "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin" },
+        "about": { "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin" }
       }
     ]
   };
 
   return (
     <>
-      <Script
-        id="about-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* ═══════════════════════════════════════════════════════════════
@@ -169,6 +167,22 @@ export default function About() {
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             Founded by Christopher Boykin, Certified Master Inspector (CMI), Foresight Home Inspections delivers Metro Atlanta&rsquo;s most thorough residential inspections &mdash; two certified inspectors on every job, advanced diagnostic technology, and a $10,000 Elite Master Inspection Warranty included at no extra cost.
           </p>
+        </div>
+      </section>
+
+      <section style={{ background: '#F8FAFC', borderBottom: '1px solid #CBD5E1', padding: '1.75rem 0' }}>
+        <div className="container" style={{ maxWidth: '960px' }}>
+          <div style={{ background: '#FFFFFF', border: '1px solid #CBD5E1', borderLeft: '4px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.25rem 1.5rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.45rem' }}>
+              <span style={{ fontSize: '0.78rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', color: '#92400E' }}>
+                Direct Summary &bull; About Foresight Home Inspections
+              </span>
+              <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Last updated: December 2026</span>
+            </div>
+            <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
+              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every residential appointment sends two certified inspectors across 87 Metro Atlanta cities from $345 ($295 condos, From $275 Pre-Drywall, From $400 Final New Construction) with infrared thermal scans, 4K roof drones, and $35,000 in zero-deductible combined protection.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -351,13 +365,13 @@ export default function About() {
         <div className="container">
           <div className="section-title">
             <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.15)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', padding: '0.4rem 1.25rem', borderRadius: '2rem', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '0.05em', marginBottom: '1rem', display: 'inline-block' }}>
-              UNMATCHED CLIENT FINANCIAL PROTECTION
+              INCLUDED CLIENT FINANCIAL PROTECTION
             </span>
             <h2 style={{ color: 'var(--color-white)', fontSize: '2.5rem', marginBottom: '1rem' }}>
               Up to <span style={{ color: 'var(--color-gold)' }}>$35,000</span> in Combined Warranty &amp; Guarantee Protection
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', maxWidth: '850px', margin: '0 auto', fontSize: '1.25rem', lineHeight: 1.6 }}>
-              Because Christopher Boykin holds the Certified Master Inspector® designation &mdash; the highest credential awarded by the Master Inspector Certification Board &mdash; every Foresight client receives two elite tiers of backing: the <strong>$10,000 Elite Master Inspection Warranty</strong> plus <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong> at zero extra charge.
+              Because Christopher Boykin holds the Certified Master Inspector® designation &mdash; the highest credential awarded by the Master Inspector Certification Board &mdash; every Foresight client receives two independent layers of backing: the <strong>$10,000 Elite Master Inspection Warranty</strong> plus <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong> at zero extra charge.
             </p>
           </div>
 
@@ -426,7 +440,7 @@ export default function About() {
                   className="btn btn-gold"
                   style={{ fontSize: '0.9rem', padding: '0.65rem 1.5rem', display: 'inline-block' }}
                 >
-                  Find the Best Inspector in Your Neighborhood &rarr;
+                  Verify InterNACHI Certified Inspectors &rarr;
                 </a>
               </div>
             </div>
@@ -468,7 +482,7 @@ export default function About() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Professional Journey</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Credentials &amp; Milestones</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              A timeline of the certifications, experience, and milestones that make Foresight the premium choice for Metro Atlanta home inspections.
+              A timeline of the certifications, experience, and milestones that make Foresight a trusted local choice for Metro Atlanta home inspections.
             </p>
           </div>
 
@@ -552,7 +566,7 @@ export default function About() {
             <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.15)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', marginBottom: '1rem' }}>Exclusive VIP Partnership</span>
             <h2 style={{ fontSize: '2.25rem', marginBottom: '1.5rem' }}>Free Utilities Plus Concierge Setup</h2>
             <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.1rem', lineHeight: 1.7, marginBottom: '2rem', maxWidth: '700px' }}>
-              We believe our job doesn't end when the inspection report is delivered. To make your move as smooth as possible, every Foresight client receives a complimentary VIP introduction to the <strong>Utilities Plus Concierge</strong> team. With one quick phone call, they'll find the best local rates and connect your power, water, gas, and high-speed internet. 
+              We believe our job doesn't end when the inspection report is delivered. To make your move as smooth as possible, every Foresight client receives a complimentary VIP introduction to the <strong>Utilities Plus Concierge</strong> team. With one quick phone call, they'll compare competitive local rates and connect your power, water, gas, and high-speed internet. 
             </p>
             <Link href="/free-utility-setup" className="btn btn-gold" style={{ padding: '1rem 2rem', fontSize: '1.1rem', borderRadius: 'var(--radius-md)' }}>
               Learn About This Free Perk ($150 Value)

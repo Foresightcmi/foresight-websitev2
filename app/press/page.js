@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import PressClient from './PressClient';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -29,23 +28,33 @@ const pressSchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/press#webpage`,
+      url: `${SITE_URL}/press`,
+      name: 'Press & Media Kit | Christopher Boykin CMI',
+      dateModified: '2026-12-05',
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      about: { '@id': `${SITE_URL}/#business` },
+    },
+    {
       '@type': 'Person',
-      '@id': `${SITE_URL}/press#christopher-boykin`,
+      '@id': `${SITE_URL}/#person-christopher-boykin`,
       name: 'Christopher Boykin',
       jobTitle: 'Certified Master Inspector',
       honorificSuffix: 'CMI',
       description: 'Founder and lead Certified Master Inspector at Foresight Home Inspections, LLC. Expert source for Southeastern building science, residential safety diagnostics, and Georgia real estate contract due diligence.',
-      url: `${SITE_URL}/about`,
+      url: `${SITE_URL}/about/christopher-boykin`,
       telephone: '+1-678-480-2110',
       email: 'inspect@foresightcmi.com',
       image: `${SITE_URL}/images/Christopher_Boykin.jpg`,
       worksFor: {
         '@type': 'HomeAndConstructionBusiness',
+        '@id': `${SITE_URL}/#business`,
         name: 'Foresight Home Inspections, LLC',
         image: `${SITE_URL}/images/Logopng.png`,
         url: SITE_URL,
         telephone: '+1-678-480-2110',
-        priceRange: '$$$',
+        priceRange: '$295 - $985',
         address: {
           '@type': 'PostalAddress',
           streetAddress: '1816 South Deshon Road',
@@ -130,12 +139,14 @@ const pressSchema = {
 export default function PressPage() {
   return (
     <>
-      <Script
-        id="press-schema-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pressSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pressSchema).replace(/</g, '\\u003c') }}
       />
       <PressClient />
+      <div style={{ background: '#0F172A', color: '#94A3B8', textAlign: 'center', padding: '0.75rem 1rem', fontSize: '0.82rem', borderTop: '1px solid #1E293B' }}>
+        Media Kit &amp; Building Science Commentary &bull; Last updated: December 2026
+      </div>
     </>
   );
 }

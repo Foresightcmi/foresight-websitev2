@@ -410,12 +410,13 @@ export default async function ServiceHubPage({ params }) {
     },
     "provider": {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
       "url": SITE_URL,
-      "priceRange": "$$$",
+      "priceRange": "$295 - $985",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1816 South Deshon Road",
@@ -437,6 +438,12 @@ export default async function ServiceHubPage({ params }) {
         "https://www.instagram.com/fhinspectionsatl/",
         "https://www.tiktok.com/@fhinspectionsatl"
       ]
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/services/${canonicalService}#webpage`,
+      "url": `${SITE_URL}/services/${canonicalService}`,
+      "dateModified": "2026-12-05"
     },
     ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
       "offers": {
@@ -500,15 +507,15 @@ export default async function ServiceHubPage({ params }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
@@ -688,6 +695,58 @@ export default async function ServiceHubPage({ params }) {
                   {serviceData.price === 'Call for Quote' ? 'Call (678) 480-2110 for Quote' : `${serviceData.price} starting rate`} • Interactive digital report within 24 hours.
                 </p>
               </div>
+            </div>
+
+            <div style={{ marginTop: '2rem', overflowX: 'auto', border: '1px solid #CBD5E1', borderRadius: 'var(--radius-md)', background: '#FFFFFF' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem', textAlign: 'left' }}>
+                <caption style={{ textAlign: 'left', padding: '0.7rem 1rem', background: '#0F172A', color: '#FFFFFF', fontWeight: 700, fontSize: '0.92rem' }}>
+                  Foresight Two-Inspector Team vs. Solo Inspector (Metro Atlanta)
+                </caption>
+                <thead>
+                  <tr style={{ background: '#F1F5F9', borderBottom: '1px solid #CBD5E1', color: '#0F172A' }}>
+                    <th style={{ padding: '0.6rem 0.9rem' }}>Evaluation Factor</th>
+                    <th style={{ padding: '0.6rem 0.9rem', color: 'var(--color-red)' }}>Foresight Two-Inspector Team</th>
+                    <th style={{ padding: '0.6rem 0.9rem' }}>Typical Solo Inspector</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style={{ borderBottom: '1px solid #E2E8F0' }}>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Inspectors On Site</td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803D' }}>2 Certified Inspectors (CMI-Led Parallel Review)</td>
+                    <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>1 Solo Inspector</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid #E2E8F0', background: '#F8FAFC' }}>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Infrared Thermal &amp; 4K Drone</td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803D' }}>
+                      {serviceData.price === 'Call for Quote' ? 'Included on Full Home Inspections ($0 Upsell)' : 'Included Free ($0 Upsell)'}
+                    </td>
+                    <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>$75–$150+ Extra or Omitted</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid #E2E8F0' }}>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Warranty Protection</td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803D' }}>
+                      {serviceData.price === 'Call for Quote' ? 'Up to $35,000 Included on Full Home Inspections ($0 Deductible)' : 'Up to $35,000 Combined ($0 Deductible)'}
+                    </td>
+                    <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>None or High-Deductible Limited</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid #E2E8F0', background: '#F8FAFC' }}>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Report Delivery</td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#0F172A' }}>Same-Day / Under 24 Hours (Interactive Digital)</td>
+                    <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>24–72 Hours (Static PDF)</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>
+                      {serviceData.price === 'Call for Quote' ? `${serviceData.name} Rate` : `${serviceData.name} Starting Rate`}
+                    </td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#0F172A' }}>
+                      {serviceData.price === 'Call for Quote' ? 'Call (678) 480-2110 for Quote (Quoted Separately)' : serviceData.price}
+                    </td>
+                    <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>
+                      {serviceData.price === 'Call for Quote' ? 'Varies by Property Scope' : '$425–$575+ Before Add-Ons'}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>

@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import WatchVideoPlayer from '../../components/WatchVideoPlayer';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -56,13 +55,7 @@ const watchPageSchema = {
       embedUrl: PAGE_URL,
       inLanguage: 'en-US',
       publisher: {
-        '@type': 'Organization',
-        name: 'Foresight Home Inspections',
-        url: SITE_URL,
-        logo: {
-          '@type': 'ImageObject',
-          url: `${SITE_URL}/images/hero-inspector-tablet.webp`
-        }
+        '@id': `${SITE_URL}/#business`,
       },
       hasPart: [
         {
@@ -140,10 +133,10 @@ const watchPageSchema = {
 export default function WatchPage() {
   return (
     <>
-      <Script
+      <script
         id="watch-page-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(watchPageSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(watchPageSchema).replace(/</g, '\\u003c') }}
       />
 
       <main style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3rem 0 5rem' }}>
@@ -263,7 +256,7 @@ export default function WatchPage() {
               <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.5rem' }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem' }}>SYSTEM 04</span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0.35rem 0 0.5rem 0' }}>
-                  Two-Inspector Operational Synergy
+                  Two-Inspector Parallel Workflow
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
                   While the Lead Certified Master Inspector evaluates complex roof, attic, and MEP systems, the Senior Inspector methodically tests every interior window, GFCI/AFCI receptacle, and plumbing fixture.

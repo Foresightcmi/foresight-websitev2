@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/about/christopher-boykin`;
@@ -191,10 +190,10 @@ export default function ChristopherBoykinCvPage() {
         description:
           'Verified practitioner biography, 6-credential CV, and Dual-Inspector CMI protocol for Christopher Boykin (#MICB-1082, #NACHI18051119, Member #176873) at Foresight Home Inspections in Metro Atlanta, GA.',
         dateCreated: '2026-11-16T08:00:00-05:00',
-        dateModified: '2026-11-16T08:00:00-05:00',
+        dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
-        mainEntity: { '@id': `${SITE_URL}/about#christopher-boykin` },
-        about: { '@id': `${SITE_URL}/about#christopher-boykin` },
+        mainEntity: { '@id': `${SITE_URL}/#person-christopher-boykin` },
+        about: { '@id': `${SITE_URL}/#person-christopher-boykin` },
         speakable: {
           '@type': 'SpeakableSpecification',
           cssSelector: ['#aeo-direct-answer', 'h1'],
@@ -202,7 +201,7 @@ export default function ChristopherBoykinCvPage() {
       },
       {
         '@type': 'Person',
-        '@id': `${SITE_URL}/about#christopher-boykin`,
+        '@id': `${SITE_URL}/#person-christopher-boykin`,
         name: 'Christopher Boykin',
         jobTitle: 'Lead Certified Master Inspector',
         honorificSuffix: 'CMI',
@@ -334,10 +333,9 @@ export default function ChristopherBoykinCvPage() {
 
   return (
     <>
-      <Script
-        id="christopher-boykin-cv-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section
@@ -555,7 +553,7 @@ export default function ChristopherBoykinCvPage() {
                     marginBottom: '0.5rem',
                   }}
                 >
-                  Verified Practitioner Summary
+                  Verified Practitioner Summary &bull; Last updated: December 2026
                 </span>
                 <h2 style={{ fontSize: '1.35rem', color: '#0F172A', marginBottom: '0.75rem', fontWeight: 800 }}>
                   Who is Christopher Boykin, CMI, and why does his credential matter in Georgia?

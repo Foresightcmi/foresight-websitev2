@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/homeowner-care`;
@@ -8,7 +7,7 @@ const PAGE_URL = `${SITE_URL}/homeowner-care`;
 export const metadata = {
   title: 'Post-Closing Homeowner Care & 11-Month Warranty Hub | Foresight',
   description:
-    'Metro Atlanta homeowner maintenance checklist, $35,000 combined protection guide ($10,000 Elite Warranty $0 deductible + $25,000 InterNACHI Honor Guarantee), Free Utilities Plus Setup, and Month-11 Builder Warranty Inspections From $345.',
+    'Metro Atlanta homeowner maintenance checklist, $35,000 combined protection guide ($10,000 Elite Master Warranty $0 deductible + $25,000 InterNACHI Honor Guarantee), Free Utilities Plus Setup, and Month-11 Builder Warranty Inspections From $345.',
   keywords: [
     'Atlanta homeowner maintenance checklist',
     '11 month builder warranty inspection Atlanta',
@@ -107,7 +106,7 @@ export default function HomeownerCarePage() {
         description:
           'Post-closing Metro Atlanta home care checklist, $35,000 combined warranty protection guide, Month-11 Builder Warranty inspections From $345, Free Utilities Plus Concierge setup, and homeowner ambassador resources.',
         dateCreated: '2026-11-16T08:00:00-05:00',
-        dateModified: '2026-11-16T08:00:00-05:00',
+        dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#business` },
         speakable: {
@@ -131,10 +130,9 @@ export default function HomeownerCarePage() {
 
   return (
     <>
-      <Script
-        id="homeowner-care-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section

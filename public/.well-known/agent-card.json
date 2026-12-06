@@ -1,0 +1,75 @@
+{
+  "name": "Foresight Home Inspections, LLC",
+  "description": "Certified Master Inspector (CMI #MICB-1082) residential and commercial inspection agent for Metro Atlanta, GA (20 counties, 87 canonical cities, 58 neighborhood hubs). Two certified inspectors on every residential property led by Christopher Boykin, CMI. Completely independent of Full House Inspections.",
+  "url": "https://www.fhinspectionsatl.com/api/mcp",
+  "version": "1.1.0",
+  "protocolVersion": "0.2.6",
+  "documentationUrl": "https://www.fhinspectionsatl.com/developers",
+  "provider": {
+    "organization": "Foresight Home Inspections, LLC",
+    "url": "https://www.fhinspectionsatl.com",
+    "contactEmail": "inspect@foresightcmi.com",
+    "phone": "+1-678-480-2110",
+    "serviceArea": "50-mile radius across 20 Metro Atlanta counties from Lithonia, GA 30058 (Service-Area Business)"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "mcp": true,
+    "openApi": true
+  },
+  "authentication": {
+    "schemes": ["none"],
+    "credentials": null
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/markdown"],
+  "endpoints": {
+    "mcp": "https://www.fhinspectionsatl.com/api/mcp",
+    "mcpManifest": "https://www.fhinspectionsatl.com/.well-known/mcp.json",
+    "openApi": "https://www.fhinspectionsatl.com/openapi.json",
+    "apiCatalog": "https://www.fhinspectionsatl.com/.well-known/api-catalog",
+    "llmsTxt": "https://www.fhinspectionsatl.com/llms.txt",
+    "llmsFullTxt": "https://www.fhinspectionsatl.com/llms-full.txt",
+    "developers": "https://www.fhinspectionsatl.com/developers",
+    "quoteCalculator": "https://www.fhinspectionsatl.com/quote"
+  },
+  "skills": [
+    {
+      "id": "calculate_quote",
+      "name": "Calculate Metro Atlanta Inspection Quote",
+      "description": "Compute deterministic square-footage pricing (Homes From $345, Condos From $295, Pre-Drywall From $275 up to 2,500 sq ft / $300 for 2,501+ sq ft, Final New Construction From $400) plus complexity adjustments.",
+      "tags": ["pricing", "quote", "home-inspection", "metro-atlanta"],
+      "examples": ["Calculate a buyer home inspection quote for a 2,400 sq ft crawlspace home in Decatur, GA."]
+    },
+    {
+      "id": "check_city_coverage",
+      "name": "Verify 20-County Service Area Coverage",
+      "description": "Check whether a Metro Atlanta city name or 5-digit Georgia ZIP code falls within the 50-mile, 20-county, 87-city coverage area and return local soil/risk advisories.",
+      "tags": ["coverage", "service-area", "georgia", "metro-atlanta"],
+      "examples": ["Check whether Alpharetta or ZIP 30009 is covered by Foresight Home Inspections."]
+    },
+    {
+      "id": "get_service_pricing",
+      "name": "Retrieve Inspection Service Scope & Pricing",
+      "description": "Look up published starting rates and scopes for residential, pre-drywall, new-construction, warranty, commercial, and Call-for-Quote auxiliary diagnostic services.",
+      "tags": ["services", "pricing", "pre-drywall", "commercial"],
+      "examples": ["Get service scope and pricing for pre-drywall or commercial inspections."]
+    },
+    {
+      "id": "get_sample_report_summary",
+      "name": "Inspect Sample Report Deliverables",
+      "description": "Return features of Foresight's redacted 220-photo interactive digital inspection report with calibrated infrared thermal scans and Digital Repair Request Builder.",
+      "tags": ["sample-report", "deliverables", "thermal-imaging"],
+      "examples": ["Show what is included in a Foresight interactive digital inspection report."]
+    },
+    {
+      "id": "book_inspection_slot",
+      "name": "Request Tentative Inspection Booking Slot",
+      "description": "Submit a tentative inspection booking or callback request with required clientName and clientPhone for office confirmation (Sunday By Appointment Only).",
+      "tags": ["booking", "scheduling", "lead-capture"],
+      "examples": ["Request a Tuesday morning inspection slot for a 2,200 sq ft home in Marietta, GA."]
+    }
+  ]
+}

@@ -1,5 +1,31 @@
+// Robots and Content-Signal Policy (aligned with /rsl.xml):
+// - Permits search indexing and live AI answer retrieval (search=yes, ai-input=yes).
+// - Prohibits bulk foundation-model training scrapes (ai-train=no).
+// - Opens /.well-known/* discovery manifests (mcp.json, agent-card.json, agent.json, api-catalog, security.txt),
+//   OpenAPI 3.1 (/openapi.json), REST v1 (/api/v1/), Streamable HTTP MCP (/api/mcp), and /llms*.txt.
 export default function robots() {
-  const aiSearchAllowPaths = ['/', '/.well-known/', '/.well-known/mcp.json', '/.well-known/api-catalog', '/openapi.json', '/api/v1/', '/api/mcp', '/developers', '/mcp', '/llms.txt', '/llms-full.txt', '/videos', '/videos/', '/images/'];
+  const aiSearchAllowPaths = [
+    '/',
+    '/.well-known/',
+    '/.well-known/mcp.json',
+    '/.well-known/agent-card.json',
+    '/.well-known/agent.json',
+    '/.well-known/api-catalog',
+    '/.well-known/security.txt',
+    '/openapi.json',
+    '/api/v1/',
+    '/api/mcp',
+    '/developers',
+    '/mcp',
+    '/llms.txt',
+    '/llms-full.txt',
+    '/videos',
+    '/videos/',
+    '/images/'
+  ];
+  const contentSignalDirective = {
+    'Content-Signal': 'search=yes, ai-input=yes, ai-train=no',
+  };
   const protectedDisallows = [
     '/private/',
     '/api/chat',
@@ -30,8 +56,9 @@ export default function robots() {
     rules: [
       {
         userAgent: '*',
-        allow: ['/', '/.well-known/', '/openapi.json', '/api/v1/', '/api/mcp', '/developers', '/mcp', '/llms.txt', '/llms-full.txt', '/videos', '/videos/'],
+        allow: ['/', '/.well-known/', '/.well-known/agent-card.json', '/.well-known/agent.json', '/.well-known/security.txt', '/openapi.json', '/api/v1/', '/api/mcp', '/developers', '/mcp', '/llms.txt', '/llms-full.txt', '/videos', '/videos/'],
         disallow: protectedDisallows,
+        other: contentSignalDirective,
       },
       {
         userAgent: 'Googlebot-Video',
@@ -68,6 +95,7 @@ export default function robots() {
         ],
         allow: aiSearchAllowPaths,
         disallow: protectedDisallows,
+        other: contentSignalDirective,
       },
       {
         userAgent: [

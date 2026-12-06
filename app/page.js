@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import dynamic from 'next/dynamic';
 import ProcessSteps from './components/ProcessSteps';
 import LatestPosts from './components/LatestPosts';
@@ -26,7 +25,7 @@ export const metadata = {
     'home inspectors atlanta ga',
     'residential home inspector in atlanta, ga',
     'greater atlanta home inspectors',
-    'best home inspector Atlanta',
+    'certified home inspector Atlanta',
     'certified master inspector Atlanta',
     'two inspector team Atlanta',
     'home inspection cost Atlanta',
@@ -72,8 +71,10 @@ export default function Home() {
         "@id": "https://www.fhinspectionsatl.com/#webpage",
         "url": "https://www.fhinspectionsatl.com",
         "name": "Foresight Home Inspections | Certified Master Inspector® | Atlanta GA",
-        "description": "Two certified inspectors on every job. Led by a Certified Master Inspector® providing premium, thorough home inspections across Metro Atlanta.",
+        "description": "Two certified inspectors on every job. Led by a Certified Master Inspector® providing thorough home inspections across Metro Atlanta.",
+        "dateModified": "2026-12-05",
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
+        "about": { "@id": "https://www.fhinspectionsatl.com/#business" },
         "relatedLink": [
           "https://www.fhinspectionsatl.com/videos/complete-home-systems-diagnostic",
           "https://www.fhinspectionsatl.com/due-diligence",
@@ -81,7 +82,7 @@ export default function Home() {
         ],
         "speakable": {
           "@type": "SpeakableSpecification",
-          "cssSelector": ["#aeo-direct-answer", ".slogan-heading", ".hero h1", ".hero p", ".badge"]
+          "cssSelector": [".hero-heading", ".hero-description", "#aeo-direct-answer"]
         }
       },
       {
@@ -116,7 +117,7 @@ export default function Home() {
             "name": "Does Foresight Home Inspections do mold testing in Atlanta?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline) plus optional surface swabs or extra room samples analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Warranty provides up to $2,250 in mold remediation coverage."
+              "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline) plus optional surface swabs or extra room samples analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage."
             }
           },
           {
@@ -150,10 +151,9 @@ export default function Home() {
 
   return (
     <>
-      <Script
-        id="home-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
       <section className="hero hero-section-responsive">
         {/* Full-bleed background image */}
@@ -176,7 +176,7 @@ export default function Home() {
 
         <div className="container" style={{ position: 'relative', zIndex: 2, textAlign: 'center' }}>
           <span className="badge hero-eyebrow-badge">
-            METICULOUS HOME INSPECTIONS FOR ATLANTA&apos;S FINEST HOMES
+            TWO-INSPECTOR CMI HOME INSPECTIONS ACROSS METRO ATLANTA
           </span>
 
           <h1 className="hero-heading">
@@ -187,7 +187,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-description">
-            Foresight provides premier Atlanta home inspections led by board-certified Certified Master Inspector® Christopher Boykin. From single-family homes to luxury estates across 20 Metro Atlanta counties, every inspection features two certified inspectors working in tandem, complimentary infrared thermal imaging, aerial drone roof scanning, and up to $35,000 in combined warranty protection.
+            Foresight provides thorough Atlanta home inspections led by board-certified Certified Master Inspector® Christopher Boykin. From single-family homes to luxury estates across 20 Metro Atlanta counties, every inspection features two certified inspectors working in tandem, complimentary infrared thermal imaging, aerial drone roof scanning, and up to $35,000 in combined warranty protection.
           </p>
 
           <div className="hero-cta-group">
@@ -264,7 +264,7 @@ export default function Home() {
                   />
                   <div className="hero-cred-caption">
                     <span className="hero-cred-title">InterNACHI® Certified</span>
-                    <span className="hero-cred-sub">World&apos;s Elite Inspection Standard</span>
+                    <span className="hero-cred-sub">InterNACHI® Standards of Practice</span>
                     <span className="hero-cred-tag">Board-Accredited</span>
                   </div>
                 </div>
@@ -338,7 +338,7 @@ export default function Home() {
         <div className="container" style={{ maxWidth: '1100px' }}>
           <div style={{ textAlign: 'center', maxWidth: '900px', margin: '0 auto 1.25rem', paddingBottom: '1rem', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
             <h2 style={{ fontSize: '1.05rem', color: 'var(--color-gold)', margin: '0 0 0.4rem', fontWeight: 700 }}>
-              Who is the best home inspector in Atlanta, GA and what does an inspection cost?
+              What does a certified two-inspector home inspection cost in Atlanta, GA?
             </h2>
             <p id="aeo-direct-answer" style={{ fontSize: '0.92rem', color: '#E2E8F0', lineHeight: 1.55, margin: 0 }}>
               <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) is Atlanta&apos;s 4.8★ home inspection firm, deploying <strong>two certified inspectors</strong> on every job from $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong> ($0 deductible).
@@ -762,7 +762,7 @@ export default function Home() {
               Choose the Home Inspection Tier Right for Your Property
             </h2>
             <p style={{ color: '#94A3B8', fontSize: '1.1rem', lineHeight: 1.6 }}>
-              Whether purchasing your first home or investing in a luxury estate, our two-inspector team provides unmatched diagnostic precision.
+              Whether purchasing your first home or investing in a luxury estate, our two-inspector team provides thorough, property-scaled diagnostic depth.
             </p>
           </div>
 
@@ -886,7 +886,7 @@ export default function Home() {
               </span>
               <h2 style={{ marginBottom: '1.25rem', color: '#0F172A', fontSize: '2.1rem' }}>Lead Certified Master Inspector® Christopher Boykin: Setting the Top 3% Standard in Georgia</h2>
               <p style={{ marginBottom: '1.25rem', fontSize: '1.1rem', fontWeight: 600, color: '#1E293B', lineHeight: 1.6 }}>
-                While Georgia requires zero state licensing for home inspectors, Christopher Boykin holds the elite Certified Master Inspector® (CMI) designation—the highest professional credential in North America, awarded to less than 3% of inspectors.
+                While Georgia requires zero state licensing for home inspectors, Christopher Boykin holds the board-certified Certified Master Inspector® (CMI) designation—the highest professional credential in North America, awarded to less than 3% of inspectors.
               </p>
               <p style={{ marginBottom: '1.25rem', fontSize: '1rem', color: '#475569', lineHeight: 1.6 }}>
                 Together with another fully certified professional inspector, our two-inspector team adheres strictly to the rigorous InterNACHI Standards of Practice. Armed with infrared thermal scanners, camera drones, and moisture diagnostics, we deliver detailed reports within 24 hours.
@@ -968,6 +968,20 @@ export default function Home() {
               </p>
             </div>
           </div>
+
+          <div style={{ marginTop: '2.25rem', background: '#FFFFFF', border: '1px solid #CBD5E1', borderLeft: '4px solid var(--color-gold)', borderRadius: 'var(--radius-lg)', padding: '1.75rem 2rem' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.75rem' }}>
+              <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#0F172A', margin: 0 }}>
+                Georgia Due-Diligence Standards &amp; Field Evidence
+              </h3>
+              <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#475569', background: '#F1F5F9', padding: '0.25rem 0.7rem', borderRadius: '9999px' }}>
+                Updated December 2026
+              </span>
+            </div>
+            <p style={{ color: '#334155', fontSize: '0.96rem', lineHeight: 1.7, margin: 0 }}>
+              Georgia does not require state licensing for residential home inspectors, so buyers need verified credentials and field standards before a 5-to-10 day due diligence window closes. Every Foresight evaluation follows the InterNACHI SOP under Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082), backed by 582 completed Metro Atlanta reports and a 4.8 rating across 53 verified Google reviews. Across 20 counties, our two-inspector teams screen properties against documented regional benchmarks: EPA Radon Zone 1 granite bedrock across Fulton, DeKalb, Gwinnett, Cobb, Cherokee, Forsyth, Rockdale, and Hall counties (4.0 pCi/L action level), ASTM E2110 moisture testing on barrier synthetic stucco (EIFS), and U.S. CPSC Pub #516 fire-hazard guidance for 1965–1973 aluminum branch wiring. Paired with calibrated infrared thermal scans and same-day digital reports, buyers negotiate Georgia Repair Amendments with documented evidence.
+            </p>
+          </div>
         </div>
       </section>
       <LazyThermalSlider />
@@ -978,7 +992,7 @@ export default function Home() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Equipment</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Our High-Tech Diagnostic Suite</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We don't just perform a physical inspection. Foresight equips every two-inspector team with state-of-the-art diagnostic technology to see the invisible and protect your home investment.
+              Every two-inspector team brings calibrated diagnostic tools on site to locate hidden leaks, electrical hazards, and roof defects before closing.
             </p>
           </div>
 
@@ -1017,7 +1031,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We utilize specialized camera drones to capture high-resolution imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. We inspect the entire exterior from the safest and most effective angles.
+                  We use specialized camera drones to capture high-resolution imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. We inspect the entire exterior from the safest and most effective angles.
                 </p>
               </div>
             </div>
@@ -1084,11 +1098,11 @@ export default function Home() {
           <div className="grid grid-3">
             <div className="card card-premium">
               <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>The Due Diligence Accelerator (2-Inspector Team)</h3>
-              <p>In Atlanta's fast-paced market, your due diligence window is closing fast. Our two-inspector team delivers 2x diagnostic depth with dedicated structural and mechanical focus and zero solo-inspector fatigue and guarantees your comprehensive digital report within 24 hours—giving you the maximum possible time to negotiate repairs or price drops.</p>
+              <p>In Atlanta's competitive market, your due diligence window closes quickly. Our two-inspector team delivers 2x diagnostic depth with dedicated structural and mechanical focus and zero solo-inspector fatigue and guarantees your comprehensive digital report within 24 hours—giving you the maximum possible time to negotiate repairs or price drops.</p>
             </div>
             <div className="card">
               <h3 style={{ marginBottom: '1rem' }}>Advanced Tech Included</h3>
-              <p>We utilize thermal imaging, drone technology, and advanced moisture meters to see what the naked eye cannot.</p>
+              <p>We use thermal imaging, drone technology, and electronic moisture meters to spot hidden defects.</p>
             </div>
             <div className="card">
               <h3 style={{ marginBottom: '1rem' }}>Clear, Actionable Reports</h3>
@@ -1108,7 +1122,7 @@ export default function Home() {
             <span className="badge" style={{ marginBottom: '1rem' }}>Foresight Partnerships & Perks</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Exclusive Benefits for Buyers & Realtors</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We don't just deliver a thorough inspection report—we simplify the entire moving process for you and your real estate agent.
+              Beyond the digital inspection report, we simplify lockbox coordination and move-in utility setup for you and your real estate agent.
             </p>
           </div>
 
@@ -1132,7 +1146,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.75rem', fontWeight: 700 }}>Free Utility Setup: Utilities Plus Concierge</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                  Whether you are moving across town or across the country, all Foresight clients gain complimentary access to our premier partner, <a href="https://utilities-plus.com/our-services/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. This dedicated Utility Concierge Service will get all your utilities (power, gas, water, high-speed fiber internet, and home security) set up fast, easy, and at the absolute best available market rates, saving you time and stress!
+                  Whether you are moving across town or across the country, all Foresight clients gain complimentary access to our local partner, <a href="https://utilities-plus.com/our-services/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. This dedicated Utility Concierge Service gets all your utilities (power, gas, water, high-speed fiber internet, and home security) set up quickly at competitive local market rates, saving you time before move-in.
                 </p>
               </div>
             </div>
@@ -1144,7 +1158,7 @@ export default function Home() {
         <div className="container">
           <div className="section-title">
             <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.15)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', padding: '0.4rem 1.25rem', borderRadius: '2rem', fontSize: '0.85rem', fontWeight: 600, letterSpacing: '0.05em', marginBottom: '1rem', display: 'inline-block' }}>
-              UNMATCHED CLIENT FINANCIAL PROTECTION
+              INCLUDED CLIENT FINANCIAL PROTECTION
             </span>
             <h2 style={{ color: 'var(--color-white)', fontSize: '2.5rem', marginBottom: '1rem' }}>
               Up to <span style={{ color: 'var(--color-gold)' }}>$35,000</span> in Combined Warranty & Guarantee Protection
@@ -1179,7 +1193,7 @@ export default function Home() {
 
           <div className="grid grid-3" style={{ gap: '1.5rem', marginBottom: '2.5rem' }}>
             <div className="card card-warranty-dark">
-              <h3><span style={{ color: 'var(--color-gold)' }}>✓</span> Elite Terms</h3>
+              <h3><span style={{ color: 'var(--color-gold)' }}>✓</span> 90-Day Coverage Window</h3>
               <p>90 Days from closing or 120 Days from inspection (whichever comes first).</p>
             </div>
             <div className="card card-warranty-dark">
@@ -1245,7 +1259,7 @@ export default function Home() {
           
           <div style={{ textAlign: 'center', marginTop: '3rem' }}>
             <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.125rem', marginBottom: '1.5rem', maxWidth: '700px', margin: '0 auto 1.5rem' }}>
-              Getting an inspection isn't just smart—it saves you from financial disasters and gives realtors a powerful tool to negotiate thousands off the asking price.
+              A thorough inspection protects your closing budget and gives your agent documented leverage to negotiate repairs or seller credits.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                 <Link prefetch={false} href="/quote" className="btn btn-outline" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
@@ -1277,7 +1291,7 @@ export default function Home() {
               },
               {
                 q: "Does Foresight Home Inspections provide mold testing and air quality sampling?",
-                a: "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline), plus optional surface swabs or extra room air samples as needed. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Warranty provides up to $2,250 in mold remediation coverage."
+                a: "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline), plus optional surface swabs or extra room air samples as needed. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage."
               },
               {
                 q: "Why does Foresight send two home inspectors on every job?",
@@ -1293,7 +1307,7 @@ export default function Home() {
               },
               {
                 q: "What is covered under Foresight's up to $35,000 in warranties and guarantees?",
-                a: "Every standard home buyer inspection automatically includes two elite protection tiers: (1) The $10,000 Elite Master Inspection Warranty with $0 deductible active for 90 days post-closing, covering appliances (up to $2,250 with no age limits), structural framing ($2,250), HVAC/electrical/plumbing mechanicals ($2,250), mold remediation ($2,250), and roof leaks ($1,000); and (2) InterNACHI's $25,000 Honor Guarantee, where InterNACHI® backs member integrity by paying up to $25,000 for replacement of personal property. Combined, you receive up to $35,000 in total protection at zero extra cost."
+                a: "Every standard home buyer inspection automatically includes two independent protection tiers: (1) The $10,000 Elite Master Inspection Warranty with $0 deductible active for 90 days post-closing, covering appliances (up to $2,250 with no age limits), structural framing ($2,250), HVAC/electrical/plumbing mechanicals ($2,250), mold remediation ($2,250), and roof leaks ($1,000); and (2) InterNACHI's $25,000 Honor Guarantee, where InterNACHI® backs member integrity by paying up to $25,000 for replacement of personal property. Combined, you receive up to $35,000 in total protection at zero extra cost."
               },
               {
                 q: "What areas does Foresight Home Inspections serve?",

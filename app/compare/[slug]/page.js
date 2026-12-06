@@ -80,15 +80,18 @@ export default async function ComparisonPage({ params }) {
     "headline": item.title,
     "description": item.metaDescription,
     "url": canonicalUrl,
+    "dateModified": "2026-12-05",
     "image": item.image ? `${SITE_URL}${item.image}` : `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
     "author": {
       "@type": "Person",
+      "@id": `${SITE_URL}/#person-christopher-boykin`,
       "name": "Christopher Boykin",
       "jobTitle": "Certified Master Inspector",
       "honorificSuffix": "CMI"
     },
     "publisher": {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "url": SITE_URL
     },
@@ -115,11 +118,11 @@ export default async function ComparisonPage({ params }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* Hero Section */}
@@ -158,6 +161,14 @@ export default async function ComparisonPage({ params }) {
       <section style={{ background: '#f8fafc', padding: '1.75rem 0', borderBottom: '1px solid #e2e8f0' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: '8px', padding: '1.35rem 1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.65rem', fontSize: '0.82rem', color: '#475569' }}>
+              <span style={{ fontWeight: 700, color: '#0f172a' }}>
+                Reviewed by Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082)
+              </span>
+              <span style={{ background: '#f1f5f9', border: '1px solid #cbd5e1', padding: '0.18rem 0.6rem', borderRadius: '4px', fontWeight: 600, color: '#334155' }}>
+                Last updated: December 2026
+              </span>
+            </div>
             <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: '0 0 0.5rem 0' }}>
               {item.questionHeading || `Why choose Foresight Home Inspections for ${item.title.split('|')[0].trim()}?`}
             </h2>
@@ -195,10 +206,10 @@ export default async function ComparisonPage({ params }) {
                 </p>
                 <div style={{ padding: '1rem 1.25rem', background: '#FFFFFF', borderRadius: '8px', borderLeft: '4px solid var(--color-gold)', boxShadow: '0 2px 8px rgba(0,0,0,0.04)' }}>
                   <strong style={{ color: '#0F172A', display: 'block', marginBottom: '0.25rem' }}>
-                    ✓ No Fatigue, Zero Missed Defects
+                    ✓ Zero Solo Fatigue, Double Verification
                   </strong>
                   <p style={{ margin: 0, fontSize: '0.92rem', color: '#475569', lineHeight: 1.5 }}>
-                    Cross-checked findings ensure every safety hazard and high-dollar defect is caught before your due diligence period ends.
+                    Cross-checked findings help uncover major safety hazards and high-dollar defects before your due diligence period ends.
                   </p>
                 </div>
               </div>
@@ -367,7 +378,7 @@ export default async function ComparisonPage({ params }) {
               Choose the Superior Inspection Standard
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.1rem', marginBottom: '1.5rem', maxWidth: '650px', margin: '0 auto 1.5rem' }}>
-              Two certified inspectors, infrared thermal imaging, and a $10,000 Elite Warranty on every job. Book online in 5 minutes.
+              Two certified inspectors, infrared thermal imaging, and our $10,000 Elite Master Warranty on every job. Book online in 5 minutes.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>

@@ -53,9 +53,11 @@ export default function DevelopersPage() {
           <li><strong>Authentication:</strong> Public read-only endpoints require <code>no authentication</code> and no API key.</li>
           <li><strong>OpenAPI 3.1 Specification:</strong> <a href="/openapi.json" style={{ color: 'var(--color-gold)' }}>https://www.fhinspectionsatl.com/openapi.json</a></li>
           <li><strong>RFC 9727 API Catalog:</strong> <a href="/.well-known/api-catalog" style={{ color: 'var(--color-gold)' }}>https://www.fhinspectionsatl.com/.well-known/api-catalog</a></li>
+          <li><strong>A2A Agent Card:</strong> <a href="/.well-known/agent-card.json" style={{ color: 'var(--color-gold)' }}>/.well-known/agent-card.json</a> (alias: <a href="/.well-known/agent.json" style={{ color: 'var(--color-gold)' }}>/.well-known/agent.json</a>)</li>
           <li><strong>MCP Manifest &amp; Endpoint:</strong> <a href="/.well-known/mcp.json" style={{ color: 'var(--color-gold)' }}>/.well-known/mcp.json</a> &rarr; <code>POST https://www.fhinspectionsatl.com/api/mcp</code> (<Link href="/mcp" style={{ color: 'var(--color-gold)' }}>MCP Server Guide</Link>)</li>
+          <li><strong>Security Contact (RFC 9116):</strong> <a href="/.well-known/security.txt" style={{ color: 'var(--color-gold)' }}>/.well-known/security.txt</a></li>
           <li><strong>LLM Instructions:</strong> <a href="/llms.txt" style={{ color: 'var(--color-gold)' }}>/llms.txt</a> and <a href="/llms-full.txt" style={{ color: 'var(--color-gold)' }}>/llms-full.txt</a> (all content pages also honor <code>Accept: text/markdown</code>).</li>
-          <li><strong>Rate Limit &amp; Versioning:</strong> 120 requests per 60 seconds per client IP (IETF <code>RateLimit</code> headers). Stable major path <code>/api/v1</code> (<span id="versioning">12-month deprecation notice via RFC 9745 headers</span>).</li>
+          <li><strong>Rate Limit &amp; Versioning:</strong> 120 requests per 60 seconds per client IP (IETF <code>RateLimit</code> headers). Current version <code>API-Version: 1.1.0</code> on stable major path <code>/api/v1</code> (<a href="#versioning-and-deprecation" id="versioning" style={{ color: 'var(--color-gold)' }}>Versioning &amp; Deprecation Policy</a>).</li>
         </ul>
       </div>
 
@@ -82,10 +84,22 @@ export default function DevelopersPage() {
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"calculate_quote","arguments":{"sqft":2400,"propertyType":"single-family"}}}'`}</pre>
       </div>
 
+      <div style={cardStyle} id="versioning-and-deprecation">
+        <h2 style={{ fontSize: '1.35rem', marginBottom: '0.75rem' }}>API Versioning &amp; Deprecation Policy</h2>
+        <p style={{ color: '#CBD5E1', lineHeight: 1.7, marginBottom: '0.75rem' }}>
+          All public REST endpoints under <code>/api/v1/*</code> emit <code>API-Version: 1.1.0</code>, <code>Deprecation: false</code>, and a <code>Link</code> header with <code>rel=&quot;deprecation&quot;</code> pointing to this policy. Backward-compatible additions (new optional fields, new enum values, or new endpoints) ship inside <code>v1</code> without breaking existing integrations.
+        </p>
+        <ul style={{ color: '#CBD5E1', lineHeight: 1.75, paddingLeft: '1.25rem', margin: 0 }}>
+          <li><strong>Major Path Stability:</strong> Breaking schema or parameter changes move to a new major version path (such as <code>/api/v2</code>) while keeping <code>/api/v1</code> online during the transition window.</li>
+          <li><strong>12-Month Advance Notice:</strong> Before any endpoint or major version is retired, responses include RFC 9745 <code>Deprecation</code> and <code>Sunset</code> headers at least 12 months ahead of removal.</li>
+          <li><strong>Cross-Protocol Discovery:</strong> Check <Link href="/mcp" style={{ color: 'var(--color-gold)' }}>/mcp</Link> for Streamable HTTP MCP tools and <a href="/.well-known/agent-card.json" style={{ color: 'var(--color-gold)' }}>/.well-known/agent-card.json</a> for the A2A Agent Card.</li>
+        </ul>
+      </div>
+
       <div style={cardStyle} id="errors">
         <h2 style={{ fontSize: '1.35rem', marginBottom: '0.75rem' }}>Structured JSON Errors (RFC 9457 Problem Details)</h2>
         <p style={{ color: '#CBD5E1', lineHeight: 1.7 }}>
-          Every <code>/api/*</code> error returns <code>Content-Type: application/problem+json</code> with machine-readable <code>code</code> (<code>invalid_parameter</code>, <code>invalid_enum_value</code>, <code>method_not_allowed</code>, <code>api_route_not_found</code>), <code>status</code>, <code>detail</code>, and a <code>resolution</code> hint — never an HTML error page. Interactive human booking remains available 24/7 at <Link href="/quote" style={{ color: 'var(--color-gold)' }}>/quote</Link> or by calling <a href="tel:678-480-2110" style={{ color: 'var(--color-gold)' }}>(678) 480-2110</a>.
+          Every <code>/api/*</code> error (including <code>400</code>, <code>404</code>, <code>405</code>, <code>429</code>, and <code>500</code>) returns <code>Content-Type: application/problem+json</code> with machine-readable <code>code</code> (<code>invalid_parameter</code>, <code>invalid_enum_value</code>, <code>method_not_allowed</code>, <code>api_route_not_found</code>, <code>rate_limit_exceeded</code>), <code>status</code>, <code>detail</code>, and a <code>resolution</code> hint rather than an HTML error page. Interactive booking remains available 24/7 at <Link href="/quote" style={{ color: 'var(--color-gold)' }}>/quote</Link> or by calling <a href="tel:678-480-2110" style={{ color: 'var(--color-gold)' }}>(678) 480-2110</a>.
         </p>
       </div>
     </section>

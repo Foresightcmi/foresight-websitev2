@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 import DueDiligenceCalculator from '../components/DueDiligenceCalculator';
 
@@ -70,7 +69,7 @@ const calculatorFaqSchema = {
       name: 'What contractor cost index powers this repair credit calculator?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Our calculator utilizes regional construction cost indices and local trade labor rates calibrated specifically for the 87 municipalities across Metro Atlanta and North Georgia.',
+        text: 'Our calculator uses regional construction cost indices and local trade labor rates calibrated specifically for the 87 municipalities across Metro Atlanta and North Georgia.',
       },
     },
   ],
@@ -97,7 +96,8 @@ const softwareSchema = {
     validFrom: '2026-01-01',
   },
   author: {
-    '@type': 'Organization',
+    '@type': 'HomeAndConstructionBusiness',
+    '@id': `${SITE_URL}/#business`,
     name: 'Foresight Home Inspections, LLC',
     url: SITE_URL,
   },
@@ -106,15 +106,13 @@ const softwareSchema = {
 export default function RepairCreditCalculatorPage() {
   return (
     <>
-      <Script
-        id="repair-calculator-faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(calculatorFaqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(calculatorFaqSchema).replace(/</g, '\\u003c') }}
       />
-      <Script
-        id="repair-calculator-software-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema).replace(/</g, '\\u003c') }}
       />
 
       <main style={{ backgroundColor: '#0B1120', color: '#F8FAFC', minHeight: '100vh', paddingBottom: '4rem' }}>
@@ -168,7 +166,7 @@ export default function RepairCreditCalculatorPage() {
                 1. Empirical Trade Cost Benchmarks
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Every defect estimate is indexed to Metro Atlanta trade contractor averages—reflecting current regional labor rates (\$95–\$165/hr) across electrical, HVAC, plumbing, structural framing, and roofing trades.
+                Every defect estimate is indexed to Metro Atlanta trade contractor averages—reflecting current regional labor rates ($95–$165/hr) across electrical, HVAC, plumbing, structural framing, and roofing trades.
               </p>
             </div>
 
@@ -195,7 +193,7 @@ export default function RepairCreditCalculatorPage() {
                 4. Optional Contractor Cost Estimates (Call (678) 480-2110 for Quote)
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Standard home inspections are diagnostic only per InterNACHI Standards of Practice. For clients who specifically want contractor cost projections, Foresight offers an optional add-on (or standalone outside report review — Call (678) 480-2110 for Quote) providing itemized labor rates (\$95–\$165/hr) and materials schedules.
+                Standard home inspections are diagnostic only per InterNACHI Standards of Practice. For clients who specifically want contractor cost projections, Foresight offers an optional add-on (or standalone outside report review — Call (678) 480-2110 for Quote) providing itemized labor rates ($95–$165/hr) and materials schedules.
               </p>
             </div>
           </div>
@@ -248,7 +246,7 @@ export default function RepairCreditCalculatorPage() {
         {/* Statutory Legal Disclaimer */}
         <section style={{ maxWidth: '1280px', margin: '3rem auto 0', padding: '0 1.5rem', textAlign: 'center' }}>
           <div style={{ padding: '1.25rem', background: 'rgba(255, 255, 255, 0.02)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', fontSize: '0.75rem', color: '#64748B', lineHeight: 1.5 }}>
-            <strong>Legal, Due Diligence &amp; Trademark Notice:</strong> Foresight Home Inspections, LLC is an independent diagnostic property inspection firm and not a licensed general contractor, law firm, or real estate brokerage. Repair cost calculations reflect regional construction benchmarks and trade labor averages for preliminary negotiation planning only. Sample repair amendment text is diagnostic summary language provided strictly for review, modification, and preparation by the consumer&apos;s licensed Georgia Real Estate Broker or closing attorney on official standard contract forms. Foresight does not draft binding legal contracts and disclaims all liability for contract disputes, seller negotiations, or contractor pricing variances. Georgia Association of REALTORS&reg; and GAR&reg; are registered trademarks of the Georgia Association of REALTORS&reg;. regional contractor cost data&reg; is a registered trademark of The Gordian Group, Inc. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS&reg; or The Gordian Group, Inc.
+            <strong>Legal, Due Diligence &amp; Trademark Notice:</strong> Foresight Home Inspections, LLC is an independent diagnostic property inspection firm and not a licensed general contractor, law firm, or real estate brokerage. Repair cost calculations reflect regional Metro Atlanta construction benchmarks and trade labor averages for preliminary negotiation planning only. Sample repair amendment text is diagnostic summary language provided strictly for review, modification, and preparation by the consumer&apos;s licensed Georgia Real Estate Broker or closing attorney on official standard contract forms. Foresight does not draft binding legal contracts and disclaims all liability for contract disputes, seller negotiations, or contractor pricing variances. Georgia Association of REALTORS&reg; and GAR&reg; are registered trademarks of the Georgia Association of REALTORS&reg;. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS&reg;.
           </div>
         </section>
       </main>

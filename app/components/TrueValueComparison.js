@@ -215,7 +215,7 @@ export default function TrueValueComparison() {
               Foresight is actually $100+ cheaper than a &ldquo;discount&rdquo; inspector.
             </h3>
             <p style={{ margin: 0, color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.6 }}>
-              When you add the $125 thermal fee and the risk of \$0 warranty protection on a solo inspection, the \$25 &ldquo;savings&rdquo; is a costly optical illusion. With Foresight, you receive two credentialed inspectors, complimentary thermal scans, and up to $35,000 in guarantee backing for an all-inclusive $345.
+              When you add the $125 thermal fee and the risk of $0 warranty protection on a solo inspection, the $25 &ldquo;savings&rdquo; is a costly optical illusion. With Foresight, you receive two credentialed inspectors, complimentary thermal scans, and up to $35,000 in guarantee backing for an all-inclusive $345.
             </p>
           </div>
 

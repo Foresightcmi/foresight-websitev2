@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import RealtorsClient from './RealtorsClient';
 
 export const metadata = {
@@ -17,6 +16,9 @@ const realtorsFaqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   url: 'https://www.fhinspectionsatl.com/realtors',
+  isPartOf: { '@id': 'https://www.fhinspectionsatl.com/#website' },
+  about: { '@id': 'https://www.fhinspectionsatl.com/#business' },
+  dateModified: '2026-12-05',
   mainEntity: [
     {
       '@type': 'Question',
@@ -39,7 +41,7 @@ const realtorsFaqSchema = {
       name: 'How does the complimentary Utilities Plus service benefit agents?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers receive absolute white-glove treatment to connect their water, gas, power, internet, and home security, which reflects incredibly well on you as their agent.',
+        text: 'Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers get one dedicated call to compare local rates and connect water, gas, power, internet, and home security before move-in.',
       },
     },
     {
@@ -56,12 +58,14 @@ const realtorsFaqSchema = {
 export default function RealtorsPage() {
   return (
     <>
-      <Script
-        id="realtors-faq-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(realtorsFaqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(realtorsFaqSchema).replace(/</g, '\\u003c') }}
       />
       <RealtorsClient />
+      <div style={{ background: '#0F172A', color: '#94A3B8', textAlign: 'center', padding: '0.75rem 1rem', fontSize: '0.82rem', borderTop: '1px solid #1E293B' }}>
+        Metro Atlanta Realtor Partner Program &bull; Last updated: December 2026
+      </div>
     </>
   );
 }

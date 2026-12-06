@@ -7,6 +7,7 @@ import posts from '../../../../data/posts.json';
 import comparisons from '../../../../data/comparisons-pseo.json';
 import defects from '../../../../data/defects-pseo.json';
 import neighborhoods from '../../../../data/neighborhoods-pseo.json';
+import seoColony from '../../../../data/seo-colony-matrix.json';
 
 const STATIC_PAGES = {
   '/quote': {
@@ -23,12 +24,23 @@ const STATIC_PAGES = {
   },
   '/contact': { title: 'Contact Foresight Home Inspections', summary: 'Call or text (678) 480-2110 or email inspect@foresightcmi.com. Sunday inspections strictly By Appointment Only.' },
   '/services': { title: 'Metro Atlanta Home Inspection & Diagnostic Services', summary: '11 residential, new-construction, environmental, and commercial property inspection services across 87 Metro Atlanta municipalities.' },
+  '/services/str-short-term-rental-inspection': { title: 'Short-Term Rental (STR) Safety & Code Compliance Inspection', summary: 'Municipal STR life-safety, smoke and carbon monoxide detector, bedroom emergency egress, fire extinguisher, and electrical compliance inspections with a signed Certified Master Inspector affidavit across Metro Atlanta. Call (678) 480-2110 for Quote.' },
+  '/services/municipal-rehab-inspections': { title: 'Municipal, Pre-Rehab & Post-Rehab Property Compliance Inspections', summary: 'Independent pre-rehab, milestone, and post-rehab compliance inspections led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) for DeKalb County housing bond projects, housing authorities, and real estate investors. Call (678) 480-2110 for Quote.' },
   '/service-areas': { title: 'Metro Atlanta 20-County & 87-City Service Area Directory', summary: '50-mile operating radius across 20 North and Metro Atlanta counties.' },
+  '/service-areas/counties': { title: 'Metro Atlanta 20-County Home Inspection Directory', summary: 'County-level residential and commercial inspection hubs covering all 20 Metro Atlanta counties served within a 50-mile radius of Lithonia, GA.' },
   '/service-areas/dekalb-county-compliance': { title: 'DeKalb County Low-Flow Plumbing Certificate Guide', summary: 'Applies to pre-1993 homes in unincorporated DeKalb County at transfer of water service. Call (678) 480-2110 for Quote.' },
-  '/blog': { title: 'Building Science & Georgia Due Diligence Field Guides', summary: '39 technical building science guides covering Georgia red clay foundations, HVAC thermal load splits, EIFS stucco, polybutylene, and repair credit negotiation.' },
+  '/service-areas/atlanta-str-compliance': { title: 'City of Atlanta Short-Term Rental (STR) Compliance Inspection', summary: 'Certified Master Inspector life-safety and Ordinance 20-O-1656 compliance inspections for City of Atlanta Airbnb and Vrbo hosts. Call (678) 480-2110 for Quote.' },
+  '/service-areas/south-fulton-rental-compliance': { title: 'City of South Fulton Rental Property Compliance Inspection', summary: 'Property maintenance and life-safety compliance inspections and signed certificates for City of South Fulton residential landlords and property managers. Call (678) 480-2110 for Quote.' },
+  '/blog': { title: 'Building Science & Georgia Due Diligence Field Guides', summary: '48 technical building science guides covering Georgia red clay foundations, HVAC thermal load splits, EIFS stucco, polybutylene, and repair credit negotiation.' },
+  '/faq': { title: 'Metro Atlanta Home Inspection Frequently Asked Questions', summary: 'Answers from Certified Master Inspector Christopher Boykin (CMI #MICB-1082) on Georgia due diligence, pricing (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400), two-inspector deployment, warranties, radon, sewer scopes, and structural defects.' },
+  '/list-of-3': { title: 'Compare Your 3 Home Inspectors in Atlanta (List of 3 Scorecard)', summary: '60-second side-by-side scorecard for buyers comparing 3 Realtor-recommended inspectors across 2-inspector CMI parallel deployment, included calibrated infrared thermal and 4K roof drone scans, $35,000 zero-deductible protection, active SUPRA eKEY access, and published rates.' },
+  '/about/christopher-boykin': { title: 'Christopher Boykin, CMI — Lead Inspector Bio & Dual-Team Protocol', summary: 'Credentials, CV, and Two-Inspector Protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873) across 20 Metro Atlanta counties.' },
+  '/homebuyer-red-flags': { title: 'Homebuyer Red-Flag & 3:00 AM Symptom Translator', summary: 'Plain-English symptom guide translating musty crawlspaces, stair-step brick cracks, ceiling patches, grey polybutylene pipes, legacy panels, and new-build concerns into building-science checks and $1,250 to $14,200+ regional contractor repair credit leverage.' },
+  '/homeowner-care': { title: 'Post-Closing Homeowner Care & 11-Month Warranty Hub', summary: 'Four-season Georgia homeowner maintenance checklist, $35,000 combined protection details, 11-Month Builder Warranty Inspections (From $345), and complimentary Utilities Plus concierge setup.' },
+  '/home-system-lifespan-calculator': { title: 'Georgia Home System Lifespan & Replacement Cost Calculator', summary: 'Interactive Georgia climate-adjusted roof, HVAC, water heater, plumbing, and electrical panel lifespan grader estimating near-term replacement and seller closing credit exposure.' },
   '/compare': { title: 'Metro Atlanta Home Inspector Comparison Matrix', summary: 'Side-by-side comparisons of two-inspector CMI coverage, all-inclusive thermal/4K drone imaging, and $35,000 combined warranty protection.' },
   '/defects': { title: 'Critical Georgia Residential Defect Diagnostic Library', summary: 'Diagnostic thresholds and Metro Atlanta regional contractor repair ranges for high-cost structural, plumbing, electrical, and moisture defects.' },
-  '/neighborhoods': { title: 'Metro Atlanta Neighborhood Inspection Guides', summary: 'Hyper-local architectural era and building code defect profiles across Metro Atlanta neighborhoods.' },
+  '/neighborhoods': { title: 'Metro Atlanta Neighborhood Inspection Guides (58 Hubs)', summary: 'Hyper-local architectural era and building code defect profiles across 58 Metro Atlanta residential neighborhood hubs.' },
   '/videos': { title: 'Inspection Field Video Walkthroughs', summary: 'Real Metro Atlanta diagnostic field videos led by Certified Master Inspector Christopher Boykin.' },
   '/risk-scanner': { title: 'Georgia Property Risk & Age Diagnostic Scanner', summary: 'Interactive era-based building defect risk scanner for Georgia homebuyers and Realtors.' },
   '/repair-credit-calculator': { title: 'Georgia Repair Credit & Due Diligence Negotiator', summary: 'Regional contractor repair range estimator demonstrating seller credit leverage during Georgia due diligence.' },
@@ -57,14 +69,18 @@ function stripHtml(html = '') {
     .trim();
 }
 
+function cleanMd(text = '') {
+  return String(text || '').replace(/\*/g, '').trim();
+}
+
 function mdResponse(body, status = 200) {
-  return new NextResponse(body, {
+  return new NextResponse(cleanMd(body), {
     status,
     headers: {
       'Content-Type': 'text/markdown; charset=utf-8',
       'Vary': 'Accept',
       'Cache-Control': 'public, max-age=300, s-maxage=3600',
-      'Link': '</llms.txt>; rel="llms-txt", </.well-known/mcp.json>; rel="mcp-manifest", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </developers>; rel="service-doc"; type="text/html", </.well-known/api-catalog>; rel="api-catalog"',
+      'Link': '</llms.txt>; rel="llms-txt", </.well-known/mcp.json>; rel="mcp-manifest", </.well-known/agent-card.json>; rel="agent-card"; type="application/json", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </developers>; rel="service-doc"; type="text/html", </developers#versioning-and-deprecation>; rel="deprecation"; type="text/html", </.well-known/api-catalog>; rel="api-catalog"',
     },
   });
 }
@@ -96,6 +112,61 @@ function buildHomepageMarkdown() {
     '## Core Inspection Services',
     svcList,
   ].join('\n');
+}
+
+const VIDEO_PAGES = [
+  { slug: 'complete-home-systems-diagnostic', title: 'Complete Home Systems Diagnostic Video', pricing: 'Homes From $345 / Condos From $295', serviceHref: '/services/buyer-inspection', description: 'Certified Master Inspector Christopher Boykin demonstrates our two-inspector diagnostic protocol across HVAC, 200A panels, crawlspaces, and calibrated infrared thermal imaging.' },
+  { slug: 'new-construction-inspections', title: 'New Construction Multi-Phase Inspections Video', pricing: 'From $275 (Pre-Drywall) / From $400 (Final)', serviceHref: '/services/new-construction-inspection', description: 'Phase 1 Pre-Drywall (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft) and Phase 2 Final New Construction (From $400) evaluations by two certified inspectors.' },
+  { slug: '11-month-warranty-inspection', title: '11-Month Builder Warranty Inspection Video', pricing: 'From $345', serviceHref: '/services/11-month-warranty-inspection', description: 'Documenting latent settlement, roof flashing separations, HVAC airflow issues, and moisture intrusion before the 1-year builder warranty expires.' },
+  { slug: 'pool-and-spa-inspections', title: 'Swimming Pool & Spa Inspection Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/services/pool-inspection', description: 'Mechanical, hydraulic, NEC Article 680 electrical bonding, and barrier safety evaluation for residential pools and attached spas.' },
+  { slug: 'sewer-scope-inspections', title: 'Sewer Scope Lateral Camera Inspection Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/services/sewer-scope-inspection', description: 'Fiber-optic HD camera inspection of underground sewer laterals from the house cleanout to the municipal tap or septic inlet.' },
+  { slug: 'termite-and-wdo-inspections', title: 'Official Georgia Termite & WDO Inspection Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/services/termite-inspection', description: 'Official Georgia Wood Infestation Inspection Reports for subterranean termites, powderpost beetles, carpenter ants, and wood-decay fungi.' },
+  { slug: 'radon-gas-testing', title: 'Continuous 48-Hour Electronic Radon Testing Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/services/radon-testing', description: 'EPA Zone 1 North Georgia granite bedrock 48-hour continuous electronic radon monitoring with hourly pCi/L reporting.' },
+  { slug: 'mold-indoor-air-quality-testing', title: 'Mold & Indoor Air Quality Testing Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/services/mold-testing', description: 'Calibrated spore-trap air sampling (interior zones vs outdoor baseline) and accredited independent laboratory analysis.' },
+  { slug: 'short-term-rental-str-compliance-inspection', title: 'Short-Term Rental (STR) Compliance Inspection Video', pricing: 'Call (678) 480-2110 for Quote', serviceHref: '/service-areas/atlanta-str-compliance', description: 'Municipal STR life-safety, smoke/CO detector, emergency egress, and electrical compliance evaluations with signed CMI affidavit.' },
+];
+
+function formatComparisonMd(cmp) {
+  const rows = (cmp.comparisonTable || []).map((r) => `| ${r.feature} | ${r.foresight} | ${r.competitors} |`);
+  const benefits = (cmp.benefits || []).map((b) => `- ${b}`);
+  const faqs = (cmp.faqs || []).map((f) => `### ${f.q}\n${f.a}`);
+  return [
+    `# ${cmp.title || cmp.name}`,
+    '',
+    `Canonical URL: https://www.fhinspectionsatl.com/compare/${cmp.slug}`,
+    cmp.headline ? `Headline: ${cmp.headline}` : '',
+    '',
+    cmp.directAnswerBluf ? `## Direct Summary\n${cmp.directAnswerBluf}\n` : '',
+    cmp.summary || cmp.metaDescription || '',
+    rows.length ? `\n## Side-by-Side Comparison\n| Factor | Foresight Home Inspections | Typical Competitors |\n| --- | --- | --- |\n${rows.join('\n')}` : '',
+    benefits.length ? `\n## Key Differences\n${benefits.join('\n')}` : '',
+    faqs.length ? `\n## Frequently Asked Questions\n${faqs.join('\n\n')}` : '',
+    '\n## Booking & Agent Links\n- Instant Quote: https://www.fhinspectionsatl.com/quote\n- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp',
+  ].filter(Boolean).join('\n');
+}
+
+function formatDefectMd(def) {
+  const sb = def.statisticalBenchmarks || {};
+  const td = def.tableData || {};
+  const risks = (def.risks || []).map((r) => `- ${r}`);
+  const faqs = (def.faqs || []).map((f) => `### ${f.q}\n${f.a}`);
+  return [
+    `# ${def.title || def.name}`,
+    '',
+    `Canonical URL: https://www.fhinspectionsatl.com/defects/${def.slug}`,
+    def.badge ? `Category: ${def.badge}` : '',
+    '',
+    def.blufSummary ? `## Direct Summary\n${def.blufSummary}\n` : '',
+    def.summary || def.metaDescription || '',
+    Object.keys(sb).length ? `\n## Statistical Benchmarks\n- Risk Metric: ${sb.riskMetric || ''}\n- Diagnostic Threshold: ${sb.diagnosticThreshold || ''}\n- Authority Citation: ${sb.authorityCitation || ''}\n- Typical Remediation Range: ${sb.remediationCost || ''}` : '',
+    Object.keys(td).length ? `\n## Technical Field Profile\n- Primary Risk: ${td.primaryRisk || ''}\n- Thermal Signatures: ${td.thermalSignatures || ''}\n- Governing Standard: ${td.governingStandard || ''}\n- Negotiation Action: ${td.realtorAction || ''}` : '',
+    def.identification ? `\n## How to Identify It\n${def.identification}` : '',
+    risks.length ? `\n## Property & Safety Risks\n${risks.join('\n')}` : '',
+    def.howWeInspect ? `\n## How Foresight Inspects It\n${def.howWeInspect}` : '',
+    def.remediation ? `\n## Typical Remediation\n${def.remediation}` : '',
+    faqs.length ? `\n## Frequently Asked Questions\n${faqs.join('\n\n')}` : '',
+    '\n## Booking & Agent Links\n- Repair Credit Calculator: https://www.fhinspectionsatl.com/repair-credit-calculator\n- Instant Quote: https://www.fhinspectionsatl.com/quote',
+  ].filter(Boolean).join('\n');
 }
 
 export async function GET(req, context) {
@@ -166,24 +237,80 @@ export async function GET(req, context) {
     }
   }
 
+  if (parts[0] === 'faq' && parts.length === 2) {
+    const q = (seoColony.questions || []).find((item) => item.slug === parts[1]);
+    if (q) {
+      const sections = (q.detailedAnalysis || []).map((s) => `### ${s.heading}\n${s.body}`);
+      const related = (q.topicalBridges || []).map((b) => `- [${b.title}](https://www.fhinspectionsatl.com/faq/${b.slug})`);
+      const md = [
+        `# ${q.question}`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com/faq/${q.slug}`,
+        'Author: Christopher Boykin, Certified Master Inspector (CMI #MICB-1082)',
+        '',
+        `## Direct Answer\n${q.shortAnswer || q.metaDescription || ''}`,
+        sections.length ? `\n## Building Science & Georgia Due Diligence Analysis\n${sections.join('\n\n')}` : '',
+        q.expertQuote ? `\n## Field Note from Christopher Boykin, CMI\n${q.expertQuote}` : '',
+        related.length ? `\n## Related Questions\n${related.join('\n')}` : '',
+        q.moneyPageTarget?.url ? `\n## Recommended Tool\n- [${q.moneyPageTarget.name}](https://www.fhinspectionsatl.com${q.moneyPageTarget.url})` : '',
+        '\n- Instant Quote: https://www.fhinspectionsatl.com/quote\n- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp',
+      ].filter(Boolean).join('\n');
+      return mdResponse(md, 200);
+    }
+  }
+
+  if (parts[0] === 'videos' && parts.length === 2) {
+    const vid = VIDEO_PAGES.find((v) => v.slug === parts[1]);
+    if (vid) {
+      return mdResponse([
+        `# ${vid.title}`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com/videos/${vid.slug}`,
+        `Pricing: ${vid.pricing}`,
+        '',
+        vid.description,
+        '',
+        `- Related Service Page: https://www.fhinspectionsatl.com${vid.serviceHref}`,
+        '- Instant Quote: https://www.fhinspectionsatl.com/quote',
+        '- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp',
+      ].join('\n'), 200);
+    }
+  }
+
   if (parts[0] === 'compare' && parts.length === 2) {
     const cmp = comparisons.find((c) => c.slug === parts[1]);
     if (cmp) {
-      return mdResponse(`# ${cmp.title || cmp.name}\n\nCanonical URL: https://www.fhinspectionsatl.com/compare/${cmp.slug}\n\n${cmp.metaDescription || cmp.summary || ''}\n`, 200);
+      return mdResponse(formatComparisonMd(cmp), 200);
     }
   }
 
   if (parts[0] === 'defects' && parts.length === 2) {
     const def = defects.find((d) => d.slug === parts[1]);
     if (def) {
-      return mdResponse(`# ${def.title || def.name}\n\nCanonical URL: https://www.fhinspectionsatl.com/defects/${def.slug}\n\n${def.metaDescription || def.summary || ''}\n`, 200);
+      return mdResponse(formatDefectMd(def), 200);
     }
   }
 
   if (parts[0] === 'neighborhoods' && parts.length === 2) {
     const nb = neighborhoods.find((n) => n.slug === parts[1]);
     if (nb) {
-      return mdResponse(`# ${nb.title || nb.name}\n\nCanonical URL: https://www.fhinspectionsatl.com/neighborhoods/${nb.slug}\n\n${nb.metaDescription || nb.summary || ''}\n`, 200);
+      const defectLines = (nb.keyDefects || []).map((d) => `### ${d.title}\n${d.description}`);
+      const svcLinks = (nb.recommendedServices || []).map((s) => `- https://www.fhinspectionsatl.com/services/${s}`);
+      const faqLines = (nb.faqs || []).map((f) => `### ${f.question}\n${f.answer}`);
+      const md = [
+        `# ${nb.name} Home Inspection Guide (${nb.city}, ${nb.county} County, GA)`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com/neighborhoods/${nb.slug}`,
+        `Location: ${nb.city}, ${nb.county} County, GA | Type: ${nb.type || 'Residential Community'} | Era: ${nb.era || 'Mixed Eras'}`,
+        nb.tagline ? `Tagline: ${nb.tagline}` : '',
+        '',
+        nb.intro ? `## Neighborhood Building Profile\n${nb.intro}` : '',
+        defectLines.length ? `\n## Key Local Defects We Inspect\n${defectLines.join('\n\n')}` : '',
+        svcLinks.length ? `\n## Recommended Services\n${svcLinks.join('\n')}` : '',
+        faqLines.length ? `\n## Local Inspection FAQs\n${faqLines.join('\n\n')}` : '',
+        '\n## Pricing & Booking\n- Homes From $345 | Condos From $295 | Pre-Drywall From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft) | Final New Construction From $400 | Auxiliary diagnostics: Call (678) 480-2110 for Quote\n- Instant Quote: https://www.fhinspectionsatl.com/quote\n- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp',
+      ].filter(Boolean).join('\n');
+      return mdResponse(md, 200);
     }
   }
 

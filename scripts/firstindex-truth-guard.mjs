@@ -397,5 +397,76 @@ record(
     : `${services.length}/${services.length} pSEO services & ${SCHEMA_OFFER_FILES.length}/${SCHEMA_OFFER_FILES.length} schema templates emit valid numeric Offer.price & priceSpecification.price`
 );
 
+// Step 9: JSON Integrity, SAB Privacy (llm.txt & /api/mcp), .well-known Discovery & SSR JSON-LD Guard
+const dataDir = path.join(ROOT, 'data');
+const dataJsonFiles = fs.readdirSync(dataDir).filter((f) => f.endsWith('.json'));
+const invalidDataJsons = [];
+for (const file of dataJsonFiles) {
+  const raw = fs.readFileSync(path.join(dataDir, file), 'utf8');
+  if (/^(<<<<<<<|=======|>>>>>>>)/m.test(raw)) {
+    invalidDataJsons.push(`${file} (git conflict markers)`);
+    continue;
+  }
+  try {
+    JSON.parse(raw);
+  } catch (err) {
+    invalidDataJsons.push(`${file} (${err.message.split('\n')[0]})`);
+  }
+}
+record(
+  `All data/*.json files parse cleanly with zero git conflict markers (${dataJsonFiles.length} files)`,
+  invalidDataJsons.length === 0,
+  invalidDataJsons.length ? invalidDataJsons.join('; ') : `${dataJsonFiles.length}/${dataJsonFiles.length} valid JSON`
+);
+
+const llmTxtPath = path.join(ROOT, 'public', 'llm.txt');
+const mcpRoutePath = path.join(ROOT, 'app', 'api', 'mcp', 'route.js');
+const llmTxtRaw = fs.existsSync(llmTxtPath) ? fs.readFileSync(llmTxtPath, 'utf8') : '';
+const mcpRouteRaw = fs.existsSync(mcpRoutePath) ? fs.readFileSync(mcpRoutePath, 'utf8') : '';
+const sabLeakRe = /1816\s+s(outh)?\s+deshon/i;
+const llmTxtSabClean = fs.existsSync(llmTxtPath) && !sabLeakRe.test(llmTxtRaw);
+const mcpSabClean = fs.existsSync(mcpRoutePath) && !sabLeakRe.test(mcpRouteRaw) && mcpRouteRaw.includes('schemaOnlyStreetAddress') && !/JSON\.stringify\(\s*truthData\b/.test(mcpRouteRaw);
+record(
+  'Zero SAB street address (1816 South Deshon) in public/llm.txt & /api/mcp (#pricing-truth redacts schemaOnlyStreetAddress)',
+  llmTxtSabClean && mcpSabClean,
+  `llm.txt clean=${llmTxtSabClean}, /api/mcp clean=${mcpSabClean}`
+);
+
+const agentCardPath = path.join(ROOT, 'public', '.well-known', 'agent-card.json');
+const securityTxtPath = path.join(ROOT, 'public', '.well-known', 'security.txt');
+let agentCardValid = false;
+if (fs.existsSync(agentCardPath)) {
+  const cardRaw = fs.readFileSync(agentCardPath, 'utf8');
+  try {
+    JSON.parse(cardRaw);
+    agentCardValid = !sabLeakRe.test(cardRaw);
+  } catch {
+    agentCardValid = false;
+  }
+}
+const securityTxtValid = fs.existsSync(securityTxtPath) && !sabLeakRe.test(fs.readFileSync(securityTxtPath, 'utf8'));
+record(
+  'Well-known agent discovery files present (public/.well-known/agent-card.json & security.txt)',
+  agentCardValid && securityTxtValid,
+  `agent-card.json=${agentCardValid}, security.txt=${securityTxtValid}`
+);
+
+function walkAppSourceFiles(dir, out = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkAppSourceFiles(full, out);
+    else if (/\.(js|jsx|ts|tsx)$/.test(entry.name)) out.push(full);
+  }
+  return out;
+}
+const scriptLdOffenders = walkAppSourceFiles(path.join(ROOT, 'app'))
+  .filter((f) => /<Script\b[\s\S]{0,220}type=["']application\/ld\+json["']/.test(fs.readFileSync(f, 'utf8')))
+  .map((f) => path.relative(ROOT, f).replace(/\\/g, '/'));
+record(
+  'Zero next/script <Script type="application/ld+json"> in app/ (100% native SSR JSON-LD for non-JS AI crawlers)',
+  scriptLdOffenders.length === 0,
+  scriptLdOffenders.length ? `Offenders (${scriptLdOffenders.length}): ${scriptLdOffenders.join(', ')}` : '0 client-hydrated JSON-LD scripts'
+);
+
 console.log(`\n[SUMMARY] Passed ${passedChecks}/${totalChecks} FirstIndex Truth checks (${fixedItems} items auto-healed).\n`);
 process.exit(passedChecks === totalChecks ? 0 : 1);

@@ -96,8 +96,8 @@ export default async function CountyPage({ params }) {
 
   const faqs = [
     {
-      q: `Who is the best home inspector in ${county.name}, GA?`,
-      a: `Christopher Boykin, Certified Master Inspector® (CMI) and founder of Foresight Home Inspections, is recognized as the top-rated home inspector serving ${county.name}. Foresight sends two certified inspectors on every property, includes free high-resolution infrared thermal imaging and drone roof scans, and provides up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI's $25,000 Honor Guarantee).`
+      q: `What sets Foresight Home Inspections apart for ${county.name}, GA buyers?`,
+      a: `Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082) and founder of Foresight Home Inspections, leads a dedicated two-inspector team across ${county.name}. Every residential inspection includes two certified inspectors on site, calibrated infrared thermal imaging and 4K aerial drone roof scans at no extra charge, and up to $35,000 in combined protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI's $25,000 Honor Guarantee).`
     },
     {
       q: `How much does a home inspection cost in ${county.name}, GA?`,
@@ -157,6 +157,7 @@ export default async function CountyPage({ params }) {
   const countyJsonLd = {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
+    "@id": `${SITE_URL}/#business`,
     "name": "Foresight Home Inspections, LLC",
     "url": canonicalUrl,
     "image": [
@@ -166,7 +167,7 @@ export default async function CountyPage({ params }) {
     ],
     "telephone": "+1-678-480-2110",
     "email": "inspect@foresightcmi.com",
-    "priceRange": "$$$",
+    "priceRange": "$295 - $985",
     "paymentAccepted": "Cash, Credit Card, Debit Card, Check",
     "address": {
       "@type": "PostalAddress",
@@ -282,22 +283,22 @@ export default async function CountyPage({ params }) {
       <script
         id={`county-jsonld-${county.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(countyJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(countyJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         id={`county-product-${county.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         id={`county-faq-${county.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         id={`county-breadcrumbs-${county.slug}`}
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* Breadcrumbs */}
@@ -397,7 +398,7 @@ export default async function CountyPage({ params }) {
         <div className="container" style={{ maxWidth: '900px' }}>
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
             <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: '0 0 0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              Who is the best home inspector in {county.name}, GA and what does an inspection cost?
+              What does a certified home inspection in {county.name}, GA include and cost?
             </h2>
             <p id="aeo-direct-answer" className="county-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
               <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) serves all of {county.name}, GA, deploying <strong>two certified inspectors</strong> on every job starting at $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong> ($0 deductible).
@@ -649,7 +650,7 @@ export default async function CountyPage({ params }) {
               Book Your {county.name} Inspection Today
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '1.05rem', marginBottom: '1.75rem', maxWidth: '650px', margin: '0 auto 1.75rem' }}>
-              Protect your family and investment with Georgia&rsquo;s leading Certified Master Inspector team.
+              Protect your family and investment with Metro Atlanta&rsquo;s Certified Master Inspector-led two-inspector team.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a

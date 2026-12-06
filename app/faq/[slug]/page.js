@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 
@@ -112,17 +111,20 @@ export default async function ColonyQuestionPage({ params }) {
     image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
     author: {
       '@type': 'Person',
+      '@id': `${SITE_URL}/#person-christopher-boykin`,
       name: 'Christopher Boykin',
       jobTitle: 'Certified Master Inspector (CMI®)',
-      url: `${SITE_URL}/about`
+      url: `${SITE_URL}/about/christopher-boykin`
     },
     publisher: {
-      '@type': 'Organization',
-      name: 'Foresight Home Inspections',
+      '@type': 'HomeAndConstructionBusiness',
+      '@id': `${SITE_URL}/#business`,
+      name: 'Foresight Home Inspections, LLC',
       url: SITE_URL
     },
     mainEntityOfPage: canonicalUrl,
     datePublished: '2026-10-01',
+    dateModified: '2026-12-05',
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['#aeo-direct-answer', 'h1']
@@ -156,9 +158,9 @@ export default async function ColonyQuestionPage({ params }) {
 
   return (
     <main style={{ backgroundColor: '#ffffff', color: '#0f172a', minHeight: '100vh' }}>
-      <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <Script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }} />
 
       {/* Breadcrumb Navigation */}
       <nav style={{ backgroundColor: '#f8fafc', borderBottom: '1px solid #e2e8f0', padding: '0.85rem 1.5rem', fontSize: '0.85rem' }}>

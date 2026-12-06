@@ -130,7 +130,7 @@ const nextConfig = {
           },
           {
             key: 'Link',
-            value: '</llms.txt>; rel="llms-txt", </rsl.xml>; rel="license"; type="application/rsl+xml", </.well-known/mcp.json>; rel="mcp-manifest", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </developers>; rel="service-doc"; type="text/html", </.well-known/api-catalog>; rel="api-catalog"',
+            value: '</llms.txt>; rel="llms-txt", </rsl.xml>; rel="license"; type="application/rsl+xml", </.well-known/mcp.json>; rel="mcp-manifest", </.well-known/agent-card.json>; rel="agent-card"; type="application/json", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </developers>; rel="service-doc"; type="text/html", </developers#versioning-and-deprecation>; rel="deprecation"; type="text/html", </.well-known/api-catalog>; rel="api-catalog"',
           },
           {
             key: 'CDN-Cache-Control',
@@ -160,6 +160,19 @@ const nextConfig = {
           {
             key: 'Vary',
             value: 'x-vercel-ip-country-region, x-vercel-ip-city',
+          },
+        ],
+      },
+      {
+        source: '/api/v1/(.*)',
+        headers: [
+          {
+            key: 'API-Version',
+            value: '1.1.0',
+          },
+          {
+            key: 'Deprecation',
+            value: 'false',
           },
         ],
       },

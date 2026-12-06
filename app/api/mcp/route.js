@@ -50,7 +50,7 @@ function calculateQuoteDetails(input = {}) {
     };
   } else if (serviceType === 'drywall') {
     base = parsedSqft <= 2500 ? 275 : 300;
-  } else if (propertyType === 'condo' || serviceType === 'condo') {
+  } else if (propertyType === 'condo' || propertyType === 'townhome' || serviceType === 'condo') {
     base = parsedSqft <= 1000 ? 295 : 325;
   } else if (serviceType === 'new-construction') {
     if (parsedSqft <= 1800) base = 400;
@@ -107,9 +107,9 @@ function calculateQuoteDetails(input = {}) {
     foundation,
     ageTier,
     inclusions: [
-      'Two Certified Master Inspectors on every property',
+      'Two certified inspectors on every property led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082)',
       'High-resolution aerial drone roof scan',
-      'high-resolution infrared thermal imaging scan',
+      'Calibrated infrared thermal imaging scan',
       'Up to $35,000 in combined warranty & guarantee protection ($10,000 Elite Master Warranty + InterNACHI $25,000 Honor Guarantee)',
       'Same-day digital report turnaround with video'
     ]
@@ -165,7 +165,7 @@ const MCP_TOOLS = [
       properties: {
         serviceKey: { 
           type: 'string', 
-          enum: ['buyer', 'condo', 'pre-listing', 'new-construction', 'warranty', 'sewer-scope', 'radon', 'pool', 'termite', 'mold', 'air-quality', 'str', 'low-flow', 'repair-estimates'],
+          enum: ['buyer', 'condo', 'pre-listing', 'pre-drywall', 'new-construction', 'warranty', 'commercial', 'sewer-scope', 'radon', 'pool', 'termite', 'mold', 'air-quality', 'str', 'low-flow', 'repair-estimates'],
           description: 'The inspection service key'
         }
       },
@@ -215,7 +215,10 @@ const MCP_RESOURCES = [
     name: 'Canonical Fee Schedule & Business Truth (truth.json)',
     description: 'Authoritative pricing tiers, credentials (CMI #MICB-1082, InterNACHI #NACHI18051119), and $35,000 combined warranty/guarantee specifications.',
     mimeType: 'application/json',
-    readContent: () => JSON.stringify(truthData, null, 2),
+    readContent: () => {
+      const { schemaOnlyStreetAddress, ...publicBusiness } = truthData.business || {};
+      return JSON.stringify({ ...truthData, business: publicBusiness }, null, 2);
+    },
   },
   {
     uri: 'https://www.fhinspectionsatl.com/api/mcp#service-coverage',
@@ -282,8 +285,10 @@ async function handleToolCall(name, args, reqMeta = {}) {
         'buyer': { name: 'Full Buyer Home Inspection', base: 'From $345 ($295 for condos)', details: 'Complete structural, mechanical, electrical, plumbing, roof, attic, and foundation evaluation. 2 certified inspectors on site.' },
         'condo': { name: 'Condominium & Townhome Inspection', base: 'From $295', details: 'Interior systems, HVAC, plumbing, electrical, balconies, and accessible common areas.' },
         'pre-listing': { name: 'Pre-Listing Seller Inspection', base: 'From $345 ($295 for condos)', details: 'Full pre-MLS evaluation to identify potential issues before listing.' },
-        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall from $275)', details: 'Comprehensive pre-closing quality control evaluation covering all major home components.' },
+        'pre-drywall': { name: 'Phase 1 Pre-Drywall Framing Inspection', base: 'From $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft)', details: 'Independent framing, shear wall, truss, plumbing, electrical, and HVAC rough-in evaluation before insulation and drywall are installed. Two certified inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082).' },
+        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall From $275)', details: 'Comprehensive pre-closing quality control evaluation covering all major home components.' },
         'warranty': { name: '11-Month Builder Warranty Inspection', base: 'From $345', details: 'Comprehensive evaluation before builder 1-year warranty expires to ensure warranty items are addressed.' },
+        'commercial': { name: 'Commercial Property Condition Assessment (PCA)', base: 'Call (678) 480-2110 for Quote', details: 'ASTM E2018-15 commercial property condition assessment for retail, office, warehouse, flex, and multi-family buildings with thermal drone flat-roof scanning and capital reserve summaries.' },
         'sewer-scope': { name: 'Sewer Scope Camera Inspection', base: 'Call (678) 480-2110 for Quote', details: 'High-definition camera scan through main cleanout to municipal lateral or septic tank.' },
         'radon': { name: 'Continuous Radon Gas Monitoring', base: 'Call (678) 480-2110 for Quote', details: '48-hour continuous calibrated CRM monitoring for EPA 4.0 pCi/L threshold.' },
         'pool': { name: 'Pool & Spa Safety & Equipment Evaluation', base: 'Call (678) 480-2110 for Quote', details: 'Pumps, heaters, filters, liners, plaster, bonding, and safety barrier gates.' },
@@ -296,7 +301,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
         'low-flow': { name: 'DeKalb County Low-Flow Plumbing Certificate', base: 'Call (678) 480-2110 for Quote', details: 'Toilet, shower, and faucet flow rate verification and signed Certificate of Compliance for pre-1993 property transfers in unincorporated DeKalb County.' },
         'repair-estimates': { name: 'Itemized Contractor Repair Cost Estimate', base: 'Call (678) 480-2110 for Quote', details: 'Optional regional contractor repair labor and materials estimate formatted for standard Georgia repair amendment negotiation.' }
       };
-      return serviceMap[args.serviceKey] || { error: `Service key '${args.serviceKey}' not found.` };
+      return serviceMap[args.serviceKey] || { _isError: true, error: `Service key '${args.serviceKey}' not found.` };
     }
     case 'get_sample_report_summary': {
       return {
@@ -314,6 +319,19 @@ async function handleToolCall(name, args, reqMeta = {}) {
       };
     }
     case 'book_inspection_slot': {
+      const clientName = typeof args.clientName === 'string' ? args.clientName.trim() : '';
+      const clientPhone = typeof args.clientPhone === 'string' ? args.clientPhone.trim() : '';
+      if (!clientName || !clientPhone) {
+        const missing = [];
+        if (!clientName) missing.push('clientName');
+        if (!clientPhone) missing.push('clientPhone');
+        return {
+          _isError: true,
+          error: `Missing required parameter(s): ${missing.join(', ')}.`,
+          required: ['clientName', 'clientPhone'],
+          resolution: 'Provide both clientName and clientPhone before calling book_inspection_slot, or direct the user to https://www.fhinspectionsatl.com/quote or (678) 480-2110.'
+        };
+      }
       const detectedAgent = detectAgentSource({
         clientName: args.agentName || '',
         userAgent: reqMeta.userAgent || '',
@@ -323,8 +341,8 @@ async function handleToolCall(name, args, reqMeta = {}) {
         ? `Model Context Protocol (Web MCP) [Via: ${detectedAgent}]`
         : 'Model Context Protocol (Web MCP)';
       const leadResult = await recordLead({
-        name: args.clientName,
-        phone: args.clientPhone,
+        name: clientName,
+        phone: clientPhone,
         email: args.clientEmail || '',
         address: args.propertyAddress || '',
         sqft: args.sqft ? String(args.sqft) : '',
@@ -349,6 +367,7 @@ const MCP_CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type, Accept, Mcp-Session-Id',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id',
 };
 
 export async function OPTIONS() {
@@ -467,6 +486,10 @@ export async function POST(req) {
         userAgent: ua,
         referer: ref,
       });
+      const isToolError = Boolean(toolOutput && toolOutput._isError);
+      const cleanOutput = isToolError
+        ? Object.fromEntries(Object.entries(toolOutput).filter(([k]) => k !== '_isError'))
+        : toolOutput;
       emitAgentTrace({
         channel: 'mcp',
         detectedAgent: detectAgentSource({ clientName: safeArgs.agentName || '', userAgent: ua, referrer: ref }) || ua.slice(0, 48),
@@ -474,7 +497,7 @@ export async function POST(req) {
         city: safeArgs.query || safeArgs.propertyAddress || '',
         sqft: safeArgs.sqft || null,
         serviceType: safeArgs.serviceType || safeArgs.serviceKey || '',
-        converted: name === 'book_inspection_slot',
+        converted: name === 'book_inspection_slot' && !isToolError,
       });
       return NextResponse.json({
         jsonrpc: '2.0',
@@ -483,10 +506,10 @@ export async function POST(req) {
           content: [
             {
               type: 'text',
-              text: JSON.stringify(toolOutput, null, 2)
+              text: JSON.stringify(cleanOutput, null, 2)
             }
           ],
-          isError: false
+          isError: isToolError
         }
       }, { headers: MCP_CORS_HEADERS });
     }

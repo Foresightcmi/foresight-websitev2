@@ -30,7 +30,7 @@ export const metadata = {
     template: '%s | Foresight',
   },
   description: '4.8★ Atlanta Home Inspections led by a Certified Master Inspector®. Two certified inspectors on every job from $345. Free thermal & 4K drones. Instant quote!',
-  keywords: ['Home Inspection Atlanta', 'Certified Master Inspector', 'InterNACHI', 'Foresight Home Inspections', 'home inspector near me', 'Atlanta home inspection cost', 'Certified Master Inspector Georgia', 'home inspection Atlanta GA', 'two inspector team home inspection', 'home inspection warranty', 'best home inspector in Metro Atlanta', 'thermal imaging home inspection Atlanta', '11-month new construction warranty inspection', 'Foresight Home Inspections reviews'],
+  keywords: ['Home Inspection Atlanta', 'Certified Master Inspector', 'InterNACHI', 'Foresight Home Inspections', 'home inspector near me', 'Atlanta home inspection cost', 'Certified Master Inspector Georgia', 'home inspection Atlanta GA', 'two inspector team home inspection', 'home inspection warranty', 'certified home inspector in Metro Atlanta', 'thermal imaging home inspection Atlanta', '11-month new construction warranty inspection', 'Foresight Home Inspections reviews'],
   robots: {
     index: true,
     follow: true,
@@ -49,7 +49,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
-    description: 'Two certified inspectors on every job. Led by a Certified Master Inspector® providing premium home inspections across Metro Atlanta with up to $35,000 in warranty & guarantee protection.',
+    description: 'Two certified inspectors on every job. Led by a Certified Master Inspector® providing thorough home inspections across Metro Atlanta with up to $35,000 in warranty & guarantee protection.',
     url: 'https://www.fhinspectionsatl.com',
     siteName: 'Foresight Home Inspections',
     locale: 'en_US',
@@ -132,7 +132,7 @@ export default function RootLayout({ children }) {
           "https://www.instagram.com/fhinspectionsatl/",
           "https://www.tiktok.com/@fhinspectionsatl"
         ],
-        "priceRange": "$$$",
+        "priceRange": "$295 - $985",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "1816 South Deshon Road",
@@ -155,7 +155,7 @@ export default function RootLayout({ children }) {
               "longitude": -84.0955
             },
             "geoRadius": "80467",
-            "description": "Exact 50-mile service radius centered at 1816 South Deshon Road, Lithonia, GA 30058"
+            "description": "Exact 50-mile service radius centered in Lithonia, GA 30058 across 20 Metro Atlanta counties"
           },
           { "@type": "AdministrativeArea", "name": "Fulton County, Georgia" },
           { "@type": "AdministrativeArea", "name": "DeKalb County, Georgia" },
@@ -521,20 +521,21 @@ export default function RootLayout({ children }) {
     "foundingDate": "2019",
     "keywords": "Atlanta Home Inspections, Metro Atlanta Home Inspector, Certified Master Inspector Atlanta",
     "knowsAbout": [
-      "Atlanta Home Inspections",
-      "Home Inspection",
-      "Thermal Imaging",
-      "Infrared Thermal Imaging",
+      "Atlanta Home Inspection",
+      "Certified Master Inspector",
+      "Two-Inspector Home Inspection",
+      "Pre-Drywall Framing Inspection",
+      "New Construction Home Inspection",
+      "11-Month Builder Warranty Inspection",
+      "Infrared Thermal Moisture Diagnostics",
+      "DeKalb County Low-Flow Plumbing Certificate",
       "Aerial Drone Roof Inspections",
-      "Moisture & Combustible Gas Detection",
       "InterNACHI Standards of Practice",
-      "Residential Construction Practices",
       "Radon Gas Testing",
       "Sewer Scope Inspection",
       "Termite and Wood Destroying Organism (WDO) Inspections",
       "Pool and Spa Inspections",
-      "Pre-Listing Home Inspections",
-      "New Construction Final Inspections"
+      "Pre-Listing Home Inspections"
     ],
     "memberOf": {
       "@type": "Organization",
@@ -584,6 +585,7 @@ export default function RootLayout({ children }) {
         "https://certifiedmasterinspector.org/",
         "https://www.youtube.com/@fhinspectionsatl",
         "https://www.fhinspectionsatl.com/about",
+        "https://www.fhinspectionsatl.com/about/christopher-boykin",
         "https://www.fhinspectionsatl.com/videos",
         "https://www.instagram.com/fhinspectionsatl/",
         "https://www.tiktok.com/@fhinspectionsatl",
@@ -654,7 +656,7 @@ export default function RootLayout({ children }) {
         "name": "Book Online 24/7",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule",
+          "urlTemplate": "https://www.fhinspectionsatl.com/quote",
           "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"],
           "inLanguage": "en-US"
         },
@@ -701,11 +703,11 @@ export default function RootLayout({ children }) {
         <link rel="preload" as="image" href="/images/luxury-home.webp" type="image/webp" media="(min-width: 641px)" fetchPriority="high" />
         <meta name="geo.region" content="US-GA" />
         <meta name="geo.placename" content="Lithonia" />
-        <meta name="geo.position" content="33.7275;-84.1444" />
-        <meta name="ICBM" content="33.7275, -84.1444" />
+        <meta name="geo.position" content="33.7258;-84.0955" />
+        <meta name="ICBM" content="33.7258, -84.0955" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
         />
       </head>
       <body>
@@ -740,7 +742,7 @@ export default function RootLayout({ children }) {
                   });
                 }
 
-                // 2. Schedule & Booking Clicks (HomeGauge)
+                // 2. Schedule & Booking Clicks
                 var scheduleLink = e.target.closest('a[href*="schedulenow.homegauge.com"], a[href*="homegauge.com/schedule"], a[href*="homegauge.com/inspector"]');
                 if (scheduleLink && typeof window.gtag === 'function') {
                   window.gtag('event', 'schedule_click', {
@@ -781,7 +783,7 @@ export default function RootLayout({ children }) {
               <div>
                 <h3>Foresight Home Inspections, LLC</h3>
                 <p style={{ fontStyle: 'italic', color: '#CBD5E1', marginBottom: '0.75rem', fontWeight: '600', fontSize: '1.05rem' }}>&quot;Hindsight is expensive... Choose Foresight!&quot;</p>
-                <p>Two sets of expert eyes on every job. Unparalleled thoroughness and accuracy.</p>
+                <p>Two sets of certified eyes on every job. Dedicated structural and mechanical focus on every inspection.</p>
                 <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
                     <Image src="/images/cmi_logo.webp" alt="Certified Master Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
                     <Image src="/images/cpi_logo.webp" alt="Certified Professional Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />

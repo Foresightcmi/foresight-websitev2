@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -21,7 +20,7 @@ export const metadata = {
   alternates: { canonical: `${SITE_URL}/neighborhoods` },
   openGraph: {
     title: 'Metro Atlanta Neighborhood & Subdivision Inspections | Foresight',
-    description: 'Expert diagnostic inspections tailored to the specific construction eras and defect risks of Atlanta\'s premier communities.',
+    description: 'Diagnostic inspections tailored to the specific construction eras and defect risks of Metro Atlanta\'s distinct communities.',
     url: `${SITE_URL}/neighborhoods`,
   },
 };
@@ -41,6 +40,7 @@ export default function NeighborhoodsIndexPage() {
     url: `${SITE_URL}/neighborhoods`,
     name: 'Metro Atlanta Neighborhood & Subdivision Home Inspection Guides',
     description: 'Hyper-local home inspection guides covering historic Intown Atlanta, East DeKalb Ring-1 corridors, and North & South Metro communities.',
+    dateModified: '2026-12-05',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     speakable: {
       '@type': 'SpeakableSpecification',
@@ -62,15 +62,15 @@ export default function NeighborhoodsIndexPage() {
 
   return (
     <>
-      <Script
+      <script
         id="neighborhoods-webpage-jsonld"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd).replace(/</g, '\\u003c') }}
       />
-      <Script
+      <script
         id="neighborhoods-itemlist-jsonld"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd).replace(/</g, '\\u003c') }}
       />
 
       {/* Breadcrumb Navigation Bar */}

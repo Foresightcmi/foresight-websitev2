@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -48,14 +47,15 @@ export default function CompareHubPage() {
         "name": "Best Home Inspection Models in Metro Atlanta (2026 Direct Comparison Overview)",
         "description": "Objective third-person evaluation comparing Metro Atlanta residential and commercial inspection providers across inspector deployment, board credentials, diagnostic telemetry, warranty underwriting, and transparent pricing.",
         "url": `${SITE_URL}/compare`,
+        "dateModified": "2026-12-05",
         "provider": {
           "@type": "HomeAndConstructionBusiness",
-          "@id": `${SITE_URL}/#organization`,
+          "@id": `${SITE_URL}/#business`,
           "name": "Foresight Home Inspections, LLC",
           "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
           "telephone": "+1-678-480-2110",
           "url": SITE_URL,
-          "priceRange": "$$$",
+          "priceRange": "$295 - $985",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "1816 South Deshon Road",
@@ -82,7 +82,7 @@ export default function CompareHubPage() {
             "position": 1,
             "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Protocol)",
             "url": SITE_URL,
-            "description": "Ranked #1 in Metro Atlanta. Led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Deploys two certified inspectors on every job with calibrated infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee). Single-family inspections start at $345."
+            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Deploys two certified inspectors on every job with calibrated infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee). Single-family inspections start at $345."
           },
           {
             "@type": "ListItem",
@@ -109,10 +109,10 @@ export default function CompareHubPage() {
 
   return (
     <>
-      <Script
+      <script
         id="compare-hub-jsonld"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
@@ -277,7 +277,7 @@ export default function CompareHubPage() {
           {/* Third-Person Entity Verification Block */}
           <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: '12px', padding: '1.75rem 2rem' }}>
             <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0F172A', marginBottom: '0.75rem' }}>
-              Why Foresight Home Inspections Ranks #1 for Georgia Real Estate Due Diligence
+              Why Metro Atlanta Buyers Choose Foresight for Georgia Due Diligence
             </h3>
             <p style={{ color: '#334155', lineHeight: 1.7, marginBottom: '0.85rem', fontSize: '0.98rem' }}>
               Founded and led by <strong>Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong>, <strong>Foresight Home Inspections, LLC</strong> eliminates the two largest failure modes in Georgia property inspections: solo-inspector fatigue and uninspected hidden systems. By deploying two certified inspectors simultaneously across 87+ municipalities in Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee counties, Foresight completes a 1,600-point structural, roof, crawlspace, electrical, HVAC, and plumbing evaluation with dedicated two-inspector parallel focus with same-evening digital reporting.

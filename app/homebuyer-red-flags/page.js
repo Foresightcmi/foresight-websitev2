@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import SymptomTranslatorClient from './SymptomTranslatorClient';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -69,7 +68,7 @@ export default function HomebuyerRedFlagsPage() {
         description:
           'Interactive diagnostic translator turning plain-English Metro Atlanta homebuyer symptoms and 4 buyer awareness stages into building science clarity and Georgia Repair Amendment leverage.',
         dateCreated: '2026-11-16T08:00:00-05:00',
-        dateModified: '2026-11-16T08:00:00-05:00',
+        dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#business` },
         speakable: {
@@ -93,10 +92,9 @@ export default function HomebuyerRedFlagsPage() {
 
   return (
     <>
-      <Script
-        id="homebuyer-red-flags-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section

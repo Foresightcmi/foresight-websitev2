@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 import DueDiligenceCalculator from '../components/DueDiligenceCalculator';
 
@@ -73,10 +72,11 @@ const dueDiligenceServiceSchema = {
   serviceType: 'Rapid Turnaround Due Diligence Inspection',
   provider: {
     '@type': 'HomeAndConstructionBusiness',
+    '@id': `${SITE_URL}/#business`,
     name: 'Foresight Home Inspections, LLC',
     image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
     telephone: '+1-678-480-2110',
-    priceRange: '$$$',
+    priceRange: '$295 - $985',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '1816 South Deshon Road',
@@ -96,22 +96,20 @@ const dueDiligenceServiceSchema = {
 export default function DueDiligencePage() {
   return (
     <>
-      <Script
-        id="due-diligence-faq-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(dueDiligenceFaqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(dueDiligenceFaqSchema).replace(/</g, '\\u003c') }}
       />
-      <Script
-        id="due-diligence-service-jsonld"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(dueDiligenceServiceSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(dueDiligenceServiceSchema).replace(/</g, '\\u003c') }}
       />
 
       {/* Hero Section */}
       <section className="section bg-dark text-white text-center" style={{ padding: '5.5rem 0 4.5rem', position: 'relative', overflow: 'hidden' }}>
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <span className="badge" style={{ marginBottom: '1.25rem', background: 'rgba(212,175,55,0.15)', color: 'var(--color-gold)', border: '1px solid rgba(212,175,55,0.45)', fontSize: '0.9rem', backdropFilter: 'blur(8px)' }}>
-            ⏱️ Contract Timeline Protection
+            Contract Timeline Protection &bull; Last updated: December 2026
           </span>
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2.2rem, 4.5vw, 3.6rem)', fontWeight: 800, marginBottom: '1.5rem', lineHeight: 1.15, textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
             The Georgia Due Diligence<br />

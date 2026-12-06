@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import Script from 'next/script';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -43,13 +42,15 @@ export default function CountiesHubPage() {
     "name": "Metro Atlanta County Inspection Coverage Directory",
     "description": "Comprehensive directory of home inspection services across 20 Metro Atlanta and North Georgia counties.",
     "url": `${SITE_URL}/service-areas/counties`,
+    "dateModified": "2026-12-05",
     "provider": {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${SITE_URL}/#business`,
       "name": "Foresight Home Inspections, LLC",
       "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       "telephone": "+1-678-480-2110",
       "url": SITE_URL,
-      "priceRange": "$$$",
+      "priceRange": "$295 - $985",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1816 South Deshon Road",
@@ -68,10 +69,10 @@ export default function CountiesHubPage() {
 
   return (
     <>
-      <Script
+      <script
         id="counties-hub-jsonld"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }}
       />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
