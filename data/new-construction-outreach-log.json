@@ -710,5 +710,45 @@
     "messageId": "<23e8a7be-c0ab-953e-07bd-1f258c2778c4@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7853292.html",
     "sentAt": "2026-12-05T21:51:07.184Z"
+  },
+  {
+    "recordId": "NC-7860769",
+    "address": "414 Arnold St NE Unit A, Atlanta, GA 30308",
+    "recipient": "bobbie@bobbiespiller.com",
+    "messageId": "<5179829f-d26a-4bb9-53de-2659be6076a2@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860769.html",
+    "sentAt": "2026-12-06T21:45:42.723Z"
+  },
+  {
+    "recordId": "NC-7852854",
+    "address": "113 Elder Court, Waleska, GA 30183",
+    "recipient": "alanc@lakearrowheadga.com",
+    "messageId": "<45a2bba9-8d69-e5ea-32d0-51f515c06ab8@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852854.html",
+    "sentAt": "2026-12-06T21:45:45.346Z"
+  },
+  {
+    "recordId": "NC-7848687",
+    "address": "1121 Hodgepodge Way Lot 10, Atlanta, GA 30316",
+    "recipient": "cwilliams@mckinleyhomes.com",
+    "messageId": "<2d962de8-b756-a57b-e622-0bac081d72fe@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7848687.html",
+    "sentAt": "2026-12-06T21:45:49.056Z"
+  },
+  {
+    "recordId": "NC-7852844",
+    "address": "138 Lakewood Drive, Waleska, GA 30183",
+    "recipient": "carolinem@lakearrowheadga.com",
+    "messageId": "<a48087aa-f2b7-cc94-54ee-a0673c2f2dec@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852844.html",
+    "sentAt": "2026-12-06T21:45:52.641Z"
+  },
+  {
+    "recordId": "NC-7850928",
+    "address": "466 Silverton Drive, Dacula, GA 30019",
+    "recipient": "shenell.dawson@starlighthomes.com",
+    "messageId": "<a1bcdac7-73ef-4460-af5d-522ee13956d8@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7850928.html",
+    "sentAt": "2026-12-06T21:45:55.494Z"
   }
 ]
