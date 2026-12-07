@@ -101,7 +101,7 @@ function buildDueDiligenceEmail(lead) {
  * Dispatches real-time smartphone alert via ntfy.sh
  */
 async function dispatchSmartphoneAlert(lead, emailData) {
-  if (!process.argv.includes('--push')) return;
+  if (!process.argv.includes('--push')) return false;
   const title = cleanHeader(`🚀 Sent: Advisory to ${lead.ownerName || 'Lead'}`);
   const summary = [
     `Autonomous Due Diligence Advisory Sent:`,
@@ -130,9 +130,12 @@ async function dispatchSmartphoneAlert(lead, emailData) {
 
     if (resp.ok) {
       console.log(`📱 [Outreach Engine] Push alert sent to ntfy.sh/${NTFY_TOPIC}`);
+      return true;
     }
+    return false;
   } catch (err) {
     console.error('❌ [Outreach Engine] Alert error:', err.message);
+    return false;
   }
 }
 
@@ -378,8 +381,10 @@ async function main() {
       fs.writeFileSync(OUTREACH_FILE, JSON.stringify(outreachLog, null, 2), 'utf8');
 
       // Send real-time confirmation push to entrepreneur's phone
-      await dispatchSmartphoneAlert(lead, emailData);
-      console.log(`📱 [Outreach Engine] Live confirmation pinged to your phone for ${lead.ownerName}`);
+      const pushed = await dispatchSmartphoneAlert(lead, emailData);
+      if (process.argv.includes('--push') && pushed) {
+        console.log(`📱 [Outreach Engine] Live confirmation pinged to your phone for ${lead.ownerName}`);
+      }
 
       // Respect Google SMTP pacing with 20s delay between sends
       await new Promise(r => setTimeout(r, 20000));
@@ -402,7 +407,8 @@ async function main() {
 export {
   buildDueDiligenceEmail,
   buildConstructionEmail,
-  buildSTREmail
+  buildSTREmail,
+  dispatchSmartphoneAlert
 };
 
 if (process.argv[1] && process.argv[1].endsWith('permit-outreach-engine.mjs')) {

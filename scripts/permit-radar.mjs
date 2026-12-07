@@ -102,7 +102,7 @@ async function fetchDeKalbPermits() {
       outFields: '*',
       returnGeometry: 'false',
       orderByFields: 'OBJECTID DESC',
-      resultRecordCount: '100',
+      resultRecordCount: '200',
       f: 'json'
     });
 
@@ -605,6 +605,21 @@ async function fetchSandySpringsPermits() {
   }
 }
 
+export function mergePermitLeads(newlyDiscovered = [], existingLeads = [], allHarvestedLength = 0, baseCap = 1500) {
+  const byId = new Map();
+  for (const lead of [...newlyDiscovered, ...existingLeads]) {
+    if (!lead || !lead.recordId) continue;
+    const prev = byId.get(lead.recordId);
+    if (!prev || (!prev.ownerEmail && lead.ownerEmail)) {
+      byId.set(lead.recordId, lead);
+    }
+  }
+  const hasEmail = (l) => Boolean(l && String(l.ownerEmail || '').trim());
+  const deduped = [...byId.values()].sort((a, b) => Number(hasEmail(b)) - Number(hasEmail(a)));
+  const cap = Math.max(baseCap, allHarvestedLength);
+  return deduped.slice(0, cap);
+}
+
 /**
  * Main multi-collector execution loop
  */
@@ -720,8 +735,13 @@ async function main() {
       statsByJurisdiction[l.jurisdiction] = (statsByJurisdiction[l.jurisdiction] || 0) + 1;
     });
 
-    // Merge and save (cap at top 250 most recent records)
-    const combined = [...newlyDiscovered, ...existingLeads].map(enrichPermitLead).slice(0, 250);
+    // Merge deduplicated by recordId, keeping ownerEmail leads first (cap >= 1500 and >= allHarvested.length)
+    const combined = mergePermitLeads(
+      newlyDiscovered.map(enrichPermitLead),
+      existingLeads.map(enrichPermitLead),
+      allHarvested.length,
+      1500
+    );
     fs.writeFileSync(DATA_FILE, JSON.stringify(combined, null, 2), 'utf8');
     console.log(`💾 [Permit Radar] Saved ${combined.length} total qualified permit leads to ${DATA_FILE}`);
 
@@ -734,18 +754,10 @@ async function main() {
       try {
         const { execSync } = await import('node:child_process');
         execSync('node scripts/generate-permit-dossiers.mjs', { stdio: 'inherit', cwd: ROOT_DIR });
-        if (!harvestOnly) {
+        if (!harvestOnly && process.env.GITHUB_ACTIONS !== 'true') {
           try {
-            execSync('git add public/dossiers/ data/permit-leads.json data/permit-leads-crm.json', { stdio: 'ignore', cwd: ROOT_DIR });
-            const status = execSync('git status --porcelain public/dossiers data/permit-leads.json data/permit-leads-crm.json', { cwd: ROOT_DIR }).toString().trim();
-            if (status) {
-              execSync('git commit -m "chore(dossiers): auto-deploy newly harvested dossiers [skip ci]"', { stdio: 'ignore', cwd: ROOT_DIR });
-              if (process.env.GITHUB_ACTIONS !== 'true') {
-                execSync('node scripts/sync-cloud-ledgers.mjs --push', { stdio: 'ignore', cwd: ROOT_DIR });
-                execSync('git push origin main', { stdio: 'ignore', cwd: ROOT_DIR });
-              }
-              console.log('🚀 [Permit Radar] Successfully synced and deployed new dossiers to production.');
-            }
+            execSync('node scripts/sync-cloud-ledgers.mjs --push', { stdio: 'inherit', cwd: ROOT_DIR });
+            console.log('🚀 [Permit Radar] Successfully synced and deployed new dossiers to production.');
           } catch (syncErr) {
             console.warn('ℹ️ [Permit Radar] Git sync note:', syncErr.message);
           }
@@ -761,7 +773,7 @@ async function main() {
       console.log('⚡ [Permit Radar] Dispatching autonomous email outreach to all uncontacted permit leads ASAP...');
       try {
         const { execSync } = await import('node:child_process');
-        execSync('node scripts/permit-outreach-engine.mjs --all', { stdio: 'inherit', cwd: ROOT_DIR });
+        execSync('node scripts/permit-outreach-engine.mjs --all --push', { stdio: 'inherit', cwd: ROOT_DIR });
       } catch (outreachErr) {
         console.warn('⚠️ [Permit Radar] Outreach dispatch note:', outreachErr.message);
       }
@@ -789,4 +801,6 @@ async function main() {
   }
 }
 
-main();
+if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
+  main();
+}

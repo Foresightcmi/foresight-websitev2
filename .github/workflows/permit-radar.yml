@@ -39,7 +39,7 @@ jobs:
         run: node scripts/generate-new-construction-dossiers.mjs
 
       - name: Dispatch New Construction Outreach & Hot Sheet
-        run: node scripts/new-construction-outreach.mjs
+        run: node scripts/new-construction-outreach.mjs --push
         env:
           EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
