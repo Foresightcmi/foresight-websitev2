@@ -790,5 +790,45 @@
     "messageId": "<5c717b32-fe89-b9fe-35d0-6b7782b551e0@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864033.html",
     "sentAt": "2026-12-07T19:42:42.316Z"
+  },
+  {
+    "recordId": "NC-7866815",
+    "address": "200 Pinecone Place, Alpharetta, GA 30022",
+    "recipient": "mbh@citihomes.com",
+    "messageId": "<aaa5dca1-3c22-598d-99da-447d60646d02@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7866815.html",
+    "sentAt": "2026-12-07T20:16:47.157Z"
+  },
+  {
+    "recordId": "NC-7867927",
+    "address": "240 Traditions Drive, Alpharetta, GA 30004",
+    "recipient": "pdozier222@aol.com",
+    "messageId": "<ae8bce68-525f-5196-0abb-d064405a6a99@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7867927.html",
+    "sentAt": "2026-12-07T20:17:07.143Z"
+  },
+  {
+    "recordId": "NC-7707906",
+    "address": "215 Winterberry Way, Roswell, GA 30075",
+    "recipient": "annaj@lenoxrealtypartners.com",
+    "messageId": "<bee90cd9-d477-4ae6-74bc-a39cbf6a1ca9@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7707906.html",
+    "sentAt": "2026-12-07T20:17:27.104Z"
+  },
+  {
+    "recordId": "NC-7860226",
+    "address": "415 419 Westside Drive, Roswell, GA 30075",
+    "recipient": "x.villalobos@kw.com",
+    "messageId": "<ab488393-5953-9be0-f00e-50746cf83ba5@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860226.html",
+    "sentAt": "2026-12-07T20:17:47.072Z"
+  },
+  {
+    "recordId": "NC-7861156",
+    "address": "13570 Wood Fern Way, Roswell, GA 30075",
+    "recipient": "mschwartzhoff@atlantafinehomes.com",
+    "messageId": "<2183f286-52b9-4162-7232-c9d7b6a54588@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7861156.html",
+    "sentAt": "2026-12-07T20:18:07.780Z"
   }
 ]

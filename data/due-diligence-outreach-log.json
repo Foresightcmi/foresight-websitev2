@@ -35408,5 +35408,353 @@
     "city": "Hiram",
     "email": "keniarealtor.usa@gmail.com",
     "timestamp": "2026-12-07T20:11:42.701Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_dfd291f749_ac.farmer12@gmail.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Austin Farmer",
+    "brokerage": "Homesmart Realty Partners",
+    "address": "120 Oxford Lane",
+    "city": "Fayetteville",
+    "email": "ac.farmer12@gmail.com",
+    "phone": "7703545763",
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T22:01:10.247Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_1e37beb1ee_srtrealty@gmail.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "SHELIA RIDDLE TRAYLOR",
+    "brokerage": "SRT Realty",
+    "address": "1488 Cain Court",
+    "city": "Douglasville",
+    "email": "srtrealty@gmail.com",
+    "phone": "4043861705",
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T22:01:31.005Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_a81a258e1e_juvalduran@kw.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Juval Duran",
+    "brokerage": "Keller Williams Rlty Consultants",
+    "address": "3115 Orwell Drive",
+    "city": "Gainesville",
+    "email": "juvalduran@kw.com",
+    "phone": "6786979308",
+    "date": "2026-12-06",
+    "timestamp": "2026-12-07T22:01:50.479Z"
+  },
+  {
+    "key": "LO_lo_element_home_loans_roland_victor_roland.victor@elementhl.com",
+    "type": "LOAN_OFFICER",
+    "targetName": "Roland Victor",
+    "company": "Element Home Loans",
+    "email": "roland.victor@elementhl.com",
+    "city": "Hiram",
+    "timestamp": "2026-12-07T22:02:16.663Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7843738_amy@amywidener.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "AMY WIDENER",
+    "brokerage": "Keller Williams Realty Metro Atlanta",
+    "address": "331 Melrose Avenue",
+    "city": "Decatur",
+    "email": "amy@amywidener.com",
+    "timestamp": "2026-12-07T22:02:36.338Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7835649_doddm@bellsouth.net",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Michelle Dodd",
+    "brokerage": "REMAX Around Atlanta",
+    "address": "3524 Pine Grove Drive",
+    "city": "Douglasville",
+    "email": "doddm@bellsouth.net",
+    "timestamp": "2026-12-07T22:02:56.613Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7833812_cboldon@norluxerealty.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Chris Boldon",
+    "brokerage": "Norluxe Realty Atlanta",
+    "address": "105 Beracah Walk",
+    "city": "Atlanta",
+    "email": "cboldon@norluxerealty.com",
+    "timestamp": "2026-12-07T22:03:16.898Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7866273_dmartin@rockhavenga.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "DONNA MARTIN",
+    "brokerage": "Rockhaven Realty, LLC",
+    "address": "1063 Merritt Drive 80",
+    "city": "Villa Rica",
+    "email": "dmartin@rockhavenga.com",
+    "timestamp": "2026-12-07T22:03:36.760Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7759149_reginapayne@remax.net",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Regina Payne",
+    "brokerage": "RE/MAX Town And Country",
+    "address": "245 Moonstone Drive",
+    "city": "Ellijay",
+    "email": "reginapayne@remax.net",
+    "timestamp": "2026-12-07T22:03:56.991Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7837585_amanda@abrownre.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Amanda Jo Brown",
+    "brokerage": "Amanda Jo Realty Group, LLC",
+    "address": "235 Willow Haven Street SE",
+    "city": "Calhoun",
+    "email": "amanda@abrownre.com",
+    "timestamp": "2026-12-07T22:04:17.353Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7725700_zy.lakeru@coldwellbankeratlanta.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Zy Lakeru",
+    "brokerage": "Coldwell Banker Realty",
+    "address": "301 Roy Morgan Road",
+    "city": "Carrollton",
+    "email": "zy.lakeru@coldwellbankeratlanta.com",
+    "timestamp": "2026-12-07T22:04:37.671Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_tenant_or_multifamily_7876549_latesha@mccoyrealtygroup.com",
+    "type": "FMLS_TENANT_OR_MULTIFAMILY",
+    "targetName": "LaTesha McCoy",
+    "brokerage": "McCoy Realty Group, LLC.",
+    "address": "739 Wheel House Lane",
+    "city": "Monroe",
+    "email": "latesha@mccoyrealtygroup.com",
+    "timestamp": "2026-12-07T22:04:57.099Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7748080_jc@ourmethod.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "JC Vina",
+    "brokerage": "Method Real Estate Advisors",
+    "address": "5382 Lanford Springs Court",
+    "city": "Lilburn",
+    "email": "jc@ourmethod.com",
+    "timestamp": "2026-12-07T22:05:16.618Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7616269_jim.glover@harrynorman.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "JIM GLOVER",
+    "brokerage": "Harry Norman Realtors",
+    "address": "2690 Hideaway Hills Lane SW",
+    "city": "Powder Springs",
+    "email": "jim.glover@harrynorman.com",
+    "timestamp": "2026-12-07T22:05:36.070Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7797200_gregg.shelton@llaneco.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Gregg Shelton",
+    "brokerage": "LLane & Co.",
+    "address": "213 Randolph Farms Drive",
+    "city": "Dallas",
+    "email": "gregg.shelton@llaneco.com",
+    "timestamp": "2026-12-07T22:05:55.588Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7659313_kristin.schmidt@orchard.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Kristin Schmidt",
+    "brokerage": "Orchard Brokerage LLC",
+    "address": "11 Paces Meadows Lane",
+    "city": "Dallas",
+    "email": "kristin.schmidt@orchard.com",
+    "timestamp": "2026-12-07T22:06:14.999Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7645867_joelsellsatl@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "JOEL ROBERTS",
+    "brokerage": "Keller Williams Rlty, First Atlanta",
+    "address": "2868 Octavia Circle",
+    "city": "Marietta",
+    "email": "joelsellsatl@gmail.com",
+    "timestamp": "2026-12-07T22:06:34.972Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7582987_robinrealestate77@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "ROBIN LIANG",
+    "brokerage": "Realty One Group Edge",
+    "address": "27 Rosebud Lane",
+    "city": "Dallas",
+    "email": "robinrealestate77@gmail.com",
+    "timestamp": "2026-12-07T22:06:55.251Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7675927_tomwillsell@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "TOMMY WILLIAMS",
+    "brokerage": "Bailey Heritage Homes, LLC",
+    "address": "1040 Merritt Drive 21",
+    "city": "Villa Rica",
+    "email": "tomwillsell@gmail.com",
+    "timestamp": "2026-12-07T22:07:15.562Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7635141_sxbaker@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Sandy Baker",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "324 Hidden Trail",
+    "city": "Pendergrass",
+    "email": "sxbaker@kw.com",
+    "timestamp": "2026-12-07T22:07:35.009Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7670453_tbigham30@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tyler Bigham",
+    "brokerage": "HomeSmart",
+    "address": "115 Alpine Road",
+    "city": "Fairburn",
+    "email": "tbigham30@yahoo.com",
+    "timestamp": "2026-12-07T22:07:55.027Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7681857_russell.allen@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "RUSSELL ALLEN",
+    "brokerage": "Keller Williams Realty Intown ATL",
+    "address": "2942 Graham Gardens Lane",
+    "city": "Marietta",
+    "email": "russell.allen@kw.com",
+    "timestamp": "2026-12-07T22:08:14.405Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7668761_jen.anderson@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Jennifer Anderson",
+    "brokerage": "Keller Williams Lanier Partners",
+    "address": "164 Oakdale Road",
+    "city": "Jefferson",
+    "email": "jen.anderson@kw.com",
+    "timestamp": "2026-12-07T22:08:33.799Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7597324_jlowry@youneedresults.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Jack Lowry",
+    "brokerage": "Century 21 Results",
+    "address": "213 Brogans Bluff",
+    "city": "Ball Ground",
+    "email": "jlowry@youneedresults.com",
+    "timestamp": "2026-12-07T22:08:53.595Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7690730_ditto@thecollectivere.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Leopoldo Barba Jordan",
+    "brokerage": "Weichert, Realtors - The Collective",
+    "address": "127 N Lakeside Drive NW",
+    "city": "Kennesaw",
+    "email": "ditto@thecollectivere.com",
+    "timestamp": "2026-12-07T22:09:13.103Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7678344_asia.thomas@bhhsgeorgia.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Asia Thomas",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "address": "2260 Ashton Ridge Drive SE",
+    "city": "Conyers",
+    "email": "asia.thomas@bhhsgeorgia.com",
+    "timestamp": "2026-12-07T22:09:32.822Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7652040_closingswithtamara@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tamara RobertsHodges",
+    "brokerage": "The Commission Luxury Group LLC",
+    "address": "717 Caribbean Drive",
+    "city": "Forest Park",
+    "email": "closingswithtamara@gmail.com",
+    "timestamp": "2026-12-07T22:09:52.242Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7618565_realtoromerga@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Omer Tuysuz",
+    "brokerage": "Bold Realty Services, LLC",
+    "address": "5535 Moreview Way",
+    "city": "Cumming",
+    "email": "realtoromerga@gmail.com",
+    "timestamp": "2026-12-07T22:10:11.722Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7541370_cshirley@normanliving.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Charmaine Shirley",
+    "brokerage": "Norluxe Realty Atlanta",
+    "address": "44 Alameda Street 130",
+    "city": "Loganville",
+    "email": "cshirley@normanliving.com",
+    "timestamp": "2026-12-07T22:10:31.163Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7637073_mbraden@justinlandisgroup.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Micahia Braden",
+    "brokerage": "Bolst, Inc.",
+    "address": "7005 Old Bridge Lane",
+    "city": "Conyers",
+    "email": "mbraden@justinlandisgroup.com",
+    "timestamp": "2026-12-07T22:10:50.599Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7413379_jamie@simpsonregroup.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "JAMIE SIMPSON",
+    "brokerage": "Keller Williams Rlty Consultants",
+    "address": "2851 Traditions Way",
+    "city": "Jefferson",
+    "email": "jamie@simpsonregroup.com",
+    "timestamp": "2026-12-07T22:11:10.074Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7599413_mmnolen@att.net",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "CARRIE NOLEN",
+    "brokerage": "Apollo Associates Realty",
+    "address": "1314 Harmony Ridge 200",
+    "city": "Jonesboro",
+    "email": "mmnolen@att.net",
+    "timestamp": "2026-12-07T22:11:29.536Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7667067_monterrubio909@hotmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "MARIAN MONTERRUBIO",
+    "brokerage": "Maximum One Realty Greater ATL.",
+    "address": "313 Cavalier Lane SE",
+    "city": "Acworth",
+    "email": "monterrubio909@hotmail.com",
+    "timestamp": "2026-12-07T22:11:48.917Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7534734_amyscott@mccallproperties.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Amy Scott",
+    "brokerage": "Chris McCall Realty, LLC",
+    "address": "73 Hewett Road",
+    "city": "Pendergrass",
+    "email": "amyscott@mccallproperties.com",
+    "timestamp": "2026-12-07T22:12:08.296Z"
   }
 ]
