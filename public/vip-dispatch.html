@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">5</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">6</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (5)</option>
+          <option value="ALL">📍 All Cities (6)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_c40a278aa4","role":"LIST_AGENT","name":"JUDY PATCH","first":"JUDY","phone":"(678) 315-6079","clean_phone":"6783156079","brokerage":"Dorsey Alston Realtors","city":"Hoschton","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"4768 Ardmore Lane","price":"$1,025,000","raw_price":1025000,"date":"2026-12-05"},{"id":"fmls_pending_439876bec6","role":"BUYER_AGENT","name":"Andrew Miller","first":"Andrew","phone":"(470) 262-2285","clean_phone":"4702622285","brokerage":"Atlanta Communities","city":"Canton","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"174 Old Ballground Road","price":"$359,900","raw_price":359900,"date":"2026-12-05"},{"id":"fmls_pending_fcee611719","role":"LIST_AGENT","name":"Indie Shaffer","first":"Indie","phone":"(678) 847-8887","clean_phone":"6788478887","brokerage":"Davidson Realty GA, LLC","city":"Hoschton","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"551 Grand Wehunt Drive","price":"$474,990","raw_price":474990,"date":"2026-12-05"},{"id":"fmls_pending_8087d4cc7c","role":"LIST_AGENT","name":"Ana Munoz","first":"Ana","phone":"(561) 379-4024","clean_phone":"5613794024","brokerage":"Dalton Wade, Inc.","city":"Kennesaw","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1411 Crestwind Road NW","price":"$649,900","raw_price":649900,"date":"2026-12-05"},{"id":"fmls_pending_9306dd2eae","role":"LIST_AGENT","name":"MATT BROWN","first":"MATT","phone":"(770) 652-6528","clean_phone":"7706526528","brokerage":"Keller Williams Realty Peachtree Rd.","city":"Atlanta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1250 Parkwood Circle SE 2108","price":"$235,000","raw_price":235000,"date":"2026-12-05"}];
+    const underContractFilers = [{"id":"fmls_pending_cf76b08e48","role":"BUYER_AGENT","name":"NIKITA GARLAND","first":"NIKITA","phone":"(404) 858-1379","clean_phone":"4048581379","brokerage":"Coldwell Banker Realty","city":"Fairburn","quadrant":"SOUTH","mlsFeed":"FMLS","address":"8590 Bohannon Road","price":"$199,900","raw_price":199900,"date":"2026-12-07"},{"id":"fmls_pending_0965016bc7","role":"BUYER_AGENT","name":"Kate Le","first":"Kate","phone":"(469) 767-2446","clean_phone":"4697672446","brokerage":"Virtual Properties Realty.Net, LLC.","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"767 Sand Lane","price":"$385,000","raw_price":385000,"date":"2026-12-06"},{"id":"fmls_pending_f11c87a9b2","role":"BUYER_AGENT","name":"Ed Printz","first":"Ed","phone":"(770) 310-7015","clean_phone":"7703107015","brokerage":"Virtual Properties Realty.com","city":"Kennesaw","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1313 Pembridge Way NW","price":"$565,000","raw_price":565000,"date":"2026-12-07"},{"id":"fmls_pending_a2ff44c995","role":"LIST_AGENT","name":"Paola Erazo","first":"Paola","phone":"(404) 749-8017","clean_phone":"4047498017","brokerage":"Best Life Realty, LLC","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"767 Sand Lane","price":"$385,000","raw_price":385000,"date":"2026-12-06"},{"id":"fmls_pending_712acd314a","role":"LIST_AGENT","name":"Kristen Dicarlo","first":"Kristen","phone":"(404) 934-6776","clean_phone":"4049346776","brokerage":"Keller Williams Realty Intown ATL","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1333 Eastbrooke Trace","price":"$405,000","raw_price":405000,"date":"2026-12-07"},{"id":"fmls_pending_4e7d8dd41d","role":"LIST_AGENT","name":"Gracelyn Blakemore","first":"Gracelyn","phone":"(678) 710-8056","clean_phone":"6787108056","brokerage":"Platinum Property Management Services, Inc.","city":"Dacula","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"970 Charles Hall Drive","price":"$349,900","raw_price":349900,"date":"2026-12-06"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
