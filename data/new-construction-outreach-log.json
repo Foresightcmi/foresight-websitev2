@@ -750,5 +750,45 @@
     "messageId": "<a1bcdac7-73ef-4460-af5d-522ee13956d8@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7850928.html",
     "sentAt": "2026-12-06T21:45:55.494Z"
+  },
+  {
+    "recordId": "NC-7844462",
+    "address": "5225 Thalley Creek Drive, Cumming, GA 30040",
+    "recipient": "jfdilbeck82@gmail.com",
+    "messageId": "<cb1c0ea9-718d-8122-08e2-c7e8530c3387@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7844462.html",
+    "sentAt": "2026-12-07T19:41:22.538Z"
+  },
+  {
+    "recordId": "NC-7845551",
+    "address": "153 Chastain Drive, Cartersville, GA 30120",
+    "recipient": "kelseytuttlerealtor@gmail.com",
+    "messageId": "<07815269-5d42-1fdc-a51c-2c7b62a2f5ed@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7845551.html",
+    "sentAt": "2026-12-07T19:41:42.446Z"
+  },
+  {
+    "recordId": "NC-7867741",
+    "address": "447 Michael Drive, Alpharetta, GA 30009",
+    "recipient": "matt@hestergrouprealtors.com",
+    "messageId": "<31796b60-21f0-8925-54fc-b3dfb7471e8f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7867741.html",
+    "sentAt": "2026-12-07T19:42:02.393Z"
+  },
+  {
+    "recordId": "NC-7868487",
+    "address": "469 Argosy Park Circle #40, Alpharetta, GA 30022",
+    "recipient": "stesfa@empirehomes.com",
+    "messageId": "<04f1abff-4fca-ae46-2950-e92718ebd5c3@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7868487.html",
+    "sentAt": "2026-12-07T19:42:22.315Z"
+  },
+  {
+    "recordId": "NC-7864033",
+    "address": "235 Cricket Lane, Alpharetta, GA 30009",
+    "recipient": "tyoung@youneedresults.com",
+    "messageId": "<5c717b32-fe89-b9fe-35d0-6b7782b551e0@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864033.html",
+    "sentAt": "2026-12-07T19:42:42.316Z"
   }
 ]
