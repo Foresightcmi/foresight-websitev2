@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T22:17:57.440Z",
+  "generatedAt": "2026-12-08T03:55:18.176Z",
   "source_url": "https://www.fhinspectionsatl.com",
-  "retrieved_on": "2026-12-04",
-  "withinDaytimeWindow": true,
-  "remainingDailyEmailQuota": 1200,
+  "retrieved_on": "2026-12-08",
+  "withinDaytimeWindow": false,
+  "remainingDailyEmailQuota": 1700,
   "verifiedLinkMagnetAssets": [
     {
       "name": "Georgia Due Diligence Deadline & Repair Addendum Calculator",
@@ -12,7 +12,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.fhinspectionsatl.com/due-diligence",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Metro Atlanta Vintage & Red Clay Property Risk Scanner",
@@ -21,7 +21,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.fhinspectionsatl.com/risk-scanner",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Instant Home Inspection Quote & Fee Calculator",
@@ -30,7 +30,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.fhinspectionsatl.com/quote",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     }
   ],
   "verifiedCitationDirectories": [
@@ -47,7 +47,7 @@
       "httpStatus": 403,
       "reachable": true,
       "source_url": "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Bing Places for Business (ChatGPT Search & Copilot Index)",
@@ -60,7 +60,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.bingplaces.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Foursquare Places POI Database (ChatGPT Mapbox Shortlist)",
@@ -74,7 +74,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://foursquare.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Apple Business Connect (Siri & Apple Intelligence Place Card)",
@@ -88,7 +88,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://businessconnect.apple.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Brave Search Webmaster & Local Index (Claude Web Search Backend)",
@@ -100,7 +100,7 @@
       "httpStatus": 429,
       "reachable": false,
       "source_url": "https://search.brave.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "InterNACHI Certified Master Inspector Directory",
@@ -114,7 +114,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.nachi.org",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Better Business Bureau (Atlanta & NE Georgia)",
@@ -128,7 +128,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.bbb.org",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Metro Atlanta Chamber of Commerce",
@@ -141,7 +141,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.metroatlantachamber.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Nextdoor Neighborhood Business Directory",
@@ -154,7 +154,7 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://business.nextdoor.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "name": "Patch Local Atlanta Community Hubs",
@@ -167,40 +167,80 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://patch.com/georgia/atlanta",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     }
   ],
-  "brokerageResourcePitchesReady": 13,
+  "brokerageResourcePitchesReady": 20,
   "brokerageResourcePitches": [
     {
-      "recipientName": "TARY L DROUAULT",
-      "recipientEmail": "tary@homesbytary.com",
-      "brokerageDomain": "homesbytary.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your homesbytary.com buyer resources",
+      "recipientName": "Judy Bailey",
+      "recipientEmail": "judy@baileyteamrealestate.com",
+      "brokerageDomain": "baileyteamrealestate.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your baileyteamrealestate.com buyer resources",
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://homesbytary.com",
-      "retrieved_on": "2026-12-04"
+      "source_url": "https://baileyteamrealestate.com",
+      "retrieved_on": "2026-12-08"
     },
     {
-      "recipientName": "Sana Neyazi",
-      "recipientEmail": "sananeyazi@acepremiergroup.com",
-      "brokerageDomain": "acepremiergroup.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your acepremiergroup.com buyer resources",
+      "recipientName": "Karen Burgo",
+      "recipientEmail": "karen.burgo@exprealty.com",
+      "brokerageDomain": "exprealty.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your exprealty.com buyer resources",
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://acepremiergroup.com",
-      "retrieved_on": "2026-12-04"
+      "source_url": "https://exprealty.com",
+      "retrieved_on": "2026-12-08"
     },
     {
-      "recipientName": "Lucas Carter",
-      "recipientEmail": "lucas.carter@cbrealty.com",
+      "recipientName": "Linda Ji",
+      "recipientEmail": "lindaji@verravision.com",
+      "brokerageDomain": "verravision.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your verravision.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://verravision.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "KAREN CANNON",
+      "recipientEmail": "kc@karencannon.com",
+      "brokerageDomain": "karencannon.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your karencannon.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://karencannon.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "John Kurtz",
+      "recipientEmail": "brennen.kurtz@wmrealty.homes",
+      "brokerageDomain": "wmrealty.homes",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your wmrealty.homes buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://wmrealty.homes",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Ted Morris",
+      "recipientEmail": "ted@millermorrishomes.com",
+      "brokerageDomain": "millermorrishomes.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your millermorrishomes.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://millermorrishomes.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Charlene Thompson",
+      "recipientEmail": "charlene.thompson@cbrealty.com",
       "brokerageDomain": "cbrealty.com",
       "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your cbrealty.com buyer resources",
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
       "source_url": "https://cbrealty.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
       "recipientName": "Tanya Pickens",
@@ -210,27 +250,117 @@
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
       "source_url": "https://opendoor.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     },
     {
-      "recipientName": "Tania Armour",
-      "recipientEmail": "tania@wrightsrealtygroup.com",
-      "brokerageDomain": "wrightsrealtygroup.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your wrightsrealtygroup.com buyer resources",
+      "recipientName": "Silas Adams",
+      "recipientEmail": "silas@adamsrealtors.com",
+      "brokerageDomain": "adamsrealtors.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your adamsrealtors.com buyer resources",
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://wrightsrealtygroup.com",
-      "retrieved_on": "2026-12-04"
+      "source_url": "https://adamsrealtors.com",
+      "retrieved_on": "2026-12-08"
     },
     {
-      "recipientName": "Rashanna Dingle",
-      "recipientEmail": "rdingle@shannasoldit.com",
-      "brokerageDomain": "shannasoldit.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your shannasoldit.com buyer resources",
+      "recipientName": "Timothy Gleaton",
+      "recipientEmail": "tgleaton@kw.com",
+      "brokerageDomain": "kw.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your kw.com buyer resources",
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://shannasoldit.com",
-      "retrieved_on": "2026-12-04"
+      "source_url": "https://kw.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Rachelle Jean",
+      "recipientEmail": "rsimon@joinsanders.com",
+      "brokerageDomain": "joinsanders.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your joinsanders.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://joinsanders.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Sidra Seawright",
+      "recipientEmail": "hello@sidraseawright.com",
+      "brokerageDomain": "sidraseawright.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your sidraseawright.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://sidraseawright.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "GINA ROGUSKY",
+      "recipientEmail": "gina.rogusky-c@mainstay.io",
+      "brokerageDomain": "mainstay.io",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your mainstay.io buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://mainstay.io",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "DIANE TATUM",
+      "recipientEmail": "dianta@comcast.net",
+      "brokerageDomain": "comcast.net",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your comcast.net buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://comcast.net",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "MEHBS OMAR",
+      "recipientEmail": "mehbsomar@bellsouth.net",
+      "brokerageDomain": "bellsouth.net",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your bellsouth.net buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://bellsouth.net",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Kimberly Berlanga",
+      "recipientEmail": "kimberly@courtneynewton.com",
+      "brokerageDomain": "courtneynewton.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your courtneynewton.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://courtneynewton.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Lisa Watt",
+      "recipientEmail": "lisa.watt@compass.com",
+      "brokerageDomain": "compass.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your compass.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://compass.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "NIKITA GARLAND",
+      "recipientEmail": "nikita.garland@coldwellbankeratlanta.com",
+      "brokerageDomain": "coldwellbankeratlanta.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your coldwellbankeratlanta.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://coldwellbankeratlanta.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "recipientName": "Micahia Braden",
+      "recipientEmail": "mbraden@justinlandisgroup.com",
+      "brokerageDomain": "justinlandisgroup.com",
+      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your justinlandisgroup.com buyer resources",
+      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
+      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
+      "source_url": "https://justinlandisgroup.com",
+      "retrieved_on": "2026-12-08"
     },
     {
       "recipientName": "MARK SPAIN",
@@ -240,67 +370,7 @@
       "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
       "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
       "source_url": "https://markspain.com",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "Sean Carpenter",
-      "recipientEmail": "sean@soldbuysean.com",
-      "brokerageDomain": "soldbuysean.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your soldbuysean.com buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://soldbuysean.com",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "KRIS KOLARICH",
-      "recipientEmail": "kris@atlantaforeclosureagent.com",
-      "brokerageDomain": "atlantaforeclosureagent.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your atlantaforeclosureagent.com buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://atlantaforeclosureagent.com",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "Eva Hockenberry",
-      "recipientEmail": "eva.h@mainstay.io",
-      "brokerageDomain": "mainstay.io",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your mainstay.io buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://mainstay.io",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "Katrina Wall",
-      "recipientEmail": "katrinawall@kw.com",
-      "brokerageDomain": "kw.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your kw.com buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://kw.com",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "Janet M. Ross",
-      "recipientEmail": "janet.ross@exprealty.com",
-      "brokerageDomain": "exprealty.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your exprealty.com buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://exprealty.com",
-      "retrieved_on": "2026-12-04"
-    },
-    {
-      "recipientName": "Jessica Rossey",
-      "recipientEmail": "jessica@jessicasellsga.com",
-      "brokerageDomain": "jessicasellsga.com",
-      "subject": "Free Georgia Due Diligence & Inspection Cost Calculator for your jessicasellsga.com buyer resources",
-      "toolUrl": "https://www.fhinspectionsatl.com/due-diligence",
-      "embedCode": "<a href=\"https://www.fhinspectionsatl.com/due-diligence\" target=\"_blank\" rel=\"noopener\">Free Georgia Due Diligence Deadline &amp; Inspection Repair Addendum Calculator — Foresight Home Inspections</a>",
-      "source_url": "https://jessicasellsga.com",
-      "retrieved_on": "2026-12-04"
+      "retrieved_on": "2026-12-08"
     }
   ]
 }
