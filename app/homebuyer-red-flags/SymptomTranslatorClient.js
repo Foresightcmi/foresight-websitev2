@@ -57,14 +57,14 @@ const SYMPTOM_CARDS = [
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'Shrink-swell Piedmont clay expands sharply when saturated by unextended downspouts and contracts during summer droughts, producing differential footing settlement and stair-step mortar fractures. On 1980s–1990s synthetic stucco (EIFS) exteriors, failed kick-out flashings also trap bulk water behind sheathing (>19% WME), rotting load-bearing rim joists out of sight.',
+      'Shrink-swell Piedmont clay expands sharply when saturated by unextended downspouts and contracts during summer droughts, producing differential footing settlement and stair-step mortar fractures. Failed kick-out flashings and poor drainage also trap water behind exterior siding and rot load-bearing rim joists out of sight.',
     twoInspectorProtocol:
-      'Inspector 01 evaluates exterior drainage slope, retaining walls, footing settlement patterns, and stucco/brick wall clearances. Simultaneously, Inspector 02 measures interior floor deflection, tests door/window racking, and conducts non-invasive infrared thermal imaging across exterior wall cavities for evaporative moisture cooling.',
+      'Inspector 01 evaluates exterior drainage slope, retaining walls, footing settlement patterns, and siding or brick wall clearances. Simultaneously, Inspector 02 measures interior floor deflection, tests door/window racking, and conducts non-invasive infrared thermal imaging across exterior wall cavities for moisture anomalies.',
     leverageRange: '$4,200 – $14,200+',
     leverageDetail:
-      'Helical pier underpinning, rim-joist sistering, or targeted EIFS flashing remediation routinely supports $4,200–$14,200+ in typical Metro Atlanta contractor repair or Georgia Repair Amendment credits—backed by a From $345 home inspection (From $295 condos).',
+      'Helical pier underpinning, rim-joist sistering, or targeted siding and flashing repairs routinely support $4,200–$14,200+ in typical Metro Atlanta contractor repair or Georgia Repair Amendment credits—backed by a From $345 home inspection (From $295 condos).',
     defectLinks: [
-      { label: 'Stucco & EIFS Moisture Evaluation', href: '/defects/stucco-eifs-moisture-inspection' },
+      { label: 'Crawlspace Moisture & Joist Rot Guide', href: '/defects/crawlspace-fungus-joist-rot-inspection' },
       { label: 'Georgia Red Clay Foundation Study', href: '/blog/atlanta-red-clay-soil-foundation-settlement' },
     ],
     serviceLinks: [

@@ -1,49 +1,50 @@
 [
   {
     "slug": "stucco-eifs-moisture-inspection",
-    "title": "Synthetic Stucco (EIFS) & Hard-Coat Stucco Inspection in Georgia",
-    "metaTitle": "EIFS Synthetic Stucco Inspection Atlanta GA | Moisture Scan",
-    "metaDescription": "Learn how EIFS synthetic stucco moisture issues affect Georgia homes. Foresight does not perform stucco or EIFS inspections and recommends a specialist.",
+    "notOffered": true,
+    "title": "Stucco and EIFS in Georgia Homes: What Buyers Should Know",
+    "metaTitle": "EIFS Stucco Guide for Atlanta Home Buyers | Moisture Risks",
+    "metaDescription": "What Georgia buyers should know about synthetic EIFS and hard-coat stucco moisture risks. Foresight does not perform stucco inspections; hire a specialist.",
     "icon": "🧱",
-    "badge": "Stucco & EIFS Evaluation",
-    "blufSummary": "Synthetic EIFS stucco traps moisture behind exterior wall assemblies when kick-out flashings or window sealants fail. In Georgia's humid climate, trapped moisture causes structural framing rot without visible surface signs. Non-invasive calibrated infrared thermal scanning identifies thermal evaporative cooling patterns where subsurface moisture exceeds 19% wood moisture equivalent.",
+    "badge": "Buyer Education Guide",
+    "blufSummary": "Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. If you are buying a stucco home in Georgia, hire a dedicated EIFS moisture specialist before due diligence ends. Barrier EIFS traps water behind exterior walls when flashing or sealants fail, causing hidden framing rot in Georgia's humid climate.",
     "statisticalBenchmarks": {
-      "riskMetric": "Over 85% of unsealed 1980s–90s EIFS homes develop concealed framing rot",
-      "diagnosticThreshold": "infrared thermal differential ΔT ≥ 8.5°F (evaporative cooling) + >19% WME",
-      "authorityCitation": "ASTM E2110 & InterNACHI Stucco Standards of Practice",
-      "remediationCost": "$15,000 – $60,000+ (Full remediation or hard-coat recladding)"
+      "riskMetric": "Unsealed 1980s–90s barrier EIFS walls are prone to concealed framing rot",
+      "diagnosticThreshold": "Dedicated EIFS specialists test for >19% wood moisture equivalent (WME)",
+      "authorityCitation": "ASTM E2110 & Georgia Residential Code R703",
+      "remediationCost": "$15,000 – $60,000+ (Specialist remediation or recladding)"
     },
     "tableData": {
       "primaryRisk": "Subsurface OSB/plywood sheathing structural rot and subterranean termite channels",
-      "thermalSignatures": "Cold thermal anomaly plumes beneath window corners and roof kick-out junctions",
+      "thermalSignatures": "Dedicated EIFS specialists combine moisture probes with exterior wall testing",
       "governingStandard": "IRC Section R703 & Georgia State Minimum Standard One and Two Family Dwelling Code",
-      "realtorAction": "Request seller escrow or repair credit via Georgia repair amendment prior to due diligence expiry"
+      "realtorAction": "Hire a certified EIFS moisture specialist during Georgia due diligence before requesting seller credits"
     },
-    "summary": "Exterior Insulation and Finish Systems (EIFS), commonly called synthetic stucco, were heavily used on North Georgia homes during the 1980s and 1990s. Unlike traditional hard-coat stucco, barrier EIFS traps moisture behind the synthetic layers, causing severe, hidden wood framing rot.",
-    "identification": "Synthetic EIFS (often searched by buyers as \"EFIS stucco\") feels hollow when tapped lightly and yields slightly when pressed with a thumb. Traditional hard-coat stucco is rock-hard, sounds solid, and is applied over metal lath wire netting.",
+    "summary": "Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. This educational guide explains why 1980s and 1990s barrier EIFS homes in Georgia carry hidden moisture risks and how buyers can hire a dedicated stucco specialist.",
+    "identification": "Synthetic EIFS (often searched by buyers as \"EFIS stucco\") feels hollow when tapped lightly and yields slightly when pressed with a thumb. Traditional hard-coat stucco is rock-hard, sounds solid, and sits over metal lath wire netting.",
     "risks": [
-      "Severe hidden structural sheathing rot and wall stud decay behind seemingly intact exterior walls",
+      "Hidden structural sheathing rot and wall stud decay behind intact-looking exterior walls",
       "Termite intrusion through ground-contact synthetic foam barriers",
-      "High repair costs ranging from $15,000 to $60,000+ for full remediation and re-cladding"
+      "High repair costs ranging from $15,000 to $60,000+ for remediation and re-cladding"
     ],
-    "howWeInspect": "Foresight Home Inspections does not perform EIFS or specialized stucco inspections. During a standard residential home inspection, our two-inspector team notes visible exterior cracks, staining, or missing kick-out flashing and recommends hiring a certified EIFS or stucco specialist for dedicated moisture testing.",
-    "remediation": "Remediation includes retrofitting kick-out flashings, sealing expansion joints, maintaining a 6-inch ground clearance, or full re-cladding with hard-coat stucco or fiber cement siding.",
+    "howWeInspect": "Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. During a general residential home inspection, our two-inspector team notes visible exterior cracks, staining, or missing kick-out flashing and recommends hiring a certified EIFS or stucco specialist for dedicated moisture testing.",
+    "remediation": "Specialist remediation typically includes retrofitting kick-out flashings, sealing expansion joints, maintaining a 6-inch ground clearance, or re-cladding with hard-coat stucco or fiber cement siding.",
     "faqs": [
       {
         "q": "What is the main problem with synthetic stucco (EIFS) in Georgia?",
-        "a": "Barrier EIFS does not allow water that penetrates behind the outer synthetic layer to drain. In Georgia's humid climate, trapped water causes catastrophic hidden wood rot and mold."
+        "a": "Barrier EIFS does not allow water that gets behind the outer synthetic layer to drain. In Georgia's humid climate, trapped water can cause hidden wood rot and mold behind the exterior walls."
       },
       {
         "q": "Does Foresight Home Inspections perform stucco or EIFS inspections?",
-        "a": "No. Foresight Home Inspections does not perform EIFS or stucco inspections. If a home you are buying has stucco siding, we note visible exterior concerns during our general home inspection and recommend hiring a certified EIFS or stucco specialist."
+        "a": "No. Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. If a home you are buying has stucco siding, we note visible exterior concerns during a general home inspection and recommend hiring a certified EIFS or stucco specialist."
       },
       {
         "q": "Is hard-coat real stucco better than synthetic EIFS?",
-        "a": "Yes. Traditional hard-coat stucco is breathable and far more durable, though it still requires proper window flashing and clearance from soil to prevent moisture intrusion."
+        "a": "Traditional hard-coat stucco is breathable and more durable than 1980s-1990s barrier EIFS, though it still needs proper window flashing and clearance from soil to keep water out."
       }
     ],
     "image": "/images/moisture-meter.webp",
-    "imageCaption": "Certified Master Inspector conducting electronic moisture meter and infrared thermal evaluation on synthetic EIFS stucco wall assembly in Metro Atlanta"
+    "imageCaption": "Moisture meter illustrating exterior wall water risks in Georgia homes; Foresight does not perform stucco or EIFS inspections"
   },
   {
     "slug": "aluminum-wiring-inspection",

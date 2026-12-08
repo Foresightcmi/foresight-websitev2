@@ -608,9 +608,9 @@ const SERVICE_DEFECT_MAP = {
       desc: 'Subterranean termite entry vectors, shelter tubes, and fungal rot compromising structural framing.'
     },
     {
-      title: 'Synthetic Stucco (EIFS) & Hard-Coat Moisture Evaluation',
-      slug: '/defects/stucco-eifs-moisture-inspection',
-      desc: 'Zero-clearance grade penetrations allowing hidden termite transit behind exterior cladding systems.'
+      title: 'Roof Flashing & Chimney Water Intrusion Diagnostics',
+      slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
+      desc: 'Moisture entry at roof-to-wall flashings and siding joints that attracts wood-destroying pests.'
     }
   ],
   'new-construction-inspection': [
@@ -632,9 +632,9 @@ const SERVICE_DEFECT_MAP = {
       desc: 'Breakers failing to trip under overcurrent load, buss bar arcing, and panel fire hazards.'
     },
     {
-      title: 'Synthetic Stucco (EIFS) Hidden Substrate Moisture',
-      slug: '/defects/stucco-eifs-moisture-inspection',
-      desc: 'Infrared thermal and pin-probe diagnostics identifying concealed wood framing rot behind stucco.'
+      title: 'Crawlspace Moisture, Wood Rot & Joist Defect Guide',
+      slug: '/defects/crawlspace-fungus-joist-rot-inspection',
+      desc: 'Elevated Georgia crawlspace humidity, subfloor fungal decay, and structural wood rot checks.'
     },
     {
       title: 'Polybutylene Pipe Plumbing Failure Risks',
@@ -673,9 +673,9 @@ const SERVICE_DEFECT_MAP = {
       desc: 'Spore concentration sources in humid crawlspaces venting upward into living quarters via stack effect.'
     },
     {
-      title: 'Synthetic Stucco (EIFS) Moisture Intrusion Inspection',
-      slug: '/defects/stucco-eifs-moisture-inspection',
-      desc: 'Trapped moisture in exterior wall envelopes breeding mold colonies behind interior drywall.'
+      title: 'Roof Flashing & Chimney Water Intrusion Diagnostics',
+      slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
+      desc: 'Active roof-flashing and chimney leaks feeding indoor mold growth behind ceilings and drywall.'
     }
   ],
   'pool-inspection': [

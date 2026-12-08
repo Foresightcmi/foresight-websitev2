@@ -48,13 +48,17 @@ test('[1] data/posts.json enforces <=60 metaTitle, 80..158 description, zero aud
   assert.equal(/Deep Dive/i.test(poolPost.title), false, 'pool-and-spa-inspection-guide title must not contain Deep Dive');
 });
 
-test('[2] data/defects-pseo.json preserves frozen stucco-eifs title/metaTitle and captures EFIS stucco phrasing', () => {
+test('[2] data/defects-pseo.json frames stucco-eifs as educational non-service guide with EFIS stucco phrasing', () => {
   const defects = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'defects-pseo.json'), 'utf8'));
   const stucco = defects.find((d) => d.slug === 'stucco-eifs-moisture-inspection');
   assert.ok(stucco, 'stucco-eifs-moisture-inspection entry must exist');
-  assert.equal(stucco.title, 'Synthetic Stucco (EIFS) & Hard-Coat Stucco Inspection in Georgia');
-  assert.equal(stucco.metaTitle, 'EIFS Synthetic Stucco Inspection Atlanta GA | Moisture Scan');
+  assert.equal(stucco.notOffered, true, 'stucco entry must carry notOffered: true so page omits stucco booking CTAs');
+  assert.equal(stucco.title, 'Stucco and EIFS in Georgia Homes: What Buyers Should Know');
+  assert.equal(stucco.metaTitle, 'EIFS Stucco Guide for Atlanta Home Buyers | Moisture Risks');
+  assert.ok(stucco.metaTitle.length <= 60, `stucco metaTitle > 60 chars (${stucco.metaTitle.length})`);
   assert.match(stucco.identification, /EFIS stucco/i, 'stucco identification must naturally mention EFIS stucco');
+  assert.match(stucco.blufSummary, /does not perform/i, 'stucco blufSummary must state Foresight does not perform stucco inspections');
+  assert.match(stucco.howWeInspect, /does not perform/i, 'stucco howWeInspect must state Foresight does not perform stucco inspections');
 });
 
 test('[3] app/blog/[slug]/opengraph-image.jsx & page.js emit 1 OG image per slug, BlogPosting JSON-LD, and heading guard', () => {

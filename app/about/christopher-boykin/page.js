@@ -76,7 +76,7 @@ const CREDENTIAL_TABLE = [
     issuer: 'InterNACHI Building Envelope Faculty',
     earned: '2024 — Active Standing',
     protectionImpact:
-      'Guides non-invasive electronic moisture diagnostics and psychrometric crawlspace, stucco/EIFS, and basement evaluations in humid Georgia clay conditions.',
+      'Guides non-invasive electronic moisture diagnostics and psychrometric crawlspace, roof-flashing, and basement evaluations in humid Georgia clay conditions.',
   },
   {
     credential: 'InterNACHI® Infrared Certified® Inspector',
@@ -98,9 +98,9 @@ const CREDENTIAL_TABLE = [
 
 const AUTHORED_DEFECT_GUIDES = [
   {
-    title: 'Synthetic Stucco (EIFS) & Hard-Coat Moisture Evaluation',
-    href: '/defects/stucco-eifs-moisture-inspection',
-    metric: 'ASTM E2110 • Non-Invasive Thermal & WME >19% Detection',
+    title: 'HVAC Heat Exchanger Cracks & Carbon Monoxide Safety',
+    href: '/defects/heat-exchanger-hvac-inspection',
+    metric: 'ANSI Z21.47 • Thermal Split & Furnace Safety Checks',
   },
   {
     title: 'Federal Pacific (FPE) Stab-Lok & Zinsco Panel Hazard Guide',
@@ -625,7 +625,7 @@ export default function ChristopherBoykinCvPage() {
               </h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', color: '#E2E8F0', fontSize: '0.96rem' }}>
                 <li>✓ Walks accessible roof planes and captures 4K aerial drone scans of steep valleys, chimneys, and kick-out flashings</li>
-                <li>✓ Evaluates Georgia Piedmont red-clay drainage grading, siding/EIFS clearances, and masonry settlement patterns</li>
+                <li>✓ Evaluates Georgia Piedmont red-clay drainage grading, exterior siding clearances, and masonry settlement patterns</li>
                 <li>✓ Traverses crawlspaces and basements with electronic moisture meters checking joists, sill plates, and vapor barriers</li>
                 <li>✓ Checks attic framing, trusses, ventilation baffles, and insulation depth</li>
               </ul>

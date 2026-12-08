@@ -13,10 +13,10 @@ function loadDefects() {
 
 export const metadata = {
   title: { absolute: 'Atlanta Home Defects & Red-Flag Guides | Foresight' },
-  description: 'Identify major Georgia home defects: synthetic stucco moisture, aluminum wiring, FPE panels, and polybutylene pipes before closing in Metro Atlanta.',
+  description: 'Identify major Georgia home defects: aluminum wiring, FPE panels, polybutylene pipes, roof leaks, and crawlspace moisture before closing in Metro Atlanta.',
   keywords: [
     'Atlanta home inspection defects',
-    'stucco moisture inspection Atlanta',
+    'crawlspace moisture inspection Atlanta',
     'aluminum wiring inspector Georgia',
     'federal pacific panel inspection',
     'polybutylene plumbing Atlanta'
@@ -34,7 +34,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Atlanta Home Defects & Red-Flag Guides | Foresight',
-    description: 'Identify major Georgia home defects: synthetic stucco moisture, aluminum wiring, FPE panels, and polybutylene pipes before closing in Metro Atlanta.',
+    description: 'Identify major Georgia home defects: aluminum wiring, FPE panels, polybutylene pipes, roof leaks, and crawlspace moisture before closing in Metro Atlanta.',
     images: [`${SITE_URL}/opengraph-image`],
   },
 };

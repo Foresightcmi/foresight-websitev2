@@ -214,8 +214,8 @@
     "intro": "Tuxedo Park and the greater Buckhead estate corridor represent the pinnacle of Atlanta luxury real estate. Sprawling multi-acre parcels, 6,000+ sq ft architectural masterworks, smart home automation, and heated resort-style pools require an inspection service that operates at a master-level benchmark. Foresight's Estate Tier delivers complete diagnostic thoroughness with CMI leadership.",
     "keyDefects": [
       {
-        "title": "Synthetic Stucco (EIFS) & Hard-Coat Moisture Intrusion",
-        "description": "Many 1980s–2000s Buckhead luxury homes feature synthetic stucco (EIFS) or multi-coat barrier systems. Without proper kick-out flashing and window sealants, trapped moisture can silently rot structural framing. We deploy infrared thermal diagnostics to identify concealed moisture."
+        "title": "Stone Veneer & Window Kickout Flashing Moisture",
+        "description": "Many 1980s–2000s Buckhead luxury homes feature stone veneer, complex roof valleys, and multi-story siding transitions. Without proper kick-out flashing and window sealants, water can rot sheathing behind exterior walls. (Note: Foresight does not perform stucco or EIFS inspections; hire a dedicated EIFS specialist for stucco homes.) We deploy infrared thermal diagnostics to identify concealed moisture."
       },
       {
         "title": "Complex Multi-Unit Commercial HVAC Systems",
@@ -320,8 +320,8 @@
         "description": "Homes built between 1985 and 1996 in Windward frequently contain grey polybutylene supply piping that is prone to sudden microscopic cracking and catastrophic fitting failure."
       },
       {
-        "title": "Synthetic Stucco (EIFS) Envelope Moisture Intrusion",
-        "description": "Large executive homes built in the 1990s often feature synthetic stucco with improper window flashing and missing weep screeds, causing sheathing rot behind exterior walls."
+        "title": "Exterior Siding & Window Flashing Moisture Intrusion",
+        "description": "Large executive homes built in the 1990s often have missing window head flashing, failed perimeter caulk, and roof-to-wall kickout gaps that let water wet wood sheathing. (Note: Foresight does not perform stucco or EIFS inspections; stucco homes require a dedicated specialist.)"
       },
       {
         "title": "Dual HVAC Heat Exchanger Fatigue",
@@ -548,7 +548,7 @@
       },
       {
         "question": "Do you perform 11-Month Builder Warranty inspections on new Decatur infill homes?",
-        "answer": "Yes. Our two-inspector CMI team documents roof, stucco/hardie flashing, crawlspace, and HVAC defects before your 1-year builder warranty expires."
+        "answer": "Yes. Our two-inspector CMI team documents roof, fiber-cement siding and roof flashing, crawlspace, and HVAC defects before your 1-year builder warranty expires."
       },
       {
         "question": "How much does an inspection cost for an Oakhurst or Winnona Park bungalow?",
@@ -677,8 +677,8 @@
         "description": "High-volume builder subdivisions in McDonough, Locust Grove, and Hampton frequently contain unsealed ductwork, missing roof kick-out flashing, and loose electrical panel terminations."
       },
       {
-        "title": "Synthetic Stucco (EIFS) & Masonry Veneer Weep Screeds",
-        "description": "1990s and 2000s executive homes in Eagle's Landing and Lake Dow require infrared thermal scanning around window headers and stucco terminations to detect trapped sheathing moisture."
+        "title": "Masonry Veneer & Window Flashing Drainage",
+        "description": "1990s and 2000s executive homes in Eagle's Landing and Lake Dow benefit from infrared thermal scanning around interior window headers and rooflines to spot moisture anomalies. (Note: Foresight does not perform stucco or EIFS inspections.)"
       },
       {
         "title": "11-Month Builder Warranty Settlement & Drainage Grading",
@@ -704,8 +704,8 @@
         "answer": "We offer 24-to-48 hour priority scheduling with two Certified Master Inspectors on site and same-day digital report delivery."
       },
       {
-        "question": "Do you check stucco and stone veneer on Eagles Landing homes?",
-        "answer": "Yes. We look at weep screeds, window and roof flashing, and cracks, and scan walls with our infrared camera for hidden moisture. If readings point to trapped water, we recommend invasive stucco testing by a specialist."
+        "question": "Do you check stone veneer, brick, and exterior flashing on Eagles Landing homes?",
+        "answer": "Yes. On stone veneer, brick, and fiber-cement siding, we check visible weep screeds, window and roof flashing, and cracks, and scan interior walls with our infrared camera for hidden moisture. Foresight does not perform stucco or EIFS inspections; buyers of stucco homes should hire a separate certified EIFS specialist."
       },
       {
         "question": "How much is a home inspection in McDonough?",
@@ -779,7 +779,7 @@
         "description": "New construction communities in Dacula, Hoschton, Buford, and Lawrenceville frequently display truss nail pops, missing attic baffles, unsealed HVAC plenums, and roof flashing gaps."
       },
       {
-        "title": "Stucco, Stone Veneer & Multi-Gable Roof Valley Flashing",
+        "title": "Stone Veneer & Multi-Gable Roof Valley Flashing",
         "description": "Custom golf course homes in Hamilton Mill and Chateau Elan feature complex roof intersections and masonry veneers that require 4K aerial drone and thermal moisture scanning."
       },
       {
@@ -1025,17 +1025,17 @@
     "city": "Sandy Springs",
     "county": "Fulton",
     "type": "Executive River Corridor & Luxury Custom Estates",
-    "tagline": "CMI-Led Estate, EIFS Moisture & Chattahoochee Corridor Inspections in Sandy Springs",
+    "tagline": "CMI-Led Estate, Stone Veneer & Chattahoochee Corridor Inspections in Sandy Springs",
     "era": "1960s – Present (Mid-Century Ranches & Custom Million-Dollar Builds)",
-    "intro": "Running along the Chattahoochee River between Riverside Drive, Heards Ferry, and North Chastain Park, this sought-after Sandy Springs corridor pairs mid-century brick estates on wooded ravines with multimillion-dollar custom infill homes. High property values, hillside water tables, complex multi-zone mechanicals, and synthetic stucco envelopes call for CMI-led dual-inspector precision.",
+    "intro": "Running along the Chattahoochee River between Riverside Drive, Heards Ferry, and North Chastain Park, this sought-after Sandy Springs corridor pairs mid-century brick estates on wooded ravines with multimillion-dollar custom infill homes. High property values, hillside water tables, complex multi-zone mechanicals, and complex multi-story rooflines call for CMI-led two-inspector evaluations.",
     "keyDefects": [
       {
         "title": "Chattahoochee Hillside Basement Moisture & Retaining Walls",
         "description": "Steep river-corridor parcels near Powers Ferry and Riverside Drive place extreme hydrostatic loads against daylight basement walls, walkout terraces, and landscape retaining walls."
       },
       {
-        "title": "Synthetic Stucco (EIFS), Stone Veneer & Window Flashing",
-        "description": "Luxury custom homes built across Sandy Springs between 1990 and 2015 frequently exhibit missing kick-out flashing and concealed sheathing moisture around masonry and stucco penetrations."
+        "title": "Stone Veneer, Brick & Window Flashing Transitions",
+        "description": "Luxury custom homes built across Sandy Springs between 1990 and 2015 frequently show missing kick-out flashing and moisture intrusion around masonry veneer, chimneys, and window penetrations."
       },
       {
         "title": "Complex Multi-Zone HVAC & Flat Terrace Roof Membranes",
@@ -1057,8 +1057,8 @@
         "answer": "High-square-footage estates along Riverside and Heards Ferry contain multiple roofs, crawlspaces, electrical subpanels, and HVAC zones. Two certified inspectors led by CMI Christopher Boykin evaluate structure and mechanicals simultaneously with zero solo-inspector fatigue."
       },
       {
-        "question": "Can you detect concealed stucco or stone veneer moisture without cutting drywall?",
-        "answer": "Yes. We include calibrated infrared thermal imaging and pinless moisture meters on every full inspection to map concealed moisture behind stucco, stone veneer, and window headers."
+        "question": "Can you screen for concealed moisture behind interior walls without cutting drywall?",
+        "answer": "Yes. We include calibrated infrared thermal imaging and pinless moisture meters on every full inspection to screen interior walls, ceilings, and window headers for moisture anomalies. Foresight does not perform stucco or EIFS inspections—buyers of stucco homes should hire a dedicated EIFS specialist."
       },
       {
         "question": "Do you inspect swimming pools and spas at Sandy Springs estates?",
@@ -1077,12 +1077,12 @@
     "county": "Fulton",
     "type": "Gated Country Club & Luxury Golf Estates",
     "tagline": "Executive Dual-Inspector Evaluations in Johns Creek's Sought-After Gated Golf Communities",
-    "era": "1980s – Present (Custom Brick, Stucco & Estate Renovations)",
+    "era": "1980s – Present (Custom Brick, Stone Veneer & Estate Renovations)",
     "intro": "Country Club of the South, St Ives Country Club, and The River Club along Old Alabama Road and the Chattahoochee River represent North Fulton's highest concentration of gated executive estates. Because these residences combine 1990s construction eras, multi-gable slate or architectural roofs, finished terrace levels, and resort pools, buyers trust Foresight's two-inspector CMI team for exhaustive due diligence.",
     "keyDefects": [
       {
-        "title": "1990s Synthetic Stucco (EIFS) & Hard-Coat Moisture Pockets",
-        "description": "Estate homes constructed during the 1988–2005 Johns Creek boom frequently exhibit hairline stucco sealant cracks, missing diverter flashing, and elevated sheathing moisture near windows and balconies."
+        "title": "1990s Stone Veneer, Brick & Flashing Moisture Pockets",
+        "description": "Estate homes constructed during the 1988–2005 Johns Creek boom frequently show failed exterior caulking, missing kickout diverter flashing, and elevated moisture near windows and balconies."
       },
       {
         "title": "400A–600A Electrical Service & Multi-Zone HVAC Damper Drift",
@@ -1183,7 +1183,7 @@
     "intro": "From the gated custom estates of Governors Towne Club and golf course residences of Brookstone to lakeside cottages and newer swim-tennis communities around Lake Acworth and Lake Allatoona, Acworth presents diverse structural and mechanical profiles. Foresight's two-inspector CMI team evaluates roof valleys by 4K aerial drone while simultaneously testing electrical, plumbing, and HVAC systems.",
     "keyDefects": [
       {
-        "title": "Complex Country Club Roof Valleys, Stucco & Stone-Veneer Transitions",
+        "title": "Complex Country Club Roof Valleys & Stone-Veneer Transitions",
         "description": "Executive homes in Brookstone and Governors Towne Club feature steep architectural roofs and masonry water tables where missing weep planes or lifted flashing trap bulk rainwater."
       },
       {
@@ -1282,11 +1282,11 @@
     "type": "Chattahoochee River Estates, Swim-Tennis Enclaves & Tech-Corridor Townhomes",
     "tagline": "Certified Master Inspector Evaluations in Peachtree Corners' Sought-After River & Town Center Communities",
     "era": "1972 – Present (Riverfront Estates, 1980s–1990s Executive Homes & Town Center Townhomes)",
-    "intro": "Bordered by the Chattahoochee River and anchored by Technology Park and the Peachtree Corners Town Center, neighborhoods such as Amberfield, River Station, Neely Farm, and Linfield feature mature wooded lots, 1980s–1990s executive brick and stucco architecture, and luxury multi-level townhomes. Foresight deploys two certified inspectors on every property to uncover concealed envelope, plumbing, and mechanical liabilities.",
+    "intro": "Bordered by the Chattahoochee River and anchored by Technology Park and the Peachtree Corners Town Center, neighborhoods such as Amberfield, River Station, Neely Farm, and Linfield feature mature wooded lots, 1980s–1990s executive brick and masonry architecture, and luxury multi-level townhomes. Foresight deploys two certified inspectors on every property to uncover concealed envelope, plumbing, and mechanical liabilities.",
     "keyDefects": [
       {
-        "title": "1980s–1990s Synthetic Stucco (EIFS), Wood Trim & Chimney Chase Rot",
-        "description": "Executive residences along Spalding Drive and the Chattahoochee corridor frequently exhibit rusted chimney chase pans, deteriorated window-sill sealants, and moisture behind stucco or wood lap siding."
+        "title": "1980s–1990s Wood Trim, Siding & Chimney Chase Rot",
+        "description": "Executive residences along Spalding Drive and the Chattahoochee corridor frequently exhibit rusted chimney chase pans, deteriorated window-sill sealants, and moisture behind wood lap siding and masonry trim."
       },
       {
         "title": "Polybutylene Water Service Lines & Aging Copper Pinhole Leaks",
@@ -2326,8 +2326,8 @@
         "description": "Steep Vinings lots depend on retaining walls and stepped foundations. We look for cracking, tilting walls, and soil washing out below decks."
       },
       {
-        "title": "Stucco & Fiber Cement Water Intrusion",
-        "description": "Many townhomes here use stucco or fiber cement siding. Poor sealing at windows and roof lines lets water get behind it. We scan walls with infrared and look for staining and soft trim."
+        "title": "Fiber-Cement Siding & Flashing Water Intrusion",
+        "description": "Many townhomes here use fiber-cement siding and brick trim. Poor sealing at windows and roof lines lets water get behind exterior walls. We scan interior walls with infrared and look for staining (note: Foresight does not perform stucco or EIFS inspections) and soft trim."
       },
       {
         "title": "Condo Plumbing Stacks & Shared Leaks",

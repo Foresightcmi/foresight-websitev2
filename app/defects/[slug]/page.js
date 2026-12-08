@@ -68,6 +68,7 @@ export default async function DefectPage({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/defects/${resolvedParams.slug}`;
+  const isNotOffered = Boolean(defect.notOffered);
   const imageUrl = defect.image ? `${SITE_URL}${defect.image}` : `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`;
   const imageCaption = defect.imageCaption || `${defect.title} diagnostic evaluation by Foresight Home Inspections in Metro Atlanta`;
   const relatedDefects = defects.filter(d => d.slug !== defect.slug).slice(0, 3);
@@ -234,36 +235,42 @@ export default async function DefectPage({ params }) {
             {defect.summary}
           </p>
 
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a
-              href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-              style={{
-                padding: '0.875rem 2rem',
-                fontSize: '1.05rem',
-                fontWeight: 700,
-                boxShadow: '0 4px 14px rgba(220, 38, 38, 0.4)'
-              }}
-            >
-              Schedule {defect.badge || 'Defect'} Inspection
-            </a>
-            <a
-              href="tel:6784802110"
-              className="btn btn-outline"
-              style={{
-                padding: '0.875rem 2rem',
-                fontSize: '1.05rem',
-                fontWeight: 600,
-                borderColor: 'rgba(255,255,255,0.4)',
-                color: '#ffffff'
-              }}
-              data-call-source={`defect_${defect.slug}`}
-            >
-              Call Inspector: 678-480-2110
-            </a>
-          </div>
+          {isNotOffered ? (
+            <div style={{ maxWidth: '720px', margin: '0 auto', background: 'rgba(251, 191, 36, 0.14)', border: '1px solid rgba(251, 191, 36, 0.5)', borderRadius: 'var(--radius-md)', padding: '1rem 1.25rem', color: '#FEF3C7', fontSize: '0.98rem', lineHeight: 1.6 }}>
+              <strong>Service Scope Notice:</strong> Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. This guide is for Georgia buyer education only. Hire a certified EIFS specialist for dedicated stucco moisture testing.
+            </div>
+          ) : (
+            <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <a
+                href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary"
+                style={{
+                  padding: '0.875rem 2rem',
+                  fontSize: '1.05rem',
+                  fontWeight: 700,
+                  boxShadow: '0 4px 14px rgba(220, 38, 38, 0.4)'
+                }}
+              >
+                Schedule {defect.badge || 'Defect'} Inspection
+              </a>
+              <a
+                href="tel:6784802110"
+                className="btn btn-outline"
+                style={{
+                  padding: '0.875rem 2rem',
+                  fontSize: '1.05rem',
+                  fontWeight: 600,
+                  borderColor: 'rgba(255,255,255,0.4)',
+                  color: '#ffffff'
+                }}
+                data-call-source={`defect_${defect.slug}`}
+              >
+                Call Inspector: (678) 480-2110
+              </a>
+            </div>
+          )}
         </div>
       </section>
 
@@ -291,7 +298,9 @@ export default async function DefectPage({ params }) {
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.85rem' }}>
               <h2 style={{ fontSize: '1.25rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 800 }}>
-                What causes {defect.badge || defect.title} in Metro Atlanta homes and how is it inspected?
+                {isNotOffered
+                  ? `What should Metro Atlanta buyers know about ${defect.title.toLowerCase()}?`
+                  : `What causes ${defect.badge || defect.title} in Metro Atlanta homes and how is it inspected?`}
               </h2>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.04em', textTransform: 'uppercase', background: '#dbeafe', color: '#1e40af', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
                 BLUF Verified
@@ -432,9 +441,9 @@ export default async function DefectPage({ params }) {
             border: '1px solid #334155'
           }}>
             <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
-              <span className="font-mono text-xs font-bold text-primary block mb-2">[FORESIGHT STANDARD]</span>
+              <span className="font-mono text-xs font-bold text-primary block mb-2">{isNotOffered ? '[SCOPE NOTICE]' : '[FORESIGHT STANDARD]'}</span>
               <h2 style={{ color: 'white', fontSize: '1.75rem', margin: 0 }}>
-                How Foresight Inspects &amp; Pinpoints This Defect
+                {isNotOffered ? 'Does Foresight Inspect Stucco or EIFS?' : 'How Foresight Inspects & Pinpoints This Defect'}
               </h2>
             </div>
 
@@ -442,17 +451,19 @@ export default async function DefectPage({ params }) {
               {defect.howWeInspect}
             </p>
 
-            <div style={{
-              background: 'rgba(255,255,255,0.07)',
-              padding: '1.25rem 1.5rem',
-              borderRadius: 'var(--radius-md)',
-              textAlign: 'center',
-              border: '1px solid rgba(255,255,255,0.15)'
-            }}>
-              <p style={{ color: '#ffffff', margin: 0, fontSize: '1rem', fontWeight: 600, lineHeight: 1.6 }}>
-                <strong>The Foresight Difference:</strong> Every inspection includes our Two-Inspector Team, advanced infrared thermal imaging, and our $10,000 Elite Master Warranty ($0 deductible).
-              </p>
-            </div>
+            {!isNotOffered && (
+              <div style={{
+                background: 'rgba(255,255,255,0.07)',
+                padding: '1.25rem 1.5rem',
+                borderRadius: 'var(--radius-md)',
+                textAlign: 'center',
+                border: '1px solid rgba(255,255,255,0.15)'
+              }}>
+                <p style={{ color: '#ffffff', margin: 0, fontSize: '1rem', fontWeight: 600, lineHeight: 1.6 }}>
+                  <strong>The Foresight Difference:</strong> Every inspection includes our Two-Inspector Team, advanced infrared thermal imaging, and our $10,000 Elite Master Warranty ($0 deductible).
+                </p>
+              </div>
+            )}
           </div>
 
           {/* Remediation & Negotiation Strategy */}
@@ -551,27 +562,31 @@ export default async function DefectPage({ params }) {
             boxShadow: '0 10px 25px rgba(0,0,0,0.15)'
           }}>
             <h2 style={{ fontSize: '1.85rem', color: '#ffffff', marginBottom: '0.75rem', fontWeight: 800 }}>
-              Need an Inspection in Metro Atlanta?
+              {isNotOffered ? 'Need a General Home Inspection in Metro Atlanta?' : 'Need an Inspection in Metro Atlanta?'}
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '1.1rem', marginBottom: '1.75rem', maxWidth: '650px', margin: '0 auto 1.75rem' }}>
-              Protect your home investment with our Certified Master Inspector-led two-inspector team, calibrated infrared thermal imaging, and the $10,000 Elite Master Warranty.
+              {isNotOffered
+                ? 'While stucco and EIFS testing require a dedicated specialist, our two-inspector team checks the rest of your home (roof, HVAC, electrical, plumbing, and structure) starting From $345.'
+                : 'Protect your home investment with our Certified Master Inspector-led two-inspector team, calibrated infrared thermal imaging, and the $10,000 Elite Master Warranty.'}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a
-                href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-primary"
-                style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', fontWeight: 700 }}
-              >
-                Schedule Inspection Online
-              </a>
+              {!isNotOffered && (
+                <a
+                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary"
+                  style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', fontWeight: 700 }}
+                >
+                  Schedule Inspection Online
+                </a>
+              )}
               <Link
                 href="/quote"
-                className="btn btn-outline"
-                style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: '#ffffff', color: '#ffffff' }}
+                className={isNotOffered ? 'btn btn-primary' : 'btn btn-outline'}
+                style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', ...(isNotOffered ? { fontWeight: 700 } : { borderColor: '#ffffff', color: '#ffffff' }) }}
               >
-                Get Instant Quote
+                {isNotOffered ? 'Get General Home Inspection Quote' : 'Get Instant Quote'}
               </Link>
             </div>
           </div>

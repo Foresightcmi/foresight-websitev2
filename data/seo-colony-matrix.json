@@ -71,7 +71,7 @@
       "id": "structural-electrical-diagnostics",
       "name": "Structural, Electrical & Building Envelope Diagnostics",
       "category": "Building Science & Major Defect Analysis",
-      "description": "Specific forensic defect searches: Federal Pacific panels, Georgia red clay hydrostatic settlement, synthetic EIFS vs hardcoat stucco.",
+      "description": "Specific building-defect guides covering Federal Pacific panels, Georgia red clay foundation settlement, crawlspace moisture, and exterior cladding risks.",
       "primaryMoneyPage": {
         "url": "/defects/federal-pacific-zinsco-panel-inspection",
         "name": "Federal Pacific & Zinsco Electrical Panel Safety Inspection",
@@ -80,11 +80,11 @@
         "dealValue": 525
       },
       "secondaryMoneyPage": {
-        "url": "/defects/stucco-eifs-moisture-inspection",
-        "name": "Synthetic EIFS & Hardcoat Stucco Moisture Testing",
-        "anchorText": "Atlanta Stucco Moisture & EIFS Inspection",
-        "ctaText": "Verify Stucco Moisture Levels",
-        "dealValue": 650
+        "url": "/defects/crawlspace-fungus-joist-rot-inspection",
+        "name": "Georgia Crawlspace Moisture & Joist Rot Guide",
+        "anchorText": "Georgia Crawlspace Moisture & Wood Rot Guide",
+        "ctaText": "Review Crawlspace Moisture Risks",
+        "dealValue": 345
       }
     }
   ],
@@ -493,7 +493,7 @@
         },
         {
           "heading": "The Dual-Inspector Parallel Execution Advantage",
-          "body": "While Inspector 1 conducts 4K aerial drone mapping of steep roofs, evaluates exterior hardcoat stucco, and inspects mechanical HVAC condenser banks, Inspector 2 systematically surveys interior attic building science, infrared thermal envelope scanning, and crawlspace moisture dynamics."
+          "body": "While Inspector 1 conducts 4K aerial drone mapping of steep roofs, evaluates exterior siding and masonry, and inspects mechanical HVAC condenser banks, Inspector 2 systematically surveys interior attic building science, infrared thermal envelope scanning, and crawlspace moisture dynamics."
         },
         {
           "heading": "Preserving Broker and Client Productivity",
@@ -756,29 +756,29 @@
       "slug": "how-to-tell-difference-between-hardcoat-stucco-and-eifs",
       "colonyId": "structural-electrical-diagnostics",
       "question": "How to Tell the Difference Between Hardcoat Stucco and Synthetic EIFS in Georgia?",
-      "metaTitle": "Hardcoat Stucco vs Synthetic EIFS in Georgia | How to Tell the Difference",
-      "metaDescription": "Learn how to distinguish between traditional hardcoat stucco and synthetic EIFS in Georgia. Understand moisture intrusion risks, knock tests, and thermal scanning.",
-      "shortAnswer": "To tell the difference between traditional hardcoat stucco and synthetic EIFS (Exterior Insulation and Finish System) in Georgia, use the tap test and check edge terminations. Traditional hardcoat stucco sounds rock-hard and solid when tapped with knuckles, features a cementitious grit, and is applied over metal lath directly onto masonry or sheathing. Synthetic EIFS feels slightly soft or hollow when tapped, yields to moderate thumb pressure, and reveals 1 to 2 inches of white EPS styrofoam board at lower weep screed edges and window penetrations.",
+      "metaTitle": "Hardcoat Stucco vs Synthetic EIFS in Georgia | Buyer Guide",
+      "metaDescription": "How to tell traditional hardcoat stucco from synthetic EIFS in Georgia. Foresight does not perform stucco inspections; hire a dedicated EIFS specialist.",
+      "shortAnswer": "Hardcoat stucco sounds solid like concrete when tapped and sits over metal lath, while synthetic EIFS feels hollow, yields slightly under thumb pressure, and uses foam board behind the finish. Foresight Home Inspections does not perform EIFS or stucco inspections—hire a certified EIFS moisture specialist if the home you are buying has stucco.",
       "detailedAnalysis": [
         {
           "heading": "The 1990s Atlanta Stucco Controversy",
-          "body": "During the 1980s and 1990s, thousands of luxury homes across North Atlanta were clad in barrier EIFS. Because barrier EIFS relies on perfect caulking without a secondary drainage plane, improper window flashing allowed rainwater to enter behind the foam, where it became permanently trapped against OSB wood framing, rotting structural studs from the inside out."
+          "body": "During the 1980s and 1990s, thousands of homes across North Atlanta were clad in barrier EIFS. Because barrier EIFS relies on surface caulking without a secondary drainage plane, missing kick-out flashing or failed window sealants allowed rainwater behind the foam, rotting wood framing out of sight."
         },
         {
           "heading": "Hardcoat Stucco Durability vs EIFS Vulnerability",
-          "body": "Traditional hardcoat stucco is a 3-coat Portland cement plaster system that breathes and sheds water effectively when properly detailed with control joints and weep screeds. Synthetic EIFS requires specialized moisture probing inspections with Delmhorst pin meters to verify wood moisture content."
+          "body": "Traditional hardcoat stucco is a three-coat Portland cement plaster system that breathes and sheds water when detailed with control joints and weep screeds. Synthetic EIFS requires a dedicated EIFS moisture specialist with specialized probing tools to check wood moisture content."
         },
         {
-          "heading": "Forensic Inspection Protocols: Thermal Imaging and Probing",
-          "body": "Foresight uses high-resolution infrared thermal cameras to detect subsurface cold-water anomalies behind stucco envelopes during cool morning inspections, pin-pointing moisture intrusion without punching destructive holes in exterior walls."
+          "heading": "Scope Notice: Hire a Certified EIFS Specialist",
+          "body": "Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. During a general residential home inspection, our two inspectors note visible exterior cracks, staining, or missing kick-out flashing and advise hiring a certified EIFS moisture specialist before Georgia due diligence expires."
         }
       ],
-      "expertQuote": "Never buy an EIFS home in Georgia without a specialized certified moisture Evaluation. What looks like pristine paint on the surface can conceal total structural wood rot underneath.",
+      "expertQuote": "Never buy an EIFS home in Georgia without hiring a dedicated certified EIFS moisture specialist. Clean exterior paint can hide wet sheathing underneath.",
       "moneyPageTarget": {
         "url": "/defects/stucco-eifs-moisture-inspection",
-        "name": "Atlanta Stucco & EIFS Moisture Diagnostic Guide",
-        "anchorText": "Read Our Stucco Moisture & EIFS Inspection Guide",
-        "callout": "Understand moisture testing protocols, weep screed clearance, and insurance requirements for Georgia stucco homes."
+        "name": "Georgia Stucco & EIFS Buyer Education Guide",
+        "anchorText": "Read Our EIFS & Stucco Buyer Education Guide",
+        "callout": "Learn why Georgia buyers hire a dedicated EIFS specialist alongside a general home inspection."
       },
       "topicalBridges": [
         {
