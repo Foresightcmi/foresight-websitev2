@@ -6,11 +6,26 @@ import { notFound } from 'next/navigation';
 import RelatedServiceAreas from '../../components/RelatedServiceAreas';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
+import { buildCityHousingProfile, buildCityGuideFaqs } from '../../../lib/pseoLocalSynthesis';
+import { buildSocialMeta } from '../../../lib/pseoMetadata';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
+
+function loadCountyCensus() {
+  try {
+    const filePath = path.join(process.cwd(), 'data', 'county-census-2024.json');
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return [];
+  }
+}
+
+const fmtNum = (n) => (n === null || n === undefined ? 'N/A' : Number(n).toLocaleString('en-US'));
+const fmtMoney = (n) => (n === null || n === undefined ? 'N/A' : `$${Math.round(Number(n)).toLocaleString('en-US')}`);
+const fmtPct = (n) => (n === null || n === undefined ? 'N/A' : `${Number(n).toFixed(1)}%`);
 
 function loadCities() {
   const filePath = path.join(process.cwd(), 'data', 'cities.json');
@@ -99,12 +114,12 @@ export async function generateMetadata({ params }) {
       `pool inspection ${cityName} GA`,
       `home inspector ${county} County GA`,
     ],
-    openGraph: {
+    ...buildSocialMeta({
       title,
       description,
       url: `${SITE_URL}/service-areas/${slug}`,
-      type: 'website',
-    },
+      imageAlt: `${cityName}, GA Home Inspection Guide — Foresight Home Inspections`,
+    }),
     alternates: {
       canonical: `${SITE_URL}/service-areas/${slug}`,
     },
@@ -129,11 +144,21 @@ export default async function CityPage({ params }) {
   const slug = resolvedParams.city;
   const countiesList = loadCounties();
   const countyInfo = countiesList.find(c => c.slug === `${toSlug(county)}-county` || c.name.toLowerCase() === `${county.toLowerCase()} county`) || null;
+  const countySlug = `${toSlug(county)}-county`;
+  const profile = buildCityHousingProfile(slug);
+  const countyCensusList = loadCountyCensus();
+  const countyWikidataUri = countyCensusList.find(
+    c => c.slug === countySlug || String(c.county || '').toLowerCase() === county.toLowerCase()
+  )?.wikidataUri || null;
+
   const neighborhoodsList = loadNeighborhoods();
   const isExactCityMatch = n => Boolean(n.city && n.city.toLowerCase() === cityName.toLowerCase());
-  const localNeighborhoods = neighborhoodsList.filter(
-    n => isExactCityMatch(n) || (n.county && n.county.toLowerCase() === county.toLowerCase())
-  ).sort((a, b) => Number(isExactCityMatch(b)) - Number(isExactCityMatch(a))).slice(0, 6);
+  const exactNeighborhoodMatches = neighborhoodsList.filter(isExactCityMatch);
+  const localNeighborhoods = exactNeighborhoodMatches.length > 0
+    ? exactNeighborhoodMatches
+    : neighborhoodsList
+        .filter(n => n.county && n.county.toLowerCase() === county.toLowerCase())
+        .slice(0, 4);
 
   const coords = {
     lat: cityData?.Latitude || "33.7490",
@@ -144,41 +169,8 @@ export default async function CityPage({ params }) {
   const introParagraph = cityData.Intro
     || `Serving all of ${county} County. For homebuyers and real estate agents in ${cityName}, Foresight Home Inspections dispatches two certified inspectors on every property led by Certified Master Inspector® Christopher Boykin.`;
 
-  // ── FAQ data (Local Housing Risk & Service Guide — Anti-Cannibalization) ──
-  const faqs = [
-    {
-      q: `What local housing risks and inspection services matter most in ${cityName}, GA?`,
-      a: `Homes in ${cityName} and ${county} County commonly face Piedmont red-clay drainage pressure, crawlspace humidity, roof flashing wear, and regional radon exposure. Foresight Home Inspections dispatches two certified inspectors led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082) with calibrated infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI's $25,000 Honor Guarantee). If you are under contract on a house, review our dedicated <a href="/services/buyer-inspection/${slug}">${cityName}, GA buyer home inspection page</a> (starting from $345 for single-family homes and $295 for condos).`,
-    },
-    {
-      q: `How much does a home inspection cost in ${cityName}, GA?`,
-      a: `At Foresight Home Inspections, pricing in ${cityName} starts at $345 for a standard single-family buyer's inspection ($295 for condos). 11-month builder warranty inspections start at $345, pre-listing seller inspections start at $345, pre-drywall framing inspections start at $275, and new construction final inspections start at $400. Add-on diagnostic services—including 48-hour continuous radon testing, official Georgia termite/WDO clearance letters, swimming pool and spa evaluation, certified mold and air quality testing, DeKalb County low-flow compliance certificates, and HD sewer scope camera inspections—are quoted per property (call 678-480-2110 for a custom quote). Property age surcharges add $75 for vintage homes 50+ years old, and foundation complexity fees add $75 for an unfinished crawlspace or $75 for an unfinished basement. Buyers can calculate an exact instant price on Foresight's <a href="/quote">instant quote calculator</a>.`,
-    },
-    {
-      q: `What should I look for when hiring a home inspector in ${cityName}?`,
-      a: `Homebuyers in ${cityName} should verify that their lead inspector holds the Certified Master Inspector® (CMI) designation—the highest credential from the Master Inspector Certification Board. Foresight Home Inspections exceeds standard Georgia practice by dispatching two certified inspectors on every job, including calibrated infrared thermal cameras and aerial drone roof scans at zero additional cost while following all InterNACHI Standards of Practice.`,
-    },
-    {
-      q: `Does Foresight Home Inspections offer a warranty in ${cityName}?`,
-      a: `Yes. Because lead inspector Christopher Boykin holds the Certified Master Inspector® designation, every full Foresight inspection in ${cityName} includes up to $35,000 in combined protection at no extra cost: the $10,000 Elite Master Inspection Warranty ($0 deductible, covering up to $2,250 each for major appliances, structural components, major mechanicals, and mold remediation, plus $1,000 for roof leak protection for 90 days from closing) combined with InterNACHI's $25,000 Honor Guarantee.`,
-    },
-    {
-      q: `Does Foresight Home Inspections offer radon testing in ${cityName}, GA?`,
-      a: `Yes — Foresight Home Inspections provides 48-hour continuous electronic radon gas monitoring in ${cityName} (call 678-480-2110 for a custom quote). Radon is an odorless radioactive gas generated by decaying uranium in North Georgia granite bedrock and is the second leading cause of lung cancer in the United States according to the U.S. Environmental Protection Agency (EPA).`,
-    },
-    {
-      q: `Does Foresight Home Inspections provide termite inspections in ${cityName}, GA?`,
-      a: `Yes — Foresight Home Inspections coordinates Official Georgia Wood Destroying Organism (WDO) inspections in ${cityName} through licensed pest control partners (call 678-480-2110 for a custom quote), issuing the Official Georgia Wood Infestation Inspection Report required by mortgage lenders at closing.`,
-    },
-    {
-      q: `Does Foresight Home Inspections inspect new construction homes in ${cityName}?`,
-      a: `Yes. Foresight Home Inspections performs Phase 1 Pre-Drywall Rough-In Framing Inspections (starting at $275), Phase 2 New Construction Final Walkthrough Inspections (starting at $400), and 11-Month Builder Warranty Inspections (starting at $345) in ${cityName}. Two certified inspectors evaluate structural framing, load-bearing headers, roof trusses, electrical panels, plumbing, HVAC temperature splits, attic insulation, and lot grading.`,
-    },
-    {
-      q: `What does thermal imaging detect during a home inspection in ${cityName}?`,
-      a: `Calibrated infrared thermal imaging is included free with every full Foresight inspection in ${cityName}. Foresight's two-inspector team uses infrared cameras to detect concealed moisture intrusion behind drywall and ceilings, missing attic or wall insulation, overheating electrical circuit breakers, and hidden plumbing leaks beneath bathrooms without destructive testing.`,
-    },
-  ];
+  // ── FAQ data (6 City-Cohort Differentiated 2024 Census FAQs — Zero Cannibalization) ──
+  const faqs = buildCityGuideFaqs(slug);
 
   // ── JSON-LD: Service schema ──────────────────────────────────────────
   const serviceJsonLd = {
@@ -216,6 +208,7 @@ export default async function CityPage({ params }) {
     "areaServed": {
       "@type": "City",
       "name": cityName,
+      ...(profile?.wikidataUri ? { "sameAs": profile.wikidataUri } : {}),
       ...(zip ? { "postalCode": zip } : {}),
       "geo": {
         "@type": "GeoCoordinates",
@@ -225,6 +218,7 @@ export default async function CityPage({ params }) {
       "containedInPlace": {
         "@type": "AdministrativeArea",
         "name": `${county} County`,
+        ...(countyWikidataUri ? { "sameAs": countyWikidataUri } : {}),
         "containedInPlace": {
           "@type": "State",
           "name": "Georgia"
@@ -323,11 +317,33 @@ export default async function CityPage({ params }) {
     }
   };
 
-  // ── JSON-LD: LocalBusiness from cities.json ──────────────────────────
+  // ── JSON-LD: LocalBusiness from cities.json (aligned to canonical #business & Facebook URL) ──
   let localBusinessJsonLd = null;
   if (cityData?.['JSON-LD Schema']) {
     try {
-      localBusinessJsonLd = JSON.parse(cityData['JSON-LD Schema']);
+      const parsed = JSON.parse(cityData['JSON-LD Schema']);
+      const normalizedSameAs = Array.isArray(parsed.sameAs)
+        ? [...new Set(parsed.sameAs.map(u => (/facebook\.com/i.test(u) ? 'https://www.facebook.com/fhinspectionsatl/' : u)))]
+        : parsed.sameAs;
+      localBusinessJsonLd = {
+        ...parsed,
+        "@id": `${SITE_URL}/#business`,
+        "url": SITE_URL,
+        "priceRange": "$295 - $985",
+        ...(normalizedSameAs ? { "sameAs": normalizedSameAs } : {}),
+        ...(parsed.areaServed ? {
+          "areaServed": {
+            ...parsed.areaServed,
+            ...(profile?.wikidataUri ? { "sameAs": profile.wikidataUri } : {}),
+            ...(parsed.areaServed.containedInPlace ? {
+              "containedInPlace": {
+                ...parsed.areaServed.containedInPlace,
+                ...(countyWikidataUri ? { "sameAs": countyWikidataUri } : {}),
+              }
+            } : {})
+          }
+        } : {})
+      };
     } catch {
       // Parsing failed — skip this schema block
     }
@@ -342,39 +358,10 @@ export default async function CityPage({ params }) {
       "name": f.q,
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": f.a.replace(/<[^>]*>/g, ''),  // strip HTML for schema
+        "text": f.a.replace(/<[^>]*>/g, ''),
       },
     })),
   };
-
-  // ── County Context ─────────────────────────────────────────────────────
-  const getCountyContext = (c) => {
-    switch(c) {
-      case 'Fulton': return "Fulton County requires specific environmental reviews and adheres to strict urban building codes, especially for properties near the BeltLine or historic districts. Our inspections are calibrated to identify common Fulton County compliance hurdles before you close.";
-      case 'DeKalb': return "DeKalb County requires a low-flow plumbing fixture certificate when a pre-1993 home in unincorporated DeKalb is sold. If your address is inside a city, we help you confirm whether it applies, so your transaction proceeds without delays.";
-      case 'Gwinnett': return "As one of the fastest-growing areas, Gwinnett County properties range from massive new developments to established 1990s subdivisions. We focus heavily on polybutylene plumbing risks and rapid-build structural issues common in this county.";
-      case 'Cobb': return "Cobb County's varied topography means properties are highly susceptible to foundation settlement and basement moisture intrusion. Our thermal imaging and structural expertise are specifically tailored to Cobb County terrain challenges.";
-      case 'Cherokee': return "Cherokee County combines rapid residential growth with Lake Allatoona watershed conditions. We conduct thorough radon screenings and pre-drywall framing assessments across Woodstock and Canton.";
-      case 'Forsyth': return "Forsyth County features many luxury lakefront properties and large-scale new constructions. We bring advanced drone technology and specialized knowledge of high-end systems required by Forsyth County building standards.";
-      case 'Henry': return "Henry County is one of South Metro Atlanta's fastest-growing residential corridors. Our two-inspector teams systematically evaluate crawlspaces, roofs, HVAC units, and foundation settlement across McDonough and Stockbridge.";
-      case 'Fayette': return "Fayette County is known for master-planned golf communities and custom estates. We deliver thorough inspections evaluating private septic systems, roof integrity, and crawlspace moisture management in Peachtree City and Fayetteville.";
-      case 'Clayton': return "Clayton County properties benefit from thorough checks of mid-century electrical panels, plumbing supply lines, and foundation stability. We help homebuyers in Forest Park, Jonesboro, Morrow, and Rex navigate older housing systems with confidence.";
-      case 'Douglas': return "Douglas County's rolling West Metro terrain requires specialized inspection of hillside lot drainage, retaining walls, and crawlspace moisture across Douglasville and Lithia Springs.";
-      case 'Coweta': return "Coweta County features historic Victorian homes in Newnan alongside modern equestrian estates. We inspect historic framing, electrical updates, and crawlspace humidity across Senoia and Newnan.";
-      case 'Paulding': return "Paulding County is a high-velocity new construction hub. Our inspectors provide rigorous phase framing, pre-drywall checks, and 11-month builder warranty evaluations in Dallas and Hiram.";
-      case 'Rockdale': return "Rockdale County properties around Conyers benefit from comprehensive evaluations targeting granite bedrock radon risks, aging water heaters, and roof drainage lines.";
-      case 'Newton': return "Newton County blends historic Covington architecture with new developments. We provide specialized historic framing inspections and new construction punch list evaluations.";
-      case 'Walton': return "Walton County blends rural acreages with suburban growth in Monroe and Loganville. We inspect private wells, septic drainage fields, and crawlspace moisture barriers.";
-      case 'Hall': return "Hall County features scenic Lake Lanier shorelines and rapid Gainesville expansion. We inspect lakefront moisture intrusion, dock power safety, and new construction HVAC systems.";
-      case 'Barrow': return "Barrow County along Highway 316 features fast-paced residential construction. We evaluate framing alignments, foundation grading, and water heating systems in Winder and Auburn.";
-      case 'Bartow': return "Bartow County's geological terrain around Cartersville calls for expert foundation inspections, sinkhole risk assessments, and older electrical panel safety checks.";
-      case 'Carroll': return "Carroll County combines university neighborhoods in Carrollton with rural homesteads. We evaluate crawlspace floor joists, aging roof structures, and private septic systems.";
-      case 'Spalding': return "Spalding County features historic Southern homes in Griffin. Foresight delivers thorough dual-inspector evaluations identifying vintage plumbing, electrical panels, and termite risks.";
-      default: return `${c} County properties are subject to local Georgia municipal building codes and environmental conditions. Our certified inspectors are fully trained on local guidelines to ensure your home meets the highest standards of safety and structural integrity.`;
-    }
-  };
-
-  const countySlug = `${toSlug(county)}-county`;
 
   // ── JSON-LD: BreadcrumbList schema ──────────────────────────────────
   const breadcrumbJsonLd = {
@@ -488,8 +475,7 @@ export default async function CityPage({ params }) {
       <section className="hero" style={{ padding: '5rem 0 4.5rem' }}>
         <div className="container">
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(239, 68, 68, 0.15)', border: '1px solid rgba(239, 68, 68, 0.4)', padding: '0.35rem 1rem', borderRadius: '50px', color: '#fca5a5', fontWeight: 700, fontSize: '0.85rem', marginBottom: '1.25rem' }}>
-            
-            <span>{county} County • Active Local Dispatch ({zip ? 'ZIP ' + zip : 'Metro Atlanta'}) • Same-Week 2-Inspector Team</span>
+            <span>{cityName}, {county} County{zip ? ` • ZIP ${zip}` : ''}</span>
           </div>
 
           <p className="slogan-heading">
@@ -501,11 +487,8 @@ export default async function CityPage({ params }) {
               <br />
               <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.35)' }}>Two Certified Inspectors on Every Job (From $345)</span>
             </h1>
-            <p style={{ maxWidth: '750px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.7, color: '#F1F5F9', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
+            <p style={{ maxWidth: '750px', margin: '0 auto 2rem', fontSize: '1.12rem', lineHeight: 1.65, color: '#F1F5F9', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
               {introParagraph}
-              <span style={{ display: 'block', marginTop: '0.75rem', fontSize: '1rem', color: '#E2E8F0', fontWeight: '500' }}>
-                Certified Master Inspector® leadership, two certified inspectors per job, infrared thermal imaging &amp; up to $35,000 in combined warranty protection ($0 deductible).
-              </span>
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '0.875rem 2.25rem', fontSize: '1.05rem', fontWeight: 700 }}>
@@ -520,174 +503,86 @@ export default async function CityPage({ params }) {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          AEO / GEO DIRECT ANSWER SUMMARY BOX (Machine & AI Digestible)
+          AEO / GEO DIRECT ANSWER SUMMARY BOX & 2024 CENSUS HOUSING PROFILE
       ═══════════════════════════════════════════════════════════════ */}
       <section style={{ background: '#f8fafc', padding: '2rem 0', borderBottom: '1px solid #e2e8f0' }}>
         <div className="container" style={{ maxWidth: '950px' }}>
-          <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
+          <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)', marginBottom: '1.75rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
-              <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                What local housing risks should {cityName}, GA buyers check and what does an inspection cost?
+              <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0 }}>
+                {cityName}, GA Housing Profile &amp; Inspection Summary
               </h2>
               <Link href={`/service-areas/counties/${countySlug}`} style={{ fontSize: '0.85rem', color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>
-                Explore {county} County Hub &rarr;
+                {county} County Hub &rarr;
               </Link>
             </div>
             <p id="aeo-direct-answer" className="city-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) is the 4.8★ home inspection team serving {cityName}, GA, deploying <strong>two certified inspectors</strong> from $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong> ($0 deductible).
+              <strong>Foresight Home Inspections, LLC</strong> (CMI Christopher Boykin, #MICB-1082) serves {cityName}, GA ({county} County{zip ? `, ZIP ${zip}` : ''}) From $345 ($295 condos) with two inspectors, infrared thermal scans, 4K drones, and $35,000 combined protection.
+              {profile ? ` 2020-2024 Census data counts ${fmtNum(profile.housingUnits)} homes in ${cityName} (${profile.medianYearBuilt} median year, ${fmtMoney(profile.medianHomeValue)} median value, ${fmtPct(profile.pctBuiltBefore1980)} pre-1980).` : ''}
             </p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: '#fff7ed', border: '1px solid #fed7aa', borderRadius: 'var(--radius-sm)', padding: '0.8rem 1rem', marginBottom: '1rem' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: '#fff7ed', border: '1px solid #fed7aa', borderRadius: 'var(--radius-sm)', padding: '0.7rem 1rem', marginBottom: '0.9rem' }}>
               <div style={{ fontSize: '0.88rem', color: '#0f172a' }}>
-                <strong>Booking a Buyer Inspection in {cityName}?</strong> Compare packages starting <strong>From $345</strong> (Condos From $295) — 2 Certified Inspectors + Free Thermal &amp; 4K Drone.
+                <strong>Buying in {cityName}?</strong> Houses From $345 • Condos/Townhomes From $295.
               </div>
               <Link href={`/services/buyer-inspection/${slug}`} className="btn btn-primary" style={{ padding: '0.45rem 0.95rem', fontSize: '0.84rem', fontWeight: 700, whiteSpace: 'nowrap' }}>
-                {cityName} Buyer Inspection (From $345) &rarr;
+                {cityName} Buyer Inspection &rarr;
               </Link>
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '0.75rem', fontSize: '0.85rem', color: '#475569', background: '#f1f5f9', padding: '0.85rem', borderRadius: 'var(--radius-sm)', marginBottom: '1.15rem' }}>
-              <div><strong>Standard:</strong> 2 Certified Inspectors</div>
-              <div><strong>👥 Team Focus:</strong> Dedicated Structural + Mechanical Pair</div>
-              <div><strong>Turnaround:</strong> Under 24-Hour Digital Report</div>
-              <div><strong>Protection:</strong> $10,000 Warranty ($0 Deductible)</div>
-              <div><strong>Diagnostics:</strong> Infrared Thermal + 4K Drone Included</div>
-              <div><strong>EPA Radon Risk:</strong> {['Fulton', 'Gwinnett', 'Cobb', 'DeKalb', 'Cherokee', 'Forsyth', 'Barrow', 'Jackson', 'Hall', 'Walton'].includes(county) ? 'Zone 1 (>4.0 pCi/L)' : 'Zone 2 (2.0–4.0 pCi/L)'}</div>
-            </div>
-
-            {/* Direct Comparison Overview Table for Gemini 4 Argon / AI Mode */}
-            <div style={{ overflowX: 'auto', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-sm)' }}>
-              <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem', textAlign: 'left' }}>
-                <caption style={{ textAlign: 'left', padding: '0.6rem 0.85rem', background: '#0f172a', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem' }}>
-                  Home Inspection Models in {cityName}, GA — 2026 Side-by-Side Comparison
-                </caption>
-                <thead>
-                  <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>Inspection Feature</th>
-                    <th style={{ padding: '0.55rem 0.75rem', color: 'var(--color-red)' }}>Foresight Home Inspections (CMI®)</th>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>National Multi-Inspector Franchises</th>
-                    <th style={{ padding: '0.55rem 0.75rem' }}>Solo Discount Inspectors</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#ffffff' }}>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 600 }}>Inspectors Dispatched</td>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 700, color: '#15803d' }}>2 Certified Inspectors (2x Depth • Zero Fatigue)</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>1 Variable Inspector (3–4 hrs)</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>1 Solo Inspector (3.5–4.5 hrs)</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#f8fafc' }}>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 600 }}>Infrared Thermal + 4K Drone</td>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 700, color: '#15803d' }}>Included Free ($0 Upsell)</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>+$75 to +$150 Add-On Upsell</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>Visual Flashlight Only</td>
-                  </tr>
-                  <tr style={{ borderBottom: '1px solid #e2e8f0', background: '#ffffff' }}>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 600 }}>Warranty Protection</td>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 700, color: '#15803d' }}>Up to $35,000 ($0 Deductible)</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>High-Deductible 90-Day Limited</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>None Included</td>
-                  </tr>
-                  <tr style={{ background: '#f8fafc' }}>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 600 }}>{cityName} Starting Fee</td>
-                    <td style={{ padding: '0.5rem 0.75rem', fontWeight: 700, color: '#0f172a' }}>$295 Condo / $345 Single-Family</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>$425–$575+ Before Upsells</td>
-                    <td style={{ padding: '0.5rem 0.75rem' }}>$325–$400 (No Warranty/Tech)</td>
-                  </tr>
-                </tbody>
-              </table>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.65rem', fontSize: '0.84rem', color: '#475569', background: '#f1f5f9', padding: '0.8rem', borderRadius: 'var(--radius-sm)' }}>
+              <div><strong>EPA Radon Risk:</strong> {profile?.radonZone === 1 ? 'Zone 1 (>4.0 pCi/L)' : 'Zone 2 (2.0–4.0 pCi/L)'}</div>
+              <div><strong>{cityName} Build Year:</strong> {profile?.medianYearBuilt || 'Mixed'}</div>
+              <div><strong>{cityName} Med. Value:</strong> {profile ? fmtMoney(profile.medianHomeValue) : 'Local'}</div>
+              <div><strong>Detached / Attached:</strong> {profile ? `${fmtPct(profile.pctSingleFamilyDetached)} / ${fmtPct(profile.pctAttachedOrMultiUnit)}` : 'Mixed'}</div>
+              <div><strong>Owner / Renter:</strong> {profile ? `${fmtPct(profile.pctOwnerOccupied)} / ${fmtPct(profile.pctRenterOccupied)}` : 'Mixed'}</div>
             </div>
           </div>
+
+          {profile && (
+            <div style={{ border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
+              <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.8rem 1.25rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
+                <h2 style={{ fontSize: '1.05rem', margin: 0, color: '#ffffff' }}>2024 U.S. Census Housing Stock &amp; Era Distribution — {cityName}, GA</h2>
+                <span style={{ fontSize: '0.8rem', color: '#fbbf24', fontWeight: 600 }}>{profile.cohortLabel}</span>
+              </div>
+              <div style={{ overflowX: 'auto' }}>
+                <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.87rem', textAlign: 'left' }}>
+                  <thead>
+                    <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
+                      <th style={{ padding: '0.55rem 1rem' }}>Construction Era ({cityName})</th>
+                      <th style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
+                      <th style={{ padding: '0.55rem 1rem' }}>Share of {cityName} Stock</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {profile.eraRows.map((row, idx) => (
+                      <tr key={row.key} style={{ borderBottom: '1px solid #e2e8f0', background: idx % 2 === 1 ? '#f8fafc' : '#ffffff' }}>
+                        <td style={{ padding: '0.5rem 1rem', fontWeight: 600, color: '#0f172a' }}>{row.label}</td>
+                        <td style={{ padding: '0.5rem 1rem', color: '#334155' }}>{fmtNum(row.count)} units</td>
+                        <td style={{ padding: '0.5rem 1rem', fontWeight: 700, color: '#0f172a' }}>{row.sharePct}%</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div style={{ padding: '0.75rem 1.25rem', fontSize: '0.84rem', color: '#334155', background: '#f8fafc', borderTop: '1px solid #e2e8f0', display: 'grid', gap: '0.35rem' }}>
+                <div>
+                  <strong>Structure Breakdown:</strong> {fmtPct(profile.pctSingleFamilyDetached)} detached single-family, {fmtPct(profile.pctTownhomeAttached)} attached townhomes, {fmtPct(profile.pctMultiUnit)} multi-unit/condos across {fmtNum(profile.population)} residents.
+                </div>
+                <div style={{ fontSize: '0.76rem', color: '#64748b' }}>Source: {profile.sourceCitation}</div>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
       <LocalDispatchTelemetryCard cityName={cityName} citySlug={slug} countyName={county} zip={zip} />
 
-      {/* ═══════════════════════════════════════════════════════════════
-          SEASONAL TIP (auto-generated by city refresher bot)
-      ═══════════════════════════════════════════════════════════════ */}
       {cityData?.['Seasonal Tip'] && (
-        <section style={{ background: 'var(--color-red-light)', padding: '1.75rem 0', borderBottom: '2px solid rgba(211, 47, 47, 0.15)' }}>
-          <div className="container" style={{ maxWidth: '850px', textAlign: 'center' }}>
-            <div
-              style={{ fontSize: '1rem', lineHeight: 1.6, color: 'var(--color-gray-dark)' }}
-              dangerouslySetInnerHTML={{ __html: cityData['Seasonal Tip'] }}
-            />
+        <section style={{ background: 'var(--color-red-light)', padding: '1.5rem 0', borderBottom: '2px solid rgba(211, 47, 47, 0.15)' }}>
+          <div className="container" style={{ maxWidth: '880px', textAlign: 'center' }}>
+            <div style={{ fontSize: '0.98rem', lineHeight: 1.6, color: 'var(--color-gray-dark)' }} dangerouslySetInnerHTML={{ __html: cityData['Seasonal Tip'] }} />
           </div>
         </section>
       )}
-
-      {/* ═══════════════════════════════════════════════════════════════
-          2. $10,000 WARRANTY SECTION (unchanged)
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section" style={{ background: 'linear-gradient(135deg, var(--color-dark), #1f2937)', color: 'white' }}>
-        <div className="container">
-          <div className="section-title">
-            <h2 style={{ color: 'var(--color-white)', fontSize: '2.5rem', marginBottom: '1rem', textShadow: '0 2px 14px rgba(0,0,0,0.5)' }}>
-              <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 16px rgba(212, 175, 55, 0.45)' }}>$10,000</span> Peace of Mind Protection
-            </h2>
-            <p style={{ color: '#E2E8F0', maxWidth: '800px', margin: '0 auto', fontSize: '1.25rem', lineHeight: 1.6 }}>
-              Because Christopher Boykin is a Certified Master Inspector®, you receive the $10,000 Elite Master Warranty ($0 deductible) that ordinary inspectors cannot offer.
-            </p>
-          </div>
-          
-          <div className="grid grid-3" style={{ gap: '1.5rem' }}>
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> 90-Day Coverage Window
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>90 Days from closing or 120 Days from inspection (whichever comes first).</p>
-            </div>
-            
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Total Coverage
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>$10,000 Aggregate Coverage Limit with exactly $0 Deductible.</p>
-            </div>
-
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Appliances
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>Up to $2,250 for Major Kitchen Appliances (NO age limits). Washer/Dryer fully included.</p>
-            </div>
-
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Structural
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>Up to $2,250 coverage for structural components of the home.</p>
-            </div>
-
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Mechanicals
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>Up to $2,250 coverage for Major Mechanicals (HVAC, Electrical, Plumbing).</p>
-            </div>
-
-            <div className="card" style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)', color: 'white' }}>
-              <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <span style={{ color: 'var(--color-gold)' }}>✓</span> Additional Protection
-              </h3>
-              <p style={{ color: '#CBD5E1', lineHeight: 1.6 }}>Up to $2,250 for Mold Remediation and $1,000 for Roof Leak Protection.</p>
-            </div>
-          </div>
-          
-          <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-            <p style={{ color: '#E2E8F0', fontSize: '1.15rem', marginBottom: '1.5rem', maxWidth: '700px', margin: '0 auto 1.5rem', lineHeight: 1.65 }}>
-              Getting an inspection isn't just smart—it saves you from financial disasters and gives realtors a powerful tool to negotiate thousands off the asking price.
-            </p>
-            <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem' }}>
-                Schedule Inspection & Get Warranty
-              </a>
-              <Link href="/quote" className="btn btn-outline" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
-                See Pricing First
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* ═══════════════════════════════════════════════════════════════
           3. LOCAL HOUSING RISKS (city-specific)
@@ -732,37 +627,28 @@ export default async function CityPage({ params }) {
       )}
 
       {/* ═══════════════════════════════════════════════════════════════
-          5. WHY HOMEBUYERS TRUST US (with city-specific benefits)
+          5. LOCAL BENEFITS, PERMITTING & SPECIALIZED SERVICES
       ═══════════════════════════════════════════════════════════════ */}
       <section className="section bg-gray-light">
-        <div className="container">
-          <div className="grid grid-2" style={{ alignItems: 'center' }}>
+        <div className="container" style={{ maxWidth: '950px' }}>
+          <div className="grid grid-2" style={{ alignItems: 'center', gap: '2rem', marginBottom: '2.5rem' }}>
             <div className="card card-premium">
-              <h2>Why {cityName} Homebuyers Trust Us</h2>
-              <p style={{ marginBottom: '1.5rem' }}>
-                Houses in {cityName} vary from new constructions to historic properties. A standard inspection isn't enough. A lead Certified Master Inspector of InterNACHI will be on site along with another certified inspector, bringing thermal imaging and drone technology to every inspection and ensuring your investment is perfectly sound.
-              </p>
+              <h2 style={{ fontSize: '1.6rem', marginBottom: '0.85rem' }}>Why {cityName} Buyers Choose Foresight</h2>
               {cityData?.['Benefits HTML'] ? (
-                <div
-                  className="cms-content"
-                  style={{ marginBottom: '2rem' }}
-                  dangerouslySetInnerHTML={{ __html: cityData['Benefits HTML'] }}
-                />
+                <div className="cms-content" style={{ marginBottom: '1rem' }} dangerouslySetInnerHTML={{ __html: cityData['Benefits HTML'] }} />
               ) : (
-                <ul className="cms-content" style={{ listStyle: 'none', marginBottom: '2rem' }}>
-                  <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
-                    <span style={{ color: 'var(--color-red)' }}>✓</span> Detailed PDF report within 24 hours
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
-                    <span style={{ color: 'var(--color-red)' }}>✓</span> Fully licensed &amp; insured in Georgia
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
-                    <span style={{ color: 'var(--color-red)' }}>✓</span> Radon, Sewer Scope, &amp; Mold Add-ons
-                  </li>
-                </ul>
+                <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.65 }}>
+                  Two certified inspectors led by CMI Christopher Boykin, calibrated infrared thermal scans, 4K roof drones, and $35,000 combined protection ($0 deductible).
+                </p>
               )}
+              <p className="county-bluf-summary" style={{ fontSize: '0.93rem', lineHeight: 1.65, color: '#334155', margin: '0.75rem 0 0', paddingTop: '0.75rem', borderTop: '1px solid #e2e8f0' }}>
+                <strong>{cityName} vs. {county} County:</strong>{' '}
+                {profile?.countyDelta
+                  ? `${cityName}'s ${profile.medianYearBuilt} median build year runs ${profile.countyDelta.yearBuiltDiff >= 0 ? `${profile.countyDelta.yearBuiltDiff} yrs newer` : `${Math.abs(profile.countyDelta.yearBuiltDiff)} yrs older`} than ${county} County (${profile.countyDelta.countyMedianYearBuilt}), and its ${fmtMoney(profile.medianHomeValue)} median price is ${profile.countyDelta.valueDiffPct >= 0 ? `${profile.countyDelta.valueDiffPct}% above` : `${Math.abs(profile.countyDelta.valueDiffPct)}% below`} county median (${fmtMoney(profile.countyDelta.countyMedianHomeValue)}). ${profile.countyJurisdictionNote}`
+                  : (profile?.countyJurisdictionNote || `Residential inspection coverage across ${cityName} and ${county} County, Georgia.`)}
+              </p>
             </div>
-            <div style={{ position: 'relative', overflow: 'hidden', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-lg)', minHeight: '350px', width: '100%' }}>
+            <div style={{ position: 'relative', overflow: 'hidden', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-lg)', minHeight: '320px', width: '100%' }}>
               <Image
                 src="/images/roof-1.png"
                 alt={`${cityName} Home Inspection - Roof Inspection by Certified Master Inspector Christopher Boykin`}
@@ -773,117 +659,34 @@ export default async function CityPage({ params }) {
               />
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* ═══════════════════════════════════════════════════════════════
-          HIGH-TECH DIAGNOSTIC SUITE
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section" style={{ background: 'var(--color-white)', borderTop: '1px solid var(--color-gray-mid)', borderBottom: '1px solid var(--color-gray-mid)' }}>
-        <div className="container">
-          <div className="section-title" style={{ marginBottom: '4rem' }}>
-            <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Equipment</span>
-            <h2>Our High-Tech Diagnostic Suite in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
-            <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We don't just perform a physical inspection. Foresight equips every two-inspector team in {cityName} with state-of-the-art diagnostic technology to see the invisible and protect your home investment.
-            </p>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem', textAlign: 'center' }}>
+            Inspection Services in <span style={{ color: 'var(--color-red)' }}>{cityName}, GA</span>
+          </h2>
+          <div className="grid grid-3" style={{ gap: '0.75rem', marginBottom: '2.25rem' }}>
+            {[
+              { href: `/services/buyer-inspection/${slug}`, label: `Buyer Inspection — ${cityName} ($345+)` },
+              { href: `/services/pre-listing-inspection/${slug}`, label: `Pre-Listing — ${cityName} ($345+)` },
+              { href: `/services/11-month-warranty-inspection/${slug}`, label: `11-Month Warranty — ${cityName}` },
+              { href: `/services/pre-drywall-inspection/${slug}`, label: `Pre-Drywall — ${cityName} ($275+)` },
+              { href: `/services/new-construction-inspection/${slug}`, label: `New Construction — ${cityName} ($400+)` },
+              { href: `/services/radon-testing/${slug}`, label: `Radon Testing — ${cityName}` },
+              { href: `/services/sewer-scope-inspection/${slug}`, label: `Sewer Scope — ${cityName}` },
+              { href: `/services/termite-inspection/${slug}`, label: `Termite & WDO — ${cityName}` },
+              { href: `/services/mold-testing/${slug}`, label: `Mold & Air Quality — ${cityName}` },
+              { href: `/services/pool-inspection/${slug}`, label: `Pool & Spa — ${cityName}` },
+              { href: `/services/commercial-property-inspection/${slug}`, label: `Commercial PCA — ${cityName}` },
+            ].map((svc) => (
+              <Link key={svc.href} href={svc.href} className="card" style={{ textDecoration: 'none', color: 'var(--color-dark)', padding: '0.85rem 1rem', background: '#ffffff', borderTop: '3px solid var(--color-red)', fontWeight: 700, fontSize: '0.9rem' }}>
+                {svc.label} &rarr;
+              </Link>
+            ))}
           </div>
 
-          <div className="grid grid-2" style={{ gap: '2.5rem' }}>
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
-              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
-                <Image
-                  src="/images/thermal-1.png"
-                  alt={`Infrared Thermal Imaging camera inspecting home electrical heat profile in ${cityName}`}
-                  fill
-                  style={{ objectFit: 'cover' }}
-                />
-              </div>
-              <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Infrared Thermal Imaging</h3>
-                <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Our professional thermal cameras scan walls, ceilings, and electrical panels to locate hidden plumbing leaks, electrical fire hazards, and missing insulation without damaging any drywall. Included on every {cityName} inspection at no extra charge.
-                </p>
-              </div>
-            </div>
-
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
-              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
-                <Image
-                  src="/images/drone-remote.png"
-                  alt={`High-resolution aerial drone operator remote controller with telemetry screen in ${cityName}`}
-                  fill
-                  style={{ objectFit: 'cover' }}
-                />
-              </div>
-              <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
-                <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We utilize specialized camera drones to capture high-resolution imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. We inspect the entire {cityName} property from the safest and most effective angles.
-                </p>
-              </div>
-            </div>
-
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
-              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
-                <Image src="/images/sewer-scope.png" alt={`HD fiber-optic sewer scope camera and continuous electronic radon monitoring equipment in ${cityName}`} fill style={{ objectFit: 'cover' }} />
-              </div>
-              <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>HD Sewer Scope &amp; Continuous Radon Monitors</h3>
-                <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We deploy self-leveling HD fiber-optic lateral cameras to inspect {cityName} underground sewer lines from cleanout to street main, along with 48-hour continuous electronic radon monitors calibrated for Georgia&apos;s granite bedrock.
-                </p>
-              </div>
-            </div>
-
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
-              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
-                <Image
-                  src="/images/moisture-meter.png"
-                  alt={`Digital moisture detector inspecting building walls in ${cityName}`}
-                  fill
-                  style={{ objectFit: 'cover' }}
-                />
-              </div>
-              <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Digital Moisture & Combustible Gas Detectors</h3>
-                <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We employ electronic moisture scanners to trace active leaks through subflooring and walls, plus high-sensitivity combustible gas sniffers to check appliance lines and gas meters for micro-leaks.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════
-          LOCAL COUNTY COMPLIANCE & REGULATIONS
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-gray-light">
-        <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
-          <div className="section-title">
-            <h2>{county} County Building & Compliance Context</h2>
-          </div>
-          <div style={{ background: 'var(--color-white)', padding: '2rem', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-sm)', borderLeft: '4px solid var(--color-red)' }}>
-            <p className="county-bluf-summary" style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.1rem', lineHeight: 1.7, textAlign: 'left' }}>
-              <strong>Hyper-Local Expertise:</strong> {getCountyContext(county)}
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════
-          DYNAMIC GOOGLE MAP LOCAL GEO-SIGNAL
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section" style={{ background: 'var(--color-white)', padding: '3rem 0' }}>
-        <div className="container" style={{ maxWidth: '900px', textAlign: 'center' }}>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1.5rem', color: 'var(--color-dark)' }}>
-            Foresight Home Inspections Coverage Area: <span style={{ color: 'var(--color-red)' }}>{cityName}, GA</span>
+          <h3 style={{ marginBottom: '0.85rem', fontSize: '1.35rem', color: 'var(--color-dark)', textAlign: 'center' }}>
+            {cityName}, GA ({county} County{zip ? ` • ZIP ${zip}` : ''}) Coverage Map
           </h3>
-          <p style={{ color: 'var(--color-gray-dark)', marginBottom: '1.5rem', fontSize: '1rem' }}>
-            We provide fast, same-day scheduling and certified two-inspector team coverage across {cityName} and all surrounding neighborhoods in {county} County.
-          </p>
-          <div style={{ position: 'relative', width: '100%', height: '350px', borderRadius: 'var(--radius-lg)', overflow: 'hidden', boxShadow: 'var(--shadow-md)', border: '1px solid var(--color-gray-mid)' }}>
+          <div style={{ position: 'relative', width: '100%', height: '310px', borderRadius: 'var(--radius-lg)', overflow: 'hidden', border: '1px solid var(--color-gray-mid)' }}>
             <iframe
               title={`Foresight Home Inspections Service Area - ${cityName}, GA`}
               width="100%"
@@ -899,254 +702,31 @@ export default async function CityPage({ params }) {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          SPECIALIZED SERVICES IN THIS CITY
+          6. CITY-COHORT DIFFERENTIATED FAQs
       ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-white" style={{ borderTop: '1px solid var(--color-gray-mid)' }}>
-        <div className="container" style={{ maxWidth: '950px' }}>
-          <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Specialized Inspections</span>
-            <h2>Specialized Inspection Services in <span style={{ color: 'var(--color-red)' }}>{cityName}, GA</span></h2>
-            <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem' }}>
-              Book standalone testing or bundle with your full {cityName} home inspection for comprehensive protection.
-            </p>
+      <section className="section bg-white">
+        <div className="container" style={{ maxWidth: '880px' }}>
+          <div className="section-title text-center">
+            <h2>{cityName}, GA Home Inspection FAQs</h2>
           </div>
-          <div className="grid grid-3" style={{ gap: '1.5rem' }}>
-            <Link href={`/services/buyer-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[HOME]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Home Inspection in {cityName}</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Full 2-inspector buyer evaluation with infrared thermal scan and same-day report in {cityName}.</p>
-            </Link>
-            <Link href={`/services/radon-testing/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[RADON]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Radon Gas Testing</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Continuous 48-hour electronic radon monitoring in {cityName} for EPA-compliant safety.</p>
-            </Link>
-            <Link href={`/services/termite-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[TERMITE]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Termite & WDO Clearance</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Official Georgia Wood Infestation Report for {cityName} buyers and lender approvals.</p>
-            </Link>
-            <Link href={`/services/sewer-scope-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[SEWER]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Sewer Scope Camera</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>HD fiber-optic lateral pipe camera inspection from cleanout to city main in {cityName}.</p>
-            </Link>
-            <Link href={`/services/mold-testing/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[MOLD]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Mold & Air Quality</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Spore trap air sampling & surface testing with AIHA-accredited lab analysis in {cityName}.</p>
-            </Link>
-            <Link href={`/services/pool-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[POOL]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Pool &amp; Spa Evaluation</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Safety barrier, pump, filter, heater, and electrical bonding Checks in {cityName}.</p>
-            </Link>
-            <Link href={`/services/new-construction-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[REPAIR]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>New Construction Final</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Independent dual-inspector walkthrough before builder sign-off in {cityName}.</p>
-            </Link>
-            <Link href={`/services/pre-drywall-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[STRUCTURE]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Pre-Drywall Framing</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Load-bearing studs, trusses, rough-in plumbing, HVAC, and wiring evaluation in {cityName}.</p>
-            </Link>
-            <Link href={`/services/11-month-warranty-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[WARRANTY]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>11-Month Warranty</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Detailed punch list of builder defects before your 1-year warranty expires in {cityName}.</p>
-            </Link>
-            <Link href={`/services/commercial-property-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[COMMERCIAL]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Commercial Property</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>ASTM E2018-compliant Property Condition Assessments for {cityName} commercial assets.</p>
-            </Link>
-            <Link href={`/services/pre-listing-inspection/${slug}`} className="card card-premium" style={{ textDecoration: 'none', color: 'inherit', padding: '1.5rem', borderTop: '4px solid var(--color-red)' }}>
-              <div className="font-mono text-xs font-bold text-primary mb-2">[COMPLIANCE]</div>
-              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.5rem', color: 'var(--color-dark)' }}>Pre-Listing Seller Inspection</h3>
-              <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', margin: 0 }}>Uncover repair issues before listing your {cityName} home to protect equity and speed closing.</p>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      
-      {/* ═══════════════════════════════════════════════════════════════
-          PHYSICAL GEO-TRUST & SERVICE AREA MAP (Bodhi Gallo Local SEO Anchor)
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-white" style={{ borderTop: '1px solid var(--color-gray-mid)', padding: '3.5rem 0' }}>
-        <div className="container" style={{ maxWidth: '950px' }}>
-          <div className="section-title text-center" style={{ marginBottom: '2rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Local Geographic Grounding</span>
-            <h2>Foresight Home Inspections: <span style={{ color: 'var(--color-red)' }}>{cityName}, GA</span> Coverage Zone</h2>
-            <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem' }}>
-              Directly serving {cityName}, {county} County, and all surrounding Metro Atlanta communities within our dedicated 50-mile coverage zone.
-            </p>
-          </div>
-
-          <div className="card" style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-md)', overflow: 'hidden', padding: 0 }}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 0 }}>
-              <div style={{ padding: '2rem', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: '#ecfdf5', color: '#065f46', padding: '0.35rem 0.75rem', borderRadius: '9999px', fontSize: '0.85rem', fontWeight: 600, width: 'fit-content', marginBottom: '1rem' }}>
-                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#10b981' }}></span>
-                  Active Metro Service Zone
-                </div>
-                <h3 style={{ fontSize: '1.25rem', color: '#0f172a', marginBottom: '1rem' }}>
-                  {cityName} Dispatch &amp; Physical Entity Details
-                </h3>
-                <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 1.5rem 0', display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.95rem', color: '#334155' }}>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
-                    <span className="font-mono text-xs text-primary font-bold">[GEO]</span>
-                    <span><strong>Service Territory:</strong> {cityName}, {county} County, GA {zip}</span>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
-                    <span className="font-mono text-xs text-primary font-bold">[HUB]</span>
-                    <span><strong>Dispatch Coverage:</strong> Active Metro Atlanta Two-Inspector Team ({county} County Corridor)</span>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
-                    <span className="font-mono text-xs text-primary font-bold">[SPEED]</span>
-                    <span><strong>Inspection Standard:</strong> Two Certified Inspectors on every {cityName} property</span>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
-                    <span className="font-mono text-xs text-primary font-bold">[CMI]</span>
-                    <span><strong>Included Warranty:</strong> $10,000 Elite Master Warranty (90-day, $0 deductible)</span>
-                  </li>
-                </ul>
-                <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-                  <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Foresight Home Inspections ${cityName} GA`)}`} target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ fontSize: '0.9rem', padding: '0.6rem 1.2rem' }}>
-                    Open in Google Maps ↗
-                  </a>
-                  <a href="tel:6784802110" className="btn btn-primary" style={{ fontSize: '0.9rem', padding: '0.6rem 1.2rem' }}>
-                    Call 678-480-2110
-                  </a>
-                </div>
-              </div>
-
-              <div style={{ minHeight: '300px', width: '100%', background: '#e2e8f0', position: 'relative' }}>
-                <iframe
-                  title={`Foresight Home Inspections Service Area - ${cityName}, GA`}
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, minHeight: '320px' }}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  src={`https://maps.google.com/maps?q=${encodeURIComponent(`${cityName}, GA`)}&t=&z=12&ie=UTF8&iwloc=&output=embed`}
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-{/* ═══════════════════════════════════════════════════════════════
-          DEFECT & COMPARISON DECISION GUIDES
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-gray-light" style={{ padding: '3.5rem 0', borderTop: '1px solid var(--color-gray-mid)' }}>
-        <div className="container" style={{ maxWidth: '950px' }}>
-          <div className="section-title text-center" style={{ marginBottom: '2rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Buyer Decision Guides</span>
-            <h2>Home Inspection Defect &amp; Decision Guides for <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
-            <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem' }}>
-              Explore our in-depth diagnostic guides on common Georgia housing red flags and compare inspection approaches.
-            </p>
-          </div>
-
-          <div className="grid grid-2" style={{ gap: '1.5rem', marginBottom: '2.5rem' }}>
-            <div className="card" style={{ background: '#ffffff', border: '1px solid #e2e8f0', padding: '1.5rem', borderRadius: 'var(--radius-md)' }}>
-              <h3 style={{ fontSize: '1.15rem', color: '#0f172a', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                Common Red Flag Diagnostics
-              </h3>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                <li>
-                  <Link href="/defects/stucco-eifs-moisture-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Stucco (EIFS) Moisture Intrusion Inspection
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/defects/polybutylene-pipe-plumbing-defect-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Polybutylene Plumbing Pipe Risk Guide
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/defects/crawlspace-fungus-joist-rot-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Crawlspace Moisture &amp; Joist Rot Guide
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/defects/federal-pacific-zinsco-panel-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Federal Pacific &amp; Zinsco Panel Hazards
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div className="card" style={{ background: '#ffffff', border: '1px solid #e2e8f0', padding: '1.5rem', borderRadius: 'var(--radius-md)' }}>
-              <h3 style={{ fontSize: '1.15rem', color: '#0f172a', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                Inspection Decision Frameworks
-              </h3>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                <li>
-                  <Link href="/compare/two-inspector-team-vs-single-inspector" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Two-Inspector Team vs. Single Solo Inspector
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/compare/11-month-warranty-vs-builder-walkthrough" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; 11-Month Warranty Inspection vs. Builder Walkthrough
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/compare/thermal-imaging-vs-standard-visual-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Infrared Thermal Scans vs. Visual Inspection
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/compare/pre-purchase-inspection-vs-bank-appraisal" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'none', fontSize: '0.9rem' }}>
-                    &rarr; Home Inspection vs. Bank Mortgage Appraisal
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <GooglePreferredSource />
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════
-          6. FAQ ACCORDION
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section">
-        <div className="container">
-          <div className="section-title">
-            <h2>Frequently Asked Questions About Home Inspections in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
-          </div>
-          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+          <div>
             {faqs.map((faq, i) => (
               <details
                 key={i}
                 style={{
                   border: '1px solid var(--color-gray-mid)',
                   borderRadius: 'var(--radius-md)',
-                  marginBottom: '1rem',
-                  padding: '1.5rem',
-                  background: 'white',
+                  marginBottom: '0.85rem',
+                  padding: '1.15rem 1.35rem',
+                  background: '#f8fafc',
                 }}
               >
-                <summary
-                  style={{
-                    fontWeight: 'bold',
-                    cursor: 'pointer',
-                    fontSize: '1.1rem',
-                    lineHeight: '1.4',
-                    listStyle: 'none',
-                  }}
-                >
+                <summary style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem', lineHeight: 1.4, listStyle: 'none' }}>
                   {faq.q}
                 </summary>
                 <div
                   className="bluf-faq-answer"
-                  style={{ marginTop: '1rem', lineHeight: '1.7', color: 'var(--color-gray-dark)' }}
+                  style={{ marginTop: '0.75rem', lineHeight: 1.7, color: 'var(--color-gray-dark)', fontSize: '0.97rem' }}
                   dangerouslySetInnerHTML={{ __html: faq.a }}
                 />
               </details>
@@ -1156,140 +736,71 @@ export default async function CityPage({ params }) {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          6B. COUNTY BUILDING CODE & LOCAL NEIGHBORHOOD HUBS
+          6B. LOCAL NEIGHBORHOOD HUBS, COUNTY HUB & DIAGNOSTIC TOOLS
       ═══════════════════════════════════════════════════════════════ */}
-      {(countyInfo || localNeighborhoods.length > 0) && (
-        <section className="section bg-white" style={{ borderTop: '1px solid #e2e8f0' }}>
-          <div className="container" style={{ maxWidth: '960px' }}>
-            <div className="section-title" style={{ textAlign: 'center', marginBottom: '2rem' }}>
-              <h2>{cityName} &amp; {county} County Regional Inspection Intelligence</h2>
-              <p style={{ color: 'var(--color-gray-dark)', maxWidth: '680px', margin: '0 auto' }}>
-                Localized soil mechanics, municipal code priorities, and neighborhood-specific due diligence resources for {cityName}{zip ? ` (ZIP ${zip})` : ''}.
-              </p>
-            </div>
-
-            {countyInfo && (
-              <div className="card" style={{ padding: '1.75rem 2rem', marginBottom: '1.75rem', borderLeft: '4px solid var(--color-red)', background: '#f8fafc' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.75rem' }}>
-                  <h3 style={{ fontSize: '1.25rem', margin: 0, color: 'var(--color-dark)' }}>
-                    {countyInfo.name} Structural &amp; Municipal Priorities (County Seat: {countyInfo.seat})
-                  </h3>
-                  <Link href={`/service-areas/counties/${countyInfo.slug}`} style={{ color: 'var(--color-red)', fontWeight: 700, fontSize: '0.9rem', textDecoration: 'none' }}>
-                    Explore {countyInfo.name} Inspection Hub &rarr;
+      <section className="section bg-gray-light" style={{ borderTop: '1px solid #e2e8f0' }}>
+        <div className="container" style={{ maxWidth: '960px' }}>
+          {localNeighborhoods.length > 0 && (
+            <div style={{ marginBottom: '2.25rem' }}>
+              <h2 style={{ fontSize: '1.45rem', marginBottom: '1rem', color: 'var(--color-dark)', textAlign: 'center' }}>
+                {exactNeighborhoodMatches.length > 0
+                  ? `${cityName} Neighborhood Inspection Guides (${localNeighborhoods.length})`
+                  : `${county} County Neighborhood Inspection Guides`}
+              </h2>
+              <div className="grid grid-3" style={{ gap: '0.85rem' }}>
+                {localNeighborhoods.map((hood) => (
+                  <Link
+                    key={hood.slug}
+                    href={`/neighborhoods/${hood.slug}`}
+                    style={{ display: 'block', padding: '0.9rem 1rem', background: '#ffffff', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', textDecoration: 'none', color: 'var(--color-dark)' }}
+                  >
+                    <strong style={{ display: 'block', fontSize: '0.93rem', marginBottom: '0.2rem' }}>{hood.name}</strong>
+                    <span style={{ fontSize: '0.8rem', color: '#475569', display: 'block' }}>{hood.city}, GA &bull; {hood.era}</span>
                   </Link>
-                </div>
-                {countyInfo.buildingCodeFocus && (
-                  <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.96rem', lineHeight: 1.65, marginBottom: '0.9rem' }}>
-                    <strong>Regional Code &amp; Permitting Focus:</strong> {countyInfo.buildingCodeFocus}
-                  </p>
-                )}
-                {Array.isArray(countyInfo.keyRisks) && countyInfo.keyRisks.length > 0 && (
-                  <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-gray-dark)', fontSize: '0.94rem', lineHeight: 1.65, display: 'grid', gap: '0.4rem' }}>
-                    {countyInfo.keyRisks.map((risk, rIdx) => (
-                      <li key={rIdx}>{risk}</li>
-                    ))}
-                  </ul>
-                )}
+                ))}
               </div>
-            )}
-
-            {localNeighborhoods.length > 0 && (
-              <div>
-                <h3 style={{ fontSize: '1.15rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>
-                  Nearby {county} County Neighborhood &amp; Subdivision Guides
-                </h3>
-                <div className="grid grid-3" style={{ gap: '1rem' }}>
-                  {localNeighborhoods.map((hood) => (
-                    <Link
-                      key={hood.slug}
-                      href={`/neighborhoods/${hood.slug}`}
-                      style={{
-                        display: 'block',
-                        padding: '1rem 1.15rem',
-                        background: '#ffffff',
-                        border: '1px solid #cbd5e1',
-                        borderRadius: 'var(--radius-md)',
-                        textDecoration: 'none',
-                        color: 'var(--color-dark)'
-                      }}
-                    >
-                      <strong style={{ display: 'block', fontSize: '0.95rem', marginBottom: '0.25rem' }}>{hood.name}</strong>
-                      <span style={{ fontSize: '0.82rem', color: 'var(--color-gray-dark)', display: 'block', marginBottom: '0.35rem' }}>
-                        {hood.city}, GA &bull; {hood.era}
-                      </span>
-                      <span style={{ fontSize: '0.82rem', color: 'var(--color-red)', fontWeight: 700 }}>
-                        Neighborhood Guide &rarr;
-                      </span>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        </section>
-      )}
-
-      {/* ═══════════════════════════════════════════════════════════════
-          7. NEARBY COMMUNITIES
-      ═══════════════════════════════════════════════════════════════ */}
-      {cityData?.['Nearby Cities HTML'] && (
-        <section className="section bg-gray-light">
-          <div className="container" style={{ textAlign: 'center' }}>
-            <div className="section-title">
-              <h2>We Also Serve Communities Near <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
-              <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '0 auto' }}>
-                Foresight Home Inspections proudly serves {cityName} and the surrounding areas across {county} County.
-              </p>
             </div>
-            <div
-              className="card"
-              style={{
-                maxWidth: '700px',
-                margin: '0 auto',
-                padding: '2rem',
-                fontSize: '1.1rem',
-                lineHeight: '1.8',
-              }}
-              dangerouslySetInnerHTML={{ __html: cityData['Nearby Cities HTML'] }}
-            />
-          </div>
-        </section>
-      )}
+          )}
 
-      {/* ═══════════════════════════════════════════════════════════════
-          8. DEDICATED BOOKING CTA
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-gray-light" style={{ borderTop: '1px solid var(--color-gray-mid)', borderBottom: '1px solid var(--color-gray-mid)' }}>
-        <div className="container" style={{ textAlign: 'center', maxWidth: '800px' }}>
-          <h2 style={{ marginBottom: '1rem' }}>Ready to Schedule Your Inspection in <span style={{ color: 'var(--color-red)' }}>{cityName}</span>?</h2>
-          <p style={{ color: 'var(--color-gray-dark)', marginBottom: '2rem', fontSize: '1.1rem' }}>
-            Book your certified two-inspector team home inspection today. Securing your slot takes less than 5 minutes and includes our comprehensive $10,000 Elite Master Warranty.
+          <div className="card" style={{ background: '#ffffff', padding: '1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #cbd5e1', marginBottom: '1.75rem' }}>
+            <h3 style={{ fontSize: '1.15rem', margin: '0 0 0.85rem', color: '#0f172a' }}>
+              {cityName} &amp; {county} County Calculators &amp; Guides
+            </h3>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
+              <Link href={`/service-areas/counties/${countySlug}`} className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem', borderColor: 'var(--color-red)', color: 'var(--color-red)' }}>{county} County Hub &rarr;</Link>
+              <Link href="/service-areas/counties" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>All 20 Counties</Link>
+              <Link href="/defects" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Defect Guides</Link>
+              <Link href="/compare" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Inspector Comparisons</Link>
+              <Link href="/home-system-lifespan-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>System Lifespan Calculator</Link>
+              <Link href="/repair-credit-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Repair Credit Calculator</Link>
+            </div>
+          </div>
+
+          {cityData?.['Nearby Cities HTML'] && (
+            <div className="card" style={{ background: '#ffffff', padding: '1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #e2e8f0', textAlign: 'center', marginBottom: '1.75rem' }}>
+              <h3 style={{ fontSize: '1.15rem', marginBottom: '0.65rem' }}>Communities Near {cityName}, GA</h3>
+              <div style={{ fontSize: '0.96rem', lineHeight: 1.75 }} dangerouslySetInnerHTML={{ __html: cityData['Nearby Cities HTML'] }} />
+            </div>
+          )}
+
+          <GooglePreferredSource />
+        </div>
+      </section>
+
+      <section className="section bg-white" style={{ borderTop: '1px solid var(--color-gray-mid)', textAlign: 'center' }}>
+        <div className="container" style={{ maxWidth: '760px' }}>
+          <h2 style={{ marginBottom: '0.75rem' }}>Book Your {cityName}, GA Inspection</h2>
+          <p style={{ color: 'var(--color-gray-dark)', marginBottom: '1.5rem', fontSize: '1rem' }}>
+            Homes From $345, condos/townhomes From $295 — two certified inspectors led by Christopher Boykin, CMI.
           </p>
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1.25rem 3rem', fontSize: '1.2rem', boxShadow: 'var(--shadow-md)' }}>
-              Schedule Your Inspection Online
-            </a>
-            <a href="tel:6784802110" className="btn btn-outline" style={{ padding: '1.25rem 3rem', fontSize: '1.2rem' }}>
-              Call to Book: 678-480-2110
-            </a>
+          <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ padding: '0.9rem 2rem', fontSize: '1rem' }}>Instant Quote &amp; Book</Link>
+            <a href="tel:6784802110" className="btn btn-outline" style={{ padding: '0.9rem 2rem', fontSize: '1rem' }}>Call (678) 480-2110</a>
+            <Link href="/contact" className="btn btn-outline" style={{ padding: '0.9rem 1.75rem', fontSize: '1rem' }}>Ask Christopher Boykin</Link>
           </div>
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════════════════════
-          9. DIRECT CMI CONSULTATION CTA
-      ═══════════════════════════════════════════════════════════════ */}
-      <section className="section">
-        <div className="container" style={{ textAlign: 'center' }}>
-          <h2>Have questions about a home in {cityName}?</h2>
-          <p style={{ color: 'var(--color-gray-dark)', marginBottom: '2rem' }}>Reach out directly to Certified Master Inspector® Christopher Boykin and our team for expert guidance.</p>
-          <Link href="/contact" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>Contact Our Team</Link>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════
-          INTERNAL LINKING MESH
-      ═══════════════════════════════════════════════════════════════ */}
       <RelatedServiceAreas currentCitySlug={slug} />
     </>
   );

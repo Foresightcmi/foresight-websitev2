@@ -52,12 +52,26 @@ const COUNTY_FOCUS = {
   Spalding: 'early-century cast-iron drain stacks, branch-circuit grounding, and crawlspace moisture remediation ranges'
 };
 
-function sanitizeCityHtml(str = '') {
+export function sanitizeCityHtml(str = '') {
   return String(str)
     .replace(/\*/g, '')
+    .replace(/\bis\s+is\s+custom-quoted/gi, 'is custom-quoted')
+    .replace(/\(is\s+custom-quoted\s+per\s+property\s+\(Call\s+\(678\)\s*480-2110\s+for\s+Quote\){2,3}/gi, '(custom-quoted per property — Call (678) 480-2110 for Quote)')
+    .replace(/\(\(Call\s+\(678\)\s*480-2110\s+for\s+Quote\)\)/gi, '(Call (678) 480-2110 for Quote)')
+    .replace(/\(from\s+Call\s+\(678\)\s*480-2110\s+for\s+Quote\)/gi, '(Call (678) 480-2110 for Quote)')
+    .replace(/handles it from\s+Call\s+\(678\)\s*480-2110\s+for\s+Quote/gi, 'custom-quotes it per property (Call (678) 480-2110 for Quote)')
+    .replace(/\bfrom\s+Call\s+\(678\)\s*480-2110\s+for\s+Quote/gi, 'Call (678) 480-2110 for Quote')
+    .replace(/Quote\+\)/g, 'Quote)')
+    .replace(/Schedule certified Service/gi, 'Schedule Certified Inspection')
+    .replace(/\bwithexactly\b/gi, 'with exactly')
+    .replace(/Pool and spa evaluations\s*\(\s*\$300\s*\)/gi, 'Pool and spa evaluations (Call (678) 480-2110 for Quote)')
+    .replace(/\(\s*\$300\s*\)/g, '(Call (678) 480-2110 for Quote)')
+    .replace(/\bis\s+(?:handles it from|available from|from)\s+\$750\b/gi, 'is custom-quoted per property (Call (678) 480-2110 for Quote)')
     .replace(/handles it from \$750|available from \$750|from \$750/gi, 'is custom-quoted per property (Call (678) 480-2110 for Quote)')
     .replace(/from \$335/gi, 'from $345')
+    .replace(/from \$365\b/gi, 'from $345')
     .replace(/\(\$(450|250|125|165)\)/g, '(Call for Quote)')
+    .replace(/\bfrom \$(450|250|125|165)\b/gi, '(Call (678) 480-2110 for Quote)')
     .replace(/\$(450|250|125|165)\b/g, 'Call (678) 480-2110 for Quote')
     .replace(/Gwinnett County's premier construction guidelines/gi, "Gwinnett County's local construction guidelines")
     .replace(/\bthe\s+premier\s+economic/gi, 'the main economic')
@@ -67,6 +81,9 @@ function sanitizeCityHtml(str = '') {
     .replace(/\bmeticulously\b/gi, 'thoroughly')
     .replace(/\bmeticulous\b/gi, 'thorough')
     .replace(/\bpremium\b/gi, 'certified')
+    .replace(/\bunrivaled\b/gi, 'thorough')
+    .replace(/Foresight's elite two-inspector team/gi, "Foresight's two-inspector team")
+    .replace(/\bwith elite structural/gi, 'with thorough structural')
     .replace(/\bbest practices\b/gi, 'preservation practices');
 }
 
@@ -132,8 +149,15 @@ export function runLiveAnalyticsPseoSync() {
     const hasAreaNoun = /(subdivisions?|communities|corridor|estates|villages|area)\b/i.test(hoodText);
     const hoodClause = localHoods.length ? ` including ${hoodText}${hasAreaNoun ? '' : ' subdivisions'},` : '';
 
-    for (const field of ['Intro', 'Local Risks HTML', 'Services HTML', 'Benefits HTML', 'CTA HTML', 'Nearby Cities HTML', 'Meta Description']) {
+    const isManual = Boolean(c['Manual Override']);
+    const fieldsToSanitize = isManual
+      ? ['Services HTML', 'Nearby Cities HTML', 'Meta Description']
+      : ['Intro', 'Local Risks HTML', 'Services HTML', 'Benefits HTML', 'CTA HTML', 'Nearby Cities HTML', 'Meta Description'];
+    for (const field of fieldsToSanitize) {
       if (c[field]) c[field] = sanitizeCityHtml(c[field]);
+    }
+    if (!isManual && c['CTA HTML']) {
+      c['CTA HTML'] = c['CTA HTML'].replace(/href=(['"])\/contact\1/gi, 'href=$1/quote$1');
     }
     if (!c['Services HTML'].includes(`/services/buyer-inspection/${slug}`)) {
       c['Services HTML'] = c['Services HTML'].replace('</ul>', `<li data-gsc="home"><a href="/services/buyer-inspection/${slug}">Home inspection in ${name}, GA</a> starts From $345 ($295 condos) with two certified inspectors, infrared thermal scans, and $35,000 combined protection.</li></ul>`);
@@ -143,8 +167,11 @@ export function runLiveAnalyticsPseoSync() {
 
     if (c['JSON-LD Schema']) {
       const ld = typeof c['JSON-LD Schema'] === 'string' ? JSON.parse(c['JSON-LD Schema']) : c['JSON-LD Schema'];
-      const sameAs = new Set([...(ld.sameAs || []), 'https://www.youtube.com/@fhinspectionsatl', 'https://certifiedmasterinspector.org/']);
-      ld.sameAs = [...sameAs].map((u) => u.replace('https://facebook.com/', 'https://www.facebook.com/'));
+      const mergedSameAs = [...(ld.sameAs || []), 'https://www.youtube.com/@fhinspectionsatl', 'https://certifiedmasterinspector.org/']
+        .map((u) => (/^https?:\/\/(www\.)?facebook\.com\/fhinspectionsatl\/?$/i.test(u)
+          ? 'https://www.facebook.com/fhinspectionsatl/'
+          : u));
+      ld.sameAs = [...new Set(mergedSameAs)];
       ld.priceRange = '$295 - $985';
       c['JSON-LD Schema'] = JSON.stringify(ld);
     }

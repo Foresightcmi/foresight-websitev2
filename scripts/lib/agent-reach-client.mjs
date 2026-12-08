@@ -156,6 +156,17 @@ export function loadUnsubscribedSet(webRoot) {
   return set;
 }
 
+export function isZillowDomain(urlOrDomain = '') {
+  const raw = String(urlOrDomain || '').trim().toLowerCase();
+  if (!raw) return false;
+  try {
+    const host = raw.includes('://') ? new URL(raw).hostname.toLowerCase() : raw.split('/')[0];
+    return host === 'zillow.com' || host.endsWith('.zillow.com') || host === 'zillowgroup.com' || host.endsWith('.zillowgroup.com');
+  } catch {
+    return /(?:^|\.)zillow(?:group)?\.com\b/i.test(raw);
+  }
+}
+
 export function isSuppressedEntity({ email = '', name = '', company = '' }, unsubSet = new Set()) {
   const cleanEmail = String(email || '').trim().toLowerCase();
   const domain = cleanEmail.includes('@') ? cleanEmail.split('@')[1] : '';
@@ -164,24 +175,86 @@ export function isSuppressedEntity({ email = '', name = '', company = '' }, unsu
   return false;
 }
 
+const MASTER_INDEX_CACHE = new Map();
+
+function getMasterNameIndex(masterDbPath) {
+  if (MASTER_INDEX_CACHE.has(masterDbPath)) return MASTER_INDEX_CACHE.get(masterDbPath);
+  const counts = new Map();
+  const byName = new Map();
+  if (masterDbPath && fs.existsSync(masterDbPath)) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(masterDbPath, 'utf8'));
+      for (const c of Object.values(raw.contacts || {})) {
+        const norm = String(c?.name || '').trim().toLowerCase().replace(/\s+/g, ' ');
+        if (norm.split(' ').length < 2 || norm.length < 6) continue;
+        counts.set(norm, (counts.get(norm) || 0) + 1);
+        byName.set(norm, c);
+      }
+    } catch {}
+  }
+  const idx = { counts, byName };
+  MASTER_INDEX_CACHE.set(masterDbPath, idx);
+  return idx;
+}
+
+export function lookupMasterRealtorByCreator(creatorText = '', masterDbPath = '', unsubSet = new Set()) {
+  const cleanBlob = String(creatorText || '').toLowerCase().replace(/[^a-z0-9\s'-]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!cleanBlob || !masterDbPath) return null;
+  if (isSuppressedEntity({ name: creatorText, company: creatorText }, unsubSet)) return null;
+  const { counts, byName } = getMasterNameIndex(masterDbPath);
+  const words = cleanBlob.split(' ').filter(Boolean);
+  for (let len = Math.min(3, words.length); len >= 2; len--) {
+    for (let i = 0; i <= words.length - len; i++) {
+      const candidate = words.slice(i, i + len).join(' ');
+      if (candidate.length < 7 || counts.get(candidate) !== 1) continue;
+      const c = byName.get(candidate);
+      const email = String(c?.email || '').trim().toLowerCase();
+      if (!email || !email.includes('@') || c.unsubscribed || c.quarantined || c.excluded || c.out_of_service_area) continue;
+      if (isSuppressedEntity({ email, name: c.name || '', company: c.brokerage || '' }, unsubSet)) continue;
+      return {
+        name: c.name,
+        first: c.first_name || String(c.name || '').split(' ')[0] || 'there',
+        brokerage: c.brokerage || 'Metro Atlanta Real Estate',
+        city: c.city || c.matched_city || 'Metro Atlanta',
+        email,
+        phone: c.phone || ''
+      };
+    }
+  }
+  return null;
+}
+
 export async function verifyRecord({ sourceUrl, email }) {
   let urlOk = false;
   let mxOk = !email;
-  try {
-    const res = await fetch(sourceUrl, {
-      method: 'GET',
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ForesightTruthVerifier/1.0)' },
-      signal: AbortSignal.timeout(9000)
-    });
-    urlOk = res.status >= 200 && res.status < 405;
-  } catch {}
-  if (email && email.includes('@')) {
+  let spfOk = !email;
+  let dmarcOk = !email;
+  if (sourceUrl && !isZillowDomain(sourceUrl)) {
     try {
-      const mx = await dns.resolveMx(email.split('@')[1]);
+      const res = await fetch(sourceUrl, {
+        method: 'GET',
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ForesightTruthVerifier/1.0)' },
+        signal: AbortSignal.timeout(9000)
+      });
+      urlOk = res.status >= 200 && res.status < 405;
+    } catch {}
+  }
+  if (email && email.includes('@')) {
+    const domain = email.split('@')[1].trim().toLowerCase();
+    try {
+      const mx = await dns.resolveMx(domain);
       mxOk = Array.isArray(mx) && mx.length > 0;
     } catch { mxOk = false; }
+    try {
+      const txt = await dns.resolveTxt(domain);
+      spfOk = txt.flat().some((s) => /v=spf1/i.test(s));
+    } catch { spfOk = false; }
+    try {
+      const dmarc = await dns.resolveTxt(`_dmarc.${domain}`);
+      dmarcOk = dmarc.flat().some((s) => /v=dmarc1/i.test(s));
+    } catch { dmarcOk = false; }
   }
-  return { urlOk, mxOk, verified: Boolean(urlOk && mxOk) };
+  return { urlOk, mxOk, spfOk, dmarcOk, verified: Boolean(urlOk && mxOk) };
 }
 
 export function sanitizeForTruth(text, truth) {

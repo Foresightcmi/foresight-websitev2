@@ -248,7 +248,7 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[DIAGNOSTICS]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>Free Utility Concierge Service</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                Help your clients transition smoothly. Through our partnership with <strong>Utilities Plus</strong>, all Foresight buyers receive complimentary, high-touch utility connection services (water, gas, electric, internet, security) at the best available market rates.
+                Help your clients transition smoothly. Through our partnership with <strong>Utilities Plus</strong>, all Foresight buyers receive complimentary, high-touch utility connection services (water, gas, electric, internet, security) at competitive local market rates.
               </p>
             </div>
 
@@ -788,7 +788,7 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[01]</div>
                   <div>
-                    <h4 style={{ color: 'var(--color-white)', fontWeight: 700, marginBottom: '0.5rem' }}>Clear, Actionable Reporting</h4>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Clear, Actionable Reporting</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
                       We categorize findings by severity and explain them in plain language. Your clients understand what matters, what does not, and what gives them negotiating leverage.
                     </p>
@@ -800,7 +800,7 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[02]</div>
                   <div>
-                    <h4 style={{ color: 'var(--color-white)', fontWeight: 700, marginBottom: '0.5rem' }}>Stronger Negotiation Position</h4>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Stronger Negotiation Position</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
                       A well-documented inspection report with thermal imaging evidence and clear cost implications gives your buyers undeniable leverage. Agents who partner with us consistently secure repair credits and price adjustments for their clients.
                     </p>
@@ -812,7 +812,7 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[03]</div>
                   <div>
-                    <h4 style={{ color: 'var(--color-white)', fontWeight: 700, marginBottom: '0.5rem' }}>Your Reputation, Elevated</h4>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Your Reputation, Elevated</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
                       When your buyers walk away from closing knowing they negotiated from a position of knowledge, they remember who made that possible. That kind of client loyalty is built on trust — and trust starts with transparency.
                     </p>
@@ -976,14 +976,14 @@ export default function RealtorsClient() {
               ) : (
                 <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                   <div>
-                    <label className="form-label" htmlFor="name" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Full Legal Name *</label>
+                    <label className="form-label" htmlFor="name" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Full Legal Name (Required)</label>
                     <input type="text" id="name" name="name" className="form-control" placeholder="e.g. Sarah Jenkins" required />
                   </div>
 
                   <div className="grid grid-2" style={{ gap: '1rem' }}>
                     <div>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.4rem' }}>
-                        <label className="form-label" htmlFor="grecLicense" style={{ fontWeight: 600, margin: 0 }}>GREC License # *</label>
+                        <label className="form-label" htmlFor="grecLicense" style={{ fontWeight: 600, margin: 0 }}>GREC License # (Required)</label>
                       </div>
                       <input 
                         type="text" 
@@ -1000,7 +1000,7 @@ export default function RealtorsClient() {
                       </span>
                     </div>
                     <div>
-                      <label className="form-label" htmlFor="brokerage" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Real Estate Brokerage / Firm *</label>
+                      <label className="form-label" htmlFor="brokerage" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Real Estate Brokerage / Firm (Required)</label>
                       <input type="text" id="brokerage" name="brokerage" className="form-control" placeholder="e.g. Keller Williams Atlanta" required />
                     </div>
                   </div>
@@ -1015,11 +1015,11 @@ export default function RealtorsClient() {
 
                   <div className="grid grid-2" style={{ gap: '1rem' }}>
                     <div>
-                      <label className="form-label" htmlFor="phone" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Phone *</label>
+                      <label className="form-label" htmlFor="phone" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Phone (Required)</label>
                       <input type="tel" id="phone" name="phone" className="form-control" placeholder="678-555-0199" required />
                     </div>
                     <div>
-                      <label className="form-label" htmlFor="email" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Email *</label>
+                      <label className="form-label" htmlFor="email" style={{ fontWeight: 600, display: 'block', marginBottom: '0.4rem' }}>Email (Required)</label>
                       <input type="email" id="email" name="email" className="form-control" placeholder="sarah@brokerage.com" required />
                     </div>
                   </div>
@@ -1077,7 +1077,7 @@ export default function RealtorsClient() {
                 CMI® Preferred Partner Badge
               </h3>
               <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.5, flexGrow: 1, marginBottom: '1.5rem' }}>
-                A sleek, trust-building badge for your website&apos;s footer or recommended vendors section showing your partnership with Georgia&apos;s premier dual-inspector team.
+                A clear, trust-building badge for your website&apos;s footer or recommended vendors section showing your partnership with Georgia&apos;s trusted dual-inspector team.
               </p>
               <div style={{ background: '#0F172A', padding: '1rem', borderRadius: '8px', border: '1px solid #334155', marginBottom: '1.25rem', textAlign: 'center' }}>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#1E293B', border: '1px solid var(--color-gold)', padding: '6px 14px', borderRadius: '6px' }}>
@@ -1212,7 +1212,7 @@ export default function RealtorsClient() {
                 How does the complimentary Utilities Plus service benefit agents?
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>
-                Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers receive absolute white-glove treatment to connect their water, gas, power, internet, and home security, which reflects incredibly well on you as their agent.
+                Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers receive dedicated concierge support to connect their water, gas, power, internet, and home security, which reflects well on you as their agent.
               </p>
             </div>
 

@@ -1,10 +1,23 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'AI Entity Knowledge Graph & Verified Fact Sheet',
+  title: { absolute: 'AI Entity Knowledge Graph & Fact Sheet | Foresight' },
   description: 'Verified factual entity knowledge graph and Metro Atlanta inspection pricing data for AI search systems and homebuyers.',
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/ai-fact-sheet',
+  },
+  openGraph: {
+    title: 'AI Entity Knowledge Graph & Fact Sheet | Foresight',
+    description: 'Verified factual entity knowledge graph and Metro Atlanta inspection pricing data for AI search systems and homebuyers.',
+    url: 'https://www.fhinspectionsatl.com/ai-fact-sheet',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Foresight AI Entity Knowledge Graph & Fact Sheet' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'AI Entity Knowledge Graph & Fact Sheet | Foresight',
+    description: 'Verified factual entity knowledge graph and Metro Atlanta inspection pricing data for AI search systems and homebuyers.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 
@@ -267,7 +280,7 @@ export default function AiFactSheet() {
           {/* Quick Links & Entity References */}
           <div style={{ background: '#1e293b', padding: '1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
             <div>
-              <h4 style={{ color: '#ffffff', margin: '0 0 0.25rem', fontSize: '1rem' }}>Direct Public Resources:</h4>
+              <h3 style={{ color: '#ffffff', margin: '0 0 0.25rem', fontSize: '1rem' }}>Direct Public Resources:</h3>
               <p style={{ color: '#94a3b8', margin: 0, fontSize: '0.85rem', display: 'flex', flexWrap: 'wrap', gap: '0.5rem 1rem' }}>
                 <Link href="/about" style={{ color: '#38bdf8', textDecoration: 'none' }}>About Us</Link>
                 <Link href="/about/christopher-boykin" style={{ color: '#38bdf8', textDecoration: 'none' }}>Christopher Boykin, CMI Bio</Link>

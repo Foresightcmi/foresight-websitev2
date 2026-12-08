@@ -1,0 +1,198 @@
+{
+  "sentEmails": [
+    "info@expertise.com",
+    "contact@homeinspectioninsider.com",
+    "support@profindr.com",
+    "celena@cliragroup.com",
+    "kjones1@kw.com",
+    "maxine@maxineyoungrealestate.com",
+    "jess@dwelli.com",
+    "info@bobbywessrealestate.com",
+    "donnasears@ymail.com",
+    "cortney@cortneysellsatlanta.com",
+    "mlasalle@remax.net",
+    "listings@enterarealty.com",
+    "homes@markspain.com",
+    "afunna@live.com",
+    "carrie@localrealtyga.com",
+    "airvin@norluxerealty.com",
+    "jjones@soldbyjones.com",
+    "jason@rootedregroup.com",
+    "info@justinlandisgroup.com",
+    "brenda@rysehomes.com",
+    "tary@homesbytary.com",
+    "sananeyazi@acepremiergroup.com",
+    "lucas.carter@cbrealty.com",
+    "tanya.pickens@opendoor.com"
+  ],
+  "history": [
+    {
+      "to": "info@expertise.com",
+      "kind": "directory_citation",
+      "messageId": "<90cfcaf0-c139-c5d1-abca-47337df7a7b3@foresightcmi.com>",
+      "sentAt": "2026-11-24T14:20:23.786Z",
+      "source_url": "https://expertise.com/contact"
+    },
+    {
+      "to": "contact@homeinspectioninsider.com",
+      "kind": "directory_citation",
+      "messageId": "<becb660a-7ecd-b9a7-a975-a8da39cb09d5@foresightcmi.com>",
+      "sentAt": "2026-11-24T14:20:43.945Z",
+      "source_url": "https://homeinspectioninsider.com/contact"
+    },
+    {
+      "to": "support@profindr.com",
+      "kind": "directory_citation",
+      "messageId": "<afc807ec-0b0f-a13f-d81d-de909432754c@foresightcmi.com>",
+      "sentAt": "2026-11-24T14:21:03.956Z",
+      "source_url": "https://profindr.com/contact"
+    },
+    {
+      "to": "celena@cliragroup.com",
+      "kind": "brokerage_resource",
+      "messageId": "<c65c3514-b3ec-75f5-3de7-4d47d2e57aee@foresightcmi.com>",
+      "sentAt": "2026-11-24T14:21:24.071Z",
+      "source_url": "https://cliragroup.com"
+    },
+    {
+      "to": "kjones1@kw.com",
+      "kind": "brokerage_resource",
+      "messageId": "<1751521c-9434-f4a7-88dc-758e792db8f1@foresightcmi.com>",
+      "sentAt": "2026-11-25T14:20:24.210Z",
+      "source_url": "https://kw.com"
+    },
+    {
+      "to": "maxine@maxineyoungrealestate.com",
+      "kind": "brokerage_resource",
+      "messageId": "<ce63baef-505f-bcb7-9133-93c91787445a@foresightcmi.com>",
+      "sentAt": "2026-11-25T14:20:45.944Z",
+      "source_url": "https://maxineyoungrealestate.com"
+    },
+    {
+      "to": "jess@dwelli.com",
+      "kind": "brokerage_resource",
+      "messageId": "<53093b06-474c-ef52-b54d-40102ee779f8@foresightcmi.com>",
+      "sentAt": "2026-11-25T14:21:05.979Z",
+      "source_url": "https://dwelli.com"
+    },
+    {
+      "to": "info@bobbywessrealestate.com",
+      "kind": "brokerage_resource",
+      "messageId": "<30f103e1-3b6a-0871-a966-860df3d94a23@foresightcmi.com>",
+      "sentAt": "2026-11-25T14:21:25.943Z",
+      "source_url": "https://bobbywessrealestate.com"
+    },
+    {
+      "to": "donnasears@ymail.com",
+      "kind": "brokerage_resource",
+      "messageId": "<e47e27e3-96e1-d8e4-0a19-2bde70f800c8@foresightcmi.com>",
+      "sentAt": "2026-11-30T14:49:00.059Z",
+      "source_url": "https://ymail.com"
+    },
+    {
+      "to": "cortney@cortneysellsatlanta.com",
+      "kind": "brokerage_resource",
+      "messageId": "<6a09b881-3aea-dc45-ab49-4101c5b7bf0c@foresightcmi.com>",
+      "sentAt": "2026-11-30T14:49:20.168Z",
+      "source_url": "https://cortneysellsatlanta.com"
+    },
+    {
+      "to": "mlasalle@remax.net",
+      "kind": "brokerage_resource",
+      "messageId": "<d77ba5a3-82f7-076f-004b-6a057e7b4cea@foresightcmi.com>",
+      "sentAt": "2026-11-30T14:49:40.155Z",
+      "source_url": "https://remax.net"
+    },
+    {
+      "to": "listings@enterarealty.com",
+      "kind": "brokerage_resource",
+      "messageId": "<219cc8d8-bae3-b0c7-9446-bb43f3c231ad@foresightcmi.com>",
+      "sentAt": "2026-11-30T14:50:00.297Z",
+      "source_url": "https://enterarealty.com"
+    },
+    {
+      "to": "homes@markspain.com",
+      "kind": "brokerage_resource",
+      "messageId": "<7a09c044-62e5-59c5-e4a6-cc7cb9732d57@foresightcmi.com>",
+      "sentAt": "2026-12-02T14:20:29.242Z",
+      "source_url": "https://markspain.com"
+    },
+    {
+      "to": "afunna@live.com",
+      "kind": "brokerage_resource",
+      "messageId": "<35ea2608-2dba-aeb9-8149-1cd0971011cb@foresightcmi.com>",
+      "sentAt": "2026-12-02T14:20:50.019Z",
+      "source_url": "https://live.com"
+    },
+    {
+      "to": "carrie@localrealtyga.com",
+      "kind": "brokerage_resource",
+      "messageId": "<c6a94d60-cdb5-b30f-c1c4-73339a45d93f@foresightcmi.com>",
+      "sentAt": "2026-12-02T14:21:10.067Z",
+      "source_url": "https://localrealtyga.com"
+    },
+    {
+      "to": "airvin@norluxerealty.com",
+      "kind": "brokerage_resource",
+      "messageId": "<828baaa9-3602-6cb1-48b5-f7afce7cf816@foresightcmi.com>",
+      "sentAt": "2026-12-02T14:21:29.931Z",
+      "source_url": "https://norluxerealty.com"
+    },
+    {
+      "to": "jjones@soldbyjones.com",
+      "kind": "brokerage_resource",
+      "messageId": "<c4ae62e0-0425-2d87-9762-c6ab4b753716@foresightcmi.com>",
+      "sentAt": "2026-12-04T14:21:36.493Z",
+      "source_url": "https://soldbyjones.com"
+    },
+    {
+      "to": "jason@rootedregroup.com",
+      "kind": "brokerage_resource",
+      "messageId": "<0eef92f3-f0b3-8fd5-df1d-2417a921a999@foresightcmi.com>",
+      "sentAt": "2026-12-04T14:21:56.648Z",
+      "source_url": "https://rootedregroup.com"
+    },
+    {
+      "to": "info@justinlandisgroup.com",
+      "kind": "brokerage_resource",
+      "messageId": "<6badda1e-3ca6-95b9-da52-cc09c245e0a7@foresightcmi.com>",
+      "sentAt": "2026-12-04T14:22:16.645Z",
+      "source_url": "https://justinlandisgroup.com"
+    },
+    {
+      "to": "brenda@rysehomes.com",
+      "kind": "brokerage_resource",
+      "messageId": "<f36f0ce3-a2d2-c92a-fc92-5215104c677b@foresightcmi.com>",
+      "sentAt": "2026-12-04T14:22:36.636Z",
+      "source_url": "https://rysehomes.com"
+    },
+    {
+      "to": "tary@homesbytary.com",
+      "kind": "brokerage_resource",
+      "messageId": "<8ca879fc-30a2-8723-dc96-3a877ac88c0c@foresightcmi.com>",
+      "sentAt": "2026-12-07T14:20:26.664Z",
+      "source_url": "https://homesbytary.com"
+    },
+    {
+      "to": "sananeyazi@acepremiergroup.com",
+      "kind": "brokerage_resource",
+      "messageId": "<e31282be-bc38-bfc6-108e-a2d706418225@foresightcmi.com>",
+      "sentAt": "2026-12-07T14:20:46.593Z",
+      "source_url": "https://acepremiergroup.com"
+    },
+    {
+      "to": "lucas.carter@cbrealty.com",
+      "kind": "brokerage_resource",
+      "messageId": "<38824950-8140-92dc-c650-4d1735d1c2a7@foresightcmi.com>",
+      "sentAt": "2026-12-07T14:21:06.449Z",
+      "source_url": "https://cbrealty.com"
+    },
+    {
+      "to": "tanya.pickens@opendoor.com",
+      "kind": "brokerage_resource",
+      "messageId": "<ae12a426-d165-d694-ec76-5f35fe76f4fc@foresightcmi.com>",
+      "sentAt": "2026-12-07T14:21:26.208Z",
+      "source_url": "https://opendoor.com"
+    }
+  ]
+}

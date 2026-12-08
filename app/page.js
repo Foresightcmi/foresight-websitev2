@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import dynamic from 'next/dynamic';
+import { preload } from 'react-dom';
 import ProcessSteps from './components/ProcessSteps';
 import LatestPosts from './components/LatestPosts';
 import VslTriggerButton from './components/VslTriggerButton';
@@ -53,16 +54,34 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/Logopng.png',
-        width: 800,
-        height: 600,
-        alt: 'Foresight Home Inspections Logo',
+        url: 'https://www.fhinspectionsatl.com/opengraph-image',
+        width: 1200,
+        height: 630,
+        alt: 'Foresight Home Inspections — Two Certified Inspectors on Every Job in Metro Atlanta',
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Foresight Home Inspections | Two Inspectors on Every Job',
+    description: 'Atlanta home inspections led by a Certified Master Inspector®. Two inspectors. Up to $35,000 in warranty & guarantee protection included. Serving Metro Atlanta and surrounding North Georgia.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 
 export default function Home() {
+  preload('/images/luxury-home-mobile.webp', {
+    as: 'image',
+    type: 'image/webp',
+    media: '(max-width: 640px)',
+    fetchPriority: 'high',
+  });
+  preload('/images/luxury-home.webp', {
+    as: 'image',
+    type: 'image/webp',
+    media: '(min-width: 641px)',
+    fetchPriority: 'high',
+  });
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -1231,7 +1250,7 @@ export default function Home() {
               />
               <div style={{ marginTop: '1.25rem' }}>
                 <a
-                  href="http://www.inspectorseek.com/"
+                  href="https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-gold"

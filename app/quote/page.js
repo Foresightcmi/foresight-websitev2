@@ -8,9 +8,17 @@ export const metadata = {
   keywords: ['home inspection cost calculator', 'home inspection cost calculator Atlanta', 'home inspection price quote Georgia', 'Atlanta home inspector cost', 'instant home inspection quote'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
-    title: 'Home Inspection Cost Calculator & Quote Atlanta GA | Foresight',
+    title: 'Atlanta Home Inspection Quote Calculator | From $345',
     description: 'Calculate your exact home inspection cost in 30 seconds. Two certified inspectors on every job from $345.',
     url: 'https://www.fhinspectionsatl.com/quote',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Atlanta Home Inspection Quote Calculator' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Atlanta Home Inspection Quote Calculator | From $345',
+    description: 'Calculate your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos). 2 certified inspectors, thermal & 4K drones included!',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 

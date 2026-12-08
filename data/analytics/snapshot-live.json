@@ -1,6 +1,7 @@
 {
-  "retrievedAt": "2026-10-28T18:28:01.104Z",
+  "retrievedAt": "2026-11-22T09:03:55.612Z",
   "propertyId": "342062426",
+  "clockDriftSeconds": 17182,
   "kpis": {
     "dimensionHeaders": [
       {
@@ -38,19 +39,19 @@
         ],
         "metricValues": [
           {
-            "value": "851"
+            "value": "178"
           },
           {
-            "value": "887"
+            "value": "200"
           },
           {
-            "value": "1329"
+            "value": "266"
           },
           {
-            "value": "37.329142520856827"
+            "value": "54.487290505000004"
           },
           {
-            "value": "0.59526493799323565"
+            "value": "0.77"
           }
         ]
       },
@@ -62,19 +63,19 @@
         ],
         "metricValues": [
           {
-            "value": "332"
+            "value": "114"
           },
           {
-            "value": "370"
+            "value": "139"
           },
           {
-            "value": "467"
+            "value": "210"
           },
           {
-            "value": "68.527843143243246"
+            "value": "144.69697702158274"
           },
           {
-            "value": "0.79729729729729726"
+            "value": "0.5539568345323741"
           }
         ]
       }
@@ -121,13 +122,13 @@
         ],
         "metricValues": [
           {
-            "value": "1430"
+            "value": "681"
           },
           {
-            "value": "1374"
+            "value": "666"
           },
           {
-            "value": "1968"
+            "value": "744"
           }
         ]
       },
@@ -142,55 +143,13 @@
         ],
         "metricValues": [
           {
-            "value": "204"
+            "value": "159"
           },
           {
             "value": "108"
           },
           {
-            "value": "420"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "AI Assistant"
-          },
-          {
-            "value": "chatgpt.com / ai-assistant"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "31"
-          },
-          {
-            "value": "25"
-          },
-          {
-            "value": "50"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Organic Search"
-          },
-          {
-            "value": "bing / organic"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "15"
-          },
-          {
-            "value": "12"
-          },
-          {
-            "value": "30"
+            "value": "352"
           }
         ]
       },
@@ -205,13 +164,34 @@
         ],
         "metricValues": [
           {
-            "value": "10"
+            "value": "29"
           },
           {
             "value": "1"
           },
           {
-            "value": "14"
+            "value": "66"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "AI Assistant"
+          },
+          {
+            "value": "chatgpt.com / ai-assistant"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "22"
+          },
+          {
+            "value": "18"
+          },
+          {
+            "value": "43"
           }
         ]
       },
@@ -226,23 +206,44 @@
         ],
         "metricValues": [
           {
-            "value": "5"
+            "value": "13"
           },
           {
-            "value": "5"
+            "value": "13"
           },
           {
-            "value": "6"
+            "value": "13"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Unassigned"
+            "value": "Organic Search"
           },
           {
-            "value": "(not set)"
+            "value": "bing / organic"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "12"
+          },
+          {
+            "value": "10"
+          },
+          {
+            "value": "22"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Organic Search"
+          },
+          {
+            "value": "yahoo / organic"
           }
         ],
         "metricValues": [
@@ -253,7 +254,7 @@
             "value": "4"
           },
           {
-            "value": "6"
+            "value": "10"
           }
         ]
       },
@@ -274,17 +275,17 @@
             "value": "3"
           },
           {
-            "value": "14"
+            "value": "4"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Organic Search"
+            "value": "Organic Social"
           },
           {
-            "value": "yahoo / organic"
+            "value": "m.facebook.com / referral"
           }
         ],
         "metricValues": [
@@ -295,7 +296,7 @@
             "value": "3"
           },
           {
-            "value": "12"
+            "value": "3"
           }
         ]
       },
@@ -316,38 +317,17 @@
             "value": "2"
           },
           {
-            "value": "7"
+            "value": "5"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Referral"
+            "value": "Organic Social"
           },
           {
-            "value": "link.edgepilot.com / referral"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          },
-          {
-            "value": "2"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Referral"
-          },
-          {
-            "value": "gbc-word-edit.officeapps.live.com / referral"
+            "value": "ig / social"
           }
         ],
         "metricValues": [
@@ -359,6 +339,27 @@
           },
           {
             "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Unassigned"
+          },
+          {
+            "value": "(not set)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
           }
         ]
       }
@@ -397,27 +398,6 @@
       {
         "dimensionValues": [
           {
-            "value": "Home Inspection Cost Calculator & Quote Atlanta GA | $345 | Foresight"
-          },
-          {
-            "value": "/quote"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "360"
-          },
-          {
-            "value": "322"
-          },
-          {
-            "value": "4038"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
             "value": "Atlanta, GA Home Inspection & Certified Home Inspectors | $345"
           },
           {
@@ -426,44 +406,23 @@
         ],
         "metricValues": [
           {
-            "value": "244"
+            "value": "254"
           },
           {
-            "value": "198"
+            "value": "156"
           },
           {
-            "value": "3057"
+            "value": "5994"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Atlanta Home Inspections | Certified Master Inspector® | Foresight"
+            "value": "Home Inspection Cost Calculator & Quote Atlanta GA | $345 | Foresight"
           },
           {
-            "value": "/"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "208"
-          },
-          {
-            "value": "181"
-          },
-          {
-            "value": "1913"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Live Concierge Consultation | Christopher Boykin CMI® | Foresight | Foresight"
-          },
-          {
-            "value": "/concierge"
+            "value": "/quote"
           }
         ],
         "metricValues": [
@@ -471,52 +430,10 @@
             "value": "187"
           },
           {
-            "value": "180"
+            "value": "173"
           },
           {
-            "value": "175"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Home Inspection Service Areas Atlanta | 87 Cities | Foresight | Foresight"
-          },
-          {
-            "value": "/service-areas"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "183"
-          },
-          {
-            "value": "194"
-          },
-          {
-            "value": "1353"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Atlanta Home Inspections from $345 | 2 Inspectors | Foresight"
-          },
-          {
-            "value": "/"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "102"
-          },
-          {
-            "value": "60"
-          },
-          {
-            "value": "3548"
+            "value": "4333"
           }
         ]
       },
@@ -531,76 +448,13 @@
         ],
         "metricValues": [
           {
-            "value": "87"
+            "value": "58"
           },
           {
-            "value": "50"
+            "value": "44"
           },
           {
-            "value": "4715"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Georgia Due Diligence Defense & Repair Credit Negotiator | Foresight | Foresight"
-          },
-          {
-            "value": "/due-diligence"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "86"
-          },
-          {
-            "value": "85"
-          },
-          {
-            "value": "164"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Instant Home Inspection Quote Atlanta | Rates From $345 | Foresight"
-          },
-          {
-            "value": "/quote"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "77"
-          },
-          {
-            "value": "53"
-          },
-          {
-            "value": "6509"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Page Not Found | Foresight Home Inspections | Foresight"
-          },
-          {
-            "value": "/quote."
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "57"
-          },
-          {
-            "value": "59"
-          },
-          {
-            "value": "136"
+            "value": "3354"
           }
         ]
       },
@@ -615,34 +469,13 @@
         ],
         "metricValues": [
           {
-            "value": "45"
+            "value": "32"
           },
           {
-            "value": "30"
+            "value": "22"
           },
           {
-            "value": "2726"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Home Inspections in 163+ Metro Atlanta Cities | Foresight"
-          },
-          {
-            "value": "/service-areas"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "36"
-          },
-          {
-            "value": "29"
-          },
-          {
-            "value": "223"
+            "value": "516"
           }
         ]
       },
@@ -657,34 +490,34 @@
         ],
         "metricValues": [
           {
-            "value": "23"
+            "value": "22"
           },
           {
-            "value": "16"
+            "value": "17"
           },
           {
-            "value": "1761"
+            "value": "1486"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Home Inspection Guides & Expert Tips | Atlanta GA | Foresight"
+            "value": "Page Not Found | Foresight"
           },
           {
-            "value": "/blog"
+            "value": "/services/bmV3LWNvbn"
           }
         ],
         "metricValues": [
           {
-            "value": "15"
+            "value": "20"
+          },
+          {
+            "value": "16"
           },
           {
             "value": "7"
-          },
-          {
-            "value": "1860"
           }
         ]
       },
@@ -699,86 +532,44 @@
         ],
         "metricValues": [
           {
+            "value": "20"
+          },
+          {
+            "value": "19"
+          },
+          {
+            "value": "1119"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Sample Written Inspection Reports & Checklist Atlanta GA | Foresight"
+          },
+          {
+            "value": "/samples"
+          }
+        ],
+        "metricValues": [
+          {
             "value": "15"
           },
           {
-            "value": "11"
+            "value": "9"
           },
           {
-            "value": "491"
+            "value": "475"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Home Inspection Atlanta GA | 2 Certified Inspectors | $345"
+            "value": "Home Inspection Guides & Expert Tips | Atlanta GA | Foresight"
           },
           {
-            "value": "/service-areas/atlanta"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "13"
-          },
-          {
-            "value": "10"
-          },
-          {
-            "value": "45"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Home Inspection Cumming GA | 2 Certified Inspectors | $345"
-          },
-          {
-            "value": "/service-areas/cumming"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "11"
-          },
-          {
-            "value": "10"
-          },
-          {
-            "value": "40"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Foresight SEO & Rankings Command Center | Loop Engineering | Foresight"
-          },
-          {
-            "value": "/dashboard"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "10"
-          },
-          {
-            "value": "4"
-          },
-          {
-            "value": "1123"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Home Inspection Decatur GA | 2 Certified Inspectors | $345"
-          },
-          {
-            "value": "/service-areas/decatur"
+            "value": "/blog"
           }
         ],
         "metricValues": [
@@ -789,17 +580,38 @@
             "value": "8"
           },
           {
-            "value": "30"
+            "value": "303"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Home Inspection Roswell GA | 2 Certified Inspectors | $345"
+            "value": "Home Inspection Service Areas Atlanta | 87 Cities | Foresight"
           },
           {
-            "value": "/service-areas/roswell"
+            "value": "/service-areas"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "10"
+          },
+          {
+            "value": "9"
+          },
+          {
+            "value": "298"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Home Inspection Repair Credit Calculator Atlanta GA | Foresight"
+          },
+          {
+            "value": "/repair-credit-calculator"
           }
         ],
         "metricValues": [
@@ -807,15 +619,204 @@
             "value": "9"
           },
           {
+            "value": "6"
+          },
+          {
+            "value": "325"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Atlanta, GA Inspection Guide: Local Risks & Services"
+          },
+          {
+            "value": "/service-areas/atlanta"
+          }
+        ],
+        "metricValues": [
+          {
             "value": "8"
           },
           {
-            "value": "32"
+            "value": "7"
+          },
+          {
+            "value": "322"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Sewer Scope Camera Inspection Atlanta GA | HD Pipe Inspection | Foresight"
+          },
+          {
+            "value": "/services/sewer-scope-inspection"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "184"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "DeKalb County Low-Flow Compliance Inspection | Foresight Home Inspections | Foresight"
+          },
+          {
+            "value": "/service-areas/dekalb-county-compliance"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "6"
+          },
+          {
+            "value": "6"
+          },
+          {
+            "value": "84"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Mold Testing and Indoor Air Quality in Atlanta: The Complete 2026 Field Guide | Foresight"
+          },
+          {
+            "value": "/blog/mold-testing-atlanta-indoor-air-quality-inspection-guide"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "6"
+          },
+          {
+            "value": "6"
+          },
+          {
+            "value": "487"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "New Construction Inspection Atlanta GA | From $400 | Foresight"
+          },
+          {
+            "value": "/services/new-construction-inspection"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "6"
+          },
+          {
+            "value": "3"
+          },
+          {
+            "value": "567"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "4.8★ Home Inspection Douglasville, GA | From $345 (2-CMI)"
+          },
+          {
+            "value": "/services/buyer-inspection/douglasville"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "EIFS Synthetic Stucco Inspection Atlanta GA | Moisture Scan | Foresight"
+          },
+          {
+            "value": "/defects/stucco-eifs-moisture-inspection"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "459"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Home Inspection Field Videos & Systems Evaluations | Foresight Home Inspections | Foresight"
+          },
+          {
+            "value": "/videos"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "1"
+          },
+          {
+            "value": "164"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Polybutylene Piping in Metro Atlanta Homes: The Ticking Time Bomb Insurers Refuse to Cover [2026 Guide] | Foresight"
+          },
+          {
+            "value": "/blog/polybutylene-piping-atlanta-home-inspection-insurance-guide"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "4"
+          },
+          {
+            "value": "709"
           }
         ]
       }
     ],
-    "rowCount": 637,
+    "rowCount": 508,
     "metadata": {
       "currencyCode": "USD",
       "timeZone": "America/New_York"
@@ -859,94 +860,10 @@
         ],
         "metricValues": [
           {
-            "value": "416"
+            "value": "336"
           },
           {
-            "value": "417"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "San Jose"
-          },
-          {
-            "value": "California"
-          },
-          {
-            "value": "United States"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "206"
-          },
-          {
-            "value": "207"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "(not set)"
-          },
-          {
-            "value": "Virginia"
-          },
-          {
-            "value": "United States"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "205"
-          },
-          {
-            "value": "205"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Moses Lake"
-          },
-          {
-            "value": "Washington"
-          },
-          {
-            "value": "United States"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "198"
-          },
-          {
-            "value": "197"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Des Moines"
-          },
-          {
-            "value": "Iowa"
-          },
-          {
-            "value": "United States"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "176"
-          },
-          {
-            "value": "178"
+            "value": "336"
           }
         ]
       },
@@ -964,10 +881,73 @@
         ],
         "metricValues": [
           {
-            "value": "68"
+            "value": "54"
           },
           {
-            "value": "114"
+            "value": "71"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Moses Lake"
+          },
+          {
+            "value": "Washington"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "53"
+          },
+          {
+            "value": "53"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Des Moines"
+          },
+          {
+            "value": "Iowa"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "45"
+          },
+          {
+            "value": "45"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "(not set)"
+          },
+          {
+            "value": "Virginia"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "42"
+          },
+          {
+            "value": "42"
           }
         ]
       },
@@ -977,49 +957,7 @@
             "value": "San Jose"
           },
           {
-            "value": "San Jose Province"
-          },
-          {
-            "value": "Costa Rica"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "18"
-          },
-          {
-            "value": "70"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Singapore"
-          },
-          {
-            "value": ""
-          },
-          {
-            "value": "Singapore"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "35"
-          },
-          {
-            "value": "35"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "(not set)"
-          },
-          {
-            "value": "(not set)"
+            "value": "California"
           },
           {
             "value": "United States"
@@ -1027,10 +965,10 @@
         ],
         "metricValues": [
           {
-            "value": "24"
+            "value": "42"
           },
           {
-            "value": "28"
+            "value": "42"
           }
         ]
       },
@@ -1051,28 +989,7 @@
             "value": "6"
           },
           {
-            "value": "20"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Toronto"
-          },
-          {
-            "value": "Ontario"
-          },
-          {
-            "value": "Canada"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "18"
-          },
-          {
-            "value": "19"
+            "value": "32"
           }
         ]
       },
@@ -1082,18 +999,18 @@
             "value": "(not set)"
           },
           {
-            "value": "Georgia"
+            "value": "(not set)"
           },
           {
-            "value": "United States"
+            "value": "Singapore"
           }
         ],
         "metricValues": [
           {
-            "value": "4"
+            "value": "29"
           },
           {
-            "value": "13"
+            "value": "29"
           }
         ]
       },
@@ -1111,10 +1028,31 @@
         ],
         "metricValues": [
           {
-            "value": "11"
+            "value": "21"
           },
           {
-            "value": "11"
+            "value": "21"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "(not set)"
+          },
+          {
+            "value": "(not set)"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "14"
+          },
+          {
+            "value": "15"
           }
         ]
       },
@@ -1132,10 +1070,31 @@
         ],
         "metricValues": [
           {
-            "value": "9"
+            "value": "12"
           },
           {
-            "value": "9"
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Panama City"
+          },
+          {
+            "value": "(not set)"
+          },
+          {
+            "value": "Panama"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "12"
           }
         ]
       },
@@ -1152,18 +1111,18 @@
           }
         ],
         "metricValues": [
-          {
-            "value": "6"
-          },
           {
             "value": "8"
+          },
+          {
+            "value": "10"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Johns Creek"
+            "value": "(not set)"
           },
           {
             "value": "Georgia"
@@ -1177,14 +1136,14 @@
             "value": "7"
           },
           {
-            "value": "7"
+            "value": "9"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Buford"
+            "value": "Dunwoody"
           },
           {
             "value": "Georgia"
@@ -1195,38 +1154,17 @@
         ],
         "metricValues": [
           {
-            "value": "4"
+            "value": "3"
           },
           {
-            "value": "7"
+            "value": "9"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "Independence"
-          },
-          {
-            "value": "Kansas"
-          },
-          {
-            "value": "United States"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "6"
-          },
-          {
-            "value": "6"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Sandy Springs"
+            "value": "McDonough"
           },
           {
             "value": "Georgia"
@@ -1237,10 +1175,10 @@
         ],
         "metricValues": [
           {
-            "value": "5"
+            "value": "6"
           },
           {
-            "value": "6"
+            "value": "7"
           }
         ]
       },
@@ -1258,15 +1196,508 @@
         ],
         "metricValues": [
           {
-            "value": "5"
+            "value": "6"
+          },
+          {
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Johns Creek"
+          },
+          {
+            "value": "Georgia"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
           },
           {
             "value": "5"
           }
         ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": ""
+          },
+          {
+            "value": "Virginia"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Forest City"
+          },
+          {
+            "value": "North Carolina"
+          },
+          {
+            "value": "United States"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "4"
+          }
+        ]
       }
     ],
-    "rowCount": 144,
+    "rowCount": 120,
+    "metadata": {
+      "currencyCode": "USD",
+      "timeZone": "America/New_York"
+    },
+    "kind": "analyticsData#runReport"
+  },
+  "conversionEvents": {
+    "dimensionHeaders": [
+      {
+        "name": "eventName"
+      },
+      {
+        "name": "sessionSourceMedium"
+      },
+      {
+        "name": "sessionCampaignName"
+      }
+    ],
+    "metricHeaders": [
+      {
+        "name": "eventCount",
+        "type": "TYPE_INTEGER"
+      },
+      {
+        "name": "totalUsers",
+        "type": "TYPE_INTEGER"
+      }
+    ],
+    "rows": [
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "(direct) / (none)"
+          },
+          {
+            "value": "(direct)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "144"
+          },
+          {
+            "value": "134"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "google / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "76"
+          },
+          {
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "schedule_click"
+          },
+          {
+            "value": "google / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "59"
+          },
+          {
+            "value": "21"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "chatgpt.com / ai-assistant"
+          },
+          {
+            "value": "(ai-assistant)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "21"
+          },
+          {
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "phone_call_click"
+          },
+          {
+            "value": "google / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "15"
+          },
+          {
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "schedule_click"
+          },
+          {
+            "value": "(direct) / (none)"
+          },
+          {
+            "value": "(direct)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "10"
+          },
+          {
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "click_to_call"
+          },
+          {
+            "value": "google / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "9"
+          },
+          {
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "duckduckgo / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "gbp / post"
+          },
+          {
+            "value": "wk43"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "7"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "schedule_click"
+          },
+          {
+            "value": "chatgpt.com / ai-assistant"
+          },
+          {
+            "value": "(ai-assistant)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "5"
+          },
+          {
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "phone_call_click"
+          },
+          {
+            "value": "chatgpt.com / ai-assistant"
+          },
+          {
+            "value": "(ai-assistant)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "4"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "bing / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "click_to_call"
+          },
+          {
+            "value": "chatgpt.com / ai-assistant"
+          },
+          {
+            "value": "(ai-assistant)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "phone_call_click"
+          },
+          {
+            "value": "(direct) / (none)"
+          },
+          {
+            "value": "(direct)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "facebook.com / referral"
+          },
+          {
+            "value": "(referral)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "2"
+          },
+          {
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "click_to_call"
+          },
+          {
+            "value": "(direct) / (none)"
+          },
+          {
+            "value": "(direct)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "homeservicebase.com / referral"
+          },
+          {
+            "value": "business-profile"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "quote_calculated"
+          },
+          {
+            "value": "yahoo / organic"
+          },
+          {
+            "value": "(organic)"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "schedule_click"
+          },
+          {
+            "value": "gbp / post"
+          },
+          {
+            "value": "wk43"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          },
+          {
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "rowCount": 19,
     "metadata": {
       "currencyCode": "USD",
       "timeZone": "America/New_York"

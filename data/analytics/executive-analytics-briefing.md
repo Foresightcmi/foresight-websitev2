@@ -1,45 +1,81 @@
 # Executive Analytics Briefing | Foresight Home Inspections
-**Reporting Timestamp**: Thursday, October 29, 2026 (Synced from Oct 28 2:28 PM EST GA4 Snapshot)
-**Property ID**: `342062426` (`foresight home inspections` - GA4)
-**Live Stream Connection**: `100% OPERATIONAL` (Direct Google Analytics Data API)
+**Reporting Timestamp**: Sunday, November 22, 2026 at 4:03 AM (EST)
+**Property ID**: 342062426 (foresight home inspections - GA4)
+**Live Stream Connection**: 100% OPERATIONAL (Direct Google Analytics Data API)
 
 ---
 
 ## 1. Executive Performance Metrics (Last 7 Days vs Prior Period)
-- **Active Users**: **851 users** (`+156.3%` vs prior 7 days)
-- **Total Sessions**: **887 sessions** (`+139.7%` vs prior 7 days)
-- **Screen Page Views**: **1,329 views** (`+184.6%` vs prior 7 days)
-- **Bounce Rate**: **59.5%** (`-20.2%` improvement vs `79.7%` prior 7 days)
-- **Average Session Duration**: **37.3 seconds**
-- **High-Intent GA4 Conversion Telemetry (Last 28 Days)**:
-  - **`quote_calculated`**: **576 events** across **316 unique users** (`#1` interactive engagement hub)
-  - **Direct Phone Call Clicks**: **72 total calls** (`phone_call_click`: 45 + `click_to_call`: 27) across **18 prospective clients** (`24:1` call-to-form preference over `3` completed web forms / `13` form starts)
-  - **`schedule_click`**: **53 clicks** across **27 unique users**
-  - *(Ground-Truth Note: `data/leads.json` contains both organic web form submissions and pipeline deployment verification tests; GA4 `quote_calculated` and phone-call events are the primary uninflated buyer-intent signals).*
+- **Active Users**: **178 users** (+56.1% vs prior 7 days)
+- **Total Sessions**: **200 sessions** (+43.9% vs prior 7 days)
+- **Screen Page Views**: **266 views** (+26.7% vs prior 7 days)
+- **Average Session Duration**: **54 seconds**
+- **Verified Lead Inbound Pipeline**: **$5,125** across **8 qualified inquiries**
 
 ---
 
 ## 2. Real-Time Acquisition Channels & AI Citations (Last 28 Days)
-- **Direct** (`(direct) / (none)`): **1,430 sessions**, 1,374 active users *(includes cloud/crawler verification sessions)*
-- **Organic Search** (`google / organic`): **204 sessions**, 108 active users
-- **AI Search Citation** (`chatgpt.com / ai-assistant`): **31 sessions**, 25 active users
-- **Organic Search** (`bing / organic`): **15 sessions**, 12 active users
-- **Google Business Profile** (`gbp / post`): **10 sessions**, 1 active user
-- **Organic Social** (`facebook.com / referral`): **5 sessions**, 5 active users
-- **Other Search & Referrals**: `duckduckgo` (3), `yahoo` (3), `homeservicebase.com` (2), `link.edgepilot.com` (2)
+- **Direct** ((direct) / (none)): **681 sessions**, 666 active users
+- **Organic Search** (google / organic): **159 sessions**, 108 active users
+- **Unassigned** (gbp / post): **29 sessions**, 1 active users
+- **AI Assistant** (chatgpt.com / ai-assistant [AI Search Engine Citation]): **22 sessions**, 18 active users
+- **Organic Social** (facebook.com / referral): **13 sessions**, 13 active users
+- **Organic Search** (bing / organic): **12 sessions**, 10 active users
+- **Organic Search** (yahoo / organic): **4 sessions**, 4 active users
+- **Organic Search** (duckduckgo / organic): **3 sessions**, 3 active users
+- **Organic Social** (m.facebook.com / referral): **3 sessions**, 3 active users
+- **Referral** (homeservicebase.com / referral): **2 sessions**, 2 active users
+- **Organic Social** (ig / social): **1 sessions**, 1 active users
+- **Unassigned** ((not set)): **1 sessions**, 1 active users
 
 ---
 
-## 3. Top Visited Surfaces & 2026-10-29 Remediation
-1. **`/quote` (Instant Cost Calculator)**: **437 combined views** (`360` + `77`), **375 users**
-2. **`/` (Homepage)**: **554 combined views** (`244` + `208` + `102`), **198+ users**
-3. **`/concierge` (Live CMI® Consultation)**: **187 views**, **180 users**
-4. **`/service-areas` (87 Metro Atlanta Cities)**: **183 views**, **194 users**
-5. **`/services` (Services Hub)**: **87 views**, **50 users**
-6. **`/due-diligence` (Repair Credit Negotiator)**: **86 views**, **85 users**
-7. **`/quote.` (Trailing-Period 404 — RESCUED 2026-10-29)**: **57 views**, **59 users** -> Fixed via permanent `301` redirect to `/quote` in `next.config.mjs` (alongside trailing-punctuation guards and `13` duplicate `| Foresight | Foresight` `<title>` fixes).
+## 3. Top Visited Surfaces & High-Intent Routes
+1. **Atlanta, GA Home Inspection & Certified Home Inspectors | $345** (`/`): **254 views**, 156 users
+2. **Home Inspection Cost Calculator & Quote Atlanta GA | $345 | Foresight** (`/quote`): **187 views**, 173 users
+3. **Home Inspection Services Atlanta | Pricing From $295 | Foresight** (`/services`): **58 views**, 44 users
+4. **Realtor VIP Program | Home Inspector Atlanta | Foresight** (`/realtors`): **32 views**, 22 users
+5. **Meet Christopher Boykin CMI | Certified Master Inspector Atlanta | Foresight** (`/about`): **22 views**, 17 users
+6. **Page Not Found | Foresight** (`/services/bmV3LWNvbn`): **20 views**, 16 users
+7. **Schedule a Home Inspection Atlanta | Contact Us | Foresight** (`/contact`): **20 views**, 19 users
+8. **Sample Written Inspection Reports & Checklist Atlanta GA | Foresight** (`/samples`): **15 views**, 9 users
+9. **Home Inspection Guides & Expert Tips | Atlanta GA | Foresight** (`/blog`): **10 views**, 8 users
+10. **Home Inspection Service Areas Atlanta | 87 Cities | Foresight** (`/service-areas`): **10 views**, 9 users
 
 ---
 
-## 4. System Health & Autonomous Monitoring
-Dedicated GA4 service account (`ga4-analytics-reporter@lead-generation-tool-79c91.iam.gserviceaccount.com`) is operational and refreshes every Monday at 9:00 AM EST.
+## 4. Top Geographic Demand Hubs
+- **Singapore, (not set)** (Singapore): **336 sessions**
+- **Atlanta, Georgia** (United States): **71 sessions**
+- **Moses Lake, Washington** (United States): **53 sessions**
+- **Des Moines, Iowa** (United States): **45 sessions**
+- **(not set), Virginia** (United States): **42 sessions**
+- **San Jose, California** (United States): **42 sessions**
+- **Stonecrest, Georgia** (United States): **32 sessions**
+- **(not set), (not set)** (Singapore): **29 sessions**
+- **Flint Hill, Virginia** (United States): **21 sessions**
+- **(not set), (not set)** (United States): **15 sessions**
+
+---
+
+## 5. High-Intent Conversion Events by Source (Last 28 Days)
+- **quote_calculated** ((direct) / (none) | (direct)): **144 events** across 134 users
+- **quote_calculated** (google / organic | (organic)): **76 events** across 20 users
+- **schedule_click** (google / organic | (organic)): **59 events** across 21 users
+- **quote_calculated** (chatgpt.com / ai-assistant | (ai-assistant)): **21 events** across 5 users
+- **phone_call_click** (google / organic | (organic)): **15 events** across 7 users
+- **schedule_click** ((direct) / (none) | (direct)): **10 events** across 5 users
+- **click_to_call** (google / organic | (organic)): **9 events** across 7 users
+- **quote_calculated** (duckduckgo / organic | (organic)): **8 events** across 1 users
+- **quote_calculated** (gbp / post | wk43): **7 events** across 1 users
+- **schedule_click** (chatgpt.com / ai-assistant | (ai-assistant)): **5 events** across 4 users
+- **phone_call_click** (chatgpt.com / ai-assistant | (ai-assistant)): **4 events** across 2 users
+- **quote_calculated** (bing / organic | (organic)): **3 events** across 2 users
+- **click_to_call** (chatgpt.com / ai-assistant | (ai-assistant)): **2 events** across 2 users
+- **phone_call_click** ((direct) / (none) | (direct)): **2 events** across 1 users
+- **quote_calculated** (facebook.com / referral | (referral)): **2 events** across 2 users
+
+---
+
+## 6. System Health & Autonomous Monitoring
+The dedicated service account (`ga4-analytics-reporter@lead-generation-tool-79c91.iam.gserviceaccount.com`) is actively synchronized (OAuth server clock drift: 17182s). Scheduled background runs will automatically update this briefing every Monday at 9:00 AM EST.

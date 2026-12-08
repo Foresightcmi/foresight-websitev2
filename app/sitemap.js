@@ -69,23 +69,49 @@ export default async function sitemap() {
     { loc: '/terms', changefreq: 'yearly', priority: 0.3 }
   ];
   
-  const getDataModDate = (dataFileName, fallbackIso = '2026-11-16') => {
+  const normalizeIsoDate = (val) => {
+    if (!val) return null;
+    const s = String(val).trim();
+    const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (iso) return `${iso[1]}-${iso[2]}-${iso[3]}`;
+    const dotted = s.match(/^(\d{4})\.(\d{2})\.(\d{2})$/);
+    if (dotted) return `${dotted[1]}-${dotted[2]}-${dotted[3]}`;
+    const parsed = Date.parse(s);
+    if (!Number.isNaN(parsed)) return new Date(parsed).toISOString().split('T')[0];
+    return null;
+  };
+
+  const getDeterministicJsonDate = (dataFileName, fallbackIso = '2026-12-06') => {
     try {
       const fullPath = path.join(process.cwd(), 'data', dataFileName);
-      if (fs.existsSync(fullPath)) {
-        return fs.statSync(fullPath).mtime.toISOString().split('T')[0];
-      }
+      if (!fs.existsSync(fullPath)) return fallbackIso;
+      const parsed = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+      const candidates = [];
+      const collect = (obj) => {
+        if (!obj || typeof obj !== 'object') return;
+        for (const key of ['lastUpdated', 'retrieved_on', 'Last Refreshed', 'dateModified', 'syncedAt', 'date']) {
+          const d = normalizeIsoDate(obj[key]);
+          if (d) candidates.push(d);
+        }
+      };
+      if (Array.isArray(parsed)) parsed.forEach(collect);
+      else collect(parsed);
+      if (candidates.length > 0) return candidates.sort().at(-1);
     } catch {}
     return fallbackIso;
   };
 
-  const now = getDataModDate('truth.json', '2026-11-16');
-  const staticMod = '2026-11-16';
-  const defectsMod = getDataModDate('defects-pseo.json', now);
-  const comparisonsMod = getDataModDate('comparisons-pseo.json', now);
-  const neighborhoodsMod = getDataModDate('neighborhoods-pseo.json', now);
-  const countiesMod = getDataModDate('counties-pseo.json', now);
-  const colonyMod = getDataModDate('seo-colony-matrix.json', now);
+  const receiptMod = getDeterministicJsonDate('live-unison-sync-receipt.json', '2026-12-06');
+  const truthMod = getDeterministicJsonDate('truth.json', receiptMod);
+  const cityCensusMod = getDeterministicJsonDate('city-census-2024.json', receiptMod);
+  const countyCensusMod = getDeterministicJsonDate('county-census-2024.json', receiptMod);
+  const now = [receiptMod, truthMod, cityCensusMod].sort().at(-1);
+  const staticMod = now;
+  const defectsMod = getDeterministicJsonDate('defects-pseo.json', now);
+  const comparisonsMod = getDeterministicJsonDate('comparisons-pseo.json', now);
+  const neighborhoodsMod = getDeterministicJsonDate('neighborhoods-pseo.json', now);
+  const countiesMod = countyCensusMod;
+  const colonyMod = getDeterministicJsonDate('seo-colony-matrix.json', now);
   
   for (const page of staticPages) {
     routes.push({
@@ -102,9 +128,7 @@ export default async function sitemap() {
       const cities = JSON.parse(fs.readFileSync(CITIES_FILE, 'utf8'));
       for (const city of cities) {
         const slug = city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
-        const lastMod = city['Last Refreshed'] 
-          ? new Date(city['Last Refreshed']) 
-          : now;
+        const lastMod = normalizeIsoDate(city['Last Refreshed']) || cityCensusMod;
           
         routes.push({
           url: `${baseUrl}/service-areas/${slug}`,
@@ -123,9 +147,7 @@ export default async function sitemap() {
     try {
       const posts = JSON.parse(fs.readFileSync(POSTS_FILE, 'utf8'));
       for (const post of posts) {
-        const lastMod = post.date 
-          ? new Date(post.date) 
-          : now;
+        const lastMod = normalizeIsoDate(post.dateModified || post.date) || now;
           
         routes.push({
           url: `${baseUrl}/blog/${post.slug}`,
@@ -149,7 +171,7 @@ export default async function sitemap() {
       for (const service of services) {
         for (const city of cities) {
           const citySlug = city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
-          const lastMod = city['Last Refreshed'] ? new Date(city['Last Refreshed']) : now;
+          const lastMod = [normalizeIsoDate(city['Last Refreshed']), cityCensusMod].filter(Boolean).sort().at(-1) || now;
           routes.push({
             url: `${baseUrl}/services/${service.slug}/${citySlug}`,
             lastModified: lastMod,

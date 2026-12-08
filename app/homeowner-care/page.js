@@ -5,9 +5,9 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/homeowner-care`;
 
 export const metadata = {
-  title: 'Post-Closing Homeowner Care & 11-Month Warranty Hub | Foresight',
+  title: { absolute: 'Homeowner Care & 11-Month Warranty Hub | Foresight' },
   description:
-    'Metro Atlanta homeowner maintenance checklist, $35,000 combined protection guide ($10,000 Elite Master Warranty $0 deductible + $25,000 InterNACHI Honor Guarantee), Free Utilities Plus Setup, and Month-11 Builder Warranty Inspections From $345.',
+    'Metro Atlanta homeowner maintenance guide, $35,000 combined protection, Free Utilities Plus setup, and 11-Month Builder Warranty inspections from $345.',
   keywords: [
     'Atlanta homeowner maintenance checklist',
     '11 month builder warranty inspection Atlanta',
@@ -20,11 +20,19 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: 'Post-Closing Homeowner Care & 11-Month Warranty Hub | Foresight',
+    title: 'Homeowner Care & 11-Month Warranty Hub | Foresight',
     description:
       'Protect your Metro Atlanta investment after closing day with seasonal Piedmont clay & crawlspace maintenance, $35,000 combined protection, Free Utilities Plus setup, and Month-11 Builder Warranty evaluations From $345.',
     url: PAGE_URL,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Post-Closing Homeowner Care & 11-Month Warranty Hub' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Homeowner Care & 11-Month Warranty Hub | Foresight',
+    description:
+      'Metro Atlanta homeowner maintenance guide, $35,000 combined protection, Free Utilities Plus setup, and 11-Month Builder Warranty inspections from $345.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

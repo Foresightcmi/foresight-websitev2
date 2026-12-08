@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useEffect, useCallback } from 'react';
 import Link from 'next/link';
+import { parseMetroAtlantaListingInput } from '../../lib/listingUrlParser';
 
 const COUNTIES_DATA = {
   fulton: { name: 'Fulton County (Atlanta, Alpharetta, Sandy Springs, Roswell, Johns Creek)', radonZone: 1, radonRisk: 'Zone 1 (High > 4.0 pCi/L)', soil: 'Granite bedrock + expansive red clay' },
@@ -49,8 +50,22 @@ export default function RiskScannerClient() {
   const [dossierEmail, setDossierEmail] = useState('');
   const [dossierPhone, setDossierPhone] = useState('');
   const [dossierAddress, setDossierAddress] = useState('');
+  const [listingInput, setListingInput] = useState('');
+  const [listingMatchNote, setListingMatchNote] = useState('');
   const [dossierHp, setDossierHp] = useState('');
   const [dossierStatus, setDossierStatus] = useState('idle'); // idle, sending, sent, error
+
+  const applyListingInput = useCallback((val) => {
+    setListingInput(val);
+    const parsed = parseMetroAtlantaListingInput(val);
+    if (parsed.address) setDossierAddress(parsed.address);
+    if (parsed.county && COUNTIES_DATA[parsed.county]) {
+      setCounty(parsed.county);
+      setListingMatchNote(`Matched ${parsed.city ? `${parsed.city} -> ` : ''}${COUNTIES_DATA[parsed.county].name.split('(')[0].trim()}`);
+    } else {
+      setListingMatchNote('');
+    }
+  }, []);
 
   // Initialize from URL params if present
   useEffect(() => {
@@ -63,8 +78,9 @@ export default function RiskScannerClient() {
       if (p.get('sqft')) setSqft(Number(p.get('sqft')) || 2500);
       if (p.get('agent')) setAgentName(p.get('agent'));
       if (p.get('agentPhone')) setAgentPhone(p.get('agentPhone'));
+      if (p.get('prop')) applyListingInput(p.get('prop'));
     }
-  }, []);
+  }, [applyListingInput]);
 
   const countyInfo = COUNTIES_DATA[county] || COUNTIES_DATA.fulton;
 
@@ -120,7 +136,7 @@ export default function RiskScannerClient() {
         standard: 'U.S. CPSC Publication #516 (55x Fire Hazard Rating) / NEC Art. 310',
         description: 'Single-strand aluminum wiring expands at a higher thermal rate than copper, loosening connections at switches and outlets. Terminal oxidation causes resistive micro-arcing that can ignite structural wall framing.',
         exposure: '$2,500 – $6,500 (COPALUM / AlumiConn Pig-tailing or Rewiring)',
-        foresightProtocol: 'Every electrical breaker and junction box is scanned with infrared thermal radiometric thermal infrared to detect ∆T ≥ 15°F thermal anomalies.'
+        foresightProtocol: 'Every electrical breaker and junction box is scanned with a calibrated infrared thermal camera to detect ∆T ≥ 15°F thermal anomalies.'
       });
     } else if (year < 1990) {
       score += 20;
@@ -251,6 +267,19 @@ export default function RiskScannerClient() {
       });
     }
 
+    if (county === 'dekalb' && year < 1993) {
+      items.push({
+        id: 'dekalb-low-flow',
+        severity: 'high',
+        badge: 'UNINCORPORATED DEKALB CLOSING REQUIREMENT',
+        title: 'Unincorporated DeKalb County Low-Flow Plumbing Certificate Check',
+        standard: 'DeKalb County Code §25-228 (Verified by County Tax District)',
+        description: 'Resale homes built prior to 1993 located in unincorporated DeKalb County (verified strictly by County Tax District, not mailing city name) require a signed Low-Flow Plumbing Retrofit Certificate to transfer water service at closing.',
+        exposure: 'Call (678) 480-2110 for Quote (Same-Day Signed Certificate With Inspection)',
+        foresightProtocol: 'Authorized DeKalb County certifiers verify toilets, showerheads, and aerators onsite so water service transfers without closing table delays.'
+      });
+    }
+
     const clampedScore = Math.min(98, Math.max(15, score));
     let tier = {
       level: 'MODERATE',
@@ -264,7 +293,7 @@ export default function RiskScannerClient() {
         level: 'CRITICAL',
         color: '#EF4444',
         label: 'CRITICAL - High Defect Vulnerability & Life-Safety Exposure',
-        summary: 'Multiple high-liability building code hazards detected (hazardous wiring, recalled plumbing, or high moisture trap risk). Full forensic dual-inspector evaluate is essential.'
+        summary: 'Multiple high-liability building code hazards detected (hazardous wiring, recalled plumbing, or high moisture trap risk). Full forensic dual-inspector evaluation is essential.'
       };
     } else if (clampedScore >= 50) {
       tier = {
@@ -452,8 +481,9 @@ export default function RiskScannerClient() {
     if (recommendedPackage.needsRadon) params.set('radon', 'true');
     if (recommendedPackage.needsSewer) params.set('sewer', 'true');
     if (recommendedPackage.needsTermite) params.set('termite', 'true');
+    if (dossierAddress && dossierAddress.trim()) params.set('prop', dossierAddress.trim());
     return `/quote?${params.toString()}`;
-  }, [recommendedPackage, sqft, foundation, yearBuilt]);
+  }, [recommendedPackage, sqft, foundation, yearBuilt, dossierAddress]);
 
   return (
     <div style={{ background: '#F8FAFC', minHeight: '100vh', paddingBottom: '5rem' }}>
@@ -557,6 +587,29 @@ export default function RiskScannerClient() {
               </button>
             </h2>
 
+            {/* Instant Zillow / Redfin / Address Autofill + Starting-Price Strip */}
+            <div style={{ marginBottom: '1.35rem', padding: '0.95rem', borderRadius: '10px', background: '#F8FAFC', border: '1px solid #E2E8F0' }}>
+              <label htmlFor="listing-url-input" style={{ display: 'block', fontSize: '0.78rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', marginBottom: '0.4rem', letterSpacing: '0.04em' }}>
+                Paste Zillow / Redfin Link or Property Address
+              </label>
+              <input
+                id="listing-url-input"
+                type="text"
+                value={listingInput}
+                onChange={(e) => applyListingInput(e.target.value)}
+                placeholder="e.g. zillow.com/homedetails/... or 520 Coventry Way, McDonough, GA"
+                style={{ width: '100%', padding: '0.55rem 0.75rem', borderRadius: '6px', border: '1px solid #CBD5E1', fontSize: '0.84rem', color: '#0F172A', background: '#FFFFFF', boxSizing: 'border-box' }}
+              />
+              {listingMatchNote && (
+                <div style={{ marginTop: '0.4rem', fontSize: '0.76rem', fontWeight: 700, color: '#047857' }}>
+                  ✓ {listingMatchNote} (Pre-fills /quote automatically)
+                </div>
+              )}
+              <div style={{ marginTop: '0.6rem', paddingTop: '0.55rem', borderTop: '1px solid #E2E8F0', fontSize: '0.73rem', color: '#475569', lineHeight: 1.45 }}>
+                <strong style={{ color: '#0F172A' }}>Transparent Starting Rates:</strong> Homes <strong>From $345</strong> • Condos <strong>From $295</strong> • Pre-Drywall <strong>From $275</strong> • New Construction <strong>From $400</strong> • Specialty Add-Ons: <strong>Call (678) 480-2110 for Quote</strong>
+              </div>
+            </div>
+
             {/* Quick Era Presets */}
             <div style={{ marginBottom: '1.5rem' }}>
               <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: 700, color: '#64748B', textTransform: 'uppercase', marginBottom: '0.5rem', letterSpacing: '0.05em' }}>
@@ -620,6 +673,7 @@ export default function RiskScannerClient() {
               </div>
               <input
                 type="range"
+                aria-label="Year Built Range Slider"
                 min="1900"
                 max="2026"
                 value={yearBuilt}
@@ -1122,10 +1176,10 @@ export default function RiskScannerClient() {
                     color: '#FFFFFF'
                   }}>
                     <div style={{ fontWeight: 800, color: '#34D399', fontSize: '1.05rem', marginBottom: '0.35rem' }}>
-                      ✓ Property Risk Dossier &amp; Estimate (${recommendedPackage.total}) Logged!
+                      ✓ Property Risk Dossier &amp; Estimate (From ${recommendedPackage.total}) Logged!
                     </div>
                     <p style={{ fontSize: '0.86rem', color: '#E2E8F0', margin: '0 0 0.85rem 0', lineHeight: 1.5 }}>
-                      We have saved your property diagnostic summary (Recommended Base Package: <strong>${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can also open our printable 25-Point Atlanta Buyer Checklist right now:
+                      We have saved your property diagnostic summary (Recommended Base Package: <strong>From ${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can also open our printable 25-Point Atlanta Buyer Checklist right now:
                     </p>
                     <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                       <Link
@@ -1168,7 +1222,7 @@ export default function RiskScannerClient() {
                         📩 Not Ready to Book Today? Save This Risk Dossier + Free 25-Point Buyer Checklist
                       </strong>
                       <span style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 700 }}>
-                        Recommended Base Package: ${recommendedPackage.total}
+                        Recommended Base Package: From ${recommendedPackage.total}
                       </span>
                     </div>
                     <p style={{ fontSize: '0.8rem', color: '#CBD5E1', margin: '0 0 0.85rem 0', lineHeight: 1.45 }}>

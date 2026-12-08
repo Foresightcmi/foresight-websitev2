@@ -1,9 +1,22 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Privacy Policy',
-  description: 'Privacy Policy for Foresight Home Inspections, LLC in Atlanta, GA.',
+  title: { absolute: 'Privacy Policy | Foresight Home Inspections' },
+  description: 'Privacy Policy for Foresight Home Inspections, LLC detailing client data handling and report security in Metro Atlanta.',
   alternates: { canonical: 'https://www.fhinspectionsatl.com/privacy' },
+  openGraph: {
+    title: 'Privacy Policy | Foresight Home Inspections',
+    description: 'Privacy Policy for Foresight Home Inspections, LLC detailing client data handling and report security in Metro Atlanta.',
+    url: 'https://www.fhinspectionsatl.com/privacy',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Privacy Policy | Foresight Home Inspections' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Privacy Policy | Foresight Home Inspections',
+    description: 'Privacy Policy for Foresight Home Inspections, LLC detailing client data handling and report security in Metro Atlanta.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
+  },
 };
 
 export default function PrivacyPolicy() {

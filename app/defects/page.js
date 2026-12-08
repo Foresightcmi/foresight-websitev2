@@ -12,8 +12,8 @@ function loadDefects() {
 }
 
 export const metadata = {
-  title: 'Top Atlanta Property Defects & Red Flags | Diagnostic Guides',
-  description: 'Identify severe Georgia home defects: synthetic stucco moisture, aluminum wiring, Federal Pacific panels & polybutylene pipes before buying. Protect your equity!',
+  title: { absolute: 'Atlanta Home Defects & Red-Flag Guides | Foresight' },
+  description: 'Identify major Georgia home defects: synthetic stucco moisture, aluminum wiring, FPE panels, and polybutylene pipes before closing in Metro Atlanta.',
   keywords: [
     'Atlanta home inspection defects',
     'stucco moisture inspection Atlanta',
@@ -25,10 +25,17 @@ export const metadata = {
     canonical: `${SITE_URL}/defects`,
   },
   openGraph: {
-    title: 'Red-Flag Defect Inspection Guides | Foresight',
+    title: 'Atlanta Home Defects & Red-Flag Guides | Foresight',
     description: 'Detailed diagnostic guides for major structural, electrical, and plumbing red-flags in Metro Atlanta.',
     url: `${SITE_URL}/defects`,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Home Defects & Red-Flag Diagnostic Guides' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Atlanta Home Defects & Red-Flag Guides | Foresight',
+    description: 'Identify major Georgia home defects: synthetic stucco moisture, aluminum wiring, FPE panels, and polybutylene pipes before closing in Metro Atlanta.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

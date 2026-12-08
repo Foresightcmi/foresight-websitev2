@@ -93,6 +93,8 @@ const TARGET_FILES = [
   'lib/repairEngine.js',
   'data/defects-pseo.json',
   'data/posts.json',
+  'data/cities.json',
+  'data/counties-pseo.json',
   'data/comparisons-pseo.json',
   'data/seo-colony-matrix.json',
   'data/neighborhoods-pseo.json',
@@ -353,7 +355,19 @@ const compStaleHits = compData.filter((c) => {
   return /\$450|\$250|\$125|\$165|DeKalb Low-Flow \$100|Pool \$300/.test(s);
 });
 const compSelfCannibalHits = compData.filter((c) => c.slug.startsWith('foresight-vs-') && !c.summary.startsWith('Foresight Home Inspections'));
-record('Zero stale add-on prices or rival-first self-cannibalizing summaries across all 18 /compare pages', compStaleHits.length === 0 && compSelfCannibalHits.length === 0, `${compStaleHits.length} stale price hits, ${compSelfCannibalHits.length} rival-first summaries`);
+record(`Zero stale add-on prices or rival-first self-cannibalizing summaries across all ${compData.length} /compare pages`, compStaleHits.length === 0 && compSelfCannibalHits.length === 0, `${compStaleHits.length} stale price hits, ${compSelfCannibalHits.length} rival-first summaries`);
+
+const citiesData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'cities.json'), 'utf8'));
+const cityPool300Hits = citiesData.filter((c) => /\(\s*\$300\s*\)|Pool and spa evaluations\s*\(\$300\)/i.test(JSON.stringify(c))).map((c) => c['City Name']);
+const cityScarRe = /is is custom-quoted|\(\(Call\b|\(is custom-quoted per property \(Call|Quote\+\)|Schedule certified Service|\bwithexactly\b|\bfrom Call \(678\)/i;
+const cityScarHits = citiesData.filter((c) => cityScarRe.test(JSON.stringify(c))).map((c) => c['City Name']);
+record(
+  `Zero ($300) pool leaks or regex scars across all ${citiesData.length} cities in data/cities.json`,
+  cityPool300Hits.length === 0 && cityScarHits.length === 0,
+  cityPool300Hits.length || cityScarHits.length
+    ? `pool300=[${cityPool300Hits.join(', ')}], scars=[${cityScarHits.join(', ')}]`
+    : `${citiesData.length}/${citiesData.length} cities clean`
+);
 
 // Step 8: Google Search Console Product Snippets Guard (Every Offer & UnitPriceSpecification must include numeric 2-decimal price)
 const SCHEMA_OFFER_FILES = [

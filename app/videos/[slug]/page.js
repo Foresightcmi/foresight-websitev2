@@ -11,6 +11,8 @@ export const SERVICE_VIDEOS = [
     slug: 'new-construction-inspections',
     title: 'New Construction Inspection in Metro Atlanta — CMI® Inspection Video',
     shortTitle: 'New Construction Multi-Phase Inspections',
+    metaTitle: 'New Construction Inspection Video Atlanta GA | Foresight',
+    metaDescription: 'Watch CMI Christopher Boykin explain Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) inspections across Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin explains how Foresight Home Inspections conducts independent Phase 1 Pre-Drywall (from $275) and Phase 2 Final Walkthrough (from $400) inspections across Metro Atlanta using a two-inspector team.',
     videoUrl: '/videos/services/new-construction.mp4',
     posterUrl: '/images/services/new-construction-poster.webp',
@@ -30,6 +32,8 @@ export const SERVICE_VIDEOS = [
     slug: '11-month-warranty-inspection',
     title: '11-Month Builder Warranty Inspection in Metro Atlanta — CMI® Inspection Video',
     shortTitle: '11-Month Builder Warranty Inspection',
+    metaTitle: '11-Month Builder Warranty Inspection Video | Foresight',
+    metaDescription: 'See how Foresight documents structural, roof, HVAC, and moisture items in Month 11 (From $345) before your 1-year Georgia builder warranty expires.',
     description: 'Watch how Foresight Home Inspections documents latent structural settlement, roof flashing separations, HVAC static pressure issues, and moisture intrusion during Month 10 or 11 so your builder repairs them before your 1-year warranty expires.',
     videoUrl: '/videos/services/11-month-warranty.mp4',
     posterUrl: '/images/services/11-month-warranty-poster.webp',
@@ -49,6 +53,8 @@ export const SERVICE_VIDEOS = [
     slug: 'pool-and-spa-inspections',
     title: 'Swimming Pool & Spa Inspection in Metro Atlanta — CMI® Inspection Video',
     shortTitle: 'Swimming Pool & Spa Inspection',
+    metaTitle: 'Pool & Spa Inspection Video Atlanta GA | Foresight',
+    metaDescription: 'Watch CMI Christopher Boykin explain residential swimming pool & spa pump, heater, NEC bonding, and safety barrier checks in Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin outlines Foresight Home Inspections’ mechanical, hydraulic, electrical bonding, and barrier safety evaluation for residential swimming pools and heated spas across Metro Atlanta.',
     videoUrl: '/videos/services/pool-and-spa.mp4',
     posterUrl: '/images/services/pool-and-spa-poster.webp',
@@ -68,6 +74,8 @@ export const SERVICE_VIDEOS = [
     slug: 'sewer-scope-inspections',
     title: 'Sewer Scope Lateral Camera Inspection in Metro Atlanta — CMI® Inspection Video',
     shortTitle: 'Sewer Scope Lateral Camera Inspection',
+    metaTitle: 'Sewer Scope Camera Inspection Video Atlanta | Foresight',
+    metaDescription: 'See how Foresight runs HD fiber-optic lateral sewer camera scans from cleanout to street main across Metro Atlanta. Call (678) 480-2110 for quote.',
     description: 'See how Foresight Home Inspections conducts fiber-optic HD video camera inspections of underground main sewer laterals from the house cleanout to the municipal tap across Metro Atlanta (Call for Quote).',
     videoUrl: '/videos/services/sewer-scope.mp4',
     posterUrl: '/images/services/sewer-scope-poster.webp',
@@ -87,6 +95,8 @@ export const SERVICE_VIDEOS = [
     slug: 'termite-and-wdo-inspections',
     title: 'Official Georgia Termite & WDO Inspection in Atlanta — CMI® Inspection Video',
     shortTitle: 'Official Georgia Termite & WDO Inspection',
+    metaTitle: 'Georgia Termite & WDO Inspection Video | Foresight',
+    metaDescription: 'Watch CMI Christopher Boykin cover Official Georgia Wood Infestation (WDO) Reports for subterranean termites, beetles, and lender closings.',
     description: 'Certified Master Inspector® Christopher Boykin details Official Georgia Wood Infestation Inspection Reports for subterranean termites, powderpost beetles, carpenter ants, and wood-decay fungi across Metro Atlanta.',
     videoUrl: '/videos/services/termite-inspection.mp4',
     posterUrl: '/images/services/termite-inspection-poster.webp',
@@ -106,6 +116,8 @@ export const SERVICE_VIDEOS = [
     slug: 'radon-gas-testing',
     title: 'Continuous 48-Hour Electronic Radon Testing in Atlanta GA — CMI® Inspection Video',
     shortTitle: '48-Hour Continuous Electronic Radon Testing',
+    metaTitle: '48-Hour Continuous Radon Testing Video GA | Foresight',
+    metaDescription: 'Learn why North Georgia granite places metro counties in EPA Radon Zone 1 and how 48-hour continuous electronic monitoring works. Call for quote.',
     description: 'Learn why North Georgia’s granite bedrock places Fulton, DeKalb, Gwinnett, and Cobb counties in EPA Radon Zone 1, and how Foresight performs 48-hour continuous electronic radon monitoring (Call for Quote).',
     videoUrl: '/videos/services/radon-testing.mp4',
     posterUrl: '/images/services/radon-testing-poster.webp',
@@ -125,6 +137,8 @@ export const SERVICE_VIDEOS = [
     slug: 'mold-indoor-air-quality-testing',
     title: 'Certified Spore Trap Mold & Indoor Air Quality Testing in Atlanta — CMI® Inspection Video',
     shortTitle: 'Mold & Indoor Air Quality Testing',
+    metaTitle: 'Mold & Air Quality Testing Video Atlanta | Foresight',
+    metaDescription: 'Watch CMI Christopher Boykin explain calibrated spore trap air sampling, moisture mapping, and accredited lab analysis across Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin explains calibrated Zefon Bio-Pump spore trap air sampling, surface swab collection, and accredited laboratory microbiology analysis across Metro Atlanta (Call for Quote).',
     videoUrl: '/videos/services/mold-testing.mp4',
     posterUrl: '/images/services/mold-testing-poster.webp',
@@ -144,6 +158,8 @@ export const SERVICE_VIDEOS = [
     slug: 'short-term-rental-str-compliance-inspection',
     title: 'Airbnb & Short-Term Rental (STR) Compliance Inspection in Atlanta — CMI® Inspection Video',
     shortTitle: 'Short-Term Rental (STR) Safety & Code Compliance',
+    metaTitle: 'Atlanta Airbnb & STR Inspection Video | Foresight',
+    metaDescription: 'See how Foresight conducts Atlanta & Metro municipal Short-Term Rental (STR) life-safety, egress, and electrical inspections. Call for quote.',
     description: 'See how Foresight Home Inspections conducts municipal Short-Term Rental (STR) life-safety, egress, occupancy load, and electrical compliance inspections with a signed CMI® Affidavit (Call for Quote).',
     videoUrl: '/videos/services/short-term-rental.mp4',
     posterUrl: '/images/services/short-term-rental-poster.webp',
@@ -171,14 +187,15 @@ export async function generateMetadata({ params }) {
   if (!video) return { title: 'Video Not Found' };
 
   const pageUrl = `${SITE_URL}/videos/${video.slug}`;
+  const posterFull = `${SITE_URL}${video.posterUrl}`;
 
   return {
-    title: `${video.shortTitle} Video | Foresight Home Inspections`,
-    description: video.description,
+    title: { absolute: video.metaTitle },
+    description: video.metaDescription,
     alternates: { canonical: pageUrl },
     openGraph: {
-      title: video.title,
-      description: video.description,
+      title: video.metaTitle,
+      description: video.metaDescription,
       url: pageUrl,
       type: 'video.other',
       videos: [
@@ -191,12 +208,18 @@ export async function generateMetadata({ params }) {
       ],
       images: [
         {
-          url: `${SITE_URL}${video.posterUrl}`,
-          width: 1200,
-          height: 675,
+          url: posterFull,
+          width: 1280,
+          height: 720,
           alt: video.title,
         },
       ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: video.metaTitle,
+      description: video.metaDescription,
+      images: [posterFull],
     },
   };
 }

@@ -30,7 +30,10 @@
   3. **`cpi_logo.png`** (`InterNACHI Certified Professional Inspector #NACHI18051119`)
 - **Official Founder Portrait**: Updated `1024x614` `public/images/Christopher_Boykin.jpg` (clean `FORESIGHT HOME INSPECTIONS 678-480-2110` polo embroidery).
 - **Official Sonic Branding**: `public/audio/foresight-anthem-30s-hook.mp3` (*Foresight Anthem • "Choose Foresight"*).
-- **Observational Voice & Banned Tokens**:
-  - Calm, forensic, direct, neighborly authority (Christopher Boykin, CMI). Specific measurements, code citations, and dollar stakes—never alarmist hype.
+- **Trusted, Knowledgeable Neighbor Voice & Banned Tokens (`/learn` — INVIOLABLE)**:
+  - Write like a trusted, knowledgeable neighbor—never an ad agency—across all 5 core audiences: `[1]` First-time buyers, `[2]` Buyers' agents, `[3]` Sellers, `[4]` Investors, and `[5]` New construction buyers.
+  - Tone: Warm, plain-spoken, confident. Short sentences. Zero unexplained trade jargon or building code acronyms (`IRC`/`SOP`/`CMU`/`AFCI`).
+  - Always lead with the customer's worry or goal first (e.g., *"Buying a home is a big decision"*), never with our company, and explain in plain terms what we look for and what it can save them. Close video scripts with **`"Hindsight can be expensive ... Call Foresight!"`** (`~0.9s` pause).
+  - **Banned hype & liability words**: Never use `best`, `premier`, `unmatched`, `unrivaled`, `world-class`, `second-to-none`, `white-glove`, or absolute promises (`catch every issue`, `worry-free`). *(Exception: the official `$10,000 Elite Master Warranty` product name in `truth.json`.)*
   - **Zero visible asterisks (`*`)**, zero em-dash chains, zero "It's not X, it's Y" AI reveals, zero "broetry", zero street address in visible copy.
   - **Strict Token Replacements**: Never print `FLIR` (use `calibrated infrared thermal camera`), `HomeGauge` / `CRL` (`interactive digital report` / `Digital Repair Request Builder`), `GAR Form F404` (`Georgia Repair Amendment`), `F201` (`Purchase Agreement`), or `RSMeans` (`regional contractor cost data`).

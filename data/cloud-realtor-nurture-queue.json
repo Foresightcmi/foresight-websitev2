@@ -1,11 +1,2089 @@
 [
   {
+    "email": "juvalduran@kw.com",
+    "first_name": "Juval",
+    "full_name": "Juval Duran",
+    "brokerage": "Keller Williams Rlty Consultants",
+    "city": "Gainesville",
+    "listing_address": "3115 Orwell Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "srtrealty@gmail.com",
+    "first_name": "SHELIA",
+    "full_name": "SHELIA RIDDLE TRAYLOR",
+    "brokerage": "SRT Realty",
+    "city": "Douglasville",
+    "listing_address": "1488 Cain Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "ac.farmer12@gmail.com",
+    "first_name": "Austin",
+    "full_name": "Austin Farmer",
+    "brokerage": "Homesmart Realty Partners",
+    "city": "Fayetteville",
+    "listing_address": "120 Oxford Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "christy@shannonsellsteam.com",
+    "first_name": "Christy",
+    "full_name": "Christy Barnard",
+    "brokerage": "Watkins Real Estate Associates",
+    "city": "Dacula",
+    "listing_address": "970 Charles Hall Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "rsimon@joinsanders.com",
+    "first_name": "Rachelle",
+    "full_name": "Rachelle Jean",
+    "brokerage": "Sanders RE, LLC",
+    "city": "Lithia Springs",
+    "listing_address": "2376 Falls River Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "tgleaton@kw.com",
+    "first_name": "Timothy",
+    "full_name": "Timothy Gleaton",
+    "brokerage": "Keller Williams Realty ATL Part",
+    "city": "Atlanta",
+    "listing_address": "2336 Nesbitt Drive NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "ferhaterkan@hotmail.com",
+    "first_name": "Ferhat",
+    "full_name": "Ferhat Erkan",
+    "brokerage": "HomeSmart",
+    "city": "Cumming",
+    "listing_address": "4615 Belshire Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "ishaffer@davidsonhomes.com",
+    "first_name": "Indie",
+    "full_name": "Indie Shaffer",
+    "brokerage": "Davidson Realty GA, LLC",
+    "city": "Hoschton",
+    "listing_address": "551 Grand Wehunt Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "judypatch1@gmail.com",
+    "first_name": "JUDY",
+    "full_name": "JUDY PATCH",
+    "brokerage": "Dorsey Alston Realtors",
+    "city": "Hoschton",
+    "listing_address": "4768 Ardmore Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "ameight13@gmail.com",
+    "first_name": "Andrew",
+    "full_name": "Andrew Miller",
+    "brokerage": "Atlanta Communities",
+    "city": "Canton",
+    "listing_address": "174 Old Ballground Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "jose.kasarealty@gmail.com",
+    "first_name": "Jose",
+    "full_name": "Jose Nunez",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Hoschton",
+    "listing_address": "4768 Ardmore Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "brittany@brittanyloan.com",
+    "first_name": "Brittany",
+    "full_name": "Brittany Loan",
+    "brokerage": "Keller Williams Realty Partners",
+    "city": "Canton",
+    "listing_address": "213 Briarwood Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "bard.hometown@gmail.com",
+    "first_name": "Brian",
+    "full_name": "Brian Ard",
+    "brokerage": "Hometown Realty Brokerage, LLC.",
+    "city": "Carrollton",
+    "listing_address": "2209 Shady Grove Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "hello@chadmercer.com",
+    "first_name": "CHAD",
+    "full_name": "CHAD MERCER",
+    "brokerage": "Chapman Hall Realtors",
+    "city": "Atlanta",
+    "listing_address": "1050 Trailridge Place",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "channing.shaw@gmail.com",
+    "first_name": "Channing",
+    "full_name": "Channing Shaw Wright",
+    "brokerage": "Compass",
+    "city": "Atlanta",
+    "listing_address": "822 Argonne Avenue NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "mahriaart@gmail.com",
+    "first_name": "Mahria",
+    "full_name": "Mahria Heller",
+    "brokerage": "RE/MAX Town and Country",
+    "city": "Canton",
+    "listing_address": "213 Briarwood Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "damaun@liftusgroup.com",
+    "first_name": "Damaun",
+    "full_name": "Damaun Dowdy",
+    "brokerage": "Liftus Realty, LLC",
+    "city": "Carrollton",
+    "listing_address": "2209 Shady Grove Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "dquinlan@youneedresults.com",
+    "first_name": "Denise",
+    "full_name": "Denise Quinlan",
+    "brokerage": "Century 21 Results",
+    "city": "Lawrenceville",
+    "listing_address": "1490 Jami Hollow Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "trujillosellshomes@gmail.com",
+    "first_name": "Arlette",
+    "full_name": "Arlette Trujillo",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Gainesville",
+    "listing_address": "3437 Phoenix Cove Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "luxuryhomesofatlanta@gmail.com",
+    "first_name": "Renee",
+    "full_name": "Renee Bissell",
+    "brokerage": "Keller Williams Rlty Consultants",
+    "city": "Lawrenceville",
+    "listing_address": "1490 Jami Hollow Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "jordan@thecollectivere.com",
+    "first_name": "Jordan",
+    "full_name": "Jordan Barreto",
+    "brokerage": "Weichert, Realtors - The Collective",
+    "city": "Atlanta",
+    "listing_address": "2226 Spring Walk Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "carolyn.fern@bhhsgeorgia.com",
+    "first_name": "CAROLYN",
+    "full_name": "CAROLYN FERN",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Dallas",
+    "listing_address": "425 Rc Thompson Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "dustincowart@yahoo.com",
+    "first_name": "DUSTIN",
+    "full_name": "DUSTIN COWART",
+    "brokerage": "Atlantic Real Estate Brokers, LLC",
+    "city": "Lithia Springs",
+    "listing_address": "1931 Brennan Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "siribesthomes@gmail.com",
+    "first_name": "Lakshmi",
+    "full_name": "Lakshmi Seelam",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Hoschton",
+    "listing_address": "140 Coffee Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "hunter.lyons@bhhsgeorgia.com",
+    "first_name": "Hunter",
+    "full_name": "Hunter Lyons",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Atlanta",
+    "listing_address": "2226 Spring Walk Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "jessica@jsateam.com",
+    "first_name": "Jessica",
+    "full_name": "Jessica Miller",
+    "brokerage": "Keller Williams Realty Northwest, LLC.",
+    "city": "Dallas",
+    "listing_address": "425 Rc Thompson Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "shannont@c21connectrealty.com",
+    "first_name": "Shannon",
+    "full_name": "Shannon Turner",
+    "brokerage": "Century 21 Connect Realty",
+    "city": "Mableton",
+    "listing_address": "184 Woodland Lane SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "hello@sidraseawright.com",
+    "first_name": "Sidra",
+    "full_name": "Sidra Seawright",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "city": "Stockbridge",
+    "listing_address": "432 Reflection Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "wilson.elizabeth@kw.com",
+    "first_name": "Elizabeth",
+    "full_name": "Elizabeth Wilson",
+    "brokerage": "Keller Williams Realty Peachtree Rd.",
+    "city": "Atlanta",
+    "listing_address": "1430 Lakeview East Drive SE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "reginabaker.realtor@gmail.com",
+    "first_name": "Regina",
+    "full_name": "Regina Baker",
+    "brokerage": "Compass",
+    "city": "Lithia Springs",
+    "listing_address": "1931 Brennan Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "marcelcombs@gmail.com",
+    "first_name": "Marcel",
+    "full_name": "Marcel Combs",
+    "brokerage": "HomeSmart",
+    "city": "Stockbridge",
+    "listing_address": "202 Sound Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "kimeilers@atlantafinehomes.com",
+    "first_name": "Kim",
+    "full_name": "Kim Eilers",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Atlanta",
+    "listing_address": "1599 Trailview Way NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "kimberly@courtneynewton.com",
+    "first_name": "Kimberly",
+    "full_name": "Kimberly Berlanga",
+    "brokerage": "The Rezerve, LLC",
+    "city": "Kennesaw",
+    "listing_address": "1313 Pembridge Way NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "mellylove@serhant.com",
+    "first_name": "Melissa",
+    "full_name": "Melissa Love",
+    "brokerage": "Serhant Georgia, LLC",
+    "city": "Mableton",
+    "listing_address": "184 Woodland Lane SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "karen.burgo@exprealty.com",
+    "first_name": "Karen",
+    "full_name": "Karen Burgo",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Hampton",
+    "listing_address": "1780 Goodwin Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "gary.silverman@bhhsgeorgia.com",
+    "first_name": "Gary",
+    "full_name": "Gary Silverman",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Tucker",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.bhhsgeorgia.com/bio/garysilverman",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "khollins@1percentlists.com",
+    "first_name": "Kimberly",
+    "full_name": "Kimberly Hollins",
+    "brokerage": "1 Percent Lists Metro Atlanta",
+    "city": "Norcross",
+    "listing_address": "2714 Shetley Creek Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "sean@legendsatlanta.com",
+    "first_name": "Sean",
+    "full_name": "Sean Keenon",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "city": "Bethlehem",
+    "listing_address": "106 Apalachee Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "pritchettpartners@gmail.com",
+    "first_name": "CHARISSA",
+    "full_name": "CHARISSA PRITCHETT",
+    "brokerage": "Professional Realty Group",
+    "city": "Cartersville",
+    "listing_address": "16 Dodson Road SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "simacyrus.realtor@gmail.com",
+    "first_name": "Sima",
+    "full_name": "Sima Cyrus",
+    "brokerage": "Keller Williams Rlty, First Atlanta",
+    "city": "Marietta",
+    "listing_address": "1486 Soaring Pointe",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "mblanco@blancohomes.com",
+    "first_name": "Mauricio",
+    "full_name": "Mauricio Blanco",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Norcross",
+    "listing_address": "2714 Shetley Creek Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "cesar@pachecorealtygroup.com",
+    "first_name": "Cesar",
+    "full_name": "Cesar Pacheco",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Stone Mountain",
+    "listing_address": "4939 Millstone Walk",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "kelvin@covenantrealtyteam.com",
+    "first_name": "KELVIN",
+    "full_name": "KELVIN SMITH",
+    "brokerage": "Covenant Realty",
+    "city": "Cartersville",
+    "listing_address": "16 Dodson Road SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "christinaroach21@gmail.com",
+    "first_name": "Christina",
+    "full_name": "Christina Roach",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Dacula",
+    "listing_address": "2614 Dolostone Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "viveluxuria@kw.com",
+    "first_name": "Dana",
+    "full_name": "Dana Smith",
+    "brokerage": "Keller Wms Re Atl Midtown",
+    "city": "Stone Mountain",
+    "listing_address": "4939 Millstone Walk",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "lindsey@realtorlindsey.com",
+    "first_name": "LINDSEY",
+    "full_name": "LINDSEY HAAS",
+    "brokerage": "Keller Williams Realty Signature Partners",
+    "city": "Woodstock",
+    "listing_address": "619 Springharbor Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "krishnavpr79@gmail.com",
+    "first_name": "Krishna",
+    "full_name": "Krishna Patel",
+    "brokerage": "Virtual Properties Realty. Biz",
+    "city": "Dacula",
+    "listing_address": "660 Nichols Farm Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "makenzikopp@atlantafinehomes.com",
+    "first_name": "Makenzi",
+    "full_name": "Makenzi Kopp",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Marietta",
+    "listing_address": "1486 Soaring Pointe",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "skip@skippitner.com",
+    "first_name": "SKIP",
+    "full_name": "SKIP PITNER",
+    "brokerage": "BHGRE Metro Brokers",
+    "city": "Jonesboro",
+    "listing_address": "324 River Chase Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "hometura@gmail.com",
+    "first_name": "LINDA",
+    "full_name": "LINDA MATTINGLY",
+    "brokerage": "HomeTura, LLC.",
+    "city": "Decatur",
+    "listing_address": "1105 Clairemont Avenue P",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "ashleystancil@kw.com",
+    "first_name": "Ashley",
+    "full_name": "Ashley Stancil",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "city": "Flowery Branch",
+    "listing_address": "5071 Holly Hock Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "mariana.realestatega@gmail.com",
+    "first_name": "Mariana",
+    "full_name": "Mariana Reyes Zarate",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Grayson",
+    "listing_address": "952 Cooper Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "lisa@lisaparkerrealtygroup.com",
+    "first_name": "Lisa",
+    "full_name": "Lisa Parker",
+    "brokerage": "Dwelli Inc.",
+    "city": "Dacula",
+    "listing_address": "2502 Merrion Park Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "jcardoza77@yahoo.com",
+    "first_name": "JESUS",
+    "full_name": "JESUS  ENRIQUE CARDOZA",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "city": "Norcross",
+    "listing_address": "2785 Woodbine Hill Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "pattymissionrg@gmail.com",
+    "first_name": "Patty",
+    "full_name": "Patty Upchurch",
+    "brokerage": "Mission Realty Group, LLC",
+    "city": "Austell",
+    "listing_address": "4800 Old Westside Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "mccartygroup@kw.com",
+    "first_name": "ARJE",
+    "full_name": "ARJE B MCCARTY",
+    "brokerage": "Keller Williams Realty Atl Perimeter",
+    "city": "Dawsonville",
+    "listing_address": "80 Pinion Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "eayuk65@gmail.com",
+    "first_name": "ESTHER",
+    "full_name": "ESTHER AYUK",
+    "brokerage": "Bess Realty Professionals",
+    "city": "Austell",
+    "listing_address": "4800 Old Westside Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "nikkichahal@gmail.com",
+    "first_name": "Navjot",
+    "full_name": "Navjot Bains",
+    "brokerage": "Century 21 Results",
+    "city": "Grayson",
+    "listing_address": "952 Cooper Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-06"
+  },
+  {
+    "email": "leonawallace@kw.com",
+    "first_name": "The",
+    "full_name": "The Wallace Team",
+    "brokerage": "Keller Williams Atlanta Classic",
+    "city": "Buchanan",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://lindawallace.bhhsgeorgia.com/About-The-Wallace-Team",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "email": "amosesrealestate@gmail.com",
+    "first_name": "Ashley",
+    "full_name": "Ashley Moses",
+    "brokerage": "Direct Residential Realty, LLC",
+    "city": "Conyers",
+    "listing_address": "7053 Old Bridge Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "chang30022@msn.com",
+    "first_name": "Rena",
+    "full_name": "Rena Crews",
+    "brokerage": "Chapman Hall Realtors",
+    "city": "Johns Creek",
+    "listing_address": "10295 Groomsbridge Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "daniel@hkatlanta.com",
+    "first_name": "Daniel",
+    "full_name": "Daniel Humphries",
+    "brokerage": "Humphries & King Realty, LLC.",
+    "city": "Lula",
+    "listing_address": "5942 Savannah Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "rtplow@gmail.com",
+    "first_name": "Ryan",
+    "full_name": "Ryan Plowman",
+    "brokerage": "Plowman Properties, LLC",
+    "city": "Alpharetta",
+    "listing_address": "3885 Longstreet Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "matthewbrown@kw.com",
+    "first_name": "MATT",
+    "full_name": "MATT BROWN",
+    "brokerage": "Keller Williams Realty Peachtree Rd.",
+    "city": "Atlanta",
+    "listing_address": "1250 Parkwood Circle SE 2108",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "must.abdullah@gmail.com",
+    "first_name": "Mustafa",
+    "full_name": "Mustafa Abdullah",
+    "brokerage": "Virtual Properties Realty. Biz",
+    "city": "Roswell",
+    "listing_address": "225 Wind Shadow Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "jason.williford@hestergrouprealtors.com",
+    "first_name": "JASON",
+    "full_name": "JASON WILLIFORD",
+    "brokerage": "Hester Group REALTORS",
+    "city": "Lula",
+    "listing_address": "5942 Savannah Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "yourrealtornic@gmail.com",
+    "first_name": "Nicholas",
+    "full_name": "Nicholas Waters",
+    "brokerage": "Keller Williams Realty Atl Partners",
+    "city": "Tucker",
+    "listing_address": "104 Epperly Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "kyle@kellerknapp.com",
+    "first_name": "KYLE",
+    "full_name": "KYLE MACDONALD",
+    "brokerage": "Knapp Realty",
+    "city": "Smyrna",
+    "listing_address": "2005 Ivy Ridge Road SE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "cynthia.little@redfin.com",
+    "first_name": "Cynthia",
+    "full_name": "Cynthia Little",
+    "brokerage": "Redfin Corporation",
+    "city": "Kennesaw",
+    "listing_address": "1411 Crestwind Road NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "gina@thebradleysrealtyteam.com",
+    "first_name": "Gina",
+    "full_name": "Gina Bradley",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Suwanee",
+    "listing_address": "641 Highway 23 NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "lorindakennedy.lori@gmail.com",
+    "first_name": "LORI",
+    "full_name": "LORI KENNEDY",
+    "brokerage": "Atlanta Communities",
+    "city": "Sandy Springs",
+    "listing_address": "9158 Carroll Manor Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "christin.coffin@evatlanta.com",
+    "first_name": "Christin",
+    "full_name": "Christin Coffin",
+    "brokerage": "Engel & Volkers Atlanta",
+    "city": "Roswell",
+    "listing_address": "750 Combee Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "gmanzanerosuarez@gmail.com",
+    "first_name": "Geraldine",
+    "full_name": "Geraldine Manzanero Suarez",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Sandy Springs",
+    "listing_address": "9158 Carroll Manor Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "janet.ross@exprealty.com",
+    "first_name": "Janet",
+    "full_name": "Janet M. Ross",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Smyrna",
+    "listing_address": "4159 King Valley Drive SE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "davidhschenck@gmail.com",
+    "first_name": "David",
+    "full_name": "David H Schenck",
+    "brokerage": "Atlanta Intown Real Estate Services",
+    "city": "Decatur",
+    "listing_address": "963 S Columbia Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "katrinawall@kw.com",
+    "first_name": "Katrina",
+    "full_name": "Katrina Wall",
+    "brokerage": "Keller Williams Realty Atl Perimeter",
+    "city": "Dallas",
+    "listing_address": "118 Remington Place Boulevard",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "melodydowning@gmail.com",
+    "first_name": "Melody",
+    "full_name": "Melody Downing",
+    "brokerage": "Atlanta Communities",
+    "city": "Loganville",
+    "listing_address": "289 Greighmoor Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "tania@wrightsrealtygroup.com",
+    "first_name": "Tania",
+    "full_name": "Tania Armour",
+    "brokerage": "Wrights Realty Group of Georgia",
+    "city": "Hampton",
+    "listing_address": "11050 Pebble Brook Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "kathy@lecgeorgia.com",
+    "first_name": "Kathy",
+    "full_name": "Kathy LacyEglian",
+    "brokerage": "Atlanta Communities",
+    "city": "Loganville",
+    "listing_address": "4440 Prather Son Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "lucas.carter@cbrealty.com",
+    "first_name": "Lucas",
+    "full_name": "Lucas Carter",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Smyrna",
+    "listing_address": "4159 King Valley Drive SE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "rdingle@shannasoldit.com",
+    "first_name": "Rashanna",
+    "full_name": "Rashanna Dingle",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Lilburn",
+    "listing_address": "4857 Castlewood Drive SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "tia.amazinghomes@gmail.com",
+    "first_name": "Tia",
+    "full_name": "Tia Rosser",
+    "brokerage": "Redfin Corporation",
+    "city": "Union City",
+    "listing_address": "7307 Toccoa Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "tary@homesbytary.com",
+    "first_name": "TARY",
+    "full_name": "TARY L DROUAULT",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "city": "Loganville",
+    "listing_address": "115 Birchwood Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "gary@garyliteam.com",
+    "first_name": "Gary",
+    "full_name": "Gary Li",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Roswell",
+    "listing_address": "315 Arbor Creek Trail",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "hicks.malonson@harrynorman.com",
+    "first_name": "HICKS",
+    "full_name": "HICKS MALONSON",
+    "brokerage": "Harry Norman Realtors",
+    "city": "Decatur",
+    "listing_address": "963 S Columbia Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "ashlee@lovehomeatlanta.com",
+    "first_name": "ASHLEE",
+    "full_name": "ASHLEE HEATH",
+    "brokerage": "Homestead Realtors, LLC.",
+    "city": "Milton",
+    "listing_address": "13101 Region Trace",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "walter@volarerealty.com",
+    "first_name": "Walter",
+    "full_name": "Walter Dees",
+    "brokerage": "Volare Residential Brokerage, LLC",
+    "city": "Powder Springs",
+    "listing_address": "4316 Defoors Farm Trail",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "michelledel55@gmail.com",
+    "first_name": "Michelle",
+    "full_name": "Michelle Delderfield",
+    "brokerage": "Veribas Real Estate, LLC",
+    "city": "Roswell",
+    "listing_address": "2659 Spring Rock Way NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "katehnguyen@gmail.com",
+    "first_name": "KHANH",
+    "full_name": "KHANH NGUYEN",
+    "brokerage": "Homestar Realty Corporation",
+    "city": "Lilburn",
+    "listing_address": "3884 Hunting Ridge Drive SW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "allysiamelhadosellshomes@gmail.com",
+    "first_name": "Allysia",
+    "full_name": "Allysia Melhado",
+    "brokerage": "LoKation Real Estate, LLC",
+    "city": "Riverdale",
+    "listing_address": "6989 Cheswick Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "irmareyes.realtor@gmail.com",
+    "first_name": "Irma",
+    "full_name": "Irma Reyes",
+    "brokerage": "Maximum One Greater Atlanta Realtors",
+    "city": "Douglasville",
+    "listing_address": "8470 Dawn Avenue",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "stephanie.houchin@compass.com",
+    "first_name": "Stephanie",
+    "full_name": "Stephanie Houchin",
+    "brokerage": "Compass",
+    "city": "Lavonia",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.compass.com/agents/stephanie-houchin/",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "eve.jones@compass.com",
+    "first_name": "EVE",
+    "full_name": "EVE JONES",
+    "brokerage": "Compass",
+    "city": "Alpharetta",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.compass.com/agents/eve-jones/",
+    "retrieved_on": "2026-12-05"
+  },
+  {
+    "email": "jeff@housereynolds.com",
+    "first_name": "Jeff",
+    "full_name": "Jeff Reynolds",
+    "brokerage": "Atlanta Communities Real Estate Brokerage",
+    "city": "Dallas",
+    "listing_address": "180 McCready Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "kathy@dialkathy.com",
+    "first_name": "Kathy",
+    "full_name": "Kathy DeOliveira",
+    "brokerage": "Keller Williams Realty Partners",
+    "city": "Ball Ground",
+    "listing_address": "147 Mount Moriah Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "lisacronic@atlantafinehomes.com",
+    "first_name": "Lisa",
+    "full_name": "Lisa Cronic",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Decatur",
+    "listing_address": "908 Tuxworth Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "judi@judiwilcher.com",
+    "first_name": "Judi",
+    "full_name": "Judi Wilcher",
+    "brokerage": "Atlanta Communities",
+    "city": "Cartersville",
+    "listing_address": "11 Camelot Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "steve.yambor@bigcanoe.com",
+    "first_name": "STEVE",
+    "full_name": "STEVE YAMBOR",
+    "brokerage": "Big Canoe Brokerage, LLC.",
+    "city": "Big Canoe",
+    "listing_address": "1115 Wild Turkey Bluff",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "peggy@atlantafinehomes.com",
+    "first_name": "Peggy",
+    "full_name": "Peggy Hibbert",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Decatur",
+    "listing_address": "908 Tuxworth Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "laura@hayesreich.com",
+    "first_name": "LAURA",
+    "full_name": "LAURA HAYES REICH",
+    "brokerage": "Hayes & Reich Luxury Property Group, Inc",
+    "city": "Smyrna",
+    "listing_address": "2401 Country Park Drive SE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "tpetrigliano@youneedresults.com",
+    "first_name": "Thomas",
+    "full_name": "Thomas Petrigliano",
+    "brokerage": "Century 21 Results",
+    "city": "Big Canoe",
+    "listing_address": "1115 Wild Turkey Bluff",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "amysellsga@gmail.com",
+    "first_name": "AMY",
+    "full_name": "AMY COCHRAN",
+    "brokerage": "The Roberts Realty Group",
+    "city": "Cartersville",
+    "listing_address": "11 Camelot Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "donnalaneschneider@gmail.com",
+    "first_name": "Donna",
+    "full_name": "Donna Schneider",
+    "brokerage": "HomeSmart",
+    "city": "Cumming",
+    "listing_address": "4395 Silent Path",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "dfakhouryrealtor@gmail.com",
+    "first_name": "Dawn",
+    "full_name": "Dawn Fakhoury",
+    "brokerage": "Chapman Hall Professionals",
+    "city": "Conyers",
+    "listing_address": "2114 Appaloosa Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "melinda.pimentel@cbrealty.com",
+    "first_name": "Melinda",
+    "full_name": "Melinda Ann Pimentel",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Kennesaw",
+    "listing_address": "355 Mccook Circle NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "info@atlantaturtlegroup.com",
+    "first_name": "ATL",
+    "full_name": "ATL Turtle Grp Chuck Smith",
+    "brokerage": "Keller Williams Realty Metro Atlanta",
+    "city": "Atlanta",
+    "listing_address": "2239 Meadowvale Drive NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "wilker.henrique@newwestern.com",
+    "first_name": "wilker",
+    "full_name": "wilker itabaiana",
+    "brokerage": "New Western Acquisitions",
+    "city": "Kennesaw",
+    "listing_address": "1790 Timber Lake Road NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "danielle@tea-realestate.com",
+    "first_name": "Danielle",
+    "full_name": "Danielle Jeffrey-Elliott",
+    "brokerage": "Tran Home Realty, LLC",
+    "city": "Conyers",
+    "listing_address": "2114 Appaloosa Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "jpcolclough@yahoo.com",
+    "first_name": "JESSICA",
+    "full_name": "JESSICA COLCLOUGH",
+    "brokerage": "Bolst",
+    "city": "Atlanta",
+    "listing_address": "2239 Meadowvale Drive NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "melissa@thinkmelissa.com",
+    "first_name": "MELISSA",
+    "full_name": "MELISSA KRUDWIG",
+    "brokerage": "Atlanta Communities",
+    "city": "Powder Springs",
+    "listing_address": "1749 Charrington Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "brad.faulkner@bhhsgeorgia.com",
+    "first_name": "Brad",
+    "full_name": "Brad Faulkner",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Gainesville",
+    "listing_address": "6711 Wildwood Trail",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "trt@22onerealty.com",
+    "first_name": "Teena",
+    "full_name": "Teena Regan",
+    "brokerage": "22one Realty Company",
+    "city": "Marietta",
+    "listing_address": "2210 Meadow Wood Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "kunzproperties@gmail.com",
+    "first_name": "Jeanette",
+    "full_name": "Jeanette Kunz",
+    "brokerage": "Trend Atlanta Realty, Inc.",
+    "city": "Roswell",
+    "listing_address": "289 Northgate Trace",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "chelseadproperties@gmail.com",
+    "first_name": "Chelsea",
+    "full_name": "Chelsea Dahl",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Gainesville",
+    "listing_address": "2633 Marshwood Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "gibsonpropertiesgroup@gmail.com",
+    "first_name": "Timothy",
+    "full_name": "Timothy Gibson",
+    "brokerage": "Keller Williams Realty North Georgia Partners",
+    "city": "Gainesville",
+    "listing_address": "6711 Wildwood Trail",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "bbarr@joinsanders.com",
+    "first_name": "Beverly",
+    "full_name": "Beverly Crudupbarr",
+    "brokerage": "Sanders RE, LLC",
+    "city": "Powder Springs",
+    "listing_address": "1749 Charrington Way",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "maryann.bishop@bhhsgeorgia.com",
+    "first_name": "MARY",
+    "full_name": "MARY ANN BISHOP",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Roswell",
+    "listing_address": "4717 Mystic Court NE",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "leslieclarkjones@hotmail.com",
+    "first_name": "Leslie",
+    "full_name": "Leslie Clark",
+    "brokerage": "REMAX Around Atlanta",
+    "city": "Social Circle",
+    "listing_address": "70 Mystic Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "david.mcbride@bhhsgeorgia.com",
+    "first_name": "David",
+    "full_name": "David McBride",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Kennesaw",
+    "listing_address": "283 Vinca Circle NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "aaronmbeaver@gmail.com",
+    "first_name": "Aaron",
+    "full_name": "Aaron Beaver",
+    "brokerage": "Grit Realty LLC",
+    "city": "Mcdonough",
+    "listing_address": "310 Kaden Court",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "devonsmith@brockbuilt.com",
+    "first_name": "Devon",
+    "full_name": "Devon Smith",
+    "brokerage": "Brock Built Properties, Inc.",
+    "city": "Atlanta",
+    "listing_address": "1477 Johnson Road NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "robert@soldsmith.com",
+    "first_name": "Robert",
+    "full_name": "Robert Smith",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Snellville",
+    "listing_address": "2388 Radbury Lane",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "cstrongcloses@yahoo.com",
+    "first_name": "CYNTHIA",
+    "full_name": "CYNTHIA STRONG",
+    "brokerage": "Maximum One Realty Partners",
+    "city": "Atlanta",
+    "listing_address": "1477 Johnson Road NW",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-03"
+  },
+  {
+    "email": "jenngoddard@yahoo.com",
+    "first_name": "Jenn",
+    "full_name": "Jenn Goddard",
+    "brokerage": "RE/MAX Town and Country",
+    "city": "Dallas",
+    "listing_address": "319 Vista Lake Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "vdcornegay@kw.com",
+    "first_name": "Vanessa",
+    "full_name": "Vanessa Cornegay",
+    "brokerage": "Keller Williams Realty Atl Partners",
+    "city": "Fayetteville",
+    "listing_address": "215 Fairfield Circle",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-04"
+  },
+  {
+    "email": "derek.richardson@erafb.com",
+    "first_name": "Derek",
+    "full_name": "Derek Richardson",
+    "brokerage": "ERA Foster & Bond",
+    "city": "Decatur",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "caprice.little@hotmail.com",
+    "first_name": "Caprice",
+    "full_name": "Caprice Little",
+    "brokerage": "HomeSmart",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "carterandreevo@gmail.com",
+    "first_name": "Andre",
+    "full_name": "Andre Carter",
+    "brokerage": "Atlanta Communities",
+    "city": "Douglasville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "drjaewyatt@kw.com",
+    "first_name": "Jae",
+    "full_name": "Jae Wyatt",
+    "brokerage": "Keller Wms Re Atl Midtown",
+    "city": "Mcdonough",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "emily.martz@bhhsgeorgia.com",
+    "first_name": "Emily",
+    "full_name": "Emily Martz",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Woodstock",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "info@platinumkeyteam.com",
+    "first_name": "Platinum",
+    "full_name": "Platinum Key Realty",
+    "brokerage": "Platinum Key Realty of Georgia, LLC.",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "meghanbrealestate@gmail.com",
+    "first_name": "Meghan",
+    "full_name": "Meghan Busch",
+    "brokerage": "Atlanta Communities",
+    "city": "Woodstock",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "sinaimoreno@markspain.com",
+    "first_name": "Sinai",
+    "full_name": "Sinai Moreno",
+    "brokerage": "Mark Spain Real Estate",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "mekofountainatl@gmail.com",
+    "first_name": "Meko",
+    "full_name": "Meko Fountain",
+    "brokerage": "Compass",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "luisanaturealtor@gmail.com",
+    "first_name": "Luisana",
+    "full_name": "Luisana Bermudez",
+    "brokerage": "LPT Realty, LLC",
+    "city": "Jefferson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "wade.phillipsandco@gmail.com",
+    "first_name": "Wade",
+    "full_name": "Wade Dorminy",
+    "brokerage": "Atlas Real Estate, Inc",
+    "city": "Riverdale",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "patrice.sumpter@bhhsgeorgia.com",
+    "first_name": "Patrice",
+    "full_name": "Patrice Sumpter",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Acworth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "brendan@janiceoverbeck.com",
+    "first_name": "Brendan",
+    "full_name": "Brendan Morton",
+    "brokerage": "Keller Williams Realty Atl North",
+    "city": "Acworth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "kwsrealtygroup@gmail.com",
+    "first_name": "KEISHA",
+    "full_name": "KEISHA WOODBINE",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Stone Mountain",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "walterlistur@hotmail.com",
+    "first_name": "WALTER",
+    "full_name": "WALTER LISTUR",
+    "brokerage": "Atlanta Communities",
+    "city": "Gainesville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "rachel@azurebrokerage.com",
+    "first_name": "Rachel",
+    "full_name": "Rachel Lipszyc",
+    "brokerage": "Azure Realty",
+    "city": "Snellville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "juliangui@hotmail.com",
+    "first_name": "Julin",
+    "full_name": "Julin Gu",
+    "brokerage": "Best Realty Specialists, Inc.",
+    "city": "Decatur",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "eugenvoloti@comcast.net",
+    "first_name": "EUGEN",
+    "full_name": "EUGEN VOLOTI",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "city": "Stone Mountain",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "bleinbet@gmail.com",
+    "first_name": "Blein",
+    "full_name": "Blein Kebede",
+    "brokerage": "Fathom Realty GA, LLC.",
+    "city": "Stone Mountain",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "amydejesus@live.com",
+    "first_name": "Amy",
+    "full_name": "Amy De Jesus",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Suwanee",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "megan@movewithmegancox.com",
+    "first_name": "Megan",
+    "full_name": "Megan Cox",
+    "brokerage": "The Legacy Real estate Group, LLC",
+    "city": "Mcdonough",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "scooper@youneedresults.com",
+    "first_name": "Shoy",
+    "full_name": "Shoy Cooper",
+    "brokerage": "Century 21 Results",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "kimberlie.pekez@kw.com",
+    "first_name": "KIMBERLIE",
+    "full_name": "KIMBERLIE PEKEZ",
+    "brokerage": "Keller Williams North Atlanta",
+    "city": "Acworth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "hgrealty01@gmail.com",
+    "first_name": "Kacey",
+    "full_name": "Kacey Yi",
+    "brokerage": "Heritage GA. Realty",
+    "city": "Suwanee",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "jgriffin@rockhavenga.com",
+    "first_name": "James",
+    "full_name": "James Griffin",
+    "brokerage": "Rockhaven Realty, LLC",
+    "city": "Loganville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "soniya@soniyamomin.com",
+    "first_name": "Soniya",
+    "full_name": "Soniya Momin",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "info@dankarealestateteam.com",
+    "first_name": "DANKA",
+    "full_name": "DANKA JAGANJAC",
+    "brokerage": "Real Broker, LLC",
+    "city": "Acworth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "milesbaker@kw.com",
+    "first_name": "Miles",
+    "full_name": "Miles Baker",
+    "brokerage": "Keller Williams Realty Community Partners",
+    "city": "Mcdonough",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "adam@adambreton.com",
+    "first_name": "Adam",
+    "full_name": "Adam Breton",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Loganville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "shulan.reid@compass.com",
+    "first_name": "Shulan",
+    "full_name": "Shulan Reid",
+    "brokerage": "Compass",
+    "city": "Lawrenceville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "sissysellsrealestate@gmail.com",
+    "first_name": "Anna",
+    "full_name": "Anna McDougal",
+    "brokerage": "SouthSide Realtors, LLC",
+    "city": "Locust Grove",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-02"
+  },
+  {
+    "email": "jenypazrealtor@gmail.com",
+    "first_name": "Jeny",
+    "full_name": "Jeny Paz De Gonzalez",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Lawrenceville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "topshelfandcorealty@gmail.com",
+    "first_name": "Michelle",
+    "full_name": "Michelle Barnard",
+    "brokerage": "Joe Stockdale Real Estate, LLC",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "kevin.p.berry4475@gmail.com",
+    "first_name": "Kevin",
+    "full_name": "Kevin Berry",
+    "brokerage": "Keller Williams Premier",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "kili@kilianrief.com",
+    "first_name": "Kilian",
+    "full_name": "Kilian Rief",
+    "brokerage": "Atlanta Communities",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "kad@mendoza-realty.com",
+    "first_name": "Kad",
+    "full_name": "Kad Mendoza",
+    "brokerage": "Mendoza Realty, LLC",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "adriaguilar7@icloud.com",
+    "first_name": "Adriana",
+    "full_name": "Adriana Aguilar",
+    "brokerage": "Atlanta Communities",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "enya@bolst.homes",
+    "first_name": "Enya",
+    "full_name": "Enya Absi",
+    "brokerage": "Bolst",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "gloria@goinsrealtygroup.com",
+    "first_name": "GLORIA",
+    "full_name": "GLORIA GOINS",
+    "brokerage": "Goins Realty Group, LLC.",
+    "city": "Villa Rica",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "kristal@elatedrealestate.com",
+    "first_name": "Kristal",
+    "full_name": "Kristal Elam",
+    "brokerage": "Elated Real Estate Corporation",
+    "city": "Lithia Springs",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "t.wiggins@eahomes.com",
+    "first_name": "Tina",
+    "full_name": "Tina Wiggins",
+    "brokerage": "EAH Brokerage, LP",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "brenda@rysehomes.com",
+    "first_name": "Brenda",
+    "full_name": "Brenda Loya",
+    "brokerage": "LPT Realty, LLC",
+    "city": "Lithia Springs",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "jjones@soldbyjones.com",
+    "first_name": "JABARI",
+    "full_name": "JABARI JONES",
+    "brokerage": "SoldByJones Realty, Inc.",
+    "city": "Locust Grove",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "derecerealty@gmail.com",
+    "first_name": "Derece",
+    "full_name": "Derece Williams",
+    "brokerage": "Foundation Partners Realty, LLC",
+    "city": "Snellville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "aaronhopewell@gmail.com",
+    "first_name": "Aaron",
+    "full_name": "Aaron Hopewell",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "carrie@localrealtyga.com",
+    "first_name": "Carrie",
+    "full_name": "Carrie Horner",
+    "brokerage": "Local Realty",
+    "city": "Villa Rica",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "amy.herington@bhhsga.com",
+    "first_name": "Amy",
+    "full_name": "Amy Herington",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Johns Creek",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.bhhsgeorgia.com/bio/amyherington",
+    "retrieved_on": "2026-12-01"
+  },
+  {
+    "email": "david_smith1223@yahoo.com",
+    "first_name": "David",
+    "full_name": "David Smith",
+    "brokerage": "Vineyard Real Estate Group",
+    "city": "Kennesaw",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://teamlee.bhhsgeorgia.com/rega/index.asp?id=7980&p=text",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "jamey.holt@bhhsgeorgia.com",
+    "first_name": "Jamey",
+    "full_name": "Jamey Holt",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Alpharetta",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.bhhsgeorgia.com/bio/jameyholt",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "cynthia@youratlagents.com",
+    "first_name": "CYNTHIA",
+    "full_name": "CYNTHIA PIERCE",
+    "brokerage": "Keller Williams Realty Atl Perimeter",
+    "city": "Brookhaven",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://kw.com/agent/cynthia-pierce/32790",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "joelsellsatl@gmail.com",
+    "first_name": "JOEL",
+    "full_name": "JOEL ROBERTS",
+    "brokerage": "Keller Williams Rlty, First Atlanta",
+    "city": "Roswell",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.kw.com/agent/joel-roberts/384308",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "shannonw@kw.com",
+    "first_name": "Shannon",
+    "full_name": "Shannon Williams",
+    "brokerage": "Keller Williams Premier",
+    "city": "Auburn",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://elementsatlanta.kw.com/agent/shannon-williams/445723",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "cindi.blackwood@exprealty.com",
+    "first_name": "Cindi",
+    "full_name": "Cindi Blackwood",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Jasper",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://cindiblackwood.exprealty.com/",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "dionne.sanford@gmail.com",
+    "first_name": "DIONNE",
+    "full_name": "DIONNE SANFORD",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Locust Grove",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://dionnesanford.exprealty.com/agents/42243/Dionne+Sanford",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "shonnie.alridge@exprealty.com",
+    "first_name": "Shonnie",
+    "full_name": "Shonnie Alridge",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Loganville",
+    "listing_address": "",
+    "is_new_construction": true,
+    "outreach_segment": "youtube_relocation",
+    "video_title": "Living In Fairburn, GA | Dream Finders | Home Tour | Chesapeake Plan | Atlanta New Homes",
+    "video_url": "https://www.youtube.com/watch?v=fnuScJ0sKFI",
+    "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "greggleng@piedmontresidential.com",
+    "first_name": "GREGG",
+    "full_name": "GREGG LENG",
+    "brokerage": "Piedmont Residential Realty, LLC.",
+    "city": "Flowery Branch",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "huntersmith@atlantafinehomes.com",
+    "first_name": "Hunter",
+    "full_name": "Hunter Smith",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Brookhaven",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "annesepko@kw.com",
+    "first_name": "Anne",
+    "full_name": "Anne Sepko",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "city": "Flowery Branch",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "teresalsinclair@gmail.com",
+    "first_name": "Teresa",
+    "full_name": "Teresa Sinclair",
+    "brokerage": "Southern Classic Realtors",
+    "city": "Ellenwood",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "kylebaumann@atlantafinehomes.com",
+    "first_name": "Kyle",
+    "full_name": "Kyle Baumann",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Brookhaven",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "shyrron1@gmail.com",
+    "first_name": "Shyrron",
+    "full_name": "Shyrron Anthony",
+    "brokerage": "HomeSmart",
+    "city": "Bethlehem",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "dan@mulvennahomes.com",
+    "first_name": "Dan",
+    "full_name": "Dan Mulvenna",
+    "brokerage": "Southern Classic Realtors",
+    "city": "Sharpsburg",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "nikkiamoon@yahoo.com",
+    "first_name": "NIKKIA",
+    "full_name": "NIKKIA MOON",
+    "brokerage": "Drake Realty, Inc",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "petaphilpot@gmail.com",
+    "first_name": "Petagaye",
+    "full_name": "Petagaye Watson",
+    "brokerage": "Homesmart Realty Partners",
+    "city": "Dacula",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "mrojascpa10@gmail.com",
+    "first_name": "Max",
+    "full_name": "Max Rojas",
+    "brokerage": "Keller Williams Rlty Consultants",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "sandra.daniels@harrynorman.com",
+    "first_name": "Sandra",
+    "full_name": "Sandra Daniels",
+    "brokerage": "Harry Norman Realtors",
+    "city": "Brookhaven",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "shiloh@thesadotigroup.com",
+    "first_name": "Shiloh",
+    "full_name": "Shiloh Sadoti",
+    "brokerage": "Keller Williams Realty Peachtree Rd.",
+    "city": "Brookhaven",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "kate.valor@kw.com",
+    "first_name": "Kathryn",
+    "full_name": "Kathryn Valor",
+    "brokerage": "Keller Williams Realty Partners",
+    "city": "Canton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "andrewdrooker@gmail.com",
+    "first_name": "Andrew",
+    "full_name": "Andrew Drooker",
+    "brokerage": "Vantage Point Realty, LLC",
+    "city": "Jefferson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "mary.floyd@compass.com",
+    "first_name": "Mary",
+    "full_name": "Mary Floyd",
+    "brokerage": "Compass",
+    "city": "Duluth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "lilahardy@kw.com",
+    "first_name": "Lila",
+    "full_name": "Lila Hardy",
+    "brokerage": "Keller Williams Realty Atl Partners",
+    "city": "Norcross",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "michele.collins@harrynorman.com",
+    "first_name": "MICHELE",
+    "full_name": "MICHELE COLLINS",
+    "brokerage": "Harry Norman Realtors",
+    "city": "Duluth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "darcyjhomes@gmail.com",
+    "first_name": "Darcy",
+    "full_name": "Darcy Jones",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Smyrna",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "lizdougherty@kw.com",
+    "first_name": "Liz",
+    "full_name": "Liz Carr",
+    "brokerage": "Keller Williams Realty Atl North",
+    "city": "Roswell",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "jennydoyle@atlantafinehomes.com",
+    "first_name": "JENNY",
+    "full_name": "JENNY DOYLE",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Milton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "joanna@besharateam.com",
+    "first_name": "JoAnna",
+    "full_name": "JoAnna Smith",
+    "brokerage": "Compass",
+    "city": "Roswell",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "lisa.swayne@bhhsga.com",
+    "first_name": "MELISSA",
+    "full_name": "MELISSA LISA SWAYNE",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Milton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "nancy.fogg@gmail.com",
+    "first_name": "Nancy",
+    "full_name": "Nancy Fogg",
+    "brokerage": "Polo Realty, Inc.",
+    "city": "Gainesville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
+    "email": "maicarolinarealty@gmail.com",
+    "first_name": "Mailliw",
+    "full_name": "Mailliw Carolin",
+    "brokerage": "Chattahoochee North, LLC",
+    "city": "Fayetteville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
+  },
+  {
+    "email": "jason@rootedregroup.com",
+    "first_name": "Jason",
+    "full_name": "Jason Vigliotti",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Gainesville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-30"
+  },
+  {
     "email": "solditbyrenee@gmail.com",
     "first_name": "Renee",
     "full_name": "Renee Erbe",
     "brokerage": "RE/MAX Town & Country",
     "city": "Alpharetta",
-    "listing_address": "451 Old Brown Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -15,7 +2093,7 @@
     "full_name": "Stephanie Sticker",
     "brokerage": "RE/MAX Town & Country",
     "city": "Alpharetta",
-    "listing_address": "451 Old Brown Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -25,7 +2103,7 @@
     "full_name": "Heather Sabb",
     "brokerage": "Coldwell Banker Realty",
     "city": "Mcdonough",
-    "listing_address": "520 Coventry Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -35,7 +2113,7 @@
     "full_name": "WILLIAM HARRIS",
     "brokerage": "EXP Realty, LLC.",
     "city": "Mcdonough",
-    "listing_address": "520 Coventry Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -45,7 +2123,7 @@
     "full_name": "Kira Karlin",
     "brokerage": "Keller Williams Rlty, First Atlanta",
     "city": "Sandy Springs",
-    "listing_address": "6380 Aberdeen Drive NE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -55,7 +2133,7 @@
     "full_name": "Tracy Morton",
     "brokerage": "HOME Luxury Real Estate",
     "city": "Alpharetta",
-    "listing_address": "715 Brookstone Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -65,7 +2143,7 @@
     "full_name": "Paul G Kim",
     "brokerage": "Heritage GA. Realty",
     "city": "Atlanta",
-    "listing_address": "2702 Meadow Mere E",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -75,7 +2153,7 @@
     "full_name": "Laura Delgado",
     "brokerage": "Compass",
     "city": "Snellville",
-    "listing_address": "3330 Forrest Bend Lane",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -85,9 +2163,19 @@
     "full_name": "viola wedey",
     "brokerage": "Strong Tower Realty, Inc.",
     "city": "Kennesaw",
-    "listing_address": "3213 Danlow Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
+  },
+  {
+    "email": "saraholdham2000@outlook.com",
+    "first_name": "Sarah",
+    "full_name": "Sarah Oldham",
+    "brokerage": "Dwelli Inc.",
+    "city": "Woodstock",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-29"
   },
   {
     "email": "otengoruth@gmail.com",
@@ -95,7 +2183,7 @@
     "full_name": "Ruth Ochoro",
     "brokerage": "AXEN Realty, LLC",
     "city": "Woodstock",
-    "listing_address": "1311 Timuquana Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -105,7 +2193,7 @@
     "full_name": "JACQUELINE GALLO",
     "brokerage": "Relocal Home Real Estate Services",
     "city": "Marietta",
-    "listing_address": "2617 Shadow Woods Circle NE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -115,7 +2203,7 @@
     "full_name": "JOAN ARKINS",
     "brokerage": "Keller Williams Realty Intown ATL",
     "city": "Marietta",
-    "listing_address": "2617 Shadow Woods Circle NE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -125,7 +2213,7 @@
     "full_name": "Taya Darling",
     "brokerage": "TD Consulting Group, LLC",
     "city": "Decatur",
-    "listing_address": "3662 Tulip Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -135,7 +2223,7 @@
     "full_name": "DENISE FARMER",
     "brokerage": "The Realty Group",
     "city": "Carrollton",
-    "listing_address": "105 Meadowview Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-29"
   },
@@ -145,7 +2233,7 @@
     "full_name": "JOSEFINA LORA",
     "brokerage": "Trend Atlanta Realty, Inc.",
     "city": "Lawrenceville",
-    "listing_address": "2375 Old Fountain Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -155,7 +2243,7 @@
     "full_name": "Stanley Russell",
     "brokerage": "Prophet 9, LLC",
     "city": "Decatur",
-    "listing_address": "3662 Tulip Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -165,7 +2253,7 @@
     "full_name": "TODD KIECKER",
     "brokerage": "Vibe Realty, LLC",
     "city": "Atlanta",
-    "listing_address": "1450 Athens Avenue",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -175,7 +2263,7 @@
     "full_name": "Joshua Keen",
     "brokerage": "Realsource Brokers, Inc",
     "city": "Atlanta",
-    "listing_address": "1450 Athens Avenue",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -185,7 +2273,7 @@
     "full_name": "Jessica Doninelli",
     "brokerage": "Maximum One Executive Realtors",
     "city": "Snellville",
-    "listing_address": "3575 Andrea Lee Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -195,7 +2283,7 @@
     "full_name": "HELEN BURGESS",
     "brokerage": "EXP Realty, LLC.",
     "city": "Fayetteville",
-    "listing_address": "180 Creekview Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -205,7 +2293,7 @@
     "full_name": "Ashleigh Gaylord",
     "brokerage": "Michelle Humes Real Estate LLC",
     "city": "Fayetteville",
-    "listing_address": "180 Creekview Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -215,7 +2303,7 @@
     "full_name": "Felicia Cook",
     "brokerage": "Southern Roots Realty Partners,  LLC",
     "city": "Mcdonough",
-    "listing_address": "1048 Crown River Parkway",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -225,7 +2313,7 @@
     "full_name": "Johnisha Thomas",
     "brokerage": "HomeSmart",
     "city": "Jonesboro",
-    "listing_address": "332 ENDEAVOR Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -235,7 +2323,27 @@
     "full_name": "Holly Small",
     "brokerage": "EXP Realty, LLC.",
     "city": "Atlanta",
-    "listing_address": "4952 Elm Brook Drive",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-27"
+  },
+  {
+    "email": "annmarie@eastcobbluxury.com",
+    "first_name": "Annmarie",
+    "full_name": "Annmarie Grenga",
+    "brokerage": "East Cobb Luxury, LLC",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-28"
+  },
+  {
+    "email": "louking2014@gmail.com",
+    "first_name": "Lou",
+    "full_name": "Lou King",
+    "brokerage": "Atlanta Communities",
+    "city": "Johns Creek",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -245,7 +2353,7 @@
     "full_name": "Heidi Baxter",
     "brokerage": "Keller Williams Realty ATL Part",
     "city": "Mcdonough",
-    "listing_address": "326 Dylan Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -255,7 +2363,7 @@
     "full_name": "Rashar Knight",
     "brokerage": "Virtual Properties Realty.com",
     "city": "Mableton",
-    "listing_address": "6891 Gallant Circle SE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -265,7 +2373,7 @@
     "full_name": "NORMA BUGGS",
     "brokerage": "HomeSmart",
     "city": "Mcdonough",
-    "listing_address": "326 Dylan Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -275,7 +2383,7 @@
     "full_name": "Wallace Hardy",
     "brokerage": "Jason Mitchell Real Estate of Georgia, LLC",
     "city": "Mableton",
-    "listing_address": "6891 Gallant Circle SE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-28"
   },
@@ -285,7 +2393,7 @@
     "full_name": "Mike McLeod",
     "brokerage": "Keller Williams Realty ATL Part",
     "city": "Stockbridge",
-    "listing_address": "50 Glenn Burnie Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -295,7 +2403,7 @@
     "full_name": "Nicole Hudson",
     "brokerage": "Bush Real Estate",
     "city": "Fayetteville",
-    "listing_address": "110 Seawright Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -305,7 +2413,7 @@
     "full_name": "Allan Brickman",
     "brokerage": "Keller Wms Re Atl Midtown",
     "city": "Atlanta",
-    "listing_address": "1413 Willow Trail SW",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -315,7 +2423,17 @@
     "full_name": "Rachel Anderson",
     "brokerage": "Sure Realty Inc.",
     "city": "Lawrenceville",
-    "listing_address": "2645 Sandstone Drive",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-27"
+  },
+  {
+    "email": "sbhamani.realty@gmail.com",
+    "first_name": "Samee",
+    "full_name": "Samee Bhamani",
+    "brokerage": "Atlanta Communities",
+    "city": "Atlanta",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -325,7 +2443,7 @@
     "full_name": "Sergey Davidenko",
     "brokerage": "Maximum One Executive Realtors",
     "city": "Cumming",
-    "listing_address": "1820 Overlook Springs Lane",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -335,7 +2453,7 @@
     "full_name": "Rhett Jones",
     "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
     "city": "Fayetteville",
-    "listing_address": "110 Seawright Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -345,7 +2463,17 @@
     "full_name": "Cortney Bailey",
     "brokerage": "NorthGroup Real Estate",
     "city": "Jonesboro",
-    "listing_address": "2904 Wood Hollow Lane",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-26"
+  },
+  {
+    "email": "lightningstripe@gmail.com",
+    "first_name": "Minyan",
+    "full_name": "Minyan Diep",
+    "brokerage": "Unlock Realty Group",
+    "city": "Jonesboro",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-26"
   },
@@ -355,7 +2483,7 @@
     "full_name": "Heather Bontrager",
     "brokerage": "Atlanta Communities",
     "city": "Dallas",
-    "listing_address": "680 Narroway Church Circle",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -365,9 +2493,19 @@
     "full_name": "Christopher Douglas",
     "brokerage": "Bennett Realty Partners",
     "city": "Austell",
-    "listing_address": "1749 Brandemere Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
+  },
+  {
+    "email": "leidirealtor@gmail.com",
+    "first_name": "Leidi",
+    "full_name": "Leidi Ruiz",
+    "brokerage": "La Rosa Realty Georgia",
+    "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-26"
   },
   {
     "email": "mlasalle@remax.net",
@@ -375,7 +2513,7 @@
     "full_name": "MARIE E LASALLE",
     "brokerage": "REMAX Around Atlanta",
     "city": "Canton",
-    "listing_address": "155 Henley Street",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -385,7 +2523,7 @@
     "full_name": "Cinnamon Collingwood",
     "brokerage": "Keller Williams Realty Cityside",
     "city": "Austell",
-    "listing_address": "1749 Brandemere Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-27"
   },
@@ -395,7 +2533,7 @@
     "full_name": "DONNA SEARS",
     "brokerage": "Classic Home Collection, Inc.",
     "city": "Covington",
-    "listing_address": "170 Vintage Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-26"
   },
@@ -405,7 +2543,7 @@
     "full_name": "Cat Surrey",
     "brokerage": "Vibe Realty, LLC",
     "city": "Fairburn",
-    "listing_address": "5303 Tolar Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-26"
   },
@@ -500,6 +2638,16 @@
     "retrieved_on": "2026-11-25"
   },
   {
+    "email": "realestatewithshai@gmail.com",
+    "first_name": "LaShai",
+    "full_name": "LaShai Westmoreland",
+    "brokerage": "Real Broker, LLC.",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-25"
+  },
+  {
     "email": "jordantesfai@kw.com",
     "first_name": "YORDANOS",
     "full_name": "YORDANOS TESFAI",
@@ -515,6 +2663,16 @@
     "full_name": "Jasmine Showers Manning",
     "brokerage": "HomeSmart",
     "city": "Snellville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-25"
+  },
+  {
+    "email": "dfountainsells@gmail.com",
+    "first_name": "Daren",
+    "full_name": "Daren Fountain",
+    "brokerage": "Your Home Sold Guaranteed Realty Heritage Oaks",
+    "city": "Winston",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-25"
@@ -630,16 +2788,6 @@
     "retrieved_on": "2026-11-24"
   },
   {
-    "email": "liliaparrarealtor@gmail.com",
-    "first_name": "Lilia",
-    "full_name": "Lilia Parra Mendez",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-25"
-  },
-  {
     "email": "bowcontract@gmail.com",
     "first_name": "KEITH",
     "full_name": "KEITH BOWMAN",
@@ -715,16 +2863,6 @@
     "full_name": "Timara Harris",
     "brokerage": "Neighborhood Assistance Corp.",
     "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-24"
-  },
-  {
-    "email": "connorkleid@gmail.com",
-    "first_name": "John",
-    "full_name": "John Connor Kleid",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Marietta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-24"
@@ -960,6 +3098,16 @@
     "retrieved_on": "2026-11-24"
   },
   {
+    "email": "ebonie.young12@gmail.com",
+    "first_name": "Ebonie",
+    "full_name": "Ebonie Young",
+    "brokerage": "Atlanta Communities",
+    "city": "Lawrenceville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-25"
+  },
+  {
     "email": "cindyreiser20@gmail.com",
     "first_name": "CYNTHIA",
     "full_name": "CYNTHIA REISER",
@@ -1050,11 +3198,31 @@
     "retrieved_on": "2026-11-25"
   },
   {
+    "email": "kenya.williams@compass.com",
+    "first_name": "KENYA",
+    "full_name": "KENYA WILLIAMS",
+    "brokerage": "Compass",
+    "city": "Carrollton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-24"
+  },
+  {
     "email": "team@400homes.com",
     "first_name": "Gabby",
     "full_name": "Gabby Turner",
     "brokerage": "HomeSmart",
     "city": "Cumming",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-25"
+  },
+  {
+    "email": "yourtopagent211@gmail.com",
+    "first_name": "BRENDA",
+    "full_name": "BRENDA WILLIAMS",
+    "brokerage": "HomeSmart",
+    "city": "Stockbridge",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-25"
@@ -1185,6 +3353,16 @@
     "full_name": "JINA PARK",
     "brokerage": "The Promise Realty Group, LLC",
     "city": "Hoschton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-24"
+  },
+  {
+    "email": "kecia.prince@gmail.com",
+    "first_name": "Kecia",
+    "full_name": "Kecia Prince",
+    "brokerage": "Atrium Realty, LLC",
+    "city": "Newnan",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-24"
@@ -1370,6 +3548,16 @@
     "retrieved_on": "2026-11-24"
   },
   {
+    "email": "sharonmerritt@remax.net",
+    "first_name": "Sharon",
+    "full_name": "Sharon Merritt",
+    "brokerage": "REMAX Center",
+    "city": "Grayson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-24"
+  },
+  {
     "email": "joshua@housewell.com",
     "first_name": "Joshua",
     "full_name": "Joshua Pickens",
@@ -1410,21 +3598,21 @@
     "retrieved_on": "2026-11-24"
   },
   {
-    "email": "kaypepps97@gmail.com",
-    "first_name": "Kayla",
-    "full_name": "Kayla Peppers",
-    "brokerage": "Crye-Leike Realtors",
-    "city": "Mcdonough",
+    "email": "ellenezekiel2@gmail.com",
+    "first_name": "Ellen",
+    "full_name": "Ellen Ezekiel Farquharson",
+    "brokerage": "Atlanta Communities",
+    "city": "Roswell",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-24"
   },
   {
-    "email": "melissasellsatl@gmail.com",
-    "first_name": "Melissa",
-    "full_name": "Melissa Abee",
-    "brokerage": "Atlanta Communities",
-    "city": "Atlanta",
+    "email": "kaypepps97@gmail.com",
+    "first_name": "Kayla",
+    "full_name": "Kayla Peppers",
+    "brokerage": "Crye-Leike Realtors",
+    "city": "Mcdonough",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-24"
@@ -1620,6 +3808,16 @@
     "retrieved_on": "2026-11-24"
   },
   {
+    "email": "faustinajones@kw.com",
+    "first_name": "Faustina",
+    "full_name": "Faustina Jones",
+    "brokerage": "Keller Williams Realty Cityside",
+    "city": "Grayson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-24"
+  },
+  {
     "email": "realestate@carolinacastelao.com",
     "first_name": "Naiverh",
     "full_name": "Naiverh C Castelao",
@@ -1655,16 +3853,6 @@
     "full_name": "Josh Chizmadia",
     "brokerage": "Atlanta Communities",
     "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-23"
-  },
-  {
-    "email": "kristendicarlo@kw.com",
-    "first_name": "Kristen",
-    "full_name": "Kristen Dicarlo",
-    "brokerage": "Keller Williams Realty Intown ATL",
-    "city": "Marietta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-23"
@@ -1760,16 +3948,6 @@
     "retrieved_on": "2026-11-23"
   },
   {
-    "email": "brett.washburn@gmail.com",
-    "first_name": "BRETT",
-    "full_name": "BRETT WASHBURN",
-    "brokerage": "Atlanta Real Estate Group",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-23"
-  },
-  {
     "email": "amyrichards@atlantafinehomes.com",
     "first_name": "Amy",
     "full_name": "Amy Richards",
@@ -1788,16 +3966,6 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-24"
-  },
-  {
-    "email": "vbambachtarrant@joinsanders.com",
-    "first_name": "Veronica",
-    "full_name": "Veronica BambachTarrant",
-    "brokerage": "Sanders RE, LLC",
-    "city": "Cumming",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-23"
   },
   {
     "email": "letricegholson@indigoroad.com",
@@ -2010,16 +4178,6 @@
     "retrieved_on": "2026-11-23"
   },
   {
-    "email": "edgar.camarena@camarenarealtygroup.com",
-    "first_name": "Edgar",
-    "full_name": "Edgar Camarena",
-    "brokerage": "Keller Williams Rlty Consultants",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-23"
-  },
-  {
     "email": "chelseamcbrayerrealestate@gmail.com",
     "first_name": "Chelsea",
     "full_name": "Chelsea McBrayer",
@@ -2170,6 +4328,16 @@
     "retrieved_on": "2026-11-23"
   },
   {
+    "email": "info@bobbywessrealestate.com",
+    "first_name": "Bobby",
+    "full_name": "Bobby Wess",
+    "brokerage": "Bobby Wess Real Estate, LLC",
+    "city": "Avondale Estates",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-23"
+  },
+  {
     "email": "shelter@kw.com",
     "first_name": "Shelter",
     "full_name": "Shelter Chieza",
@@ -2215,6 +4383,16 @@
     "full_name": "SUNGHONG CHO",
     "brokerage": "Y.I. Broker, LLC",
     "city": "Hoschton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-22"
+  },
+  {
+    "email": "dfh@bhhsgeorgia.com",
+    "first_name": "Diamond",
+    "full_name": "Diamond Fine Homes",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Lawrenceville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-22"
@@ -2390,6 +4568,16 @@
     "retrieved_on": "2026-11-21"
   },
   {
+    "email": "rich.hayes@harrynorman.com",
+    "first_name": "Rich",
+    "full_name": "Rich Hayes",
+    "brokerage": "Harry Norman Realtors",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-22"
+  },
+  {
     "email": "melarahector@gmail.com",
     "first_name": "Hector",
     "full_name": "Hector A Melara",
@@ -2440,6 +4628,16 @@
     "retrieved_on": "2026-11-21"
   },
   {
+    "email": "realtortaxesnails@gmail.com",
+    "first_name": "Almerija",
+    "full_name": "Almerija Music",
+    "brokerage": "Chapman Hall Professionals",
+    "city": "Duluth",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-21"
+  },
+  {
     "email": "sam.thieme75@gmail.com",
     "first_name": "Sammy",
     "full_name": "Sammy Thieme",
@@ -2448,6 +4646,16 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-22"
+  },
+  {
+    "email": "chrissylwoodsellshomes@gmail.com",
+    "first_name": "Chrissy",
+    "full_name": "Chrissy Leatherwood",
+    "brokerage": "Coldwell Banker Bullard Realty",
+    "city": "Jonesboro",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-21"
   },
   {
     "email": "zach.khashan@gmail.com",
@@ -2505,6 +4713,16 @@
     "full_name": "Brianna Coppock",
     "brokerage": "Keller Williams Realty Metro Atlanta",
     "city": "Emerson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-22"
+  },
+  {
+    "email": "wesley.sumpter@bhhsgeorgia.com",
+    "first_name": "Wesley",
+    "full_name": "Wesley Sumpter",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "city": "Mcdonough",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-22"
@@ -2575,6 +4793,16 @@
     "full_name": "JOHN KISSANE",
     "brokerage": "Keller Williams Realty Atl Perimeter",
     "city": "Roswell",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-21"
+  },
+  {
+    "email": "zinvhomes@gmail.com",
+    "first_name": "Zinaida",
+    "full_name": "Zinaida Vugdalic",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Snellville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-21"
@@ -2720,6 +4948,16 @@
     "retrieved_on": "2026-11-20"
   },
   {
+    "email": "priscillastorie@gmail.com",
+    "first_name": "Priscilla",
+    "full_name": "Priscilla Storie",
+    "brokerage": "Joe Stockdale Real Estate, LLC",
+    "city": "Buford",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-21"
+  },
+  {
     "email": "bill@highcaliberrealty.com",
     "first_name": "WILLIAM",
     "full_name": "WILLIAM R BORDEN",
@@ -2750,16 +4988,6 @@
     "retrieved_on": "2026-11-21"
   },
   {
-    "email": "heatherstephenson.realestate@gmail.com",
-    "first_name": "Heather",
-    "full_name": "Heather Stephenson",
-    "brokerage": "Joe Stockdale Real Estate, LLC",
-    "city": "Griffin",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-20"
-  },
-  {
     "email": "brettshomes@gmail.com",
     "first_name": "Brett",
     "full_name": "Brett Bennett",
@@ -2775,16 +5003,6 @@
     "full_name": "Cendi Rangel",
     "brokerage": "Elite Group Georgia, LLC.",
     "city": "Cartersville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-20"
-  },
-  {
-    "email": "itzrealtyatl@gmail.com",
-    "first_name": "Itzel",
-    "full_name": "Itzel Puga Hernandez",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Lawrenceville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-20"
@@ -2838,6 +5056,16 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-21"
+  },
+  {
+    "email": "mhdconstruction@yahoo.com",
+    "first_name": "SCOTT",
+    "full_name": "SCOTT J",
+    "brokerage": "Maximum One Realty Greater ATL.",
+    "city": "Conyers",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
   },
   {
     "email": "andreareedrealty@gmail.com",
@@ -2950,6 +5178,16 @@
     "retrieved_on": "2026-11-19"
   },
   {
+    "email": "mattcochranrealty@gmail.com",
+    "first_name": "Matt",
+    "full_name": "Matt Cochran",
+    "brokerage": "Samantha Lusk & Associates Realty, Inc.",
+    "city": "Rockmart",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
+  },
+  {
     "email": "reginaldholliday@kw.com",
     "first_name": "Reginald",
     "full_name": "Reginald Holliday",
@@ -3060,11 +5298,31 @@
     "retrieved_on": "2026-11-19"
   },
   {
+    "email": "barbara.withrow@bhrgllc.com",
+    "first_name": "Barbara",
+    "full_name": "Barbara Withrow",
+    "brokerage": "Brick House Realty Group, LLC",
+    "city": "Union City",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
+  },
+  {
     "email": "erinbowenrealtor@gmail.com",
     "first_name": "Erin",
     "full_name": "Erin Bowen",
     "brokerage": "Keller Williams Realty ATL Part",
     "city": "Covington",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
+  },
+  {
+    "email": "harvey.simmons@communitywiderealty.com",
+    "first_name": "HARVEY",
+    "full_name": "HARVEY SIMMONS",
+    "brokerage": "Community-Wide Realty Group, LLC.",
+    "city": "Lithonia",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-20"
@@ -3085,16 +5343,6 @@
     "full_name": "Katherine Hicks",
     "brokerage": "HomeSmart",
     "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-20"
-  },
-  {
-    "email": "beauty@discoversolist.com",
-    "first_name": "BEAUTY",
-    "full_name": "BEAUTY JOSEPH",
-    "brokerage": "Compass",
-    "city": "Griffin",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-20"
@@ -3230,6 +5478,26 @@
     "retrieved_on": "2026-11-19"
   },
   {
+    "email": "sills3@comcast.net",
+    "first_name": "Liz",
+    "full_name": "Liz Sills",
+    "brokerage": "HomeSmart",
+    "city": "Suwanee",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "email": "matt@ashmanrealtygroup.com",
+    "first_name": "Matthew",
+    "full_name": "Matthew Ashman",
+    "brokerage": "Ashman Associates, Inc.",
+    "city": "Smyrna",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
+  },
+  {
     "email": "sunshine.thompson@orchard.com",
     "first_name": "Sunshine",
     "full_name": "Sunshine Thompson",
@@ -3290,16 +5558,6 @@
     "retrieved_on": "2026-11-19"
   },
   {
-    "email": "srikanth.bollampalli@gmail.com",
-    "first_name": "Srikanth",
-    "full_name": "Srikanth Bollampalli",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Suwanee",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-19"
-  },
-  {
     "email": "octaviab@kw.com",
     "first_name": "Octavia",
     "full_name": "Octavia Burke",
@@ -3335,6 +5593,16 @@
     "full_name": "Candi Mcclamma",
     "brokerage": "All Points Team, LLC",
     "city": "Kennesaw",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-20"
+  },
+  {
+    "email": "tspeller@joinsanders.com",
+    "first_name": "Tywona",
+    "full_name": "Tywona Speller",
+    "brokerage": "Sanders RE, LLC",
+    "city": "Loganville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-20"
@@ -3460,11 +5728,11 @@
     "retrieved_on": "2026-11-18"
   },
   {
-    "email": "erichsu0121@gmail.com",
-    "first_name": "Lu",
-    "full_name": "Lu Hsu",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Gillsville",
+    "email": "simone@goldenlocksbrokerage.com",
+    "first_name": "Simone",
+    "full_name": "Simone Edwards",
+    "brokerage": "Golden Locks Brokerage, LLC",
+    "city": "Smyrna",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-19"
@@ -3490,11 +5758,31 @@
     "retrieved_on": "2026-11-19"
   },
   {
+    "email": "raetherealtor@waymakergroup.net",
+    "first_name": "Raegan",
+    "full_name": "Raegan Willingham",
+    "brokerage": "The Realty Group",
+    "city": "Temple",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-19"
+  },
+  {
     "email": "chancewcaswell@gmail.com",
     "first_name": "Chance",
     "full_name": "Chance Caswell",
     "brokerage": "Virtual Properties Realty.com",
     "city": "Lawrenceville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "email": "cashen@mccallproperties.com",
+    "first_name": "Cashen",
+    "full_name": "Cashen Whitlock",
+    "brokerage": "Chris McCall Realty, LLC",
+    "city": "Buford",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-19"
@@ -3550,6 +5838,16 @@
     "retrieved_on": "2026-11-19"
   },
   {
+    "email": "dv.deltoro@gmail.com",
+    "first_name": "Daniela",
+    "full_name": "Daniela Vargas",
+    "brokerage": "Keller Williams Lanier Partners",
+    "city": "Flowery Branch",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-19"
+  },
+  {
     "email": "homesbylizllc@gmail.com",
     "first_name": "Elizabeth",
     "full_name": "Elizabeth Serrano",
@@ -3565,16 +5863,6 @@
     "full_name": "Risa Baker",
     "brokerage": "Maximum One Greater Atlanta Realtors",
     "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-19"
-  },
-  {
-    "email": "grantwishrealtor@comcast.net",
-    "first_name": "Adrianne",
-    "full_name": "Adrianne Grant",
-    "brokerage": "Chapman Hall Realtors",
-    "city": "Lithonia",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-19"
@@ -3700,21 +5988,21 @@
     "retrieved_on": "2026-11-18"
   },
   {
-    "email": "drgloverar@gmail.com",
-    "first_name": "Deborah",
-    "full_name": "Deborah Glover",
-    "brokerage": "American Realty Professionals of Georgia, LLC.",
-    "city": "Hiram",
+    "email": "brittany.leaphart@compass.com",
+    "first_name": "Brittany",
+    "full_name": "Brittany Leaphart",
+    "brokerage": "Compass",
+    "city": "South Fulton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-18"
   },
   {
-    "email": "marklee@erichongrealty.com",
-    "first_name": "Minsung",
-    "full_name": "Minsung Lee",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Lawrenceville",
+    "email": "drgloverar@gmail.com",
+    "first_name": "Deborah",
+    "full_name": "Deborah Glover",
+    "brokerage": "American Realty Professionals of Georgia, LLC.",
+    "city": "Hiram",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-18"
@@ -3850,16 +6138,6 @@
     "retrieved_on": "2026-11-17"
   },
   {
-    "email": "angelinjan@yahoo.com",
-    "first_name": "Maria",
-    "full_name": "Maria Rajan",
-    "brokerage": "Virtual Properties Realty.Net, LLC.",
-    "city": "Canton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-17"
-  },
-  {
     "email": "samantha.bostardi@cbrealty.com",
     "first_name": "Samantha",
     "full_name": "Samantha Bostardi",
@@ -3905,6 +6183,16 @@
     "full_name": "Porter Williams Team",
     "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
     "city": "Clermont",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-17"
+  },
+  {
+    "email": "diamondprice37@yahoo.com",
+    "first_name": "Diamond",
+    "full_name": "Diamond Price",
+    "brokerage": "Coldwell Banker Bullard Realty",
+    "city": "Mcdonough",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-17"
@@ -3995,16 +6283,6 @@
     "full_name": "EmpowerHome Team Atlanta",
     "brokerage": "Keller Williams Rlty, First Atlanta",
     "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-15"
-  },
-  {
-    "email": "jheathrealty@hotmail.com",
-    "first_name": "JOHN",
-    "full_name": "JOHN H HEATH",
-    "brokerage": "Keller Williams Realty Community Partners",
-    "city": "Dawsonville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-15"
@@ -4170,16 +6448,6 @@
     "retrieved_on": "2026-11-15"
   },
   {
-    "email": "michael.hoskin@harrynorman.com",
-    "first_name": "MICHAEL",
-    "full_name": "MICHAEL HOSKIN",
-    "brokerage": "Harry Norman REALTORS",
-    "city": "Brookhaven",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-15"
-  },
-  {
     "email": "cynthia.king@compass.com",
     "first_name": "Cynthia",
     "full_name": "Cynthia King",
@@ -4280,10 +6548,10 @@
     "retrieved_on": "2026-11-16"
   },
   {
-    "email": "nikita.garland@coldwellbankeratlanta.com",
-    "first_name": "NIKITA",
-    "full_name": "NIKITA GARLAND",
-    "brokerage": "Coldwell Banker Realty",
+    "email": "rose@cityrealty-inc.com",
+    "first_name": "Rosemarie",
+    "full_name": "Rosemarie Lummert",
+    "brokerage": "City Realty, Inc",
     "city": "Marietta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
@@ -4305,6 +6573,26 @@
     "full_name": "Sergio Felix",
     "brokerage": "REMAX Center",
     "city": "Gainesville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-15"
+  },
+  {
+    "email": "jennifer.harris@crye-leike.com",
+    "first_name": "Jennifer",
+    "full_name": "Jennifer Harris",
+    "brokerage": "Crye-Leike Realtors",
+    "city": "Dallas",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-15"
+  },
+  {
+    "email": "stephaniemcollazo@outlook.com",
+    "first_name": "Stephanie",
+    "full_name": "Stephanie Collazo",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Auburn",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-15"
@@ -4600,16 +6888,6 @@
     "retrieved_on": "2026-11-14"
   },
   {
-    "email": "andrea.hanley@bhhsgeorgia.com",
-    "first_name": "Andrea",
-    "full_name": "Andrea Hanley",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Milton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-14"
-  },
-  {
     "email": "samoh926@gmail.com",
     "first_name": "Samuel",
     "full_name": "Samuel Oh",
@@ -4620,11 +6898,31 @@
     "retrieved_on": "2026-11-14"
   },
   {
+    "email": "rjohnson@teamrjassociates.com",
+    "first_name": "REGINALD",
+    "full_name": "REGINALD JOHNSON",
+    "brokerage": "RJ & Associates Realty, Inc.",
+    "city": "Fairburn",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-14"
+  },
+  {
     "email": "info@kurznergroup.com",
     "first_name": "THE",
     "full_name": "THE KURZNER GROUP",
     "brokerage": "Resideum Real Estate",
     "city": "Powder Springs",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-13"
+  },
+  {
+    "email": "magan0825@aol.com",
+    "first_name": "Mindy",
+    "full_name": "Mindy Agan",
+    "brokerage": "Key to your home Realty LLC",
+    "city": "Dallas",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-13"
@@ -4670,21 +6968,21 @@
     "retrieved_on": "2026-11-13"
   },
   {
-    "email": "jessicabonner@kw.com",
-    "first_name": "Jessica",
-    "full_name": "Jessica Bonner",
-    "brokerage": "Keller Williams North Atlanta",
-    "city": "Woodstock",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-13"
-  },
-  {
     "email": "natashabrown878@gmail.com",
     "first_name": "Natasha",
     "full_name": "Natasha Brown",
     "brokerage": "Keller Williams Lanier Partners",
     "city": "Gillsville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-13"
+  },
+  {
+    "email": "vilma.castellanos@exprealty.com",
+    "first_name": "Vilma",
+    "full_name": "Vilma Castellanos",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Covington",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-13"
@@ -4715,6 +7013,16 @@
     "full_name": "Robin Griffin Velasco",
     "brokerage": "A La Carte Realty",
     "city": "Decatur",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-13"
+  },
+  {
+    "email": "info@johnsonbrokers.com",
+    "first_name": "The",
+    "full_name": "The Johnson Brokers Team",
+    "brokerage": "Atlanta Communities",
+    "city": "Canton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-13"
@@ -4900,21 +7208,21 @@
     "retrieved_on": "2026-11-13"
   },
   {
-    "email": "errinminor@gmail.com",
-    "first_name": "Erin",
-    "full_name": "Erin Minor",
-    "brokerage": "Realty Hub of Georgia, LLC",
-    "city": "Locust Grove",
+    "email": "email.zambrano@gmail.com",
+    "first_name": "CARLOS",
+    "full_name": "CARLOS E",
+    "brokerage": "Keller Williams North Atlanta",
+    "city": "Lawrenceville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-13"
   },
   {
-    "email": "jeffjacksonrealestate@gmail.com",
-    "first_name": "Jeff",
-    "full_name": "Jeff Jackson",
-    "brokerage": "1 Look Real Estate",
-    "city": "Woodstock",
+    "email": "errinminor@gmail.com",
+    "first_name": "Erin",
+    "full_name": "Erin Minor",
+    "brokerage": "Realty Hub of Georgia, LLC",
+    "city": "Locust Grove",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-13"
@@ -5195,6 +7503,16 @@
     "full_name": "STUART FARMER",
     "brokerage": "Atlanta Communities",
     "city": "Suwanee",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-11"
+  },
+  {
+    "email": "llorensk@yahoo.com",
+    "first_name": "Kecia",
+    "full_name": "Kecia Llorens",
+    "brokerage": "Keller Williams Realty ATL Part",
+    "city": "Conyers",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-11"
@@ -5540,6 +7858,16 @@
     "retrieved_on": "2026-11-11"
   },
   {
+    "email": "lauren@realtynetworkteam.com",
+    "first_name": "Lauren",
+    "full_name": "Lauren McLeroy",
+    "brokerage": "Real Broker, LLC.",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-12"
+  },
+  {
     "email": "gregsullivan@kw.com",
     "first_name": "Greg",
     "full_name": "Greg Sullivan",
@@ -5585,16 +7913,6 @@
     "full_name": "Modern Traditions",
     "brokerage": "REMAX Center",
     "city": "Canton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-12"
-  },
-  {
-    "email": "lisa@platinumrentalproperty.com",
-    "first_name": "Lisa",
-    "full_name": "Lisa Ragsdale",
-    "brokerage": "Platinum Property Management Services, Inc.",
-    "city": "Alpharetta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-12"
@@ -5678,16 +7996,6 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "ivettetorres301@yahoo.com",
-    "first_name": "Ivette",
-    "full_name": "Ivette Torres",
-    "brokerage": "Beautiful Homes Realty",
-    "city": "Cartersville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-12"
   },
   {
     "email": "benakrong@gmail.com",
@@ -5790,11 +8098,11 @@
     "retrieved_on": "2026-11-12"
   },
   {
-    "email": "zeyn49@yahoo.com",
-    "first_name": "JUDITH",
-    "full_name": "JUDITH ASHLEY",
-    "brokerage": "Virtual Properties Realty.Net, LLC.",
-    "city": "Riverdale",
+    "email": "eric@shannonsellsteam.com",
+    "first_name": "Eric",
+    "full_name": "Eric Blank",
+    "brokerage": "Watkins Real Estate Associates",
+    "city": "Stonecrest",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-12"
@@ -5900,16 +8208,6 @@
     "retrieved_on": "2026-11-10"
   },
   {
-    "email": "yanaijunangela@gmail.com",
-    "first_name": "Aijun",
-    "full_name": "Aijun Yan",
-    "brokerage": "Virtual Properties Realty.Net, LLC.",
-    "city": "Pendergrass",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-10"
-  },
-  {
     "email": "dave.g@mainstay.io",
     "first_name": "Dave",
     "full_name": "Dave Garcia",
@@ -5970,6 +8268,16 @@
     "retrieved_on": "2026-11-10"
   },
   {
+    "email": "jdchaneyre@gmail.com",
+    "first_name": "Jason",
+    "full_name": "Jason Chaney",
+    "brokerage": "HomeSmart",
+    "city": "Cumming",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
     "email": "jwyatt@yourjoyfulpropertygroup.com",
     "first_name": "Joy",
     "full_name": "Joy Wyatt",
@@ -5995,6 +8303,16 @@
     "full_name": "David Grimes",
     "brokerage": "Real Property Management Group, Inc.",
     "city": "Grayson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
+    "email": "eliotta@youneedresults.com",
+    "first_name": "Emma",
+    "full_name": "Emma Liotta",
+    "brokerage": "Century 21 Results",
+    "city": "Suwanee",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-10"
@@ -6120,11 +8438,31 @@
     "retrieved_on": "2026-11-10"
   },
   {
+    "email": "ashley.majors@exprealty.com",
+    "first_name": "Ashley",
+    "full_name": "Ashley Majors",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Lithia Springs",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
     "email": "saylesmen@aol.com",
     "first_name": "Mandy",
     "full_name": "Mandy Sayles",
     "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
     "city": "Grayson",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
+    "email": "estela.atlantahomes@gmail.com",
+    "first_name": "ESTELA",
+    "full_name": "ESTELA CORVALAN",
+    "brokerage": "Atlanta Communities",
+    "city": "Douglasville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-10"
@@ -6240,6 +8578,16 @@
     "retrieved_on": "2026-11-10"
   },
   {
+    "email": "npqtuan@hotmail.com",
+    "first_name": "Tuan",
+    "full_name": "Tuan Nguyen",
+    "brokerage": "ATL Realty Star, LLC",
+    "city": "Buford",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
     "email": "info@leveluprealestateteam.com",
     "first_name": "The",
     "full_name": "The Level Up Team",
@@ -6265,16 +8613,6 @@
     "full_name": "Carlos Acosta",
     "brokerage": "EXP Realty, LLC.",
     "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-10"
-  },
-  {
-    "email": "georgiathereagent@gmail.com",
-    "first_name": "Georgia",
-    "full_name": "Georgia D Thompson",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Covington",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-10"
@@ -6345,16 +8683,6 @@
     "full_name": "Jennifer Kinzalow",
     "brokerage": "The Rezerve, LLC",
     "city": "Canton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-10"
-  },
-  {
-    "email": "sbaskam5@gmail.com",
-    "first_name": "Stefani",
-    "full_name": "Stefani Baskam",
-    "brokerage": "Atlanta Communities",
-    "city": "Flowery Branch",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-10"
@@ -6550,11 +8878,41 @@
     "retrieved_on": "2026-11-10"
   },
   {
+    "email": "marci@northsiderealtypartners.com",
+    "first_name": "MARCI",
+    "full_name": "MARCI SAUNDERS",
+    "brokerage": "Northside Realty Partners",
+    "city": "Alpharetta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
     "email": "ellefergus@dorseyalston.com",
     "first_name": "Elle",
     "full_name": "Elle Fergus",
     "brokerage": "Dorsey Alston Realtors",
     "city": "Smyrna",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
+    "email": "john@windsoratlanta.com",
+    "first_name": "John",
+    "full_name": "John Nevins",
+    "brokerage": "Windsor Realty",
+    "city": "Berkeley Lake",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-10"
+  },
+  {
+    "email": "yamilsa.roebuck@gmail.com",
+    "first_name": "Yamilsa",
+    "full_name": "Yamilsa Roebuck",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Stone Mountain",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-10"
@@ -6610,14 +8968,14 @@
     "retrieved_on": "2026-11-10"
   },
   {
-    "email": "office@aramisrealty.com",
-    "first_name": "Michelle",
-    "full_name": "Michelle Dillon",
-    "brokerage": "Aramis Realty LLC",
-    "city": "Lawrenceville",
+    "email": "ryan@premieratlantarealestate.com",
+    "first_name": "Ryan",
+    "full_name": "Ryan Ward",
+    "brokerage": "Premier Atlanta Real Estate",
+    "city": "Canton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
+    "retrieved_on": "2026-11-10"
   },
   {
     "email": "nataliebates@kw.com",
@@ -7083,6 +9441,16 @@
     "retrieved_on": "2026-11-11"
   },
   {
+    "email": "liaquat.memon@coldwellbankeratlanta.com",
+    "first_name": "Liaquat",
+    "full_name": "Liaquat Memon",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Stone Mountain",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-06"
+  },
+  {
     "email": "johnny@phillipsteamrealty.com",
     "first_name": "John",
     "full_name": "John Phillips",
@@ -7313,11 +9681,11 @@
     "retrieved_on": "2026-11-06"
   },
   {
-    "email": "lisawoodruffproperties@gmail.com",
-    "first_name": "Lisa",
-    "full_name": "Lisa Woodruff",
-    "brokerage": "Atlanta Communities",
-    "city": "Canton",
+    "email": "angel@angelturner.homes",
+    "first_name": "Angel",
+    "full_name": "Angel Turner",
+    "brokerage": "Watch Realty Co Gwinnett",
+    "city": "Lithonia",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-06"
@@ -7423,11 +9791,11 @@
     "retrieved_on": "2026-11-06"
   },
   {
-    "email": "colleen@pillarandporchproperties.com",
-    "first_name": "Colleen",
-    "full_name": "Colleen MooreTyner",
-    "brokerage": "Keller Williams Realty Partners",
-    "city": "Canton",
+    "email": "hafiz@kw.com",
+    "first_name": "Hafiz",
+    "full_name": "Hafiz Uddin",
+    "brokerage": "Keller Williams North Atlanta",
+    "city": "Suwanee",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-06"
@@ -7633,6 +10001,16 @@
     "retrieved_on": "2026-11-04"
   },
   {
+    "email": "shelly@davisanddavisrealtors.com",
+    "first_name": "Shelly",
+    "full_name": "Shelly Davis",
+    "brokerage": "1 Look Real Estate",
+    "city": "Woodstock",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-04"
+  },
+  {
     "email": "jenliescobar20@gmail.com",
     "first_name": "Jennifer",
     "full_name": "Jennifer Escobar",
@@ -7658,16 +10036,6 @@
     "full_name": "Annemarie Johns",
     "brokerage": "Atlanta Communities",
     "city": "Kennesaw",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-04"
-  },
-  {
-    "email": "mrsmeganb@gmail.com",
-    "first_name": "Megan",
-    "full_name": "Megan Baumbach",
-    "brokerage": "Atlanta Communities",
-    "city": "Acworth",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-04"
@@ -7923,16 +10291,6 @@
     "retrieved_on": "2026-11-04"
   },
   {
-    "email": "jonathannyerealestate@gmail.com",
-    "first_name": "Jonathan",
-    "full_name": "Jonathan Nye",
-    "brokerage": "Dwelli Inc.",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-04"
-  },
-  {
     "email": "joannesnyder@bolst.homes",
     "first_name": "Joanne",
     "full_name": "Joanne Snyder",
@@ -8043,6 +10401,16 @@
     "retrieved_on": "2026-11-04"
   },
   {
+    "email": "perfectpropertys@yahoo.com",
+    "first_name": "Beza",
+    "full_name": "Beza Teshome",
+    "brokerage": "Perfect Option Realty, LLC",
+    "city": "Tucker",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-04"
+  },
+  {
     "email": "kelly.vandever@kw.com",
     "first_name": "Kelly",
     "full_name": "Kelly Vandever",
@@ -8068,6 +10436,16 @@
     "full_name": "Joel Jordan",
     "brokerage": "HomeSmart",
     "city": "Mcdonough",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-04"
+  },
+  {
+    "email": "questacook@gmail.com",
+    "first_name": "Questa",
+    "full_name": "Questa Cook",
+    "brokerage": "HomeSmart",
+    "city": "Covington",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-04"
@@ -8643,6 +11021,16 @@
     "retrieved_on": "2026-11-02"
   },
   {
+    "email": "thai@compass.com",
+    "first_name": "Thailan",
+    "full_name": "Thailan Lim",
+    "brokerage": "Compass",
+    "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-02"
+  },
+  {
     "email": "scott.bellinetti@harrynorman.com",
     "first_name": "SCOTT",
     "full_name": "SCOTT BELLINETTI",
@@ -8823,11 +11211,11 @@
     "retrieved_on": "2026-11-02"
   },
   {
-    "email": "ahmet.polik21@gmail.com",
-    "first_name": "Ahmet",
-    "full_name": "Ahmet Polik",
-    "brokerage": "Beazer Realty Corp.",
-    "city": "Buford",
+    "email": "stacy@sellwithstacy.com",
+    "first_name": "Stacy",
+    "full_name": "Stacy Gallagher",
+    "brokerage": "Atlanta Communities",
+    "city": "Marietta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-02"
@@ -8878,6 +11266,16 @@
     "full_name": "Allison Dodd",
     "brokerage": "Local Realty",
     "city": "Douglasville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-02"
+  },
+  {
+    "email": "general.smith@coldwellbankeratlanta.com",
+    "first_name": "General",
+    "full_name": "General Smith",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Snellville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-02"
@@ -9013,6 +11411,16 @@
     "retrieved_on": "2026-11-02"
   },
   {
+    "email": "stacey.murphy@atlcommunities.net",
+    "first_name": "Stacey",
+    "full_name": "Stacey Murphy",
+    "brokerage": "Atlanta Communities",
+    "city": "Powder Springs",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-02"
+  },
+  {
     "email": "realty@leteshialewis.com",
     "first_name": "Leteshia",
     "full_name": "Leteshia Lewis",
@@ -9028,16 +11436,6 @@
     "full_name": "ALLISON A GRAVESANDE",
     "brokerage": "Great Atlanta Realty, Inc.",
     "city": "Lithonia",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-02"
-  },
-  {
-    "email": "lydiabshumake@gmail.com",
-    "first_name": "LYDIA",
-    "full_name": "LYDIA SHUMAKE",
-    "brokerage": "Virtual Properties Realty.Net, LLC.",
-    "city": "Powder Springs",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-02"
@@ -9253,31 +11651,11 @@
     "retrieved_on": "2026-11-02"
   },
   {
-    "email": "sybil.scott@harrynorman.com",
-    "first_name": "SYBIL",
-    "full_name": "SYBIL SCOTT",
-    "brokerage": "Harry Norman REALTORS",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-02"
-  },
-  {
     "email": "cynthia.bowman@bhhsgeorgia.com",
     "first_name": "CYNTHIA",
     "full_name": "CYNTHIA BOWMAN",
     "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
     "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-02"
-  },
-  {
-    "email": "divinmoke@gmail.com",
-    "first_name": "Divin",
-    "full_name": "Divin Moke",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Dacula",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-02"
@@ -9363,16 +11741,6 @@
     "retrieved_on": "2026-11-02"
   },
   {
-    "email": "jrolle@kw.com",
-    "first_name": "Jay",
-    "full_name": "Jay Rolle",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Snellville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-02"
-  },
-  {
     "email": "sahn@kw.com",
     "first_name": "Cecile",
     "full_name": "Cecile Seung Ahn",
@@ -9413,11 +11781,31 @@
     "retrieved_on": "2026-11-03"
   },
   {
+    "email": "allison.katula@compass.com",
+    "first_name": "Allison",
+    "full_name": "Allison Katula",
+    "brokerage": "Compass",
+    "city": "Alpharetta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-02"
+  },
+  {
     "email": "loree.nichols@mainstay.io",
     "first_name": "Loree",
     "full_name": "Loree Nichols",
     "brokerage": "Mainstay Brokerage LLC",
     "city": "Lithonia",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-11-03"
+  },
+  {
+    "email": "sydney.thomas@orchard.com",
+    "first_name": "Sydney",
+    "full_name": "Sydney Thomas",
+    "brokerage": "Orchard Brokerage LLC",
+    "city": "Atlanta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-03"
@@ -9451,16 +11839,6 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-02"
-  },
-  {
-    "email": "realestatedivaatl@gmail.com",
-    "first_name": "Joyce",
-    "full_name": "Joyce Blackmon",
-    "brokerage": "Dalton Wade, Inc.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-03"
   },
   {
     "email": "casey.sears@c21connectrealty.com",
@@ -9603,21 +11981,21 @@
     "retrieved_on": "2026-10-29"
   },
   {
-    "email": "taylor@heritagehomegroupco.com",
-    "first_name": "Taylor",
-    "full_name": "Taylor Philipson",
-    "brokerage": "Atlanta Communities",
-    "city": "Cumming",
+    "email": "bridget.doss@cbrealty.com",
+    "first_name": "Bridget",
+    "full_name": "Bridget Doss",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Mableton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-29"
   },
   {
-    "email": "cwilliams@mckinleyhomes.com",
-    "first_name": "Carrie",
-    "full_name": "Carrie Williams",
-    "brokerage": "McKinley Properties, LLC.",
-    "city": "Atlanta",
+    "email": "taylor@heritagehomegroupco.com",
+    "first_name": "Taylor",
+    "full_name": "Taylor Philipson",
+    "brokerage": "Atlanta Communities",
+    "city": "Cumming",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-29"
@@ -9638,6 +12016,16 @@
     "full_name": "Heather Darnell",
     "brokerage": "Southern Roots Realty Partners,  LLC",
     "city": "Marietta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-29"
+  },
+  {
+    "email": "shanemyer@fprealty.net",
+    "first_name": "Shane",
+    "full_name": "Shane Myer",
+    "brokerage": "Foundation Partners Realty, LLC",
+    "city": "Hoschton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-29"
@@ -9717,16 +12105,6 @@
     "first_name": "PAMELA",
     "full_name": "PAMELA OCONNORSMITH",
     "brokerage": "Redfin Corporation",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-29"
-  },
-  {
-    "email": "doublearealty02@gmail.com",
-    "first_name": "Adrienne",
-    "full_name": "Adrienne Anderson",
-    "brokerage": "Virtual Properties Realty.com",
     "city": "Hoschton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
@@ -9823,16 +12201,6 @@
     "retrieved_on": "2026-10-30"
   },
   {
-    "email": "staci@sunflowerhomes.net",
-    "first_name": "Staci",
-    "full_name": "Staci Hamilton",
-    "brokerage": "Maximum One Greater Atlanta Realtors",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-30"
-  },
-  {
     "email": "carmensoriarealtor@gmail.com",
     "first_name": "Ma",
     "full_name": "Ma del Carmen Soria",
@@ -9848,16 +12216,6 @@
     "full_name": "Laurie Miller",
     "brokerage": "Hester Group REALTORS",
     "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-30"
-  },
-  {
-    "email": "ansley.brown445@gmail.com",
-    "first_name": "Ansley",
-    "full_name": "Ansley Willett",
-    "brokerage": "Southern Classic Realtors",
-    "city": "Monroe",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-30"
@@ -9930,10 +12288,11 @@
     "city": "McDonough",
     "listing_address": "",
     "is_new_construction": true,
-    "video_title": "New Construction Custom Build Modern Home in Atlanta, GA (Oakland City)",
-    "video_url": "https://www.youtube.com/watch?v=6avDvgUfPXM",
+    "video_title": "New Construction Homes by Rockhaven In Atlanta, Ga | Whisper Creek Subdivision Clifton (floorplan)",
+    "video_url": "https://www.youtube.com/watch?v=oeQKk0-KK6s",
     "source_url": "https://www.youtube.com/watch?v=EAvaYzpw6G8",
-    "retrieved_on": "2026-10-30"
+    "retrieved_on": "2026-10-30",
+    "outreach_segment": "youtube_relocation"
   },
   {
     "email": "realtortimt@gmail.com",
@@ -9943,10 +12302,11 @@
     "city": "Duluth",
     "listing_address": "",
     "is_new_construction": true,
-    "video_title": "BEST UPGRADES on New Construction Homes in Atlanta, GA!",
-    "video_url": "https://www.youtube.com/watch?v=aQsTLU3eyNw",
+    "video_title": "11 Major Projects That Will Change Atlanta Forever!",
+    "video_url": "https://www.youtube.com/watch?v=DoXqDSgvOxM",
     "source_url": "https://www.youtube.com/watch?v=MCOwTJu8OMs",
-    "retrieved_on": "2026-10-30"
+    "retrieved_on": "2026-10-30",
+    "outreach_segment": "youtube_relocation"
   },
   {
     "email": "erin.coker@compass.com",
@@ -9956,10 +12316,11 @@
     "city": "Atlanta",
     "listing_address": "",
     "is_new_construction": true,
-    "video_title": "NEVER Buy a New Construction Home in Georgia",
-    "video_url": "https://www.youtube.com/watch?v=Olh9tcYXBlA",
+    "video_title": "Never Buy A New Construction Home in Atlanta (Buy This Instead)",
+    "video_url": "https://www.youtube.com/watch?v=pZeEYPh5PvY",
     "source_url": "https://www.youtube.com/watch?v=Olh9tcYXBlA",
-    "retrieved_on": "2026-10-30"
+    "retrieved_on": "2026-10-30",
+    "outreach_segment": "youtube_relocation"
   },
   {
     "email": "atlantarelocationteam@gmail.com",
@@ -10039,6 +12400,16 @@
     "first_name": "Lombardo",
     "full_name": "Lombardo Home Group",
     "brokerage": "Keller Williams North Atlanta",
+    "city": "Cumming",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-28"
+  },
+  {
+    "email": "hskoglind@gmail.com",
+    "first_name": "HEATHER",
+    "full_name": "HEATHER SKOGLIND",
+    "brokerage": "HomeSmart",
     "city": "Cumming",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
@@ -10135,6 +12506,16 @@
     "retrieved_on": "2026-10-28"
   },
   {
+    "email": "helenrealtors@gmail.com",
+    "first_name": "Sujung",
+    "full_name": "Sujung Chie",
+    "brokerage": "Trustus Realty, Inc.",
+    "city": "Peachtree Corners",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-28"
+  },
+  {
     "email": "lisa.steele411@yahoo.com",
     "first_name": "Lisa",
     "full_name": "Lisa Steele",
@@ -10153,6 +12534,26 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-28"
+  },
+  {
+    "email": "chintanjaviarealtor@gmail.com",
+    "first_name": "Chintan",
+    "full_name": "Chintan Javia",
+    "brokerage": "Atlanta Communities",
+    "city": "Cumming",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-28"
+  },
+  {
+    "email": "nataliayengibaryan@gmail.com",
+    "first_name": "Natalia",
+    "full_name": "Natalia Yengibaryan",
+    "brokerage": "Realty One Group Edge",
+    "city": "Madison",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-29"
   },
   {
     "email": "ricardo@zenatlanta.com",
@@ -10220,6 +12621,16 @@
     "full_name": "Mechelle Bowser",
     "brokerage": "Virtual Properties Realty.com",
     "city": "Hiram",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-29"
+  },
+  {
+    "email": "linsrealty78@gmail.com",
+    "first_name": "Minxiu",
+    "full_name": "Minxiu Lin",
+    "brokerage": "Virtual Properties Realty.Net, LLC.",
+    "city": "Buford",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-29"
@@ -10425,6 +12836,26 @@
     "retrieved_on": "2026-10-26"
   },
   {
+    "email": "info@iamjasminecox.com",
+    "first_name": "JASMINE",
+    "full_name": "JASMINE COX",
+    "brokerage": "Coldwell Banker Realty",
+    "city": "Hampton",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-26"
+  },
+  {
+    "email": "davidsangseol@gmail.com",
+    "first_name": "Sang",
+    "full_name": "Sang Seol",
+    "brokerage": "National Representative Realty, LLC",
+    "city": "Suwanee",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-26"
+  },
+  {
     "email": "kelly@kellyrosen.com",
     "first_name": "Kelly",
     "full_name": "Kelly B Rosen",
@@ -10450,6 +12881,16 @@
     "full_name": "Phuongthao Lam",
     "brokerage": "JQRH Property Management, , LLC.",
     "city": "Conyers",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-25"
+  },
+  {
+    "email": "tammy@armontre.com",
+    "first_name": "Tammy",
+    "full_name": "Tammy Weaver",
+    "brokerage": "Armont Real Estate",
+    "city": "Milton",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-25"
@@ -10500,16 +12941,6 @@
     "full_name": "Hannah Branham",
     "brokerage": "Anchor Real Estate Advisors, LLC",
     "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-24"
-  },
-  {
-    "email": "kristencardinal88@gmail.com",
-    "first_name": "Kristen",
-    "full_name": "Kristen Cardinal",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Buford",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-24"
@@ -10605,6 +13036,16 @@
     "retrieved_on": "2026-10-22"
   },
   {
+    "email": "caitlin@hestergrouprealtors.com",
+    "first_name": "Caitlin",
+    "full_name": "Caitlin Moon",
+    "brokerage": "Hester Group REALTORS",
+    "city": "Douglasville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-22"
+  },
+  {
     "email": "scollins@youneedresults.com",
     "first_name": "Stacy",
     "full_name": "Stacy Collins",
@@ -10660,16 +13101,6 @@
     "full_name": "Calvin Bolden",
     "brokerage": "HomeSmart",
     "city": "Fairburn",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "brookln.sample@metrobrokers.com",
-    "first_name": "Brookln",
-    "full_name": "Brookln Sample",
-    "brokerage": "Better Homes and Gardens Real Estate Metro Brokers",
-    "city": "Conyers",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
@@ -10825,6 +13256,16 @@
     "retrieved_on": "2026-10-22"
   },
   {
+    "email": "claudiarealtor2014@gmail.com",
+    "first_name": "Claudia",
+    "full_name": "Claudia Vega",
+    "brokerage": "Maximum One Realty Partners",
+    "city": "Douglasville",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-22"
+  },
+  {
     "email": "dawnhodgson@remax.net",
     "first_name": "Dawn",
     "full_name": "Dawn Hodgson",
@@ -10975,6 +13416,26 @@
     "retrieved_on": "2026-10-22"
   },
   {
+    "email": "smchenry83@gmail.com",
+    "first_name": "Samantha",
+    "full_name": "Samantha McHenry",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Buford",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-22"
+  },
+  {
+    "email": "rpullin@youneedresults.com",
+    "first_name": "Rushaine",
+    "full_name": "Rushaine Pullin",
+    "brokerage": "Century 21 Results",
+    "city": "Flowery Branch",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-22"
+  },
+  {
     "email": "jonathantew@jasonmitchellgroup.com",
     "first_name": "Jonathan",
     "full_name": "Jonathan Tew",
@@ -11105,6 +13566,16 @@
     "retrieved_on": "2026-10-23"
   },
   {
+    "email": "gahomesbyclaudia@gmail.com",
+    "first_name": "Claudia",
+    "full_name": "Claudia Murillo",
+    "brokerage": "Virtual Properties Realty.com",
+    "city": "Decatur",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-23"
+  },
+  {
     "email": "kerry.k@mainstay.io",
     "first_name": "Kerry",
     "full_name": "Kerry Kretchmer",
@@ -11225,16 +13696,6 @@
     "retrieved_on": "2026-10-23"
   },
   {
-    "email": "hmccoy@relianthomes.com",
-    "first_name": "Holly",
-    "full_name": "Holly McCoy",
-    "brokerage": "Reliant Realty, Inc.",
-    "city": "Monroe",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
     "email": "natalie@natalieblalockhomes.com",
     "first_name": "NATALIE",
     "full_name": "NATALIE BLALOCK",
@@ -11285,16 +13746,6 @@
     "retrieved_on": "2026-10-23"
   },
   {
-    "email": "sardaraziz@kw.com",
-    "first_name": "Sardar",
-    "full_name": "Sardar Aziz",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
     "email": "lexi@mottorealty.com",
     "first_name": "Lexi",
     "full_name": "Lexi Benomar",
@@ -11310,6 +13761,16 @@
     "full_name": "MARGIE YONDORF",
     "brokerage": "Atlanta Intown Real Estate Services",
     "city": "Johns Creek",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-23"
+  },
+  {
+    "email": "holanrealty@yahoo.com",
+    "first_name": "Douglas",
+    "full_name": "Douglas Holan",
+    "brokerage": "RE/MAX Tru",
+    "city": "Atlanta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-23"
@@ -11415,16 +13876,6 @@
     "retrieved_on": "2026-10-23"
   },
   {
-    "email": "carrolltaylorc@gmail.com",
-    "first_name": "Taylor",
-    "full_name": "Taylor Carroll",
-    "brokerage": "Watch Realty Co.",
-    "city": "Fairburn",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
     "email": "realtoratworkandrea@gmail.com",
     "first_name": "Andrea",
     "full_name": "Andrea Reaves",
@@ -11520,6 +13971,16 @@
     "full_name": "DOUG MINTON",
     "brokerage": "Keller Williams Realty Atl Partners",
     "city": "Monroe",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-23"
+  },
+  {
+    "email": "lauradew@justdewit.net",
+    "first_name": "Laura",
+    "full_name": "Laura Dew",
+    "brokerage": "Atlanta Fine Homes Sotheby's International",
+    "city": "Brookhaven",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-23"
@@ -11628,16 +14089,6 @@
     "email": "tina.furgala@bhhsgeorgia.com",
     "first_name": "TINA",
     "full_name": "TINA FURGALA",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "leslie.rose@bhhsgeorgia.com",
-    "first_name": "Leslie",
-    "full_name": "Leslie Rose",
     "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
     "city": "Atlanta",
     "listing_address": "",
@@ -11995,6 +14446,16 @@
     "retrieved_on": "2026-10-22"
   },
   {
+    "email": "juliewhite03@gmail.com",
+    "first_name": "Julie",
+    "full_name": "Julie White",
+    "brokerage": "Bolst",
+    "city": "Atlanta",
+    "listing_address": "",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-10-22"
+  },
+  {
     "email": "katrinawynnagent@gmail.com",
     "first_name": "KATRINA",
     "full_name": "KATRINA WYNN",
@@ -12185,11 +14646,11 @@
     "retrieved_on": "2026-10-22"
   },
   {
-    "email": "mysti.knox@metrobrokers.com",
-    "first_name": "MYSTI",
-    "full_name": "MYSTI KNOX",
-    "brokerage": "BHGRE Metro Brokers",
-    "city": "Mcdonough",
+    "email": "dougsellsthemountains@gmail.com",
+    "first_name": "DOUGLAS",
+    "full_name": "DOUGLAS MORGAN",
+    "brokerage": "RE/MAX Town And Country",
+    "city": "Atlanta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
@@ -12280,16 +14741,6 @@
     "full_name": "ALLEN SNOW",
     "brokerage": "Atlanta Fine Homes Sotheby's International",
     "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "clarissa.flowers@metrobrokers.com",
-    "first_name": "CLARISSA",
-    "full_name": "CLARISSA FLOWERS",
-    "brokerage": "BHGRE Metro Brokers",
-    "city": "Locust Grove",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
@@ -12435,16 +14886,6 @@
     "retrieved_on": "2026-10-22"
   },
   {
-    "email": "rosewoodpreserve@chafinrealtyinc.com",
-    "first_name": "VIVIAN",
-    "full_name": "VIVIAN NATION",
-    "brokerage": "Chafin Realty, Inc.",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
     "email": "pam.roe@bhhsga.com",
     "first_name": "Pam",
     "full_name": "Pam Roe",
@@ -12460,16 +14901,6 @@
     "full_name": "Ashley Smith",
     "brokerage": "Keller Williams Realty Atlanta Partners",
     "city": "Roswell",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ponderosamanor@chafinrealtyinc.com",
-    "first_name": "RENEE",
-    "full_name": "RENEE S PARKER",
-    "brokerage": "Chafin Realty, Inc.",
-    "city": "Gainesville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
@@ -12495,11 +14926,11 @@
     "retrieved_on": "2026-10-22"
   },
   {
-    "email": "chrissy@atlcommunities.net",
-    "first_name": "Christina",
-    "full_name": "Christina Armagast",
-    "brokerage": "Atlanta Communities",
-    "city": "Ball Ground",
+    "email": "dsaidrealtor@gmail.com",
+    "first_name": "Diane",
+    "full_name": "Diane Said",
+    "brokerage": "Dwelli Inc.",
+    "city": "Johns Creek",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
@@ -12613,1705 +15044,5 @@
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "emily.mackenzie@metrobrokers.com",
-    "first_name": "Emily",
-    "full_name": "Emily MacKenzie",
-    "brokerage": "BHGRE Metro Brokers",
-    "city": "Conyers",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "holly@chrisalexrealestate.com",
-    "first_name": "HOLLY",
-    "full_name": "HOLLY NORMAN",
-    "brokerage": "REMAX Center",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "remaxkenprice@yahoo.com",
-    "first_name": "KEN",
-    "full_name": "KEN  D PRICE",
-    "brokerage": "REMAX Around Atlanta",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "merrill@merrilljohnson.com",
-    "first_name": "Merrill",
-    "full_name": "Merrill C Johnson Jr.",
-    "brokerage": "Keller Williams Realty West Atlanta",
-    "city": "Mableton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kathryncrabtree@atlantafinehomes.com",
-    "first_name": "Kathryn",
-    "full_name": "Kathryn Crabtree",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "nicholas.brown@compass.com",
-    "first_name": "NICHOLAS",
-    "full_name": "NICHOLAS BROWN",
-    "brokerage": "Compass",
-    "city": "Brookhaven",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kim@theksateam.com",
-    "first_name": "Kim",
-    "full_name": "Kim Sutton Adair",
-    "brokerage": "Atlanta Communities",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "amandanichols@atlantafinehomes.com",
-    "first_name": "Amanda",
-    "full_name": "Amanda Nichols",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jennyyjlee@gmail.com",
-    "first_name": "Jenny",
-    "full_name": "Jenny Lee",
-    "brokerage": "Y.I. Broker, LLC",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "chrismccarley@atlantafinehomes.com",
-    "first_name": "CHRIS",
-    "full_name": "CHRIS MCCARLEY",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "stacy@roostrealty.com",
-    "first_name": "Stacy",
-    "full_name": "Stacy Shelton",
-    "brokerage": "Roost Realty, Inc.",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ledwards@fass-res.com",
-    "first_name": "Latoya",
-    "full_name": "Latoya Edwards",
-    "brokerage": "FASS Real Estate Services GA, LLC",
-    "city": "Union City",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "rick@myrealtorrick.com",
-    "first_name": "Rick",
-    "full_name": "Rick Wiley",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Riverdale",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "timmothy.mccann@cbrealty.com",
-    "first_name": "Timmothy",
-    "full_name": "Timmothy B McCann",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Buford",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "garyyip@rightpathrealty.com",
-    "first_name": "GARY",
-    "full_name": "GARY YIP",
-    "brokerage": "Right Path Realty",
-    "city": "Dacula",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "parvaizt52@gmail.com",
-    "first_name": "Tahir",
-    "full_name": "Tahir Parvaiz",
-    "brokerage": "ARIA Realty, Inc.",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "akfinvestors@yahoo.com",
-    "first_name": "April",
-    "full_name": "April Bruce",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Loganville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "justine@soldbyjustine.com",
-    "first_name": "Justine",
-    "full_name": "Justine Derby",
-    "brokerage": "Real Broker, LLC.",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "nicole@armontre.com",
-    "first_name": "Nicole",
-    "full_name": "Nicole McAluney",
-    "brokerage": "Armont Real Estate",
-    "city": "Dunwoody",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "erin@thegurleyteam.com",
-    "first_name": "Erin",
-    "full_name": "Erin OGuinn",
-    "brokerage": "Atlanta Communities",
-    "city": "Alpharetta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "resultsbyregina@kw.com",
-    "first_name": "Regina",
-    "full_name": "Regina Cox",
-    "brokerage": "Keller Williams Realty Northwest, LLC.",
-    "city": "Cartersville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "yesmenjivar@gmail.com",
-    "first_name": "Yesenia",
-    "full_name": "Yesenia Menjivar-Perez",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "p.gittens9@icloud.com",
-    "first_name": "Paul",
-    "full_name": "Paul Gittens",
-    "brokerage": "Keller Williams Realty Peachtree Rd.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "nscottterrell@joinsanders.com",
-    "first_name": "Nita",
-    "full_name": "Nita Terrell",
-    "brokerage": "Sanders RE, LLC",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "accounting@customdreamworksga.com",
-    "first_name": "Tanya",
-    "full_name": "Tanya Miller",
-    "brokerage": "Covenant Advantage Realty Team",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "fran@kw.com",
-    "first_name": "Frances",
-    "full_name": "Frances Morton",
-    "brokerage": "Keller Williams Realty Peachtree Rd.",
-    "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "stacie.connerty@hestergrouprealtors.com",
-    "first_name": "Stacie",
-    "full_name": "Stacie Connerty",
-    "brokerage": "Hester Group REALTORS",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "keisha1180@yahoo.com",
-    "first_name": "Lakeisha",
-    "full_name": "Lakeisha Blakely",
-    "brokerage": "Crye-Leike, Realtors",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tianna.bailey@cbrealty.com",
-    "first_name": "Tianna",
-    "full_name": "Tianna Bailey",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "alyssamcdesigns@gmail.com",
-    "first_name": "Alyssa",
-    "full_name": "Alyssa McCurty",
-    "brokerage": "Keller Williams Realty Cityside",
-    "city": "South Fulton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "sokolicb@gmail.com",
-    "first_name": "Bracha",
-    "full_name": "Bracha Sokolic",
-    "brokerage": "NorthGroup Realty",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "samd@c21connectrealty.com",
-    "first_name": "Sam",
-    "full_name": "Sam Darabadey",
-    "brokerage": "Century 21 Connect Realty",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "amberwoodie@kw.com",
-    "first_name": "AMBER",
-    "full_name": "AMBER WOODIE",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "meeyahyehuda@kw.com",
-    "first_name": "Meeyah",
-    "full_name": "Meeyah Yehuda",
-    "brokerage": "Keller Williams Realty West Atlanta",
-    "city": "Riverdale",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "cherlise.forshee@cbrealty.com",
-    "first_name": "Cherlise",
-    "full_name": "Cherlise Forshee",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Stockbridge",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "nadia.hamrang@bhhsgeorgia.com",
-    "first_name": "Nadia",
-    "full_name": "Nadia Hamrang",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tracil@c21connectrealty.com",
-    "first_name": "Traci",
-    "full_name": "Traci Leath",
-    "brokerage": "Century 21 Connect Real Estate",
-    "city": "Powder Springs",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "smccleery@sibleyrealty.net",
-    "first_name": "Shelby",
-    "full_name": "Shelby McCleery",
-    "brokerage": "Sibley Realty and Associates, LLC.",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "listings@kypreosteam.com",
-    "first_name": "Cheryl",
-    "full_name": "Cheryl Kypreos",
-    "brokerage": "GK Properties, LLC",
-    "city": "Covington",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "craigmalonerealestate@gmail.com",
-    "first_name": "Darwin",
-    "full_name": "Darwin Malone",
-    "brokerage": "Dwelli Inc.",
-    "city": "Hiram",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "laurienorris@bolst.homes",
-    "first_name": "Laurie",
-    "full_name": "Laurie Norris",
-    "brokerage": "Bolst",
-    "city": "Fairburn",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "gloydareb@gmail.com",
-    "first_name": "Bart",
-    "full_name": "Bart Gloyd",
-    "brokerage": "Atlantic Real Estate Brokers, LLC",
-    "city": "Villa Rica",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "waltermontanorealtor@gmail.com",
-    "first_name": "Walter",
-    "full_name": "Walter Montano",
-    "brokerage": "Maximum One Executive Realtors",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "sandovalf240@gmail.com",
-    "first_name": "Fernando",
-    "full_name": "Fernando Sandoval",
-    "brokerage": "Atlanta Communities",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kyeraperry@kw.com",
-    "first_name": "Kyera",
-    "full_name": "Kyera Perry",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Jonesboro",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tabram88@gmail.com",
-    "first_name": "Timetra",
-    "full_name": "Timetra Abram",
-    "brokerage": "Homesmart Realty Partners",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "dennis.nash@bhhsga.com",
-    "first_name": "Dennis",
-    "full_name": "Dennis B Nash",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Monroe",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tgalloway@joinsanders.com",
-    "first_name": "Tiffany",
-    "full_name": "Tiffany Galloway",
-    "brokerage": "Sanders RE, LLC",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "petragutierrez362@yahoo.com",
-    "first_name": "Petra",
-    "full_name": "Petra Gutierrez Rico",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Gainesville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "gigi@adamsrealtors.com",
-    "first_name": "GIGI",
-    "full_name": "GIGI CONNER",
-    "brokerage": "Adams Realtors",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "alisonthomashomes@gmail.com",
-    "first_name": "Alison",
-    "full_name": "Alison Thomas",
-    "brokerage": "Atlanta Communities",
-    "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "hannaphongvpr@gmail.com",
-    "first_name": "Phung",
-    "full_name": "Phung Phong",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Carrollton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tomypabraham@gmail.com",
-    "first_name": "TOMY",
-    "full_name": "TOMY ABRAHAM",
-    "brokerage": "Homeland Realty Group, LLC.",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "richmondwellingtoncorp@gmail.com",
-    "first_name": "KATHY",
-    "full_name": "KATHY PRINCE",
-    "brokerage": "AXEN Realty, LLC",
-    "city": "Covington",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kimberlyh.homes@gmail.com",
-    "first_name": "Kimberly",
-    "full_name": "Kimberly Hernandez",
-    "brokerage": "LPT Realty, LLC",
-    "city": "Gainesville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "stoddart.dave02@gmail.com",
-    "first_name": "DAVE",
-    "full_name": "DAVE Stoddart",
-    "brokerage": "HomeSmart",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "admin@kariamrealty.com",
-    "first_name": "Kariam",
-    "full_name": "Kariam Perez",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "abel.aung@gmail.com",
-    "first_name": "Abel",
-    "full_name": "Abel Aung",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "amariarealtor@gmail.com",
-    "first_name": "Ana",
-    "full_name": "Ana Araujo",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "brookedunbarrealestate@gmail.com",
-    "first_name": "BROOKE",
-    "full_name": "BROOKE DUNBAR",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "South Fulton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "listings@enterarealty.com",
-    "first_name": "Robert",
-    "full_name": "Robert Salmons",
-    "brokerage": "Entera Realty, LLC",
-    "city": "Lilburn",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "latreese.bragg@cbrealty.com",
-    "first_name": "LATREESE",
-    "full_name": "LATREESE STENNISBRAGG",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "agent.tammywissing@gmail.com",
-    "first_name": "Tammy",
-    "full_name": "Tammy Wissing",
-    "brokerage": "Atlanta Communities",
-    "city": "Taylorsville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jim@jimstern.com",
-    "first_name": "Jim",
-    "full_name": "Jim Stern",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "lindalloyd@listitwithlinda.net",
-    "first_name": "Linda",
-    "full_name": "Linda Lloyd",
-    "brokerage": "Atlanta Communities",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tanya.pickens@opendoor.com",
-    "first_name": "Tanya",
-    "full_name": "Tanya Pickens",
-    "brokerage": "Opendoor Brokerage, LLC",
-    "city": "South Fulton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "dana.lyons@kw.com",
-    "first_name": "DANA",
-    "full_name": "DANA LYONS",
-    "brokerage": "Keller Williams Buckhead",
-    "city": "Lithonia",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kristin.raffalovich@exprealty.com",
-    "first_name": "Kristin",
-    "full_name": "Kristin Raffalovich",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Winder",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "lele@ourrealestatematchmaker.com",
-    "first_name": "Whaletha",
-    "full_name": "Whaletha Richardson",
-    "brokerage": "Quantum Luxe Realty LLC",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ulysses@bwalkrealty.com",
-    "first_name": "Ulysses",
-    "full_name": "Ulysses Strong",
-    "brokerage": "Boardwalk Realty Associates, Inc.",
-    "city": "Douglasville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jtremblay@jontremblay.com",
-    "first_name": "Jonathan",
-    "full_name": "Jonathan Tremblay",
-    "brokerage": "Chapman Hall Realtors Atlanta North",
-    "city": "Kennesaw",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "hickman@kw.com",
-    "first_name": "Michael",
-    "full_name": "Michael Hickman",
-    "brokerage": "Keller Williams Realty Community Partners",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "swinston17@comcast.net",
-    "first_name": "SHERI",
-    "full_name": "SHERI WINSTON",
-    "brokerage": "Virtual Properties Realty.Net, LLC.",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tm@gfwillis.com",
-    "first_name": "Ty",
-    "full_name": "Ty Mitcham",
-    "brokerage": "George F. Willis Realty",
-    "city": "Cartersville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "imtiaz@maximarealtyga.com",
-    "first_name": "Imtiaz",
-    "full_name": "Imtiaz Haque",
-    "brokerage": "Maxima Realty LLC",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ramesh.mohabir@gmail.com",
-    "first_name": "RAMESH",
-    "full_name": "RAMESH MOHABIR",
-    "brokerage": "Georgia Investment Realty, LLC.",
-    "city": "Loganville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "diosacastillo14@gmail.com",
-    "first_name": "Diosa",
-    "full_name": "Diosa Castillo",
-    "brokerage": "La Rosa Realty Georgia",
-    "city": "Bethlehem",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jenny@jsateam.com",
-    "first_name": "Jenny",
-    "full_name": "Jenny Smith",
-    "brokerage": "Keller Williams Realty Northwest, LLC.",
-    "city": "Dallas",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jgraybill@psponline.com",
-    "first_name": "Julie",
-    "full_name": "Julie Graybill",
-    "brokerage": "Peggy Slappey Properties Inc.",
-    "city": "Monroe",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "reponzellmorris@remax.net",
-    "first_name": "Reponzell",
-    "full_name": "Reponzell Morris",
-    "brokerage": "REMAX Around Atlanta",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ashleymknightkw@gmail.com",
-    "first_name": "Ashley",
-    "full_name": "Ashley Knight",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Monroe",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "virginia@rootsatlanta.com",
-    "first_name": "Virginia",
-    "full_name": "Virginia Reese",
-    "brokerage": "Bolst",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "anica.realtor@gmail.com",
-    "first_name": "Anica",
-    "full_name": "Anica Pernes",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "soniasrealestate@gmail.com",
-    "first_name": "SONIA",
-    "full_name": "SONIA SHANAHAN",
-    "brokerage": "Atlanta Communities",
-    "city": "Woodstock",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "carly.nassar@compass.com",
-    "first_name": "Carly",
-    "full_name": "Carly Nassar",
-    "brokerage": "Compass",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "shannonparkerson@kw.com",
-    "first_name": "Shannon",
-    "full_name": "Shannon Parkerson",
-    "brokerage": "Keller Williams Rlty, First Atlanta",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "brandondobo@kw.com",
-    "first_name": "Brandon",
-    "full_name": "Brandon Dobo",
-    "brokerage": "Keller Williams Realty Metro Atlanta",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "gowsalya@wishesharealty.com",
-    "first_name": "GOWSALYA",
-    "full_name": "GOWSALYA MUTHUSAMY",
-    "brokerage": "Strategy Real Estate International, LLC.",
-    "city": "Cumming",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "theresashrff@yahoo.com",
-    "first_name": "THERESA",
-    "full_name": "THERESA SHERIFF",
-    "brokerage": "Chapman Hall Professionals",
-    "city": "Bethlehem",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kyasasena@kw.com",
-    "first_name": "Kya",
-    "full_name": "Kya Sasena",
-    "brokerage": "Keller Williams Buckhead",
-    "city": "Decatur",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "myrealtortiffanychastie@gmail.com",
-    "first_name": "TIFFANY",
-    "full_name": "TIFFANY CHASTIE",
-    "brokerage": "Local Realty",
-    "city": "Canton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "etan@kw.com",
-    "first_name": "ETAN",
-    "full_name": "ETAN LEVINE",
-    "brokerage": "Keller Williams Realty Peachtree Rd.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "evan@bananareg.com",
-    "first_name": "Evan",
-    "full_name": "Evan Stalcup",
-    "brokerage": "Atlanta Communities",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "matthew@dalkehomegroup.com",
-    "first_name": "Matthew",
-    "full_name": "Matthew Dalke",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Peachtree City",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "cbrown7819@gmail.com",
-    "first_name": "Courtney",
-    "full_name": "Courtney Brown",
-    "brokerage": "NorthGroup Real Estate",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tuankiet072@gmail.com",
-    "first_name": "Kiet",
-    "full_name": "Kiet Ho",
-    "brokerage": "HomeSmart",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jameel.davis@bhhsgeorgia.com",
-    "first_name": "JAMEEL",
-    "full_name": "JAMEEL DAVIS",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jlivnat@gmail.com",
-    "first_name": "JONATHAN",
-    "full_name": "JONATHAN LIVNAT",
-    "brokerage": "Maximum One Realty Greater ATL.",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "freemanhomesales@gmail.com",
-    "first_name": "Duneys",
-    "full_name": "Duneys Freeman",
-    "brokerage": "Pend Realty, LLC.",
-    "city": "Statham",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "marisacasey@kw.com",
-    "first_name": "Marisa",
-    "full_name": "Marisa Casey",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Cumming",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jcole@fathomrealty.com",
-    "first_name": "Jenny",
-    "full_name": "Jenny Cole",
-    "brokerage": "Fathom Realty GA, LLC",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "erindeady@comcast.net",
-    "first_name": "ERIN",
-    "full_name": "ERIN DEADY",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Flowery Branch",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ckey@kw.com",
-    "first_name": "The",
-    "full_name": "The Key Group",
-    "brokerage": "Keller Williams North Atlanta",
-    "city": "Woodstock",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "darneishiasellsga@gmail.com",
-    "first_name": "Darneishia",
-    "full_name": "Darneishia Collins",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Loganville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jamesfreyermuth@kw.com",
-    "first_name": "James",
-    "full_name": "James Freyermuth",
-    "brokerage": "Keller Williams Buckhead",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jyroneaton@dorseyalston.com",
-    "first_name": "Jyron",
-    "full_name": "Jyron Eaton",
-    "brokerage": "Dorsey Alston Realtors",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "suri369@outlook.com",
-    "first_name": "SHU",
-    "full_name": "SHU LIN",
-    "brokerage": "Atlanta Realty Global, LLC.",
-    "city": "Cumming",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "teamwashhomes@gmail.com",
-    "first_name": "Kenneth",
-    "full_name": "Kenneth Washington",
-    "brokerage": "HomeSmart",
-    "city": "Loganville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "adam.michalski@ourmethod.com",
-    "first_name": "Adam",
-    "full_name": "Adam Michalski",
-    "brokerage": "Method Real Estate Advisors",
-    "city": "Canton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "lpkiewert@gmail.com",
-    "first_name": "LESLIE",
-    "full_name": "LESLIE KIEWERT",
-    "brokerage": "REMAX Center",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "will@willletton.com",
-    "first_name": "Will",
-    "full_name": "Will Letton",
-    "brokerage": "Peachtree Town & Country",
-    "city": "Sugar Hill",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "jae.chang@kw.com",
-    "first_name": "Jae",
-    "full_name": "Jae H Chang",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Johns Creek",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "oneida@homesbyholloman.com",
-    "first_name": "Oneida",
-    "full_name": "Oneida Holloman",
-    "brokerage": "Homes By Holloman, LLC",
-    "city": "Villa Rica",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "hunterkirkman@liveintheatl.com",
-    "first_name": "Hunter",
-    "full_name": "Hunter Kirkman",
-    "brokerage": "Real Broker, LLC",
-    "city": "Gainesville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "greg@wigginsgroup.com",
-    "first_name": "Greg",
-    "full_name": "Greg Wiggins",
-    "brokerage": "Keller Williams Realty Metro Atlanta",
-    "city": "Kennesaw",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kate.wright@evatlanta.com",
-    "first_name": "Kate",
-    "full_name": "Kate Wright",
-    "brokerage": "Engel & Volkers Atlanta",
-    "city": "Woodstock",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "serinanise99@gmail.com",
-    "first_name": "Panfei",
-    "full_name": "Panfei Nisewonger",
-    "brokerage": "Virtual Properties Realty. Biz",
-    "city": "Buford",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "dominic.ray@redfin.com",
-    "first_name": "Dominic",
-    "full_name": "Dominic Ray",
-    "brokerage": "Redfin Corporation",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "coty.melvin@kw.com",
-    "first_name": "Coty",
-    "full_name": "Coty Melvin",
-    "brokerage": "Keller Williams Realty Northwest, LLC.",
-    "city": "Ball Ground",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "kalpa.kapani@harrynorman.com",
-    "first_name": "Kalpa",
-    "full_name": "Kalpa Kapani",
-    "brokerage": "Harry Norman Realtors",
-    "city": "Johns Creek",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "angie@premieratlantarealestate.com",
-    "first_name": "Angela",
-    "full_name": "Angela Hauswirth",
-    "brokerage": "Premier Atlanta Real Estate",
-    "city": "Alpharetta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "thefreemangroupkw@gmail.com",
-    "first_name": "Emily",
-    "full_name": "Emily Freeman",
-    "brokerage": "Keller Williams Realty Peachtree Rd.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "graneze@srasignaturerealty.com",
-    "first_name": "Graneze",
-    "full_name": "Graneze Scott",
-    "brokerage": "SRA Signature Realty, Inc.",
-    "city": "Powder Springs",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "latoyas@kw.com",
-    "first_name": "LaToya",
-    "full_name": "LaToya Stewart",
-    "brokerage": "Keller Williams Realty Atl Partners",
-    "city": "Ellenwood",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "chuck.macphee@bhhsga.com",
-    "first_name": "CHUCK",
-    "full_name": "CHUCK MACPHEE JR",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Marietta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "nikkii.reidling@hestergrouprealtors.com",
-    "first_name": "Nikkii",
-    "full_name": "Nikkii Reidling",
-    "brokerage": "Hester Group REALTORS",
-    "city": "Suwanee",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "carter.april00@gmail.com",
-    "first_name": "APRIL",
-    "full_name": "APRIL Carter",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Locust Grove",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "wendyjkim@gmail.com",
-    "first_name": "WENDY",
-    "full_name": "WENDY KIM",
-    "brokerage": "Focus Realty Investment",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "lindsay@emilyhanleyhomes.com",
-    "first_name": "Lindsay",
-    "full_name": "Lindsay Young",
-    "brokerage": "Bolst",
-    "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "bryan.schacht@bhhsga.com",
-    "first_name": "BRYAN",
-    "full_name": "BRYAN SCHACHT",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Cumming",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "patriciafagiola@gmail.com",
-    "first_name": "Patricia",
-    "full_name": "Patricia Fagiola",
-    "brokerage": "Maximum One Greater Atlanta Realtors",
-    "city": "Woodstock",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ashleigh@atlcommunities.net",
-    "first_name": "Ashleigh",
-    "full_name": "Ashleigh Stover",
-    "brokerage": "Atlanta Communities",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "peggypfohl@kw.com",
-    "first_name": "PEGGY",
-    "full_name": "PEGGY PFOHL",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Hoschton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "elizabeth@azurebrokerage.com",
-    "first_name": "Elizabeth",
-    "full_name": "Elizabeth Avello",
-    "brokerage": "Azure Realty",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "heatherscott@atlantafinehomes.com",
-    "first_name": "Heather",
-    "full_name": "Heather Scott",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "josh@mregatlanta.com",
-    "first_name": "Joshua",
-    "full_name": "Joshua McMichael",
-    "brokerage": "Compass",
-    "city": "Mableton",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "marystuart@homegeorgia.com",
-    "first_name": "MARY",
-    "full_name": "MARY STUART IVERSON",
-    "brokerage": "HOME Luxury Real Estate",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "brad@bradfordkeck.com",
-    "first_name": "Brad",
-    "full_name": "Brad Keck",
-    "brokerage": "Compass",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "joankaplan18@gmail.com",
-    "first_name": "JOAN",
-    "full_name": "JOAN KAPLAN",
-    "brokerage": "Bolst",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "ericmask@atlantafinehomes.com",
-    "first_name": "Eric",
-    "full_name": "Eric Mask",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "offers@abbieagent.com",
-    "first_name": "Abbie",
-    "full_name": "Abbie Agents",
-    "brokerage": "Keller Williams Buckhead",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "desolageorge@gmail.com",
-    "first_name": "Adesola",
-    "full_name": "Adesola George",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "sunenenus@gmail.om",
-    "first_name": "Georgia",
-    "full_name": "Georgia Tse",
-    "brokerage": "Lannus Realty",
-    "city": "Duluth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-22"
-  },
-  {
-    "email": "tracey.chen@openhouse-group.com",
-    "first_name": "Tracey",
-    "full_name": "Tracey Chen",
-    "brokerage": "Open House Atlanta Property Management",
-    "city": "Loganville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "laura.green@harrynorman.com",
-    "first_name": "Laura",
-    "full_name": "Laura Green",
-    "brokerage": "Harry Norman Realtors",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "vlproperties123@gmail.com",
-    "first_name": "Vicki",
-    "full_name": "Vicki Stofko",
-    "brokerage": "Magnolia Classic Properties, Inc.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "craig.hatcher@gmail.com",
-    "first_name": "CRAIG",
-    "full_name": "CRAIG HATCHER",
-    "brokerage": "Georgia Residential Realty",
-    "city": "Austell",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "keith.grogan@bhhsgeorgia.com",
-    "first_name": "KEITH",
-    "full_name": "KEITH GROGAN",
-    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "regina11012345@gmail.com",
-    "first_name": "Kwok",
-    "full_name": "Kwok NG",
-    "brokerage": "America Realty Center, Inc.",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "mschlottman@bhhslakeoconee.com",
-    "first_name": "Missy",
-    "full_name": "Missy Schlottman",
-    "brokerage": "Berkshire Hathaway HomeServices Lake Oconee Properties",
-    "city": "Madison",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "stefanieweathers@gmail.com",
-    "first_name": "Stefanie",
-    "full_name": "Stefanie Weathers",
-    "brokerage": "The Homestore, LLC.",
-    "city": "Oxford",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "johnbailey@johnbaileyrealty.com",
-    "first_name": "JOHN",
-    "full_name": "JOHN BAILEY",
-    "brokerage": "John Bailey Realty, Inc.",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "summerberg@kw.com",
-    "first_name": "Summer",
-    "full_name": "Summer Berg",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Alpharetta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "britniwade@kw.com",
-    "first_name": "Britni",
-    "full_name": "Britni Wade",
-    "brokerage": "Keller Williams Realty ATL Part",
-    "city": "Winston",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "closingswithkayla@gmail.com",
-    "first_name": "Kayla",
-    "full_name": "Kayla Anderson",
-    "brokerage": "Keller Williams Realty Atl North",
-    "city": "Grayson",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "caseydrake@atlantafinehomes.com",
-    "first_name": "Casey",
-    "full_name": "Casey Drake",
-    "brokerage": "Atlanta Fine Homes Sotheby's International",
-    "city": "Dunwoody",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "offers@janiceoverbeck.com",
-    "first_name": "JANICE",
-    "full_name": "JANICE OVERBECK",
-    "brokerage": "Keller Williams Realty Atl North",
-    "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "broker@legacyhomepartners.org",
-    "first_name": "Miracle",
-    "full_name": "Miracle Chateau",
-    "brokerage": "Legacy Home Partners",
-    "city": "Austell",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "gretchensoldit@gmail.com",
-    "first_name": "Gretchen",
-    "full_name": "Gretchen Patsios",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Tucker",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "bjorns.results@gmail.com",
-    "first_name": "Bjorn",
-    "full_name": "Bjorn Sjogren",
-    "brokerage": "Century 21 Results",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "shiniasellshomes@gmail.com",
-    "first_name": "Shinia",
-    "full_name": "Shinia Walker",
-    "brokerage": "Drake Realty of GA, Inc.",
-    "city": "Austell",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "ac.rice43@gmail.com",
-    "first_name": "Adrienne",
-    "full_name": "Adrienne Williams",
-    "brokerage": "Atlanta Communities Real Estate Brokerage",
-    "city": "Acworth",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "nidiaguzman2021@gmail.com",
-    "first_name": "Nidia",
-    "full_name": "Nidia Guzman",
-    "brokerage": "Virtual Properties Realty.com",
-    "city": "Lawrenceville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "maryrector122@gmail.com",
-    "first_name": "Mary",
-    "full_name": "Mary Rector",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Madison",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "stephanie.yourrealtor4life@gmail.com",
-    "first_name": "Stephanie",
-    "full_name": "Stephanie Singleton",
-    "brokerage": "Joe Stockdale Real Estate, LLC",
-    "city": "Oxford",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "darren.bondy@cbrealty.com",
-    "first_name": "Darren",
-    "full_name": "Darren Bondy",
-    "brokerage": "Coldwell Banker Realty",
-    "city": "Alpharetta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "travisburks41@yahoo.com",
-    "first_name": "Travis",
-    "full_name": "Travis Burks",
-    "brokerage": "Keller Williams Realty ATL Part",
-    "city": "Winston",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "ourhauspropertygroup@gmail.com",
-    "first_name": "Lewis",
-    "full_name": "Lewis Robinson",
-    "brokerage": "Keller Williams Realty Atlanta Partners",
-    "city": "Grayson",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "sam.s@kw.com",
-    "first_name": "Sam",
-    "full_name": "Sam Shechter",
-    "brokerage": "Keller Williams North Atlanta",
-    "city": "Dunwoody",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
-  },
-  {
-    "email": "tammy@tammysellsatlanta.com",
-    "first_name": "Tamara",
-    "full_name": "Tamara Robertson",
-    "brokerage": "CASSMONT REALTY, LLC",
-    "city": "Smyrna",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-10-23"
   }
 ]

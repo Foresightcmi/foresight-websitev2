@@ -17,7 +17,7 @@ const SERVICE_MAP = {
     price: 'From $345',
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
-    metaTitle: 'Full Home Inspection Services Atlanta GA | 2 Inspectors $345',
+    metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
     metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty!',
     description: 'Every Foresight full home inspection includes two certified inspectors on site led by Christopher Boykin, Certified Master Inspector® (CMI). We evaluate the entire structural, mechanical, electrical, plumbing, roof, and attic systems, delivering comprehensive reports within 24 hours backed by up to $35,000 in combined warranty protection.',
     included: [
@@ -33,7 +33,7 @@ const SERVICE_MAP = {
     price: 'From $345',
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
-    metaTitle: 'Full Home Inspection Services Atlanta GA | 2 Inspectors $345',
+    metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
     metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty!',
     description: 'Every Foresight full home inspection includes two certified inspectors on site led by Christopher Boykin, Certified Master Inspector® (CMI). We evaluate the entire structural, mechanical, electrical, plumbing, roof, and attic systems, delivering comprehensive reports within 24 hours backed by up to $35,000 in combined warranty protection.',
     included: [
@@ -64,8 +64,8 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '03',
     headline: 'HD Fiber-Optic Main Drain & Lateral Sewer Scope Camera Inspections',
-    metaTitle: 'Sewer Scope Camera Inspection Atlanta GA | HD Pipe Inspection',
-    metaDescription: 'HD fiber-optic sewer scope camera inspection in Metro Atlanta. Detect root intrusions, crushed pipes & blockages before closing. Call 678-480-2110 for a quote.',
+    metaTitle: 'Sewer Scope Camera Inspection Atlanta GA | HD Pipe Scan',
+    metaDescription: 'HD fiber-optic sewer scope camera inspections in Metro Atlanta. Spot root intrusions, crushed pipes & bellies before closing. Call (678) 480-2110 for quote.',
     description: 'Replacing a broken underground sewer lateral costs between $5,000 and $25,000 and is not covered by standard homeowners insurance. Foresight pushes a self-leveling HD fiber-optic camera through the entire line to the municipal connection or septic tank, pinpointing root intrusions, crushed pipes, low-pitch bellies, and joint separations.',
     included: [
       'Full 100+ foot self-leveling color video camera push',
@@ -80,7 +80,7 @@ const SERVICE_MAP = {
     icon: '04',
     headline: 'Comprehensive Swimming Pool, Spa & Equipment Diagnostic Evaluations',
     metaTitle: 'Pool & Spa Inspection Atlanta GA | Certified Evaluation',
-    metaDescription: 'Certified swimming pool & spa inspection in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier safety Inspections. Call 678-480-2110 for quote.',
+    metaDescription: 'Certified swimming pool & spa inspections in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier checks. Call (678) 480-2110 for quote.',
     description: 'Swimming pools and integrated spas involve high-voltage electricity, pressurized plumbing, structural gunite/vinyl membranes, and complex heating systems. Our InterNACHI Certified Pool Inspector verifies equipment operation, safety coping, GFCI and bonding compliance, surface integrity, and safety fencing.',
     included: [
       'Pump, filtration, and circulation system pressure testing',
@@ -95,7 +95,7 @@ const SERVICE_MAP = {
     icon: '04',
     headline: 'Comprehensive Swimming Pool, Spa & Equipment Diagnostic Evaluations',
     metaTitle: 'Pool & Spa Inspection Atlanta GA | Certified Evaluation',
-    metaDescription: 'Certified swimming pool & spa inspection in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier safety Inspections. Call 678-480-2110 for quote.',
+    metaDescription: 'Certified swimming pool & spa inspections in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier checks. Call (678) 480-2110 for quote.',
     description: 'Swimming pools and integrated spas involve high-voltage electricity, pressurized plumbing, structural gunite/vinyl membranes, and complex heating systems. Our InterNACHI Certified Pool Inspector verifies equipment operation, safety coping, GFCI and bonding compliance, surface integrity, and safety fencing.',
     included: [
       'Pump, filtration, and circulation system pressure testing',
@@ -109,8 +109,8 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '05',
     headline: 'Official Georgia Wood Destroying Organism (WDO) Clearance Letters',
-    metaTitle: 'Official Termite & WDO Inspection Atlanta GA | Clearance Report',
-    metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for mortgage loans & buyers in Metro Atlanta. Fast scheduling, licensed inspection. Call 678-480-2110.',
+    metaTitle: 'Termite & WDO Clearance Inspection Atlanta GA | Zone 1',
+    metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for buyers & mortgage loans in Metro Atlanta. Licensed scheduling: call (678) 480-2110.',
     description: 'Georgia is located in the highest-risk termite zone in North America (Zone 1). Subterranean termites, carpenter ants, and wood-boring beetles cause billions of dollars in structural damage annually. We inspect all crawlspaces, sill plates, foundation perimeters, and framing for active infestations and past damage.',
     included: [
       'Comprehensive crawlspace, basement, and foundation perimeter sweep',
@@ -124,8 +124,8 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '05',
     headline: 'Official Georgia Wood Destroying Organism (WDO) Clearance Letters',
-    metaTitle: 'Official Termite & WDO Inspection Atlanta GA | Clearance Report',
-    metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for mortgage loans & buyers in Metro Atlanta. Fast scheduling, licensed inspection. Call 678-480-2110.',
+    metaTitle: 'Termite & WDO Clearance Inspection Atlanta GA | Zone 1',
+    metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for buyers & mortgage loans in Metro Atlanta. Licensed scheduling: call (678) 480-2110.',
     description: 'Georgia is located in the highest-risk termite zone in North America (Zone 1). Subterranean termites, carpenter ants, and wood-boring beetles cause billions of dollars in structural damage annually. We inspect all crawlspaces, sill plates, foundation perimeters, and framing for active infestations and past damage.',
     included: [
       'Comprehensive crawlspace, basement, and foundation perimeter sweep',
@@ -155,7 +155,7 @@ const SERVICE_MAP = {
     icon: '07',
     headline: 'Sell With Confidence: Pre-Listing Inspections for Atlanta Homeowners',
     metaTitle: 'Pre-Listing Inspection Atlanta GA | From $345',
-    metaDescription: 'Pre-listing seller home inspection in Metro Atlanta. Prevent deal-killers, negotiate from strength & close faster with a Certified Master Inspector. From $345.',
+    metaDescription: 'Pre-listing seller home inspection in Metro Atlanta. Catch defects early, negotiate from strength & close faster with a CMI team. Starting From $345.',
     description: 'When a buyer inspector finds unexpected major defects, negotiations stall or contracts fall through. A Pre-Listing Seller Inspection by Foresight gives you total transparency into your home condition before hitting the MLS, letting you make targeted repairs on your timeline.',
     included: [
       'Complete two-inspector evaluation of roof, HVAC, electrical, plumbing & foundation',
@@ -170,7 +170,7 @@ const SERVICE_MAP = {
     icon: '06',
     headline: 'Protect Your New Construction Equity Before the 1-Year Builder Warranty Expires',
     metaTitle: '11-Month Warranty Inspection Atlanta | From $345',
-    metaDescription: 'Independent 11-month builder warranty inspection in Metro Atlanta. 2 certified inspectors, infrared thermal scans & builder-ready punch lists before warranty expires.',
+    metaDescription: 'Independent 11-month builder warranty inspection in Metro Atlanta from $345. Two certified inspectors, infrared thermal scans & builder punch lists.',
     description: 'Most new construction homes include a 1-year builder warranty covering materials and workmanship. Over the first year, homes settle, framing contracts, roof shingles experience storm cycles, and HVAC ductwork can detach. Our two-inspector team provides a comprehensive punch list backed by thermal imaging to submit directly to your builder.',
     included: [
       'Two certified inspectors on site for complete dual coverage',
@@ -200,7 +200,7 @@ const SERVICE_MAP = {
     icon: '09',
     headline: 'Certified Spore Trap Air Quality & Mold Lab Diagnostics in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
-    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap air cassettes, moisture mapping & lab report. Call 678-480-2110 for a quote!',
+    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
     description: 'Georgia\'s high humidity, red clay soil, and vented crawlspaces create optimal conditions for hidden toxic mold blooms (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin combines precision infrared thermal moisture mapping with calibrated spore-trap air sampling analyzed by an accredited independent microbiology laboratory, with optional surface swabs or extra samples available as needed.',
     included: [
       'Comprehensive moisture intrusion & thermal infrared wall/ceiling scan',
@@ -217,7 +217,7 @@ const SERVICE_MAP = {
     icon: '09',
     headline: 'Certified Spore Trap Air Quality & Mold Lab Diagnostics in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
-    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap air cassettes, moisture mapping & lab report. Call 678-480-2110 for a quote!',
+    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
     description: 'Georgia\'s high humidity, red clay soil, and vented crawlspaces create optimal conditions for hidden toxic mold blooms (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin combines precision infrared thermal moisture mapping with calibrated spore-trap air sampling analyzed by an accredited independent microbiology laboratory, with optional surface swabs or extra samples available as needed.',
     included: [
       'Comprehensive moisture intrusion & thermal infrared wall/ceiling scan',
@@ -233,7 +233,7 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
-    metaTitle: 'Commercial Real Estate Due Diligence Inspection Services Atlanta GA',
+    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | ASTM PCA',
     metaDescription: '4.8★ Commercial real estate due diligence inspection services and ASTM E2018 Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Fast quotes!',
     description: 'Commercial real estate acquisitions carry substantial capital expenditure liabilities. From flat commercial roofing membranes and 3-phase high-voltage electrical switchgear to multi-zone rooftop HVAC units and ADA accessibility compliance, Foresight Home Inspections delivers forensic Property Condition Assessments adhering to ASTM E2018-15 standards.',
     included: [
@@ -249,8 +249,8 @@ const SERVICE_MAP = {
     price: 'From $275',
     icon: '11',
     headline: 'Independent Pre-Drywall Inspections for New Builds Across Metro Atlanta',
-    metaTitle: 'Pre-Drywall Inspections for New Builds Atlanta GA | From $275',
-    metaDescription: '4.8★ Independent pre-drywall inspections for new builds in Metro Atlanta from $275. 2 certified inspectors evaluate structural framing, rough plumbing, electrical & HVAC!',
+    metaTitle: '4.8★ Pre-Drywall Inspection Atlanta GA | From $275',
+    metaDescription: '4.8★ Independent pre-drywall framing & mechanical inspections in Metro Atlanta from $275. Two certified inspectors check framing, rough plumbing & HVAC.',
     description: 'Once drywall is hung, over 80% of your home structural framing, rough plumbing stacks, electrical loops, and HVAC ductwork become permanently sealed behind walls. Our two-inspector team conducts a comprehensive Phase 1 pre-drywall framing and mechanical evaluation before sheetrock concealment.',
     included: [
       'Two certified inspectors on site evaluating structural framing, roof trusses, and load headers',
@@ -303,7 +303,7 @@ export async function generateMetadata({ params }) {
     return { title: 'Service Not Found | Foresight' };
   }
   return {
-    title: serviceData.metaTitle,
+    title: { absolute: serviceData.metaTitle },
     description: serviceData.metaDescription,
     alternates: {
       canonical: `${SITE_URL}/services/${canonicalService}`,
@@ -313,6 +313,13 @@ export async function generateMetadata({ params }) {
       description: serviceData.metaDescription,
       url: `${SITE_URL}/services/${canonicalService}`,
       type: 'website',
+      images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: serviceData.metaTitle }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: serviceData.metaTitle,
+      description: serviceData.metaDescription,
+      images: [`${SITE_URL}/opengraph-image`],
     },
   };
 }
@@ -611,7 +618,7 @@ export default async function ServiceHubPage({ params }) {
               <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', background: '#0F172A', color: '#FFFFFF', padding: '1.5rem', borderRadius: 'var(--radius-md)', marginBottom: '2rem', border: '1px solid rgba(212,175,55,0.3)' }}>
                 <Image src="/images/internachi_new_construction_inspector.webp" alt="InterNACHI Certified New Construction Inspector" width={140} height={95} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
                 <div>
-                  <h4 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified New Construction Inspector</h4>
+                  <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified New Construction Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Christopher Boykin holds specialized certification for phased residential builds, ensuring pre-pour foundation assessments, pre-drywall framing diagnostics, and pre-closing builder warranty inspections meet strict national structural standards.
                   </p>
@@ -626,7 +633,7 @@ export default async function ServiceHubPage({ params }) {
                   <Image src="/images/internachi_new_construction_inspector.webp" alt="InterNACHI Certified New Construction Inspector" width={140} height={95} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
                 </div>
                 <div style={{ flex: 1, minWidth: '240px' }}>
-                  <h4 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified 11th Month Warranty Inspector</h4>
+                  <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified 11th Month Warranty Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Specialized builder warranty verification. We evaluate structural settlement, roof truss movement, and envelope seal integrity to generate an airtight, photo-documented punch list formatted directly for your builder&apos;s warranty portal before month 12.
                   </p>
@@ -638,7 +645,7 @@ export default async function ServiceHubPage({ params }) {
               <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', background: '#0F172A', color: '#FFFFFF', padding: '1.5rem', borderRadius: 'var(--radius-md)', marginBottom: '2rem', border: '1px solid rgba(212,175,55,0.3)', flexWrap: 'wrap' }}>
                 <Image src="/images/infrared-certified-white-text.webp" alt="InterNACHI Infrared Certified Inspector" width={100} height={100} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
                 <div style={{ flex: 1, minWidth: '240px' }}>
-                  <h4 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Infrared Certified® Inspector</h4>
+                  <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Infrared Certified® Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Certified high-resolution radiometric infrared thermal imaging. We detect hidden plumbing seepage behind tile, electrical breaker hot spots, and missing attic insulation voids with zero drywall damage. Included on every inspection.
                   </p>
@@ -650,7 +657,7 @@ export default async function ServiceHubPage({ params }) {
               <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', background: '#0F172A', color: '#FFFFFF', padding: '1.5rem', borderRadius: 'var(--radius-md)', marginBottom: '2rem', border: '1px solid rgba(52,211,153,0.3)' }}>
                 <Image src="/images/internachi_moisture_intrusion_inspector.webp" alt="InterNACHI Certified Moisture Intrusion Inspector" width={90} height={90} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
                 <div>
-                  <h4 style={{ color: '#34d399', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified Moisture Intrusion Inspector</h4>
+                  <h3 style={{ color: '#34d399', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified Moisture Intrusion Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Certified building envelope and moisture science diagnostics. We pinpoint active condensation points, plumbing seepage, and crawlspace relative humidity to identify mold breeding grounds before taking calibrated indoor air spore trap samples.
                   </p>
@@ -845,6 +852,45 @@ export default async function ServiceHubPage({ params }) {
                 </Link>
               );
             })}
+          </div>
+
+          <div
+            aria-label="Authority and Calculator Hubs"
+            style={{
+              marginTop: '3rem',
+              padding: '2rem',
+              background: '#0F172A',
+              color: '#FFFFFF',
+              borderRadius: 'var(--radius-md)',
+              border: '1px solid rgba(212, 175, 55, 0.35)'
+            }}
+          >
+            <div style={{ marginBottom: '1.25rem', textAlign: 'center' }}>
+              <span style={{ fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: 'var(--color-gold)' }}>
+                Due Diligence Hubs &amp; Calculators
+              </span>
+              <h2 style={{ fontSize: '1.5rem', fontWeight: 800, color: '#FFFFFF', margin: '0.35rem 0 0' }}>
+                Explore Regional Codes, Defect Guides &amp; Lifespan Tools
+              </h2>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
+              <Link href="/service-areas/counties" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
+                <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>20 Metro Atlanta Counties &rarr;</strong>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Local county building codes, radon zones &amp; municipal guides</span>
+              </Link>
+              <Link href="/defects" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
+                <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>Red-Flag Defect Guides &rarr;</strong>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Polybutylene, synthetic stucco, FPE panels &amp; crawlspace rot</span>
+              </Link>
+              <Link href="/compare" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
+                <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>Inspector Comparisons &rarr;</strong>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Two-inspector CMI protocol vs. solo &amp; franchise models</span>
+              </Link>
+              <Link href="/home-system-lifespan-calculator" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
+                <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>System Lifespan Calculator &rarr;</strong>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Georgia roof, HVAC &amp; water heater replacement cost grader</span>
+              </Link>
+            </div>
           </div>
 
           <div style={{ marginTop: '3.5rem', textAlign: 'center' }}>

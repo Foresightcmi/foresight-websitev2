@@ -29,6 +29,13 @@ export const metadata = {
     description: 'Comprehensive home inspection services starting at $295 with two certified inspectors on every job. Servicing Lithonia, Decatur, Atlanta, and surrounding North Georgia.',
     url: 'https://www.fhinspectionsatl.com/services',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Home Inspection Services & Pricing | Foresight Atlanta' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Home Inspection Services Atlanta | Pricing From $295',
+    description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included!',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 
@@ -39,7 +46,7 @@ export default function Services() {
       price: 'Custom Quote',
       priceNote: 'Popular for $750k+ Estates & Custom Builds',
       description: 'Dedicated 4+ hour comprehensive property inspection for luxury estates and complex architectural grounds. Led by a Certified Master Inspector® (CMI) with aerial drone scanning, thermal envelope diagnostics, and 1-on-1 strategy consultation.',
-      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial drone roof & grounds scan', 'infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
+      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial drone roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
       image: '/images/drone-2.png',
       slug: 'what-does-home-inspector-look-for-buying-house',
       serviceSlug: 'buyer-inspection'
@@ -483,6 +490,7 @@ export default function Services() {
 
       <section className="section bg-gray-light">
         <div className="container">
+          <h2 style={{ textAlign: 'center', marginBottom: '2rem' }}>Core Home Inspection Packages</h2>
           <div className="grid grid-3" style={{ marginBottom: '4rem' }}>
             {services.slice(0, 3).map((s, idx) => (
               <div key={idx} id={s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className={`card ${idx === 0 ? 'card-premium' : ''}`} style={{ display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden' }}>

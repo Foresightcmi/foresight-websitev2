@@ -1,14 +1,22 @@
 import RealtorsClient from './RealtorsClient';
 
 export const metadata = {
-  title: 'Realtor VIP Program | Home Inspector Atlanta',
-  description: 'Join Foresight Home Inspections\' Realtor VIP Program in Metro Atlanta. Active SUPRA eKEY access, 2-inspector CMI team, Georgia repair amendment builder & $35,000 warranty.',
+  title: { absolute: 'Realtor VIP Program | Home Inspector Atlanta | Foresight' },
+  description: 'Join Foresight Home Inspections\' Realtor VIP Program in Metro Atlanta. SUPRA eKEY access, two-inspector CMI team, amendment builder & $35,000 protection.',
   keywords: ['Realtor Partner Program', 'Atlanta real estate agent inspections', 'SUPRA key access home inspector Atlanta', 'Certified Master Inspector Georgia', 'Utility Concierge real estate', 'Foresight Home Inspections realtors', 'Metro Atlanta home inspector'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/realtors' },
   openGraph: {
-    title: 'Realtor VIP Partner Program | Foresight Home Inspections',
-    description: 'Close transactions faster with Foresight\'s dual-inspector team. Active SUPRA eKEY access, CMI-led inspections, and $35,000 warranty stack included.',
+    title: 'Realtor VIP Program | Home Inspector Atlanta | Foresight',
+    description: 'Close transactions faster with Foresight\'s dual-inspector team. Active SUPRA eKEY access, CMI-led inspections, and $35,000 protection included.',
     url: 'https://www.fhinspectionsatl.com/realtors',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Realtor VIP Partner Program | Foresight Home Inspections' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Realtor VIP Program | Home Inspector Atlanta | Foresight',
+    description: 'Join Foresight Home Inspections\' Realtor VIP Program in Metro Atlanta. SUPRA eKEY access, two-inspector CMI team, amendment builder & $35,000 protection.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 

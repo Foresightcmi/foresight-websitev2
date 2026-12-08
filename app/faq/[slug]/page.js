@@ -3,6 +3,7 @@ import path from 'path';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
+import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -30,10 +31,12 @@ export async function generateMetadata({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/faq/${resolvedParams.slug}`;
+  const title = clampTitle(item.metaTitle, 60);
+  const description = clampDescription(item.metaDescription, 158);
 
   return {
-    title: item.metaTitle,
-    description: item.metaDescription,
+    title: { absolute: title },
+    description,
     keywords: [
       item.question.toLowerCase(),
       'Georgia home inspection rules',
@@ -41,14 +44,13 @@ export async function generateMetadata({ params }) {
       'InterNACHI building science answers',
       'due diligence home inspector Georgia'
     ],
-    openGraph: {
-      title: item.metaTitle,
-      description: item.metaDescription,
+    ...buildSocialMeta({
+      title,
+      description,
       url: canonicalUrl,
+      imageAlt: item.question,
       type: 'article',
-      siteName: 'Foresight Home Inspections',
-      locale: 'en_US'
-    },
+    }),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -157,7 +159,7 @@ export default async function ColonyQuestionPage({ params }) {
   };
 
   return (
-    <main style={{ backgroundColor: '#ffffff', color: '#0f172a', minHeight: '100vh' }}>
+    <div style={{ backgroundColor: '#ffffff', color: '#0f172a', minHeight: '100vh' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c') }} />
@@ -295,10 +297,19 @@ export default async function ColonyQuestionPage({ params }) {
           </div>
         )}
 
-        {/* Back to All FAQs */}
-        <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-          <Link href="/faq" style={{ color: '#64748b', fontSize: '0.9rem', textDecoration: 'underline' }}>
-            ← View All Georgia Inspection Questions in Authority Colony Hub
+        {/* Back to All FAQs & Regional Calculators */}
+        <div style={{ textAlign: 'center', marginTop: '2rem', display: 'flex', flexWrap: 'wrap', gap: '1rem', justifyContent: 'center', fontSize: '0.9rem' }}>
+          <Link href="/faq" style={{ color: '#64748b', textDecoration: 'underline' }}>
+            &larr; All Georgia Inspection FAQs
+          </Link>
+          <Link href="/home-system-lifespan-calculator" style={{ color: '#0284c7', fontWeight: 600, textDecoration: 'underline' }}>
+            System Lifespan Calculator
+          </Link>
+          <Link href="/service-areas/counties" style={{ color: '#0284c7', fontWeight: 600, textDecoration: 'underline' }}>
+            20-County Directory
+          </Link>
+          <Link href="/defects" style={{ color: '#0284c7', fontWeight: 600, textDecoration: 'underline' }}>
+            Defect Guides
           </Link>
         </div>
 
@@ -306,6 +317,6 @@ export default async function ColonyQuestionPage({ params }) {
 
       {/* Google Preferred Entity Source Footer */}
       <GooglePreferredSource />
-    </main>
+    </div>
   );
 }

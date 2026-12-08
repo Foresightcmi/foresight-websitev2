@@ -142,7 +142,7 @@ const firstOf = (n) => (String(n || '').trim().split(/\s+/)[0] || 'there').repla
 export function pickUsefulItem(agent = {}, now = new Date()) {
   if ((agent.newBuildCount || 0) > 0) return {
     key: 'builder_warranty',
-    text: 'One thing that may help your new-build buyers: most builder warranties last one year. Month 11 is a smart time for a second look, while there is still time to hand the builder a repair list. If any of your past new-build buyers are getting close to that one-year mark, they are welcome to call us.'
+    text: 'One thing that may help your new-build buyers: most builder warranties last one year. Month 11 is a smart time for a second look, while there is still time to hand the builder a repair list. If any of your past new-build buyers are getting close to that one-year mark, they can book online anytime or text us.'
   };
   if (seasonOf(now.toISOString()).season === 'winter') return {
     key: 'winter_atlanta_note',
@@ -182,13 +182,16 @@ export function buildRepeatAgentEmail(agent = {}, { now = new Date(), fromEmail 
     `Hi ${f},`,
     `Your buyers lean on you during one of the biggest decisions of their lives. You have trusted us to help with that ${historyPhrase(agent, now)}. Thank you. That means a lot to our small team.`,
     item.text,
-    'No need to reply. If a buyer ever needs a finding explained in plain English, call or text me at (678) 480-2110.',
+    'No need to reply. Whenever a buyer needs an inspection slot, you can book online in 60 seconds at https://www.fhinspectionsatl.com/quote or text me at (678) 480-2110.',
     'Warm regards,',
     'Christopher Boykin, CMI (#MICB-1082)\nForesight Home Inspections, LLC\n(678) 480-2110 | https://www.fhinspectionsatl.com'
   ];
   const footer = `You are getting this note because we have worked together on past inspections. I send a short note like this at most once a month. Reply STOP or unsubscribe and you will not hear from us again.\n${POSTAL_FOOTER}`;
   const text = `${body.join('\n\n')}\n\n---\n${footer}`;
-  const linkify = (h) => h.replace(esc(CALCULATOR_URL), `<a href="${CALCULATOR_URL}" style="color:#9b2c2c;font-weight:700">${esc(CALCULATOR_URL)}</a>`);
+  const QUOTE_URL = 'https://www.fhinspectionsatl.com/quote';
+  const linkify = (h) => h
+    .replace(esc(CALCULATOR_URL), `<a href="${CALCULATOR_URL}" style="color:#9b2c2c;font-weight:700">${esc(CALCULATOR_URL)}</a>`)
+    .replace(esc(QUOTE_URL), `<a href="${QUOTE_URL}" style="color:#9b2c2c;font-weight:700">${esc(QUOTE_URL)}</a>`);
   const bodyHtml = body.map((p) => `<p style="margin:0 0 14px;line-height:1.6">${linkify(esc(p)).replace(/\n/g, '<br>')}</p>`).join('');
   const logo = (file, alt, h, w) => `<img src="https://www.fhinspectionsatl.com/images/${file}" alt="${alt}" height="${h}"${w ? ` width="${w}"` : ''} style="display:inline-block;height:${h}px;width:${w ? `${w}px` : 'auto'};border:0;vertical-align:middle;margin-right:8px;" />`;
   const header = `<div style="background-color:#ffffff;border-bottom:3px solid #d4af37;padding:16px 22px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle">${logo('Logopng.png', 'Foresight Home Inspections', 64)}</td><td valign="middle" align="right" style="white-space:nowrap;">${logo('cmi_logo.png', 'Certified Master Inspector (CMI)', 78, 78)}${logo('cpi_logo.png', 'InterNACHI Certified Professional Inspector (CPI)', 78, 78)}</td></tr></table></div>`;

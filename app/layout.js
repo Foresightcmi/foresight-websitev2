@@ -657,7 +657,7 @@ export default function RootLayout({ children }) {
         "target": {
           "@type": "EntryPoint",
           "urlTemplate": "https://www.fhinspectionsatl.com/quote",
-          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"],
+          "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"],
           "inLanguage": "en-US"
         },
         "description": "Instant automated online booking available 24 hours a day, 7 days a week. No phone call required."
@@ -668,7 +668,7 @@ export default function RootLayout({ children }) {
         "target": {
           "@type": "EntryPoint",
           "urlTemplate": "https://www.fhinspectionsatl.com/quote",
-          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"],
+          "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"],
           "inLanguage": "en-US"
         },
         "description": "Interactive Metro Atlanta home inspection pricing calculator starting at $345 for single-family homes and $295 for condos."
@@ -679,7 +679,7 @@ export default function RootLayout({ children }) {
         "target": {
           "@type": "EntryPoint",
           "urlTemplate": "https://www.fhinspectionsatl.com/risk-scanner",
-          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"],
+          "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"],
           "inLanguage": "en-US"
         },
         "description": "Interactive diagnostic risk scanner for Georgia homebuyers and realtors evaluating property age, foundation type, and municipal systems."
@@ -699,10 +699,8 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/icon-192x192.png" type="image/png" sizes="192x192" />
         <link rel="icon" href="/images/Logopng-small.webp" type="image/webp" sizes="192x192" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
-        <link rel="preload" as="image" href="/images/luxury-home-mobile.webp" type="image/webp" media="(max-width: 640px)" fetchPriority="high" />
-        <link rel="preload" as="image" href="/images/luxury-home.webp" type="image/webp" media="(min-width: 641px)" fetchPriority="high" />
         <meta name="geo.region" content="US-GA" />
-        <meta name="geo.placename" content="Lithonia" />
+        <meta name="geo.placename" content="Metro Atlanta, Georgia" />
         <meta name="geo.position" content="33.7258;-84.0955" />
         <meta name="ICBM" content="33.7258, -84.0955" />
         <script

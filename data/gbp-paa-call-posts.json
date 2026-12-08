@@ -1,0 +1,34 @@
+{
+  "generated_on": "2026-12-08",
+  "source_data": "data/live-serp-competitor-intel.json",
+  "store_code": "264545",
+  "posts": [
+    {
+      "id": "paa-atlanta-inspection-cost",
+      "paa_question": "What is the average cost of a home inspection in Atlanta, GA?",
+      "headline": "What Does a Home Inspection Cost in Atlanta?",
+      "body": "Buying a home is a big financial step, and hidden repair bills can catch anyone off guard. In Metro Atlanta, residential home inspections at Foresight start From $345, and condos or townhomes start From $295.\n\nEvery home gets a two-inspector team instead of a single inspector rushing through alone. One focuses on the structure and exterior while the other checks mechanical, electrical, and plumbing systems. You also get a calibrated infrared thermal scan, 4K roof drone photos where needed, and a same-day interactive digital report.\n\nEvery full inspection includes our $10,000 Elite Master Warranty ($0 deductible) and the $25,000 InterNACHI Honor Guarantee for $35,000 in combined protection.\n\nPrice out your exact address in 30 seconds at https://www.fhinspectionsatl.com/quote or call (678) 480-2110.",
+      "cta_type": "CALL",
+      "cta_url": "https://www.fhinspectionsatl.com/quote",
+      "phone": "(678) 480-2110"
+    },
+    {
+      "id": "paa-pre-drywall-cost",
+      "paa_question": "How much does a pre-drywall home inspection cost?",
+      "headline": "What Pre-Drywall Inspections Cost Before the Walls Close",
+      "body": "Once builders hang drywall, framing mistakes, missing fireblocking, and rough plumbing or wiring shortcuts disappear from view. Catching those problems before insulation and sheetrock go up is much cheaper than opening walls after closing.\n\nIn Metro Atlanta, Foresight's Phase 1 Pre-Drywall inspections start From $275, and Final New Construction inspections start From $400.\n\nOur two-inspector team checks framing fasteners, foundation sill bolts, electrical routing, plumbing supply and drain lines, HVAC duct sealing, and exterior flashing while everything is still open. You receive a clear, photo-backed same-day digital report to hand straight to your builder.\n\nBook your pre-drywall slot at https://www.fhinspectionsatl.com/services/pre-drywall-inspection/atlanta or call (678) 480-2110.",
+      "cta_type": "CALL",
+      "cta_url": "https://www.fhinspectionsatl.com/services/pre-drywall-inspection/atlanta",
+      "phone": "(678) 480-2110"
+    },
+    {
+      "id": "paa-two-hour-inspection",
+      "paa_question": "Is a 2 hour home inspection good?",
+      "headline": "Why Two Inspectors Beat One Rushed Walkthrough",
+      "body": "Buyers often ask whether a two-hour walkthrough is long enough to trust. The honest answer depends on the size, age, and condition of the house, along with how many inspectors are on site.\n\nA single inspector trying to cover the roof, crawlspace, attic, panel, plumbing, and appliances alone faces fatigue by the end of the job. At Foresight Home Inspections, a two-inspector team inspects every home together. Having dedicated structural and mechanical focus gives you double the diagnostic depth scaled to the property.\n\nYou get calibrated infrared thermal imaging, same-day digital findings with repair context, and direct walkthrough answers before your due diligence clock runs out.\n\nGet an instant quote at https://www.fhinspectionsatl.com/quote or call (678) 480-2110.",
+      "cta_type": "CALL",
+      "cta_url": "https://www.fhinspectionsatl.com/quote",
+      "phone": "(678) 480-2110"
+    }
+  ]
+}

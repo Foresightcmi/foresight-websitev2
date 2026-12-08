@@ -5,8 +5,8 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/videos/complete-home-systems-diagnostic`;
 
 export const metadata = {
-  title: 'Complete Home Systems Diagnostic Video',
-  description: 'Watch Certified Master Inspector Christopher Boykin demonstrate our two-inspector diagnostic protocol across Atlanta home systems: HVAC, 200A panels, crawlspace, and infrared thermal imaging.',
+  title: { absolute: 'Complete Home Systems Diagnostic Video | Foresight' },
+  description: 'Watch Certified Master Inspector Christopher Boykin demonstrate our two-inspector protocol across Atlanta HVAC, electrical, crawlspace, and thermal scans.',
   keywords: [
     'home inspection video Atlanta',
     'certified master inspector demonstration Georgia',
@@ -17,7 +17,7 @@ export const metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Complete Home Systems Diagnostic Field Demonstration | Foresight Home Inspections',
+    title: 'Complete Home Systems Diagnostic Video | Foresight',
     description: 'Lead Certified Master Inspector® Christopher Boykin demonstrates major Atlanta home systems evaluations, diagnostic technology, and two-inspector thoroughness in the field.',
     url: PAGE_URL,
     type: 'video.other',
@@ -32,11 +32,17 @@ export const metadata = {
     images: [
       {
         url: `${SITE_URL}/images/home-systems-poster.webp`,
-        width: 1200,
-        height: 675,
+        width: 720,
+        height: 1280,
         alt: 'Certified Master Inspector Christopher Boykin evaluating Atlanta home systems'
       }
     ]
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Complete Home Systems Diagnostic Video | Foresight',
+    description: 'Watch Certified Master Inspector Christopher Boykin demonstrate our two-inspector protocol across Atlanta HVAC, electrical, crawlspace, and thermal scans.',
+    images: [`${SITE_URL}/images/home-systems-poster.webp`],
   }
 };
 
@@ -185,9 +191,9 @@ export default function WatchPage() {
             }}
           >
             <div>
-              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0 0 0.25rem 0' }}>
+              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0 0 0.25rem 0' }}>
                 Need Two Certified Inspectors on Your Atlanta Property?
-              </h3>
+              </h2>
               <p style={{ margin: 0, fontSize: '0.9rem', color: '#94A3B8' }}>
                 Guaranteed 48-hour booking window • Same-day digital reports • $35,000 warranty protection
               </p>

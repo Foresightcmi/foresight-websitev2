@@ -4,7 +4,7 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
   title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta Building Science Expert',
-  description: 'Official media room for Christopher Boykin, Certified Master Inspector® and founder of Foresight Home Inspections. Expert quotes, research, and analysis on Georgia real estate, due diligence, and building science.',
+  description: 'Media room for Christopher Boykin, CMI and founder of Foresight Home Inspections. On-record commentary on Georgia building science and due diligence.',
   keywords: [
     'Christopher Boykin CMI press kit',
     'Atlanta real estate expert source',
@@ -21,6 +21,20 @@ export const metadata = {
     description: 'Expert commentary, on-record quotes, and media resources on Georgia building science, real estate contracts, and home safety.',
     url: `${SITE_URL}/press`,
     type: 'website',
+    images: [
+      {
+        url: `${SITE_URL}/images/Christopher_Boykin.jpg`,
+        width: 1024,
+        height: 614,
+        alt: 'Christopher Boykin, Certified Master Inspector in Metro Atlanta',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta Building Science Expert',
+    description: 'Media room for Christopher Boykin, CMI and founder of Foresight Home Inspections. On-record commentary on Georgia building science and due diligence.',
+    images: [`${SITE_URL}/images/Christopher_Boykin.jpg`],
   },
 };
 

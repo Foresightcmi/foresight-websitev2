@@ -1,14 +1,22 @@
 import ContactClient from './ContactClient';
 
 export const metadata = {
-  title: 'Schedule a Home Inspection Atlanta | Contact Us',
-  description: 'Contact Foresight Home Inspections for expert Certified Master Inspector-led home inspections in Metro Atlanta. Call 678-480-2110 or use our online form to schedule your dual-inspector evaluation.',
+  title: { absolute: 'Schedule a Home Inspection Atlanta | Contact Foresight' },
+  description: 'Contact Foresight Home Inspections for Certified Master Inspector-led dual home inspections in Metro Atlanta. Call (678) 480-2110 or book online.',
   keywords: ['Contact Foresight Home Inspections', 'schedule home inspection Atlanta', 'book home inspector Lithonia GA', 'home inspection phone number Atlanta', 'inspect@foresightcmi.com'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/contact' },
   openGraph: {
-    title: 'Contact Foresight Home Inspections',
+    title: 'Schedule a Home Inspection Atlanta | Contact Foresight',
     description: 'Reach Foresight Home Inspections — Atlanta\'s Certified Master Inspector-led dual home inspection team. Call 678-480-2110 or book online.',
     url: 'https://www.fhinspectionsatl.com/contact',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Contact Foresight Home Inspections Atlanta' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Schedule a Home Inspection Atlanta | Contact Foresight',
+    description: 'Contact Foresight Home Inspections for Certified Master Inspector-led dual home inspections in Metro Atlanta. Call (678) 480-2110 or book online.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 

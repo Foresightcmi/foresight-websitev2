@@ -2147,7 +2147,7 @@
     "phone": "(770) 361-0602",
     "source_url": "https://mls.virtusmart.com/api/search/p?From=600&Size=200&StandardStatus=Closed&feed=FMLS",
     "retrieved_on": "2026-11-29",
-    "status": "ready",
+    "status": "unsubscribed",
     "verified": true,
     "http_ok": true,
     "dns_mx_ok": true,

@@ -6,9 +6,9 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/homebuyer-red-flags`;
 
 export const metadata = {
-  title: 'Atlanta Homebuyer Red Flags & Symptom Translator | Foresight',
+  title: { absolute: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight' },
   description:
-    'Worried at 3:00 AM about musty crawlspace smells, brick cracks, ceiling patches, or new-build shortcuts? Translate plain-English Atlanta homebuyer symptoms into building science and $1,250–$14,200+ seller credit leverage.',
+    'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Translate Atlanta homebuyer symptoms into repair credit leverage.',
   keywords: [
     'homebuying red flags Atlanta',
     'musty crawlspace smell house Georgia',
@@ -21,11 +21,19 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: '3:00 AM Atlanta Homebuyer Red-Flag & Symptom Translator',
+    title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
     description:
       'Filter plain-English red flags by symptom and buyer awareness stage to see how Foresight’s two-inspector CMI team uncovers $1,250–$14,200+ in Repair Amendment leverage from $345.',
     url: PAGE_URL,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Homebuyer Red Flags & Symptom Translator' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
+    description:
+      'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Translate Atlanta homebuyer symptoms into repair credit leverage.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

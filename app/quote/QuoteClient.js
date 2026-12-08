@@ -61,9 +61,18 @@ export default function QuoteClient({ showValueComparison = true }) {
       const sewerParam = params.get('sewer');
       const termiteParam = params.get('termite');
       const poolParam = params.get('pool');
+      const propParam = params.get('prop') || params.get('address');
+
+      if (propParam && propParam.trim()) {
+        setLeadAddress(propParam.trim());
+      }
 
       if (serviceParam === 'str' || typeParam === 'str') {
         setServiceType('str');
+      } else if (serviceParam === '11-month-warranty') {
+        setServiceType('warranty');
+      } else if (serviceParam === 'pre-drywall') {
+        setServiceType('drywall');
       } else if (serviceParam && ['buyer', 'seller', 'new-construction', 'warranty', 'drywall'].includes(serviceParam)) {
         setServiceType(serviceParam);
       }
@@ -478,8 +487,8 @@ export default function QuoteClient({ showValueComparison = true }) {
                 "@type": "EntryPoint",
                 "urlTemplate": "https://www.fhinspectionsatl.com/quote?type={propertyType}&service={serviceType}",
                 "actionPlatform": [
-                  "http://schema.org/DesktopWebPlatform",
-                  "http://schema.org/MobileWebPlatform"
+                  "https://schema.org/DesktopWebPlatform",
+                  "https://schema.org/MobileWebPlatform"
                 ]
               },
               "result": {
@@ -751,7 +760,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   />
                   <div>
                     <span style={{ fontWeight: 600, display: 'block' }}>DeKalb Low-Flow Compliance Certification (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Mandatory signed Certificate of Compliance for pre-1993 DeKalb property transfers.</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Mandatory signed Certificate of Compliance for pre-1993 unincorporated DeKalb County property transfers (verified per County Tax District).</span>
                   </div>
                 </label>
 

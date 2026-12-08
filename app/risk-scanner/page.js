@@ -3,8 +3,8 @@ import RiskScannerClient from './RiskScannerClient';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Georgia Property Risk & Age Diagnostic Scanner | Atlanta Home Inspection',
-  description: 'Interactive building science risk calculator for Metro Atlanta homes. Analyze hidden structural, plumbing, electrical, radon, and Georgia red clay crawlspace hazards by year built and county.',
+  title: { absolute: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight' },
+  description: 'Free Metro Atlanta property risk scanner. Check structural, plumbing, electrical, radon, and Piedmont clay crawlspace risks by year built and county.',
   keywords: [
     'Georgia property risk calculator',
     'Atlanta home inspection risk scanner',
@@ -19,10 +19,17 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/risk-scanner` },
   openGraph: {
-    title: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight Home Inspections',
-    description: 'Instant building science diagnostic Evaluation. Enter year built, foundation, and county to uncover hidden electrical, plumbing, radon, and structural risks before closing.',
+    title: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight',
+    description: 'Instant building science diagnostic evaluation. Enter year built, foundation, and county to uncover hidden electrical, plumbing, radon, and structural risks before closing.',
     url: `${SITE_URL}/risk-scanner`,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Georgia Property Risk & Age Diagnostic Scanner' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight',
+    description: 'Free Metro Atlanta property risk scanner. Check structural, plumbing, electrical, radon, and Piedmont clay crawlspace risks by year built and county.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

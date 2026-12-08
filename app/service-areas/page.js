@@ -4,13 +4,20 @@ import Link from 'next/link';
 import CitySearch from '../components/CitySearch';
 
 export const metadata = {
-  title: 'Home Inspection Service Areas Atlanta | 87 Cities',
+  title: { absolute: 'Home Inspection Service Areas Atlanta | 87 Cities' },
   description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Select your city today!',
   openGraph: {
-    title: 'Metro Atlanta Home Inspection Service Areas | Foresight',
+    title: 'Home Inspection Service Areas Atlanta | 87 Cities',
     description: '4.8★ home inspections across 87 Metro Atlanta cities with two certified inspectors on every job led by a Certified Master Inspector®.',
     url: 'https://www.fhinspectionsatl.com/service-areas',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Metro Atlanta Home Inspection Service Areas' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Home Inspection Service Areas Atlanta | 87 Cities',
+    description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Select your city today!',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/service-areas',

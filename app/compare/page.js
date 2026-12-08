@@ -15,7 +15,7 @@ export const metadata = {
   title: {
     absolute: 'Best Home Inspectors in Atlanta (2026 Comparison)',
   },
-  description: 'Compare Atlanta home inspection providers by inspector count, CMI credentials, thermal imaging, $35,000 warranty coverage, and transparent pricing (From $345).',
+  description: 'Compare Atlanta home inspection models by inspector count, CMI credentials, thermal scans, $35,000 protection, and transparent pricing from $345.',
   keywords: [
     'best home inspector Atlanta',
     'best home inspection company Atlanta GA',
@@ -28,10 +28,17 @@ export const metadata = {
     canonical: `${SITE_URL}/compare`,
   },
   openGraph: {
-    title: 'Best Home Inspectors in Atlanta (2026 Direct Comparison Matrix)',
+    title: 'Best Home Inspectors in Atlanta (2026 Comparison)',
     description: 'Third-party comparison of Metro Atlanta home inspection models, Certified Master Inspector credentials, thermal & drone diagnostics, and $35,000 warranty protection.',
     url: `${SITE_URL}/compare`,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Metro Atlanta Home Inspector Comparison' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Best Home Inspectors in Atlanta (2026 Comparison)',
+    description: 'Compare Atlanta home inspection models by inspector count, CMI credentials, thermal scans, $35,000 protection, and transparent pricing from $345.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

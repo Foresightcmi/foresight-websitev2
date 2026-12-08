@@ -10,16 +10,6 @@ export const size = {
 };
 export const contentType = 'image/png';
 
-export async function generateImageMetadata() {
-  const posts = loadPosts();
-  return posts.map(post => ({
-    id: post.slug,
-    alt: post.title,
-    size: { width: 1200, height: 630 },
-    contentType: 'image/png'
-  }));
-}
-
 function loadPosts() {
   const filePath = path.join(process.cwd(), 'data', 'posts.json');
   try {

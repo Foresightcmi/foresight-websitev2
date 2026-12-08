@@ -6,12 +6,13 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 // SEO Metadata
 // ---------------------------------------------------------------------------
 export async function generateMetadata() {
-  const title = 'City of South Fulton Rental Property Inspection | Landlord Compliance';
+  const title = 'South Fulton Rental Property Inspection | Foresight';
   const description =
-    'Certified Master Inspector property maintenance & life-safety inspections for City of South Fulton residential landlords and property managers. Official compliance certificate.';
+    'Certified property maintenance and life-safety compliance inspections for City of South Fulton landlords and property managers. Call (678) 480-2110.';
+  const ogImage = `${SITE_URL}/opengraph-image`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       'City of South Fulton rental inspection',
@@ -30,6 +31,13 @@ export async function generateMetadata() {
       description,
       url: `${SITE_URL}/service-areas/south-fulton-rental-compliance`,
       type: 'website',
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImage],
     },
     alternates: {
       canonical: `${SITE_URL}/service-areas/south-fulton-rental-compliance`,

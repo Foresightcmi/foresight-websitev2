@@ -12,6 +12,7 @@
 import fs from 'fs';
 import path from 'path';
 import { syncNetworkClock } from './lib/network-clock.mjs';
+import { isSuppressedEntity } from './lib/agent-reach-client.mjs';
 
 const WEB_ROOT = process.cwd();
 const CAMPAIGN_ROOT = path.resolve(WEB_ROOT, '..', 'email-campaign-engine');
@@ -76,10 +77,11 @@ function syncUnderContractToCampaign(unsubSet) {
         const c = yt.verified_contact;
         const email = String(c?.email || '').trim().toLowerCase();
         if (!email || !email.includes('@') || unsubSet.has(email)) continue;
-        if (/@ansleyre\.com$|@ansleyatlanta\.com$/i.test(email) || /ansley|chapman group/i.test(c?.brokerage || '')) continue;
+        if (isSuppressedEntity({ email, name: c?.name || '', company: c?.brokerage || '' }, unsubSet)) continue;
         const existingItem = existingArr.find((x) => String(x.email || '').toLowerCase() === email);
         if (existingItem) {
           existingItem.is_new_construction = true;
+          existingItem.outreach_segment = 'youtube_relocation';
           existingItem.video_title = yt.video_title;
           existingItem.video_url = yt.source_url;
         } else {
@@ -92,6 +94,7 @@ function syncUnderContractToCampaign(unsubSet) {
             city: c.city || 'Metro Atlanta',
             listing_address: '',
             is_new_construction: true,
+            outreach_segment: 'youtube_relocation',
             video_title: yt.video_title,
             video_url: yt.source_url,
             source_url: yt.source_url,
@@ -101,13 +104,32 @@ function syncUnderContractToCampaign(unsubSet) {
           added++;
         }
       }
+      for (const bt of intel.buyerTeamSpecialists || []) {
+        const email = String(bt?.email || '').trim().toLowerCase();
+        if (!email || !email.includes('@') || seenEmails.has(email) || unsubSet.has(email)) continue;
+        if (isSuppressedEntity({ email, name: bt?.name || '', company: bt?.brokerage || '' }, unsubSet)) continue;
+        seenEmails.add(email);
+        existingArr.unshift({
+          email,
+          first_name: bt.first || (bt.name || '').split(' ')[0] || 'there',
+          full_name: bt.name || '',
+          brokerage: bt.brokerage || '',
+          city: bt.city || 'Metro Atlanta',
+          listing_address: '',
+          is_new_construction: false,
+          outreach_segment: 'buyer_team_specialist',
+          source_url: bt.source_url,
+          retrieved_on: bt.retrieved_on || today
+        });
+        added++;
+      }
     } catch {}
   }
 
   for (const r of ucList) {
     const email = String(r.email || '').trim().toLowerCase();
     if (!email || !email.includes('@') || seenEmails.has(email) || unsubSet.has(email)) continue;
-    if (/@ansleyre\.com$|@ansleyatlanta\.com$/i.test(email) || /ansley|chapman group/i.test(r.brokerage || '')) continue;
+    if (isSuppressedEntity({ email, name: r.name || '', company: r.brokerage || '' }, unsubSet)) continue;
     seenEmails.add(email);
     const dealDate = r.date || today;
     let isFresh = false;
@@ -166,7 +188,7 @@ function syncUnderContractToCampaign(unsubSet) {
   const cloudQueue = existingArr
     .filter((r) => {
       const e = String(r.email || '').trim().toLowerCase();
-      return e && e.includes('@') && !unsubSet.has(e) && !recentLocalEmails.has(e) && !/@ansleyre\.com$|@ansleyatlanta\.com$/i.test(e);
+      return e && e.includes('@') && !unsubSet.has(e) && !recentLocalEmails.has(e) && !isSuppressedEntity({ email: e, name: r.full_name || '', company: r.brokerage || '' }, unsubSet);
     })
     .slice(0, 1500);
   fs.writeFileSync(cloudQueuePath, JSON.stringify(cloudQueue, null, 2), 'utf8');

@@ -45,9 +45,9 @@ export default function ContactClient() {
     <>
       <section className="section bg-dark text-white text-center" style={{ padding: '6rem 0' }}>
         <div className="container">
-          <h2 className="slogan-heading">
+          <p className="slogan-heading">
             &ldquo;Hindsight is expensive... <span className="slogan-accent">Choose Foresight!</span>&rdquo;
-          </h2>
+          </p>
           <h1 style={{ color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Contact Foresight</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '600px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             We're ready to provide you with the comprehensive service and peace of mind you deserve.
@@ -304,7 +304,7 @@ export default function ContactClient() {
                 <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>+</span>
               </summary>
               <p style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7, fontSize: '0.975rem' }}>
-                Absolutely. We encourage all clients to attend the inspection. Our inspectors will walk you through key findings in real-time, explain what to look for, and answer any questions you have about the property. It is the best way to understand the condition of your potential home.
+                Absolutely. We encourage all clients to attend the inspection. Our inspectors will walk you through key findings in real-time, explain what to look for, and answer any questions you have about the property. It is the clearest way to understand the condition of your potential home.
               </p>
             </details>
           </div>

@@ -4,6 +4,7 @@ import InstantAuditDelivery from '../../components/InstantAuditDelivery';
 export const metadata = {
   title: 'Order Confirmed | Foresight Home Inspections Atlanta',
   description: 'Your payment has been received. Our Certified Master Inspector team is processing your report evaluation.',
+  alternates: { canonical: 'https://www.fhinspectionsatl.com/checkout/success' },
   robots: { index: false, follow: false },
 };
 

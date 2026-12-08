@@ -9,6 +9,7 @@ import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
 import { scanCompletedHr5BuyerRealtors } from './lib/realtor-review-track.mjs';
 import { recordLedgerTouch, seedLedgerFromQueue } from './lib/review-requests.mjs';
 import { rankRepeatAgents, selectRepeatAgentBatch, buildRepeatAgentEmail, dispatchRepeatAgentBatch, TOUCH_COOLDOWN_MS, MAX_TOUCHES_PER_WEEKDAY } from './lib/repeat-agent-track.mjs';
+import { collectAllPastBuyerAgents, matchPastAgentsToLiveDeals, buildPastAgentDealEmail } from './lib/past-agent-fmls-watch.mjs';
 
 const ROOT = process.cwd();
 const PRIV = path.join(ROOT, 'data', 'private');
@@ -19,6 +20,7 @@ const TOUCH_LOG = path.join(PRIV, 'repeat-agent-touch-log.json');
 const LEDGER = path.join(PRIV, 'review-dispatch-ledger.json');
 const QUEUE = path.join(PRIV, 'review-requests.json');
 const MX_CACHE = path.join(PRIV, 'mx-cache.json');
+const WATCH_LOG = path.join(PRIV, 'past-agent-fmls-watch-log.json');
 const COOLDOWN = path.join(ENGINE, 'smtp_cooldown_state.json');
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const writeFile = (f, s) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s, 'utf8'); };
@@ -106,34 +108,70 @@ async function main() {
   const { ranked, excluded } = rankRepeatAgents(records, { now, suppressedSet: suppressed, hardBounceSet: hardBounce });
   const crossTouchLog = loadCrossTouches();
   const touchLog = readJson(TOUCH_LOG, []);
-  const today = selectRepeatAgentBatch({ ranked, touchLog, crossTouchLog, now, clock, maxPerDay: limitArg });
+  const watchLog = readJson(WATCH_LOG, []);
+  const dueDiligenceLog = readJson(path.join(ROOT, 'data', 'due-diligence-outreach-log.json'), []);
+  const pastAgents = collectAllPastBuyerAgents(records, { now, suppressedSet: suppressed, hardBounceSet: hardBounce });
+  const fmlsMatches = matchPastAgentsToLiveDeals({
+    pastAgents,
+    underContract: readJson(path.join(ROOT, 'data', 'under-contract-realtors.json'), []),
+    priceDrops: readJson(path.join(ROOT, 'data', 'fmls-price-drop-leads.json'), []),
+    microTriggers: readJson(path.join(ROOT, 'data', 'fmls-micro-trigger-leads.json'), []),
+    warranty11m: readJson(path.join(ROOT, 'data', 'eleven-month-deed-leads.json'), []),
+    watchLog,
+    crossTouchLog: [...touchLog, ...crossTouchLog],
+    dueDiligenceLog,
+    nowMs
+  });
+  let today = selectRepeatAgentBatch({ ranked, touchLog, crossTouchLog, now, clock, maxPerDay: limitArg });
 
   let sentCount = 0;
-  if (isLive && today.batch.length > 0) {
+  let fmlsWatchSent = 0;
+  const windowOpen = !['network_clock_unavailable', 'holiday_blackout', 'weekend', 'outside_9_to_6_et'].includes(today.reason);
+  if (isLive && windowOpen && (fmlsMatches.length > 0 || today.batch.length > 0)) {
     const oneDayAgoMs = nowMs - 86400000;
-    const crossSent24h = [...touchLog, ...crossTouchLog].filter((t) => Date.parse(t.at) >= oneDayAgoMs).length;
+    const crossSent24h = [...touchLog, ...crossTouchLog, ...watchLog].filter((t) => Date.parse(t.at) >= oneDayAgoMs).length;
     const { max24h, allowSend } = readGovernorCeiling(ROOT);
     const cool = readJson(COOLDOWN, {});
-    const remainingQuota24h = (allowSend && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now)) ? Math.max(0, max24h - crossSent24h) : 0;
+    let remainingQuota24h = (allowSend && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now)) ? Math.max(0, max24h - crossSent24h) : 0;
     const user = env('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
     const pass = env('EMAIL_PASSWORD'); // ggignore
-    const verifiedBatch = [];
-    for (const a of today.batch) if (await hasDeliverableMx(a.email, nowMs)) verifiedBatch.push(a);
-    if (pass && remainingQuota24h > 0 && verifiedBatch.length > 0) {
+    if (pass && remainingQuota24h > 0) {
       const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
       const ledger = seedLedgerFromQueue(readJson(LEDGER, { byKey: {} }), readJson(QUEUE, []));
       try {
-        const res = await dispatchRepeatAgentBatch({
-          batch: verifiedBatch, now, fromEmail: user, remainingQuota24h, sleepMs: 18500,
-          sendFn: (mailOpts) => transporter.sendMail(mailOpts),
-          onSent: (entry) => {
-            touchLog.push(entry);
-            writeFile(TOUCH_LOG, JSON.stringify(touchLog, null, 2));
-            recordLedgerTouch(ledger, { id: `repeat_${entry.email}`, email: entry.email }, 'initial', entry.at, ['email_repeat_agent']);
-            writeFile(LEDGER, JSON.stringify(ledger, null, 2));
-          }
-        });
-        sentCount = res.sentCount;
+        for (const m of fmlsMatches) {
+          if (remainingQuota24h <= 0 || !(await hasDeliverableMx(m.email, nowMs))) continue;
+          const mail = buildPastAgentDealEmail(m, { fromEmail: user });
+          await transporter.sendMail({
+            from: `"Christopher Boykin, CMI" <${user}>`, to: m.email, subject: mail.subject, text: mail.text, html: mail.html,
+            headers: { 'List-Unsubscribe': `<mailto:${user}?subject=unsubscribe>` }
+          });
+          const sentAt = new Date().toISOString();
+          watchLog.push({ dealKey: m.dealKey, dealType: m.dealType, email: m.email, address: m.address, city: m.city, at: sentAt });
+          writeFile(WATCH_LOG, JSON.stringify(watchLog, null, 2));
+          recordLedgerTouch(ledger, { id: `fmls_watch_${m.email}`, email: m.email }, 'initial', sentAt, ['email_past_agent_fmls_watch']);
+          writeFile(LEDGER, JSON.stringify(ledger, null, 2));
+          crossTouchLog.push({ email: m.email, at: sentAt });
+          fmlsWatchSent += 1;
+          remainingQuota24h -= 1;
+          await new Promise((r) => setTimeout(r, 18500));
+        }
+        today = selectRepeatAgentBatch({ ranked, touchLog, crossTouchLog, now, clock, maxPerDay: limitArg });
+        const verifiedBatch = [];
+        for (const a of today.batch) if (await hasDeliverableMx(a.email, nowMs)) verifiedBatch.push(a);
+        if (remainingQuota24h > 0 && verifiedBatch.length > 0) {
+          const res = await dispatchRepeatAgentBatch({
+            batch: verifiedBatch, now, fromEmail: user, remainingQuota24h, sleepMs: 18500,
+            sendFn: (mailOpts) => transporter.sendMail(mailOpts),
+            onSent: (entry) => {
+              touchLog.push(entry);
+              writeFile(TOUCH_LOG, JSON.stringify(touchLog, null, 2));
+              recordLedgerTouch(ledger, { id: `repeat_${entry.email}`, email: entry.email }, 'initial', entry.at, ['email_repeat_agent']);
+              writeFile(LEDGER, JSON.stringify(ledger, null, 2));
+            }
+          });
+          sentCount = res.sentCount;
+        }
       } finally { transporter.close(); }
     }
   }
@@ -175,7 +213,7 @@ async function main() {
     ...samples.flatMap((d) => ['', `### ${d.name} (${d.usefulItem})`, '', `Subject: ${d.subject}`, '', '```text', d.text, '```'])
   ].join('\n');
   writeFile(PREVIEW, md);
-  console.log(`[Repeat-Agent Track ${isLive ? 'Live' : 'Shadow'}] sent=${sentCount} jobs=${records.length} ranked=${ranked.length} ready=${ready.length} excluded=${excluded.length} todayGate=${today.reason}`);
+  console.log(`[Repeat-Agent Track ${isLive ? 'Live' : 'Shadow'}] fmlsWatchSent=${fmlsWatchSent} fmlsMatches=${fmlsMatches.length} sent=${sentCount} jobs=${records.length} ranked=${ranked.length} ready=${ready.length} excluded=${excluded.length} todayGate=${today.reason}`);
   console.log(`Drafts: ${DRAFTS}\nPreview: ${PREVIEW}`);
 }
 

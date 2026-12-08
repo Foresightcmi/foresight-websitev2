@@ -2,17 +2,24 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata = {
-  title: 'Municipal & Pre-Rehab Property Inspections Atlanta | DeKalb County Housing Bond Partner',
-  description: 'Certified Master Inspector-led municipal, pre-rehab, and post-rehab compliance inspections in Metro Atlanta. Supporting DeKalb County $155M Housing Bond projects and B2G contractor compliance.',
+  title: { absolute: 'Municipal & Pre-Rehab Inspections Atlanta | Foresight' },
+  description: 'CMI-led municipal, pre-rehab, and post-rehab compliance inspections across DeKalb County & Metro Atlanta. Call (678) 480-2110 for B2G quotes.',
   keywords: ['pre rehab inspection Atlanta', 'post rehab compliance inspection DeKalb', 'municipal property inspector Georgia', 'housing bond inspection partner', 'government contractor home inspector Lithonia'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/services/municipal-rehab-inspections',
   },
   openGraph: {
-    title: 'Municipal & Pre-Rehab Property Inspections | Foresight Atlanta',
-    description: 'Third-party milestone and pre/post-rehab compliance Inspections for municipal agencies, housing authorities, and affordable housing developers.',
+    title: 'Municipal & Pre-Rehab Inspections Atlanta | Foresight',
+    description: 'Third-party milestone and pre/post-rehab compliance inspections for municipal agencies, housing authorities, and affordable housing developers.',
     url: 'https://www.fhinspectionsatl.com/services/municipal-rehab-inspections',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Municipal & Pre-Rehab Inspections Atlanta' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Municipal & Pre-Rehab Inspections Atlanta | Foresight',
+    description: 'CMI-led municipal, pre-rehab, and post-rehab compliance inspections across DeKalb County & Metro Atlanta. Call (678) 480-2110 for B2G quotes.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 
@@ -108,11 +115,11 @@ export default function MunicipalRehabInspections() {
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>✓</span>
-                  <span><strong>DeKalb Low-Flow Plumbing Certificates:</strong> Official plumbing compliance Inspections for DeKalb County property transactions.</span>
+                  <span><strong>DeKalb Low-Flow Plumbing Certificates:</strong> Official plumbing compliance inspections for unincorporated DeKalb County property transactions.</span>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>✓</span>
-                  <span><strong>infrared thermal & Moisture Diagnostics:</strong> Thermal scanning for active leaks, insulation voids, and electrical fire risks.</span>
+                  <span><strong>Infrared Thermal &amp; Moisture Diagnostics:</strong> Thermal scanning for active leaks, insulation voids, and electrical fire risks.</span>
                 </li>
               </ul>
             </div>

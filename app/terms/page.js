@@ -1,9 +1,22 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Terms of Service',
-  description: 'Terms of Service for Foresight Home Inspections, LLC.',
+  title: { absolute: 'Terms of Service | Foresight Home Inspections' },
+  description: 'Terms of Service for Foresight Home Inspections, LLC covering inspection scope, agreements, and client warranties.',
   alternates: { canonical: 'https://www.fhinspectionsatl.com/terms' },
+  openGraph: {
+    title: 'Terms of Service | Foresight Home Inspections',
+    description: 'Terms of Service for Foresight Home Inspections, LLC covering inspection scope, agreements, and client warranties.',
+    url: 'https://www.fhinspectionsatl.com/terms',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Terms of Service | Foresight Home Inspections' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Terms of Service | Foresight Home Inspections',
+    description: 'Terms of Service for Foresight Home Inspections, LLC covering inspection scope, agreements, and client warranties.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
+  },
 };
 
 export default function TermsOfService() {

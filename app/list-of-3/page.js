@@ -25,12 +25,18 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: `${SITE_URL}/images/Logopng.png`,
-        width: 800,
-        height: 600,
-        alt: 'Foresight Home Inspections, LLC Logo',
+        url: `${SITE_URL}/opengraph-image`,
+        width: 1200,
+        height: 630,
+        alt: 'Compare Your 3 Home Inspectors in Atlanta | Foresight',
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Compare Your 3 Home Inspectors in Atlanta | Foresight',
+    description: 'Compare your Realtor list of 3 Atlanta home inspectors in 60 seconds. Two-inspector CMI team, free thermal and 4K roof drone, $35,000 protection, from $345.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 
@@ -108,17 +114,17 @@ const listOf3ServiceSchema = {
       postalCode: '30058',
       addressCountry: 'US',
     },
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '4.8',
+      reviewCount: '53',
+      bestRating: '5',
+      worstRating: '1',
+    },
   },
   areaServed: {
     '@type': 'State',
     name: 'Georgia',
-  },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.8',
-    reviewCount: '53',
-    bestRating: '5',
-    worstRating: '1',
   },
   offers: {
     '@type': 'Offer',

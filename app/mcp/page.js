@@ -1,18 +1,25 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'MCP Server | Model Context Protocol',
+  title: { absolute: 'MCP Server | Model Context Protocol | Foresight' },
   description: 'Connect Claude, ChatGPT, Gemini, Grok, Cursor, or custom AI agents to the Foresight Home Inspections Streamable HTTP MCP server at /api/mcp.',
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/mcp',
   },
   openGraph: {
-    title: 'Foresight Home Inspections MCP Server',
+    title: 'MCP Server | Model Context Protocol | Foresight',
     description: 'Streamable HTTP Model Context Protocol (MCP) tools and resources for Metro Atlanta home inspection quotes, 20-county coverage, and slot booking.',
     url: 'https://www.fhinspectionsatl.com/mcp',
     siteName: 'Foresight Home Inspections',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Foresight Home Inspections MCP Server' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'MCP Server | Model Context Protocol | Foresight',
+    description: 'Connect Claude, ChatGPT, Gemini, Grok, Cursor, or custom AI agents to the Foresight Home Inspections Streamable HTTP MCP server at /api/mcp.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 

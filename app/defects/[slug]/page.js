@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
+import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -31,35 +32,26 @@ export async function generateMetadata({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/defects/${resolvedParams.slug}`;
-  const imageUrl = defect.image ? `${SITE_URL}${defect.image}` : `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`;
+  const title = clampTitle(defect.metaTitle, 60);
+  const description = clampDescription(defect.metaDescription, 158);
 
   return {
-    title: defect.metaTitle,
-    description: defect.metaDescription,
+    title: { absolute: title },
+    description,
     keywords: [
       defect.title.toLowerCase(),
       `${defect.slug.replace(/-/g, ' ')} Atlanta`,
       `home inspection ${defect.slug.replace(/-/g, ' ')}`,
       `certified master inspector Georgia ${defect.slug.replace(/-/g, ' ')}`
     ],
-    openGraph: {
-      title: defect.metaTitle,
-      description: defect.metaDescription,
+    ...buildSocialMeta({
+      title,
+      description,
       url: canonicalUrl,
+      image: defect.image,
+      imageAlt: defect.imageCaption || defect.title,
       type: 'article',
-      images: [
-        {
-          url: imageUrl,
-          alt: defect.imageCaption || defect.title,
-        },
-      ],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: defect.metaTitle,
-      description: defect.metaDescription,
-      images: [imageUrl],
-    },
+    }),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -159,7 +151,7 @@ export default async function DefectPage({ params }) {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL },
-      { "@type": "ListItem", "position": 2, "name": "Defect Guides", "item": `${SITE_URL}/defects/stucco-eifs-moisture-inspection` },
+      { "@type": "ListItem", "position": 2, "name": "Defect Diagnostic Guides", "item": `${SITE_URL}/defects` },
       { "@type": "ListItem", "position": 3, "name": defect.title, "item": canonicalUrl }
     ]
   };
@@ -188,7 +180,7 @@ export default async function DefectPage({ params }) {
           <ol style={{ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '0.5rem', margin: 0, padding: 0, fontSize: '0.875rem' }}>
             <li><Link href="/" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Home</Link></li>
             <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
-            <li><Link href="/services" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Diagnostic Guides</Link></li>
+            <li><Link href="/defects" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Defect Diagnostic Guides</Link></li>
             <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
             <li style={{ color: 'var(--color-red)', fontWeight: 600 }}>{defect.badge || defect.title}</li>
           </ol>
@@ -255,7 +247,7 @@ export default async function DefectPage({ params }) {
                 boxShadow: '0 4px 14px rgba(220, 38, 38, 0.4)'
               }}
             >
-              Schedule Stucco & Defect Inspection
+              Schedule {defect.badge || 'Defect'} Inspection
             </a>
             <a
               href="tel:6784802110"
@@ -516,7 +508,17 @@ export default async function DefectPage({ params }) {
           {/* Google Preferred Source 1-Click Component */}
           <GooglePreferredSource />
 
-          {/* Related Red-Flag Defect Guides */}
+          {/* Related Red-Flag Defect Guides & Calculators */}
+          <div style={{ marginTop: '2.5rem', marginBottom: '2rem', padding: '1.25rem 1.5rem', background: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', display: 'flex', flexWrap: 'wrap', gap: '0.65rem', alignItems: 'center', justifyContent: 'space-between' }}>
+            <strong style={{ fontSize: '0.95rem', color: '#0f172a' }}>Georgia Buyer Tools &amp; Coverage:</strong>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem' }}>
+              <Link href="/home-system-lifespan-calculator" className="btn btn-outline" style={{ fontSize: '0.85rem', padding: '0.45rem 0.9rem' }}>System Lifespan Calculator</Link>
+              <Link href="/repair-credit-calculator" className="btn btn-outline" style={{ fontSize: '0.85rem', padding: '0.45rem 0.9rem' }}>Repair Credit Calculator</Link>
+              <Link href="/service-areas/counties" className="btn btn-outline" style={{ fontSize: '0.85rem', padding: '0.45rem 0.9rem' }}>20-County Directory</Link>
+              <Link href="/defects" className="btn btn-outline" style={{ fontSize: '0.85rem', padding: '0.45rem 0.9rem' }}>All Defect Guides</Link>
+            </div>
+          </div>
+
           {relatedDefects.length > 0 && (
             <div style={{ marginTop: '3.5rem', marginBottom: '3rem' }}>
               <h2 style={{ fontSize: '1.4rem', marginBottom: '1.25rem', color: '#0f172a' }}>

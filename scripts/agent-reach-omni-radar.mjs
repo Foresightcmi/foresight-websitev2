@@ -14,14 +14,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   isSuppressedEntity,
+  isZillowDomain,
   loadUnsubscribedSet,
+  lookupMasterRealtorByCreator,
   runAgentReach,
-  sanitizeForTruth
+  sanitizeForTruth,
+  verifyRecord
 } from './lib/agent-reach-client.mjs';
 import { syncNetworkClock } from './lib/network-clock.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_ROOT = path.resolve(__dirname, '..');
+const MASTER_DB_PATH = path.resolve(WEB_ROOT, '..', 'email-campaign-engine', 'master_realtor_database.json');
 const DATA_DIR = path.join(WEB_ROOT, 'data');
 const INTEL_OUT = path.join(DATA_DIR, 'agent-reach-intel.json');
 const SEEN_LEDGER = path.join(DATA_DIR, 'agent-reach-seen-ledger.json');
@@ -107,9 +111,13 @@ async function harvestYoutubeRealtors() {
     seenUrls.add(it.url);
     const authorBlob = `${it.author || ''} ${it.title || ''} ${it.text || ''}`;
     if (isSuppressedEntity({ name: it.author || '', company: it.author || '' }, unsubSet)) continue;
-    const matched = KNOWN_YT_REALTOR_DIRECTORY.find((d) => d.matchRe.test(authorBlob));
+    const matchedRaw = KNOWN_YT_REALTOR_DIRECTORY.find((d) => d.matchRe.test(authorBlob));
+    const matched = matchedRaw && !isSuppressedEntity({ email: matchedRaw.email, name: matchedRaw.name, company: matchedRaw.brokerage }, unsubSet) ? matchedRaw : null;
     const descEmail = (it.text || '').match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/)?.[0]?.toLowerCase() || '';
     const descPhone = (it.text || '').match(/\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}/)?.[0] || '';
+    const masterMatch = !matched && !descEmail
+      ? lookupMasterRealtorByCreator(`${it.author || ''} ${it.title || ''}`, MASTER_DB_PATH, unsubSet)
+      : null;
     const liveContact = matched ? {
       name: matched.name, first: matched.first, brokerage: matched.brokerage,
       city: matched.city, email: matched.email, phone: matched.phone, profile_source_url: matched.profile_url
@@ -121,7 +129,10 @@ async function harvestYoutubeRealtors() {
       email: descEmail,
       phone: descPhone,
       profile_source_url: it.url
-    } : null);
+    } : (masterMatch ? {
+      ...masterMatch,
+      profile_source_url: it.url
+    } : null));
     const transcriptExcerpt = sanitizeForTruth((it.text || '').replace(/\s+/g, ' ').slice(0, 420), truth);
     out.push({
       medium: 'youtube_relocation_realtor',
@@ -188,7 +199,8 @@ async function harvestNewsSubstacksAndShortForm() {
       excerpt: sanitizeForTruth((x.text || '').replace(/\s+/g, ' ').slice(0, 320), truth)
     }));
   const igTours = (igRes.items || []).map((x) => {
-    const inlineUrl = x.url || (x.text || '').match(/https:\/\/www\.instagram\.com\/[^\s]+/)?.[0] || '';
+    const rawUrl = x.url || (x.text || '').match(/https:\/\/www\.instagram\.com\/[^\s]+/)?.[0] || '';
+    const inlineUrl = rawUrl.split('?')[0];
     return {
       medium: 'instagram_new_build_tour',
       title: sanitizeForTruth(x.title || 'Atlanta New Construction Reel', truth),
@@ -289,16 +301,60 @@ async function harvestMetroAtlantaRealtorSocial() {
   return out;
 }
 
+async function harvestBuyerTeamSpecialists() {
+  const queries = [
+    'site:compass.com/agents Atlanta buyer specialist relocation',
+    'site:exprealty.com Atlanta Georgia buyer specialist agent',
+    'site:kw.com/agent Atlanta Georgia buyer agent relocation',
+    'site:bhhsgeorgia.com Atlanta buyer agent specialist'
+  ];
+  const out = [];
+  const seenEmails = new Set();
+  for (const q of queries) {
+    const res = await runAgentReach(['web', 'search', q, '--limit', '4']);
+    for (const it of res.items || []) {
+      const url = it.url || '';
+      if (!url || isZillowDomain(url)) continue;
+      const blob = `${it.author || ''} ${it.title || ''} ${it.text || ''}`;
+      if (isSuppressedEntity({ name: it.author || '', company: blob }, unsubSet)) continue;
+      if (RIVAL_INSPECTOR_RE.test(blob)) continue;
+      const matched = lookupMasterRealtorByCreator(blob, MASTER_DB_PATH, unsubSet);
+      if (!matched?.email || seenEmails.has(matched.email)) continue;
+      const check = await verifyRecord({ sourceUrl: url, email: matched.email });
+      if (!check.verified) continue;
+      seenEmails.add(matched.email);
+      out.push({
+        medium: 'buyer_team_specialist',
+        name: matched.name,
+        first: matched.first,
+        brokerage: matched.brokerage,
+        city: matched.city,
+        email: matched.email,
+        phone: matched.phone,
+        mxOk: check.mxOk,
+        spfOk: check.spfOk,
+        dmarcOk: check.dmarcOk,
+        verified: true,
+        source_url: url,
+        retrieved_on: TODAY
+      });
+    }
+  }
+  return out;
+}
+
 async function main() {
   console.log('📡 [Agent-Reach Omni-Radar] Scanning 10 Metro Atlanta Demand & Referral Mediums ($0.00 / zero social cookies)...');
   const outreachLogPath = path.join(DATA_DIR, 'agent-reach-outreach-log.json');
   if (!fs.existsSync(outreachLogPath)) fs.writeFileSync(outreachLogPath, '[]\n');
 
   const youtubePromise = harvestYoutubeRealtors();
+  const buyerTeamPromise = harvestBuyerTeamSpecialists();
   const buyerIntentThreads = await harvestBuyerIntentThreads();
   const realtorSocialSignals = await harvestMetroAtlantaRealtorSocial();
   const multiPack = await harvestNewsSubstacksAndShortForm();
   const youtubeRealtors = await youtubePromise;
+  const buyerTeamSpecialists = await buyerTeamPromise;
 
   const socialMarketHooks = buildSocialMarketHooks(multiPack.mediaItems, buyerIntentThreads, multiPack.warrantyCohorts);
   const prevSeen = fs.existsSync(SEEN_LEDGER) ? JSON.parse(fs.readFileSync(SEEN_LEDGER, 'utf8')) : { seenUrls: [] };
@@ -317,6 +373,7 @@ async function main() {
     counts: {
       youtubeRealtors: youtubeRealtors.length,
       verifiedYoutubeEmails: youtubeRealtors.filter((r) => r.verified_contact?.email).length,
+      buyerTeamSpecialists: buyerTeamSpecialists.length,
       instagramNewBuildTours: multiPack.igTours.length,
       buyerIntentThreads: buyerIntentThreads.length,
       unseenBuyerThreads: unseenThreads.length,
@@ -326,6 +383,7 @@ async function main() {
       realtorSocialSignals: realtorSocialSignals.length
     },
     youtubeRealtors,
+    buyerTeamSpecialists,
     instagramNewBuildTours: multiPack.igTours,
     buyerIntentThreads,
     realtorSocialSignals,

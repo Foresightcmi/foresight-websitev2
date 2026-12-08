@@ -12,8 +12,8 @@ function loadCounties() {
 }
 
 export const metadata = {
-  title: 'Metro Atlanta County Inspection Services | 20 Counties',
-  description: 'Certified Master Inspector coverage across all 20 Metro Atlanta and North Georgia counties. Dual-inspector precision, infrared thermal imaging, and $10,000 warranty protection.',
+  title: { absolute: 'Metro Atlanta County Inspection Services | 20 Counties' },
+  description: 'Certified Master Inspector coverage across 20 Metro Atlanta counties. Two-inspector team, thermal scans, and $35,000 combined protection included.',
   keywords: [
     'Metro Atlanta home inspection counties',
     'Fulton County home inspector',
@@ -26,10 +26,17 @@ export const metadata = {
     canonical: `${SITE_URL}/service-areas/counties`,
   },
   openGraph: {
-    title: 'Metro Atlanta County Inspection Services | Foresight',
-    description: 'Two certified inspectors on every job across 20 Georgia counties. $10,000 warranty included.',
+    title: 'Metro Atlanta County Inspection Services | 20 Counties',
+    description: 'Two certified inspectors on every job across 20 Georgia counties with $35,000 combined protection included.',
     url: `${SITE_URL}/service-areas/counties`,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Metro Atlanta County Inspection Services' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Metro Atlanta County Inspection Services | 20 Counties',
+    description: 'Certified Master Inspector coverage across 20 Metro Atlanta counties. Two-inspector team, thermal scans, and $35,000 combined protection included.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

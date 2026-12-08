@@ -1,8 +1,22 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Checkout Incomplete',
-  description: 'Your checkout was canceled. Contact Foresight Home Inspections for assistance.',
+  title: { absolute: 'Checkout Incomplete | Foresight Home Inspections' },
+  description: 'Your checkout was canceled. Contact Foresight Home Inspections at (678) 480-2110 for assistance.',
+  alternates: { canonical: 'https://www.fhinspectionsatl.com/checkout/cancel' },
+  openGraph: {
+    title: 'Checkout Incomplete | Foresight Home Inspections',
+    description: 'Your checkout was canceled. Contact Foresight Home Inspections at (678) 480-2110 for assistance.',
+    url: 'https://www.fhinspectionsatl.com/checkout/cancel',
+    type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Foresight Home Inspections Checkout Incomplete' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Checkout Incomplete | Foresight Home Inspections',
+    description: 'Your checkout was canceled. Contact Foresight Home Inspections at (678) 480-2110 for assistance.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
+  },
   robots: { index: false, follow: false },
 };
 
@@ -28,8 +42,10 @@ export default function CheckoutCancelPage() {
         </p>
 
         <div style={{ background: 'rgba(15, 23, 42, 0.7)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem', marginBottom: '2rem' }}>
+          <h2 style={{ fontSize: '0.88rem', fontWeight: 700, color: '#F8FAFC', margin: '0 0 0.25rem' }}>
+            Direct Master Inspector Support:
+          </h2>
           <p style={{ fontSize: '0.88rem', color: '#94A3B8', margin: 0, lineHeight: 1.5 }}>
-            <strong>Direct Master Inspector Support:</strong><br />
             Call or text Christopher Boykin, CMI® at{' '}
             <a href="tel:6784802110" style={{ color: '#38BDF8', fontWeight: 700, textDecoration: 'none' }}>
               (678) 480-2110

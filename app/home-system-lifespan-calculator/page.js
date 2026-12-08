@@ -4,15 +4,22 @@ import LifespanGraderWrapper from './LifespanGraderWrapper';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Georgia Home System Lifespan & Replacement Cost Calculator',
+  title: { absolute: 'Georgia Home System Lifespan & Cost Calculator | Foresight' },
   description: 'Free Georgia climate-adjusted roof, HVAC, water heater, plumbing, and electrical panel lifespan calculator for homebuyers and Realtors during due diligence.',
   alternates: { canonical: `${SITE_URL}/home-system-lifespan-calculator` },
   openGraph: {
-    title: 'Georgia Home System Lifespan & Replacement Cost Calculator',
+    title: 'Georgia Home System Lifespan & Cost Calculator | Foresight',
     description: 'Check remaining roof, HVAC, water heater, and plumbing lifespan under Metro Atlanta heat and humidity before due diligence closes.',
     url: `${SITE_URL}/home-system-lifespan-calculator`,
-    type: 'website'
-  }
+    type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Georgia Home System Lifespan & Cost Calculator' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Georgia Home System Lifespan & Cost Calculator | Foresight',
+    description: 'Free Georgia climate-adjusted roof, HVAC, water heater, plumbing, and electrical panel lifespan calculator for homebuyers and Realtors during due diligence.',
+    images: [`${SITE_URL}/opengraph-image`],
+  },
 };
 
 const softwareSchema = {

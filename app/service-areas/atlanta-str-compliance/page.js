@@ -7,12 +7,13 @@ const SCHEDULE_URL = 'https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-
 // SEO Metadata
 // ---------------------------------------------------------------------------
 export async function generateMetadata() {
-  const title = 'City of Atlanta Short-Term Rental Inspection | Airbnb Permit Compliance From $395';
+  const title = 'Atlanta Short-Term Rental (STR) Inspection | Foresight';
   const description =
-    'Certified Master Inspector life-safety affidavits & STR license compliance inspections for City of Atlanta Airbnb & Vrbo hosts under Ordinance 20-O-1656. Fast 24-hr turnaround.';
+    'Certified City of Atlanta STR life-safety inspections and signed CMI affidavits for Airbnb & Vrbo hosts under Ordinance 20-O-1656. Call (678) 480-2110.';
+  const ogImage = `${SITE_URL}/opengraph-image`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       'Atlanta short term rental inspection',
@@ -32,6 +33,13 @@ export async function generateMetadata() {
       description,
       url: `${SITE_URL}/service-areas/atlanta-str-compliance`,
       type: 'website',
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImage],
     },
     alternates: {
       canonical: `${SITE_URL}/service-areas/atlanta-str-compliance`,
@@ -53,7 +61,7 @@ const faqs = [
   },
   {
     q: 'How much does an Atlanta Short-Term Rental compliance inspection cost?',
-    a: 'Our flat-rate City of Atlanta STR Compliance Inspection starts at $395 for standard properties and from $495 for larger luxury properties (2,500+ sq ft). This includes our full inspection, on-site testing, photographic documentation, and official signed compliance affidavit for instant upload to the City of Atlanta Accela Citizen Access portal.',
+    a: 'Call (678) 480-2110 for a quote on your City of Atlanta STR Compliance Inspection, customized for your property size and layout. Every visit includes our full inspection, on-site testing, photographic documentation, and official signed compliance affidavit for instant upload to the City of Atlanta Accela Citizen Access portal.',
   },
   {
     q: 'How fast will I receive my signed affidavit for the Atlanta city portal?',
@@ -251,7 +259,7 @@ export default function AtlantaSTRCompliancePage() {
               className="btn btn-primary"
               style={{ padding: '1rem 2.5rem', fontSize: '1.125rem' }}
             >
-              Instant STR Quote ($495)
+              Get STR Inspection Quote
             </Link>
             <a
               href="tel:678-480-2110"
@@ -402,10 +410,10 @@ export default function AtlantaSTRCompliancePage() {
               </ul>
               <div style={{ marginTop: '2rem', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '1.5rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--color-gold)', marginBottom: '0.25rem' }}>
-                  Starts at $395 Complete
+                  Call (678) 480-2110 for Quote
                 </div>
                 <div style={{ fontSize: '0.825rem', color: '#94A3B8', marginBottom: '1.25rem' }}>
-                  Properties up to 2,500 sq ft &bull; Larger estates from $495
+                  Call for Quote &bull; Custom-quoted by square footage &amp; bedrooms
                 </div>
                 <Link
                   href="/quote"
@@ -601,7 +609,7 @@ export default function AtlantaSTRCompliancePage() {
               className="btn btn-primary"
               style={{ padding: '1rem 2.5rem', fontSize: '1.125rem' }}
             >
-              Book STR Inspection ($495)
+              Request STR Quote (Call for Quote)
             </Link>
             <a
               href="tel:678-480-2110"

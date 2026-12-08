@@ -5,8 +5,8 @@ import DueDiligenceCalculator from '../components/DueDiligenceCalculator';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Georgia Due Diligence Defense & Repair Credit Negotiator',
-  description: 'Protect your Georgia Due Diligence period. Quantify repair credits with regional contractor cost benchmarks, generate sample repair amendment clauses, and secure guaranteed 48-hour dual-inspector scheduling with up to $35,000 in warranty protection.',
+  title: { absolute: 'Georgia Due Diligence & Repair Negotiator | Foresight' },
+  description: 'Protect your Georgia Due Diligence window. Price repairs with local trade benchmarks, draft amendment clauses, and book 48-hour CMI inspections.',
   keywords: [
     'Georgia due diligence period home inspection',
     'home inspection repair credit calculator',
@@ -18,9 +18,17 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/due-diligence` },
   openGraph: {
-    title: 'Georgia Due Diligence Defense & Repair Credit Negotiator | Foresight',
+    title: 'Georgia Due Diligence & Repair Negotiator | Foresight',
     description: 'Calculate your contingency deadlines, price inspection repairs with regional contractor cost benchmarks, and generate sample Georgia contract amendment language.',
     url: `${SITE_URL}/due-diligence`,
+    type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Georgia Due Diligence & Repair Negotiator' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Georgia Due Diligence & Repair Negotiator | Foresight',
+    description: 'Protect your Georgia Due Diligence window. Price repairs with local trade benchmarks, draft amendment clauses, and book 48-hour CMI inspections.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

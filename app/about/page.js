@@ -4,16 +4,30 @@ import TwoPossibilities from '../components/TwoPossibilities';
 
 export const metadata = {
   title: 'Meet Christopher Boykin CMI | Certified Master Inspector Atlanta',
-  description: 'Meet Christopher Boykin, Certified Master Inspector® (top 1% in North America) and founder of Foresight Home Inspections. 2-inspector team & up to $35,000 in warranty & guarantee protection.',
+  description: 'Meet Christopher Boykin, Certified Master Inspector® and founder of Foresight Home Inspections. Two-inspector team and $35,000 combined protection.',
   keywords: ['certified master inspector Atlanta', 'about Foresight Home Inspections', 'Christopher Boykin CMI', 'home inspector Lithonia GA', 'InterNACHI certified inspector Atlanta'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/about',
   },
   openGraph: {
     title: 'About Foresight Home Inspections | Certified Master Inspector Atlanta',
-    description: 'Christopher Boykin, CMI, founded Foresight Home Inspections to deliver dedicated two-inspector thoroughness. Two certified inspectors, infrared thermal scans, and up to $35,000 in warranty & guarantee protection on every job.',
+    description: 'Christopher Boykin, CMI, leads Foresight Home Inspections with a two-inspector team, infrared thermal scans, and $35,000 combined protection.',
     url: 'https://www.fhinspectionsatl.com/about',
     type: 'website',
+    images: [
+      {
+        url: 'https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg',
+        width: 1024,
+        height: 614,
+        alt: 'Christopher Boykin, Certified Master Inspector in Metro Atlanta',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Meet Christopher Boykin CMI | Certified Master Inspector Atlanta',
+    description: 'Meet Christopher Boykin, Certified Master Inspector® and founder of Foresight Home Inspections. Two-inspector team and $35,000 combined protection.',
+    images: ['https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg'],
   },
 };
 
@@ -434,7 +448,7 @@ export default function About() {
               />
               <div style={{ marginTop: '1.25rem' }}>
                 <a
-                  href="http://www.inspectorseek.com/"
+                  href="https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-gold"

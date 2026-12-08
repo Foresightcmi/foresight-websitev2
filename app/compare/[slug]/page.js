@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import ThermalSlider from '../../components/ThermalSlider';
+import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -32,23 +33,26 @@ export async function generateMetadata({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/compare/${resolvedParams.slug}`;
+  const title = clampTitle(item.metaTitle, 60);
+  const description = clampDescription(item.metaDescription, 158);
 
   return {
-    title: { absolute: item.metaTitle },
-    description: item.metaDescription,
+    title: { absolute: title },
+    description,
     keywords: [
       item.title.toLowerCase(),
       `home inspection comparison Atlanta`,
       `foresight home inspections difference`,
-      `best home inspector Georgia`
+      `certified home inspector Georgia`
     ],
-    openGraph: {
-      title: item.metaTitle,
-      description: item.metaDescription,
+    ...buildSocialMeta({
+      title,
+      description,
       url: canonicalUrl,
+      image: item.image,
+      imageAlt: item.imageAlt || item.title,
       type: 'article',
-      ...(item.image ? { images: [{ url: `${SITE_URL}${item.image}`, alt: item.imageAlt || item.title }] } : {}),
-    },
+    }),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -114,6 +118,16 @@ export default async function ComparisonPage({ params }) {
     }))
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL },
+      { "@type": "ListItem", "position": 2, "name": "Comparisons", "item": `${SITE_URL}/compare` },
+      { "@type": "ListItem", "position": 3, "name": item.title, "item": canonicalUrl }
+    ]
+  };
+
   return (
     <>
       <script
@@ -124,6 +138,22 @@ export default async function ComparisonPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
+      />
+
+      <nav aria-label="Breadcrumb" style={{ background: '#f8fafc', padding: '0.75rem 0', borderBottom: '1px solid #e2e8f0' }}>
+        <div className="container">
+          <ol style={{ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '0.5rem', margin: 0, padding: 0, fontSize: '0.85rem' }}>
+            <li><Link href="/" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Home</Link></li>
+            <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
+            <li><Link href="/compare" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Comparisons</Link></li>
+            <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
+            <li style={{ color: 'var(--color-red)', fontWeight: 600 }}>{item.title}</li>
+          </ol>
+        </div>
+      </nav>
 
       {/* Hero Section */}
       <section className="hero" style={{ padding: '4rem 0 4.5rem' }}>
@@ -332,13 +362,15 @@ export default async function ComparisonPage({ params }) {
           {/* Related Comparisons Mesh */}
           {relatedComparisons.length > 0 && (
             <div style={{ marginTop: '3rem', marginBottom: '2.5rem', padding: '2rem', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-lg)' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1.25rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1.25rem' }}>
                 <h2 style={{ fontSize: '1.35rem', margin: 0, color: 'var(--color-dark)' }}>
                   Related Home Inspection Comparisons
                 </h2>
-                <Link href="/compare" style={{ color: 'var(--color-red)', fontWeight: 700, fontSize: '0.9rem', textDecoration: 'none' }}>
-                  View All Comparison Guides &rarr;
-                </Link>
+                <div style={{ display: 'flex', gap: '0.9rem', flexWrap: 'wrap', fontSize: '0.88rem' }}>
+                  <Link href="/compare" style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>All Comparisons &rarr;</Link>
+                  <Link href="/defects" style={{ color: '#0f172a', fontWeight: 600, textDecoration: 'underline' }}>Defect Guides</Link>
+                  <Link href="/home-system-lifespan-calculator" style={{ color: '#0f172a', fontWeight: 600, textDecoration: 'underline' }}>System Lifespan Calculator</Link>
+                </div>
               </div>
               <div className="grid grid-2" style={{ gap: '1rem' }}>
                 {relatedComparisons.map((rc) => (

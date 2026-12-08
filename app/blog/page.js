@@ -4,12 +4,19 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
-  description: 'Expert home inspection guides, buyer tips, safety insights, and seller resources from Certified Master Inspector Christopher Boykin. Serving Metro Atlanta, GA.',
+  description: 'Expert home inspection guides, buyer tips, safety insights, and seller resources from Certified Master Inspector Christopher Boykin in Atlanta, GA.',
   openGraph: {
     title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
     description: 'Expert home inspection guides, buyer tips, and seller resources from a Certified Master Inspector serving Metro Atlanta.',
     url: 'https://www.fhinspectionsatl.com/blog',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Foresight Home Inspections Blog & Guides' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
+    description: 'Expert home inspection guides, buyer tips, safety insights, and seller resources from Certified Master Inspector Christopher Boykin in Atlanta, GA.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/blog',
@@ -76,11 +83,14 @@ export default function Blog() {
   const blogListSchema = {
     "@context": "https://schema.org",
     "@type": "Blog",
+    "@id": "https://www.fhinspectionsatl.com/blog#blog",
     "name": "Foresight Home Inspections Blog",
     "description": "Expert home inspection guides, buyer tips, safety insights, and seller resources for Metro Atlanta homeowners and agents.",
     "url": "https://www.fhinspectionsatl.com/blog",
+    "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
     "publisher": {
-      "@type": "Organization",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.fhinspectionsatl.com/#business",
       "name": "Foresight Home Inspections, LLC"
     },
     "blogPost": sortedPosts.map(post => ({
@@ -88,9 +98,15 @@ export default function Blog() {
       "headline": post.title,
       "description": post.description,
       "datePublished": post.date,
+      "dateModified": post.dateModified || post.date,
+      "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
       "author": {
         "@type": "Person",
+        "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin",
         "name": "Christopher Boykin"
+      },
+      "publisher": {
+        "@id": "https://www.fhinspectionsatl.com/#business"
       },
       "url": `https://www.fhinspectionsatl.com/blog/${post.slug}`
     }))
@@ -100,7 +116,7 @@ export default function Blog() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListSchema).replace(/</g, '\\u003c') }}
       />
 
       {/* Hero Section */}

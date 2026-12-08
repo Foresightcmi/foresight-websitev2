@@ -6,17 +6,24 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection FAQs & Costs | From $345',
   },
-  description: 'Get direct answers on Atlanta home inspection costs, our InterNACHI 2-inspector process, up to $35,000 in warranty & guarantee protection, and Sunday appointments. Pricing from $345!',
+  description: 'Direct answers on Atlanta home inspection costs from $345 ($295 condos), our two-inspector CMI process, $35,000 protection, and Sunday hours.',
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/faq',
   },
   openGraph: {
-    title: 'Frequently Asked Questions | Foresight Home Inspections',
+    title: 'Atlanta Home Inspection FAQs & Costs | From $345',
     description: 'Answers to common questions about our Atlanta home inspections, pricing, warranties, process, and more.',
     url: 'https://www.fhinspectionsatl.com/faq',
     siteName: 'Foresight Home Inspections',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Atlanta Home Inspection FAQs & Costs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Atlanta Home Inspection FAQs & Costs | From $345',
+    description: 'Direct answers on Atlanta home inspection costs from $345 ($295 condos), our two-inspector CMI process, $35,000 protection, and Sunday hours.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 

@@ -3,11 +3,21 @@ import path from 'path';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
+import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
+import { buildCityHousingProfile } from '../../../lib/pseoLocalSynthesis';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
+
+function toSlug(text) {
+  return String(text || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+const fmtNum = (n) => (n === null || n === undefined ? 'N/A' : Number(n).toLocaleString('en-US'));
+const fmtMoney = (n) => (n === null || n === undefined ? 'N/A' : `$${Math.round(Number(n)).toLocaleString('en-US')}`);
+const fmtPct = (n) => (n === null || n === undefined ? 'N/A' : `${Number(n).toFixed(1)}%`);
 
 function loadNeighborhoods() {
   const filePath = path.join(process.cwd(), 'data', 'neighborhoods-pseo.json');
@@ -28,12 +38,17 @@ export async function generateMetadata({ params }) {
     return { title: 'Neighborhood Not Found | Foresight Home Inspections' };
   }
 
-  const title = `${hood.name} Home & Condo Inspections (${hood.county} Co. GA)`;
-  const description = `Two-inspector home and condo inspections in ${hood.name} (${hood.city}, GA) From $345 ($295 condos). Focused checks for ${hood.era} homes, ${hood.type.toLowerCase()} risks, infrared thermal scans, and $35,000 combined warranty protection.`;
+  const primaryTitle = `${hood.name} Home Inspections (${hood.city}, GA)`;
+  const compactTitle = `${hood.name} Inspections | ${hood.county} Co. GA`;
+  const title = clampTitle(primaryTitle.length <= 60 ? primaryTitle : compactTitle, 60);
+  const description = clampDescription(
+    `${hood.name} (${hood.city}, GA) two-inspector home and condo inspections From $345 ($295 condos). ${hood.era} ${hood.type.toLowerCase()} checks, infrared scans, and $35K protection.`,
+    158
+  );
   const canonicalUrl = `${SITE_URL}/neighborhoods/${resolvedParams.slug}`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       `${hood.name} home inspection`,
@@ -43,12 +58,12 @@ export async function generateMetadata({ params }) {
       `luxury home inspection ${hood.name}`,
       `${hood.name} condo and townhome inspection`
     ],
-    openGraph: {
+    ...buildSocialMeta({
       title,
       description,
       url: canonicalUrl,
-      type: 'website',
-    },
+      imageAlt: `${hood.name}, ${hood.city}, GA Home Inspections — Foresight Home Inspections`,
+    }),
     alternates: {
       canonical: canonicalUrl,
     },
@@ -65,7 +80,9 @@ export default async function NeighborhoodPage({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/neighborhoods/${hood.slug}`;
-  const citySlug = hood.city.toLowerCase().replace(/\s+/g, '-');
+  const citySlug = toSlug(hood.city);
+  const countySlug = `${toSlug(hood.county)}-county`;
+  const cityProfile = buildCityHousingProfile(citySlug);
 
   const otherNeighborhoods = neighborhoods.filter(n => n.slug !== hood.slug);
   const sameCounty = otherNeighborhoods.filter(n => n.county === hood.county);
@@ -240,94 +257,69 @@ export default async function NeighborhoodPage({ params }) {
               <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
                 <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA from $345 ($295 condos), deploying <strong>two certified inspectors</strong> with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong>. {hood.intro}
               </p>
-              <div style={{ padding: '1.35rem', background: 'var(--color-gray-light)', borderRadius: '8px', borderLeft: '4px solid var(--color-red)' }}>
-                <strong style={{ color: 'var(--color-dark)', display: 'block', marginBottom: '0.6rem' }}>
-                  Parent Municipality &amp; Upward Metro Equity Links:
+              <div style={{ padding: '1.1rem 1.25rem', background: 'var(--color-gray-light)', borderRadius: '8px', borderLeft: '4px solid var(--color-red)' }}>
+                <strong style={{ color: 'var(--color-dark)', display: 'block', marginBottom: '0.5rem', fontSize: '0.92rem' }}>
+                  {hood.name} Upward Links ({hood.city}, {hood.county} County):
                 </strong>
-                <p style={{ margin: '0 0 0.75rem', fontSize: '0.95rem', color: 'var(--color-gray-dark)' }}>
-                  Located within {hood.county} County, {hood.city}, GA. Connect directly to our primary Atlanta authority hub, dedicated buyer inspection page, and local municipal risk guide:
-                </p>
-                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.45rem', fontSize: '0.95rem' }}>
-                  <li>
-                    <Link href="/" style={{ color: 'var(--color-dark)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
-                      Atlanta Home Inspections — Foresight Home Inspections →
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href={`/services/buyer-inspection/${citySlug}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
-                      {hood.city}, GA Buyer Home Inspection (From $345) →
-                    </Link>
-                  </li>
-                  <li>
-                    <Link href={`/service-areas/${citySlug}`} style={{ color: 'var(--color-dark)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>
-                      {hood.city}, GA Inspection Guide: Local Risks &amp; Services →
-                    </Link>
-                  </li>
-                </ul>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem 1rem', fontSize: '0.9rem' }}>
+                  <Link href="/" style={{ color: 'var(--color-dark)', fontWeight: 700, textDecoration: 'underline' }}>Atlanta Home Inspections</Link>
+                  <Link href={`/services/buyer-inspection/${citySlug}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline' }}>{hood.city} Buyer Inspection ($345+)</Link>
+                  <Link href={`/service-areas/${citySlug}`} style={{ color: 'var(--color-dark)', fontWeight: 600, textDecoration: 'underline' }}>{hood.city} Risk Guide</Link>
+                  <Link href={`/service-areas/counties/${countySlug}`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>{hood.county} County Hub</Link>
+                </div>
               </div>
             </div>
 
-            <div style={{ background: 'var(--color-dark)', color: 'var(--color-white)', padding: '2.25rem', borderRadius: '12px' }}>
-              <h3 style={{ color: 'var(--color-gold)', fontSize: '1.35rem', marginBottom: '1.25rem', fontWeight: 700 }}>
-                ⭐ The Foresight {hood.name} Protocol
-              </h3>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
-                  <span style={{ color: 'var(--color-red-light)', fontSize: '1.2rem' }}>✓</span>
-                  <div>
-                    <strong>Two Certified Inspectors:</strong> Lead CMI + Senior Inspector deliver property-scaled parallel focus with zero solo-inspector fatigue.
+            {cityProfile ? (
+              <div style={{ background: 'var(--color-dark)', color: 'var(--color-white)', padding: '1.75rem', borderRadius: '12px' }}>
+                <span style={{ color: 'var(--color-gold)', fontSize: '0.76rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', display: 'block', marginBottom: '0.4rem' }}>
+                  2024 Census Benchmark — {hood.name} ({hood.city})
+                </span>
+                <h3 style={{ color: '#FFFFFF', fontSize: '1.22rem', marginBottom: '0.85rem', fontWeight: 700 }}>
+                  {hood.name} ({hood.era}) vs. {hood.city} Market
+                </h3>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '0.65rem', marginBottom: '0.85rem', fontSize: '0.85rem' }}>
+                  <div style={{ background: 'rgba(255,255,255,0.06)', padding: '0.6rem 0.8rem', borderRadius: '8px' }}>
+                    <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.73rem' }}>{hood.city} Med. Build Year</span>
+                    <strong style={{ color: '#FFFFFF', fontSize: '0.98rem' }}>{cityProfile.medianYearBuilt}</strong>
                   </div>
-                </li>
-                <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
-                  <span style={{ color: 'var(--color-red-light)', fontSize: '1.2rem' }}>✓</span>
-                  <div>
-                    <strong>Infrared Thermal Envelope Diagnostics:</strong> Detect concealed moisture and insulation voids without damage, plus 4K aerial drone roof scans.
+                  <div style={{ background: 'rgba(255,255,255,0.06)', padding: '0.6rem 0.8rem', borderRadius: '8px' }}>
+                    <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.73rem' }}>{hood.city} Med. Home Value</span>
+                    <strong style={{ color: 'var(--color-gold)', fontSize: '0.98rem' }}>{fmtMoney(cityProfile.medianHomeValue)}</strong>
                   </div>
-                </li>
-                <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
-                  <span style={{ color: 'var(--color-red-light)', fontSize: '1.2rem' }}>✓</span>
-                  <div>
-                    <strong>Active SUPRA eKEY Access:</strong> Smooth, autonomous lockbox entry with zero scheduling friction for listing and buyer agents.
+                  <div style={{ background: 'rgba(255,255,255,0.06)', padding: '0.6rem 0.8rem', borderRadius: '8px' }}>
+                    <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.73rem' }}>Detached / Attached</span>
+                    <strong style={{ color: '#FFFFFF', fontSize: '0.92rem' }}>{fmtPct(cityProfile.pctSingleFamilyDetached)} / {fmtPct(cityProfile.pctAttachedOrMultiUnit)}</strong>
                   </div>
-                </li>
-                <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
-                  <span style={{ color: 'var(--color-red-light)', fontSize: '1.2rem' }}>✓</span>
-                  <div>
-                    <strong>$35,000 Combined Protection:</strong> $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.
+                  <div style={{ background: 'rgba(255,255,255,0.06)', padding: '0.6rem 0.8rem', borderRadius: '8px' }}>
+                    <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.73rem' }}>Radon Zone</span>
+                    <strong style={{ color: '#FFFFFF', fontSize: '0.88rem' }}>{cityProfile.radonZoneLabel}</strong>
                   </div>
-                </li>
-              </ul>
-            </div>
+                </div>
+                <p style={{ color: '#CBD5E1', fontSize: '0.86rem', lineHeight: 1.55, margin: 0 }}>
+                  {hood.name}&rsquo;s {hood.era} {hood.type.toLowerCase()} homes sit inside {hood.city}&rsquo;s {fmtNum(cityProfile.housingUnits)}-unit market ({fmtPct(cityProfile.pctBuiltBefore1980)} pre-1980; 2024 ACS).
+                </p>
+              </div>
+            ) : (
+              <div style={{ background: 'var(--color-dark)', color: 'var(--color-white)', padding: '1.75rem', borderRadius: '12px' }}>
+                <h3 style={{ color: 'var(--color-gold)', fontSize: '1.25rem', marginBottom: '0.75rem', fontWeight: 700 }}>
+                  {hood.name} Two-Inspector Scope
+                </h3>
+                <p style={{ color: '#CBD5E1', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>
+                  Two certified inspectors led by CMI Christopher Boykin, infrared thermal scans, 4K drone roof views, and $35,000 combined protection ($0 deductible).
+                </p>
+              </div>
+            )}
           </div>
 
-          {/* Real Defect Negotiation Power & Verified Google Reviews Strip */}
-          <div style={{ marginTop: '2.5rem', background: '#0F172A', color: '#FFFFFF', borderRadius: '12px', padding: '2rem', border: '1px solid rgba(212, 175, 55, 0.35)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.75rem', alignItems: 'center' }}>
-            <div>
-              <span className="badge" style={{ marginBottom: '0.65rem' }}>Verified Client ROI &amp; Trust</span>
-              <h3 style={{ color: '#FFFFFF', fontSize: '1.45rem', fontWeight: 800, marginBottom: '0.5rem' }}>
-                $1,250–$14,200+ Typical Repair Credits vs. From $345 Inspection
-              </h3>
-              <p style={{ color: '#CBD5E1', fontSize: '0.96rem', lineHeight: 1.6, margin: 0 }}>
-                Metro Atlanta contractor trade defects uncovered before closing routinely power $1,250–$14,200+ in Georgia Repair Amendment seller credits. Decode red-flag symptoms or estimate your negotiating room before due diligence expires.
-              </p>
+          <div style={{ marginTop: '2rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', background: '#0F172A', color: '#FFFFFF', borderRadius: '10px', padding: '1.25rem 1.5rem', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
+            <div style={{ fontSize: '0.94rem', color: '#E2E8F0' }}>
+              <strong style={{ color: 'var(--color-gold)' }}>4.8★ (53 Reviews)</strong> &bull; {hood.name} Repair Leverage Tools:
             </div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-              <a
-                href="https://g.page/r/CaK5MZOz_FBtEBM/review"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ background: 'rgba(212, 175, 55, 0.14)', border: '1px solid rgba(212, 175, 55, 0.45)', borderRadius: '8px', padding: '0.85rem 1.1rem', color: '#FDE047', fontWeight: 700, fontSize: '0.95rem', textDecoration: 'none', display: 'block', textAlign: 'center' }}
-              >
-                ★★★★★ 4.8/5 across 53 Verified Google Reviews →
-              </a>
-              <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-                <Link href="/repair-credit-calculator" className="btn btn-gold" style={{ flex: 1, minWidth: '180px', padding: '0.75rem 1rem', fontSize: '0.92rem' }}>
-                  Repair Credit Calculator →
-                </Link>
-                <Link href="/homebuyer-red-flags" className="btn btn-outline-light" style={{ flex: 1, minWidth: '180px', padding: '0.75rem 1rem', fontSize: '0.92rem' }}>
-                  3:00 AM Red-Flag Guide →
-                </Link>
-              </div>
+            <div style={{ display: 'flex', gap: '0.65rem', flexWrap: 'wrap' }}>
+              <Link href="/repair-credit-calculator" className="btn btn-gold" style={{ padding: '0.55rem 0.95rem', fontSize: '0.86rem' }}>Repair Credit Calculator</Link>
+              <Link href="/home-system-lifespan-calculator" className="btn btn-outline-light" style={{ padding: '0.55rem 0.95rem', fontSize: '0.86rem' }}>Lifespan Calculator</Link>
+              <Link href="/homebuyer-red-flags" className="btn btn-outline-light" style={{ padding: '0.55rem 0.95rem', fontSize: '0.86rem' }}>Red-Flag Guide</Link>
             </div>
           </div>
         </div>
@@ -409,19 +401,14 @@ export default async function NeighborhoodPage({ params }) {
               };
 
               return (
-                <div key={idx} className="card" style={{ padding: '1.75rem', background: 'var(--color-gray-light)', borderRadius: '8px', display: 'flex', flexDirection: 'column' }}>
-                  <h3 style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.75rem' }}>
+                <Link key={idx} href={`/services/${srv}/${citySlug}`} className="card" style={{ padding: '1.25rem', background: 'var(--color-gray-light)', borderRadius: '8px', display: 'flex', flexDirection: 'column', textDecoration: 'none', color: 'inherit', borderTop: '3px solid var(--color-red)' }}>
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.35rem', color: 'var(--color-dark)' }}>
                     {titles[srv] || srv.replace(/-/g, ' ')}
                   </h3>
-                  <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.92rem', lineHeight: 1.6, flexGrow: 1 }}>
-                    {descriptions[srv] || 'Add-on service matched to this housing stock.'}
-                  </p>
-                  <div style={{ marginTop: '1rem' }}>
-                    <Link href={`/services/${srv}/${citySlug}`} style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.9rem' }}>
-                      Learn More & View Pricing →
-                    </Link>
-                  </div>
-                </div>
+                  <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.86rem' }}>
+                    {hood.name} &amp; {hood.city} Scope &rarr;
+                  </span>
+                </Link>
               );
             })}
           </div>

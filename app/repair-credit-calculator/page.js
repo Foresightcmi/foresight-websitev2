@@ -8,7 +8,7 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection Repair Credit Calculator',
   },
-  description: 'Calculate home inspection repair costs with regional contractor trade benchmarks. Model Georgia seller closing credit requests and generate sample repair amendment wording.',
+  description: 'Calculate home inspection repair costs with Atlanta contractor trade benchmarks, model seller closing credits, and draft repair amendment wording.',
   keywords: [
     'home inspection repair credit calculator',
     'inspection repair cost calculator atlanta',
@@ -20,10 +20,17 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/repair-credit-calculator` },
   openGraph: {
-    title: 'Home Inspection Repair Credit Calculator Atlanta GA | Foresight',
+    title: 'Atlanta Home Inspection Repair Credit Calculator',
     description: 'Price inspection defect outlays with regional contractor data, formulate seller closing credit demands, and generate sample repair amendment wording.',
     url: `${SITE_URL}/repair-credit-calculator`,
     type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Home Inspection Repair Credit Calculator' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Atlanta Home Inspection Repair Credit Calculator',
+    description: 'Calculate home inspection repair costs with Atlanta contractor trade benchmarks, model seller closing credits, and draft repair amendment wording.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 
@@ -155,6 +162,9 @@ export default function RepairCreditCalculatorPage() {
 
         {/* The Core Interactive Calculator Engine */}
         <section style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 1.5rem' }}>
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#FFFFFF', margin: '0 0 1rem' }}>
+            Interactive Metro Atlanta Repair Credit &amp; Georgia Amendment Calculator
+          </h2>
           <DueDiligenceCalculator />
         </section>
 

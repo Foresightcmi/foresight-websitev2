@@ -5,8 +5,8 @@ import Link from 'next/link';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Atlanta Neighborhood & Subdivision Home Inspections',
-  description: 'Specialized home inspection guides for Metro Atlanta\'s prominent historic districts, luxury enclaves, and master-planned communities. Certified Master Inspector diagnostic evaluations.',
+  title: { absolute: 'Metro Atlanta Neighborhood Inspections | Foresight' },
+  description: 'Home inspection guides for Metro Atlanta historic districts, luxury enclaves, and master-planned neighborhoods by Certified Master Inspectors.',
   keywords: [
     'Atlanta neighborhood home inspection',
     'historic district home inspection Atlanta',
@@ -19,9 +19,17 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/neighborhoods` },
   openGraph: {
-    title: 'Metro Atlanta Neighborhood & Subdivision Inspections | Foresight',
+    title: 'Metro Atlanta Neighborhood Inspections | Foresight',
     description: 'Diagnostic inspections tailored to the specific construction eras and defect risks of Metro Atlanta\'s distinct communities.',
     url: `${SITE_URL}/neighborhoods`,
+    type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Metro Atlanta Neighborhood Home Inspections' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Metro Atlanta Neighborhood Inspections | Foresight',
+    description: 'Home inspection guides for Metro Atlanta historic districts, luxury enclaves, and master-planned neighborhoods by Certified Master Inspectors.',
+    images: [`${SITE_URL}/opengraph-image`],
   },
 };
 

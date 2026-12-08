@@ -63,8 +63,12 @@ function hasPageLevelBreadcrumbs(pathname) {
     pathname.startsWith('/videos') ||
     pathname.startsWith('/repair-credit-calculator') ||
     pathname.startsWith('/defects/') ||
+    pathname.startsWith('/compare/') ||
     pathname.startsWith('/faq/') ||
-    pathname.startsWith('/service-areas/counties/')
+    pathname.startsWith('/blog/') ||
+    pathname === '/press' ||
+    pathname.startsWith('/service-areas/counties/') ||
+    /^\/services\/[^/]+\/[^/]+/.test(pathname)
   ) {
     return true;
   }

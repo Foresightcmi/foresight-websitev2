@@ -33,17 +33,24 @@ export async function generateMetadata({ params }) {
     return { title: 'Post Not Found' };
   }
 
+  const resolvedTitle = post.metaTitle ? post.metaTitle : post.title;
+
   return {
     title: post.metaTitle ? { absolute: post.metaTitle } : post.title,
     description: post.description,
     keywords: post.keywords,
     openGraph: {
-      title: post.title,
+      title: resolvedTitle,
       description: post.description,
       url: `https://www.fhinspectionsatl.com/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.date,
       authors: [post.author],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: resolvedTitle,
+      description: post.description,
     },
     alternates: {
       canonical: `https://www.fhinspectionsatl.com/blog/${post.slug}`,
@@ -65,7 +72,7 @@ export default async function BlogPost({ params }) {
 
   const schemaGraph = [
     {
-      "@type": "Article",
+      "@type": ["BlogPosting", "Article"],
       "headline": post.title,
       "description": summaryText,
       "datePublished": post.date,
@@ -102,9 +109,9 @@ export default async function BlogPost({ params }) {
       },
       "image": {
         "@type": "ImageObject",
-        "url": "https://www.fhinspectionsatl.com/images/Logopng.png",
-        "width": 800,
-        "height": 600
+        "url": `https://www.fhinspectionsatl.com/blog/${post.slug}/opengraph-image`,
+        "width": 1200,
+        "height": 630
       },
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -306,6 +313,12 @@ export default async function BlogPost({ params }) {
 
           {/* Table of Contents for Jump Links (SEO) */}
           <TableOfContents />
+
+          {(!post.tldr || post.tldr.length === 0) && !/<h2\b/i.test(post.content || '') && (
+            <h2 style={{ fontSize: '1.35rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>
+              Key Inspection Findings &amp; Guidance
+            </h2>
+          )}
 
           <article
             className="blog-content"

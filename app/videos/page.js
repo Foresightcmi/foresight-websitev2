@@ -5,8 +5,8 @@ import { SERVICE_VIDEOS } from './[slug]/page';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Home Inspection Field Videos & Systems Evaluations',
-  description: 'Watch Certified Master Inspector® Christopher Boykin evaluate Metro Atlanta residential properties. Explore field diagnostic videos, thermal imaging evaluations, and inspection procedures.',
+  title: { absolute: 'Home Inspection Field Videos & Diagnostics | Foresight' },
+  description: 'Watch Certified Master Inspector® Christopher Boykin demonstrate thermal imaging, sewer scopes, radon tests, and home inspections across Metro Atlanta.',
   keywords: [
     'home inspection videos Atlanta',
     'certified master inspector videos Georgia',
@@ -16,10 +16,18 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/videos` },
   openGraph: {
-    title: 'Home Inspection Field Videos & Diagnostics | Foresight Home Inspections',
-    description: 'Explore on-site inspection demonstrations, thermal diagnostic videos, and technical system Evaluations across Metro Atlanta.',
+    title: 'Home Inspection Field Videos & Diagnostics | Foresight',
+    description: 'Explore on-site inspection demonstrations, thermal diagnostic videos, and technical system evaluations across Metro Atlanta.',
     url: `${SITE_URL}/videos`,
-  }
+    type: 'website',
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Foresight Home Inspections Field Video Library' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Home Inspection Field Videos & Diagnostics | Foresight',
+    description: 'Watch Certified Master Inspector® Christopher Boykin demonstrate thermal imaging, sewer scopes, radon tests, and home inspections across Metro Atlanta.',
+    images: [`${SITE_URL}/opengraph-image`],
+  },
 };
 
 export default function VideosHub() {
@@ -73,7 +81,7 @@ export default function VideosHub() {
             Foresight Field Inspections &amp; Diagnostic Videos
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#94A3B8', maxWidth: '780px', margin: '0 auto', lineHeight: 1.6 }}>
-            Watch real on-site home inspection Evaluations led by Certified Master Inspector® Christopher Boykin across Metro Atlanta.
+            Watch real on-site home inspection evaluations led by Certified Master Inspector® Christopher Boykin across Metro Atlanta.
           </p>
         </header>
 

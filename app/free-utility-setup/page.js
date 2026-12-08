@@ -2,17 +2,24 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata = {
-  title: 'Free Utility Concierge Setup | Foresight Home Inspections Atlanta',
-  description: 'Every Foresight home inspection in Atlanta includes free access to the Utilities Plus Concierge Service. Set up your power, water, gas, and internet with one phone call.',
+  title: { absolute: 'Free Utility Concierge Setup Atlanta | Foresight' },
+  description: 'Every Foresight home inspection in Metro Atlanta includes free Utilities Plus Concierge access to set up power, water, gas, and internet in one call.',
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/free-utility-setup',
   },
   openGraph: {
-    title: 'Free Utility Concierge Setup | Foresight Home Inspections',
-    description: 'Every inspection includes a free VIP concierge service to help you set up utilities with one phone call.',
+    title: 'Free Utility Concierge Setup Atlanta | Foresight',
+    description: 'Every inspection includes a free concierge service to help you set up utilities with one phone call.',
     url: 'https://www.fhinspectionsatl.com/free-utility-setup',
     type: 'website',
-  }
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Free Utility Concierge Setup Atlanta' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Free Utility Concierge Setup Atlanta | Foresight',
+    description: 'Every Foresight home inspection in Metro Atlanta includes free Utilities Plus Concierge access to set up power, water, gas, and internet in one call.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
+  },
 };
 
 export default function FreeUtilitySetupPage() {
@@ -61,7 +68,7 @@ export default function FreeUtilitySetupPage() {
                 We know how stressful the final weeks leading up to closing can be. Between packing, signing endless documents, and coordinating movers, the last thing you want to do is sit on hold with five different utility companies.
               </p>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.1rem', lineHeight: 1.7, marginBottom: '2rem' }}>
-                That's why Foresight Home Inspections partnered with <strong>Utilities Plus</strong>. Once your inspection is paid for, you'll receive a VIP email introduction to their concierge team. They will find the best rates in your new neighborhood and handle the setup for you. 
+                That's why Foresight Home Inspections partnered with <strong>Utilities Plus</strong>. Once your inspection is paid for, you'll receive a VIP email introduction to their concierge team. They will find competitive rates in your new neighborhood and handle the setup for you. 
               </p>
               <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem 0', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '1.1rem', fontWeight: 500 }}><span style={{ color: '#10B981', fontWeight: 800 }}>✓</span> Electricity & Gas</li>
@@ -114,7 +121,7 @@ export default function FreeUtilitySetupPage() {
         <div className="container" style={{ maxWidth: '800px' }}>
           <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>Ready to Experience the Foresight Difference?</h2>
           <p style={{ fontSize: '1.15rem', color: '#94A3B8', marginBottom: '2.5rem' }}>
-            From our two-inspector teams to our $10,000 warranty and free utility concierge, we do more to protect your investment and your time.
+            From our two-inspector teams to our $35,000 combined protection and free utility concierge, we do more to protect your investment and your time.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1.25rem 2.5rem', fontSize: '1.1rem' }}>

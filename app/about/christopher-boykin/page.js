@@ -9,7 +9,7 @@ export const metadata = {
     absolute: 'Christopher Boykin, CMI | Master Inspector CV & Protocol',
   },
   description:
-    'Verified practitioner CV for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Discover Foresight Home Inspections dual-inspector protocol from $345 with $35,000 protection.',
+    'Verified CV for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Foresight two-inspector protocol from $345 with $35,000 protection.',
   keywords: [
     'Christopher Boykin CMI',
     'MICB-1082',
@@ -35,6 +35,13 @@ export const metadata = {
         alt: 'Christopher Boykin, Certified Master Inspector in Metro Atlanta',
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Christopher Boykin, CMI | Master Inspector CV & Protocol',
+    description:
+      'Verified CV for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Foresight two-inspector protocol from $345 with $35,000 protection.',
+    images: [`${SITE_URL}/images/Christopher_Boykin.webp`],
   },
 };
 

@@ -8,6 +8,15 @@ import comparisons from '../../../../data/comparisons-pseo.json';
 import defects from '../../../../data/defects-pseo.json';
 import neighborhoods from '../../../../data/neighborhoods-pseo.json';
 import seoColony from '../../../../data/seo-colony-matrix.json';
+import {
+  buildServiceCitySynthesis,
+  buildCityHousingProfile,
+  buildCountyGuideSynthesis,
+} from '../../../../lib/pseoLocalSynthesis';
+
+const fmtNum = (n) => (n === null || n === undefined ? 'N/A' : Number(n).toLocaleString('en-US'));
+const fmtMoney = (n) => (n === null || n === undefined ? 'N/A' : `$${Math.round(Number(n)).toLocaleString('en-US')}`);
+const fmtPct = (n) => (n === null || n === undefined ? 'N/A' : `${Number(n).toFixed(1)}%`);
 
 const STATIC_PAGES = {
   '/quote': {
@@ -70,7 +79,10 @@ function stripHtml(html = '') {
 }
 
 function cleanMd(text = '') {
-  return String(text || '').replace(/\*/g, '').trim();
+  return String(text || '')
+    .replace(/1816\s+s(outh)?\s+deshon\s+(road|rd),?\s*/gi, '')
+    .replace(/\*/g, '')
+    .trim();
 }
 
 function mdResponse(body, status = 200) {
@@ -210,30 +222,81 @@ export async function GET(req, context) {
     const city = parts.length === 3 ? cities.find((c) => c.Slug === parts[2]) : null;
     if (svc && (parts.length === 2 || city)) {
       const loc = city ? `${city['City Name']}, GA (${city.County} County)` : 'Metro Atlanta, GA';
-      return mdResponse(
-        `# ${svc.name} — ${loc}\n\nCanonical URL: https://www.fhinspectionsatl.com${cleanPath}\nPricing: ${svc.price}\n\n${(svc.overview || svc.shortDesc || svc.heroSub || '').replace(/\{city\}/gi, city ? city['City Name'] : 'Metro Atlanta')}\n\n- Instant Quote & Booking: https://www.fhinspectionsatl.com/quote\n- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp\n`,
-        200
-      );
+      const syn = city ? buildServiceCitySynthesis(svc.slug, city.Slug) : null;
+      const p = syn?.profile || null;
+      const eraLines = p ? p.eraRows.map((r) => `| ${r.label} | ${fmtNum(r.count)} | ${r.sharePct}% |`) : [];
+      const creditLines = (syn?.repairCreditScenarios || []).map((sc) => `- ${sc.label} (${sc.codeRef}): ${sc.rangeText} — ${sc.negotiationNote}`);
+      const paraLines = (syn?.paragraphs || []).map((pr) => `## ${pr.heading}\n${pr.body}`);
+      const faqLines = (syn?.faqs || []).map((f) => `### ${f.q}\n${stripHtml(f.a)}`);
+      const md = [
+        `# ${svc.name} — ${loc}`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com${cleanPath}`,
+        `Pricing: ${svc.price} (${svc.priceDetails || ''})`,
+        p ? `2024 Census Snapshot: ${fmtNum(p.population)} residents | ${fmtNum(p.housingUnits)} homes | Median Build Year ${p.medianYearBuilt} | Median Value ${fmtMoney(p.medianHomeValue)} | ${fmtPct(p.pctSingleFamilyDetached)} detached | ${p.radonZoneLabel}` : '',
+        '',
+        syn ? syn.headlineSummary : (svc.overview || svc.shortDesc || svc.heroSub || '').replace(/\{city\}/gi, city ? city['City Name'] : 'Metro Atlanta'),
+        eraLines.length ? `\n## 2024 U.S. Census Housing Era Distribution\n| Era | Units | Share |\n| --- | --- | --- |\n${eraLines.join('\n')}\nSource: ${syn.sourceCitation}` : '',
+        paraLines.length ? `\n${paraLines.join('\n\n')}` : '',
+        creditLines.length ? `\n## ZIP ${p?.zip || ''} Repair Credit Leverage\n${creditLines.join('\n')}` : '',
+        syn?.jurisdictionAndGeologyNote ? `\n## Local Jurisdiction & Geology\n${syn.jurisdictionAndGeologyNote}` : '',
+        syn?.fieldTelemetryNote ? `\n${syn.fieldTelemetryNote}` : '',
+        faqLines.length ? `\n## Frequently Asked Questions\n${faqLines.join('\n\n')}` : '',
+        '\n## Booking & Agent Links',
+        city ? `- City Local Risk Guide: https://www.fhinspectionsatl.com/service-areas/${city.Slug}` : '',
+        '- Instant Quote & Booking: https://www.fhinspectionsatl.com/quote',
+        '- Repair Credit Calculator: https://www.fhinspectionsatl.com/repair-credit-calculator',
+        '- MCP Endpoint: https://www.fhinspectionsatl.com/api/mcp',
+      ].filter(Boolean).join('\n');
+      return mdResponse(md, 200);
     }
   }
 
   if (parts[0] === 'service-areas' && parts.length === 2) {
     const city = cities.find((c) => c.Slug === parts[1]);
     if (city) {
-      return mdResponse(
-        `# ${city['City Name']}, GA Inspection Guide: Local Risks & Services\n\nCanonical URL: https://www.fhinspectionsatl.com/service-areas/${city.Slug}\nCounty: ${city.County} County | Zip: ${city.Zip} | Coordinates: ${city.Latitude}, ${city.Longitude}\n\n${stripHtml(city['Local Risks HTML'] || '')}\n\n- Book Buyer Home Inspection in ${city['City Name']}: https://www.fhinspectionsatl.com/services/buyer-inspection/${city.Slug}\n- Instant Fee Calculator: https://www.fhinspectionsatl.com/quote\n`,
-        200
-      );
+      const p = buildCityHousingProfile(city.Slug);
+      const eraLines = p ? p.eraRows.map((r) => `| ${r.label} | ${fmtNum(r.count)} | ${r.sharePct}% |`) : [];
+      const nbhdLines = (p?.exactNeighborhoods || []).map((n) => `- ${n.name}: https://www.fhinspectionsatl.com/neighborhoods/${n.slug}`);
+      const md = [
+        `# ${city['City Name']}, GA Inspection Guide: Local Risks & Services`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com/service-areas/${city.Slug}`,
+        `County: ${city.County} County | Zip: ${city.Zip} | Coordinates: ${city.Latitude}, ${city.Longitude}`,
+        p ? `2024 Census Profile: ${fmtNum(p.population)} residents | ${fmtNum(p.housingUnits)} units | Median Year Built ${p.medianYearBuilt} | Median Value ${fmtMoney(p.medianHomeValue)} | Detached ${fmtPct(p.pctSingleFamilyDetached)} / Attached ${fmtPct(p.pctAttachedOrMultiUnit)} | Owner ${fmtPct(p.pctOwnerOccupied)} | ${p.radonZoneLabel}` : '',
+        eraLines.length ? `\n## 2024 U.S. Census Housing Era Distribution\n| Era | Units | Share |\n| --- | --- | --- |\n${eraLines.join('\n')}\nSource: ${p.sourceCitation}` : '',
+        p ? `\n## Municipal Permitting, Soil & Water Context\n${p.countyJurisdictionNote} ${p.countySoilNote} ${p.countyWaterNote}` : '',
+        city['Local Risks HTML'] ? `\n## Local Housing Risks\n${stripHtml(city['Local Risks HTML'])}` : '',
+        nbhdLines.length ? `\n## Local Neighborhood Guides\n${nbhdLines.join('\n')}` : '',
+        `\n- Book Buyer Home Inspection in ${city['City Name']}: https://www.fhinspectionsatl.com/services/buyer-inspection/${city.Slug}`,
+        '- Instant Fee Calculator: https://www.fhinspectionsatl.com/quote',
+      ].filter(Boolean).join('\n');
+      return mdResponse(md, 200);
     }
   }
 
   if (parts[0] === 'service-areas' && parts[1] === 'counties' && parts.length === 3) {
     const county = counties.find((c) => c.slug === parts[2]);
     if (county) {
-      return mdResponse(
-        `# ${county.name}, GA Home Inspection Hub\n\nCanonical URL: https://www.fhinspectionsatl.com/service-areas/counties/${county.slug}\n\nTwo-inspector Certified Master Inspector coverage across ${county.name}, Georgia.\n\n- Instant Quote: https://www.fhinspectionsatl.com/quote\n- Full Directory: https://www.fhinspectionsatl.com/llms.txt\n`,
-        200
-      );
+      const syn = buildCountyGuideSynthesis(county.slug);
+      const eraLines = syn ? syn.eraRows.map((r) => `| ${r.label} | ${fmtNum(r.count)} | ${r.sharePct}% |`) : [];
+      const cityLines = (syn?.cityComparisonRows || []).map((c) => `| ${c.city} | ${c.zip} | ${c.medianYearBuilt} | ${fmtMoney(c.medianHomeValue)} | ${fmtPct(c.pctBuiltBefore1980)} |`);
+      const faqLines = (syn?.faqs || []).map((f) => `### ${f.q}\n${f.a}`);
+      const md = [
+        `# ${county.name}, GA Home Inspection Hub`,
+        '',
+        `Canonical URL: https://www.fhinspectionsatl.com/service-areas/counties/${county.slug}`,
+        syn ? `2024 Census Profile: ${fmtNum(syn.population)} residents | ${fmtNum(syn.housingUnits)} homes | Median Year Built ${syn.medianYearBuilt} | Median Value ${fmtMoney(syn.medianHomeValue)} | ${syn.radonZoneLabel}` : '',
+        syn?.summaryParagraphs?.length ? `\n${syn.summaryParagraphs.join('\n\n')}` : `\nTwo-inspector Certified Master Inspector coverage across ${county.name}, Georgia.`,
+        eraLines.length ? `\n## 2024 County Housing Era Distribution\n| Era | Units | Share |\n| --- | --- | --- |\n${eraLines.join('\n')}\nSource: ${syn.sourceCitation}` : '',
+        cityLines.length ? `\n## Municipalities in ${county.name}\n| City | ZIP | Med. Year | Med. Value | Pre-1980 |\n| --- | --- | --- | --- | --- |\n${cityLines.join('\n')}` : '',
+        syn?.municipalVsUnincorporatedGuide ? `\n## ${syn.municipalVsUnincorporatedGuide.heading}\n${syn.municipalVsUnincorporatedGuide.body}` : '',
+        faqLines.length ? `\n## Frequently Asked Questions\n${faqLines.join('\n\n')}` : '',
+        '\n- All 20 Metro Atlanta Counties: https://www.fhinspectionsatl.com/service-areas/counties',
+        '- Instant Quote: https://www.fhinspectionsatl.com/quote',
+        '- Full Directory: https://www.fhinspectionsatl.com/llms.txt',
+      ].filter(Boolean).join('\n');
+      return mdResponse(md, 200);
     }
   }
 

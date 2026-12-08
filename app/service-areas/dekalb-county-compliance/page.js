@@ -8,12 +8,13 @@ const SCHEDULE_URL = 'https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-
 // SEO Metadata
 // ---------------------------------------------------------------------------
 export async function generateMetadata() {
-  const title = 'DeKalb County Low-Flow Compliance Inspection | Foresight Home Inspections';
+  const title = 'DeKalb County Low-Flow Plumbing Compliance | Foresight';
   const description =
-    'Selling or buying a pre-1993 home in unincorporated DeKalb County? We check plumbing fixtures and sign the county low-flow Certificate of Compliance. Call (678) 480-2110 for a quote.';
+    'Selling a pre-1993 home in unincorporated DeKalb County? We check fixtures and sign your low-flow Certificate of Compliance. Call (678) 480-2110.';
+  const ogImage = `${SITE_URL}/opengraph-image`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     keywords: [
       'dekalb county low-flow',
@@ -33,6 +34,13 @@ export async function generateMetadata() {
       description,
       url: `${SITE_URL}/service-areas/dekalb-county-compliance`,
       type: 'website',
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImage],
     },
     alternates: {
       canonical: `${SITE_URL}/service-areas/dekalb-county-compliance`,

@@ -3,17 +3,24 @@ import Image from 'next/image';
 import SampleReportPreview from './SampleReportPreview';
 
 export const metadata = {
-  title: 'Sample Written Inspection Reports & Checklist Atlanta GA',
-  description: 'View real sample written inspection reports & checklists from Foresight in Atlanta, GA. Photo-documented interactive digital reports delivered within 24 hours!',
+  title: { absolute: 'Sample Digital Home Inspection Reports Georgia | Foresight' },
+  description: 'View sample digital home inspection reports and checklists from Foresight in Atlanta, GA. Photo-documented reports delivered within 24 hours.',
   keywords: ['sample home inspection report Atlanta', 'written inspection reports georgia', 'inspection checklist atlanta ga', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/samples',
   },
   openGraph: {
-    title: 'Sample Written Inspection Reports & Checklist Atlanta GA | Foresight',
+    title: 'Sample Digital Home Inspection Reports Georgia | Foresight',
     description: 'Explore interactive sample home inspection reports. Clear, photo-documented reports delivered within 24 hours.',
     url: 'https://www.fhinspectionsatl.com/samples',
     type: 'website',
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Sample Digital Home Inspection Reports Georgia' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Sample Digital Home Inspection Reports Georgia | Foresight',
+    description: 'View sample digital home inspection reports and checklists from Foresight in Atlanta, GA. Photo-documented reports delivered within 24 hours.',
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
 
@@ -112,7 +119,7 @@ export default function SampleReports() {
                 <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Prioritized Summary Action List
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
-                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> $10,000 Warranty Backed
+                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> $35,000 Combined Protection
               </div>
             </div>
 
