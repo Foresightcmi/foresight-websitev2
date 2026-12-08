@@ -86,7 +86,10 @@ export default async function BlogPost({ params }) {
         "name": "Christopher Boykin",
         "honorificSuffix": "CMI",
         "jobTitle": "Certified Master Inspector",
-        "sameAs": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
+        "sameAs": [
+          "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+          "https://certifiedmasterinspector.org/verify/christopher-boykin-5981"
+        ]
       },
       "publisher": {
         "@type": "HomeAndConstructionBusiness",
@@ -171,7 +174,10 @@ export default async function BlogPost({ params }) {
         "@type": "Person",
         "name": "Christopher Boykin",
         "jobTitle": "Certified Master Inspector",
-        "sameAs": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
+        "sameAs": [
+          "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+          "https://certifiedmasterinspector.org/verify/christopher-boykin-5981"
+        ]
       },
       "publisher": {
         "@type": "Organization",
@@ -329,6 +335,27 @@ export default async function BlogPost({ params }) {
             }}
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
+
+          {/* Visible FAQ Section matching FAQPage JSON-LD 1:1 */}
+          {post.faq && post.faq.length > 0 && (
+            <section style={{ marginTop: '2.5rem', padding: '1.75rem', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-md)' }}>
+              <h2 style={{ fontSize: '1.45rem', color: '#0f172a', marginBottom: '1rem' }}>
+                Frequently Asked Questions
+              </h2>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                {post.faq.map((item, idx) => (
+                  <details key={idx} open={idx === 0} style={{ border: '1px solid #e2e8f0', borderRadius: 'var(--radius-sm)', padding: '1rem 1.25rem', background: '#f8fafc' }}>
+                    <summary style={{ fontWeight: 700, cursor: 'pointer', color: '#0f172a', fontSize: '1.02rem' }}>
+                      {item.question}
+                    </summary>
+                    <p style={{ marginTop: '0.65rem', marginBottom: 0, color: '#334155', fontSize: '0.98rem', lineHeight: 1.65 }}>
+                      {item.answer}
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Internal Linking: Service Callout */}
           <div style={{ marginTop: '2.5rem', padding: '1.5rem', background: 'var(--color-gray-light)', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>

@@ -5,7 +5,9 @@ import QualityChecklist from '../components/QualityChecklist';
 import ServiceVideoTrigger from './components/ServiceVideoTrigger';
 
 export const metadata = {
-  title: 'Home Inspection Services Atlanta | Pricing From $295',
+  title: {
+    absolute: 'Home Inspection Services Atlanta | Pricing From $295',
+  },
   description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included!',
   keywords: [
     'home inspection services Atlanta',

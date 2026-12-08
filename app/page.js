@@ -16,7 +16,7 @@ import FaqSearch from './components/FaqSearch';
 
 export const metadata = {
   title: {
-    absolute: 'Atlanta, GA Home Inspection & Certified Home Inspectors | $345',
+    absolute: 'Atlanta Home Inspection & Certified Inspectors | From $345',
   },
   description: '4.8★ Full Home Inspection in Atlanta, GA from $345 ($295 condos). 2 Certified Home Inspectors on every job, free thermal & 4K drone scans + $35,000 Warranty!',
   keywords: [

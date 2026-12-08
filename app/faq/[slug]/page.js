@@ -211,10 +211,10 @@ export default async function ColonyQuestionPage({ params }) {
           </div>
           <div>
             <div style={{ fontWeight: 700, color: '#0f172a', fontSize: '0.95rem' }}>
-              Reviewed by Christopher Boykin, CMI®
+              Reviewed by Christopher Boykin, CMI® (CMI #MICB-1082)
             </div>
             <div style={{ fontSize: '0.8rem', color: '#64748b' }}>
-              Board-Certified Master Inspector • 1,000+ Verified Georgia Inspections • Top 1% Nationwide
+              Board-Certified Master Inspector • InterNACHI #NACHI18051119 • Metro Atlanta
             </div>
           </div>
         </div>
