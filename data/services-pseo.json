@@ -289,7 +289,7 @@
     "icon": "📐",
     "badge": "Phase 2 Framing Evaluation",
     "heroSub": "Drywall permanently hides structural, electrical, and plumbing defects. Inspect the bare bones of your new {city} home before walls are closed.",
-    "overview": "Once drywall is hung, you can never see the structural skeleton of your home again. In {city}'s booming new construction subdivisions, framing crews rush through production builds. Our Certified Master Inspector team inspects load-bearing studs, engineered roof trusses, shear walls, foundation anchor bolts, and rough-in plumbing/electrical runs before sheetrock is installed.",
+    "overview": "Once drywall goes up, you never get another look behind the walls. Municipal rough-in code checks in {city} often take only a few minutes to verify minimum code items, while rushed framing and mechanical crews can leave hidden workmanship issues behind. Foresight's independent two-inspector Certified Master Inspector team checks load-bearing studs, engineered roof trusses, shear walls, foundation sill bolts, exterior flashing, and rough plumbing, electrical, and HVAC runs before insulation and sheetrock cover them.",
     "standards": "Evaluated against the International Residential Code (IRC), Georgia amendments, and manufacturer engineered truss specification sheets.",
     "equipment": "Laser levels, framing alignment squares, high-output LED worklights, and digital moisture meters for framing lumber.",
     "faqs": [
@@ -308,6 +308,18 @@
       {
         "q": "What defects are commonly found during a pre-drywall inspection in {city}?",
         "a": "Common pre-drywall defects in {city} new builds include over-bored or notched load-bearing floor joists, missing hurricane framing ties, unsealed roof deck penetrations, loose electrical rough-in boxes, and unstrapped PEX plumbing lines."
+      },
+      {
+        "q": "Should I get a pre-drywall home inspection in {city} if the county already inspects?",
+        "a": "Yes. County and city code inspectors typically spend only a few minutes verifying minimum code items across dozens of stops a day. Foresight's two-inspector team works strictly for you, documenting framing defects, missing fireblocking, flashing gaps, and rough plumbing, electrical, or HVAC workmanship issues before drywall closes them in."
+      },
+      {
+        "q": "How long does a pre-drywall home inspection take in {city}?",
+        "a": "Inspection time scales to the square footage, floor plan, and build complexity of your {city} home. Because Foresight sends a two-inspector team on every job, one inspector focuses on structural framing and exterior flashing while the other evaluates electrical, plumbing, and HVAC rough-ins for double the diagnostic depth without solo-inspector fatigue."
+      },
+      {
+        "q": "What happens if defects are found during a pre-drywall inspection in {city}?",
+        "a": "You get a photo-documented, builder-ready digital punch list within 24 hours so your site superintendent can fix items before insulation and sheetrock go up. If you want independent verification after repairs are made, you can add a $200 Repair Re-Inspection by calling (678) 480-2110."
       }
     ],
     "riskContext": "Subcontractors frequently notch or over-bore load-bearing joists for plumbing pipes, compromising structural integrity in new {city} framing.",
