@@ -3,23 +3,23 @@ import Image from 'next/image';
 import SampleReportPreview from './SampleReportPreview';
 
 export const metadata = {
-  title: { absolute: 'Sample Digital Home Inspection Reports Georgia | Foresight' },
-  description: 'View sample digital home inspection reports and checklists from Foresight in Atlanta, GA. Photo-documented reports delivered within 24 hours.',
-  keywords: ['sample home inspection report Atlanta', 'written inspection reports georgia', 'inspection checklist atlanta ga', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
+  title: { absolute: 'Digital Inspection Reports Georgia | Live Sample Report' },
+  description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
+  keywords: ['digital inspection reports georgia', 'sample home inspection report Atlanta', 'written inspection reports georgia', 'inspection checklist atlanta ga', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/samples',
   },
   openGraph: {
-    title: 'Sample Digital Home Inspection Reports Georgia | Foresight',
-    description: 'Explore interactive sample home inspection reports. Clear, photo-documented reports delivered within 24 hours.',
+    title: 'Digital Inspection Reports Georgia | Live Sample Report',
+    description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
     url: 'https://www.fhinspectionsatl.com/samples',
     type: 'website',
-    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Sample Digital Home Inspection Reports Georgia' }],
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Digital Home Inspection Reports Georgia Sample' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sample Digital Home Inspection Reports Georgia | Foresight',
-    description: 'View sample digital home inspection reports and checklists from Foresight in Atlanta, GA. Photo-documented reports delivered within 24 hours.',
+    title: 'Digital Inspection Reports Georgia | Live Sample Report',
+    description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -28,23 +28,10 @@ export default function SampleReports() {
   const sampleSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Sample Home Inspection Reports",
-    "description": "Interactive sample report preview for Foresight Home Inspections in Metro Atlanta.",
+    "name": "Digital Home Inspection Reports Georgia — Live Sample Report",
+    "description": "Interactive sample digital home inspection report preview for Foresight Home Inspections in Metro Atlanta.",
     "publisher": {
-      "@type": "HomeAndConstructionBusiness",
-      "name": "Foresight Home Inspections, LLC",
-      "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
-      "telephone": "+1-678-480-2110",
-      "email": "inspect@foresightcmi.com",
-      "priceRange": "$$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1816 South Deshon Road",
-        "addressLocality": "Lithonia",
-        "addressRegion": "GA",
-        "postalCode": "30058",
-        "addressCountry": "US"
-      }
+      "@id": "https://www.fhinspectionsatl.com/#business"
     }
   };
 

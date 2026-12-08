@@ -958,7 +958,7 @@ export default async function ServiceCityPage({ params }) {
       : {})
   };
 
-  const productJsonLd = {
+  const productJsonLd = serviceJsonLd.offers ? {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `${serviceName} Package in ${cityName}, GA`,
@@ -973,6 +973,7 @@ export default async function ServiceCityPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections, LLC"
     },
+    "offers": serviceJsonLd.offers,
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
@@ -980,7 +981,7 @@ export default async function ServiceCityPage({ params }) {
       "bestRating": "5",
       "worstRating": "1"
     }
-  };
+  } : null;
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -1057,10 +1058,12 @@ export default async function ServiceCityPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
-      />
+      {productJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}

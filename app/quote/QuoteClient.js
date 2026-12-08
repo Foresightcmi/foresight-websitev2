@@ -535,7 +535,9 @@ export default function QuoteClient({ showValueComparison = true }) {
 
             <h2 style={{ marginBottom: '1.5rem' }}>2. Inspection Service</h2>
             <div className="form-group">
+              <label htmlFor="quote-service-type" className="form-label">Select Inspection Service</label>
               <select 
+                id="quote-service-type"
                 className="form-control" 
                 value={serviceType} 
                 onChange={(e) => setServiceType(e.target.value)}
@@ -551,10 +553,11 @@ export default function QuoteClient({ showValueComparison = true }) {
 
             <h2 style={{ marginBottom: '1.5rem' }}>3. Finished / Heated Size</h2>
             <div className="form-group">
-              <label className="form-label">
+              <label htmlFor="quote-sqft" className="form-label">
                 Total Heated Square Footage {Number(sqft) > 5500 && serviceType !== 'str' && <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.85rem' }}>(Luxury Estate Sizing — Transparent Online Estimate &amp; Booking Available)</span>}
               </label>
               <input 
+                id="quote-sqft"
                 type="number"
                 min="100"
                 step="10"
@@ -613,8 +616,9 @@ export default function QuoteClient({ showValueComparison = true }) {
             <>
               <h2 style={{ marginBottom: '1.5rem' }}>5. Age of Property</h2>
               <div className="form-group">
-                <label className="form-label">Property Construction Age</label>
+                <label htmlFor="quote-age-tier" className="form-label">Property Construction Age</label>
                 <select 
+                  id="quote-age-tier"
                   className="form-control"
                   value={ageTier}
                   onChange={(e) => setAgeTier(e.target.value)}
@@ -778,8 +782,9 @@ export default function QuoteClient({ showValueComparison = true }) {
 
               <h2 style={{ marginTop: '2.5rem', marginBottom: '1.25rem' }}>7. Licensed Georgia Realtor Partner Discount</h2>
               <div className="form-group">
-                <label className="form-label">Eligible Licensed Georgia Realtor Partner Discount ($25 Max — Active GREC License Required)</label>
+                <label htmlFor="quote-realtor-discount" className="form-label">Eligible Licensed Georgia Realtor Partner Discount ($25 Max — Active GREC License Required)</label>
                 <select 
+                  id="quote-realtor-discount"
                   className="form-control"
                   value={discount}
                   onChange={(e) => {
@@ -877,7 +882,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 Guaranteed Base Price Summary
               </h3>
               
-              <div style={{ fontSize: isCustom ? '1.8rem' : '4rem', fontWeight: 800, color: 'var(--color-red)', marginBottom: '0.5rem', lineHeight: 1 }}>
+              <div style={{ fontSize: isCustom ? '1.8rem' : '4rem', fontWeight: 800, color: '#F87171', marginBottom: '0.5rem', lineHeight: 1 }}>
                 {isCustom ? total : `$${total}`}
               </div>
 
@@ -905,7 +910,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 </div>
               )}
               
-              <p style={{ color: 'var(--color-gray)', marginBottom: '2rem', fontSize: '0.825rem', lineHeight: 1.4 }}>
+              <p style={{ color: '#CBD5E1', marginBottom: '2rem', fontSize: '0.825rem', lineHeight: 1.4 }}>
                 Calculated on real Atlanta area inspection schedules. Subject to verification of tax assessor records and property complexity upon booking.
               </p>
 
@@ -926,25 +931,25 @@ export default function QuoteClient({ showValueComparison = true }) {
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span style={{ color: 'var(--color-gray-mid)' }}>High-Resolution Infrared Thermal Imaging</span>
                     <span style={{ fontWeight: 600, color: '#34d399' }}>
-                      <span style={{ textDecoration: 'line-through', color: 'var(--color-gray)', marginRight: '0.5rem', fontSize: '0.8rem' }}>$99</span> FREE
+                      <span style={{ textDecoration: 'line-through', color: '#94A3B8', marginRight: '0.5rem', fontSize: '0.8rem' }}>$99</span> FREE
                     </span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span style={{ color: 'var(--color-gray-mid)' }}>High-Resolution Aerial Drone Scan</span>
                     <span style={{ fontWeight: 600, color: '#34d399' }}>
-                      <span style={{ textDecoration: 'line-through', color: 'var(--color-gray)', marginRight: '0.5rem', fontSize: '0.8rem' }}>$125</span> FREE
+                      <span style={{ textDecoration: 'line-through', color: '#94A3B8', marginRight: '0.5rem', fontSize: '0.8rem' }}>$125</span> FREE
                     </span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span style={{ color: 'var(--color-gray-mid)' }}>$10,000 Elite Master Warranty Suite</span>
                     <span style={{ fontWeight: 600, color: '#34d399' }}>
-                      <span style={{ textDecoration: 'line-through', color: 'var(--color-gray)', marginRight: '0.5rem', fontSize: '0.8rem' }}>$350</span> FREE
+                      <span style={{ textDecoration: 'line-through', color: '#94A3B8', marginRight: '0.5rem', fontSize: '0.8rem' }}>$350</span> FREE
                     </span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                     <span style={{ color: 'var(--color-gray-mid)' }}>Utilities Plus Concierge Setup</span>
                     <span style={{ fontWeight: 600, color: '#34d399' }}>
-                      <span style={{ textDecoration: 'line-through', color: 'var(--color-gray)', marginRight: '0.5rem', fontSize: '0.8rem' }}>$150</span> FREE
+                      <span style={{ textDecoration: 'line-through', color: '#94A3B8', marginRight: '0.5rem', fontSize: '0.8rem' }}>$150</span> FREE
                     </span>
                   </div>
                 </div>
