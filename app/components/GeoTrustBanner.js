@@ -74,7 +74,7 @@ export default function GeoTrustBanner() {
 
           <a
             href="tel:678-480-2110"
-            aria-label="Call Foresight Home Inspections directly at 678-480-2110"
+            aria-label="Call Foresight Home Inspections directly at (678) 480-2110"
             style={{
               color: 'var(--color-gold)',
               fontWeight: 700,
@@ -85,7 +85,7 @@ export default function GeoTrustBanner() {
               textDecoration: 'none'
             }}
           >
-            678-480-2110
+            (678) 480-2110
           </a>
         </div>
       </div>

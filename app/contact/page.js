@@ -33,26 +33,7 @@ const contactSchema = {
       },
       description: 'Contact page for Foresight Home Inspections, LLC — Certified Master Inspector-led dual home inspections in Metro Atlanta, Georgia.',
       mainEntity: {
-        '@type': 'HomeAndConstructionBusiness',
         '@id': 'https://www.fhinspectionsatl.com/#business',
-        name: 'Foresight Home Inspections, LLC',
-        image: 'https://www.fhinspectionsatl.com/images/Logopng.png',
-        telephone: '+1-678-480-2110',
-        email: 'inspect@foresightcmi.com',
-        priceRange: '$295 - $985',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '1816 South Deshon Road',
-          addressLocality: 'Lithonia',
-          addressRegion: 'GA',
-          postalCode: '30058',
-          addressCountry: 'US',
-        },
-        openingHoursSpecification: [
-          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '20:00' },
-          { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Wednesday', opens: '08:00', closes: '19:00' },
-          { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: '08:00', closes: '20:00', description: 'By appointment only' },
-        ],
       },
     },
     {

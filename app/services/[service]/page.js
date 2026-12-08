@@ -432,11 +432,11 @@ export default async function ServiceHubPage({ params }) {
         "postalCode": "30058",
         "addressCountry": "US"
       },
-      "hasMap": "https://maps.google.com/?cid=10862078652033010531",
+      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
       "sameAs": [
-        "https://maps.google.com/?cid=10862078652033010531",
+        "https://maps.google.com/?cid=7877073596469852578",
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/",
+        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
         "https://www.youtube.com/@fhinspectionsatl",
         "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
         "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",

@@ -44,8 +44,8 @@
       "name": "Google Business Profile (Map Pack)",
       "category": "Search & Voice Engines",
       "authority_role": "Primary Search & Local Map Pack",
-      "url": "https://maps.google.com/?cid=10862078652033010531",
-      "live_url": "https://maps.google.com/?cid=10862078652033010531",
+      "url": "https://maps.google.com/?cid=7877073596469852578",
+      "live_url": "https://maps.google.com/?cid=7877073596469852578",
       "claim_url": "https://business.google.com/",
       "domain_authority": 98,
       "da": 98,
@@ -53,7 +53,7 @@
       "link_type": "Direct Entity Link",
       "impact": "CRITICAL",
       "tier": "Core Search & Map Packs",
-      "notes": "Primary local Map Pack citation engine for Atlanta/Lithonia (Place ID: 10862078652033010531)"
+      "notes": "Primary local Map Pack citation engine for Atlanta/Lithonia (CID: 7877073596469852578, Place ID: ChIJycv6lQ6v9YgRorkxk7P8UG0)"
     },
     {
       "id": "apple_maps",
@@ -124,8 +124,8 @@
       "name": "Master Inspector Certification Board",
       "category": "Master Credential & Industry",
       "authority_role": "Highest Industry Designation",
-      "url": "https://certifiedmasterinspector.org/",
-      "live_url": "https://certifiedmasterinspector.org/",
+      "url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+      "live_url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
       "claim_url": "https://certifiedmasterinspector.org/members",
       "domain_authority": 62,
       "da": 62,
@@ -140,16 +140,16 @@
       "name": "Better Business Bureau (BBB Atlanta & North GA)",
       "category": "Trust & Entity Verification",
       "authority_role": "National Trust & Accreditation",
-      "url": "https://www.bbb.org/us/ga/lithonia/profile/home-inspection/foresight-home-inspections-llc",
-      "live_url": "https://www.bbb.org/us/ga/lithonia/profile/home-inspection/foresight-home-inspections-llc",
+      "url": "https://www.bbb.org/get-listed",
+      "live_url": "",
       "claim_url": "https://www.bbb.org/get-listed",
       "domain_authority": 91,
       "da": 91,
-      "status": "ACTIVE_VERIFIED",
+      "status": "ACTION_NEEDED_VERIFY_PROFILE",
       "link_type": "DoFollow",
       "impact": "CRITICAL",
       "tier": "Master Credentials & Legal Standing",
-      "notes": "Highest-trust commercial entity grounding signal in GA"
+      "notes": "Verified 2026-12-08: 0 Georgia BBB profile indexed; owner action needed to create/verify GA profile"
     },
     {
       "id": "zillow_pro",

@@ -288,11 +288,12 @@ export default function Services() {
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
       "priceRange": "$295 - $985",
-      "hasMap": "https://maps.google.com/?cid=10862078652033010531",
+      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
       "sameAs": [
-        "https://maps.google.com/?cid=10862078652033010531",
+        "https://maps.google.com/?cid=7877073596469852578",
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://www.linkedin.com/company/107206117/"
+        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+        "https://www.linkedin.com/company/foresight-home-inspections-llc/"
       ],
       "address": {
         "@type": "PostalAddress",

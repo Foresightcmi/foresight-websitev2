@@ -104,7 +104,7 @@
     },
     {
       "name": "InterNACHI Certified Master Inspector Directory",
-      "url": "https://www.nachi.org",
+      "url": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
       "claimStatus": "CLAIMED_ACTIVE",
       "aiEnginesFed": [
         "Google AI Overviews",
@@ -113,13 +113,27 @@
       ],
       "httpStatus": 200,
       "reachable": true,
-      "source_url": "https://www.nachi.org",
+      "source_url": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "Master Inspector Certification Board (CMI Verification)",
+      "url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+      "claimStatus": "CLAIMED_ACTIVE",
+      "aiEnginesFed": [
+        "Google AI Overviews",
+        "Perplexity",
+        "ChatGPT Search"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
       "retrieved_on": "2026-12-08"
     },
     {
       "name": "Better Business Bureau (Atlanta & NE Georgia)",
       "url": "https://www.bbb.org",
-      "claimStatus": "CLAIMED_ACTIVE",
+      "claimStatus": "ACTION_NEEDED_VERIFY_PROFILE",
       "aiEnginesFed": [
         "Perplexity",
         "ChatGPT Search",
@@ -128,6 +142,72 @@
       "httpStatus": 200,
       "reachable": true,
       "source_url": "https://www.bbb.org",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "Angi (Atlanta Home Inspection Directory)",
+      "url": "https://www.angi.com/companylist/us/ga/atlanta/foresight-home-inspections-llc-home-facebook-reviews-80097453.htm",
+      "claimStatus": "ACTION_NEEDED_CLAIM_STUB",
+      "aiEnginesFed": [
+        "ChatGPT Search",
+        "Perplexity",
+        "Google AI Overviews"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://www.angi.com/companylist/us/ga/atlanta/foresight-home-inspections-llc-home-facebook-reviews-80097453.htm",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "Birdeye Review Aggregator",
+      "url": "https://birdeye.com",
+      "claimStatus": "ACTION_NEEDED_UNCLAIMED",
+      "aiEnginesFed": [
+        "ChatGPT Search",
+        "Perplexity"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://birdeye.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "Thumbtack Atlanta Home Inspectors",
+      "url": "https://www.thumbtack.com",
+      "claimStatus": "ACTION_NEEDED_UNCLAIMED",
+      "aiEnginesFed": [
+        "Google AI Overviews",
+        "ChatGPT Search"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://www.thumbtack.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "Porch Home Inspector Directory",
+      "url": "https://porch.com",
+      "claimStatus": "ACTION_NEEDED_UNCLAIMED",
+      "aiEnginesFed": [
+        "ChatGPT Search",
+        "Perplexity"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://porch.com",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "name": "TrustDALE Georgia Directory",
+      "url": "https://trustdale.com",
+      "claimStatus": "ACTION_NEEDED_UNCLAIMED",
+      "aiEnginesFed": [
+        "Perplexity",
+        "ChatGPT Search"
+      ],
+      "httpStatus": 200,
+      "reachable": true,
+      "source_url": "https://trustdale.com",
       "retrieved_on": "2026-12-08"
     },
     {

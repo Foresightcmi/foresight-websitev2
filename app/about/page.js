@@ -43,7 +43,7 @@ export default function About() {
         "honorificSuffix": "CMI",
         "description": "Founder and lead Certified Master Inspector (CMI) of Foresight Home Inspections, LLC. Over a decade of hands-on residential inspection experience across Metro Atlanta, Georgia.",
         "image": "https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg",
-        "url": "https://www.fhinspectionsatl.com/about",
+        "url": "https://www.fhinspectionsatl.com/about/christopher-boykin",
         "telephone": "+1-678-480-2110",
         "email": "inspect@foresightcmi.com",
         "worksFor": {
@@ -103,47 +103,9 @@ export default function About() {
         ],
         "sameAs": [
           "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-          "https://certifiedmasterinspector.org/",
-          "https://www.fhinspectionsatl.com/videos",
-          "https://www.instagram.com/fhinspectionsatl/",
-          "https://www.tiktok.com/@fhinspectionsatl",
-          "https://www.linkedin.com/company/foresight-home-inspections-llc/"
+          "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+          "https://www.youtube.com/@fhinspectionsatl"
         ]
-      },
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "@id": "https://www.fhinspectionsatl.com/#business",
-        "name": "Foresight Home Inspections, LLC",
-        "url": "https://www.fhinspectionsatl.com",
-        "logo": "https://www.fhinspectionsatl.com/images/Logopng.png",
-        "image": "https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg",
-        "telephone": "+1-678-480-2110",
-        "email": "inspect@foresightcmi.com",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1816 South Deshon Road",
-          "addressLocality": "Lithonia",
-          "addressRegion": "GA",
-          "postalCode": "30058",
-          "addressCountry": "US"
-        },
-        "founder": {
-          "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin"
-        },
-        "areaServed": {
-          "@type": "State",
-          "name": "Georgia"
-        },
-        "priceRange": "$295 - $985",
-        "description": "Certified Master Inspector-led home inspection company in Metro Atlanta. Two certified inspectors on every job with infrared thermal imaging, drones, and a $10,000 Elite Master Inspection Warranty included.",
-        "memberOf": {
-          "@type": "Organization",
-          "name": "InterNACHI (International Association of Certified Home Inspectors)"
-        },
-        "numberOfEmployees": {
-          "@type": "QuantitativeValue",
-          "minValue": 2
-        }
       },
       {
         "@type": "ProfilePage",

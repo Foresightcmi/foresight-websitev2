@@ -113,7 +113,7 @@ export default function RootLayout({ children }) {
             "availableLanguage": ["English"]
           }
         ],
-        "hasMap": "https://maps.google.com/?cid=10862078652033010531",
+        "hasMap": "https://maps.google.com/?cid=7877073596469852578",
         "logo": "https://www.fhinspectionsatl.com/images/Logopng.png",
         "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
         "additionalType": [
@@ -121,9 +121,9 @@ export default function RootLayout({ children }) {
           "https://www.wikidata.org/wiki/Q5888806"
         ],
         "sameAs": [
-          "https://maps.google.com/?cid=10862078652033010531",
+          "https://maps.google.com/?cid=7877073596469852578",
           "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-          "https://certifiedmasterinspector.org/",
+          "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
           "https://www.youtube.com/@fhinspectionsatl",
           "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
           "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
@@ -502,20 +502,6 @@ export default function RootLayout({ children }) {
         "dayOfWeek": "Wednesday",
         "opens": "08:00",
         "closes": "19:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Sunday",
-        "opens": "08:00",
-        "closes": "20:00",
-        "description": "By appointment only"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "00:00",
-        "closes": "23:59",
-        "description": "Online self-scheduling available 24/7 via automated booking system"
       }
     ],
     "foundingDate": "2019",
@@ -550,7 +536,7 @@ export default function RootLayout({ children }) {
       "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin",
       "name": "Christopher Boykin",
       "jobTitle": "Certified Master Inspector",
-      "url": "https://www.fhinspectionsatl.com/about",
+      "url": "https://www.fhinspectionsatl.com/about/christopher-boykin",
       "image": "https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg",
       "hasCredential": [
         {
@@ -582,14 +568,8 @@ export default function RootLayout({ children }) {
       ],
       "sameAs": [
         "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/",
-        "https://www.youtube.com/@fhinspectionsatl",
-        "https://www.fhinspectionsatl.com/about",
-        "https://www.fhinspectionsatl.com/about/christopher-boykin",
-        "https://www.fhinspectionsatl.com/videos",
-        "https://www.instagram.com/fhinspectionsatl/",
-        "https://www.tiktok.com/@fhinspectionsatl",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/"
+        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+        "https://www.youtube.com/@fhinspectionsatl"
       ],
       "award": "Certified Master Inspector® (CMI) Designation - September 2024"
     },
@@ -752,7 +732,7 @@ export default function RootLayout({ children }) {
                 }
 
                 // 3. Review Link Clicks
-                var reviewLink = e.target.closest('a[href*="search.google.com/local/writereview"], a[href*="cid=10862078652033010531"]');
+                var reviewLink = e.target.closest('a[href*="search.google.com/local/writereview"], a[href*="cid=7877073596469852578"]');
                 if (reviewLink && typeof window.gtag === 'function') {
                   window.gtag('event', 'google_review_click', {
                     event_category: 'social_proof',
@@ -811,7 +791,7 @@ export default function RootLayout({ children }) {
                       <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                     </svg>
                   </a>
-                  <a href="https://maps.google.com/?cid=10862078652033010531" target="_blank" rel="noopener noreferrer" aria-label="Google Business Profile" className="footer-social-link" title="Google Business Profile">
+                  <a href="https://maps.google.com/?cid=7877073596469852578" target="_blank" rel="noopener noreferrer" aria-label="Google Business Profile" className="footer-social-link" title="Google Business Profile">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M12 0C7.03 0 3 4.03 3 9c0 5.25 7 13 9 15 2-2 9-9.75 9-15 0-4.97-4.03-9-9-9zm0 12c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z"/>
                     </svg>
@@ -823,13 +803,16 @@ export default function RootLayout({ children }) {
                 <h3>Inspection Services</h3>
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                   <li><Link prefetch={false} href="/services/buyer-inspection">Buyer Home Inspection</Link></li>
+                  <li><Link prefetch={false} href="/services/pre-drywall-inspection">Pre-Drywall Framing Inspection</Link></li>
+                  <li><Link prefetch={false} href="/services/new-construction-inspection">New Construction Phased</Link></li>
+                  <li><Link prefetch={false} href="/services/11-month-warranty-inspection">11-Month Builder Warranty</Link></li>
+                  <li><Link prefetch={false} href="/services/pre-listing-inspection">Pre-Listing Seller Inspection</Link></li>
+                  <li><Link prefetch={false} href="/services/commercial-property-inspection">Commercial Property (PCA)</Link></li>
                   <li><Link prefetch={false} href="/services/mold-testing">Mold &amp; Air Quality</Link></li>
                   <li><Link prefetch={false} href="/services/radon-testing">Radon Gas Testing</Link></li>
                   <li><Link prefetch={false} href="/services/termite-inspection">Termite &amp; WDO</Link></li>
                   <li><Link prefetch={false} href="/services/sewer-scope-inspection">Sewer Scope Camera</Link></li>
-                  <li><Link prefetch={false} href="/services/new-construction-inspection">New Construction Phased</Link></li>
                   <li><Link prefetch={false} href="/services/pool-inspection">Pool &amp; Spa Inspection</Link></li>
-                  <li><Link prefetch={false} href="/services/pre-listing-inspection">Pre-Listing Seller Inspection</Link></li>
                   <li><Link prefetch={false} href="/service-areas/atlanta-str-compliance" style={{ color: 'var(--color-gold)' }}>Atlanta STR Permit Inspection</Link></li>
                   <li><Link prefetch={false} href="/service-areas/south-fulton-rental-compliance" style={{ color: 'var(--color-gold)' }}>South Fulton Rental Compliance</Link></li>
                   <li><Link prefetch={false} href="/service-areas/dekalb-county-compliance">DeKalb Low-Flow Compliance</Link></li>
@@ -865,7 +848,7 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/due-diligence">Due Diligence Guarantee</Link></li>
                   <li><Link prefetch={false} href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Repair Credit Calculator</Link></li>
                   <li><Link prefetch={false} href="/samples">Sample Inspection Reports</Link></li>
-                  <li><Link prefetch={false} href="/defects/stucco-eifs-moisture-inspection">Red-Flag Defect Guides</Link></li>
+                  <li><Link prefetch={false} href="/defects">Red-Flag Defect Guides</Link></li>
                   <li><Link prefetch={false} href="/realtors">Realtors VIP Program</Link></li>
                   <li><Link prefetch={false} href="/services/municipal-rehab-inspections">Municipal &amp; Rehab Inspections</Link></li>
                   <li><Link prefetch={false} href="/press">Press &amp; Media Kit</Link></li>
@@ -874,7 +857,7 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/faq">FAQ</Link></li>
                   <li><Link prefetch={false} href="/developers">AI Agent &amp; API Docs</Link></li>
                   <li><Link prefetch={false} href="/mcp">MCP Server</Link></li>
-                  <li style={{ marginTop: '0.75rem' }}><a href="tel:678-480-2110" aria-label="Call Foresight Home Inspections at 678-480-2110" style={{ fontWeight: 700, color: 'var(--color-white)' }}>678-480-2110</a></li>
+                  <li style={{ marginTop: '0.75rem' }}><a href="tel:678-480-2110" aria-label="Call Foresight Home Inspections at (678) 480-2110" style={{ fontWeight: 700, color: 'var(--color-white)' }}>(678) 480-2110</a></li>
                   <li><a href="mailto:inspect@foresightcmi.com">inspect@foresightcmi.com</a></li>
                   <li style={{ marginTop: '0.25rem', lineHeight: '1.4' }}>
                     <span style={{ fontSize: '0.85rem', color: '#CBD5E1' }}>(Serving 87+ Cities Across 20 Metro Atlanta Counties)</span>
@@ -923,7 +906,7 @@ export default function RootLayout({ children }) {
               <Link prefetch={false} href="/service-areas/canton">Canton</Link> &bull;{' '}
               <Link prefetch={false} href="/services/sewer-scope-inspection/stone-mountain">Stone Mountain Sewer Scope</Link> &bull;{' '}
               <Link prefetch={false} href="/services/pool-inspection/brooks">Brooks Pool Inspection</Link> &bull;{' '}
-              <Link prefetch={false} href="/videos/termite-and-wdo-inspections">Termite &amp; WDO Video Guide</Link>
+              <Link prefetch={false} href="/services/termite-inspection">Termite &amp; WDO Inspection</Link>
               </div>
             </div>
             <div className="footer-bottom" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', paddingBottom: '3.5rem' }}>

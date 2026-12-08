@@ -220,19 +220,7 @@ export default function ChristopherBoykinCvPage() {
         email: 'inspect@foresightcmi.com',
         identifier: ['CMI #MICB-1082', 'InterNACHI #NACHI18051119', 'InterNACHI Member #176873'],
         worksFor: {
-          '@type': 'HomeAndConstructionBusiness',
           '@id': `${SITE_URL}/#business`,
-          name: 'Foresight Home Inspections, LLC',
-          url: SITE_URL,
-          telephone: '+1-678-480-2110',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: '1816 South Deshon Road',
-            addressLocality: 'Lithonia',
-            addressRegion: 'GA',
-            postalCode: '30058',
-            addressCountry: 'US',
-          },
         },
         hasCredential: [
           {
@@ -315,13 +303,8 @@ export default function ChristopherBoykinCvPage() {
         ],
         sameAs: [
           'https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873',
-          'https://certifiedmasterinspector.org/',
-          'https://www.facebook.com/fhinspectionsatl/',
-          'https://www.instagram.com/fhinspectionsatl/',
-          'https://www.tiktok.com/@fhinspectionsatl',
-          'https://www.linkedin.com/company/foresight-home-inspections-llc/',
-          `${SITE_URL}/about`,
-          `${SITE_URL}/videos/complete-home-systems-diagnostic`,
+          'https://certifiedmasterinspector.org/verify/christopher-boykin-5981',
+          'https://www.youtube.com/@fhinspectionsatl',
         ],
       },
       {

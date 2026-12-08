@@ -307,6 +307,13 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Apex domain (fhinspectionsatl.com) -> Canonical www host (permanent 308, eliminates 307 hop)
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'fhinspectionsatl.com' }],
+        destination: 'https://www.fhinspectionsatl.com/:path*',
+        permanent: true,
+      },
       // Email domain (foresightcmi.com / www.foresightcmi.com) -> Primary Canonical Website (https://www.fhinspectionsatl.com)
       {
         source: '/:path*',

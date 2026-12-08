@@ -172,40 +172,16 @@ export default async function CityPage({ params }) {
   // ── FAQ data (6 City-Cohort Differentiated 2024 Census FAQs — Zero Cannibalization) ──
   const faqs = buildCityGuideFaqs(slug);
 
-  // ── JSON-LD: Service schema ──────────────────────────────────────────
-  const serviceJsonLd = {
+  // ── JSON-LD: Local Guide WebPage schema (buyer-inspection/{city} owns "home inspection {city}") ──
+  const cityGuideJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": `https://www.fhinspectionsatl.com/service-areas/${slug}#service`,
-    "name": `Home Inspection in ${cityName}, GA`,
-    "url": `https://www.fhinspectionsatl.com/service-areas/${slug}`,
-    "serviceType": "Home Inspection",
-    "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": `${SITE_URL}/#business`,
-      "name": "Foresight Home Inspections, LLC",
-      "image": "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
-      "telephone": "+1-678-480-2110",
-      "email": "inspect@foresightcmi.com",
-      "priceRange": "$295 - $985",
-      "hasMap": "https://maps.google.com/?cid=10862078652033010531",
-      "sameAs": [
-        "https://maps.google.com/?cid=10862078652033010531",
-        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/",
-        "https://www.youtube.com/@fhinspectionsatl",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1816 South Deshon Road",
-        "addressLocality": "Lithonia",
-        "addressRegion": "GA",
-        "postalCode": "30058",
-        "addressCountry": "US"
-      }
-    },
-    "areaServed": {
+    "@type": "WebPage",
+    "@id": `${SITE_URL}/service-areas/${slug}#webpage`,
+    "name": `${cityName}, GA Home Inspection Local Guide`,
+    "url": `${SITE_URL}/service-areas/${slug}`,
+    "dateModified": "2026-12-08",
+    "isPartOf": { "@id": `${SITE_URL}/#website` },
+    "about": {
       "@type": "City",
       "name": cityName,
       ...(profile?.wikidataUri ? { "sameAs": profile.wikidataUri } : {}),
@@ -225,16 +201,19 @@ export default async function CityPage({ params }) {
         }
       }
     },
+    "publisher": { "@id": `${SITE_URL}/#business` },
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": [".city-bluf-summary", ".county-bluf-summary", ".bluf-faq-answer"]
     },
-    "hasOfferCatalog": {
+    "mainEntity": {
       "@type": "OfferCatalog",
-      "name": `Home Inspection Services in ${cityName}`,
+      "name": `${cityName}, GA Home Inspection Pricing Reference`,
+      "url": `${SITE_URL}/services/buyer-inspection/${slug}`,
       "itemListElement": [
         {
           "@type": "Offer",
+          "url": `${SITE_URL}/services/buyer-inspection/${slug}`,
           "price": "345.00",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -248,11 +227,13 @@ export default async function CityPage({ params }) {
           "validFrom": "2026-01-01",
           "itemOffered": {
             "@type": "Service",
-            "name": "Buyer's Home Inspection"
+            "name": `Buyer Home Inspection in ${cityName}, GA`,
+            "url": `${SITE_URL}/services/buyer-inspection/${slug}`
           }
         },
         {
           "@type": "Offer",
+          "url": `${SITE_URL}/services/pre-listing-inspection/${slug}`,
           "price": "345.00",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -266,11 +247,13 @@ export default async function CityPage({ params }) {
           "validFrom": "2026-01-01",
           "itemOffered": {
             "@type": "Service",
-            "name": "Pre-Listing Inspection"
+            "name": `Pre-Listing Inspection in ${cityName}, GA`,
+            "url": `${SITE_URL}/services/pre-listing-inspection/${slug}`
           }
         },
         {
           "@type": "Offer",
+          "url": `${SITE_URL}/services/11-month-warranty-inspection/${slug}`,
           "price": "345.00",
           "priceCurrency": "USD",
           "priceSpecification": {
@@ -284,70 +267,13 @@ export default async function CityPage({ params }) {
           "validFrom": "2026-01-01",
           "itemOffered": {
             "@type": "Service",
-            "name": "11-Month Warranty Inspection"
+            "name": `11-Month Warranty Inspection in ${cityName}, GA`,
+            "url": `${SITE_URL}/services/11-month-warranty-inspection/${slug}`
           }
         }
       ]
     }
   };
-
-  // ── JSON-LD: Product schema for Google Organic Review Stars ───────────
-  const productJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "@id": `https://www.fhinspectionsatl.com/service-areas/${slug}#package`,
-    "name": `Two-Inspector Home Inspection Package - ${cityName}, GA`,
-    "description": `Two certified inspectors on every job led by a Certified Master Inspector®. Includes complimentary high-resolution infrared thermal imaging, 4K roof drone scans, and $10,000 warranty in ${cityName}, GA.`,
-    "image": [
-      `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
-      `${SITE_URL}/images/luxury-home.jpg`,
-      `${SITE_URL}/images/Logopng.png`
-    ],
-    "sku": `FHI-INSPECT-${slug.toUpperCase()}`,
-    "brand": {
-      "@type": "Brand",
-      "name": "Foresight Home Inspections"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "53",
-      "bestRating": "5",
-      "worstRating": "1"
-    }
-  };
-
-  // ── JSON-LD: LocalBusiness from cities.json (aligned to canonical #business & Facebook URL) ──
-  let localBusinessJsonLd = null;
-  if (cityData?.['JSON-LD Schema']) {
-    try {
-      const parsed = JSON.parse(cityData['JSON-LD Schema']);
-      const normalizedSameAs = Array.isArray(parsed.sameAs)
-        ? [...new Set(parsed.sameAs.map(u => (/facebook\.com/i.test(u) ? 'https://www.facebook.com/fhinspectionsatl/' : u)))]
-        : parsed.sameAs;
-      localBusinessJsonLd = {
-        ...parsed,
-        "@id": `${SITE_URL}/#business`,
-        "url": SITE_URL,
-        "priceRange": "$295 - $985",
-        ...(normalizedSameAs ? { "sameAs": normalizedSameAs } : {}),
-        ...(parsed.areaServed ? {
-          "areaServed": {
-            ...parsed.areaServed,
-            ...(profile?.wikidataUri ? { "sameAs": profile.wikidataUri } : {}),
-            ...(parsed.areaServed.containedInPlace ? {
-              "containedInPlace": {
-                ...parsed.areaServed.containedInPlace,
-                ...(countyWikidataUri ? { "sameAs": countyWikidataUri } : {}),
-              }
-            } : {})
-          }
-        } : {})
-      };
-    } catch {
-      // Parsing failed — skip this schema block
-    }
-  }
 
   // ── JSON-LD: FAQPage schema ──────────────────────────────────────────
   const faqJsonLd = {
@@ -429,22 +355,12 @@ export default async function CityPage({ params }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(cityGuideJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
       />
-      {localBusinessJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd).replace(/</g, '\\u003c') }}
-        />
-      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}

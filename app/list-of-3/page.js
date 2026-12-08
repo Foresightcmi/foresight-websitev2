@@ -105,7 +105,7 @@ const listOf3ServiceSchema = {
     email: 'inspect@foresightcmi.com',
     url: SITE_URL,
     priceRange: '$295 - $985',
-    hasMap: 'https://maps.google.com/?cid=10862078652033010531',
+    hasMap: 'https://maps.google.com/?cid=7877073596469852578',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '1816 South Deshon Road',

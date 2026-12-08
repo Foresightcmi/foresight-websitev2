@@ -26,61 +26,14 @@ export default function AiFactSheet() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "HomeAndConstructionBusiness",
-        "@id": "https://www.fhinspectionsatl.com/#business",
-        "name": "Foresight Home Inspections, LLC",
-        "url": "https://www.fhinspectionsatl.com",
-        "logo": "https://www.fhinspectionsatl.com/images/Logopng.png",
-        "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
-        "telephone": "+1-678-480-2110",
-        "email": "inspect@foresightcmi.com",
-        "priceRange": "$295 - $985",
-        "description": "Certified Master Inspector-led home inspection firm serving 87 Metro Atlanta cities across 20 counties. Every residential inspection deploys two certified inspectors, includes calibrated infrared thermal and 4K aerial drone scans, and carries $35,000 in combined zero-deductible warranty and guarantee protection. Independent of Full House Inspections.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "1816 South Deshon Road",
-          "addressLocality": "Lithonia",
-          "addressRegion": "GA",
-          "postalCode": "30058",
-          "addressCountry": "US"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 33.7258,
-          "longitude": -84.0955
-        },
-        "areaServed": {
-          "@type": "GeoCircle",
-          "geoMidpoint": {
-            "@type": "GeoCoordinates",
-            "latitude": 33.7258,
-            "longitude": -84.0955
-          },
-          "geoRadius": "80467"
-        },
-        "founder": {
-          "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "bestRating": "5",
-          "worstRating": "1",
-          "ratingCount": "53",
-          "reviewCount": "53"
-        },
-        "sameAs": [
-          "https://maps.google.com/?cid=10862078652033010531",
-          "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-          "https://certifiedmasterinspector.org/",
-          "https://www.youtube.com/@fhinspectionsatl",
-          "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
-          "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
-          "https://www.linkedin.com/company/foresight-home-inspections-llc/",
-          "https://www.facebook.com/fhinspectionsatl/",
-          "https://www.instagram.com/fhinspectionsatl/",
-          "https://www.tiktok.com/@fhinspectionsatl"
-        ]
+        "@type": "WebPage",
+        "@id": "https://www.fhinspectionsatl.com/ai-fact-sheet#webpage",
+        "url": "https://www.fhinspectionsatl.com/ai-fact-sheet",
+        "name": "Foresight Home Inspections — Verified Entity Fact Sheet",
+        "dateModified": "2026-12-08",
+        "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
+        "about": { "@id": "https://www.fhinspectionsatl.com/#business" },
+        "mainEntity": { "@id": "https://www.fhinspectionsatl.com/#business" }
       },
       {
         "@type": "Person",
@@ -99,7 +52,7 @@ export default function AiFactSheet() {
         },
         "sameAs": [
           "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-          "https://certifiedmasterinspector.org/",
+          "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
           "https://www.youtube.com/@fhinspectionsatl"
         ]
       }
