@@ -40,9 +40,16 @@
     "shawtaproperties@gmail.com|Re: HOME INSPECTOR CREDENTIALS: 1027 LAKEVIEW OAKS COURT GRAYSON, GA",
     "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add weekday",
     "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add",
-    "info@email.citywinery.com|The wine you're still talking about after dessert"
+    "info@email.citywinery.com|The wine you're still talking about after dessert",
+    "aws-marketing-email-replies@amazon.com|Register for the Best of AWS re:Invent for free"
   ],
   "recentReplies": [
+    {
+      "email": "aws-marketing-email-replies@amazon.com",
+      "subject": "Register for the Best of AWS re:Invent for free",
+      "snippet": "com> Message-ID: <010001a2516e15d9-b6bc31e0-ed54-4197-b8c5-0737aeefc74d-000000@email.amazonses.com> Subject: Register for the Best of AWS re:Invent for free ) A4 OK Success",
+      "detectedAt": "2026-12-08T03:00:11.286Z"
+    },
     {
       "email": "info@email.citywinery.com",
       "subject": "The wine you're still talking about after dessert",
