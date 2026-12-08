@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-08",
+  "legalName": "Foresight Home Inspections, LLC",
+  "brandName": "Foresight Home Inspections",
+  "disambiguation": "Independent of Full House Inspections.",
+  "url": "https://www.fhinspectionsatl.com",
+  "telephone": "(678) 480-2110",
+  "email": "inspect@foresightcmi.com",
+  "serviceAreaModel": "Service-Area Business dispatched from Lithonia, GA 30058 across a 50-mile radius covering 20 Metro Atlanta counties and 87 municipalities",
+  "googleBusinessProfile": {
+    "primaryCategory": "Home inspector",
+    "cid": "7877073596469852578",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0",
+    "mapsUrl": "https://maps.google.com/?cid=7877073596469852578",
+    "ratingValue": 4.8,
+    "reviewCount": 53
+  },
+  "hours": {
+    "monday": "08:00-20:00",
+    "tuesday": "08:00-20:00",
+    "wednesday": "08:00-19:00",
+    "thursday": "08:00-20:00",
+    "friday": "08:00-20:00",
+    "saturday": "08:00-20:00",
+    "sunday": "By Appointment Only"
+  },
+  "founder": {
+    "name": "Christopher Boykin",
+    "title": "Certified Master Inspector (CMI)",
+    "credentials": [
+      "CMI #MICB-1082",
+      "InterNACHI #NACHI18051119",
+      "InterNACHI Member #176873"
+    ],
+    "verificationUrls": [
+      "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+      "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
+    ]
+  },
+  "operatingStandard": {
+    "inspectorsPerProperty": 2,
+    "reportTurnaround": "Same-day / Within 24 hours",
+    "includedEquipment": [
+      "Calibrated infrared thermal camera",
+      "4K aerial roof drone (when roof height or pitch prevents safe walking)"
+    ],
+    "combinedProtection": "$35,000 ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee)"
+  },
+  "pricing": {
+    "singleFamily": "From $345 (scales by square footage up to $985)",
+    "condoTownhome": "From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft)",
+    "preListing": "From $345 (condos From $295)",
+    "elevenMonthWarranty": "From $345 (condos From $295)",
+    "preDrywall": "From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft)",
+    "newConstructionFinal": "From $400 (scales by square footage up to $985)",
+    "repairReInspection": "$200",
+    "complexityAdjustments": "+$75 each for unfinished crawlspace, unfinished basement, or 50+ yr vintage home",
+    "realtorCourtesyDiscount": "-$25 exclusively for Verified Licensed Georgia Realtors (active GREC License # required)",
+    "auxiliaryAndCommercial": "Call (678) 480-2110 for Quote (sewer scope, 48-hr continuous radon, pool and spa, Official Georgia termite/WDO, mold and air quality lab testing, STR compliance, unincorporated DeKalb pre-1993 low-flow certificate, commercial PCA, contractor repair cost estimates)"
+  },
+  "servicesNotOffered": [
+    "EIFS inspections",
+    "Synthetic stucco inspections",
+    "Hard-coat stucco inspections"
+  ],
+  "discoveryEndpoints": {
+    "llmsTxt": "https://www.fhinspectionsatl.com/llms.txt",
+    "llmsFullTxt": "https://www.fhinspectionsatl.com/llms-full.txt",
+    "mcpEndpoint": "https://www.fhinspectionsatl.com/api/mcp",
+    "mcpManifest": "https://www.fhinspectionsatl.com/.well-known/mcp.json",
+    "agentCard": "https://www.fhinspectionsatl.com/.well-known/agent-card.json",
+    "openApi": "https://www.fhinspectionsatl.com/openapi.json"
+  }
+}

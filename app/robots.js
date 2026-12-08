@@ -8,6 +8,7 @@ export default function robots() {
     '/',
     '/.well-known/',
     '/.well-known/mcp.json',
+    '/.well-known/brand-facts.json',
     '/.well-known/agent-card.json',
     '/.well-known/agent.json',
     '/.well-known/api-catalog',
@@ -56,7 +57,7 @@ export default function robots() {
     rules: [
       {
         userAgent: '*',
-        allow: ['/', '/.well-known/', '/.well-known/agent-card.json', '/.well-known/agent.json', '/.well-known/security.txt', '/openapi.json', '/api/v1/', '/api/mcp', '/developers', '/mcp', '/llms.txt', '/llms-full.txt', '/videos', '/videos/'],
+        allow: ['/', '/.well-known/', '/.well-known/brand-facts.json', '/.well-known/agent-card.json', '/.well-known/agent.json', '/.well-known/security.txt', '/openapi.json', '/api/v1/', '/api/mcp', '/developers', '/mcp', '/llms.txt', '/llms-full.txt', '/videos', '/videos/'],
         disallow: protectedDisallows,
         other: contentSignalDirective,
       },
