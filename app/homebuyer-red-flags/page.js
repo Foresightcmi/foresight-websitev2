@@ -216,10 +216,10 @@ export default function HomebuyerRedFlagsPage() {
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.6rem' }}>
               <h2 style={{ fontSize: '1.3rem', color: '#0F172A', margin: 0, fontWeight: 800 }}>
-                What homebuying red flags should Atlanta buyers check before due diligence expires?
+                What is the biggest red flag in a home inspection?
               </h2>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, textTransform: 'uppercase', background: '#DBEAFE', color: '#1E40AF', padding: '0.2rem 0.6rem', borderRadius: '4px' }}>
-                BLUF Summary
+                Reviewed by CMI #MICB-1082
               </span>
             </div>
             <p
@@ -227,7 +227,7 @@ export default function HomebuyerRedFlagsPage() {
               className="ai-citation-bluf"
               style={{ fontSize: '1.05rem', lineHeight: 1.65, color: '#1E293B', margin: 0, fontWeight: 500 }}
             >
-              Musty crawlspaces, stair-step brick cracks, fresh ceiling patches, aging panels, grey Quest plumbing, and unverified new builds signal $1,250–$14,200+ in repairs. Foresight&rsquo;s two-inspector CMI team translates symptoms into Georgia Repair Amendment leverage from $345.
+              The biggest red flags are active water leaks, foundation movement, and unsafe electrical, such as old Federal Pacific or Zinsco panels. These cost the most to repair and can affect insurance. Most other findings are common and fixable. Your Foresight report separates safety items from routine maintenance, so you know what to ask the seller for.
             </p>
           </div>
 

@@ -450,7 +450,12 @@ export default async function ServiceHubPage({ params }) {
       "@type": "WebPage",
       "@id": `${SITE_URL}/services/${canonicalService}#webpage`,
       "url": `${SITE_URL}/services/${canonicalService}`,
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-08",
+      "reviewedBy": {
+        "@type": "Person",
+        "@id": `${SITE_URL}/#person-christopher-boykin`,
+        "name": "Christopher Boykin"
+      }
     },
     ...(serviceData.price !== 'Call for Quote' && serviceData.price.match(/\d+/) ? {
       "offers": {
@@ -572,25 +577,35 @@ export default async function ServiceHubPage({ params }) {
               <h2 style={{ fontSize: '1.15rem', color: '#0F172A', margin: 0, fontWeight: 700 }}>
                 How much does a {serviceData.name.toLowerCase()} cost in Metro Atlanta and what is included?
               </h2>
-              <span style={{ fontSize: '0.8rem', background: '#ECFDF5', color: '#065F46', border: '1px solid #A7F3D0', padding: '0.2rem 0.6rem', borderRadius: '4px', fontWeight: 600 }}>
-                Verified 2026 Standards
+              <span style={{ fontSize: '0.78rem', background: '#F8FAFC', color: '#334155', border: '1px solid #CBD5E1', padding: '0.2rem 0.6rem', borderRadius: '4px', fontWeight: 600 }}>
+                Reviewed by Christopher Boykin, CMI #MICB-1082 &bull; Updated Dec 2026
               </span>
             </div>
-            <p id="aeo-direct-answer" style={{ fontSize: '0.975rem', lineHeight: 1.65, color: '#334155', margin: '0 0 1rem 0' }}>
-              <strong>Direct Answer (BLUF):</strong>{' '}
+            <p id="aeo-direct-answer" style={{ fontSize: '0.975rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.85rem 0' }}>
               {canonicalService === 'sewer-scope-inspection' ? (
-                <>Foresight Home Inspections performs <strong>100+ foot self-leveling HD fiber-optic lateral sewer scope camera inspections</strong> across 20 Metro Atlanta counties (call <strong>(678) 480-2110</strong> for quote; standalone or bundled with full home inspections from <strong>$345</strong>). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), our camera push travels from the house cleanout to the municipal street tap or septic tank to pinpoint tree-root intrusion, cast-iron channel rot, vitrified clay offsets, Orangeburg blistering, and PVC bellies before closing—helping buyers avoid <strong>$5,000 to $25,000+</strong> in uncovered underground line excavation, with a timestamped HD video link delivered the same day.</>
+                <>Sewer scope pricing is by quote. Call <strong>(678) 480-2110</strong> and we will price it with your home inspection. A camera runs through the sewer line from the house toward the street, so you can see roots, cracks, bellies and breaks before closing. Repairs under a yard or driveway are costly, so it helps to know first.</>
               ) : canonicalService === 'radon-testing' ? (
-                <>Foresight Home Inspections conducts <strong>EPA-protocol 48-hour continuous electronic radon gas testing</strong> across North Georgia and 20 Metro Atlanta counties (call <strong>(678) 480-2110</strong> for quote; standalone or bundled with full home inspections from <strong>$345</strong>). Because Metro Atlanta sits over uranium-bearing Piedmont granite bedrock (EPA Zone 1 and Zone 2), passive charcoal canisters often miss hourly swings; our calibrated continuous electronic monitors log hourly pCi/L concentrations, barometric pressure, temperature, and tamper sensors against the <strong>4.0 pCi/L EPA action threshold</strong>, delivering a certified hourly graph report the same day retrieval finishes.</>
+                <>Radon testing is quoted by phone because it depends on the home. Call <strong>(678) 480-2110</strong> for a quote. We place a continuous monitor in the lowest livable level for 48 hours and give you an hourly report. The <a href="https://www.epa.gov/radon" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>EPA</a> and <a href="https://radon.uga.edu/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>UGA Radon Program</a> recommend fixing a home at 4.0 pCi/L or higher.</>
               ) : canonicalService === 'mold-testing' ? (
-                <>Foresight Home Inspections provides <strong>certified spore-trap indoor air quality and mold laboratory testing</strong> across 20 Metro Atlanta counties (call <strong>(678) 480-2110</strong> for quote; standalone or bundled with full home inspections from <strong>$345</strong>). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), every evaluation pairs calibrated infrared thermal moisture mapping of walls, ceilings, and crawlspaces with calibrated air cassette sampling (indoor living zones compared against an outdoor control baseline, plus optional surface swabs) analyzed by an independent accredited microbiology laboratory in <strong>24 to 48 hours</strong>—backed by up to $2,250 in mold remediation coverage within our included $10,000 Elite Master Warranty.</>
+                <>Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call <strong>(678) 480-2110</strong> for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
-                <>Foresight Home Inspections delivers <strong>ASTM E2018-15 commercial real estate due diligence inspection services and Property Condition Assessments (PCA)</strong> across 20 Metro Atlanta counties and North Georgia (call <strong>(678) 480-2110</strong> for a custom quote). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), two certified inspectors evaluate retail centers, offices, medical suites, industrial warehouses, and multi-family assets—covering thermal drone flat-roof scans, rooftop HVAC units, 3-phase electrical panels, plumbing, and ADA Title III checklists—with 1-to-5 year capital reserve tables delivered in <strong>24 to 48 hours</strong>.</>
+                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors follow ASTM E2018-15 to review flat roofs by thermal drone, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
-                <>Foresight Home Inspections performs independent <strong>11-month (eleven-month) builder warranty inspections</strong> across 20 Metro Atlanta counties starting <strong>From $345</strong> for single-family homes (Condos <strong>From $295</strong>). Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), two certified inspectors examine roof flashings via 4K drone, attic truss movement, foundation settlement, HVAC duct connections, and wall insulation voids with calibrated infrared thermal cameras—delivering a builder-portal punch list within <strong>24 hours</strong> backed by up to <strong>$35,000 in combined warranty protection</strong> ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible).</>
+                <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a townhome. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
+              ) : canonicalService === 'pre-drywall-inspection' ? (
+                <>Pre-drywall inspections with Foresight start <strong>From $275</strong>. We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, <strong>From $400</strong>.</>
+              ) : canonicalService === 'new-construction-inspection' ? (
+                <>A final new construction inspection with Foresight starts <strong>From $400</strong>. County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list.</>
+              ) : canonicalService === 'pre-listing-inspection' ? (
+                <>A pre-listing inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a condo or townhome. You get the same interactive digital report a buyer&apos;s inspector would write, before your listing goes live. That lets you fix or disclose items on your terms instead of negotiating them under a deadline.</>
+              ) : canonicalService === 'buyer-inspection' ? (
+                <>A home inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at <strong>(678) 480-2110</strong>.</>
               ) : (
-                <>Foresight Home Inspections delivers certified <strong>{serviceData.name.toLowerCase()}</strong> across 20 Metro Atlanta counties ({serviceData.price === 'Call for Quote' ? <>call <strong>(678) 480-2110</strong> for quote</> : <>starting at <strong>{serviceData.price.replace(/^From\s+/i, '')}</strong></>}). Led by board-certified Certified Master Inspector® (CMI #MICB-1082, InterNACHI #NACHI18051119) Christopher Boykin, every inspection features two certified inspectors working simultaneously, dividing structural and mechanical systems in parallel for double verification and zero solo-inspector fatigue. Reports are delivered digitally in under 24 hours backed by up to <strong>$35,000 in combined warranty protection</strong> ($10,000 Elite Master Warranty with $0 deductible + InterNACHI $25,000 Honor Guarantee).</>
+                <>Foresight quotes {serviceData.name.toLowerCase()} by phone at <strong>(678) 480-2110</strong> across 20 Metro Atlanta counties. Led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082), we schedule standalone or bundled alongside full home inspections (<strong>From $345</strong>) with interactive digital reports delivered within 24 hours.</>
               )}
+            </p>
+            <p style={{ fontSize: '0.86rem', fontStyle: 'italic', color: '#475569', margin: '0 0 0.85rem 0', paddingLeft: '0.75rem', borderLeft: '3px solid #CBD5E1' }}>
+              &ldquo;Clear documentation before your Georgia deadline closes turns repair guesswork into concrete numbers you can act on.&rdquo; &mdash; Christopher Boykin, CMI #MICB-1082
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #F1F5F9', fontSize: '0.85rem', color: '#475569' }}>
               <div><strong>Lead Credential:</strong> Certified Master Inspector® (CMI)</div>

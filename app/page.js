@@ -128,7 +128,7 @@ export default function Home() {
             "name": "How much does a certified home inspection cost in Metro Atlanta?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Foresight home inspections start at $295 for condos and townhomes, $345 for single-family homes (Buyer, Pre-Listing, and 11-Month Builder Warranty), $275 for Phase 1 Pre-Drywall, and $400 for Final New Construction. Auxiliary diagnostics—including certified mold and indoor air quality lab testing, 48-hour continuous electronic radon testing, fiber-optic sewer scope camera inspections, swimming pool and spa evaluations, and official termite/WDO clearance letters—are custom-quoted directly by our office at (678) 480-2110."
+              "text": "A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110."
             }
           },
           {
@@ -359,8 +359,11 @@ export default function Home() {
             <h2 style={{ fontSize: '1.05rem', color: 'var(--color-gold)', margin: '0 0 0.4rem', fontWeight: 700 }}>
               What does a certified two-inspector home inspection cost in Atlanta, GA?
             </h2>
-            <p id="aeo-direct-answer" style={{ fontSize: '0.92rem', color: '#E2E8F0', lineHeight: 1.55, margin: 0 }}>
-              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) is Atlanta&apos;s 4.8★ home inspection firm, deploying <strong>two certified inspectors</strong> on every job from $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong> ($0 deductible).
+            <p id="aeo-direct-answer" style={{ fontSize: '0.95rem', color: '#E2E8F0', lineHeight: 1.6, margin: '0 0 0.5rem' }}>
+              A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
+            </p>
+            <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0 }}>
+              Led by Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) &bull; &ldquo;Two inspectors give every roof, crawlspace, and electrical panel focused attention before your Georgia due diligence deadline closes.&rdquo;
             </p>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '1.25rem', textAlign: 'center' }}>

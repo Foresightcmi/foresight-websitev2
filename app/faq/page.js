@@ -42,7 +42,7 @@ export default function FAQPage() {
     {
       category: 'Pricing & Booking',
       questions: [
-        { q: 'How much does a home inspection cost in Atlanta?', a: 'Single-family home inspections start at $345+ and condos/townhomes start at $295+ based on square footage. Call (678) 480-2110 for a quote on specialty add-on services (sewer scope, radon, pool, termite, mold/air quality).' },
+        { q: 'How much does a home inspection cost in Atlanta?', a: 'A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.' },
         { q: 'How do I book an inspection?', a: 'Calculate an instant quote and schedule 24/7 online at https://www.fhinspectionsatl.com/quote, or call (678) 480-2110.' },
         { q: 'Do you offer flat-rate pricing?', a: 'Yes, transparent flat-rate base inspection pricing based on sq ft and property age. Use our /quote calculator for an instant quote.' },
         { q: 'Can I get an itemized contractor repair cost estimate for my inspection report?', a: 'Standard Georgia home inspections are strictly diagnostic evaluations per InterNACHI Standards of Practice (inspectors do not provide repair pricing by default). However, if you choose, Foresight provides an optional Itemized Contractor Repair Cost Estimate calibrated using regional Metro Atlanta contractor trade data and formatted for standard Georgia repair amendment negotiations. Call (678) 480-2110 for a quote.' },
@@ -92,7 +92,7 @@ export default function FAQPage() {
   };
 
   return (
-    <main>
+    <div className="faq-page-shell">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       
       {/* Hero Section */}
@@ -225,6 +225,6 @@ export default function FAQPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

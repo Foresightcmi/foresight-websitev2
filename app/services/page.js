@@ -280,7 +280,7 @@ export default function Services() {
     "serviceType": "Home Inspection",
     "speakable": {
       "@type": "SpeakableSpecification",
-      "cssSelector": ["#services-aeo-summary", ".speakable-answer"]
+      "cssSelector": ["#aeo-direct-answer", ".speakable-answer"]
     },
     "provider": {
       "@type": "HomeAndConstructionBusiness",
@@ -439,8 +439,8 @@ export default function Services() {
           <p style={{ color: '#F1F5F9', maxWidth: '700px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             Transparent pricing based on actual square footage. We provide Certified Master Inspector®-led inspections with thermal imaging included, plus a full range of specialty assessments. All inspections are conducted to InterNACHI Standards of Practice.
           </p>
-          <p id="services-aeo-summary" style={{ color: '#E2E8F0', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.025rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            A certified home inspection in Metro Atlanta starts at $345 for single-family homes ($295 for condos) and includes two certified inspectors, infrared thermal imaging, 4K aerial drone scans, and the $10,000 Elite Master Inspection Warranty at no extra cost.
+          <p id="aeo-direct-answer" style={{ color: '#E2E8F0', maxWidth: '720px', margin: '1rem auto 0', fontSize: '1.025rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
+            A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
           </p>
         </div>
       </section>

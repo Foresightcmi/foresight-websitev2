@@ -286,9 +286,25 @@ export default async function ServiceVideoWatchPage({ params }) {
           <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 800, lineHeight: 1.2, color: '#FFFFFF', margin: '0 0 0.85rem 0' }}>
             {video.title}
           </h1>
-          <p style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.65, margin: 0 }}>
+          <p style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.65, margin: '0 0 1rem 0' }}>
             {video.description}
           </p>
+          {video.serviceHref && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center' }}>
+              <Link
+                href={video.serviceHref}
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', background: 'var(--color-gold)', color: '#0F172A', padding: '0.55rem 1.1rem', borderRadius: '8px', fontWeight: 700, fontSize: '0.9rem', textDecoration: 'none' }}
+              >
+                Full {video.shortTitle} Service Hub &rarr;
+              </Link>
+              <Link
+                href="/quote"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', border: '1px solid rgba(255,255,255,0.3)', color: '#F8FAFC', padding: '0.55rem 1.05rem', borderRadius: '8px', fontWeight: 600, fontSize: '0.9rem', textDecoration: 'none' }}
+              >
+                Instant Quote Calculator
+              </Link>
+            </div>
+          )}
         </header>
 
         {/* Primary Dedicated Watch Page Video Player */}

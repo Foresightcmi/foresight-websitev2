@@ -26,8 +26,8 @@
         "a": "If testing reveals average radon levels at or above 4.0 pCi/L, an active soil depressurization radon mitigation system can be installed by a certified specialist. The inspection report provides the exact evidence needed to negotiate a seller repair credit or mitigation system installation before closing."
       },
       {
-        "q": "How do I schedule radon testing in {city}, GA?",
-        "a": "Call our office at (678) 480-2110 for a custom quote and to coordinate 48-hour continuous electronic radon testing in {city} alongside your home inspection. Every evaluation includes an hourly EPA pCi/L graph and 24-hour digital reporting."
+        "q": "How much does radon testing cost in {city}, GA?",
+        "a": "Radon testing is quoted by phone because it depends on the home. Call (678) 480-2110 for a quote. We place a continuous monitor in the lowest livable level for 48 hours and give you an hourly report. The EPA recommends fixing a home when radon reads 4.0 pCi/L or higher."
       }
     ],
     "riskContext": "Radon levels in Georgia can spike unexpectedly during heavy rainfall and winter heating seasons when soil gases are drawn upward into living spaces.",
@@ -96,8 +96,8 @@
         "a": "You receive a comprehensive written report with exact distance markers for any defects, plus a shareable link to the full HD video recording to share directly with your realtor and plumbers for repair estimates."
       },
       {
-        "q": "How much does a sewer camera scope cost in {city}, GA?",
-        "a": "Call our office at (678) 480-2110 for a direct quote on our sewer scope camera evaluation in {city}, which includes the complete 100+ foot HD video inspection from cleanout to municipal main, defect distance mapping, and 24-hour digital report."
+        "q": "How much does a sewer scope inspection cost in {city}, GA?",
+        "a": "Sewer scope pricing is by quote. Call (678) 480-2110 and we will price it with your home inspection. A camera runs through the sewer line from the house toward the street, so you can see roots, cracks, bellies and breaks before closing. Repairs under a yard or driveway are costly, so it helps to know first."
       }
     ],
     "riskContext": "Homes built prior to 1985 in {city} often contain aging cast iron or clay tile sewer pipes that are reaching the end of their functional lifespan.",
@@ -131,8 +131,8 @@
         "a": "Yes. Our reports are formatted specifically as clear, builder-ready punch lists complete with high-resolution photos, thermal images, and exact technical descriptions that project managers accept without dispute."
       },
       {
-        "q": "How much is a new build inspection in {city}, GA?",
-        "a": "New construction final phase inspections in {city} start From $400 for single-family homes (From $275 for pre-drywall framing inspections). Every final inspection includes two certified inspectors, infrared thermal imaging, 4K drone roof scanning, and up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, vs. the $10,000 cap offered by national competitors)."
+        "q": "How much is a home inspection for new construction in {city}, GA?",
+        "a": "A final new construction inspection with Foresight starts From $400. County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list."
       }
     ],
     "riskContext": "Rapid development in {city} often results in unsealed roof penetration flashings, missing attic baffles, and improper grading that directs rainwater toward fresh foundations.",
@@ -197,8 +197,8 @@
         "a": "Yes. Homes listed with a clean, transparent inspection report in {city} experience fewer contract cancellations, faster closing times, and fewer price re-negotiations."
       },
       {
-        "q": "How much is a pre-listing seller inspection in {city}, GA?",
-        "a": "Pre-listing seller inspections start From $295 for condos and From $345 for single-family homes in {city} based on square footage, including thermal imaging and full digital reports within 24 hours."
+        "q": "How much does a pre-listing inspection cost in {city}, GA?",
+        "a": "A pre-listing inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. You get the same interactive digital report a buyer's inspector would write, before your listing goes live. That lets you fix or disclose items on your terms instead of negotiating them under a deadline."
       },
       {
         "q": "Can I share Foresight's pre-listing report with potential buyers in {city}?",
@@ -213,7 +213,7 @@
     "slug": "buyer-inspection",
     "name": "Buyer Home Inspection",
     "metaTitle": "4.8★ Home Inspection {city}, GA | From $345 (2-CMI)",
-    "metaDescription": "4.8★ Certified Master Inspector (CMI) home inspection in {city}, GA From $345 (Condos From $295). 2 inspectors, free thermal, 4K drone & same-day report.",
+    "metaDescription": "Certified Master Inspector (CMI) home inspection in {city}, GA From $345 (condos From $295). 2 inspectors, free thermal & 4K drone, 24-hr report.",
     "price": "From $345",
     "priceDetails": "Condos From $295 | Single Family Homes From $345 based on square footage",
     "icon": "🏡",
@@ -225,7 +225,7 @@
     "faqs": [
       {
         "q": "How much does a home inspection cost in {city}, GA?",
-        "a": "A certified home inspection in {city}, GA starts at $295 for condos and townhomes and $345 for single-family homes based on square footage. Every inspection includes two certified home inspectors on site, calibrated infrared thermal imaging, 4K drone roof photography, same-day digital report delivery, and $35,000 in combined warranty and guarantee protection."
+        "a": "A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110."
       },
       {
         "q": "Why do you send two certified home inspectors to every home inspection in {city}?",
@@ -238,6 +238,10 @@
       {
         "q": "How fast do I receive my {city} home inspection report?",
         "a": "We guarantee digital delivery within 24 hours of inspection completion (often same-day evening). Our interactive Digital Repair Request Builder allows you and your realtor to create a formal Georgia Repair Amendment in minutes."
+      },
+      {
+        "q": "How long does a home inspection take in {city}, GA?",
+        "a": "It depends on the size, age and condition of the home. Foresight sends two inspectors who work at the same time, one on the exterior, roof and structure, one on the interior systems. You get the interactive digital report the same day, always within 24 hours, which keeps a Georgia due diligence clock on track."
       }
     ],
     "riskContext": "Georgia does not license home inspectors. Hiring an unvetted solo inspector puts your earnest money and due diligence deposit at severe risk.",
@@ -248,7 +252,7 @@
     "slug": "commercial-property-inspection",
     "name": "Commercial Property Inspection",
     "metaTitle": "4.8★ Commercial Inspection {city}, GA | ASTM PCA",
-    "metaDescription": "4.8★ ASTM E2018 commercial property condition assessments in {city}, GA — Call (678) 480-2110 for Quote. 2-inspector CMI team, thermal drone roof & HVAC check.",
+    "metaDescription": "ASTM E2018-15 commercial building inspections & PCA in {city}, GA. 2-inspector CMI team, flat-roof thermal drone & HVAC checks. Call (678) 480-2110.",
     "price": "Call for Quote",
     "priceDetails": "Custom quote based on square footage, use type, and mechanical complexity — Call (678) 480-2110 for Quote",
     "icon": "🏢",
@@ -299,7 +303,7 @@
       },
       {
         "q": "How much does a pre-drywall inspection cost in {city}, GA?",
-        "a": "Independent pre-drywall framing inspections in {city}, GA follow a simple 2-tier schedule: From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft. Every pre-drywall evaluation dispatches two certified inspectors led by Certified Master Inspector Christopher Boykin and includes a builder-ready punch list delivered within 24 hours."
+        "a": "Pre-drywall inspections with Foresight start From $275. We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, From $400."
       },
       {
         "q": "Will the builder allow an independent inspector for pre-drywall in {city}?",
@@ -365,7 +369,7 @@
     "slug": "mold-testing",
     "name": "Mold & Air Quality Inspection",
     "metaTitle": "4.8★ Mold Inspection & Air Testing {city}, GA",
-    "metaDescription": "4.8★ Certified mold inspection, mold testing & indoor air quality testing services in {city}, GA. 3 spore-trap air samples + accredited lab! Call (678) 480-2110.",
+    "metaDescription": "Mold & indoor air quality testing in {city}, GA. Spore-trap air samples + accredited lab results in 24-48 hrs. Call (678) 480-2110 for a quote.",
     "price": "Call for Quote",
     "priceDetails": "Call (678) 480-2110 for a quote on calibrated spore-trap air samples (indoor living zones vs outdoor control baseline) + independent accredited lab report",
     "icon": "🧫",
@@ -388,8 +392,8 @@
         "a": "Samples are sent to an independent accredited laboratory with full analytical results and interpretation reports returned within 2 to 3 business days (rush 24-hour service available)."
       },
       {
-        "q": "How much does mold testing cost in {city}, GA?",
-        "a": "Call our office at (678) 480-2110 for a custom quote on professional mold and air quality testing in {city}. Our testing includes calibrated spore-trap air samples (interior living zones tested against an outdoor control baseline), infrared thermal moisture mapping, and full accredited independent microbiology laboratory analysis delivered within 24 to 48 hours."
+        "q": "How much does a mold inspection cost in {city}, GA?",
+        "a": "Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call (678) 480-2110 for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air."
       }
     ],
     "riskContext": "Over 60% of vented Georgia crawlspaces exceed the 19% wood moisture threshold required for active fungal growth and spore transmission into living areas.",

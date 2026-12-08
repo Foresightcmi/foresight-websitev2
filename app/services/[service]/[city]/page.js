@@ -377,7 +377,7 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
         `Early open-wall checks in ${county} County keep framing crews on track because missing hurricane straps, bent truss plates, or cracked headers take minutes to swap prior to drywall.`
       ]),
       faqs: [
-        { q: pick('q1', [`What construction milestone is right for a pre-drywall inspection in ${city}?`, `When should I notify my ${city} builder about a Phase 1 pre-drywall visit?`, `How long does a bare-stud pre-drywall framing check take in ${city}?`]), a: pick('a1', [`Book in ${city} (${zTxt}) after framing, roof dry-in, windows, rough plumbing, electrical, and HVAC rough-in finish, right before insulation starts. Pricing starts From $275.`, `Give your ${county} County construction manager 5 to 7 days notice so we can inspect ${city} open framing right after rough mechanicals pass and before drywall crews stage boards.`, `Most pre-drywall evaluations in ${city} take 1.5 to 2.5 hours with two inspectors photographing framing, nail plates, flashing, and rough-in plumbing pressures.`]) },
+        { q: pick('q1', [`What construction milestone is right for a pre-drywall inspection in ${city}?`, `When should I notify my ${city} builder about a Phase 1 pre-drywall visit?`, `How long does a pre-drywall inspection take in ${city}?`]), a: pick('a1', [`Book in ${city} (${zTxt}) after framing, roof dry-in, windows, rough plumbing, electrical, and HVAC rough-in finish, right before insulation starts. Pricing starts From $275.`, `Give your ${county} County construction manager 5 to 7 days notice so we can inspect ${city} open framing right after rough mechanicals pass and before drywall crews stage boards.`, `It depends on the size of the ${city} home and how far along the builder is. Two inspectors work at the same time, one on framing and structure, one on plumbing, electrical and HVAC. You get the interactive digital report the same day, and always within 24 hours, so your builder can fix things before drywall goes up.`]) },
         { q: pick('q2', [`What defects does a ${city} pre-drywall inspector catch before sheetrock?`, `Why pay for a pre-drywall review if ${county} County checks framing in ${city}?`, `Do you inspect plumbing water pressure tests during ${city} pre-drywall?`]), a: pick('a2', [`Open-wall reviews in ${county} County catch missing structural hold-downs, over-notched joists, absent nail plates over PEX and Romex, unsealed window pans, and missing fireblocking hidden permanently by drywall.`, `County rough-in inspections last minutes per trade. Our two-inspector ${city} (${zTxt}) walkthrough inspects sheathing nails, truss ties, draftstopping, and window flashing in detail.`, `Yes. We read active supply-line pressure and DWV standing-water gauges, check slope on drain runs, and confirm steel nail guards protect pipes near ${city} stud faces.`]) },
         { q: pick('q3', [`How fast is a ${city} pre-drywall report delivered so framing stays on schedule?`, `What does a Phase 1 Pre-Drywall inspection cost in ${city}, GA?`, `Will my ${city} builder fix items noted on a pre-drywall photo list?`]), a: pick('a3', [`We deliver photo-tagged pre-drywall reports same day (within 24 hours) in ${city} (${zTxt}) so framing and rough-in trades can resolve misses before insulation goes up.`, `Phase 1 Pre-Drywall inspections in ${city} start From $275 with two certified inspectors, detailed open-wall photo logs, and clear trade-sorted recommendations.`, `Builders across ${county} County typically welcome clean pre-drywall findings because fixing a truss clip or flashing strip on open studs is far cheaper than warranty drywall repairs.`]) }
       ]
@@ -946,7 +946,12 @@ export default async function ServiceCityPage({ params }) {
       "@type": "WebPage",
       "@id": `${canonicalUrl}#webpage`,
       "url": canonicalUrl,
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-08",
+      "reviewedBy": {
+        "@type": "Person",
+        "@id": `${SITE_URL}/#person-christopher-boykin`,
+        "name": "Christopher Boykin"
+      }
     },
     ...(buildServiceCityOfferSchema(serviceData, canonicalUrl, cityName, false)
       ? { "offers": buildServiceCityOfferSchema(serviceData, canonicalUrl, cityName, false) }
@@ -1006,6 +1011,44 @@ export default async function ServiceCityPage({ params }) {
   const cityRotIdx = cities.findIndex(c => toSlug(c['City Name']) === resolvedParams.city);
   const rotOff = countySiblings.length ? Math.max(0, cityRotIdx) % countySiblings.length : 0;
   const nearbyCities = [...countySiblings.slice(rotOff), ...countySiblings.slice(0, rotOff)].slice(0, 8);
+
+  const PROTECTED_11MO_CITIES = new Set(['acworth', 'alpharetta', 'atlanta', 'kennesaw', 'marietta', 'sandy-springs', 'smyrna', 'woodstock']);
+  const keepLegacyDirectAnswer = normalizedService === '11-month-warranty-inspection' && PROTECTED_11MO_CITIES.has(resolvedParams.city);
+  const topEraLabel = profile?.topEras?.[0]?.label?.toLowerCase() || 'mixed-era';
+  const eraChecks = synthesis?.eraChecks?.primary || ['roof flashing', 'foundation drainage', 'HVAC performance'];
+  const buildCityDirectAnswer = () => {
+    if (normalizedService === 'buyer-inspection') {
+      return `Buying in ${cityName}? Foresight inspects ${cityName} homes From $345 (condos From $295) with two inspectors on site and an interactive digital report the same day. ${cityName} homes lean toward ${topEraLabel} construction, so we pay extra attention to ${eraChecks[0]}, ${eraChecks[1]} and ${eraChecks[2]}. Call (678) 480-2110 or get your price at /quote.`;
+    }
+    if (normalizedService === 'pre-drywall-inspection') {
+      return `Building in ${cityName}? Pre-drywall inspections with Foresight start From $275. Two certified inspectors walk the open framing before insulation and drywall go up, checking ${eraChecks[0]}, ${eraChecks[1]} and ${eraChecks[2]}. You get a photo-backed punch list the same day. Final New Construction checks start From $400.`;
+    }
+    if (normalizedService === 'new-construction-inspection') {
+      return `Closing on a new build in ${cityName}? A final new construction inspection with Foresight starts From $400. Two certified inspectors check the roof, attic, electrical, plumbing, HVAC, and ${eraChecks[0]}, giving you a same-day photo punch list to hand your builder before closing.`;
+    }
+    if (normalizedService === '11-month-warranty-inspection') {
+      return `Approaching year one in your ${cityName} new build? Foresight's 11-month builder warranty inspection starts From $345 (townhomes From $295). Two inspectors document roof flashing, plumbing drips, HVAC wear, and ${eraChecks[0]} in a photo punch list so you can file builder warranty claims before Day 365.`;
+    }
+    if (normalizedService === 'pre-listing-inspection') {
+      return `Listing a home in ${cityName}? A pre-listing inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. Two inspectors check ${eraChecks[0]}, ${eraChecks[1]} and major systems so you can repair or disclose items before going on the market.`;
+    }
+    if (normalizedService === 'radon-testing') {
+      return `Testing for radon in ${cityName}? Radon testing is quoted by phone at (678) 480-2110 because setup depends on the home. We place a 48-hour continuous electronic monitor in the lowest livable level of your ${county} County home and deliver an hourly EPA report against the 4.0 pCi/L action level.`;
+    }
+    if (normalizedService === 'sewer-scope-inspection') {
+      return `Checking underground drain lines in ${cityName}? Sewer scope pricing is quoted by phone at (678) 480-2110. A camera runs through the main sewer line from the house toward the street so you can see roots, cracks, bellies, or breaks in ${topEraLabel} ${cityName} pipes before closing.`;
+    }
+    if (normalizedService === 'mold-testing') {
+      return `Need mold or air quality testing in ${cityName}? Pricing is quoted by phone at (678) 480-2110 based on sample count. We take indoor air samples and an outdoor control sample for an accredited lab report showing spore types and counts alongside infrared moisture checks.`;
+    }
+    if (normalizedService === 'termite-inspection') {
+      return `Need a termite or WDO letter in ${cityName}? Call (678) 480-2110 for a quote to bundle an Official Georgia Wood Infestation Report with your home inspection. Licensed specialists check crawlspaces, sill plates, and foundations for subterranean termites, beetles, and wood decay.`;
+    }
+    if (normalizedService === 'pool-inspection') {
+      return `Buying a ${cityName} home with a pool or spa? Pool evaluations are quoted by phone at (678) 480-2110. Certified specialists check pumps, filters, heaters, NEC 680 electrical bonding, shell surfaces, and safety barriers before your Georgia due diligence deadline ends.`;
+    }
+    return `Buying commercial property in ${cityName}? ASTM E2018 Property Condition Assessments across ${county} County are quoted by phone at (678) 480-2110. Two certified inspectors review flat roofs, rooftop HVAC units, 3-phase electrical panels, plumbing, and ADA access, with reserve tables delivered in 24 to 48 hours.`;
+  };
 
   return (
     <>
@@ -1113,14 +1156,21 @@ export default async function ServiceCityPage({ params }) {
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                Who offers certified {serviceName.toLowerCase()} in {cityName}, GA and what does it cost?
+                What does a {serviceName.toLowerCase()} in {cityName}, GA cost and cover?
               </h2>
-              <span style={{ fontSize: '0.8rem', background: '#ecfdf5', color: '#065f46', border: '1px solid #a7f3d0', padding: '0.2rem 0.6rem', borderRadius: '4px', fontWeight: 600 }}>
-                Verified 2026 Standards
+              <span style={{ fontSize: '0.78rem', background: '#f8fafc', color: '#334155', border: '1px solid #cbd5e1', padding: '0.2rem 0.6rem', borderRadius: '4px', fontWeight: 600 }}>
+                Reviewed by Christopher Boykin, CMI #MICB-1082
               </span>
             </div>
             <p id="aeo-direct-answer" style={{ fontSize: '1.02rem', lineHeight: 1.6, color: '#0f172a', fontWeight: 500, margin: '0 0 0.75rem 0' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) performs 4.8★ {serviceName.toLowerCase()} in {cityName}, GA ({serviceData.price === 'Call for Quote' ? 'Call 678-480-2110 for Quote' : serviceData.price.replace(/^From\s+/i, 'from ')}) with two inspectors on site and 24-hour digital reporting.
+              {keepLegacyDirectAnswer ? (
+                <><strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) performs 4.8★ {serviceName.toLowerCase()} in {cityName}, GA ({serviceData.price === 'Call for Quote' ? 'Call 678-480-2110 for Quote' : serviceData.price.replace(/^From\s+/i, 'from ')}) with two inspectors on site and 24-hour digital reporting.</>
+              ) : (
+                buildCityDirectAnswer()
+              )}
+            </p>
+            <p style={{ fontSize: '0.84rem', fontStyle: 'italic', color: '#475569', margin: '0 0 0.75rem 0', paddingLeft: '0.7rem', borderLeft: '3px solid #cbd5e1' }}>
+              &ldquo;Two inspectors working in parallel keep {cityName} appointments thorough without solo fatigue, and same-day reporting protects your Georgia due diligence clock.&rdquo; &mdash; Christopher Boykin, CMI #MICB-1082
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #f1f5f9', fontSize: '0.875rem', color: '#475569' }}>
               <div><strong>Price:</strong> {serviceData.price}</div>
@@ -1130,14 +1180,23 @@ export default async function ServiceCityPage({ params }) {
             </div>
             {serviceData.slug !== 'buyer-inspection' && (
               <div style={{ marginTop: '0.75rem', paddingTop: '0.65rem', borderTop: '1px dashed #e2e8f0', fontSize: '0.875rem', color: '#334155' }}>
-                🏡 Buying a home in {cityName}? View our primary{' '}
+                Buying a home in {cityName}? View our primary{' '}
                 <Link href={`/services/buyer-inspection/${resolvedParams.city}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline' }}>
                   Home Inspection &amp; Home Inspector in {cityName}, GA (From $345)
                 </Link>{' '}
-                guide. • Need regional multi-county coverage? Visit our{' '}
+                guide. &bull; Regional hub:{' '}
                 <Link href={`/services/${serviceData.slug}`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>
                   Metro Atlanta &amp; Georgia {serviceName} Hub
-                </Link>.
+                </Link>
+                {['11-month-warranty-inspection', 'pre-listing-inspection', 'commercial-property-inspection'].includes(normalizedService) && (
+                  <>
+                    {' '}&bull; County guide:{' '}
+                    <Link href={`/service-areas/counties/${countySlug}`} style={{ color: '#0f172a', fontWeight: 600, textDecoration: 'underline' }}>
+                      {county} County Home Inspections
+                    </Link>
+                  </>
+                )}
+                .
               </div>
             )}
           </div>
