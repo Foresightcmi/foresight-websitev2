@@ -363,7 +363,7 @@ export default function Home() {
               A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
             </p>
             <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0 }}>
-              Led by Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) &bull; &ldquo;Two inspectors give every roof, crawlspace, and electrical panel focused attention before your Georgia due diligence deadline closes.&rdquo;
+              Led by Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) &bull; Two inspectors give every roof, crawlspace, and electrical panel focused attention before your Georgia due diligence deadline closes.
             </p>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: '1.25rem', textAlign: 'center' }}>

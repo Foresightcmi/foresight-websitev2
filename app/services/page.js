@@ -283,28 +283,7 @@ export default function Services() {
       "cssSelector": ["#aeo-direct-answer", ".speakable-answer"]
     },
     "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": "https://www.fhinspectionsatl.com/#business",
-      "name": "Foresight Home Inspections, LLC",
-      "image": "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
-      "telephone": "+1-678-480-2110",
-      "email": "inspect@foresightcmi.com",
-      "priceRange": "$295 - $985",
-      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
-      "sameAs": [
-        "https://maps.google.com/?cid=7877073596469852578",
-        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1816 South Deshon Road",
-        "addressLocality": "Lithonia",
-        "addressRegion": "GA",
-        "postalCode": "30058",
-        "addressCountry": "US"
-      }
+      "@id": "https://www.fhinspectionsatl.com/#business"
     },
     "areaServed": {
       "@type": "GeoCircle",

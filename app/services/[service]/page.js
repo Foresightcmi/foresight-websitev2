@@ -416,35 +416,7 @@ export default async function ServiceHubPage({ params }) {
       "cssSelector": ["#aeo-direct-answer", "h1"]
     },
     "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": `${SITE_URL}/#business`,
-      "name": "Foresight Home Inspections, LLC",
-      "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
-      "telephone": "+1-678-480-2110",
-      "email": "inspect@foresightcmi.com",
-      "url": SITE_URL,
-      "priceRange": "$295 - $985",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1816 South Deshon Road",
-        "addressLocality": "Lithonia",
-        "addressRegion": "GA",
-        "postalCode": "30058",
-        "addressCountry": "US"
-      },
-      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
-      "sameAs": [
-        "https://maps.google.com/?cid=7877073596469852578",
-        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
-        "https://www.youtube.com/@fhinspectionsatl",
-        "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
-        "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/",
-        "https://www.facebook.com/fhinspectionsatl/",
-        "https://www.instagram.com/fhinspectionsatl/",
-        "https://www.tiktok.com/@fhinspectionsatl"
-      ]
+      "@id": `${SITE_URL}/#business`
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
@@ -607,8 +579,8 @@ export default async function ServiceHubPage({ params }) {
                 <>Foresight quotes {serviceData.name.toLowerCase()} by phone at <strong>(678) 480-2110</strong> across 20 Metro Atlanta counties. Led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082), we schedule standalone or bundled alongside full home inspections (<strong>From $345</strong>) with interactive digital reports delivered within 24 hours.</>
               )}
             </p>
-            <p style={{ fontSize: '0.86rem', fontStyle: 'italic', color: '#475569', margin: '0 0 0.85rem 0', paddingLeft: '0.75rem', borderLeft: '3px solid #CBD5E1' }}>
-              &ldquo;Clear documentation before your Georgia deadline closes turns repair guesswork into concrete numbers you can act on.&rdquo; &mdash; Christopher Boykin, CMI #MICB-1082
+            <p style={{ fontSize: '0.86rem', color: '#475569', margin: '0 0 0.85rem 0', paddingLeft: '0.75rem', borderLeft: '3px solid #CBD5E1' }}>
+              Clear photo documentation before your Georgia deadline closes turns repair guesswork into concrete numbers you can act on.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #F1F5F9', fontSize: '0.85rem', color: '#475569' }}>
               <div><strong>Lead Credential:</strong> Certified Master Inspector® (CMI)</div>

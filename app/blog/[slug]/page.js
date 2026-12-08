@@ -92,15 +92,7 @@ export default async function BlogPost({ params }) {
         ]
       },
       "publisher": {
-        "@type": "HomeAndConstructionBusiness",
-        "@id": "https://www.fhinspectionsatl.com/#business",
-        "name": "Foresight Home Inspections, LLC",
-        "url": "https://www.fhinspectionsatl.com",
-        "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.fhinspectionsatl.com/images/Logopng.png"
-        }
+        "@id": "https://www.fhinspectionsatl.com/#business"
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -180,9 +172,7 @@ export default async function BlogPost({ params }) {
         ]
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "Foresight Home Inspections, LLC",
-        "url": "https://www.fhinspectionsatl.com"
+        "@id": "https://www.fhinspectionsatl.com/#business"
       },
       "temporalCoverage": post.dataset.temporalCoverage || "2026",
       "spatialCoverage": {

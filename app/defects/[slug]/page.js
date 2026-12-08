@@ -123,14 +123,7 @@ export default async function DefectPage({ params }) {
       "sameAs": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873"
     },
     "publisher": {
-      "@type": "Organization",
-      "@id": `${SITE_URL}/#business`,
-      "name": "Foresight Home Inspections, LLC",
-      "url": SITE_URL,
-      "logo": {
-        "@type": "ImageObject",
-        "url": `${SITE_URL}/images/Logopng.png`
-      }
+      "@id": `${SITE_URL}/#business`
     }
   };
 

@@ -896,34 +896,7 @@ export default async function ServiceCityPage({ params }) {
       "cssSelector": ["#aeo-direct-answer", "h1"]
     },
     "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": `${SITE_URL}/#business`,
-      "name": "Foresight Home Inspections, LLC",
-      "image": "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
-      "telephone": "+1-678-480-2110",
-      "email": "inspect@foresightcmi.com",
-      "priceRange": "$295 - $985",
-      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
-      "sameAs": [
-        "https://maps.google.com/?cid=7877073596469852578",
-        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
-        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
-        "https://www.youtube.com/@fhinspectionsatl",
-        "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
-        "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
-        "https://www.linkedin.com/company/foresight-home-inspections-llc/",
-        "https://www.facebook.com/fhinspectionsatl/",
-        "https://www.instagram.com/fhinspectionsatl/",
-        "https://www.tiktok.com/@fhinspectionsatl"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "1816 South Deshon Road",
-        "addressLocality": "Lithonia",
-        "addressRegion": "GA",
-        "postalCode": "30058",
-        "addressCountry": "US"
-      }
+      "@id": `${SITE_URL}/#business`
     },
     "areaServed": {
       "@type": "City",
@@ -1019,7 +992,11 @@ export default async function ServiceCityPage({ params }) {
   const eraChecks = synthesis?.eraChecks?.primary || ['roof flashing', 'foundation drainage', 'HVAC performance'];
   const buildCityDirectAnswer = () => {
     if (normalizedService === 'buyer-inspection') {
-      return `Buying in ${cityName}? Foresight inspects ${cityName} homes From $345 (condos From $295) with two inspectors on site and an interactive digital report the same day. ${cityName} homes lean toward ${topEraLabel} construction, so we pay extra attention to ${eraChecks[0]}, ${eraChecks[1]} and ${eraChecks[2]}. Call (678) 480-2110 or get your price at /quote.`;
+      return (
+        <>
+          Buying in {cityName}? Foresight inspects {cityName} homes From $345 (condos From $295) with two inspectors on site and an interactive digital report the same day. {cityName} homes lean toward {topEraLabel} construction, so we pay extra attention to {eraChecks[0]}, {eraChecks[1]} and {eraChecks[2]}. Call (678) 480-2110 or check your price with our <Link href="/quote" style={{ color: 'var(--color-red)', textDecoration: 'underline', fontWeight: 600 }}>online quote calculator</Link>.
+        </>
+      );
     }
     if (normalizedService === 'pre-drywall-inspection') {
       return `Building in ${cityName}? Pre-drywall inspections with Foresight start From $275. Two certified inspectors walk the open framing before insulation and drywall go up, checking ${eraChecks[0]}, ${eraChecks[1]} and ${eraChecks[2]}. You get a photo-backed punch list the same day. Final New Construction checks start From $400.`;
@@ -1172,8 +1149,8 @@ export default async function ServiceCityPage({ params }) {
                 buildCityDirectAnswer()
               )}
             </p>
-            <p style={{ fontSize: '0.84rem', fontStyle: 'italic', color: '#475569', margin: '0 0 0.75rem 0', paddingLeft: '0.7rem', borderLeft: '3px solid #cbd5e1' }}>
-              &ldquo;Two inspectors working in parallel keep {cityName} appointments thorough without solo fatigue, and same-day reporting protects your Georgia due diligence clock.&rdquo; &mdash; Christopher Boykin, CMI #MICB-1082
+            <p style={{ fontSize: '0.84rem', color: '#475569', margin: '0 0 0.75rem 0', paddingLeft: '0.7rem', borderLeft: '3px solid #cbd5e1' }}>
+              Two inspectors working in parallel keep {cityName} appointments thorough without solo fatigue, and same-day reporting protects your Georgia due diligence clock.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #f1f5f9', fontSize: '0.875rem', color: '#475569' }}>
               <div><strong>Price:</strong> {serviceData.price}</div>
