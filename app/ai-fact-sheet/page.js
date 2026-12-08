@@ -243,6 +243,7 @@ export default function AiFactSheet() {
                 <Link href="/neighborhoods" style={{ color: '#38bdf8', textDecoration: 'none' }}>Metro Neighborhoods</Link>
                 <Link href="/realtors" style={{ color: '#38bdf8', textDecoration: 'none' }}>Realtor Partners</Link>
                 <Link href="/llms.txt" style={{ color: '#38bdf8', textDecoration: 'none' }}>llms.txt</Link>
+                <a href="https://www.facebook.com/fhinspectionsatl/" target="_blank" rel="noopener noreferrer" style={{ color: '#38bdf8', textDecoration: 'none' }}>Facebook</a>
               </p>
             </div>
             <Link

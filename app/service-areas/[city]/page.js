@@ -179,6 +179,7 @@ export default async function CityPage({ params }) {
     "@id": `${SITE_URL}/service-areas/${slug}#webpage`,
     "name": `${cityName}, GA Home Inspection Local Guide`,
     "url": `${SITE_URL}/service-areas/${slug}`,
+    "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
     "dateModified": "2026-12-08",
     "isPartOf": { "@id": `${SITE_URL}/#website` },
     "about": {

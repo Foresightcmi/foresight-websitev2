@@ -325,7 +325,7 @@ check(
     /dual/i.test(chrisCode) &&
     hasEqualOpticalCmiCpi &&
     hasUnmodifiedLogo &&
-    !chrisCode.includes('certifiedmasterinspector.org/verify/christopher-boykin') &&
+    !/certifiedmasterinspector\.org\/verify\/christopher-boykin(?!-5981)/.test(chrisCode) &&
     aboutPage.content.includes('/about/christopher-boykin'),
   `exists=${chrisBio.exists}, equal110vs110=${hasEqualOpticalCmiCpi}, unmodifiedLogo=${hasUnmodifiedLogo}`
 );
@@ -400,7 +400,7 @@ const missingInLlms = [...NEW_ROUTES, '/neighborhoods', ...hoods.map((h) => `/ne
   (r) => !llmsFile.content.includes(r)
 );
 const missingInFactSheet = [...NEW_ROUTES, '/neighborhoods'].filter((r) => !factSheetFile.content.includes(r));
-const factSheetBrokenVerify = factSheetFile.content.includes('certifiedmasterinspector.org/verify/christopher-boykin');
+const factSheetBrokenVerify = /certifiedmasterinspector\.org\/verify\/christopher-boykin(?!-5981)/.test(factSheetFile.content);
 const factSheetFbOk = factSheetFile.content.includes('https://www.facebook.com/fhinspectionsatl/');
 const llmsNoBold = llmsFile.content.replace(/\*\*[^*\n]+\*\*/g, '');
 const llmsHasStrayAsterisk = llmsNoBold.includes('*');
