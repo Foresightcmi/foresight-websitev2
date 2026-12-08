@@ -242,6 +242,10 @@
       {
         "q": "How long does a home inspection take in {city}, GA?",
         "a": "It depends on the size, age and condition of the home. Foresight sends two inspectors who work at the same time, one on the exterior, roof and structure, one on the interior systems. You get the interactive digital report the same day, always within 24 hours, which keeps a Georgia due diligence clock on track."
+      },
+      {
+        "q": "Do you offer pre-offer walkthrough inspections in {city}, GA?",
+        "a": "Yes. When multiple buyers are competing on a {city} home, Foresight offers focused pre-offer walkthroughs quoted by phone at (678) 480-2110 to check major visible systems before you submit an offer. A full two-inspector home inspection (From $345) is still recommended once you go under contract."
       }
     ],
     "riskContext": "Georgia does not license home inspectors. Hiring an unvetted solo inspector puts your earnest money and due diligence deposit at severe risk.",

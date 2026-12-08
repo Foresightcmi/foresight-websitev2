@@ -558,7 +558,7 @@ export default async function ServiceHubPage({ params }) {
             </div>
             <p id="aeo-direct-answer" style={{ fontSize: '0.975rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.85rem 0' }}>
               {canonicalService === 'sewer-scope-inspection' ? (
-                <>Sewer scope pricing is by quote. Call <strong>(678) 480-2110</strong> and we will price it with your home inspection. A camera runs through the sewer line from the house toward the street, so you can see roots, cracks, bellies and breaks before closing. Repairs under a yard or driveway are costly, so it helps to know first.</>
+                <>Sewer scope pricing is by quote. Call <strong>(678) 480-2110</strong> and we will price it with your home inspection. A 200-foot self-leveling HD fiber-optic camera runs from the cleanout toward the street main, recording roots, cracks, bellies, and breaks with distance markers before closing.</>
               ) : canonicalService === 'radon-testing' ? (
                 <>Radon testing is quoted by phone because it depends on the home. Call <strong>(678) 480-2110</strong> for a quote. We place a continuous monitor in the lowest livable level for 48 hours and give you an hourly report. The <a href="https://www.epa.gov/radon" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>EPA</a> and <a href="https://radon.uga.edu/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>UGA Radon Program</a> recommend fixing a home at 4.0 pCi/L or higher.</>
               ) : canonicalService === 'mold-testing' ? (

@@ -100,13 +100,10 @@ export default function robots() {
       },
       {
         userAgent: [
-          'AhrefsBot',
-          'SemrushBot',
           'DotBot',
           'MJ12bot',
           'PetalBot',
           'Bytespider',
-          'DataForSeoBot',
           'CCBot',
           'BLEXBot',
           'YandexBot',

@@ -1317,6 +1317,74 @@
           "title": "How Much Does a Home Inspection Cost in Georgia?"
         }
       ]
+    },
+    {
+      "slug": "is-a-pre-offer-home-inspection-worth-it",
+      "colonyId": "due-diligence-contract",
+      "question": "Is a Pre-Offer Walkthrough Inspection Worth It in Atlanta?",
+      "metaTitle": "Pre-Offer Home Inspection Atlanta GA | Buyer Guide",
+      "metaDescription": "Competing on an Atlanta home? Learn how a focused pre-offer walkthrough spots major visible risks before bidding, quoted at (678) 480-2110.",
+      "shortAnswer": "Yes, when multiple buyers are bidding on the same Metro Atlanta home. Foresight offers focused pre-offer walkthroughs quoted by phone at (678) 480-2110 to check major visible systems like the roof, panel, HVAC, and foundation before you make an offer. Once under contract, a full two-inspector home inspection starts From $345.",
+      "detailedAnalysis": [
+        {
+          "heading": "When a Pre-Offer Walkthrough Makes Sense",
+          "body": "In competitive Metro Atlanta neighborhoods, buyers sometimes weigh shorter due diligence windows or waived inspection contingencies. A pre-offer walkthrough looks at major visible structural, roof, electrical, plumbing, and HVAC items before you sign an offer."
+        },
+        {
+          "heading": "Why You Still Want a Full Inspection Under Contract",
+          "body": "Because a pre-offer walkthrough stays within showing limits, it cannot replace full thermal, attic, and crawlspace testing. Whenever your contract includes Georgia due diligence, book a full two-inspector home inspection (From $345) to document repair items with full warranty protection."
+        }
+      ],
+      "moneyPageTarget": {
+        "url": "/quote",
+        "name": "Atlanta Instant Home Inspection Quote",
+        "anchorText": "Check Inspection Availability & Pricing",
+        "callout": "Check pricing or call (678) 480-2110 to schedule a pre-offer walkthrough or full inspection."
+      },
+      "topicalBridges": [
+        {
+          "slug": "how-much-does-a-home-inspection-cost-in-georgia",
+          "title": "How Much Does a Home Inspection Cost in Georgia?"
+        },
+        {
+          "slug": "what-is-the-biggest-red-flag-in-a-home-inspection",
+          "title": "What Is the Biggest Red Flag in a Home Inspection?"
+        }
+      ]
+    },
+    {
+      "slug": "what-camera-is-used-for-a-sewer-scope-inspection",
+      "colonyId": "environmental-sewer-radon",
+      "question": "What Camera Equipment Is Used for a Sewer Scope Inspection?",
+      "metaTitle": "Sewer Scope Camera Equipment & HD Video | Atlanta Guide",
+      "metaDescription": "Foresight uses a 200-foot self-leveling HD fiber-optic sewer camera with digital distance markers across Metro Atlanta. Call (678) 480-2110.",
+      "shortAnswer": "Foresight uses a 200-foot rigid push-rod fiber-optic HD camera with a self-leveling head and digital distance counter. It runs from your sewer cleanout to the street main or septic inlet, recording tree roots, pipe bellies, cracks, and offsets on shareable HD video. Call (678) 480-2110 for a quote.",
+      "detailedAnalysis": [
+        {
+          "heading": "Why Self-Leveling HD Video and Distance Counters Matter",
+          "body": "A self-leveling camera head keeps the image upright through bends, while the digital distance counter marks the exact footage to any blockage or break. That footage gives plumbers an exact repair location before anyone digs up a yard or driveway."
+        },
+        {
+          "heading": "Old Clay, Cast Iron, and New Construction Lines",
+          "body": "In established Atlanta neighborhoods, mature trees frequently push roots into clay and cast iron laterals. On new construction homes, grading equipment and construction debris can crush or block PVC drain lines before closing."
+        }
+      ],
+      "moneyPageTarget": {
+        "url": "/services/sewer-scope-inspection",
+        "name": "Atlanta HD Sewer Scope Inspection",
+        "anchorText": "Explore Metro Atlanta Sewer Scope Inspections",
+        "callout": "Bundle a 200-foot HD sewer scope with your inspection by calling (678) 480-2110."
+      },
+      "topicalBridges": [
+        {
+          "slug": "is-a-sewer-scope-inspection-worth-it",
+          "title": "Is a Sewer Scope Inspection Worth It?"
+        },
+        {
+          "slug": "what-is-the-biggest-red-flag-in-a-home-inspection",
+          "title": "What Is the Biggest Red Flag in a Home Inspection?"
+        }
+      ]
     }
   ]
 }

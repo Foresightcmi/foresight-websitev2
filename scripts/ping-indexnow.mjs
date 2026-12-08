@@ -40,9 +40,14 @@ async function main() {
 
   urls.push(
     `${SITE_URL}/ai-fact-sheet`,
+    `${SITE_URL}/.well-known/brand-facts.json`,
     `${SITE_URL}/llms.txt`,
     `${SITE_URL}/llms-full.txt`,
+    `${SITE_URL}/quote`,
+    `${SITE_URL}/defects`,
+    `${SITE_URL}/defects/stucco-eifs-moisture-inspection`,
     `${SITE_URL}/blog`,
+    `${SITE_URL}/blog/home-inspection-cost-atlanta-2026-guide`,
     `${SITE_URL}/services`,
     `${SITE_URL}/services/municipal-rehab-inspections`,
     `${SITE_URL}/service-areas`,
@@ -53,6 +58,18 @@ async function main() {
     `${SITE_URL}/privacy`,
     `${SITE_URL}/terms`
   );
+
+  // Add all canonical service hubs and Atlanta commercial pages
+  const servicesFile = path.join(__dirname, '..', 'data', 'services-pseo.json');
+  if (fs.existsSync(servicesFile)) {
+    const svcs = JSON.parse(fs.readFileSync(servicesFile, 'utf8'));
+    for (const s of svcs) {
+      if (s && s.slug) {
+        urls.push(`${SITE_URL}/services/${s.slug}`);
+        urls.push(`${SITE_URL}/services/${s.slug}/atlanta`);
+      }
+    }
+  }
 
   // Add all 26 SEO Colony FAQ guides
   const colonyFile = path.join(__dirname, '..', 'data', 'seo-colony-matrix.json');
