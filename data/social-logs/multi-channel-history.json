@@ -320,5 +320,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/quote"
+  },
+  {
+    "postId": 8,
+    "title": "Concealed Electrical Hazards in Cosmetic Flipped Homes",
+    "publishedAt": "2026-12-08T05:19:32.561Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/quote"
   }
 ]
