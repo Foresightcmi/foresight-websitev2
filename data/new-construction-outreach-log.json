@@ -910,5 +910,45 @@
     "messageId": "<6a7918f5-8edf-275c-8f55-1679a15e1d08@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852014.html",
     "sentAt": "2026-12-08T14:44:02.806Z"
+  },
+  {
+    "recordId": "NC-7809381",
+    "address": "135 Oak Leaf Trail, Milton, GA 30004",
+    "recipient": "bill.tracy@llaneco.com",
+    "messageId": "<f750c7d5-6f1c-fbc6-1421-3b9d421a798b@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7809381.html",
+    "sentAt": "2026-12-09T20:09:05.098Z"
+  },
+  {
+    "recordId": "NC-7841885",
+    "address": "5195 Reece Run, Cumming, GA 30041",
+    "recipient": "sarah.prejeant@llaneco.com",
+    "messageId": "<0751bbc6-c4e0-2388-fdce-48bdf4ed31bf@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7841885.html",
+    "sentAt": "2026-12-09T20:09:27.078Z"
+  },
+  {
+    "recordId": "NC-7868911",
+    "address": "5420 Mossback Ridge, Cumming, GA 30040",
+    "recipient": "kgideon@empirecommunities.com",
+    "messageId": "<13c34b9c-51e8-2a85-76e3-a3dfac8e4215@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7868911.html",
+    "sentAt": "2026-12-09T20:09:47.541Z"
+  },
+  {
+    "recordId": "NC-7868979",
+    "address": "496 Burroughs Street SE 322, Atlanta, GA 30315",
+    "recipient": "eperryman@empirehomes.com",
+    "messageId": "<a3b95e71-882a-ed1c-48df-cafe04436a43@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7868979.html",
+    "sentAt": "2026-12-09T20:10:07.559Z"
+  },
+  {
+    "recordId": "NC-7870905",
+    "address": "2198 Wexford Drive 33, Brookhaven, GA 30319",
+    "recipient": "tbernstein@empirecommunities.com",
+    "messageId": "<fcd85a07-af32-3ca7-9bca-edba9e484e72@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870905.html",
+    "sentAt": "2026-12-09T20:10:28.437Z"
   }
 ]

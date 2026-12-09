@@ -38160,5 +38160,55 @@
     "city": "Dallas",
     "email": "pauline@jsateam.com",
     "timestamp": "2026-12-09T20:06:50.184Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7828070_christine.harvey@orchard.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Christine Harvey",
+    "brokerage": "Orchard Brokerage LLC",
+    "address": "5062 Kathryn Glen Drive",
+    "city": "Acworth",
+    "email": "christine.harvey@orchard.com",
+    "timestamp": "2026-12-09T20:31:35.591Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7820276_adriana.herrera@ourmethod.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Adriana Herrera",
+    "brokerage": "Method Real Estate Advisors",
+    "address": "414 Charles Place",
+    "city": "Roswell",
+    "email": "adriana.herrera@ourmethod.com",
+    "timestamp": "2026-12-09T20:31:55.951Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10902146_mehbsomar@bellsouth.net",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Mehbs Omar",
+    "brokerage": "Drake Realty of Greater Atlanta",
+    "address": "3355 Finneydale CT S",
+    "city": "Macon",
+    "email": "mehbsomar@bellsouth.net",
+    "timestamp": "2026-12-09T20:32:15.451Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10902126_sgross@gonorton.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Sue Gross",
+    "brokerage": "The Norton Agency",
+    "address": "1760 Valley RD NE",
+    "city": "Gainesville",
+    "email": "sgross@gonorton.com",
+    "timestamp": "2026-12-09T20:32:34.929Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10874227_dawnnorton@bellsouth.net",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Call Agent",
+    "brokerage": "Carousel Properties, LLC",
+    "address": "321 W Bonnell ST",
+    "city": "Oxford",
+    "email": "dawnnorton@bellsouth.net",
+    "timestamp": "2026-12-09T20:32:55.335Z"
   }
 ]
