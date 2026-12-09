@@ -330,5 +330,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/quote"
+  },
+  {
+    "postId": 9,
+    "title": "Realtor VIP Due Diligence & Repair Negotiation Leverage",
+    "publishedAt": "2026-12-09T02:01:21.568Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/realtors"
   }
 ]

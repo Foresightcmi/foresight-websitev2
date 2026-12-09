@@ -1,54 +1,50 @@
-# 🚀 Foresight LinkedIn Growth Engine: Post #8
+# 🚀 Foresight LinkedIn Growth Engine: Post #9
 
-**Schedule Slot:** Wednesday - Deposit (The Flipped Electrical Enemy) (10:00 AM Weekday Cadence)  
+**Schedule Slot:** Thursday - Deposit (The Sewer Collapse Enemy) (10:00 AM Weekday Cadence)  
 **Strategy Type:** DEPOSIT (4:1 Value Deposit (Against The Enemy))  
-**Topic:** Atlanta Electrical & Thermal Home Inspection: Bootleg Grounds in Flipped Kitchens  
-**Image Asset:** `https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg`  
-**Generated At:** 2026-12-08T05:19:32.592Z  
+**Topic:** Atlanta Sewer Scope Inspection (Call for Quote): Crushed Sewer Line Under Tree Roots  
+**Image Asset:** `https://www.fhinspectionsatl.com/images/crawlspace-inspection.webp`  
+**Generated At:** 2026-12-09T02:01:21.599Z  
 
 ---
 
 ## 📱 Mobile Above-The-Fold Preview (Before "...see more")
 ```text
-Atlanta Electrical & Thermal Home Inspection: A brand new kitchen with designer matte black outlets hid a 120V shock hazard.
+Atlanta Sewer Scope Inspection (Call for Quote): The toilets flushed perfectly during the open house, but the main line was crushed.
 
-Everything looked straight out of an Architectural Digest spread.
-
-Th... [see more]
+The seller checked 'No Known Plumbing Defects' on the disclos... [see more]
 ```
 
 ---
 
 ## ✍️ Full Post Text (Copy & Paste to LinkedIn)
 ```text
-Atlanta Electrical & Thermal Home Inspection: A brand new kitchen with designer matte black outlets hid a 120V shock hazard.
+Atlanta Sewer Scope Inspection (Call for Quote): The toilets flushed perfectly during the open house, but the main line was crushed.
 
-Everything looked straight out of an Architectural Digest spread.
+The seller checked 'No Known Plumbing Defects' on the disclosure form.
 
-Then we plugged in our digital circuit analyzer.
+We ran our self-leveling HD sewer camera 65 feet down the main lateral.
 
-Every single outlet along the island had an open ground.
+At 42 feet under the front yard, the old clay pipe was completely crushed.
 
-The contractor had installed 3-prong receptacles onto 1960s ungrounded 2-wire cable.
+Mature oak tree roots had invaded the bell joint and formed a solid wooden plug.
 
-Worse, he jumped the ground screw to the neutral terminal—a bootleg ground.
+One week of regular household laundry would have flooded raw sewage across the basement.
 
-It tricks cheap plug-in testers into showing 'Correct Wiring.'
+Cost to excavate the front lawn and replace the sewer line: $9,200.
 
-But if an appliance shorts out, the metal frame becomes energized at 120 volts.
+The seller credited the full $9,200 at closing.
 
-It is an invisible shock hazard for anyone touching the sink and stove.
+A fiber-optic sewer scope inspection just saved the buyer over $8,700.
 
-Never judge electrical safety by the color of the outlet cover.
-
-Always verify with true digital metering.
+You can't see underground without optics.
 ```
 
 ---
 
 ## 💬 First Comment (Drop Immediately After Posting)
 ```text
-Full MEP forensic evaluations by Certified Master Inspectors: https://www.fhinspectionsatl.com/quote
+Add high-definition sewer scope diagnostics (Call (678) 480-2110 for a quote) to your inspection: https://www.fhinspectionsatl.com/services/sewer-scope-inspection
 ```
 
 ---
