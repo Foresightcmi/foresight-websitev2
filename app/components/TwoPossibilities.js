@@ -17,7 +17,7 @@ export default function TwoPossibilities() {
             <span style={{ color: 'var(--color-gold)' }}>Which Will You Choose for Your Investment?</span>
           </h2>
           <p style={{ color: '#94A3B8', maxWidth: '780px', margin: '0 auto', fontSize: '1.1rem', lineHeight: 1.7 }}>
-            Most homebuyers don&rsquo;t realize that <strong>Georgia does not license home inspectors</strong>. Anyone can legally inspect your home without passing an exam or proving experience. When you book an inspection in Atlanta, you are faced with two radically different possibilities.
+            Most homebuyers don&rsquo;t realize that <strong>Georgia doesn&apos;t license home inspectors</strong>. Anyone can legally inspect a house without passing a state exam. When you book an inspection in Metro Atlanta, you&apos;re really choosing between two very different experiences.
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export default function TwoPossibilities() {
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: '#EF4444', fontWeight: 800, fontSize: '1.1rem', lineHeight: 1 }}>✗</span>
                   <div>
-                    <strong style={{ color: '#FFFFFF' }}>Slow 48–72 Hour Turnaround:</strong> Burns 2 to 3 days of your strict 5–7 day Georgia Due Diligence period waiting on a PDF, eliminating your leverage to negotiate repair credits.
+                    <strong style={{ color: '#FFFFFF' }}>Slow 48–72 Hour Turnaround:</strong> You lose 2 to 3 days of your 5-to-10 day Georgia due diligence window waiting on a PDF, leaving less time to negotiate repair credits.
                   </div>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
@@ -84,7 +84,7 @@ export default function TwoPossibilities() {
                 Board-Certified Master Inspector &bull; Dual Team
               </h3>
               <p style={{ color: '#E2E8F0', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '1.5rem', borderBottom: '1px solid rgba(212, 175, 55, 0.25)', paddingBottom: '1rem' }}>
-                Led by Christopher Boykin, CMI®—the top 1% of the industry nationwide—backed by two certified inspectors and up to $35,000 in warranty and guarantee protection.
+                Led by Christopher Boykin, CMI® (top 1% to 3% nationwide), with two certified inspectors on every home and up to $35,000 in combined protection.
               </p>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '1rem', fontSize: '0.92rem', color: '#F1F5F9' }}>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
@@ -102,13 +102,13 @@ export default function TwoPossibilities() {
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: '#22C55E', fontWeight: 800, fontSize: '1.1rem', lineHeight: 1 }}>✓</span>
                   <div>
-                    <strong style={{ color: '#FFFFFF' }}>infrared thermal Thermal &amp; 4K Drone Included:</strong> State-of-the-art thermal imaging reveals hidden moisture, missing insulation, and hot circuits. 4K aerial drones safely evaluation steep roof planes and chimney flashings at no extra charge.
+                    <strong style={{ color: '#FFFFFF' }}>Calibrated Infrared Thermal &amp; 4K Drone Included:</strong> Infrared thermal cameras spot hidden leaks, missing insulation, and hot breakers. 4K drones inspect steep roofs and chimney flashings safely at no extra charge.
                   </div>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: '#22C55E', fontWeight: 800, fontSize: '1.1rem', lineHeight: 1 }}>✓</span>
                   <div>
-                    <strong style={{ color: '#FFFFFF' }}>Same-Day Delivery &amp; 1-Click GAR Repair List:</strong> Comprehensive digital reports delivered most of the time the same day (definitely within 24 hours) with 1-click Georgia repair amendment Amendment generator to lock in seller concessions fast.
+                    <strong style={{ color: '#FFFFFF' }}>Same-Day Report &amp; Digital Repair Request Builder:</strong> You&apos;ll get your interactive digital report the same day (always within 24 hours), complete with our Digital Repair Request Builder for your Georgia Repair Amendment.
                   </div>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
@@ -155,7 +155,7 @@ export default function TwoPossibilities() {
             </div>
           </div>
           <p style={{ color: '#CBD5E1', fontSize: '1rem', lineHeight: 1.7, marginBottom: '2rem' }}>
-            Because Georgia does not regulate or license home inspectors, the <strong>Certified Master Inspector® (CMI)</strong> credential is the ultimate gold standard of competence and consumer protection. Awarded exclusively by the Master Inspector Certification Board, CMI is not a beginner course or a commercial membership—it is an earned board certification held by only the top 1% to 3% of inspectors in North America.
+            Because Georgia doesn&apos;t license home inspectors, the <strong>Certified Master Inspector® (CMI)</strong> credential gives buyers a verified benchmark. Awarded by the Master Inspector Certification Board, it&apos;s not a weekend class or paid club. It&apos;s an earned board certification held by the top 1% to 3% of inspectors in North America.
           </p>
 
           <div className="grid grid-4" style={{ gap: '1.5rem' }}>
@@ -169,9 +169,9 @@ export default function TwoPossibilities() {
 
             <div style={{ background: 'rgba(255, 255, 255, 0.04)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: 'var(--radius-md)', padding: '1.5rem 1.25rem' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--color-gold)', marginBottom: '0.5rem' }}>Top 1%</div>
-              <h4 style={{ fontSize: '1.05rem', color: '#FFFFFF', marginBottom: '0.4rem', fontWeight: 700 }}>Elite National Rank</h4>
+              <h4 style={{ fontSize: '1.05rem', color: '#FFFFFF', marginBottom: '0.4rem', fontWeight: 700 }}>Top National Standing</h4>
               <p style={{ color: '#94A3B8', fontSize: '0.88rem', margin: 0, lineHeight: 1.5 }}>
-                Recognized nationwide as the best trained, most experienced inspectors in the United States and Canada.
+                Recognized nationwide among the most thoroughly trained, experienced inspectors in the U.S. and Canada.
               </p>
             </div>
 

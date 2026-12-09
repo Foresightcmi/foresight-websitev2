@@ -81,7 +81,7 @@ export default function VideosHub() {
             Foresight Field Inspections &amp; Diagnostic Videos
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#94A3B8', maxWidth: '780px', margin: '0 auto', lineHeight: 1.6 }}>
-            Watch real on-site home inspection evaluations led by Certified Master Inspector® Christopher Boykin across Metro Atlanta.
+            Want to see what happens during a real inspection before you book? Watch Certified Master Inspector® Christopher Boykin walk through Metro Atlanta homes on site.
           </p>
         </header>
 
@@ -147,7 +147,7 @@ export default function VideosHub() {
                 </Link>
               </h3>
               <p style={{ color: '#94A3B8', fontSize: '0.95rem', lineHeight: 1.6, margin: '0 0 1.25rem 0' }}>
-                Lead Certified Master Inspector® Christopher Boykin evaluates HVAC, 200A electrical distribution, crawlspace foundations, and infrared thermal scans under real field conditions.
+                Lead Certified Master Inspector® Christopher Boykin tests HVAC airflow, 200A breaker panels, crawlspace foundations, and calibrated infrared thermal scans on a real Metro Atlanta home.
               </p>
               
               <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
@@ -203,7 +203,9 @@ export default function VideosHub() {
                   />
                   <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: 'var(--color-gold)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0F172A' }}>
-                      ▶
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="#0F172A" aria-hidden="true" style={{ marginLeft: '2px' }}>
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
                     </div>
                   </div>
                   <span style={{ position: 'absolute', bottom: '8px', right: '8px', background: 'rgba(0,0,0,0.8)', color: '#FFFFFF', padding: '0.15rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: 600 }}>

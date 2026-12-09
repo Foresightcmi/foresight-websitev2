@@ -7,7 +7,7 @@ import { CHRIS_SYSTEM_INSTRUCTION, getChrisKnowledgeFallback } from '../../lib/c
 import LiveAvatar3D from './LiveAvatar3D';
 
 const AUTHENTIC_RECEPTIONIST_GREETING_AUDIO = '/audio/receptionist-greeting.mp3?v=20261002_receptionist';
-const AUTHENTIC_RECEPTIONIST_GREETING_TEXT = "Hello, and welcome to Foresight Home Inspections! I'm your virtual concierge and receptionist for Christopher Boykin and our inspection team. Are you looking to schedule an inspection, calculate an instant price quote, or do you have questions about a home in Metro Atlanta?";
+const AUTHENTIC_RECEPTIONIST_GREETING_TEXT = "Hi, welcome to Foresight Home Inspections. I'm the virtual receptionist for Christopher Boykin and our Metro Atlanta inspection team. Are you looking for a quick quote, trying to book an inspection, or checking on a house?";
 
 export default function VoiceAgentModal({ isOpen, onClose }) {
   const [callState, setCallState] = useState('idle'); // 'idle' | 'listening' | 'thinking' | 'speaking'
@@ -325,7 +325,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
           });
 
           const data = await res.json();
-          const aiReply = (data.response || "I hear you loud and clear. Let's discuss that further! What property questions can I answer for you?").replace(/\*/g, '');
+          const aiReply = (data.response || "I hear you loud and clear. What property questions can I help you with?").replace(/\*/g, '');
 
           setHistory(prev => {
             const clean = prev.filter(m => !(m.role === 'assistant' && !m.content));
@@ -352,7 +352,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
           console.error('[Watchdog Recovery Failed]', rescueErr);
         }
 
-        const safeFallback = "Houses are complex systems, and I want to make sure you get the right advice. Call our office directly at 678-480-2110 or feel free to type your question below!";
+        const safeFallback = "Houses have a lot of moving parts, and I want to make sure you get the right answer. Call our office directly at 678-480-2110 or type your question below.";
         setHistory(prev => [...prev, { role: 'assistant', content: safeFallback, live: true }]);
         speakTextFallback(safeFallback);
         setCallState('idle');
@@ -621,7 +621,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
       if (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError') {
         setMicError('Microphone access was denied. Tap the lock icon in your address bar to allow microphone access, or type your question below.');
       } else {
-        setMicError('Microphone could not be opened. You can still type your questions or tap any topic below!');
+        setMicError('We couldn\'t open your microphone. You can still type your question or tap any topic below.');
       }
       setEngineMode('neural');
     }
@@ -659,7 +659,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
       const json = await res.json();
       if (json.success) {
         setLeadSubmitStatus('submitted');
-        setFormSubmissionMessage(json.message || 'Inspection request received! Christopher Boykin will reach out within 20 minutes.');
+        setFormSubmissionMessage(json.message || 'Inspection request received. Christopher Boykin will reach out within 20 minutes.');
         
         // Notify live AI model turns
         if (liveWsRef.current && liveWsRef.current.readyState === WebSocket.OPEN) {
@@ -670,7 +670,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                 turns: [{
                   role: 'user',
                   parts: [{
-                    text: `[SYSTEM NOTIFICATION: The user just submitted their inspection request via the live request card on screen! Acknowledge enthusiastically that Christopher Boykin's office has received it and will follow up within 20 minutes to solidify agreements and confirm their appointment date.]`
+                    text: `[SYSTEM NOTIFICATION: The user just submitted their inspection request via the live request card on screen. Acknowledge warmly that Christopher Boykin's office has received it and will follow up within 20 minutes to confirm their appointment date and send the agreement.]`
                   }]
                 }],
                 turnComplete: true
@@ -678,7 +678,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
             }));
           } catch (_) {}
         } else {
-          speakTextFallback("Your inspection request has been solidified! Christopher's office will reach out within 20 minutes to confirm agreements.");
+          speakTextFallback("Your inspection request is in. Christopher's office will reach out within 20 minutes to confirm your time and send the agreement.");
         }
       } else {
         setLeadSubmitStatus('error');
@@ -901,7 +901,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
           functionDeclarations: [
             {
               name: "calculate_quote",
-              description: "Calculates official Foresight inspection fee, itemized breakdown, and buyer leverage.",
+              description: "Calculates official Foresight inspection fee, itemized breakdown, and estimated repair credit potential.",
               parameters: {
                 type: "OBJECT",
                 properties: {
@@ -1338,7 +1338,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
     // 3. Browser speech recognition check
     const SpeechRecognition = typeof window !== 'undefined' && (window.SpeechRecognition || window.webkitSpeechRecognition);
     if (!SpeechRecognition) {
-      setMicError('Speech recognition is not available in this browser. Please type below or tap any question!');
+      setMicError('Speech recognition isn\'t available in this browser. Type your question below or tap any topic.');
       setCallState('idle');
       return;
     }
@@ -1516,7 +1516,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
       }
 
       const data = await res.json();
-      const aiReply = (data.response || "I hear you loud and clear. Let's discuss that further!").replace(/\*/g, '');
+      const aiReply = (data.response || "I hear you loud and clear. Tell me a bit more about the home.").replace(/\*/g, '');
 
       setHistory(prev => [...prev, { role: 'assistant', content: aiReply }]);
 
@@ -1564,7 +1564,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
         watchdogTimerRef.current = null;
       }
       console.error('Voice Assistant Query Error:', err);
-      const fallbackReply = "Houses are complex systems, and I want to make sure you get the right advice. If you need an immediate quote or want to book our two-inspector team, call us directly at 678-480-2110!";
+      const fallbackReply = "Houses have a lot of moving parts, and I want to make sure you get the right answer. Call us directly at 678-480-2110 for a quick quote or to book our two-inspector team.";
       setHistory(prev => [...prev, { role: 'assistant', content: fallbackReply }]);
       speakTextFallback(fallbackReply);
       setCallState('idle');
@@ -2474,11 +2474,11 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                 </span>
               </div>
               <p style={{ fontSize: '0.85rem', color: '#e2e8f0', margin: '0 0 10px 0', lineHeight: '1.4' }}>
-                Thank you, <strong>{bookingData.name}</strong>! We have logged your tentative inspection request. Our office will contact you at <strong>{bookingData.phone}</strong> within 20 minutes with your official appointment confirmation and inspection agreements to sign. To solidify your appointment on our master calendar, the 50% deposit along with your signed agreements are submitted after receiving our confirmation. The remaining balance is paid after on-site completion before your report is released.
+                Thanks, <strong>{bookingData.name}</strong>. We&apos;ve logged your tentative inspection request. Our office will reach out at <strong>{bookingData.phone}</strong> within 20 minutes with your confirmation and agreement. You&apos;ll pay the 50% deposit and sign after we confirm your slot, with the rest due when we finish before report release.
               </p>
               <div style={{ fontSize: '0.8rem', color: '#94A3B8', display: 'flex', flexDirection: 'column', gap: '4px', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: '8px' }}>
                 <div><strong>Address:</strong> {bookingData.address || 'Pending confirmation'}</div>
-                <div><strong>Requested Window:</strong> {bookingData.preferredDate || 'Upcoming Window'} (Sunday by appt only)</div>
+                <div><strong>Requested Window:</strong> {bookingData.preferredDate || 'Upcoming Window'} (Sunday: By Appointment Only)</div>
                 {bookingData.estimatedTotal && (
                   <div>
                     <strong>Total:</strong> ${bookingData.estimatedTotal} &nbsp;|&nbsp; 
@@ -2664,7 +2664,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
               border: '1px solid rgba(255,255,255,0.1)'
             }}
           >
-            Negotiation Leverage
+            Repair Credit Strategy
           </button>
           <button
             onClick={() => handleSendQuery("What are the official InterNACHI Standards of Practice that you inspect?")}

@@ -8,37 +8,37 @@ export default function QualityChecklist() {
     {
       id: 'cmi',
       label: 'Lead Inspector is a Certified Master Inspector® (CMI)',
-      description: 'The highest designation in North America, representing the top 2% of elite, board-verified inspectors.',
-      foresight: 'Included (Christopher Boykin is a credentialed CMI®)',
-      others: 'Not Included (Often rookie or uncertified solo operators)'
+      description: 'The highest designation in North America, earned by fewer than 3% of board-verified inspectors.',
+      foresight: 'Included (Christopher Boykin holds CMI #MICB-1082)',
+      others: 'Not Included (Often newer or uncertified solo operators)'
     },
     {
       id: 'dual',
-      label: 'Two Certified Inspectors On-Site Working in Unison',
-      description: 'Double the eyes, double the thoroughness. One focuses on systems/exterior, one on interior/details.',
-      foresight: 'Included (Two Person Inspection Team certified team physically on every job)',
-      others: 'Not Included (Solo dispatch model where one person rushes the job)'
+      label: 'Two Certified Inspectors On-Site Working Together',
+      description: 'Twice the eyes and twice the focus. One checks structure and exterior while the other tests interior systems.',
+      foresight: 'Included (Two certified inspectors physically on every home)',
+      others: 'Not Included (Solo model where one person tries to cover everything alone)'
     },
     {
       id: 'thermal',
-      label: 'Complimentary infrared thermal imaging scan Included',
-      description: 'Infrared scanning of panels, walls, and ceilings to locate active hidden water leaks and fire hazards.',
-      foresight: 'Included (Included on every inspection at $0 cost)',
-      others: 'Not Included (Charged as a $150–$250 paid add-on, or not offered)'
+      label: 'Free Calibrated Infrared Thermal Camera Scan',
+      description: 'Infrared scanning of breaker panels, walls, and ceilings to spot hidden water leaks and hot wiring.',
+      foresight: 'Included ($0 extra on every full inspection)',
+      others: 'Not Included (Often $150–$250 extra, or skipped altogether)'
     },
     {
       id: 'warranty',
-      label: 'Complimentary $10,000 Master Protection Warranty',
-      description: '$0 deductible coverage for major appliances, structure, mechanicals (HVAC/plumbing), roofs, and mold.',
-      foresight: 'Included (Elite Master-level $10,000 policy included free)',
-      others: 'Not Included (Zero warranty protection, or heavily restricted plans)'
+      label: 'Included $35,000 Combined Protection ($0 Deductible)',
+      description: 'Includes our $10,000 Elite Master Warranty (appliances, structure, mechanicals, roof, mold) plus InterNACHI\'s $25,000 Honor Guarantee.',
+      foresight: 'Included ($10,000 Elite Master Warranty + $25,000 Honor Guarantee)',
+      others: 'Not Included (Zero warranty coverage, or strict deductibles)'
     },
     {
       id: 'concierge',
-      label: 'Free White-Glove Utility Setup (Utilities Plus)',
-      description: 'A single, high-touch concierge phone call to connect power, water, gas, fiber internet, and home security.',
-      foresight: 'Included (Complimentary VIP access to Utilities Plus)',
-      others: 'Not Included (Client must coordinate and call individual utilities themselves)'
+      label: 'Free Move-In Utility Setup (Utilities Plus)',
+      description: 'One simple phone call connects power, water, gas, fiber internet, and home security before move-in day.',
+      foresight: 'Included (Free access to Utilities Plus concierge)',
+      others: 'Not Included (You call every utility company yourself)'
     },
     {
       id: 'supra',
@@ -136,7 +136,7 @@ export default function QualityChecklist() {
           <span className="badge" style={{ marginBottom: '1rem', background: 'var(--color-red-light)', color: 'var(--color-red)' }}>Consumer Protection Tool</span>
           <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Home Inspector Quality Checklist</h2>
           <p style={{ color: 'var(--color-gray-dark)', maxWidth: '750px', margin: '1rem auto 0', fontSize: '1.1rem', lineHeight: 1.6 }}>
-            Not all home inspectors are created equal. Many bargain-hunters choose cheaper, uncertified inspectors only to discover thousands in hidden defects later. Use this interactive vetting tool to compare inspectors side-by-side when shopping around.
+            Georgia doesn&apos;t license home inspectors, so experience and tools vary widely. Saving $50 upfront doesn&apos;t help if hidden defects show up after closing. Use this checklist to compare inspectors side by side before you book.
           </p>
         </div>
 
@@ -243,9 +243,9 @@ export default function QualityChecklist() {
 
         {/* CTA Block */}
         <div className="no-print" style={{ textAlign: 'center', marginTop: '4rem', padding: '3rem', background: 'var(--color-dark)', color: 'white', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-lg)' }}>
-          <h3 style={{ color: 'white', fontSize: '1.75rem', fontWeight: 800, marginBottom: '1rem' }}>Ready for the Elite Standard of Home Inspection?</h3>
+          <h3 style={{ color: 'white', fontSize: '1.75rem', fontWeight: 800, marginBottom: '1rem' }}>Ready for Two Certified Inspectors on Your Home?</h3>
           <p style={{ color: 'var(--color-gray-mid)', maxWidth: '650px', margin: '0 auto 2rem', fontSize: '1.05rem', lineHeight: 1.6 }}>
-            Don&apos;t risk your life savings or peace of mind on uncertified discount inspectors. Armed with this checklist, you can see why thousands of Georgia buyers choose Foresight!
+            Don&apos;t gamble your savings on an unverified discount inspector. Compare the checklist above and see why Metro Atlanta buyers and Realtors trust Foresight.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem' }}>

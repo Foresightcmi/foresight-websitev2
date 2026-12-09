@@ -95,15 +95,15 @@
       "question": "Can a Seller Refuse to Make Repairs During Georgia Due Diligence?",
       "metaTitle": "Can Seller Refuse Repairs in Georgia Due Diligence? | Legal Rights Guide",
       "metaDescription": "Discover seller legal obligations under Georgia GAR purchase contracts during due diligence. Learn how to handle repair refusals and protect your earnest money.",
-      "shortAnswer": "Yes, a seller can legally refuse to make any repairs requested during the Georgia due diligence period. Under standard Georgia Association of Realtors (GAR) contracts, homes are sold in as-is condition unless mutually amended. A seller has no statutory duty to negotiate or credit defects. However, if a seller refuses, the buyer holds absolute unilateral authority to terminate the purchase agreement for any reason or no reason before 11:59 PM on the final day of due diligence, recovering 100% of their earnest money without penalty.",
+      "shortAnswer": "Yes, a seller can legally refuse repairs during Georgia's due diligence period. Under standard Georgia Association of Realtors (GAR) contracts, homes sell as-is unless both sides sign an amendment. A seller doesn't have to negotiate or credit defects. If they refuse, you can still cancel the contract before 11:59 PM on the final day of due diligence and get 100% of your earnest money back.",
       "detailedAnalysis": [
         {
           "heading": "Understanding Georgia's As-Is Contract Framework",
-          "body": "Under standard Georgia real estate law and GAR Form Purchase Agreement, real property is conveyed in an as-is baseline condition. When a buyer submits an inspection report and an Amendment to Address Concerns (Georgia Repair Amendment), the seller can respond in one of three ways: accept all requests in full, provide a counterproposal with limited repairs or cash credits, or reject the request outright. A refusal does not constitute a breach of contract."
+          "body": "Under Georgia real estate law and the GAR Purchase Agreement, homes sell as-is by default. When you send an inspection report and Georgia Repair Amendment, the seller can accept everything, offer partial credits, or say no. A refusal isn't a breach of contract."
         },
         {
           "heading": "The 11:59 PM Due Diligence Deadline Rule",
-          "body": "If the seller refuses your repair requests or fails to respond before the due diligence period expires, the contract automatically converts into a binding, non-contingent purchase. To avoid losing earnest money or purchasing a compromised property, the buyer must execute a formal Notice of Termination before 11:59 PM on the exact expiration date unless an extension amendment is signed by both parties."
+          "body": "If the seller refuses your repair requests or stays silent past the deadline, the contract becomes binding. To protect your earnest money, you must deliver a written Notice of Termination before 11:59 PM on the last day unless both sides sign an extension."
         },
         {
           "heading": "Strategic Repair Prioritization: Red Flags vs Cosmetics",
@@ -149,7 +149,7 @@
           "body": "If major issues come up, such as sewer line damage or elevated radon readings, buyers can request a written Amendment to Extend Due Diligence. Sellers are not required to grant an extension, so fast reporting protects your options."
         }
       ],
-      "expertQuote": "A 7-day due diligence window passes in the blink of an eye. If your inspector takes three days to send you a report, you have lost all your negotiating leverage.",
+      "expertQuote": "A 7-day due diligence window passes fast. If an inspector takes three days to send your report, you've lost most of your negotiating power.",
       "moneyPageTarget": {
         "url": "/due-diligence",
         "name": "Georgia Due Diligence Defense System",
@@ -173,7 +173,7 @@
       "question": "What Defects Fail a Home Inspection in Georgia?",
       "metaTitle": "What Defects Fail a Home Inspection in Georgia? | Atlanta Buyer Guide",
       "metaDescription": "Technically, home inspections in Georgia are pass/fail neutral. Discover the 5 critical building safety defects that cause mortgage denial and buyer deal cancellations.",
-      "shortAnswer": "Technically, a home inspection in Georgia does not produce a pass or fail grade. An inspection is an objective, non-invasive forensic evaluation of physical condition. However, five major defect categories routinely cause transactions to fail or cause mortgage underwriting rejection: active roof and envelope leaks, structural foundation movement, obsolete electrical fire hazards (Federal Pacific/aluminum wiring), failing HVAC compressors/cracked heat exchangers, and toxic environmental hazards (radon gas exceeding 4.0 pCi/L or extensive fungal mold amplification).",
+      "shortAnswer": "A Georgia home inspection doesn't give a pass or fail grade. It's an objective, non-invasive look at the home's real condition. Still, five major defects often stall deals or trigger lender denials: active roof leaks, structural foundation movement, and fire-risk electrical panels (Federal Pacific or aluminum wiring). Cracked furnace heat exchangers, high radon (4.0+ pCi/L), or heavy mold growth also stop closings fast.",
       "detailedAnalysis": [
         {
           "heading": "The Difference Between Municipal Codes and Due Diligence Evaluations",
@@ -184,8 +184,8 @@
           "body": "1. Hydrostatic Foundation Failure: Georgia red clay expansion exerting lateral shear on basement walls.\n2. Defective Electrical Panels: Federal Pacific Stab-Lok and Zinsco breakers that fail to trip under overcurrent.\n3. Synthetic Stucco (EIFS) Moisture Trapping: Sub-surface moisture rotting exterior framing.\n4. Crushed Sewer Laterals: Root intrusion or pipe collapse beneath mature Atlanta tree canopies.\n5. Dangerous Heat Exchangers: Carbon monoxide leakage from cracked gas furnace chambers."
         },
         {
-          "heading": "How Buyers Leverage Major Defect Findings",
-          "body": "When big-ticket defects are discovered, buyers possess clear leverage to request full licensed contractor repairs, substantial closing cost credits (escrow holdbacks), or a price reduction commensurate with true repair costs."
+          "heading": "How Buyers Use Major Defect Findings in Negotiations",
+          "body": "When big-ticket defects turn up, buyers have strong grounds to ask for licensed contractor repairs, closing cost credits, or a price cut matching real repair costs."
         }
       ],
       "expertQuote": "A home doesn't fail an inspection; buyers walk away when unexpected five-figure repair bills threaten their financial security.",
@@ -212,7 +212,7 @@
       "question": "Does a Seller Have to Disclose a Prior Home Inspection Report in Georgia?",
       "metaTitle": "Does Seller Have to Disclose Prior Inspection in Georgia? | Disclosure Law",
       "metaDescription": "Learn Georgia seller disclosure laws regarding previous home inspection reports. Understand latent material defect rules and buyer protections.",
-      "shortAnswer": "In Georgia, sellers are not legally required to provide a physical copy of a prior buyer's inspection report, but they are strictly mandated by Georgia common law and the Georgia Real Estate Commission to disclose all known material latent defects. Once a seller receives an inspection report from a buyer who terminates, the seller possesses actual knowledge of those defects. Concealing known defects on subsequent Seller Property Disclosure Statements constitutes actionable legal fraud in Georgia.",
+      "shortAnswer": "In Georgia, sellers don't have to hand over a copy of a prior buyer's inspection report. However, Georgia law requires them to disclose all known material hidden defects. Once a seller sees a report from a terminated deal, they have legal knowledge of those issues. Hiding them on later disclosure forms counts as fraud in Georgia.",
       "detailedAnalysis": [
         {
           "heading": "Georgia Latent Defect Disclosure Doctrine",
@@ -329,7 +329,7 @@
       "question": "What Radon Level Requires Active Mitigation in Georgia?",
       "metaTitle": "What Radon Level Requires Mitigation in Georgia? | EPA Action Guidelines",
       "metaDescription": "Learn EPA action levels for indoor radon in Georgia. Understand the 4.0 pCi/L threshold, typical mitigation costs ($1,200-$1,800), and repair negotiations.",
-      "shortAnswer": "The EPA strictly mandates that indoor radon concentrations of 4.0 picoCuries per liter (pCi/L) or higher require active mitigation in Georgia. The EPA also recommends considering mitigation if levels test between 2.0 and 4.0 pCi/L. In Georgia real estate contracts, a verified test of 4.0 pCi/L or higher provides standard contractual grounds to request that the seller install an active sub-slab depressurization mitigation system (typically costing $1,200 to $1,800) prior to closing.",
+      "shortAnswer": "The EPA recommends fixing indoor radon anytime levels test at 4.0 picoCuries per liter (pCi/L) or higher, and considering action between 2.0 and 4.0 pCi/L. In Georgia contracts, a verified 4.0 pCi/L reading gives you solid grounds to ask the seller for an active sub-slab mitigation system ($1,200 to $1,800) before closing.",
       "detailedAnalysis": [
         {
           "heading": "Understanding Continuous Electronic CRM Testing",
@@ -337,7 +337,7 @@
         },
         {
           "heading": "How Active Sub-Slab Depressurization Works",
-          "body": "An active radon mitigation system consists of a PVC extraction pipe inserted through the concrete slab into aggregate gravel, routed outside to an inline exhaust fan that safely expels radon above the roofline before it enters living spaces."
+          "body": "An active radon system runs a PVC pipe through the slab into the gravel layer below. An outdoor fan pulls soil gas up and vents it safely above the roofline."
         },
         {
           "heading": "Negotiating Seller Remediation in Georgia",
@@ -368,11 +368,11 @@
       "question": "Can a Sewer Scope Inspection Be Done on a Slab Foundation?",
       "metaTitle": "Can Sewer Scope Be Done on a Slab Foundation? | Atlanta Plumbing Guide",
       "metaDescription": "Yes, sewer scope inspections are essential for slab homes. Discover how cameras access main waste lines through cleanouts or roof vents to spot $10k+ repairs.",
-      "shortAnswer": "Yes, a sewer scope inspection can and absolutely should be performed on homes built on concrete slab foundations. In slab-on-grade homes, inspectors access the main building drain and sewer lateral through an exterior cleanout, a pulled ground-floor toilet, or a plumbing vent stack on the roof. In fact, sewer scopes are even more critical on slab homes because defective or collapsed pipes are encased under thousands of pounds of poured concrete, turning a routine plumbing repair into a catastrophic $10,000 to $25,000 foundation excavation.",
+      "shortAnswer": "Yes, you can and should run a sewer scope on a slab home. We access the main drain through an exterior cleanout, a pulled ground-floor toilet, or a roof vent stack. Slab homes actually need this check even more, because broken pipes sit under poured concrete where repairs jump to $10,000 to $25,000.",
       "detailedAnalysis": [
         {
           "heading": "Access Points for Slab Foundation Sewer Scopes",
-          "body": "Most modern homes feature exterior 4-inch PVC cleanouts located along foundation walls. In older homes lacking accessible cleanouts, an inspector can pull a master bathroom toilet or navigate high-resolution waterproof camera fiber optics down primary roof vent stacks."
+          "body": "Most newer homes have a 4-inch PVC cleanout outside along the foundation wall. On older homes without one, we can pull a ground-floor toilet or feed the waterproof camera down a roof vent stack."
         },
         {
           "heading": "Common Slab Sewer Pipe Materials in Georgia",
@@ -407,7 +407,7 @@
       "question": "Who Is Responsible for Tree Roots in a Sewer Line in Georgia?",
       "metaTitle": "Who Is Responsible for Tree Roots in Sewer Line? | Georgia Property Law",
       "metaDescription": "Discover who pays when tree roots invade sewer lines in Georgia. Learn municipal boundaries, seller repair obligations, and buyer due diligence remedies.",
-      "shortAnswer": "In Georgia, the property owner is 100% legally responsible for all sewer pipe maintenance from the home's exterior wall all the way to the municipal tap or sewer main in the street, regardless of whose tree roots caused the blockage. When tree roots invade a sewer line during a real estate transaction, the seller is responsible for repairs if negotiated within due diligence. If the transaction closes without repair, the buyer inherits complete financial liability for trenching, hydro-jetting, or pipe lining.",
+      "shortAnswer": "In Georgia, the homeowner is legally responsible for the entire sewer line from the house wall to the city tap in the street, even if a neighbor's tree caused the roots. During due diligence, you can ask the seller to fix or credit root damage. Once you close, trenching or pipe lining becomes your bill.",
       "detailedAnalysis": [
         {
           "heading": "The Municipal Demarcation Line",
@@ -450,7 +450,7 @@
       "detailedAnalysis": [
         {
           "heading": "The Shrink-Swell Mechanics of Ultisol Soils",
-          "body": "The Piedmont region of Georgia is composed of deeply weathered Ultisol soils with high iron oxide (red clay) content. When dry, clay loses up to 30% of its volume, leaving empty voids beneath concrete footings. When saturated, it liquefies into a heavy slurry with reduced bearing capacity."
+          "body": "Georgia's Piedmont region sits on weathered Ultisol red clay rich in iron oxide. When it dries out, that clay shrinks by up to 30% and leaves voids under footings; when soaked, it turns soft and loses load support."
         },
         {
           "heading": "Hydrostatic Pressure and Foundation Deflection",
@@ -461,7 +461,7 @@
           "body": "Foresight inspectors evaluate foundation plumbness, differential floor elevation drops, and use infrared thermal imaging to detect hidden moisture intrusion behind finished basement drywall without damaging surfaces."
         }
       ],
-      "expertQuote": "Foundation stability in Georgia is 90% water management. Directing gutter downspouts 10 feet away from the foundation is the single best investment a homeowner can make to prevent $20,000 helical pier repairs.",
+      "expertQuote": "Foundation stability in Georgia is 90% water management. Routing gutter downspouts 10 feet away from your foundation is the smartest step a homeowner can take to avoid $20,000 pier repairs.",
       "moneyPageTarget": {
         "url": "/defects",
         "name": "Structural Defect Diagnostic Library",
@@ -523,7 +523,7 @@
       "colonyId": "luxury-estate-engineering",
       "question": "Do New Construction Homes in Georgia Really Need an Inspection?",
       "metaTitle": "Do New Construction Homes in Georgia Need an Inspection? | Buyer Warning",
-      "metaDescription": "Yes! Why new construction homes in Georgia require independent third-party home inspections before closing. Uncover hidden municipal code gaps and builder shortcuts.",
+      "metaDescription": "Yes. Why new construction homes in Georgia need independent third-party home inspections before closing to spot code gaps and builder shortcuts.",
       "shortAnswer": "Yes. A new home can still have missing insulation, loose connections, drainage problems and unfinished punch-list work. Your builder's team and the county sign-off do not replace an independent look. Foresight's final inspection starts From $400, and the photo-backed report is yours to give the builder before closing.",
       "detailedAnalysis": [
         {
@@ -535,7 +535,7 @@
           "body": "1. Disconnected Bath Fan Exhausts: Dumping moist air directly into closed attics causing mold.\n2. Incomplete Thermal Boundaries: Missing blown fiberglass insulation over garages and bonus rooms.\n3. Reversed Reverse Polarity: Outlets wired incorrectly by apprentice sub-contractors.\n4. Damaged Roof Shingles: Punctures caused by solar or satellite dish installers.\n5. Unsealed Exterior Penetrations: Inviting rodent and moisture entry into wall cavities."
         },
         {
-          "heading": "Leverage Before Closing vs Builder Warranty Frustration",
+          "heading": "Closing-Table Negotiating Power vs. Builder Warranty Delays",
           "body": "Before closing, the builder wants your funding and will swiftly repair items listed on your independent inspection report. After closing, you are relegated to slow builder customer service warranty portals with response times stretching months."
         }
       ],
@@ -641,7 +641,7 @@
       "question": "Is a Home Inspector Legally Liable for Missed Defects in Georgia?",
       "metaTitle": "Is Home Inspector Liable for Missed Defects in GA? | Guide",
       "metaDescription": "Learn Georgia home inspector liability laws. Understand limitation of liability clauses, state licensing gaps, and our $35,000 warranty protection guarantee.",
-      "shortAnswer": "In Georgia, holding a home inspector legally liable for missed defects is extraordinarily difficult because Georgia has zero state licensing requirements for home inspectors, and most solo inspectors include an aggressive 'Limitation of Liability' clause in their agreements capping their legal exposure to the fee paid for the inspection (e.g. $400). If an unlicensed inspector misses a $15,000 foundation failure, you cannot recover damages beyond your inspection fee. To protect consumers, Foresight provides up to $35,000 in verified warranty and InterNACHI Honor Guarantee backing.",
+      "shortAnswer": "Because Georgia doesn't license home inspectors, holding an inspector liable for missed defects is tough. Most solo contracts cap liability at the inspection fee (around $400), leaving buyers stuck if a $15,000 foundation issue is missed. That's why we back every full inspection with $35,000 in combined protection: our $10,000 Elite Master Warranty ($0 deductible) and InterNACHI's $25,000 Honor Guarantee.",
       "detailedAnalysis": [
         {
           "heading": "The Georgia Licensing Vacuum Explained",
@@ -649,11 +649,11 @@
         },
         {
           "heading": "How 'Limitation of Liability' Clauses Trap Buyers",
-          "body": "Standard inspection pre-inspection agreements contain exculpatory language stating: 'Client agrees that inspector's maximum liability for any error or omission shall be strictly limited to the amount of the inspection fee.' Georgia courts have repeatedly upheld these exculpatory contracts."
+          "body": "Standard inspection contracts often state that liability is capped at the fee you paid for the inspection. Georgia courts routinely enforce those clauses."
         },
         {
           "heading": "The Solution: $35,000 in Real Commercial Warranty Protection",
-          "body": "Because legal recourse against uninsured inspectors is virtually impossible, Foresight includes real commercial warranties with every standard inspection: (1) Our $10,000 Elite Master Warranty covering structural, mechanical, plumbing, appliances, and roof leaks ($0 deductible, 90 days), and (2) InterNACHI's $25,000 Honor Guarantee backing CMI integrity."
+          "body": "Since suing an uninsured inspector rarely works, we include real protection on every full job. You get our $10,000 Elite Master Warranty ($0 deductible, 90 days) covering structure, HVAC, plumbing, appliances, and roof leaks, plus InterNACHI's $25,000 Honor Guarantee."
         }
       ],
       "expertQuote": "Never hire an inspector who hides behind a $400 liability cap while refusing to back their work with real third-party warranty coverage.",
@@ -718,8 +718,8 @@
       "colonyId": "structural-electrical-diagnostics",
       "question": "Is a Horizontal Foundation Crack Serious in Georgia?",
       "metaTitle": "Is a Horizontal Foundation Crack Serious in Georgia? | Structural Guide",
-      "metaDescription": "Yes! Why horizontal cracks in concrete block or poured foundations indicate severe hydrostatic shear pressure in Georgia red clay. Critical structural advice.",
-      "shortAnswer": "Yes, a horizontal foundation crack in Georgia is an extremely serious structural defect that requires immediate professional evaluation. Unlike minor vertical hairline settlement cracks (which occur naturally as concrete cures), a horizontal crack across a basement masonry block or poured concrete wall indicates active lateral hydrostatic shear pressure from expanding Georgia red clay soil. This pressure is bowing the wall inward, threatening total foundation failure if not stabilized with carbon fiber straps or steel I-beams.",
+      "metaDescription": "Yes. Why horizontal cracks in block or poured foundations signal severe soil water pressure in Georgia red clay, plus what buyers should do next.",
+      "shortAnswer": "Yes, a horizontal foundation crack in Georgia is a serious structural warning sign that needs prompt evaluation. Small vertical shrinkage cracks happen as concrete cures, while a horizontal crack across block or poured walls shows heavy sideways soil and water pressure. That pressure pushes the wall inward and can lead to failure without carbon fiber straps or steel bracing.",
       "detailedAnalysis": [
         {
           "heading": "Vertical vs Horizontal vs Stair-Step Cracking",
@@ -835,7 +835,7 @@
       "question": "What Is the Digital Repair Request Builder Feature in Interactive Digital Inspection Reports?",
       "metaTitle": "What Is the Digital Repair Request Builder? | Georgia Realtor Guide",
       "metaDescription": "Learn how the interactive Digital Repair Request Builder feature transforms home inspection reports into contract-ready Georgia GAR repair amendments in one click.",
-      "shortAnswer": "The Digital Repair Request Builder is an interactive, browser-based digital tool integrated into Foresight's interactive digital report inspection reports that allows buyers and real estate agents to assemble contract-ready repair amendments in minutes. Instead of manually copying and pasting text and photos from a 60-page PDF into an email, the buyer clicks checkboxes beside defect findings, specifies whether they want repair by a licensed contractor, a monetary credit, or a price reduction, and exports a formatted PDF amendment ready for attachment to Georgia Georgia Repair Amendment.",
+      "shortAnswer": "The Digital Repair Request Builder sits right inside our interactive digital report so you and your agent can build repair requests in minutes. Instead of copying text from a 60-page PDF, you just check the boxes next to defects, pick a repair, credit, or price cut, and export a clean PDF for your Georgia Repair Amendment.",
       "detailedAnalysis": [
         {
           "heading": "Eliminating the 3-Hour Amendment Nightmare",
@@ -909,7 +909,7 @@
       "question": "Is Radon Testing Necessary in Georgia Granite Bedrock (EPA Zone 1)?",
       "metaTitle": "Radon Testing Georgia (EPA Zone 1 Granite Bedrock) | CMI Guide",
       "metaDescription": "Why 48-hour continuous electronic radon testing is critical across North Georgia EPA Zone 1 granite bedrock counties (Fulton, DeKalb, Gwinnett, Cobb).",
-      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) strongly recommends 48-hour continuous electronic radon gas monitoring across Metro Atlanta because Fulton, DeKalb, Gwinnett, Cobb, and Forsyth counties sit atop EPA Zone 1 uranium-bearing granite bedrock, where indoor radon frequently exceeds the 4.0 pCi/L EPA action threshold.",
+      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) recommends 48-hour continuous radon monitoring across Metro Atlanta. Fulton, DeKalb, Gwinnett, Cobb, and Forsyth sit on EPA Zone 1 granite bedrock, where indoor radon often tops the 4.0 pCi/L EPA action level.",
       "detailedAnalysis": [
         {
           "heading": "Why North Georgia Granite Bedrock Produces Elevated Radon Gas",
@@ -920,7 +920,7 @@
           "body": "Instead of passive charcoal canisters that can be skewed by humidity, Foresight deploys calibrated continuous electronic radon monitors that log hourly pCi/L readings, temperature, barometric pressure, and tamper flags over 48 hours."
         }
       ],
-      "expertQuote": "Every home in EPA Zone 1 North Georgia—whether basement, crawlspace, or slab-on-grade—should be tested with a 48-hour continuous electronic radon monitor during the due diligence period.",
+      "expertQuote": "Every home in EPA Zone 1 North Georgia, whether basement, crawlspace, or slab-on-grade, should be tested with a 48-hour continuous radon monitor during due diligence.",
       "moneyPageTarget": {
         "url": "/services/radon-testing",
         "name": "48-Hour Continuous Electronic Radon Testing in Metro Atlanta",
@@ -944,7 +944,7 @@
       "question": "What Does an 11-Month Builder Warranty Inspection Cover in Georgia?",
       "metaTitle": "11-Month Builder Warranty Inspection Georgia | From $345",
       "metaDescription": "What is included in an 11-month builder warranty inspection in Metro Atlanta? Two certified inspectors from $345 with thermal scans and 4K drone roof checks.",
-      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) performs 11-Month Builder Warranty Inspections across Metro Atlanta starting at $345, deploying two certified inspectors with free infrared thermal imaging and 4K aerial drones to document structural settlement, roof flashing leaks, and HVAC defects before your 1-year builder warranty expires.",
+      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) performs 11-Month Builder Warranty Inspections across Metro Atlanta starting From $345. Two certified inspectors use free infrared thermal scans and 4K roof drones to catch settling, flashing leaks, and HVAC issues before your 1-year builder warranty runs out.",
       "detailedAnalysis": [
         {
           "heading": "Why Month 10–11 Is the Final Lever Against Builder Repair Costs",
@@ -971,7 +971,7 @@
       "question": "When Do You Need an Official Georgia Termite & WDO Clearance Letter?",
       "metaTitle": "Official Georgia Termite & WDO Clearance Letter Guide (2026)",
       "metaDescription": "Everything Georgia homebuyers need to know about Official Georgia Wood Infestation Inspection Reports (WDO / termite letters) in Subterranean Termite Zone 1.",
-      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) coordinates Official Georgia Wood Destroying Organism (WDO) termite clearance inspections across Metro Atlanta (call 678-480-2110 for quote) because Georgia sits in Subterranean Termite Hazard Zone 1, where VA, FHA, and conventional lenders require an official Wood Infestation Report for closing.",
+      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) coordinates Official Georgia Wood Destroying Organism (WDO) termite clearances across Metro Atlanta (Call 678-480-2110 for Quote). Georgia sits in Subterranean Termite Hazard Zone 1, so VA, FHA, and conventional lenders routinely require an official report before closing.",
       "detailedAnalysis": [
         {
           "heading": "Subterranean Termites, Powderpost Beetles, and Wood-Decay Fungus",
@@ -998,7 +998,7 @@
       "question": "When Should Atlanta Homebuyers Order a Sewer Scope Camera Inspection?",
       "metaTitle": "Sewer Scope Camera Inspection Atlanta GA | Root & Pipe Guide",
       "metaDescription": "Why Atlanta homes built before 1995 or near mature hardwoods need an HD fiber-optic sewer scope camera inspection before the Georgia due diligence deadline.",
-      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) recommends an HD fiber-optic sewer scope camera inspection (call 678-480-2110 for quote) on any Metro Atlanta home built before 1995, properties with mature oak or pine trees, and new builds where heavy grading machinery can crush underground PVC sewer laterals.",
+      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) recommends an HD fiber-optic sewer scope (Call 678-480-2110 for Quote) on pre-1995 Metro Atlanta homes and lots with big trees. It's also smart on brand-new builds where heavy grading equipment can crush underground PVC drain pipes.",
       "detailedAnalysis": [
         {
           "heading": "Preventing $8,000 to $25,000 Underground Lateral Excavation Surprises",
@@ -1025,7 +1025,7 @@
       "question": "What Is Included in an ASTM E2018 Commercial Property Inspection in Atlanta?",
       "metaTitle": "Commercial Property Inspection Atlanta GA (ASTM E2018 PCA)",
       "metaDescription": "Foresight Home Inspections performs ASTM E2018-15 Baseline Property Condition Assessments (PCA) for retail, office, warehouse, and multi-family assets in Atlanta.",
-      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) conducts ASTM E2018-15 Commercial Property Condition Assessments (PCA) across Metro Atlanta (call 678-480-2110 for custom quote), deploying two certified inspectors with 4K aerial drones and radiometric thermal cameras to evaluate TPO/EPDM flat roofs, 3-phase electrical switchgear, RTU HVAC units, and ADA life-safety compliance.",
+      "shortAnswer": "Foresight Home Inspections, LLC (CMI #MICB-1082) conducts ASTM E2018-15 (commercial building assessment) Property Condition Assessments across Metro Atlanta (Call 678-480-2110 for Quote). Our two-inspector team uses 4K roof drones and calibrated thermal cameras to check flat TPO/EPDM roofs, 3-phase electrical gear, rooftop HVAC units, and ADA safety.",
       "detailedAnalysis": [
         {
           "heading": "Capital Expenditure (CapEx) & Immediate Repair Forecasting for Investors",

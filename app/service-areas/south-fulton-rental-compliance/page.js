@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'What is inspected during a South Fulton rental compliance evaluation?',
-    a: 'Our certified inspection verifies essential life-safety and habitability systems: roof and exterior water-tightness, foundation and structural framing stability, water heater temperature-pressure relief (T&P) discharge piping, functional heating and air conditioning (minimum 68°F winter heating capacity), electrical panel safety and GFCI outlet protection, smoke and carbon monoxide detector operation, and sanitary plumbing supply and drainage.',
+    a: 'Our certified inspection checks core life-safety and habitability systems across the property. We inspect roof and siding leaks, foundation framing, water heater T&P relief piping, heating capacity (at least 68°F in winter), electrical panels, GFCI outlets, smoke and CO alarms, and plumbing supply and drains.',
   },
   {
     q: 'How much does a South Fulton rental compliance inspection cost?',

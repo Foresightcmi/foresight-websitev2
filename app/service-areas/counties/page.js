@@ -91,7 +91,7 @@ export default function CountiesHubPage() {
             Metro Atlanta &amp; North Georgia County Inspection Directory
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#E2E8F0', lineHeight: 1.7, maxWidth: '750px', margin: '0 auto 2rem' }}>
-            Foresight Home Inspections deploys two certified inspectors on every evaluation across 20 counties in Metro Atlanta and North Georgia. Select your county below for specialized local building codes, soil considerations, and municipal guidelines.
+            We send two certified inspectors on every evaluation across 20 Metro Atlanta and North Georgia counties. Pick your county below to see local building codes, soil risks, and municipal rules.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
@@ -111,7 +111,7 @@ export default function CountiesHubPage() {
               Explore Our 20 Covered Georgia Counties
             </h2>
             <p style={{ color: '#64748B', fontSize: '1.05rem', maxWidth: '650px', margin: '0 auto' }}>
-              Each county hub details localized soil expansion risks, radon concentrations, sewer infrastructure, and municipal real estate inspection standards.
+              Each county guide covers local red-clay soil risks, radon zones, older sewer pipes, and city inspection rules.
             </p>
           </div>
 
@@ -145,7 +145,7 @@ export default function CountiesHubPage() {
                     {c.name}
                   </h3>
                   <p style={{ fontSize: '0.925rem', color: '#64748B', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                    {c.summary ? c.summary.substring(0, 110) + '...' : `Comprehensive dual-inspector coverage across all cities and communities in ${c.name}.`}
+                    {c.summary ? c.summary.substring(0, 110) + '...' : `Two-inspector home and building inspections across all cities in ${c.name}.`}
                   </p>
                 </div>
                 <div style={{ color: 'var(--color-red)', fontWeight: 700, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>

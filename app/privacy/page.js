@@ -53,7 +53,7 @@ export default function PrivacyPolicy() {
             We do not sell, trade, or rent your personal identification information to others. We may share generic aggregated demographic information not linked to any personal identification information with our business partners and trusted affiliates.
           </p>
           <p>
-            With your explicit consent (such as when signing a pre-inspection agreement), we may share your inspection report with your real estate agent or the seller's agent to facilitate your real estate transaction.
+            With your explicit consent (such as when signing a pre-inspection agreement), we may share your inspection report with your real estate agent or the seller&apos;s agent to support your real estate transaction.
           </p>
           <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>4. Data Security &amp; Report Retention</h2>
           <p>
@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
           </p>
           <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>5. Cookies, Analytics &amp; Communication Preferences</h2>
           <p>
-            Our website uses first-party session state and privacy-conscious analytics to measure page performance, instant quote calculator reliability, and user navigation across Metro Atlanta service pages. If you receive SMS or email appointment confirmations or optional post-inspection follow-ups, you may opt out at any time by replying STOP to any text message or clicking unsubscribe or replying STOP to any email.
+            Our website uses first-party session state and privacy-conscious analytics to measure page performance, instant quote calculator reliability, and navigation across Metro Atlanta service pages. If you receive SMS or email appointment confirmations or post-inspection follow-ups, you may opt out at any time by replying STOP or clicking unsubscribe.
           </p>
           <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>6. Contact Us</h2>
           <p>

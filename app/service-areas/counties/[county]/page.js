@@ -355,7 +355,7 @@ export default async function CountyPage({ params }) {
               What does a certified home inspection in {county.name}, GA include and cost?
             </h2>
             <p id="aeo-direct-answer" className="county-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) serves all of {county.name}, GA, deploying <strong>two certified inspectors</strong> on every job starting at $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong> ($0 deductible).
+              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) serves all of {county.name}, GA. We send <strong>two certified inspectors</strong> on every job starting From $345 ($295 condos) with free thermal imaging, 4K drone scans, and <strong>$35,000 protection</strong> ($0 deductible).
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(165px, 1fr))', gap: '0.65rem', fontSize: '0.84rem', color: '#475569', background: '#f1f5f9', padding: '0.8rem', borderRadius: 'var(--radius-sm)' }}>
               <div><strong>Housing Units:</strong> {synthesis ? fmtNum(synthesis.housingUnits) : 'Countywide'}</div>

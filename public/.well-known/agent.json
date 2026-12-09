@@ -1,6 +1,6 @@
 {
   "name": "Foresight Home Inspections, LLC",
-  "description": "Certified Master Inspector (CMI #MICB-1082) residential and commercial inspection agent for Metro Atlanta, GA (20 counties, 87 canonical cities, 58 neighborhood hubs). Two certified inspectors on every residential property led by Christopher Boykin, CMI. Completely independent of Full House Inspections.",
+  "description": "Residential and commercial home inspection agent for Metro Atlanta, GA, led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). We send two certified inspectors to every home across 20 counties, 87 cities, and 58 neighborhoods. We're completely independent of Full House Inspections.",
   "url": "https://www.fhinspectionsatl.com/api/mcp",
   "version": "1.1.0",
   "protocolVersion": "0.2.6",
@@ -39,35 +39,35 @@
     {
       "id": "calculate_quote",
       "name": "Calculate Metro Atlanta Inspection Quote",
-      "description": "Compute deterministic square-footage pricing (Homes From $345, Condos From $295, Pre-Drywall From $275 up to 2,500 sq ft / $300 for 2,501+ sq ft, Final New Construction From $400) plus complexity adjustments.",
+      "description": "Calculate upfront square-footage pricing plus complexity fees. Homes start From $345, Condos From $295, Pre-Drywall From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft), and Final New Construction From $400.",
       "tags": ["pricing", "quote", "home-inspection", "metro-atlanta"],
       "examples": ["Calculate a buyer home inspection quote for a 2,400 sq ft crawlspace home in Decatur, GA."]
     },
     {
       "id": "check_city_coverage",
       "name": "Verify 20-County Service Area Coverage",
-      "description": "Check whether a Metro Atlanta city name or 5-digit Georgia ZIP code falls within the 50-mile, 20-county, 87-city coverage area and return local soil/risk advisories.",
+      "description": "Check if a Metro Atlanta city or 5-digit Georgia ZIP code sits inside our 50-mile, 20-county, 87-city coverage area. Returns local soil and home-risk notes.",
       "tags": ["coverage", "service-area", "georgia", "metro-atlanta"],
       "examples": ["Check whether Alpharetta or ZIP 30009 is covered by Foresight Home Inspections."]
     },
     {
       "id": "get_service_pricing",
       "name": "Retrieve Inspection Service Scope & Pricing",
-      "description": "Look up published starting rates and scopes for residential, pre-drywall, new-construction, warranty, commercial, and Call-for-Quote auxiliary diagnostic services.",
+      "description": "Look up published starting rates and scopes for residential, pre-drywall, new-construction, warranty, commercial, and Call-for-Quote specialty inspections.",
       "tags": ["services", "pricing", "pre-drywall", "commercial"],
       "examples": ["Get service scope and pricing for pre-drywall or commercial inspections."]
     },
     {
       "id": "get_sample_report_summary",
       "name": "Inspect Sample Report Deliverables",
-      "description": "Return features of Foresight's redacted 220-photo interactive digital inspection report with calibrated infrared thermal scans and Digital Repair Request Builder.",
+      "description": "See what's inside Foresight's redacted 220-photo interactive digital report, including calibrated infrared thermal camera scans and our Digital Repair Request Builder.",
       "tags": ["sample-report", "deliverables", "thermal-imaging"],
       "examples": ["Show what is included in a Foresight interactive digital inspection report."]
     },
     {
       "id": "book_inspection_slot",
       "name": "Request Tentative Inspection Booking Slot",
-      "description": "Submit a tentative inspection booking or callback request with required clientName and clientPhone for office confirmation (Sunday By Appointment Only).",
+      "description": "Request a tentative inspection slot or office callback with required clientName and clientPhone. Sunday appointments are By Appointment Only.",
       "tags": ["booking", "scheduling", "lead-capture"],
       "examples": ["Request a Tuesday morning inspection slot for a 2,200 sq ft home in Marietta, GA."]
     }

@@ -141,7 +141,7 @@ export default function About() {
             About <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.4)' }}>Foresight Home Inspections</span>
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Founded by Christopher Boykin, Certified Master Inspector (CMI), Foresight Home Inspections delivers Metro Atlanta&rsquo;s most thorough residential inspections &mdash; two certified inspectors on every job, advanced diagnostic technology, and a $10,000 Elite Master Inspection Warranty included at no extra cost.
+            Buying a home in Georgia is a big step, especially when the state doesn&apos;t license home inspectors. Founded by Certified Master Inspector Christopher Boykin (CMI), we send two certified inspectors to every home with calibrated thermal cameras, 4K drones, and up to $35,000 in warranty protection included free.
           </p>
         </div>
       </section>
@@ -156,7 +156,7 @@ export default function About() {
               <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Last updated: December 2026</span>
             </div>
             <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
-              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every residential appointment sends two certified inspectors across 87 Metro Atlanta cities from $345 ($295 condos, From $275 Pre-Drywall, From $400 Final New Construction) with infrared thermal scans, 4K roof drones, and $35,000 in zero-deductible combined protection.
+              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $400 Final New Construction). Calibrated infrared thermal scans, 4K roof drones, and $35,000 in $0-deductible protection come included.
             </p>
           </div>
         </div>
@@ -200,13 +200,13 @@ export default function About() {
                 Certified Master Inspector &amp; Founder
               </p>
               <p style={{ marginBottom: '1.5rem', fontSize: '1.05rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-                <strong>Did you know Georgia does not require a license to be a home inspector?</strong> Anyone can legally inspect your home. Christopher Boykin founded Foresight Home Inspections with a clear mission: to protect buyers in an unregulated market by delivering the most detailed, transparent, and technology-driven inspection in Metro Atlanta. With over a decade of hands-on experience, Christopher has personally inspected thousands of properties across the greater Atlanta area.
+                <strong>Did you know Georgia doesn&apos;t require a license to be a home inspector?</strong> Anyone can legally inspect a house without passing a state exam. Christopher Boykin started Foresight Home Inspections to give local buyers straight answers and real proof in an unregulated market. Over the past decade, he&apos;s walked thousands of homes across Metro Atlanta.
               </p>
               <p style={{ marginBottom: '1.5rem', fontSize: '1.05rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-                In <strong>September 2024</strong>, Christopher earned the prestigious <strong>Certified Master Inspector (CMI)</strong> designation &mdash; the highest professional credential awarded by the Master Inspector Certification Board (top 3% of the industry). This distinction is reserved for inspectors who have completed at least 1,000 paid inspections or equivalent hours of verified education, maintain an impeccable professional record, and adhere strictly to the InterNACHI Standards of Practice, meaning you never have to gamble on your biggest investment.
+                In <strong>September 2024</strong>, Christopher earned the <strong>Certified Master Inspector (CMI)</strong> designation from the Master Inspector Certification Board, held by fewer than 3% of inspectors. Earning it requires at least 1,000 fee-paid inspections or verified hours, a clean background check, and strict InterNACHI Standards of Practice. You don&apos;t have to gamble on your biggest purchase.
               </p>
               <p style={{ marginBottom: '1.5rem', fontSize: '1.05rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-                Christopher also holds the <strong>Certified Professional Inspector (CPI)</strong> credential, along with specialized designations as an <strong>InterNACHI® Certified New Construction Inspector</strong>, <strong>InterNACHI® Certified Moisture Intrusion Inspector</strong>, <strong>InterNACHI® Infrared Certified® Inspector</strong>, and <strong>InterNACHI® Certified 11th Month Warranty Inspector</strong> through InterNACHI, the International Association of Certified Home Inspectors &mdash; the world&rsquo;s largest home inspection organization. These specialized credentials provide rigorous technical oversight across foundation framing, pre-drywall evaluations, builder warranties, crawlspace moisture science, certified mold/air quality diagnostics, and building envelope thermal imaging.
+                Christopher also holds the <strong>Certified Professional Inspector (CPI)</strong> credential through InterNACHI, the world&rsquo;s largest home inspector association. He&apos;s earned specialty credentials as an <strong>InterNACHI® Certified New Construction Inspector</strong>, <strong>Moisture Intrusion Inspector</strong>, <strong>Infrared Certified® Inspector</strong>, and <strong>11th Month Warranty Inspector</strong>. Those skills guide every framing check, crawlspace moisture scan, and thermal roof inspection we run.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
@@ -347,7 +347,7 @@ export default function About() {
               Up to <span style={{ color: 'var(--color-gold)' }}>$35,000</span> in Combined Warranty &amp; Guarantee Protection
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', maxWidth: '850px', margin: '0 auto', fontSize: '1.25rem', lineHeight: 1.6 }}>
-              Because Christopher Boykin holds the Certified Master Inspector® designation &mdash; the highest credential awarded by the Master Inspector Certification Board &mdash; every Foresight client receives two independent layers of backing: the <strong>$10,000 Elite Master Inspection Warranty</strong> plus <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong> at zero extra charge.
+              Christopher Boykin holds the Certified Master Inspector® designation from the Master Inspector Certification Board. Because of that standing, every Foresight client gets two layers of backing free: our <strong>$10,000 Elite Master Inspection Warranty</strong> and <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong>.
             </p>
           </div>
 
@@ -431,7 +431,7 @@ export default function About() {
                 InterNACHI® is so certain of the integrity of our members that we back them up with our $25,000 Honor Guarantee.
               </p>
               <p style={{ color: '#94A3B8', fontSize: '0.92rem', lineHeight: 1.65, borderLeft: '3px solid var(--color-gold)', paddingLeft: '1rem', margin: 0 }}>
-                InterNACHI® will pay up to $25,000 (USD; maximum collective aggregate) for the cost of replacement of personal property lost (and not recovered, restituted or insured) during an inspection and stolen by an InterNACHI®-certified member who was convicted of or pleaded guilty (or no contest) to any criminal charge resulting from the member&rsquo;s taking of the client&rsquo;s personal property. Claimant agrees that the exclusive venue for any action against InterNACHI® arising out of this Honor Guarantee is the District Court in Boulder County, Colorado. InterNACHI&rsquo;s Honor Guarantee is valid throughout the U.S. and Canada.
+                InterNACHI® pays up to $25,000 (USD collective aggregate) to replace personal property lost and not recovered, restituted, or insured during an inspection. Coverage applies if an InterNACHI®-certified member is convicted of, or pleads guilty or no contest to, a criminal charge for taking the client&rsquo;s property. Any claim against InterNACHI® under this Honor Guarantee is heard in the District Court in Boulder County, Colorado, and the guarantee applies across the U.S. and Canada.
               </p>
             </div>
           </div>
@@ -455,10 +455,10 @@ export default function About() {
       <section className="section bg-gray-light">
         <div className="container" style={{ maxWidth: '800px' }}>
           <div className="section-title" style={{ marginBottom: '3.5rem' }}>
-            <span className="badge" style={{ marginBottom: '1rem' }}>Professional Journey</span>
+            <span className="badge" style={{ marginBottom: '1rem' }}>Verified Milestones</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Credentials &amp; Milestones</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              A timeline of the certifications, experience, and milestones that make Foresight a trusted local choice for Metro Atlanta home inspections.
+              Here&apos;s the track record of certifications and standards behind every Metro Atlanta inspection we run.
             </p>
           </div>
 
@@ -467,7 +467,7 @@ export default function About() {
               {
                 year: '2024',
                 title: 'Certified Master Inspector (CMI) Designation',
-                description: 'Christopher Boykin earns the Certified Master Inspector credential from the Master Inspector Certification Board — the highest professional designation in North America — in September 2024.',
+                description: 'Christopher Boykin earned the Certified Master Inspector credential from the Master Inspector Certification Board in September 2024, the highest designation in North America.',
                 highlight: true,
               },
               {
@@ -597,7 +597,7 @@ export default function About() {
             Ready to Experience the Foresight Difference?
           </h2>
           <p style={{ color: 'rgba(255,255,255,0.9)', fontSize: '1.2rem', marginBottom: '2.5rem', maxWidth: '650px', margin: '0 auto 2.5rem' }}>
-            Schedule your two-inspector home inspection with Christopher Boykin, Certified Master Inspector. Your $10,000 Elite Master Inspection Warranty is included at no extra cost.
+            Book your two-inspector home inspection with Certified Master Inspector Christopher Boykin. Up to $35,000 in combined warranty and guarantee protection comes included at no extra cost.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem', background: 'var(--color-white)', color: 'var(--color-red)', fontWeight: 700, borderRadius: 'var(--radius-md)' }}>

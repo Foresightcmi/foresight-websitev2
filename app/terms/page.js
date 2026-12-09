@@ -35,7 +35,7 @@ export default function TermsOfService() {
           </p>
           <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>2. Pre-Inspection Agreement</h2>
           <p>
-            Prior to the commencement of any inspection services, the client must sign a formal Pre-Inspection Agreement. This agreement details the specific scope, limitations, and exclusions of the inspection. In the event of a conflict between these Terms of Service and the Pre-Inspection Agreement, the Pre-Inspection Agreement shall prevail.
+            Prior to the start of any inspection services, the client must sign a formal Pre-Inspection Agreement. This agreement details the specific scope, limitations, and exclusions of the inspection. In the event of a conflict between these Terms of Service and the Pre-Inspection Agreement, the Pre-Inspection Agreement shall prevail.
           </p>
           <h2 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>3. Payment Terms</h2>
           <p>

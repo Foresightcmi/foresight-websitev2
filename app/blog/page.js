@@ -4,10 +4,10 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
-  description: 'Expert home inspection guides, buyer tips, safety insights, and seller resources from Certified Master Inspector Christopher Boykin in Atlanta, GA.',
+  description: 'Plain-spoken Metro Atlanta home inspection guides, buyer tips, and seller prep checklists from Certified Master Inspector Christopher Boykin.',
   openGraph: {
     title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
-    description: 'Expert home inspection guides, buyer tips, and seller resources from a Certified Master Inspector serving Metro Atlanta.',
+    description: 'Plain-spoken Metro Atlanta home inspection guides, buyer tips, and seller prep checklists from Certified Master Inspector Christopher Boykin.',
     url: 'https://www.fhinspectionsatl.com/blog',
     type: 'website',
     images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Foresight Home Inspections Blog & Guides' }],
@@ -15,7 +15,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Home Inspection Guides & Expert Tips | Atlanta GA',
-    description: 'Expert home inspection guides, buyer tips, safety insights, and seller resources from Certified Master Inspector Christopher Boykin in Atlanta, GA.',
+    description: 'Plain-spoken Metro Atlanta home inspection guides, buyer tips, and seller prep checklists from Certified Master Inspector Christopher Boykin.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
   alternates: {
@@ -44,17 +44,17 @@ const HUB_SECTIONS = [
   {
     hub: 'Buyer Guides',
     heading: 'Buyer Guides: What Every Atlanta Home Buyer Needs to Know',
-    description: 'Whether you are a first-time buyer or an experienced investor, these guides walk you through inspection costs, checklists, report red flags, and negotiation strategies specific to Metro Atlanta real estate.',
+    description: "Buying your first place or your next investment? These guides walk you through inspection costs, red flags, and repair credits across Metro Atlanta.",
   },
   {
     hub: 'Home Safety & Diagnostics',
     heading: 'Home Safety and Diagnostics: Protecting Your Family and Investment',
-    description: 'From radon testing and crawlspace moisture to infrared thermal imaging and sewer scope inspections, these articles cover the advanced diagnostics and safety evaluations that reveal hidden hazards in Georgia homes.',
+    description: "From radon gas and wet crawlspaces to thermal scans and sewer cameras, see what hidden issues show up in Georgia homes and what they mean for you.",
   },
   {
     hub: 'Seller & Agent Resources',
     heading: 'Seller and Agent Resources: Market Trends and Transaction Insights',
-    description: 'Stay ahead of the Metro Atlanta real estate market with expert analysis on inspection trends, pre-listing strategies, and the data-driven insights that help sellers, listing agents, and buyer agents close deals with confidence.',
+    description: "See what inspectors find most often in Metro Atlanta homes so sellers and agents can fix surprises early and keep closings on track.",
   },
 ];
 
@@ -85,7 +85,7 @@ export default function Blog() {
     "@type": "Blog",
     "@id": "https://www.fhinspectionsatl.com/blog#blog",
     "name": "Foresight Home Inspections Blog",
-    "description": "Expert home inspection guides, buyer tips, safety insights, and seller resources for Metro Atlanta homeowners and agents.",
+    "description": "Plain-spoken home inspection guides, buyer tips, and seller prep checklists for Metro Atlanta homeowners and agents.",
     "url": "https://www.fhinspectionsatl.com/blog",
     "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
     "publisher": {
@@ -124,7 +124,7 @@ export default function Blog() {
         <div className="container">
           <h1 style={{ color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Atlanta Home Inspection Guides, Tips, and Expert Insights</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            From our 1,000+ inspections across Metro Atlanta, we share the real-world insights that help homebuyers, sellers, and agents make smarter decisions.
+            After 1,000+ Metro Atlanta inspections, we share the plain-spoken tips that help buyers, sellers, and agents avoid costly surprises.
           </p>
         </div>
       </section>
@@ -196,11 +196,11 @@ export default function Blog() {
 
           {/* CTA */}
           <div className="card" style={{ marginTop: '3rem', textAlign: 'center', background: 'var(--color-dark)', color: 'var(--color-white)', borderColor: 'transparent' }}>
-            <h3 style={{ color: 'var(--color-white)', marginBottom: '1rem' }}>Have a Specific Home Question?</h3>
+            <h3 style={{ color: 'var(--color-white)', marginBottom: '1rem' }}>Got a Question About a House?</h3>
             <p style={{ color: 'var(--color-gray-mid)', marginBottom: '1.5rem' }}>
-              Reach out directly to Certified Master Inspector® Christopher Boykin and our team for answers to your Georgia home inspection questions.
+              Call or message Certified Master Inspector® Christopher Boykin and our team. We&apos;re happy to talk through what we see in Metro Atlanta homes.
             </p>
-            <Link href="/contact" className="btn btn-primary">Contact Our Inspection Team</Link>
+            <Link href="/contact" className="btn btn-primary">Ask Our Inspection Team</Link>
           </div>
         </div>
       </section>

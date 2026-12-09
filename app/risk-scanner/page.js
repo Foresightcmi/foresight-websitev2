@@ -13,7 +13,7 @@ export const metadata = {
     'FPE stab lok electrical panel hazard',
     'radon zone 1 counties Georgia',
     'Georgia red clay crawlspace moisture',
-    'EIFS synthetic stucco inspection Atlanta',
+    'older home moisture inspection Atlanta',
     'home age defect checklist Georgia',
     'Certified Master Inspector property scanner'
   ],
@@ -43,7 +43,7 @@ const scannerFaqSchema = {
       name: 'What hidden defects are most common in 1978 to 1995 homes in Metro Atlanta?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Metro Atlanta subdivisions built between 1978 and 1995 are at extreme risk for polybutylene (Quest PB2110) supply pipes, which micro-fracture from municipal water chlorine and cause catastrophic ceiling and drywall flooding. Homes of this era also frequently contain Federal Pacific Electric (FPE) Stab-Lok or Zinsco electrical breaker panels, which fail to trip under overcurrent in up to 60% of independent tests, presenting a serious fire hazard.'
+        text: 'Many 1978–1995 Atlanta homes still have grey polybutylene (Quest PB2110) water pipes, which weaken from treated water and leak inside walls. Homes from this era can also have Federal Pacific Stab-Lok or Zinsco panels whose breakers fail to trip in up to 60% of tests.'
       },
     },
     {
@@ -51,7 +51,7 @@ const scannerFaqSchema = {
       name: 'Why do North Metro Atlanta homes require continuous electronic radon testing?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The EPA designates Fulton, DeKalb, Gwinnett, Cobb, Cherokee, and Forsyth counties as Radon Zone 1, meaning the average indoor screening level exceeds 4.0 pCi/L. North Georgia sits directly atop the Piedmont granite belt, which naturally emits radioactive radon gas into crawlspaces and basements. Foresight deploys 48-hour continuous electronic monitors to measure hourly fluctuations accurately.'
+        text: 'The EPA lists Fulton, DeKalb, Gwinnett, Cobb, Cherokee, and Forsyth counties as Radon Zone 1, where indoor levels often pass 4.0 pCi/L. North Georgia sits on Piedmont granite that naturally releases radon gas. We use 48-hour continuous electronic monitors to track hourly changes accurately.'
       },
     },
     {
@@ -59,15 +59,15 @@ const scannerFaqSchema = {
       name: 'Why is Georgia red clay soil hazardous to home foundations and crawlspaces?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Georgia red clay has a very high plasticity index, expanding significantly when saturated and contracting during drought cycles. This exerts massive lateral hydrostatic pressure on foundation block walls, resulting in stair-step shear cracks. In unconditioned crawlspaces, red clay continuously evaporates ground moisture, elevating relative humidity above 70% and triggering wood-decay fungal rot on subfloors and floor joists.'
+        text: 'Georgia red clay swells when soaked and shrinks during dry summers, pushing against block foundation walls and causing stair-step cracks. In vented crawlspaces, wet clay also raises humidity past 70% and feeds wood-decay fungus on floor joists.'
       },
     },
     {
       '@type': 'Question',
-      name: 'What are the risks of buying a home with Synthetic Stucco (EIFS) in Georgia?',
+      name: 'Does Foresight inspect EIFS or synthetic stucco homes in Georgia?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Exterior Insulation and Finish Systems (EIFS) installed in Georgia between 1985 and 2000 are barrier systems that lack internal drainage planes. Over 85% of unsealed EIFS homes allow rainwater behind window headers, pipe penetrations, and roof kickouts. Because EIFS does not breathe, trapped moisture rots structural OSB sheathing and studs invisibly. Foresight uses infrared thermal imaging to locate thermal evaporative delta-T anomalies and moisture meters to pinpoint hidden decay.'
+        text: 'No. Foresight doesn\'t perform EIFS, synthetic stucco, or hard-coat stucco inspections. Homes built with barrier siding from 1985–2000 can trap water behind window headers and kick-out flashings, so you\'ll want a dedicated stucco specialist to check stucco cladding.'
       },
     },
     {
@@ -75,7 +75,7 @@ const scannerFaqSchema = {
       name: 'How does Foresight evaluate newly constructed homes built in 2024 to 2026?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Field data indicates that over 82% of structural framing alterations, improperly notched load-bearing headers, detached attic HVAC ducts, and unglued plumbing lines occur during new construction. Because county code officials spend only 10 to 15 minutes per site, Foresight dispatches two certified inspectors led by a Certified Master Inspector to conduct comprehensive pre-drywall framing evaluations and pre-closing final inspections.'
+        text: 'County code officials only spend 10 to 15 minutes per visit, so notched framing, detached attic ducts, and unsealed roof flashings still slip through. Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $400), and 11-Month Warranty (From $345) inspections.'
       },
     },
   ],
@@ -128,7 +128,7 @@ const BUILDING_ERA_MATRIX = [
   ['1950 – 1964 Mid-Century', 'Cast iron drains, FPE / Zinsco panels, vented crawlspace humidity (>19% WME wood decay)', 'NJIT/IEEE / GA Dept. of Ag. Fungal Threshold', '$1,800 – $12,000+'],
   ['1965 – 1973 Aluminum Wire Era', 'Single-strand aluminum branch wiring (55x outlet fire risk), aging breaker panels', 'U.S. CPSC Pub #516 / NEC Art. 310', '$2,500 – $6,500'],
   ['1978 – 1995 Suburban Boom', 'Polybutylene (Quest PB2110) supply pipes, FPE / Zinsco panels, aging sewer laterals', 'ASTM D3309 / NJIT/IEEE', '$4,500 – $12,000+'],
-  ['1985 – 2000 Synthetic Stucco (EIFS)', 'Barrier EIFS lacking secondary drainage plane; concealed sheathing & stud rot', 'ASTM E2110 / Infrared Thermal Diagnostics', '$15,000 – $55,000+'],
+  ['1985 – 2000 Exterior Flashing & Trim', 'Failed kick-out flashings, window-header leaks, and hidden sheathing rot (Note: Foresight does not inspect stucco/EIFS)', 'IRC R703 / Calibrated Infrared Thermal Camera', '$3,500 – $14,200+'],
   ['2001 – 2019 Modern Suburban', 'End-of-life HVAC systems, unsealed roof pipe boots, damaged crawlspace vapor barriers', 'NRCA Flashing Guidance / InterNACHI SOP', '$1,250 – $9,500+'],
   ['2020 – 2026 New Construction', 'Notched framing, detached attic ducts, unsealed roof flashings, grading runoff', 'IRC / InterNACHI SOP (Pre-Drywall From $275; Final From $400)', 'Builder Punch List'],
 ];
@@ -155,7 +155,7 @@ export default function RiskScannerPage() {
         style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.35)', padding: '0.9rem 1rem', color: '#E2E8F0', fontSize: '0.86rem', lineHeight: 1.55 }}
       >
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin listing link or street address below to check build-era hazards ($1,250 to $14,200+ in typical Georgia Repair Amendment seller-credit findings), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow requirements before due diligence closes. Foresight Home Inspections dispatches Two Certified Inspectors to every property (Residential Homes From $345, Condos From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $400; Specialty Diagnostics Call 678-480-2110 for Quote) with same-day interactive digital reports and $35,000 in combined protection.
+          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin link or street address below before due diligence ends. You&apos;ll see build-era risks ($1,250 to $14,200+ in typical repair credit items), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow rules. We send two certified inspectors to every home (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400; Specialty Diagnostics Call 678-480-2110 for Quote) with same-day interactive reports and $35,000 combined protection.
         </div>
       </aside>
       <RiskScannerClient />

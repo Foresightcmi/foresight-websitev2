@@ -47,7 +47,7 @@ export default function SampleReports() {
           <span className="badge" style={{ marginBottom: '1rem', background: 'rgba(212,175,55,0.15)', color: 'var(--color-gold)', border: '1px solid rgba(212,175,55,0.45)', backdropFilter: 'blur(8px)' }}>Transparent Quality Assurance</span>
           <h1 style={{ color: '#FFFFFF', marginBottom: '1rem', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Sample Written Inspection Reports &amp; Checklists</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.65, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            See exactly what you will receive before you book. Every Foresight report is delivered within 24 hours in an easy-to-read digital format with high-resolution photos, thermal imaging, and prioritized repair action items.
+            You shouldn&apos;t have to guess what your inspection report will look like until after you pay. See a real sample right here—delivered within 24 hours with clear photos, thermal scans, and plain-English repair priorities.
           </p>
         </div>
       </section>
@@ -65,7 +65,7 @@ export default function SampleReports() {
                   Actual Full Foresight Home Inspection Report
                 </h2>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.05rem', maxWidth: '750px', lineHeight: 1.6 }}>
-                  Explore a complete, authentic digital inspection report delivered to a Metro Atlanta client. Features 220+ high-resolution photos, infrared thermal imaging, crawlspace analysis, and prioritized repair summaries. <em>(Property address and personal client names have been redacted to protect client privacy.)</em>
+                  Look through a real interactive digital report delivered to a Metro Atlanta buyer. It includes 220+ high-resolution photos, infrared thermal scans, crawlspace findings, and priority summaries. <em>(We&apos;ve removed the street address and client name to protect their privacy.)</em>
                 </p>
               </div>
 
@@ -118,7 +118,7 @@ export default function SampleReports() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1.5rem', marginBottom: '2rem', borderBottom: '1px solid var(--color-gray-mid)', paddingBottom: '1.5rem' }}>
               <div>
                 <h2 style={{ fontSize: '1.75rem', margin: 0 }}>The 3-Step Reporting System</h2>
-                <p style={{ color: 'var(--color-gray-dark)', margin: '0.5rem 0 0 0' }}>No confusing technical jargon—just clear, actionable intelligence.</p>
+                <p style={{ color: 'var(--color-gray-dark)', margin: '0.5rem 0 0 0' }}>Plain English instead of confusing trade jargon, so you know what to fix first.</p>
               </div>
               <a 
                 href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" 
@@ -135,7 +135,7 @@ export default function SampleReports() {
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>1. The Observation</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  We clearly document what was observed (e.g., moisture staining on attic subflooring, outdated electrical panel, missing GFCI protection).
+                  We document exactly what we found—like moisture staining in the attic, an outdated breaker panel, or a missing GFCI (ground-fault safety) outlet.
                 </p>
               </div>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-dark)' }}>
@@ -161,7 +161,7 @@ export default function SampleReports() {
                 <h3 style={{ margin: 0 }}>Infrared Thermal Imaging Scan</h3>
               </div>
               <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-                Included on every standard inspection at no extra charge. Thermal scans identify hidden moisture leaks behind drywall, missing ceiling insulation, and overheating electrical breakers that visual inspection alone would miss.
+                Included free on every full inspection. Calibrated infrared thermal cameras spot hidden leaks behind drywall, missing insulation, and hot circuit breakers that a visual check alone would miss.
               </p>
             </div>
 
@@ -171,7 +171,7 @@ export default function SampleReports() {
                 <h3 style={{ margin: 0 }}>Two Inspectors on Site</h3>
               </div>
               <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-                Our dual-inspector model provides double the technical oversight while completing physical evaluations with dedicated two-inspector parallel focus. Fast delivery ensures you meet tight option period deadlines.
+                Having two certified inspectors working side by side gives your home double the focus with zero solo fatigue. Same-day digital delivery keeps you ahead of Georgia&apos;s tight 5-to-10 day due diligence window.
               </p>
             </div>
           </div>
@@ -196,7 +196,7 @@ export default function SampleReports() {
                   Georgia 7-Day Due Diligence Flowchart
                 </h3>
                 <p style={{ fontSize: '0.925rem', color: 'var(--color-gray-dark)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  A step-by-step roadmap from contract binding to on-site dual inspection, same-day report review, and submitting the GAR Amendment to Address Concerns.
+                  A clear timeline from contract binding to your two-inspector visit, same-day report review, and submitting your Georgia Repair Amendment.
                 </p>
                 <div style={{ padding: '0.75rem', background: 'var(--color-gray-light)', borderRadius: '6px', fontSize: '0.8rem', color: '#475569' }}>
                   <strong>Key Takeaway:</strong> Schedule within 48h to preserve at least 3 full days for contractor bids and repair negotiations.
@@ -252,9 +252,9 @@ export default function SampleReports() {
           </div>
 
           <div style={{ background: 'var(--color-white)', padding: '3rem 2rem', borderRadius: 'var(--radius-lg)', textAlign: 'center', boxShadow: 'var(--shadow-md)' }}>
-            <h2 style={{ marginBottom: '1rem' }}>Ready to Get Your Detailed Digital Report?</h2>
+            <h2 style={{ marginBottom: '1rem' }}>Ready for Your Clear Digital Report?</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '0 auto 2rem', fontSize: '1.05rem' }}>
-              Book your certified dual-inspector home inspection today. All standard inspections are backed by our $10,000 Elite Master Inspection Warranty.
+              Book your two-inspector home inspection online anytime. Every full residential inspection includes up to $35,000 in combined protection ($10,000 Elite Master Inspection Warranty plus InterNACHI&apos;s $25,000 Honor Guarantee).
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a 

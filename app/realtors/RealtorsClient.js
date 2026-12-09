@@ -8,42 +8,42 @@ const GAR_PRESETS = [
     id: 'hvac',
     label: 'HVAC System',
     category: 'HVAC System & Mechanicals',
-    repairClause: 'Seller agrees to pay a licensed HVAC contractor to evaluate, service, and repair the primary HVAC system, specifically addressing [e.g., low temperature split / failing capacitor / refrigerant charge], and provide buyer with a paid invoice and proof of completion showing system is in normal working order prior to closing.',
+    repairClause: 'Seller agrees to hire a licensed HVAC contractor to service and repair the primary HVAC system, including [e.g., low temperature split / failing capacitor / refrigerant charge]. Seller will give Buyer a paid invoice showing normal operation before closing.',
     defaultCredit: 1850,
   },
   {
     id: 'electrical',
     label: 'Electrical Panel',
     category: 'Electrical Service Panel',
-    repairClause: 'Seller agrees to hire a licensed electrician to inspect the main electrical breaker panel, repair any double-tapped breakers, properly bond neutral/ground buses, and provide buyer with a copy of the licensed electrician\'s invoice prior to closing.',
+    repairClause: 'Seller agrees to hire a licensed electrician to inspect the main panel, fix double-tapped breakers, and properly bond neutral and ground buses. Seller will give Buyer the licensed electrician\'s paid invoice before closing.',
     defaultCredit: 1200,
   },
   {
     id: 'moisture',
     label: 'Crawlspace Moisture',
     category: 'Crawlspace Moisture & Vapor Barrier',
-    repairClause: 'Seller agrees to hire a qualified contractor to remedy moisture intrusion identified in the crawlspace, replace damaged subflooring or framing, and install a continuous 6-mil polyethylene vapor barrier over 100% of exposed crawlspace soil prior to closing.',
+    repairClause: 'Seller agrees to hire a qualified contractor to stop crawlspace moisture intrusion and repair any damaged subflooring or framing. Contractor will install a continuous 6-mil vapor barrier over all exposed crawlspace soil before closing.',
     defaultCredit: 2800,
   },
   {
     id: 'roof',
     label: 'Roof & Flashing',
     category: 'Roofing & Flashing Penetrations',
-    repairClause: 'Seller agrees to hire a licensed roofing contractor to replace damaged or missing shingles and reseal all pipe boot and step flashings, providing buyer with a paid invoice and transferrable workmanship warranty prior to closing.',
+    repairClause: 'Seller agrees to hire a licensed roofer to replace damaged or missing shingles and reseal all pipe boot and step flashings. Seller will give Buyer a paid invoice and transferable workmanship warranty before closing.',
     defaultCredit: 1500,
   },
   {
     id: 'wdo',
     label: 'Termite / WDO',
     category: 'Termite & Wood Destroying Organisms',
-    repairClause: 'Seller agrees to provide an Official Georgia Wood Infestation Inspection Report (WDO) and hire a licensed pest control company to complete liquid soil treatment for subterranean termites, transferring a 1-year renewable warranty to buyer at closing.',
+    repairClause: 'Seller agrees to provide an Official Georgia Wood Infestation Inspection Report (WDO) and hire a licensed pest company for liquid soil termite treatment. Seller will transfer a 1-year renewable warranty to Buyer at closing.',
     defaultCredit: 1250,
   },
   {
     id: 'plumbing',
     label: 'Plumbing & PRV',
     category: 'Plumbing Supply & Pressure Regulating Valve',
-    repairClause: 'Seller agrees to hire a licensed master plumber to repair active supply leaks, replace unapproved piping or damaged shut-off valves, and ensure domestic water pressure is regulated between 50-70 PSI with a paid invoice provided to buyer prior to closing.',
+    repairClause: 'Seller agrees to hire a licensed master plumber to fix active leaks, replace damaged shut-off valves, and regulate water pressure to 50-70 PSI. Seller will give Buyer a paid invoice before closing.',
     defaultCredit: 1600,
   },
 ];
@@ -71,7 +71,7 @@ export default function RealtorsClient() {
       text = currentPreset.repairClause;
     } else {
       const formattedAmount = Number(creditAmount || currentPreset.defaultCredit).toLocaleString();
-      text = `In lieu of seller performing repairs identified in the inspection report regarding ${currentPreset.category}, Seller agrees to credit Buyer the sum of $${formattedAmount} at closing towards Buyer's closing costs, prepaids, discount points, or loan origination fees, as approved by Buyer's mortgage lender.`;
+      text = `Instead of Seller completing repairs for ${currentPreset.category}, Seller agrees to credit Buyer $${formattedAmount} at closing. Credit applies toward Buyer's closing costs, prepaids, discount points, or loan fees as allowed by Buyer's lender.`;
     }
 
     if (includeHeader && (propertyAddress || buyerName)) {
@@ -173,7 +173,7 @@ export default function RealtorsClient() {
             <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.45)' }}>Never a Deal Killer.</span>
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '800px', margin: '0 auto', fontSize: '1.25rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            We help your clients win at the negotiating table with clear, detailed inspection reporting that strengthens your position — not undermines it. Backed by SUPRA lockbox access, two-inspector speed, and $10,000 warranties.
+            A good inspection protects your buyer without spooking the deal. We explain findings calmly in plain English, show up with active SUPRA eKEY access and two certified inspectors, and back every standard inspection with $35,000 in combined protection.
           </p>
           <div style={{ marginTop: '2.5rem', display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="#gar-tool" className="btn" style={{ padding: '1rem 2.25rem', fontSize: '1.125rem', background: 'rgba(212, 175, 55, 0.2)', color: 'var(--color-gold)', border: '1.5px solid var(--color-gold)', fontWeight: 700, boxShadow: '0 4px 14px rgba(212, 175, 55, 0.25)' }}>
@@ -220,7 +220,7 @@ export default function RealtorsClient() {
             <span className="badge" style={{ marginBottom: '1rem' }}>How We Support You</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>The Foresight Realtor Advantage</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We know your reputation is on the line with every referral. Our reports are designed to give your clients leverage at the negotiating table — clearly communicating issues so you can negotiate with confidence, not fear.
+              Your reputation rides on every vendor you recommend. Our reports explain real issues calmly so you and your buyers can negotiate repairs or credits with clear facts, not alarmist guesswork.
             </p>
           </div>
 
@@ -230,7 +230,7 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[ACCESS]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>Active SUPRA Key Access</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                Stop driving across Metro Atlanta just to unlock doors. Foresight carries <strong>active SUPRA key access</strong> for secure lockbox entry. We handle the opening, inspection, and lockup professionally, giving you hours of your day back.
+                Stop driving across Metro Atlanta just to open doors. We carry <strong>active SUPRA eKEY access</strong> for lockbox entry, so we handle arrival, inspection, and lockup while you keep hours of your day back.
               </p>
             </div>
 
@@ -239,7 +239,7 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[TWO INSPECTORS]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>The Due Diligence Accelerator</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                In Atlanta's fast-paced market, tight due diligence windows kill deals. We send <strong>two certified inspectors</strong> to every job to deliver 2x diagnostic depth with dedicated structural and mechanical focus and zero solo-inspector fatigue and guarantee your clients get their comprehensive report within 24 hours, maximizing your negotiation runway.
+                Short 5-to-10 day Georgia due-diligence periods leave no room for slow reports. We send <strong>two certified inspectors</strong> to split structural and mechanical systems in parallel. You get your report within 24 hours so you have real days left to negotiate.
               </p>
             </div>
 
@@ -248,7 +248,7 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[DIAGNOSTICS]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>Free Utility Concierge Service</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                Help your clients transition smoothly. Through our partnership with <strong>Utilities Plus</strong>, all Foresight buyers receive complimentary, high-touch utility connection services (water, gas, electric, internet, security) at competitive local market rates.
+                Take moving-week chores off your buyers&apos; plate. Through <strong>Utilities Plus</strong>, every Foresight buyer gets free concierge help setting up water, gas, power, internet, and home security in one call.
               </p>
             </div>
 
@@ -257,7 +257,7 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[WARRANTY]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>$10,000 Client Protection</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                Every inspection led by Christopher Boykin, a Certified Master Inspector®, includes our <strong>$10,000 Elite Master Inspection Warranty</strong> with $0 deductible. It covers mechanicals, structure, major appliances, mold, and roofs, protecting your buyer and your reputation post-closing.
+                Every standard inspection led by Christopher Boykin, CMI, includes our <strong>$10,000 Elite Master Warranty</strong> ($0 deductible) plus InterNACHI&apos;s $25,000 Honor Guarantee. It backs covered mechanicals, structure, appliances, mold, and roof leaks after closing.
               </p>
             </div>
 
@@ -266,16 +266,16 @@ export default function RealtorsClient() {
               <div className="font-mono text-sm font-bold text-primary mb-3">[REPAIR CLAUSES]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>1-Click Repair Amendment Tool</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                Tired of copying and pasting text into amendment documents? Our digital reports feature interactive repair amendment builder. Agents can click items directly in the inspection report to automatically compile a polished, professional repair amendment in minutes.
+                Tired of copying and pasting findings into Word docs at midnight? Our interactive digital report includes our Digital Repair Request Builder so you can select items and draft a clean repair list in minutes.
               </p>
             </div>
 
-            {/* Pillar 6: elite CMI credentials */}
+            {/* Pillar 6: CMI credentials */}
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', borderTop: '4px solid var(--color-red)', padding: '2.5rem', display: 'flex', flexDirection: 'column', height: '100%' }}>
               <div className="font-mono text-sm font-bold text-primary mb-3">[CMI CERTIFIED]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>CMI-Led Dual Inspections</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                We don&apos;t dispatch rookie solo inspectors. Every job features a certified inspector paired directly with Christopher Boykin, a fully-credentialed Certified Master Inspector®—representing the highest professional standard in North America.
+                We don&apos;t send an unsupervised rookie out alone. Every job pairs a certified inspector directly with Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082).
               </p>
             </div>
           </div>
@@ -307,7 +307,7 @@ export default function RealtorsClient() {
                 </div>
                 <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.2rem' }}>✓</span>
-                  <p style={{ color: '#CBD5E1', margin: 0, fontSize: '1rem' }}><strong>smooth PDF Export:</strong> Generate a polished PDF addendum ready to attach directly to your GAR amendment form.</p>
+                  <p style={{ color: '#CBD5E1', margin: 0, fontSize: '1rem' }}><strong>Clean PDF Export:</strong> Export a clear PDF addendum ready to attach directly to your Georgia Repair Amendment.</p>
                 </div>
               </div>
               <a href="#partner-form" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
@@ -587,7 +587,7 @@ export default function RealtorsClient() {
                       transition: 'all 0.2s ease'
                     }}
                   >
-                    {copiedClause ? 'Copied to Clipboard!' : 'Copy Full GAR Clause'}
+                    {copiedClause ? 'Copied to Clipboard' : 'Copy Full GAR Clause'}
                   </button>
                   <a
                     href={`mailto:?subject=${encodeURIComponent(`Repair Amendment Clause - ${currentPreset.label}`)}&body=${encodeURIComponent(`Repair Amendment Special Stipulation:\n\n${generatedClause}\n\nGenerated via Foresight Home Inspections Realtor VIP Portal (www.fhinspectionsatl.com/realtors).`)}`}
@@ -645,7 +645,7 @@ export default function RealtorsClient() {
                 Georgia Property Risk &amp; Age Diagnostic Scanner
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0, lineHeight: 1.5 }}>
-                Have buyers considering an older home? Enter the year built and county to instantly anticipate historical hazards (Polybutylene, Aluminum Wiring, FPE panels, EIFS Stucco, and Radon Zone 1) before drafting your offer.
+                Showing buyers an older Metro Atlanta home? Enter the year built and county to flag era-specific risks like polybutylene pipe, aluminum wiring, Federal Pacific panels, and Radon Zone 1 before you write the offer.
               </p>
             </div>
             <Link
@@ -690,7 +690,7 @@ export default function RealtorsClient() {
                 Itemized Contractor Repair Cost Estimates &amp; Outside Report Reviews (Call (678) 480-2110 for Quote)
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0, lineHeight: 1.5 }}>
-                Standard Georgia home inspections are diagnostic only per InterNACHI standards. When your clients need empirical trade numbers for repair amendment negotiations, Foresight provides an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> calibrated with regional Atlanta trade schedules. <em>Also available as a 4-hour standalone evaluation if your client already hired an outside inspection company!</em>
+                Standard Georgia inspections are diagnostic only under InterNACHI standards. When you need local trade numbers for a Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> built from regional Atlanta contractor cost data. <em>We also offer a 4-hour standalone review if your client already used another inspector.</em>
               </p>
             </div>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -776,10 +776,10 @@ export default function RealtorsClient() {
                 <span style={{ color: 'var(--color-red)' }}>Not Kill Them.</span>
               </h2>
               <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.1rem', lineHeight: 1.7, marginBottom: '1.5rem' }}>
-                Some agents worry that a thorough inspector will scare buyers or blow up a deal. At Foresight, we take the opposite approach. Our reports are written to <strong style={{ color: 'var(--color-white)' }}>clearly communicate issues and potential concerns</strong> in a way that empowers your clients at the negotiating table — not frighten them away from it.
+                Agents rightly worry about inspectors who panic buyers over minor maintenance items. We do the opposite. We explain real defects calmly and clearly so your clients can make smart decisions at the table without unnecessary fear.
               </p>
               <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.1rem', lineHeight: 1.7 }}>
-                When your buyers know exactly what they are dealing with, you can negotiate repair credits, price reductions, or seller concessions from a position of strength. Our detailed reporting and the 1-click repair amendment builder make it easy to build professional repair amendments in minutes. The result? Your clients get a better deal, and your reputation as a <strong style={{ color: 'var(--color-white)' }}>sharp, strategic negotiator</strong> grows with every transaction.
+                When buyers know what a home actually needs, you can ask for fair repair credits or seller fixes backed by solid proof. Our interactive digital report and Digital Repair Request Builder cut amendment prep down to minutes. Your clients get a fair deal, and you look like a <strong style={{ color: 'var(--color-white)' }}>prepared, calm advocate</strong> at closing.
               </p>
             </div>
 
@@ -788,9 +788,9 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[01]</div>
                   <div>
-                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Clear, Actionable Reporting</h3>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Clear, Plain-English Reporting</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      We categorize findings by severity and explain them in plain language. Your clients understand what matters, what does not, and what gives them negotiating leverage.
+                      We sort findings by safety and cost so buyers immediately see what&apos;s routine maintenance and what deserves a repair request.
                     </p>
                   </div>
                 </div>
@@ -800,9 +800,9 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[02]</div>
                   <div>
-                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Stronger Negotiation Position</h3>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Stronger Negotiation Footing</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      A well-documented inspection report with thermal imaging evidence and clear cost implications gives your buyers undeniable leverage. Agents who partner with us consistently secure repair credits and price adjustments for their clients.
+                      Calibrated infrared thermal photos and clear defect notes give your buyers solid evidence when requesting closing credits or licensed repairs.
                     </p>
                   </div>
                 </div>
@@ -812,9 +812,9 @@ export default function RealtorsClient() {
                 <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                   <div className="font-mono text-xs font-bold text-primary mb-1">[03]</div>
                   <div>
-                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Your Reputation, Elevated</h3>
+                    <h3 style={{ color: 'var(--color-white)', fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.5rem' }}>Protect Your Reputation</h3>
                     <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      When your buyers walk away from closing knowing they negotiated from a position of knowledge, they remember who made that possible. That kind of client loyalty is built on trust — and trust starts with transparency.
+                      When buyers close feeling informed instead of blindsided, they remember who recommended their inspector. That trust turns into repeat referrals.
                     </p>
                   </div>
                 </div>
@@ -845,7 +845,7 @@ export default function RealtorsClient() {
               <div>
                 <div style={{ color: '#fbbf24', fontSize: '1.15rem', marginBottom: '1.25rem', letterSpacing: '0.08em' }}>★★★★★</div>
                 <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.025rem', lineHeight: 1.65, fontStyle: 'italic', margin: '0 0 1.5rem 0' }}>
-                  "Foresight is my secret weapon for negotiations. On a recent Sandy Springs transaction, they caught a collapsed clay sewer line. Armed with their highly detailed report and the 1-click repair amendment builder, I put together an amendment in minutes and negotiated a <strong>$24,500 repair credit</strong> for my buyers before closing!"
+                  "Foresight is my go-to for negotiations. On a recent Sandy Springs transaction, they caught a collapsed clay sewer line. Armed with their detailed report and the 1-click repair amendment builder, I put together an amendment in minutes and negotiated a <strong>$24,500 repair credit</strong> for my buyers before closing."
                 </p>
               </div>
               <div style={{ borderTop: '1px solid var(--color-gray-mid)', paddingTop: '1.25rem', marginTop: 'auto' }}>
@@ -864,7 +864,7 @@ export default function RealtorsClient() {
               <div>
                 <div style={{ color: '#fbbf24', fontSize: '1.15rem', marginBottom: '1.25rem', letterSpacing: '0.08em' }}>★★★★★</div>
                 <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.025rem', lineHeight: 1.65, fontStyle: 'italic', margin: '0 0 1.5rem 0' }}>
-                  "The two person inspection team model and active SUPRA lockbox access are massive time savers. I no longer have to spend 4 hours driving out to lock and unlock properties. Foresight enters securely, does a highly thorough sweep in under 2 hours, and sends the report same-day. They save me hours of coordination on every transaction."
+                  "The two-inspector model and active SUPRA lockbox access save me hours. I no longer have to drive across town just to open and lock up properties. Foresight enters with SUPRA, runs a thorough inspection, and sends the report same-day. That takes a huge coordination load off every closing."
                 </p>
               </div>
               <div style={{ borderTop: '1px solid var(--color-gray-mid)', paddingTop: '1.25rem', marginTop: 'auto' }}>
@@ -959,18 +959,18 @@ export default function RealtorsClient() {
                     rel="noopener noreferrer" 
                     style={{ fontSize: '0.75rem', color: 'var(--color-red)', textDecoration: 'underline', fontWeight: 600 }}
                   >
-                    GREC Registry Lookup ↗
+                    GREC Registry Lookup &rarr;
                   </a>
                 </div>
                 <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '0.8rem', lineHeight: 1.45 }}>
-                  Foresight partners exclusively with licensed real estate salespersons and brokers. Entering your active GREC License # guarantees verified partner privileges, SUPRA eKEY access, and priority 48-hour scheduling.
+                  We partner strictly with licensed Georgia agents and brokers. Your active GREC License # verifies partner status, SUPRA eKEY coordination, and the -$25 Realtor courtesy discount.
                 </p>
               </div>
 
               {submitStatus === 'success' ? (
                 <div style={{ padding: '2rem', textAlign: 'center', background: 'var(--color-red-light)', borderRadius: 'var(--radius-md)', color: 'var(--color-red-dark)' }}>
-                  <h4 style={{ marginBottom: '1rem', color: 'var(--color-red)', fontSize: '1.25rem', fontWeight: 700 }}>Welcome to the VIP Program!</h4>
-                  <p style={{ marginBottom: '1.5rem' }}>Christopher Boykin will be in touch with you shortly to deliver your co-branded digital materials and verify your SUPRA details.</p>
+                  <h4 style={{ marginBottom: '1rem', color: 'var(--color-red)', fontSize: '1.25rem', fontWeight: 700 }}>Welcome to the VIP Program</h4>
+                  <p style={{ marginBottom: '1.5rem' }}>Christopher Boykin will reach out shortly with your co-branded guides and confirm your SUPRA details.</p>
                   <button onClick={() => setSubmitStatus(null)} className="btn btn-outline" style={{ display: 'inline-flex' }}>Register Another Agent</button>
                 </div>
               ) : (
@@ -1103,7 +1103,7 @@ export default function RealtorsClient() {
                   transition: 'all 0.2s'
                 }}
               >
-                {copiedBadgeId === 'badge-cmi' ? 'HTML Snippet Copied!' : 'Copy Badge HTML Snippet'}
+                {copiedBadgeId === 'badge-cmi' ? 'HTML Snippet Copied' : 'Copy Badge HTML Snippet'}
               </button>
             </div>
 
@@ -1116,15 +1116,15 @@ export default function RealtorsClient() {
                 Georgia Due Diligence Tool Card
               </h3>
               <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.5, flexGrow: 1, marginBottom: '1.5rem' }}>
-                An embeddable utility card for your buyer blog posts or client portal, allowing buyers to calculate contract repair milestones directly.
+                An embeddable card for your buyer blog posts or client portal so buyers can check due-diligence dates directly.
               </p>
               <div style={{ background: '#0F172A', padding: '1rem', borderRadius: '8px', border: '1px solid #334155', marginBottom: '1.25rem' }}>
-                <div style={{ color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, marginBottom: '4px' }}>⏱️ Due Diligence Calculator</div>
-                <p style={{ color: '#94A3B8', fontSize: '0.75rem', margin: '0 0 6px 0', lineHeight: 1.3 }}>Calculate inspection deadlines &amp; GAR addendum windows.</p>
+                <div style={{ color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, marginBottom: '4px' }}>Due Diligence Calculator</div>
+                <p style={{ color: '#94A3B8', fontSize: '0.75rem', margin: '0 0 6px 0', lineHeight: 1.3 }}>Check inspection deadlines &amp; Georgia Repair Amendment dates.</p>
                 <span style={{ color: 'var(--color-gold)', fontSize: '0.75rem', fontWeight: 600 }}>Open Free Calculator &rarr;</span>
               </div>
               <button
-                onClick={() => handleCopyBadge('badge-widget', '<div style="border:1px solid #e2e8f0;border-radius:8px;padding:16px;max-width:360px;font-family:sans-serif;background:#ffffff;box-shadow:0 2px 8px rgba(0,0,0,0.05);"><h4 style="margin:0 0 8px;font-size:16px;color:#1e293b;">⏱️ Georgia Due Diligence Calculator</h4><p style="margin:0 0 12px;font-size:13px;color:#64748b;line-height:1.4;">Calculate exact inspection deadlines, GAR repair addendum milestones, and age-based risk factors.</p><a href="https://www.fhinspectionsatl.com/due-diligence" target="_blank" rel="noopener" style="display:inline-block;background:#d32f2f;color:#ffffff;text-decoration:none;padding:8px 16px;border-radius:6px;font-size:13px;font-weight:700;">Open Free Calculator &rarr;</a><div style="margin-top:10px;font-size:11px;color:#94a3b8;">Provided by <a href="https://www.fhinspectionsatl.com" target="_blank" rel="noopener" style="color:#d32f2f;text-decoration:none;font-weight:600;">Foresight Home Inspections</a></div></div>')}
+                onClick={() => handleCopyBadge('badge-widget', '<div style="border:1px solid #e2e8f0;border-radius:8px;padding:16px;max-width:360px;font-family:sans-serif;background:#ffffff;box-shadow:0 2px 8px rgba(0,0,0,0.05);"><h4 style="margin:0 0 8px;font-size:16px;color:#1e293b;">Georgia Due Diligence Calculator</h4><p style="margin:0 0 12px;font-size:13px;color:#64748b;line-height:1.4;">Check inspection deadlines, Georgia Repair Amendment dates, and home age risks.</p><a href="https://www.fhinspectionsatl.com/due-diligence" target="_blank" rel="noopener" style="display:inline-block;background:#d32f2f;color:#ffffff;text-decoration:none;padding:8px 16px;border-radius:6px;font-size:13px;font-weight:700;">Open Free Calculator &rarr;</a><div style="margin-top:10px;font-size:11px;color:#94a3b8;">Provided by <a href="https://www.fhinspectionsatl.com" target="_blank" rel="noopener" style="color:#d32f2f;text-decoration:none;font-weight:600;">Foresight Home Inspections</a></div></div>')}
                 style={{
                   background: copiedBadgeId === 'badge-widget' ? '#22C55E' : 'var(--color-gold)',
                   color: '#0F172A',
@@ -1138,7 +1138,7 @@ export default function RealtorsClient() {
                   transition: 'all 0.2s'
                 }}
               >
-                {copiedBadgeId === 'badge-widget' ? 'Widget HTML Copied!' : 'Copy Widget HTML Snippet'}
+                {copiedBadgeId === 'badge-widget' ? 'Widget HTML Copied' : 'Copy Widget HTML Snippet'}
               </button>
             </div>
 
@@ -1173,7 +1173,7 @@ export default function RealtorsClient() {
                   transition: 'all 0.2s'
                 }}
               >
-                {copiedBadgeId === 'badge-text' ? 'Text Snippet Copied!' : 'Copy Text HTML Snippet'}
+                {copiedBadgeId === 'badge-text' ? 'Text Snippet Copied' : 'Copy Text HTML Snippet'}
               </button>
             </div>
           </div>
@@ -1194,7 +1194,7 @@ export default function RealtorsClient() {
                 How do we coordinate SUPRA lockbox entry?
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>
-                Foresight is fully integrated with active Metro Atlanta board memberships and carries active SUPRA eKEY access. You simply schedule the inspection and enter the SUPRA lockbox serial number or property address. We will obtain keys directly, perform the inspection, and securely relock the home.
+                We hold active Metro Atlanta board memberships and active SUPRA eKEY access. Just book the inspection and share the lockbox info or address. We&apos;ll access the home, complete the inspection, and lock up behind us.
               </p>
             </div>
 
@@ -1203,7 +1203,7 @@ export default function RealtorsClient() {
                 How long do your dual inspections take?
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>
-                On-site time scales naturally with the property&rsquo;s square footage, age, and foundation so your buyer never gets a rushed walkthrough. Because we deploy <strong>two fully-certified inspectors working in parallel on every job</strong>, we deliver double the diagnostic thoroughness with zero solo-inspector fatigue while keeping showing appointments smooth for listing sellers and delivering your interactive digital report the same day.
+                Time on site scales with the home&apos;s square footage, age, and foundation so nothing gets rushed. Two certified inspectors divide structural and mechanical checks in parallel, keeping showing windows smooth for sellers and getting your report out the same day.
               </p>
             </div>
 
@@ -1212,7 +1212,7 @@ export default function RealtorsClient() {
                 How does the complimentary Utilities Plus service benefit agents?
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>
-                Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers receive dedicated concierge support to connect their water, gas, power, internet, and home security, which reflects well on you as their agent.
+                Setting up utilities is one of the biggest headaches during a move. Your buyers get free access to Utilities Plus so one short call compares local options and sets up power, gas, water, internet, and security before move-in.
               </p>
             </div>
 
@@ -1221,7 +1221,7 @@ export default function RealtorsClient() {
                 What happens if a defect is found after closing?
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>
-                Every standard buyer inspection we conduct is backed by a complimentary <strong>$10,000 Elite Master Inspection Warranty</strong> with $0 deductible. If a major covered appliance, structural component, major HVAC/plumbing element, or roof leak manifests within 90 days of closing (or 120 days of inspection), your client is financially protected. This dramatically reduces post-closing conflict for the real estate agent!
+                Every standard buyer inspection includes our free <strong>$10,000 Elite Master Warranty</strong> ($0 deductible) plus InterNACHI&apos;s $25,000 Honor Guarantee. If a covered appliance, HVAC, plumbing, structural item, or roof leak shows up within 90 days of closing (or 120 days of inspection), your buyer has real financial backing.
               </p>
             </div>
           </div>

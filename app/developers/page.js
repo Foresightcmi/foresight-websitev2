@@ -51,7 +51,7 @@ export default function DevelopersPage() {
         Foresight Home Inspections API &amp; MCP Server Documentation
       </h1>
       <p style={{ color: '#CBD5E1', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '2rem' }}>
-        Foresight Home Inspections provides a free, public OpenAPI 3.1 REST API and a Streamable HTTP Model Context Protocol (MCP) server so AI assistants, real estate platforms, and buyer agents can calculate deterministic Metro Atlanta home inspection quotes, verify 20-county municipal coverage, and request booking slots.
+        Need live Metro Atlanta home inspection pricing or coverage data inside your AI assistant or real estate app? We provide a free, public OpenAPI 3.1 REST API and a Streamable HTTP MCP server. Use them to calculate exact quotes, check 20-county coverage, and request booking slots.
       </p>
 
       <div style={cardStyle}>
@@ -106,7 +106,7 @@ export default function DevelopersPage() {
       <div style={cardStyle} id="errors">
         <h2 style={{ fontSize: '1.35rem', marginBottom: '0.75rem' }}>Structured JSON Errors (RFC 9457 Problem Details)</h2>
         <p style={{ color: '#CBD5E1', lineHeight: 1.7 }}>
-          Every <code>/api/*</code> error (including <code>400</code>, <code>404</code>, <code>405</code>, <code>429</code>, and <code>500</code>) returns <code>Content-Type: application/problem+json</code> with machine-readable <code>code</code> (<code>invalid_parameter</code>, <code>invalid_enum_value</code>, <code>method_not_allowed</code>, <code>api_route_not_found</code>, <code>rate_limit_exceeded</code>), <code>status</code>, <code>detail</code>, and a <code>resolution</code> hint rather than an HTML error page. Interactive booking remains available 24/7 at <Link href="/quote" style={{ color: 'var(--color-gold)' }}>/quote</Link> or by calling <a href="tel:678-480-2110" style={{ color: 'var(--color-gold)' }}>(678) 480-2110</a>.
+          Every <code>/api/*</code> error (<code>400</code>, <code>404</code>, <code>405</code>, <code>429</code>, or <code>500</code>) returns <code>Content-Type: application/problem+json</code> instead of an HTML error page. Each payload includes a machine-readable <code>code</code> (<code>invalid_parameter</code>, <code>invalid_enum_value</code>, <code>method_not_allowed</code>, <code>api_route_not_found</code>, or <code>rate_limit_exceeded</code>), <code>status</code>, <code>detail</code>, and a <code>resolution</code> hint. Interactive booking stays open 24/7 at <Link href="/quote" style={{ color: 'var(--color-gold)' }}>/quote</Link> or at <a href="tel:678-480-2110" style={{ color: 'var(--color-gold)' }}>(678) 480-2110</a>.
         </p>
       </div>
     </section>

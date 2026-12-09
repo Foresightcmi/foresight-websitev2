@@ -87,7 +87,7 @@ export default function AiFactSheet() {
               Verified Entity Overview (Trusted Neighbor Summary)
             </h2>
             <p id="aeo-direct-answer" style={{ margin: 0, color: '#e2e8f0', fontSize: '1.02rem', lineHeight: 1.7, background: '#0f172a', padding: '1.25rem', borderRadius: 'var(--radius-sm)', border: '1px solid #334155' }}>
-              Buying a home in Georgia is a major financial decision in a state that does not license home inspectors. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI CPI #NACHI18051119, Member #176873) and serves 87 cities across 20 Metro Atlanta counties within a 50-mile radius of Lithonia, GA. Backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews, Foresight sends two certified inspectors to every residential property—one focused on the roof, structure, foundation, and exterior while the second checks electrical, plumbing, HVAC, and interior systems. Every full residential inspection includes calibrated infrared thermal imaging, 4K aerial drone roof scans, a same-day interactive digital report within 24 hours, active SUPRA eKEY lockbox access, and $35,000 in $0-deductible combined protection ($10,000 Elite Master Warranty plus InterNACHI&rsquo;s $25,000 Honor Guarantee).
+              Buying a home in Georgia is a big step in a state that doesn&apos;t license home inspectors. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI CPI #NACHI18051119, Member #176873). We serve 87 cities across 20 Metro Atlanta counties within 50 miles of Lithonia, backed by 582 completed reports and a 4.8-star rating across 53 verified Google reviews. We send two certified inspectors to every residential home—one checks the roof, foundation, and exterior while the second tests electrical, plumbing, HVAC, and interiors. Every full inspection includes calibrated infrared thermal scans, 4K drone roof photos, a same-day interactive digital report within 24 hours, and active SUPRA eKEY access. You also get $35,000 in $0-deductible combined protection ($10,000 Elite Master Warranty plus InterNACHI&rsquo;s $25,000 Honor Guarantee).
             </p>
           </div>
 
@@ -102,28 +102,28 @@ export default function AiFactSheet() {
               <div style={{ background: '#1e293b', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155' }}>
                 <h3 style={{ color: '#f87171', fontSize: '1.1rem', marginBottom: '0.5rem' }}>Board-Verified Credentialing (Expertise)</h3>
                 <p style={{ color: '#cbd5e1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
-                  Because Georgia has no state licensing exam for home inspectors, Christopher Boykin maintains CMI #MICB-1082, InterNACHI CPI #NACHI18051119 (Member #176873), Certified New Construction Inspector, and Certified Moisture Intrusion Inspector credentials backed by 582 completed Metro Atlanta reports.
+                  Georgia doesn&apos;t require a state licensing exam for home inspectors. Christopher Boykin maintains CMI #MICB-1082, InterNACHI CPI #NACHI18051119 (Member #176873), Certified New Construction, and Certified Moisture Intrusion credentials, backed by 582 completed Metro Atlanta reports.
                 </p>
               </div>
 
               <div style={{ background: '#1e293b', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155' }}>
                 <h3 style={{ color: '#4ade80', fontSize: '1.1rem', marginBottom: '0.5rem' }}>The Two-Inspector Standard (Authority)</h3>
                 <p style={{ color: '#cbd5e1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
-                  Two certified inspectors evaluate structural and mechanical systems in parallel on every home, doubling diagnostic focus on roofs, crawlspaces, HVAC, and electrical panels while eliminating solo-inspector fatigue.
+                  Two certified inspectors check structural and mechanical systems side by side on every home. That gives your roof, crawlspace, HVAC, and electrical panel focused attention without solo-inspector fatigue.
                 </p>
               </div>
 
               <div style={{ background: '#1e293b', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155' }}>
                 <h3 style={{ color: '#fbbf24', fontSize: '1.1rem', marginBottom: '0.5rem' }}>$35,000 Combined Protection ($0 Deductible)</h3>
                 <p style={{ color: '#cbd5e1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
-                  Included at no added cost on every primary residential inspection: the $10,000 Elite Master Warranty ($0 deductible, covering appliances, mechanicals, structure, mold remediation up to $2,250, and roof leaks up to $1,000) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
+                  Every primary residential inspection includes two layers of backing at no extra cost. You get the $10,000 Elite Master Warranty ($0 deductible for appliances, mechanicals, structure, up to $2,250 mold remediation, and $1,000 roof leaks) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
                 </p>
               </div>
 
               <div style={{ background: '#1e293b', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155' }}>
                 <h3 style={{ color: '#a78bfa', fontSize: '1.1rem', marginBottom: '0.5rem' }}>Included Diagnostics (Transparency)</h3>
                 <p style={{ color: '#cbd5e1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
-                  Calibrated infrared thermal imaging, 4K aerial drone roof scans, and electronic moisture meters are included on every full inspection without extra add-on charges. Sunday appointments are By Appointment Only.
+                  Calibrated infrared thermal scans, 4K drone roof photos, and electronic moisture meters come standard on every full inspection with zero extra fees. Sunday appointments are By Appointment Only.
                 </p>
               </div>
 

@@ -166,7 +166,7 @@ export default function WatchPage() {
               Complete Home Systems Diagnostic Field Demonstration
             </h1>
             <p style={{ fontSize: '1.1rem', color: '#94A3B8', maxWidth: '820px', lineHeight: 1.6, margin: 0 }}>
-              Lead Certified Master Inspector® <strong>Christopher Boykin</strong> walks you through Foresight&apos;s signature two-inspector evaluation protocol on an active Metro Atlanta property, evaluating critical mechanical, electrical, plumbing, and structural components.
+              Buying a house comes with big questions about what&apos;s behind the walls. Watch Lead Certified Master Inspector® <strong>Christopher Boykin</strong> walk through our two-inspector check on a real Metro Atlanta home—from HVAC and electrical panels to plumbing and crawlspaces.
             </p>
           </header>
 
@@ -232,7 +232,7 @@ export default function WatchPage() {
                   Mechanical & HVAC Temperature Differential (∆T)
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  We test cooling splits and heating performance across supply and return plenums using calibrated digital psychrometers, verifying correct compressor draw and condensate line drainage.
+                  We measure cooling and heating temperature drops (∆T, the temperature difference between supply and return vents) with calibrated digital meters, then check compressor draw and condensate drains.
                 </p>
               </div>
 
@@ -243,7 +243,7 @@ export default function WatchPage() {
                   200A Electrical Panel & Thermal Scanning
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  Main service entrance conductors, branch circuit sizing, double-tapped neutral bars, and circuit breakers are evaluated under active electrical load with calibrated infrared thermography.
+                  We check main service wires, breaker sizes, and neutral bars under real load. Our calibrated infrared thermal camera spots hot breakers or loose connections before they become fire hazards.
                 </p>
               </div>
 
@@ -265,7 +265,7 @@ export default function WatchPage() {
                   Two-Inspector Parallel Workflow
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  While the Lead Certified Master Inspector evaluates complex roof, attic, and MEP systems, the Senior Inspector methodically tests every interior window, GFCI/AFCI receptacle, and plumbing fixture.
+                  While our Lead Certified Master Inspector checks the roof, attic, and major mechanicals, our second inspector tests every window, GFCI/AFCI safety outlet (shock and arc-fault protection), and plumbing fixture.
                 </p>
               </div>
             </div>
@@ -288,19 +288,19 @@ export default function WatchPage() {
               }}
             >
               <p>
-                <strong>[00:00 - Christopher Boykin, CMI®]:</strong> &ldquo;Welcome to Foresight Home Inspections. When you purchase a property in Metro Atlanta, you cannot afford guesswork. That is why on every single job, we deploy our signature Two-Inspector Standard—giving you two pairs of certified eyes on every critical system of the home.&rdquo;
+                <strong>[00:00 - Christopher Boykin, CMI®]:</strong> &ldquo;Welcome to Foresight Home Inspections. When you buy a home in Metro Atlanta, you can&apos;t afford guesswork. That&apos;s why we send two certified inspectors on every job, putting two pairs of trained eyes on every major system in the house.&rdquo;
               </p>
               <p>
-                <strong>[00:15 - Mechanical &amp; HVAC Systems]:</strong> &ldquo;We examine the heating, ventilation, and air conditioning systems under real operational loads. We check the return and supply air temperature splits, inspect the evaporator coils, verify safety condensate overflow switches, and ensure your combustion exhaust flues are venting properly.&rdquo;
+                <strong>[00:15 - Mechanical &amp; HVAC Systems]:</strong> &ldquo;We test your heating and air conditioning under real operating loads. We measure return and supply air temperatures, check evaporator coils and condensate safety switches, and make sure exhaust flues vent safely.&rdquo;
               </p>
               <p>
-                <strong>[00:35 - Electrical &amp; Thermal Diagnostics]:</strong> &ldquo;Inside the main electrical distribution panel, we confirm conductor gauge compatibility, test all GFCI and AFCI breakers, and use advanced calibrated infrared thermography to detect hidden electrical hotspots or loose connections that standard visual checks miss.&rdquo;
+                <strong>[00:35 - Electrical &amp; Thermal Diagnostics]:</strong> &ldquo;Inside the main breaker panel, we check wire sizing and test GFCI and AFCI safety breakers. Then we scan the panel with a calibrated infrared thermal camera to spot hot spots or loose connections that a visual check can miss.&rdquo;
               </p>
               <p>
-                <strong>[00:55 - Crawlspace &amp; Structural Envelope]:</strong> &ldquo;From the attic trusses down to the crawlspace piers and subflooring, we evaluate the structural integrity of your foundation, wood moisture content, and plumbing supply lines, giving you complete clarity on the true condition of the property.&rdquo;
+                <strong>[00:55 - Crawlspace &amp; Structural Envelope]:</strong> &ldquo;From the attic trusses down to the crawlspace piers and subflooring, we check the foundation, wood moisture levels, and water supply lines. You get a clear, honest picture of the home&apos;s real condition.&rdquo;
               </p>
               <p>
-                <strong>[01:10 - Same-Day Reporting &amp; Warranty]:</strong> &ldquo;Every inspection is delivered same-day in our digital interactive portal with high-definition photos, video clips, and our $35,000 warranty and guarantee protection. Visit fhinspectionsatl.com or call 678-480-2110 to schedule your two-inspector team today.&rdquo;
+                <strong>[01:10 - Same-Day Reporting &amp; Warranty]:</strong> &ldquo;You&apos;ll get your interactive digital report the same day with HD photos, thermal images, and up to $35,000 in warranty and guarantee protection. Visit fhinspectionsatl.com or call 678-480-2110 to book your two-inspector team.&rdquo;
               </p>
             </div>
           </section>

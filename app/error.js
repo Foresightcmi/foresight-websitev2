@@ -36,7 +36,7 @@ export default function Error({ error, reset }) {
         marginBottom: '2rem',
         lineHeight: '1.6'
       }}>
-        We encountered an unexpected error. Please try again or contact us if the issue persists.
+        Something didn&apos;t load right on our end. Try refreshing the page, or give us a call if the problem keeps showing up.
       </p>
       
       <div style={{ display: 'flex', gap: '1rem', marginBottom: '3rem', flexWrap: 'wrap', justifyContent: 'center' }}>

@@ -18,7 +18,7 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection & Certified Inspectors | From $345',
   },
-  description: '4.8★ Full Home Inspection in Atlanta, GA from $345 ($295 condos). 2 Certified Home Inspectors on every job, free thermal & 4K drone scans + $35,000 Warranty!',
+  description: '4.8★ full home inspections in Atlanta, GA from $345 ($295 condos). Two certified inspectors on every home, free thermal & drone scans, and $35,000 coverage.',
   keywords: [
     'full home inspection',
     'home inspection Atlanta GA',
@@ -69,6 +69,53 @@ export const metadata = {
   },
 };
 
+export const HOME_FAQS = [
+  {
+    q: "How much does a certified home inspection cost in Metro Atlanta?",
+    a: "A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome, scaling with square footage. Pre-Listing and 11-Month Builder Warranty checks also start From $345. Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Call (678) 480-2110 for quotes on radon, sewer scope, mold, pool, or termite services."
+  },
+  {
+    q: "Does Foresight Home Inspections provide mold testing and air quality sampling?",
+    a: "Yes. We offer certified mold testing and indoor air quality sampling across Metro Atlanta (Call (678) 480-2110 for Quote). Baseline testing pairs two indoor living-zone air samples against an outdoor control baseline, with optional surface swabs if you see staining. An independent, accredited microbiology lab analyzes every cassette and returns spore counts in 24 to 48 hours. Your included $10,000 Elite Master Inspection Warranty also adds up to $2,250 in mold remediation coverage."
+  },
+  {
+    q: "Why does Foresight send two home inspectors on every job?",
+    a: "Buying a home is too big a decision to rush with one tired set of eyes. We send two certified inspectors to every property at no extra cost. One inspects the roof, structure, foundation, and exterior while the other tests electrical panels, plumbing, and HVAC. Splitting the work gives your home twice the focus without solo-inspector fatigue."
+  },
+  {
+    q: "What does Christopher Boykin's Certified Master Inspector® credential mean?",
+    a: "Georgia doesn't require a state license for home inspectors, so credentials matter. Christopher Boykin holds the Certified Master Inspector® (CMI #MICB-1082) designation, the highest credential in North America. It verifies over 1,000 fee-paid inspections or equivalent hours, background vetting, continuing education, and strict InterNACHI Standards of Practice."
+  },
+  {
+    q: "What is the difference between a standard solo inspection and Foresight's Dual-Team CMI Protocol?",
+    a: "Because Georgia doesn't license home inspectors, quality varies widely. A solo inspector often spends four or more hours walking a house alone, where fatigue creeps in and thermal or drone scans cost extra. Under Christopher Boykin's Dual-Team CMI Protocol, two certified inspectors split the structure and mechanicals at the same time. You get calibrated infrared thermal scans, 4K drone roof photos, a same-day interactive digital report, and up to $35,000 in protection."
+  },
+  {
+    q: "What is covered under Foresight's up to $35,000 in warranties and guarantees?",
+    a: "Every full residential inspection includes two layers of backing at no extra cost. First is the $10,000 Elite Master Inspection Warranty ($0 deductible), active for 90 days after closing or 120 days from inspection. It covers major appliances up to $2,250 with no age limits, plus up to $2,250 each for structure, HVAC/plumbing/electrical, and mold remediation, and $1,000 for roof leaks. Second is InterNACHI's $25,000 Honor Guarantee protecting your personal property."
+  },
+  {
+    q: "What areas does Foresight Home Inspections serve?",
+    a: "We inspect homes across 87 cities in 20 Metro Atlanta counties within 50 miles of Lithonia. That includes Atlanta, Decatur, Sandy Springs, Alpharetta, Johns Creek, Roswell, Marietta, Smyrna, Lawrenceville, and surrounding North Georgia communities."
+  },
+  {
+    q: "How quickly will I receive my home inspection report?",
+    a: "Most days, you'll have your interactive digital report the same evening, and always within 24 hours. Every report includes high-resolution photos, thermal images, plain-English summaries, and our Digital Repair Request Builder for your Georgia Repair Amendment."
+  },
+  {
+    q: "When should I schedule a new construction home inspection in Atlanta?",
+    a: "For a new build, we recommend three independent checkpoints: pre-pour foundation, Phase 1 Pre-Drywall framing (From $275), and Final New Construction before closing (From $400). Our two-inspector team gives you a clear, code-referenced punch list so your builder fixes issues before you get the keys."
+  },
+  {
+    q: "How do I schedule a certified home inspection near me in Metro Atlanta?",
+    a: "You can book online 24/7 or call (678) 480-2110, Monday through Saturday, with Sunday inspections available By Appointment Only. Every full inspection includes two certified inspectors, calibrated infrared thermal scans, 4K drone roof photos, and 24-hour digital reports."
+  },
+  {
+    q: "Can I get an itemized repair cost estimate for contractor repairs?",
+    a: "Yes. Standard Georgia inspections follow InterNACHI Standards of Practice, so inspectors report defects rather than repair prices by default. If you'd like hard numbers for seller negotiations, we offer an optional Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote). It uses regional contractor cost data and includes plain sample wording for your Georgia Repair Amendment, even if another company did your inspection."
+  }
+];
+
 export default function Home() {
   preload('/images/luxury-home-mobile.webp', {
     as: 'image',
@@ -106,64 +153,14 @@ export default function Home() {
       },
       {
         "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why do you send two home inspectors to a property?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our Two-Inspector Standard ensures maximum accuracy and efficiency. By putting two sets of expert eyes on your home, we catch defects solo inspectors miss, while eliminating solo-inspector fatigue while keeping showing appointments smooth and thorough."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What warranties and guarantees are included with a Foresight inspection?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Every home inspection includes up to $35,000 in combined warranty and guarantee protection: (1) our $10,000 Elite Master Inspection Warranty ($0 deductible) covering appliances, structural elements, HVAC, plumbing, electrical, mold remediation, and roof leaks; and (2) InterNACHI's $25,000 Honor Guarantee backing member integrity with up to $25,000 for personal property replacement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does a certified home inspection cost in Metro Atlanta?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Foresight Home Inspections do mold testing in Atlanta?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline) plus optional surface swabs or extra room samples analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What does Christopher Boykin's Certified Master Inspector® credential mean?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Christopher Boykin is a Certified Master Inspector® (CMI), the highest professional designation in North America. Because Georgia does not require state licensing for home inspectors, Christopher's CMI credential proves thousands of hours of verified field experience, peer-reviewed education, and strict adherence to InterNACHI Standards of Practice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the difference between a standard solo inspection and Foresight's Dual-Team CMI Protocol?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Because Georgia does not require state licensing for home inspectors, standards vary widely across operators. In a standard solo inspection, one inspector must evaluate the entire property alone over 4+ hours, where physical fatigue can set in, specialty scans (thermal, drone) often cost extra, and post-inspection warranties are rarely provided. With Foresight's Dual-Team CMI Protocol, two certified inspectors led by board-certified CMI Christopher Boykin inspect simultaneously, dividing interior systems and structural envelopes. This eliminates solo-inspector fatigue with property-scaled thoroughness, includes complimentary infrared thermal imaging and drone scans, delivers same-day digital reporting with interactive repair request lists, and includes up to $35,000 in combined warranty and guarantee protection."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I get an itemized contractor repair cost estimate for inspection defects?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Standard home inspections in Georgia are strictly diagnostic evaluations in accordance with InterNACHI Standards of Practice (inspectors do not provide repair pricing by default). However, if you choose, Foresight offers an optional Itemized Contractor Repair Cost Estimate (Call 678-480-2110 for Quote). Calibrated using regional Metro Atlanta contractor trade rates, this report provides line-item repair costs and ready-to-use sample repair amendment wording to maximize your seller credit negotiations—available as an add-on to any Foresight inspection or as a standalone review of an outside inspection report."
-            }
+        "mainEntity": HOME_FAQS.map((item) => ({
+          "@type": "Question",
+          "name": item.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": item.a
           }
-        ]
+        }))
       }
     ]
   };
@@ -206,7 +203,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-description">
-            Foresight provides thorough Atlanta home inspections led by board-certified Certified Master Inspector® Christopher Boykin. From single-family homes to luxury estates across 20 Metro Atlanta counties, every inspection features two certified inspectors working in tandem, complimentary infrared thermal imaging, aerial drone roof scanning, and up to $35,000 in combined warranty protection.
+            Buying a home in Metro Atlanta is a big decision, and Georgia&apos;s 5-to-10 day due diligence window moves fast. Led by Certified Master Inspector® Christopher Boykin, we send two certified inspectors to every home across 20 counties. Every visit includes calibrated infrared thermal scans, 4K drone roof photos, and up to $35,000 in warranty protection.
           </p>
 
           <div className="hero-cta-group">
@@ -360,7 +357,7 @@ export default function Home() {
               What does a certified two-inspector home inspection cost in Atlanta, GA?
             </h2>
             <p id="aeo-direct-answer" style={{ fontSize: '0.95rem', color: '#E2E8F0', lineHeight: 1.6, margin: '0 0 0.5rem' }}>
-              A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
+              A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome, scaling with square footage. Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Call (678) 480-2110 for radon, sewer scope, mold, or termite quotes.
             </p>
             <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0 }}>
               Led by Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) &bull; Two inspectors give every roof, crawlspace, and electrical panel focused attention before your Georgia due diligence deadline closes.
@@ -406,7 +403,7 @@ export default function Home() {
               What Brings You Here Today?
             </h2>
             <p style={{ color: '#475569', fontSize: '1.05rem', lineHeight: 1.6, margin: 0 }}>
-              Choose your starting door below—from translating a 3:00 AM house symptom or verifying Lead CMI Christopher Boykin&apos;s credentials to calculating seller credit leverage or browsing Metro Atlanta neighborhoods.
+              Pick where you&apos;d like to start. Whether you&apos;re decoding a 3:00 AM house symptom, verifying Christopher Boykin&apos;s credentials, or estimating seller repair credits, you&apos;ll find plain answers here.
             </p>
           </div>
 
@@ -466,10 +463,10 @@ export default function Home() {
                   Due Diligence ROI
                 </span>
                 <h3 style={{ fontSize: '1.18rem', fontWeight: 800, color: '#0F172A', margin: '0.4rem 0 0.6rem' }}>
-                  Estimate Seller Repair Credit Leverage
+                  Estimate Seller Repair Credits
                 </h3>
                 <p style={{ fontSize: '0.92rem', color: '#334155', lineHeight: 1.55, margin: 0 }}>
-                  Contrast $1,250–$14,200+ in typical Metro Atlanta Georgia Repair Amendment leverage against a From $345 inspection.
+                  Compare $1,250–$14,200+ in typical Metro Atlanta repair costs on a Georgia Repair Amendment against a From $345 inspection.
                 </p>
               </div>
               <span style={{ marginTop: '1rem', fontSize: '0.88rem', fontWeight: 700, color: '#0F172A' }}>
@@ -580,7 +577,7 @@ export default function Home() {
                   6 Free Included Inspection Benefits
                 </h3>
                 <p style={{ color: '#CBD5E1', fontSize: '0.94rem', lineHeight: 1.55, marginBottom: '1.25rem' }}>
-                  Single-family inspections start From $345 (Condos &amp; Townhomes From $295, Pre-Drywall From $275, Final New Construction From $400) with zero surprise upcharges for core diagnostics:
+                  Single-family inspections start From $345 (Condos &amp; Townhomes From $295, Pre-Drywall From $275, Final New Construction From $400). You won&apos;t see surprise upcharges for core tools:
                 </p>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.93rem', color: '#F1F5F9' }}>
                   <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
@@ -634,7 +631,7 @@ export default function Home() {
                   5 Free Metro Atlanta Self-Serve Tools
                 </h3>
                 <p style={{ color: '#334155', fontSize: '0.94rem', lineHeight: 1.55, marginBottom: '1.25rem' }}>
-                  Use our interactive Metro Atlanta diagnostic calculators and comparison guides anytime—no signup or fee required:
+                  Use our Metro Atlanta calculators and comparison guides anytime, with no signup or fee required:
                 </p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                   <Link prefetch={false} href="/homebuyer-red-flags" style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '8px', padding: '0.85rem 1rem', textDecoration: 'none', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem' }}>
@@ -646,8 +643,8 @@ export default function Home() {
                   </Link>
                   <Link prefetch={false} href="/repair-credit-calculator" style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '8px', padding: '0.85rem 1rem', textDecoration: 'none', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem' }}>
                     <div>
-                      <strong style={{ color: '#0F172A', display: 'block', fontSize: '0.96rem' }}>2. Seller Repair Credit Leverage Calculator</strong>
-                      <span style={{ color: '#475569', fontSize: '0.85rem' }}>Estimate $1,250–$14,200+ Georgia Repair Amendment leverage</span>
+                      <strong style={{ color: '#0F172A', display: 'block', fontSize: '0.96rem' }}>2. Seller Repair Credit Calculator</strong>
+                      <span style={{ color: '#475569', fontSize: '0.85rem' }}>Estimate $1,250–$14,200+ in Georgia Repair Amendment credits</span>
                     </div>
                     <span style={{ color: 'var(--color-red)', fontWeight: 800, flexShrink: 0 }}>Open →</span>
                   </Link>
@@ -690,10 +687,10 @@ export default function Home() {
               Field Diagnostics In Action
             </span>
             <h2 style={{ color: 'var(--color-white)', fontSize: '2.4rem', fontWeight: 800 }}>
-              See How Our Two-Inspector Team Evaluates Atlanta Home Systems
+              Watch Our Two-Inspector Team Check an Atlanta Home
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', maxWidth: '720px', margin: '0.5rem auto 0', fontSize: '1.05rem', lineHeight: 1.6 }}>
-              Watch Lead Certified Master Inspector® Christopher Boykin demonstrate our signature two-inspector protocol, major systems inspection, and advanced diagnostic technology in the field.
+              Wondering what really happens during a two-inspector visit? Watch Lead Certified Master Inspector® Christopher Boykin walk through a home&apos;s roof, panel, plumbing, and HVAC in the field.
             </p>
           </div>
 
@@ -784,7 +781,7 @@ export default function Home() {
               Choose the Home Inspection Tier Right for Your Property
             </h2>
             <p style={{ color: '#94A3B8', fontSize: '1.1rem', lineHeight: 1.6 }}>
-              Whether purchasing your first home or investing in a luxury estate, our two-inspector team provides thorough, property-scaled diagnostic depth.
+              Whether you&apos;re buying your first home or looking at a larger estate, you shouldn&apos;t have to guess what&apos;s hiding behind the walls. Our two-inspector team scales its focus to fit your property.
             </p>
           </div>
 
@@ -869,7 +866,7 @@ export default function Home() {
                 Itemized Contractor Repair Cost Estimates &amp; Amendment Exhibits (Call (678) 480-2110 for Quote)
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.98rem', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
-                Standard Georgia home inspections are strictly diagnostic evaluations per InterNACHI Standards of Practice (inspectors do not provide repair pricing by default). However, <strong>if you choose</strong>, Foresight provides an empirical <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> calibrated with regional Metro Atlanta contractor trade labor ($95–$165/hr) and materials schedules.
+                Standard Georgia home inspections follow InterNACHI Standards of Practice, so inspectors report defects rather than repair prices by default. If you want real numbers for your Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong>. It&apos;s calibrated with regional contractor cost data ($95–$165/hr local trade labor and materials).
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.25rem', fontSize: '0.88rem', color: '#94A3B8' }}>
                 <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
@@ -906,15 +903,15 @@ export default function Home() {
               <span className="badge" style={{ background: 'rgba(15, 23, 42, 0.08)', color: '#0F172A', border: '1px solid #0F172A', marginBottom: '1rem', fontWeight: 600 }}>
                 Master-Level Leadership
               </span>
-              <h2 style={{ marginBottom: '1.25rem', color: '#0F172A', fontSize: '2.1rem' }}>Lead Certified Master Inspector® Christopher Boykin: Setting the Top 3% Standard in Georgia</h2>
+              <h2 style={{ marginBottom: '1.25rem', color: '#0F172A', fontSize: '2.1rem' }}>Lead Certified Master Inspector® Christopher Boykin: Top 3% Standards in Georgia</h2>
               <p style={{ marginBottom: '1.25rem', fontSize: '1.1rem', fontWeight: 600, color: '#1E293B', lineHeight: 1.6 }}>
-                While Georgia requires zero state licensing for home inspectors, Christopher Boykin holds the board-certified Certified Master Inspector® (CMI) designation—the highest professional credential in North America, awarded to less than 3% of inspectors.
+                Georgia doesn&apos;t require a state license to inspect homes, so training varies widely. Christopher Boykin earned the board-certified Certified Master Inspector® (CMI) designation, held by fewer than 3% of inspectors in North America.
               </p>
               <p style={{ marginBottom: '1.25rem', fontSize: '1rem', color: '#475569', lineHeight: 1.6 }}>
-                Together with another fully certified professional inspector, our two-inspector team adheres strictly to the rigorous InterNACHI Standards of Practice. Armed with infrared thermal scanners, camera drones, and moisture diagnostics, we deliver detailed reports within 24 hours.
+                He pairs with a second certified inspector on every home, following InterNACHI Standards of Practice. We bring calibrated infrared thermal cameras, 4K drones, and moisture meters, and you&apos;ll have your interactive digital report within 24 hours.
               </p>
               <p style={{ marginBottom: '1.5rem', fontSize: '1rem', color: '#1E293B', lineHeight: 1.6, background: '#F8FAFC', padding: '1.25rem', borderLeft: '4px solid var(--color-gold)', borderRadius: 'var(--radius-sm)', boxShadow: '0 2px 8px rgba(0,0,0,0.03)' }}>
-                Every home inspection integrates infrared thermal imaging and aerial drone technology, and includes up to $35,000 in combined protection &mdash; our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
+                Every full inspection includes calibrated infrared thermal scans and aerial drone roof checks at no extra charge. You&apos;re also backed by up to $35,000 in combined protection: our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
               </p>
               <ul className="cms-content" style={{ marginBottom: '2rem', listStyle: 'none' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', fontWeight: 600, color: '#0F172A' }}>
@@ -1001,7 +998,7 @@ export default function Home() {
               </span>
             </div>
             <p style={{ color: '#334155', fontSize: '0.96rem', lineHeight: 1.7, margin: 0 }}>
-              Georgia does not require state licensing for residential home inspectors, so buyers need verified credentials and field standards before a 5-to-10 day due diligence window closes. Every Foresight evaluation follows the InterNACHI SOP under Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082), backed by 582 completed Metro Atlanta reports and a 4.8 rating across 53 verified Google reviews. Across 20 counties, our two-inspector teams screen properties against documented regional benchmarks: EPA Radon Zone 1 granite bedrock across Fulton, DeKalb, Gwinnett, Cobb, Cherokee, Forsyth, Rockdale, and Hall counties (4.0 pCi/L action level), ASTM E2110 moisture testing on barrier synthetic stucco (EIFS), and U.S. CPSC Pub #516 fire-hazard guidance for 1965–1973 aluminum branch wiring. Paired with calibrated infrared thermal scans and same-day digital reports, buyers negotiate Georgia Repair Amendments with documented evidence.
+              Georgia doesn&apos;t require state licensing for residential home inspectors, so you need verified credentials before your 5-to-10 day due diligence window closes. Every Foresight evaluation follows InterNACHI Standards of Practice under Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082). That work is backed by 582 completed Metro Atlanta reports and a 4.8 rating across 53 verified Google reviews. Across 20 counties, our two-inspector teams screen for documented local risks like EPA Radon Zone 1 granite bedrock (4.0 pCi/L action level) across Fulton, DeKalb, Gwinnett, Cobb, Cherokee, Forsyth, Rockdale, and Hall counties. We also check for aging polybutylene supply pipes and 1965–1973 aluminum branch wiring flagged under U.S. CPSC Pub #516. With calibrated infrared thermal scans and same-day digital reports, you&apos;ll negotiate your Georgia Repair Amendment with clear proof.
             </p>
           </div>
         </div>
@@ -1035,7 +1032,7 @@ export default function Home() {
                   <Image src="/images/infrared-certified-logo.webp" alt="InterNACHI Infrared Certified" width={48} height={48} sizes="48px" style={{ height: '42px', width: 'auto', objectFit: 'contain' }} />
                 </div>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Our professional thermal cameras scan walls, ceilings, and electrical panels to locate hidden plumbing leaks, electrical fire hazards, and missing insulation without damaging any drywall. Included on every inspection at no extra charge.
+                  Our calibrated infrared thermal cameras scan walls, ceilings, and breaker panels to spot hidden plumbing leaks, hot wiring, and missing insulation without cutting drywall. They&apos;re included on every inspection at no extra charge.
                 </p>
               </div>
             </div>
@@ -1053,7 +1050,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We use specialized camera drones to capture high-resolution imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. We inspect the entire exterior from the safest and most effective angles.
+                  We fly 4K camera drones over roofs, chimneys, eaves, and gutters that are too steep, high, or fragile to walk safely. You still get clear close-ups of every shingle and flashing line.
                 </p>
               </div>
             </div>
@@ -1071,7 +1068,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>HD Sewer Scope &amp; Continuous Radon Monitors</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We deploy self-leveling HD fiber-optic lateral cameras to inspect underground sewer lines from cleanout to street main, along with 48-hour continuous electronic radon monitors calibrated for Georgia&apos;s granite bedrock.
+                  We run self-leveling HD fiber-optic cameras through underground sewer lines from the cleanout to the street main. For North Georgia&apos;s granite bedrock, we also deploy 48-hour continuous electronic radon monitors.
                 </p>
               </div>
             </div>
@@ -1120,7 +1117,7 @@ export default function Home() {
           <div className="grid grid-3">
             <div className="card card-premium">
               <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>The Due Diligence Accelerator (2-Inspector Team)</h3>
-              <p>In Atlanta's competitive market, your due diligence window closes quickly. Our two-inspector team delivers 2x diagnostic depth with dedicated structural and mechanical focus and zero solo-inspector fatigue and guarantees your comprehensive digital report within 24 hours—giving you the maximum possible time to negotiate repairs or price drops.</p>
+              <p>In Atlanta&apos;s fast market, your 5-to-10 day due diligence window disappears quickly. Our two-inspector team splits structural and mechanical checks so neither inspector gets fatigued. You&apos;ll get your interactive digital report within 24 hours with clear proof for repair negotiations.</p>
             </div>
             <div className="card">
               <h3 style={{ marginBottom: '1rem' }}>Advanced Tech Included</h3>
@@ -1168,7 +1165,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.75rem', fontWeight: 700 }}>Free Utility Setup: Utilities Plus Concierge</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.025rem', lineHeight: 1.6 }}>
-                  Whether you are moving across town or across the country, all Foresight clients gain complimentary access to our local partner, <a href="https://utilities-plus.com/our-services/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. This dedicated Utility Concierge Service gets all your utilities (power, gas, water, high-speed fiber internet, and home security) set up quickly at competitive local market rates, saving you time before move-in.
+                  Moving across town or from out of state comes with enough phone calls. Every Foresight client gets free access to our local partner, <a href="https://utilities-plus.com/our-services/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. Their team compares local rates and sets up your power, gas, water, fiber internet, and security before move-in day.
                 </p>
               </div>
             </div>
@@ -1186,7 +1183,7 @@ export default function Home() {
               Up to <span style={{ color: 'var(--color-gold)' }}>$35,000</span> in Combined Warranty & Guarantee Protection
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', maxWidth: '850px', margin: '0 auto', fontSize: '1.2rem', lineHeight: 1.6 }}>
-              Because Christopher Boykin is a Certified Master Inspector® (CMI) &mdash; the highest credential awarded by the Master Inspector Certification Board &mdash; every Foresight inspection includes two layers of backing: the <strong>$10,000 Elite Master Inspection Warranty</strong> plus <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong>.
+              Christopher Boykin holds the Certified Master Inspector® (CMI) designation, the highest credential from the Master Inspector Certification Board. Because of that standing, every Foresight inspection includes two layers of backing: our <strong>$10,000 Elite Master Inspection Warranty</strong> and <strong>InterNACHI&rsquo;s $25,000 Honor Guarantee</strong>.
             </p>
           </div>
           
@@ -1274,14 +1271,14 @@ export default function Home() {
                 InterNACHI® is so confident in the vetted background, character, and professional integrity of its certified inspectors that every inspection is backed by an exclusive <strong>$25,000 Honor Guarantee</strong>.
               </p>
               <p style={{ color: '#94A3B8', fontSize: '0.88rem', lineHeight: 1.65, borderLeft: '3px solid var(--color-gold)', paddingLeft: '1rem', margin: 0 }}>
-                InterNACHI® provides up to $25,000 aggregate coverage for the replacement of personal property during an inspection, ensuring complete financial security, mutual trust, and total peace of mind for buyers and real estate professionals across the United States and Canada.
+                InterNACHI® provides up to $25,000 in coverage to replace personal property lost during an inspection. It&apos;s valid across the U.S. and Canada, giving homeowners and agents extra confidence when letting an inspection team inside.
               </p>
             </div>
           </div>
           
           <div style={{ textAlign: 'center', marginTop: '3rem' }}>
             <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.125rem', marginBottom: '1.5rem', maxWidth: '700px', margin: '0 auto 1.5rem' }}>
-              A thorough inspection protects your closing budget and gives your agent documented leverage to negotiate repairs or seller credits.
+              A thorough inspection protects your closing budget and gives your agent clear proof to negotiate repairs or seller credits.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                 <Link prefetch={false} href="/quote" className="btn btn-outline" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
@@ -1305,54 +1302,7 @@ export default function Home() {
             Get direct, factual answers to common questions about home inspections in Atlanta.
           </p>
 
-          <FaqSearch
-            faqs={[
-              {
-                q: "How much does a certified home inspection cost in Metro Atlanta?",
-                a: "Foresight home inspections start from $295 for condos and townhomes, from $345 for single-family homes (Buyer, Pre-Listing, and 11-Month Builder Warranty), from $275 for Phase 1 Pre-Drywall, and from $400 for Final New Construction based on square footage. Auxiliary diagnostics—including certified mold and indoor air quality lab testing, sewer scope camera inspections, 48-hour continuous radon gas testing, pool and spa evaluations, and official termite (WDO) reports—are custom-quoted by calling (678) 480-2110."
-              },
-              {
-                q: "Does Foresight Home Inspections provide mold testing and air quality sampling?",
-                a: "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta (Call 678-480-2110 for Quote). Baseline testing includes calibrated spore-trap air sampling (2 indoor living zones tested against an outdoor control baseline), plus optional surface swabs or extra room air samples as needed. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count reports returned in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage."
-              },
-              {
-                q: "Why does Foresight send two home inspectors on every job?",
-                a: "Foresight Home Inspections sends two fully certified inspectors to every property. One inspector focuses on the roof, structure, foundation, and exterior envelope while the other evaluates interior plumbing, electrical, and HVAC systems in parallel. This dual-coverage protocol delivers twice the diagnostic focus, eliminates solo-inspector fatigue, and scales cleanly to each property's complexity."
-              },
-              {
-                q: "What does Christopher Boykin's Certified Master Inspector® credential mean?",
-                a: "Christopher Boykin is a Certified Master Inspector® (CMI), the highest professional designation in North America. Because Georgia does not require state licensing for home inspectors, Christopher's CMI credential proves thousands of hours of verified field experience, peer-reviewed education, and strict adherence to InterNACHI Standards of Practice."
-              },
-              {
-                q: "What is the difference between a standard solo inspection and Foresight's Dual-Team CMI Protocol?",
-                a: "Because Georgia does not require state licensing for home inspectors, standards vary widely across operators. In a standard solo inspection, one inspector must evaluate the entire property alone over 4+ hours, where physical fatigue can set in, specialty scans (thermal, drone) often cost extra, and post-inspection warranties are rarely provided. With Foresight's Dual-Team CMI Protocol, two certified inspectors led by board-certified CMI Christopher Boykin inspect simultaneously, dividing interior systems and structural envelopes. This eliminates solo-inspector fatigue with property-scaled thoroughness, includes complimentary infrared thermal imaging and drone scans, delivers same-day digital reporting with 1-click Georgia repair lists, and includes up to $35,000 in combined warranty and guarantee protection."
-              },
-              {
-                q: "What is covered under Foresight's up to $35,000 in warranties and guarantees?",
-                a: "Every standard home buyer inspection automatically includes two independent protection tiers: (1) The $10,000 Elite Master Inspection Warranty with $0 deductible active for 90 days post-closing, covering appliances (up to $2,250 with no age limits), structural framing ($2,250), HVAC/electrical/plumbing mechanicals ($2,250), mold remediation ($2,250), and roof leaks ($1,000); and (2) InterNACHI's $25,000 Honor Guarantee, where InterNACHI® backs member integrity by paying up to $25,000 for replacement of personal property. Combined, you receive up to $35,000 in total protection at zero extra cost."
-              },
-              {
-                q: "What areas does Foresight Home Inspections serve?",
-                a: "Foresight Home Inspections serves 87 cities across 20 Metro Atlanta counties, including Lithonia, Decatur, Sandy Springs, Alpharetta, Johns Creek, Roswell, Marietta, Smyrna, Atlanta, and surrounding North Georgia communities."
-              },
-              {
-                q: "How quickly will I receive my home inspection report?",
-                a: "Most of the time, you will receive your comprehensive digital report the very same day—and definitely within 24 hours of your inspection. Our reports include detailed photos, infrared thermal imaging scans, and clear recommendation summaries for easy seller negotiations."
-              },
-              {
-                q: "When should I schedule a new construction home inspection in Atlanta?",
-                a: "For new construction homes, we recommend 3 critical milestones: pre-pour foundation, pre-drywall framing, and final walk-through before closing. Our 2-inspector team provides an objective, code-referenced punch list so items are addressed under your builder warranty before final closing."
-              },
-              {
-                q: "How do I schedule a certified home inspection near me in Metro Atlanta?",
-                a: "Foresight Home Inspections serves all 87 municipalities across Metro Atlanta with rapid 24-hour report turnaround. Every inspection includes two certified inspectors led by a Certified Master Inspector®, complimentary infrared thermal imaging, and aerial drone roof scans. You can book online 24/7 or call 678-480-2110."
-              },
-              {
-                q: "Can I get an itemized repair cost estimate for contractor repairs?",
-                a: "Yes. While standard Georgia home inspections are strictly diagnostic evaluations per InterNACHI Standards of Practice (inspectors do not provide repair estimates by default), Foresight offers an optional Itemized Contractor Repair Cost Estimate (Call 678-480-2110 for Quote). Calibrated using regional Metro Atlanta contractor trade rates, this report provides line-item repair costs and ready-to-use sample repair amendment wording to maximize your seller repair credit negotiations, and is also available as a standalone review for buyers who hired an outside inspection company."
-              }
-            ]}
-          />
+          <FaqSearch faqs={HOME_FAQS} />
         </div>
       </section>
 

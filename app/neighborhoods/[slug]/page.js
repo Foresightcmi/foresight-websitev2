@@ -206,7 +206,7 @@ export default async function NeighborhoodPage({ params }) {
               {hood.type}
             </span>
             <span className="badge" style={{ background: 'rgba(212,175,55,0.15)', color: 'var(--color-gold)', border: '1px solid rgba(212,175,55,0.45)', fontSize: '0.85rem', backdropFilter: 'blur(8px)' }}>
-              ⏳ Era: {hood.era}
+              Era: {hood.era}
             </span>
           </div>
 
@@ -255,7 +255,7 @@ export default async function NeighborhoodPage({ params }) {
                 What should homebuyers inspect in {hood.name} ({hood.city}, GA) and what does an inspection cost?
               </h2>
               <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA from $345 ($295 condos), deploying <strong>two certified inspectors</strong> with free thermal imaging, 4K drone scans, and <strong>$35,000 warranty protection</strong>. {hood.intro}
+                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA starting From $345 ($295 condos). We send <strong>two certified inspectors</strong> with free thermal imaging, 4K drone scans, and <strong>$35,000 protection</strong>. {hood.intro}
               </p>
               <div style={{ padding: '1.1rem 1.25rem', background: 'var(--color-gray-light)', borderRadius: '8px', borderLeft: '4px solid var(--color-red)' }}>
                 <strong style={{ color: 'var(--color-dark)', display: 'block', marginBottom: '0.5rem', fontSize: '0.92rem' }}>
@@ -314,7 +314,7 @@ export default async function NeighborhoodPage({ params }) {
 
           <div style={{ marginTop: '2rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', background: '#0F172A', color: '#FFFFFF', borderRadius: '10px', padding: '1.25rem 1.5rem', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
             <div style={{ fontSize: '0.94rem', color: '#E2E8F0' }}>
-              <strong style={{ color: 'var(--color-gold)' }}>4.8★ (53 Reviews)</strong> &bull; {hood.name} Repair Leverage Tools:
+              <strong style={{ color: 'var(--color-gold)' }}>4.8★ (53 Reviews)</strong> &bull; {hood.name} Repair Credit Tools:
             </div>
             <div style={{ display: 'flex', gap: '0.65rem', flexWrap: 'wrap' }}>
               <Link href="/repair-credit-calculator" className="btn btn-gold" style={{ padding: '0.55rem 0.95rem', fontSize: '0.86rem' }}>Repair Credit Calculator</Link>

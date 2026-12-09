@@ -32,12 +32,12 @@ const SYMPTOM_CARDS = [
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'In Georgia’s humid Piedmont red-clay belt, vented crawlspaces and unsealed basements trap ground vapor and stormwater runoff. Once wood moisture equivalent (WME) exceeds 19%, wood-decay fungi digest floor joists and sill plates while the stack effect draws up to 50% of crawlspace air—and airborne mold spores—upward into bedroom ductwork.',
+      'In Georgia’s humid red-clay soil, vented crawlspaces and unsealed basements trap ground vapor and runoff. Once wood moisture (WME) passes 19%, decay fungus eats into floor joists. The stack effect (warm air rising) also pulls up to 50% of crawlspace air straight into bedrooms.',
     twoInspectorProtocol:
-      'While Inspector 01 physically traverses the entire crawlspace with pin and pinless digital moisture meters checking pier spacing, vapor barriers, and fungal growth, Inspector 02 runs calibrated infrared thermal sweeps across interior subfloors and HVAC supply registers. Optional Mold & Air Quality spore-trap lab testing is available (Call (678) 480-2110 for Quote).',
+      'Inspector 01 crawls the full subfloor with digital moisture meters to check piers, vapor barriers, and fungal growth. Inspector 02 runs calibrated infrared thermal scans across interior floors and vents. Need lab spore testing? Call (678) 480-2110 for a Mold & Air Quality quote.',
     leverageRange: '$3,500 – $12,000+',
     leverageDetail:
-      'Typical Metro Atlanta contractor pricing for 12-mil encapsulation, commercial dehumidification, French drainage, or joist sistering runs $3,500–$12,000+ in Georgia Repair Amendment credits—versus a From $345 single-family inspection (+$75 unfinished crawlspace/basement).',
+      'Metro Atlanta contractors typically charge $3,500–$12,000+ for encapsulation, dehumidifiers, French drains, or joist sistering. Catching that before closing starts with a From $345 single-family inspection (+$75 unfinished crawlspace or basement).',
     defectLinks: [
       { label: 'Crawlspace Fungus & Joist Rot Guide', href: '/defects/crawlspace-fungus-joist-rot-inspection' },
       { label: 'Crawlspace Moisture Blog Study', href: '/blog/crawlspace-moisture-silent-threat-georgia-foundations' },
@@ -57,12 +57,12 @@ const SYMPTOM_CARDS = [
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'Shrink-swell Piedmont clay expands sharply when saturated by unextended downspouts and contracts during summer droughts, producing differential footing settlement and stair-step mortar fractures. Failed kick-out flashings and poor drainage also trap water behind exterior siding and rot load-bearing rim joists out of sight.',
+      'Georgia Piedmont clay swells when downspouts dump water near the foundation and shrinks during dry summers. That cycle causes uneven footing movement and stair-step mortar cracks. Missing kick-out flashings also let rain rot load-bearing rim joists behind siding.',
     twoInspectorProtocol:
-      'Inspector 01 evaluates exterior drainage slope, retaining walls, footing settlement patterns, and siding or brick wall clearances. Simultaneously, Inspector 02 measures interior floor deflection, tests door/window racking, and conducts non-invasive infrared thermal imaging across exterior wall cavities for moisture anomalies.',
+      'Inspector 01 checks yard grading, retaining walls, footing settlement patterns, and siding clearances. At the same time, Inspector 02 checks interior floor slopes, sticky doors and windows, and exterior walls with a calibrated infrared thermal camera.',
     leverageRange: '$4,200 – $14,200+',
     leverageDetail:
-      'Helical pier underpinning, rim-joist sistering, or targeted siding and flashing repairs routinely support $4,200–$14,200+ in typical Metro Atlanta contractor repair or Georgia Repair Amendment credits—backed by a From $345 home inspection (From $295 condos).',
+      'Helical piers, rim-joist sistering, or siding and flashing repairs often support $4,200–$14,200+ in Georgia Repair Amendment credits. That documentation starts with a From $345 home inspection (From $295 condos).',
     defectLinks: [
       { label: 'Crawlspace Moisture & Joist Rot Guide', href: '/defects/crawlspace-fungus-joist-rot-inspection' },
       { label: 'Georgia Red Clay Foundation Study', href: '/blog/atlanta-red-clay-soil-foundation-settlement' },
@@ -82,12 +82,12 @@ const SYMPTOM_CARDS = [
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'Over 80% of residential roof leaks begin at deteriorated neoprene plumbing boots, chimney counter-flashings, and valley transitions—not missing shingles—while attic HVAC condensate overflow or aging 12+ year gas furnace heat exchangers often trigger localized ceiling stains beneath mechanical platforms.',
+      'Over 80% of roof leaks start at cracked rubber plumbing boots, chimney flashings, and roof valleys rather than missing shingles. Ceiling spots also show up beneath overflowing attic HVAC drain pans or aging gas furnaces.',
     twoInspectorProtocol:
-      'Inspector 01 walks accessible roof planes and flies a 4K aerial inspection drone over steep pitches, valleys, and chimney shoulders while checking attic sheathing directly beneath stain zones. Inspector 02 scans ceiling drywall with calibrated infrared thermal cameras, checks HVAC delta-T splits, and evaluates furnace combustion safety.',
+      'Inspector 01 walks safe roof slopes, flies a 4K drone over steep pitches and chimneys, and checks attic wood beneath stains. Inspector 02 scans ceilings with a calibrated infrared thermal camera and checks HVAC temperature splits (delta-T).',
     leverageRange: '$1,250 – $9,800+',
     leverageDetail:
-      'Flashing retrofits, decking repairs, HVAC condensate/coil replacements, or full shingle replacement generate $1,250–$9,800+ in documented Georgia Repair Amendment leverage—with calibrated thermal and 4K drone scans included free on every From $345 inspection.',
+      'Flashing repairs, decking fixes, HVAC coil work, or roof replacement regularly back up $1,250–$9,800+ in Georgia Repair Amendment requests. Thermal and 4K drone scans come free on every From $345 inspection.',
     defectLinks: [
       { label: 'Roof Flashing & Chimney Leak Guide', href: '/defects/unsealed-roof-flashing-water-leak-inspection' },
       { label: 'HVAC Heat Exchanger Safety Guide', href: '/defects/heat-exchanger-hvac-inspection' },
@@ -107,12 +107,12 @@ const SYMPTOM_CARDS = [
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'Federal Pacific Electric (FPE) Stab-Lok and Zinsco panels fail to trip under dead-short overloads 25%–60% of the time (IEEE/NJIT), while 1965–1973 single-strand aluminum wiring carries a 55x higher outlet fire risk (CPSC #516). Meanwhile, 1978–1995 grey Quest (PB2110) polybutylene supply lines oxidize from municipal chlorine and rupture inside walls, often disqualifying Georgia homeowners insurance.',
+      'Federal Pacific Stab-Lok and Zinsco breakers fail to trip 25%–60% of the time during overloads (IEEE/NJIT). Homes built from 1965–1973 can have aluminum wiring with higher outlet fire risk (CPSC #516). Grey 1978–1995 polybutylene (Quest PB2110) pipes also break down from treated water and can block Georgia home insurance.',
     twoInspectorProtocol:
-      'Inspector 02 pulls dead-front panel covers to verify panel make, conductor material, double-tapped neutrals, and thermal breaker hotspots while logging every PB2110 supply line and crimp fitting. Inspector 01 evaluates main water pressure, crawlspace supply runs, and exterior grounding rods. Pair with Sewer Scope HD camera screening (Call (678) 480-2110 for Quote).',
+      'Inspector 02 opens panel covers to check the panel brand, wire type, double-tapped breakers, and thermal hot spots while logging any grey PB2110 pipes. Inspector 01 checks water pressure, crawlspace supply runs, and grounding rods. Pair with a Sewer Scope camera check (Call (678) 480-2110 for Quote).',
     leverageRange: '$1,800 – $12,000+',
     leverageDetail:
-      '200-Amp service panel replacement ($1,800–$3,800), AlumiConn pigtailing, or full PEX-a repiping ($4,500–$12,000+) creates decisive closing credit leverage against a From $345 inspection (+$75 for 50+ yr vintage homes; -$25 strictly for Verified Licensed Georgia Realtors).',
+      'A 200-Amp panel swap ($1,800–$3,800), AlumiConn pigtailing, or full PEX repipe ($4,500–$12,000+) backs up clear closing credits. Single-family inspections start From $345 (+$75 for 50+ yr vintage homes; -$25 strictly for Verified Licensed Georgia Realtors).',
     defectLinks: [
       { label: 'FPE & Zinsco Panel Hazard Guide', href: '/defects/federal-pacific-zinsco-panel-inspection' },
       { label: 'Polybutylene (Quest) Pipe Guide', href: '/defects/polybutylene-pipe-plumbing-defect-inspection' },
@@ -132,12 +132,12 @@ const SYMPTOM_CARDS = [
       '3. Comparing Georgia Inspectors',
     ],
     buildingScience:
-      'Municipal code inspectors spend brief minutes checking minimum life-safety code items across dozens of stops a day—they do not check builder craftsmanship, over-bored floor joists before drywall, missing hurricane ties, unsealed roof penetrations, missing attic insulation baffles, or crushed underground PVC sewer laterals.',
+      'County code inspectors only have a few minutes per stop to check bare-minimum life-safety code. They don\'t check builder quality, over-notched floor joists before drywall, missing hurricane ties, unsealed roof flashings, or crushed underground sewer lines.',
     twoInspectorProtocol:
-      'Led by an InterNACHI Certified New Construction Inspector and Certified 11th Month Warranty Inspector, Foresight deploys two certified inspectors for Phase 1 Pre-Drywall (From $275), Final New Construction (From $400), and Month-11 Builder Warranty (From $345) evaluations—including free infrared thermal insulation scans and 4K roof drone imagery.',
+      'Christopher Boykin is an InterNACHI Certified New Construction Inspector and 11th Month Warranty Inspector. Our two-inspector team covers Phase 1 Pre-Drywall (From $275), Final New Construction (From $400), and Month-11 Builder Warranty (From $345), with free thermal and 4K roof drone scans.',
     leverageRange: '$1,500 – $8,500+',
     leverageDetail:
-      'Catching framing defects before drywall (From $275) or documenting HVAC, roof flashing, and grading punch lists before closing (From $400) saves $1,500–$8,500+ in post-closing out-of-pocket repairs, with $200 Repair Re-Inspections available to verify builder corrections.',
+      'Catching framing mistakes before drywall (From $275) or documenting HVAC, roof, and grading issues before closing (From $400) can save $1,500–$8,500+ out of pocket. We also offer $200 Repair Re-Inspections to verify builder fixes.',
     defectLinks: [
       { label: 'Why New Construction Needs Inspections', href: '/blog/why-new-construction-needs-inspections' },
       { label: 'Pre-Drywall Framing Checklist', href: '/blog/pre-drywall-framing-inspection-georgia-new-construction' },
@@ -151,19 +151,19 @@ const SYMPTOM_CARDS = [
   {
     id: 'short-due-diligence',
     symptom: 'Short 3-7 day Georgia due diligence window',
-    badge: 'Speed + Master-Level Leverage',
+    badge: 'Speed + Master-Level Clarity',
     stages: [
       '1. New Build / Hidden Risk Check',
       '3. Comparing Georgia Inspectors',
       '4. Negotiating Seller Credits',
     ],
     buildingScience:
-      'Georgia does not license home inspectors, and waiting 48–72 hours for a fatigued solo inspector to send a generic PDF leaves zero time to review defects, request specialist bids, or submit a Georgia Repair Amendment before earnest money locks in.',
+      'Georgia doesn\'t license home inspectors. Waiting 48–72 hours for one tired inspector to finish a generic PDF leaves almost no time to get repair quotes or file a Georgia Repair Amendment before your earnest money locks in.',
     twoInspectorProtocol:
-      'Foresight dispatches two certified inspectors simultaneously under CMI Christopher Boykin’s protocol—providing 2x diagnostic depth, dedicated structural + mechanical focus, active SUPRA eKEY access, free thermal & 4K drone scans, same-day interactive digital reporting with Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Warranty $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+      'We send two certified inspectors together under CMI Christopher Boykin’s protocol for 2x diagnostic depth and active SUPRA eKEY access. You get free thermal and 4K drone scans, a same-day interactive digital report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
     leverageRange: '$1,250 – $14,200+',
     leverageDetail:
-      'Same-day digital reporting preserves full due diligence negotiation runway for $1,250–$14,200+ in seller closing credits (Single-Family From $345; Condos/Townhomes From $295 [<=1,000 sq ft = $295, >1,000 sq ft = $325]). Auxiliary testing (Radon, Termite/WDO, Sewer Scope, Pool & Spa, Repair Cost Estimates): Call (678) 480-2110 for Quote.',
+      'Same-day reports keep your due-diligence clock intact for $1,250–$14,200+ in seller closing credits (Single-Family From $345; Condos/Townhomes From $295 [<=1,000 sq ft = $295, >1,000 sq ft = $325]). For Radon, Termite/WDO, Sewer Scope, Pool & Spa, or Repair Cost Estimates, Call (678) 480-2110 for Quote.',
     defectLinks: [
       { label: 'Georgia Repair Negotiation Guide', href: '/blog/how-to-negotiate-home-inspection-repairs-georgia-gar-contract' },
       { label: '3-Day Due Diligence Dual-Team Study', href: '/blog/atlanta-housing-market-due-diligence-contract-trends' },
@@ -466,7 +466,7 @@ export default function SymptomTranslatorClient() {
                   }}
                 >
                   <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#92400E', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-                    (C) Metro Atlanta Repair Credit Leverage
+                    (C) Metro Atlanta Repair Credit Range
                   </div>
                   <div style={{ fontSize: '1.35rem', fontWeight: 900, color: 'var(--color-red)', marginBottom: '0.4rem' }}>
                     {item.leverageRange}

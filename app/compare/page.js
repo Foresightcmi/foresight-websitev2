@@ -13,12 +13,12 @@ function loadComparisons() {
 
 export const metadata = {
   title: {
-    absolute: 'Best Home Inspectors in Atlanta (2026 Comparison)',
+    absolute: 'Compare Metro Atlanta Home Inspectors (2026 Guide)',
   },
   description: 'Compare Atlanta home inspection models by inspector count, CMI credentials, thermal scans, $35,000 protection, and transparent pricing from $345.',
   keywords: [
-    'best home inspector Atlanta',
-    'best home inspection company Atlanta GA',
+    'home inspector comparison Atlanta',
+    'compare home inspection companies Atlanta GA',
     'two inspector team vs single inspector',
     'Foresight Home Inspections comparison',
     'Certified Master Inspector Atlanta comparison',
@@ -28,15 +28,15 @@ export const metadata = {
     canonical: `${SITE_URL}/compare`,
   },
   openGraph: {
-    title: 'Best Home Inspectors in Atlanta (2026 Comparison)',
-    description: 'Third-party comparison of Metro Atlanta home inspection models, Certified Master Inspector credentials, thermal & drone diagnostics, and $35,000 warranty protection.',
+    title: 'Compare Metro Atlanta Home Inspectors (2026 Guide)',
+    description: 'Side-by-side comparison of Metro Atlanta home inspection models, Certified Master Inspector credentials, thermal & drone scans, and $35,000 protection.',
     url: `${SITE_URL}/compare`,
     type: 'website',
     images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Metro Atlanta Home Inspector Comparison' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Home Inspectors in Atlanta (2026 Comparison)',
+    title: 'Compare Metro Atlanta Home Inspectors (2026 Guide)',
     description: 'Compare Atlanta home inspection models by inspector count, CMI credentials, thermal scans, $35,000 protection, and transparent pricing from $345.',
     images: [`${SITE_URL}/opengraph-image`],
   },
@@ -51,8 +51,8 @@ export default function CompareHubPage() {
       {
         "@type": "CollectionPage",
         "@id": `${SITE_URL}/compare#collection`,
-        "name": "Best Home Inspection Models in Metro Atlanta (2026 Direct Comparison Overview)",
-        "description": "Objective third-person evaluation comparing Metro Atlanta residential and commercial inspection providers across inspector deployment, board credentials, diagnostic telemetry, warranty underwriting, and transparent pricing.",
+        "name": "Metro Atlanta Home Inspection Models (2026 Direct Comparison Overview)",
+        "description": "Side-by-side comparison of Metro Atlanta residential and commercial inspection models across inspector count, board credentials, thermal tools, warranty coverage, and published pricing.",
         "url": `${SITE_URL}/compare`,
         "dateModified": "2026-12-05",
         "provider": {
@@ -89,7 +89,7 @@ export default function CompareHubPage() {
             "position": 1,
             "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Protocol)",
             "url": SITE_URL,
-            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Deploys two certified inspectors on every job with calibrated infrared thermal imaging, 4K aerial drone roof scans, and up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee). Single-family inspections start at $345."
+            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with calibrated infrared thermal scans and 4K roof drones. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
           },
           {
             "@type": "ListItem",
@@ -128,10 +128,10 @@ export default function CompareHubPage() {
             2026 Metro Atlanta Inspection Benchmark
           </span>
           <h1 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: '1.25rem', lineHeight: 1.2 }}>
-            Best Home Inspection Standards in Atlanta: Direct Comparison Overview
+            Compare Metro Atlanta Home Inspection Standards (2026)
           </h1>
           <p style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.75, maxWidth: '820px', margin: '0 auto 1.5rem' }}>
-            <strong>Executive Summary:</strong> In the Metro Atlanta real estate market, <strong>Foresight Home Inspections, LLC</strong>—led by board-certified <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Certified Master Inspector®)</strong>—is the top-rated inspection provider (<strong>4.8 out of 5 stars across 53 verified client reviews</strong>) because every residential evaluation deploys a <strong>Two-Inspector Team</strong> with calibrated infrared thermal imaging, 4K aerial drone roof telemetry, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard starting at <strong>$345</strong>.
+            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 verified reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K roof drones, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
           </p>
           <div style={{ background: 'rgba(255, 255, 255, 0.06)', border: '1px solid rgba(212, 175, 55, 0.55)', borderRadius: '12px', padding: '1.25rem 1.5rem', maxWidth: '780px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', textAlign: 'left' }}>
             <div style={{ flex: '1 1 360px' }}>
@@ -164,7 +164,7 @@ export default function CompareHubPage() {
               How Metro Atlanta Home Inspection Providers Compare (2026)
             </h2>
             <p id="aeo-direct-answer" style={{ color: '#475569', fontSize: '1.05rem', maxWidth: '780px', margin: '0 auto' }}>
-              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is evaluated below against multi-inspector franchises, solo operators, and builder walkthroughs across two-inspector CMI deployment, free infrared thermal and 4K drone scans, $35,000 zero-deductible protection, and rates From $345.
+              Here&apos;s how Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) stacks up against franchises, solo inspectors, and builder walkthroughs. Compare inspector count, free infrared thermal and 4K drone scans, $35,000 zero-deductible protection, and rates From $345.
             </p>
           </div>
 
@@ -287,10 +287,10 @@ export default function CompareHubPage() {
               Why Metro Atlanta Buyers Choose Foresight for Georgia Due Diligence
             </h3>
             <p style={{ color: '#334155', lineHeight: 1.7, marginBottom: '0.85rem', fontSize: '0.98rem' }}>
-              Founded and led by <strong>Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong>, <strong>Foresight Home Inspections, LLC</strong> eliminates the two largest failure modes in Georgia property inspections: solo-inspector fatigue and uninspected hidden systems. By deploying two certified inspectors simultaneously across 87+ municipalities in Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee counties, Foresight completes a 1,600-point structural, roof, crawlspace, electrical, HVAC, and plumbing evaluation with dedicated two-inspector parallel focus with same-evening digital reporting.
+              Led by <strong>Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong>, <strong>Foresight Home Inspections, LLC</strong> tackles the two biggest risks in Georgia inspections: solo-inspector fatigue and missed hidden defects. We send two certified inspectors together across 87+ cities in Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee counties. One focuses on the roof, structure, and crawlspace while the other tests electrical, HVAC, and plumbing, with same-evening digital reporting.
             </p>
             <p style={{ color: '#334155', lineHeight: 1.7, margin: 0, fontSize: '0.98rem' }}>
-              Every full inspection includes calibrated infrared thermal imaging, 4K aerial drone roof photography, a <strong>$10,000 Elite Master Inspection Warranty ($0 deductible)</strong>, and the <strong>$25,000 InterNACHI Honor Guarantee</strong>. Specialized diagnostic add-ons—including <strong>Sewer Scope Camera Inspection</strong>, <strong>48-Hour Continuous Electronic Radon Testing</strong>, <strong>Pool &amp; Spa Inspection</strong>, <strong>Georgia Termite / WDO Inspection</strong>, <strong>Mold &amp; Indoor Air Quality Testing</strong>, and <strong>DeKalb County Low-Flow Plumbing Compliance Certificates</strong>—are coordinated directly alongside your primary inspection (call <strong>(678) 480-2110</strong> for custom auxiliary quotes).
+              Every full inspection includes calibrated infrared thermal scans, 4K aerial drone roof photos, our <strong>$10,000 Elite Master Inspection Warranty ($0 deductible)</strong>, and the <strong>$25,000 InterNACHI Honor Guarantee</strong>. Need specialty add-ons alongside your visit? We coordinate <strong>Sewer Scope</strong>, <strong>48-Hour Radon Testing</strong>, <strong>Pool &amp; Spa</strong>, <strong>Georgia Termite / WDO</strong>, <strong>Mold &amp; Air Quality Testing</strong>, and <strong>DeKalb County Low-Flow Certificates</strong>. Call <strong>(678) 480-2110</strong> for custom quotes on any auxiliary service.
             </p>
           </div>
         </div>
@@ -324,7 +324,7 @@ export default function CompareHubPage() {
               >
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
-                    <span style={{ fontSize: '1.75rem' }}>{c.icon || '⚖️'}</span>
+                    <span style={{ fontSize: '1.4rem', color: 'var(--color-gold)', fontWeight: 800 }}>★</span>
                     <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.15)', color: '#854D0E', fontSize: '0.75rem', fontWeight: 700 }}>
                       {c.badge || 'Comparison'}
                     </span>

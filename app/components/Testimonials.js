@@ -37,7 +37,7 @@ export default function Testimonials() {
             How Choosing Foresight Saves <span style={{ color: '#B45309' }}>Thousands</span>
           </h2>
           <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: 1.65 }}>
-            A standard home inspection finds basic defects—Foresight’s two person inspection team and high-tech diagnostic sweeps locate hidden major system issues, giving you the leverage to negotiate tens of thousands off your purchase.
+            When you&apos;re under contract in Georgia, finding a major problem early can save you thousands. Our two-inspector team and calibrated thermal scans document hidden system issues so your agent can negotiate real repair credits.
           </p>
         </div>
 
@@ -116,8 +116,8 @@ export default function Testimonials() {
             <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Inspectors On-Site</span>
           </div>
           <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
-            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>$10K</strong>
-            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Warranty Included</span>
+            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>$35K</strong>
+            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Combined Protection</span>
           </div>
           <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
             <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>87+</strong>

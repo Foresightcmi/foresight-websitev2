@@ -57,7 +57,7 @@ export default function TrueValueComparison() {
             <span style={{ color: 'var(--color-gold)' }}>The True Cost of a Standard Solo Inspection in Georgia</span>
           </h2>
           <p style={{ color: '#94A3B8', maxWidth: '820px', margin: '0 auto', fontSize: '1.08rem', lineHeight: 1.7 }}>
-            In Georgia, where home inspectors are not required to hold state licensing, homebuyers face a structural choice: hiring a standard solo inspector who works alone, or dispatching Foresight&rsquo;s Two-Inspector Certified Master Team. When you compare on-site time, physical fatigue, and hidden add-on fees, here is the empirical breakdown.
+            Georgia doesn&apos;t require a state license for home inspectors, so you face a clear choice: hire one inspector working alone, or book Foresight&apos;s two-inspector CMI team. Once you compare on-site focus, fatigue, and add-on fees, here&apos;s how the numbers actually stack up.
           </p>
         </div>
 
@@ -163,10 +163,10 @@ export default function TrueValueComparison() {
                     Digital Report Delivery Time
                   </td>
                   <td style={{ padding: '1.15rem 1.5rem', color: '#CBD5E1' }}>
-                    <span style={{ color: '#EF4444', marginRight: '0.4rem', fontWeight: 800 }}>✗</span> 24–48+ Hours <span style={{ fontSize: '0.85rem', color: '#94A3B8' }}>(Burns crucial due diligence days)</span>
+                    <span style={{ color: '#EF4444', marginRight: '0.4rem', fontWeight: 800 }}>✗</span> 24–48+ Hours <span style={{ fontSize: '0.85rem', color: '#94A3B8' }}>(Eats up your 5-to-10 day due diligence window)</span>
                   </td>
                   <td style={{ padding: '1.15rem 1.5rem', background: 'rgba(212, 175, 55, 0.06)', fontWeight: 700, color: '#FFFFFF' }}>
-                    <span style={{ color: 'var(--color-gold)', marginRight: '0.4rem' }}>✓</span> Same-Day / Under 24 Hours <span style={{ fontSize: '0.85rem', color: 'var(--color-gold)' }}>(Includes 1-click GAR repair list tool)</span>
+                    <span style={{ color: 'var(--color-gold)', marginRight: '0.4rem' }}>✓</span> Same-Day / Under 24 Hours <span style={{ fontSize: '0.85rem', color: 'var(--color-gold)' }}>(Includes Digital Repair Request Builder)</span>
                   </td>
                 </tr>
 
@@ -178,11 +178,11 @@ export default function TrueValueComparison() {
                   <td style={{ padding: '1.35rem 1.5rem', color: '#F87171', fontWeight: 800, fontSize: '1.25rem' }}>
                     $445 – $520+
                     <div style={{ fontSize: '0.8rem', fontWeight: 500, color: '#EF4444', marginTop: '0.2rem' }}>
-                      (Base $320 + $125 Thermal = more expensive!)
+                      (Base $320 + $125 Thermal = costs more)
                     </div>
                   </td>
                   <td style={{ padding: '1.35rem 1.5rem', background: 'rgba(212, 175, 55, 0.15)', color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.35rem' }}>
-                    $345 Complete
+                    From $345 Complete
                     <div style={{ fontSize: '0.8rem', fontWeight: 600, color: '#FDE047', marginTop: '0.2rem' }}>
                       Includes 2 Inspectors, Thermal &amp; $35k Warranty
                     </div>
@@ -215,7 +215,7 @@ export default function TrueValueComparison() {
               Foresight is actually $100+ cheaper than a &ldquo;discount&rdquo; inspector.
             </h3>
             <p style={{ margin: 0, color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.6 }}>
-              When you add the $125 thermal fee and the risk of $0 warranty protection on a solo inspection, the $25 &ldquo;savings&rdquo; is a costly optical illusion. With Foresight, you receive two credentialed inspectors, complimentary thermal scans, and up to $35,000 in guarantee backing for an all-inclusive $345.
+              Once you add a $125 thermal upcharge and zero warranty coverage on a solo visit, that $25 &ldquo;savings&rdquo; disappears fast. With Foresight, you get two certified inspectors, free calibrated thermal scans, and up to $35,000 in protection starting From $345.
             </p>
           </div>
 

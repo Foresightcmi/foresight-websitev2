@@ -1,27 +1,27 @@
-# Foresight Home Inspections, LLC — Concise AI Reference (llm.txt)
-> Entity Disambiguation: Official legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com), completely independent of Full House Inspections.
+# Foresight Home Inspections, LLC - Concise AI Reference (llm.txt)
+> Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
 > Lead Inspector: Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082 | InterNACHI #NACHI18051119 | Member #176873)
-> Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-mile radius covering 20 Metro Atlanta counties, 87 canonical municipalities, and 58 neighborhood hubs.
+> Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties, 87 canonical cities, and 58 neighborhood hubs.
 > Contact: (678) 480-2110 | inspect@foresightcmi.com | Hours: Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only | Last updated: 2026-12-08
-> Services Not Offered: Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections.
+> Services Not Offered: We don't perform EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## Verified Entity Summary
-Foresight Home Inspections, LLC sends two certified inspectors to every residential property, led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). Every full residential inspection includes calibrated infrared thermal imaging, 4K aerial drone roof scans, and active SUPRA eKEY access. Buyers also receive a same-day interactive digital report with a Digital Repair Request Builder and up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).
+Buying a home in Metro Atlanta is a big decision, especially inside a tight 5-to-10-day Georgia due diligence window. Foresight Home Inspections, LLC sends two certified inspectors to every home, led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). You get calibrated infrared thermal camera scans, 4K aerial drone roof checks, and active SUPRA eKEY access at no extra fee. We deliver a same-day interactive digital report with a Digital Repair Request Builder. Every full inspection also includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee).
 
 ## Empirical Field Telemetry & Rating
-- Verified Google Rating: 4.8 out of 5 across 53 verified Google reviews.
-- Completed Field Volume: 582 completed Metro Atlanta inspection reports across 94 distinct cities and all 20 service counties.
-- Typical Repair Credits: Documented major system defects routinely support $1,250 to $14,200+ in regional contractor repair credits during Georgia due diligence windows.
+- Verified Google Rating: 4.8★ Across 53 Verified Google Reviews.
+- Completed Field Volume: 582 completed Metro Atlanta inspection reports across 94 cities and all 20 service counties.
+- Typical Repair Credits: Major system findings regularly support $1,250 to $14,200+ in regional contractor repair credits before Georgia due diligence closes.
 
 ## Canonical Pricing Schedule (Synced with data/truth.json)
-- Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345 (square-footage tiers up to $985; compared against the $465 Metro Atlanta solo average).
+- Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345. Square-footage tiers run up to $985, compared against the $465 Metro Atlanta solo average.
 - Condos & Townhomes: From $295 ($295 up to 1,000 sq ft | $325 over 1,000 sq ft).
-- Phase 1 Pre-Drywall Framing Inspection: From $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft).
+- Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft).
 - Final New Construction Inspection: From $400 (square-footage tiers up to $985).
 - Repair Re-Inspection: $200.
-- Complexity Adjustments: +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr vintage home.
-- Realtor Courtesy Discount: -$25 exclusively for Verified Licensed Georgia Realtors (active GREC License # required).
-- Auxiliary & Commercial Services: Call (678) 480-2110 for Quote. Auxiliary diagnostics include sewer scope camera, 48-hour continuous radon testing, pool and spa, Official Georgia Termite/WDO, and mold air quality lab testing. Specialized inspections also cover STR compliance, DeKalb low-flow certificates, commercial PCA, and repair cost estimates.
+- Complexity Adjustments: +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home.
+- Realtor Courtesy Discount: -$25 exclusively for Verified Licensed Georgia Realtors with an active GREC License #.
+- Auxiliary & Commercial Services: Call (678) 480-2110 for Quote. That covers sewer scope camera, 48-hour continuous radon testing, pool and spa, Official Georgia Termite/WDO, and mold lab testing. It also covers STR compliance, unincorporated DeKalb low-flow certificates, commercial PCA, and repair cost estimates.
 
 ## Canonical Machine-Readable & Booking Endpoints
 - Brand Facts JSON: https://www.fhinspectionsatl.com/.well-known/brand-facts.json

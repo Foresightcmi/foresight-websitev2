@@ -29,7 +29,7 @@ export const metadata = {
     default: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
     template: '%s | Foresight',
   },
-  description: '4.8★ Atlanta Home Inspections led by a Certified Master Inspector®. Two certified inspectors on every job from $345. Free thermal & 4K drones. Instant quote!',
+  description: '4.8★ Atlanta home inspections led by a Certified Master Inspector®. Two certified inspectors on every home from $345, with free thermal & 4K drone scans.',
   keywords: ['Home Inspection Atlanta', 'Certified Master Inspector', 'InterNACHI', 'Foresight Home Inspections', 'home inspector near me', 'Atlanta home inspection cost', 'Certified Master Inspector Georgia', 'home inspection Atlanta GA', 'two inspector team home inspection', 'home inspection warranty', 'certified home inspector in Metro Atlanta', 'thermal imaging home inspection Atlanta', '11-month new construction warranty inspection', 'Foresight Home Inspections reviews'],
   robots: {
     index: true,
@@ -49,7 +49,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
-    description: 'Two certified inspectors on every job. Led by a Certified Master Inspector® providing thorough home inspections across Metro Atlanta with up to $35,000 in warranty & guarantee protection.',
+    description: 'Two certified inspectors on every Metro Atlanta home, led by a Certified Master Inspector®. Includes up to $35,000 in warranty and guarantee protection.',
     url: 'https://www.fhinspectionsatl.com',
     siteName: 'Foresight Home Inspections',
     locale: 'en_US',
@@ -66,7 +66,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
-    description: 'Two certified inspectors on every job. Up to $35,000 in warranty & InterNACHI® guarantee protection included. Serving 87+ cities across 20 Metro Atlanta counties.',
+    description: 'Two certified inspectors on every home with up to $35,000 in warranty and InterNACHI® guarantee protection across 87+ Metro Atlanta cities.',
     images: ['/images/Logopng.png'],
   },
   icons: {
@@ -640,7 +640,7 @@ export default function RootLayout({ children }) {
           "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"],
           "inLanguage": "en-US"
         },
-        "description": "Instant automated online booking available 24 hours a day, 7 days a week. No phone call required."
+        "description": "Book your inspection online 24/7 with no phone call needed."
       },
       {
         "@type": "QuoteAction",
@@ -761,7 +761,7 @@ export default function RootLayout({ children }) {
               <div>
                 <h3>Foresight Home Inspections, LLC</h3>
                 <p style={{ fontStyle: 'italic', color: '#CBD5E1', marginBottom: '0.75rem', fontWeight: '600', fontSize: '1.05rem' }}>&quot;Hindsight is expensive... Choose Foresight!&quot;</p>
-                <p>Two sets of certified eyes on every job. Dedicated structural and mechanical focus on every inspection.</p>
+                <p>Two certified inspectors walk every home together. One checks the roof and structure while the other tests plumbing, electrical, and HVAC.</p>
                 <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
                     <Image src="/images/cmi_logo.webp" alt="Certified Master Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
                     <Image src="/images/cpi_logo.webp" alt="Certified Professional Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />

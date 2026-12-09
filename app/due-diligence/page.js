@@ -42,7 +42,7 @@ const dueDiligenceFaqSchema = {
       name: 'How long is the typical Georgia Due Diligence period?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'In standard Georgia Association of Realtors (GAR) contracts, due diligence periods typically range from 5 to 10 calendar days. During this strict window, the buyer must complete all physical evaluations, negotiate repairs or credits via an Amendment to Address Concerns, or terminate the contract with earnest money returned.',
+        text: 'Most Georgia Association of Realtors (GAR) contracts give you 5 to 10 calendar days for due diligence. Inside that window, you need to finish your inspections, request repairs or credits on a Georgia Repair Amendment, or walk away with your earnest money.',
       },
     },
     {
@@ -50,7 +50,7 @@ const dueDiligenceFaqSchema = {
       name: 'How quickly can Foresight conduct an inspection after contract binding?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Through our dual-inspector operational model, we guarantee scheduling availability within 48 hours of contract binding. You can also self-schedule online 24/7 directly through our automated online scheduling portal.',
+        text: 'Because we run two-inspector teams, we can almost always get you on the calendar within 48 hours of binding. You can also book online 24/7 whenever your contract is signed.',
       },
     },
     {
@@ -58,7 +58,7 @@ const dueDiligenceFaqSchema = {
       name: 'When will I receive my digital inspection report?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Guaranteed within 24 hours of inspection completion (and frequently the same evening). Our reports include high-definition photos, infrared thermal imaging scans, drone footage, and the interactive Digital Repair Request List Builder tool to generate repair amendments in one click.',
+        text: 'You\'ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal camera scans, 4K drone roof photos, and our Digital Repair Request Builder.',
       },
     },
     {
@@ -66,7 +66,7 @@ const dueDiligenceFaqSchema = {
       name: 'How does the two-inspector team help protect my due diligence timeline?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A solo inspector typically takes 3.5 to 5 hours on site and requires 24 to 48 hours to draft a narrative report. Foresight sends two certified inspectors who complete the comprehensive on-site diagnostic through parallel two-inspector focus, allowing same-day report finalization so your agent has maximum days left to negotiate.',
+        text: 'A solo inspector often takes 3.5 to 5 hours on site and another 24 to 48 hours to send a PDF. We send two certified inspectors who divide structure and mechanical systems in parallel, so you get a same-day report with more days left to negotiate.',
       },
     },
   ],
@@ -124,7 +124,7 @@ export default function DueDiligencePage() {
             <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.45)' }}>Defense System</span>
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '800px', margin: '0 auto 2.25rem', fontSize: '1.2rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            In Georgia real estate, you have a strict 5-to-10 day Due Diligence clock. Don't let a slow inspector burn your negotiation window. Foresight pairs dual-inspector speed with guaranteed 48-hour scheduling and same-day reports.
+            In Georgia, you only get 5 to 10 days of due diligence to inspect the home and negotiate repairs. Don&apos;t let a slow report eat up your clock. We pair two certified inspectors with 48-hour scheduling and same-day digital reports.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a
@@ -156,7 +156,7 @@ export default function DueDiligencePage() {
             </span>
             <h2 style={{ fontSize: '2.4rem', fontWeight: 800 }}>Due Diligence Timeline &amp; Repair Credit Negotiator</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '800px', margin: '0.75rem auto 0', fontSize: '1.1rem' }}>
-              Protect your earnest money and maximize seller concession leverage. Calculate your legal contingency deadlines, quantify inspection repairs with regional contractor cost benchmarks, and generate sample repair amendment wording in seconds.
+              Protect your earnest money and back up your repair credit request with real numbers. Check your contract deadlines, estimate Metro Atlanta repair costs, and draft sample Georgia Repair Amendment wording in minutes.
             </p>
           </div>
           <DueDiligenceCalculator />
@@ -170,7 +170,7 @@ export default function DueDiligencePage() {
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Our Commitment</span>
             <h2 style={{ fontSize: '2.4rem', fontWeight: 800 }}>The 3 Pillars of Your Due Diligence Defense</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0.75rem auto 0', fontSize: '1.1rem' }}>
-              Engineered so buyers and agents never risk missing contract milestones or leaving repair credits on the table.
+              Built so buyers and agents don&apos;t miss contract deadlines or leave repair credits on the table.
             </p>
           </div>
 
@@ -179,10 +179,10 @@ export default function DueDiligencePage() {
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', padding: '2.5rem 2rem', borderRadius: '12px', borderTop: '4px solid var(--color-red)', display: 'flex', flexDirection: 'column' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1.25rem' }}>01</div>
               <h3 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '0.75rem' }}>
-                Guaranteed 48-Hour Scheduling Window
+                48-Hour Scheduling Window
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.6, flexGrow: 1 }}>
-                Once your purchase agreement is binding, you cannot afford to wait 4 to 6 days for an open slot. Our dual-inspector team guarantees an on-site appointment within 48 hours across 87 Metro Atlanta cities.
+                Once your Purchase Agreement binds, you can&apos;t wait 5 days for an open slot. Our two-inspector team gets on site within 48 hours across 87 Metro Atlanta cities.
               </p>
             </div>
 
@@ -193,7 +193,7 @@ export default function DueDiligencePage() {
                 Same-Day Digital Report Delivery
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.6, flexGrow: 1 }}>
-                Your complete digital report is delivered within 24 hours of inspection (usually the same evening). Complete with HD photos, infrared thermal imaging, drone captures, and the 1-click Digital Repair Request List Builder tool for instant GAR repair addendums.
+                You&apos;ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal scans, 4K drone photos, and our Digital Repair Request Builder.
               </p>
             </div>
 
@@ -204,7 +204,7 @@ export default function DueDiligencePage() {
                 Up to $35,000 Warranty &amp; Guarantee Protection
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.6, flexGrow: 1 }}>
-                Eliminate closing anxiety. Every standard buyer inspection includes our complimentary $10,000 Elite Master Inspection Warranty ($0 deductible) covering major appliances, structural framing, HVAC, electrical, plumbing, mold, and roof leaks for 90 days from closing, plus InterNACHI&rsquo;s $25,000 Honor Guarantee backing member integrity.
+                Every standard buyer inspection includes our free $10,000 Elite Master Warranty ($0 deductible). It covers major appliances, structure, HVAC, electrical, plumbing, mold, and roof leaks for 90 days after closing, plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
               </p>
             </div>
           </div>
@@ -255,9 +255,9 @@ export default function DueDiligencePage() {
                 <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'flex-start' }}>
                   <span style={{ background: 'var(--color-gold)', color: 'var(--color-dark)', width: '36px', height: '36px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, flexShrink: 0 }}>4</span>
                   <div>
-                    <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem' }}>Day 4–7: Confident Negotiation Leverage</h3>
+                    <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem' }}>Day 4–7: Clear Numbers to Negotiate</h3>
                     <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      Your agent submits the amendment with days to spare, securing repair credits or contractor fixes with zero panic before the deadline expires.
+                      Your agent sends the Georgia Repair Amendment with days to spare. You can ask for closing credits or licensed repairs without a last-minute rush.
                     </p>
                   </div>
                 </div>
@@ -266,20 +266,20 @@ export default function DueDiligencePage() {
 
             <div style={{ background: 'var(--color-dark)', color: 'var(--color-white)', padding: '2.5rem', borderRadius: '12px' }}>
               <span className="badge" style={{ background: 'rgba(212,175,55,0.2)', color: 'var(--color-gold)', marginBottom: '1rem', fontSize: '0.85rem' }}>
-                Why Solo Inspectors Fail the Clock
+                Why Solo Inspectors Fall Behind
               </span>
               <h3 style={{ color: 'var(--color-white)', fontSize: '1.5rem', fontWeight: 700, marginBottom: '1.25rem' }}>
-                The "Discount" Inspector Bottleneck
+                The Solo-Inspector Bottleneck
               </h3>
               <p style={{ color: 'var(--color-gray-mid)', fontSize: '1rem', lineHeight: 1.65, marginBottom: '1.5rem' }}>
-                A typical solo inspector takes 4+ hours on site and requires 24–48 hours just to type up a PDF report. If they don't inspect until Day 4, you might not receive your report until Day 6 — leaving your agent less than 24 hours to obtain contractor bids and submit the amendment.
+                One inspector working alone often spends 4+ hours on site, then needs 24 to 48 hours to finish the PDF. If they inspect on Day 4, you might not see the report until Day 6. That leaves your agent less than a day to price repairs and write an amendment.
               </p>
               <div style={{ padding: '1.25rem', background: 'rgba(255,255,255,0.05)', borderRadius: '8px', borderLeft: '4px solid var(--color-red-light)' }}>
                 <strong style={{ color: 'var(--color-white)', display: 'block', marginBottom: '0.35rem' }}>
-                  The Foresight Difference:
+                  How Our Two-Inspector Team Helps:
                 </strong>
                 <p style={{ margin: 0, color: 'var(--color-gray-mid)', fontSize: '0.92rem', lineHeight: 1.5 }}>
-                  Two certified inspectors finish the inspection faster and deliver comprehensive findings the same evening, preserving maximum days for your negotiations.
+                  Two certified inspectors split structural and mechanical systems in parallel and send your report the same evening. You keep extra days on your due-diligence clock.
                 </p>
               </div>
             </div>
@@ -319,7 +319,7 @@ export default function DueDiligencePage() {
           <div style={{ marginTop: '3rem' }}>
             <GooglePreferredSource 
               customTitle="Make Foresight a Preferred Source on Google AI"
-              customText="Need Georgia real estate due diligence guides, repair cost benchmarks, and inspection timelines? Click below to make Foresight a preferred source in your Google AI search results so you always find our certified master inspector data first."
+              customText="Want Georgia due-diligence guides, repair cost ranges, and inspection timelines when you search? Set Foresight as a preferred source in Google so our Certified Master Inspector guides show up first."
             />
           </div>
         </div>

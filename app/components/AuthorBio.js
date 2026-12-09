@@ -27,7 +27,7 @@ export default function AuthorBio() {
           Christopher Boykin, <span style={{ color: 'var(--color-red)' }}>CMI®</span>
         </h3>
         <p style={{ margin: '0 0 0.75rem 0', fontSize: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-          Christopher Boykin holds <strong>Certified Master Inspector® (CMI #MICB-1082)</strong> and <strong>InterNACHI CPI (#NACHI18051119)</strong> credentials. With over a decade of hands-on structural and mechanical field work in Metro Atlanta, his two-inspector team checks every home with property-scaled depth.
+          Christopher Boykin holds <strong>Certified Master Inspector® (CMI #MICB-1082)</strong> and <strong>InterNACHI CPI (#NACHI18051119)</strong> credentials. With over a decade of structural and mechanical field work across Metro Atlanta, he and his second certified inspector check every home without rushing.
         </p>
         <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
           <span style={{ fontSize: '0.85rem', background: 'white', padding: '0.25rem 0.75rem', borderRadius: '1rem', border: '1px solid var(--color-gray-mid)' }}>

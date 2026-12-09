@@ -50,7 +50,7 @@ export default function ContactClient() {
           </p>
           <h1 style={{ color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Contact Foresight</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '600px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            We're ready to provide you with the comprehensive service and peace of mind you deserve.
+            Under contract with a tight Georgia due-diligence clock? We&apos;ll help you get two certified inspectors on site fast so you can buy with clear numbers.
           </p>
         </div>
       </section>
@@ -60,7 +60,7 @@ export default function ContactClient() {
           <div style={{ background: 'var(--color-white)', padding: '2rem', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-md)', marginBottom: '3rem', borderLeft: '4px solid var(--color-red)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '2rem', flexWrap: 'wrap' }}>
             <div style={{ flex: '1 1 500px' }}>
               <h2 style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>Ready to Book Online?</h2>
-              <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>Skip phone tag—schedule your Certified Master Inspector-led dual home inspection online for any home size across Metro Atlanta.</p>
+              <p style={{ color: 'var(--color-gray-dark)', margin: 0 }}>Skip phone tag. You can schedule your two-inspector home inspection online right now for any home size across Metro Atlanta.</p>
             </div>
             <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem', fontSize: '1.125rem' }}>
               Schedule Your Inspection Online &rarr;
@@ -71,7 +71,7 @@ export default function ContactClient() {
             <div>
               <h2 style={{ marginBottom: '1.5rem' }}>Direct Contact Information</h2>
               <p style={{ marginBottom: '2rem', fontSize: '1.125rem', color: 'var(--color-gray-dark)' }}>
-                Prefer to speak with us directly? Reach out by phone, email, or schedule instantly online.
+                Rather talk through the house first? Call us, send an email, or grab a time slot online.
               </p>
               
               <div className="card" style={{ marginBottom: '2rem' }}>
@@ -102,10 +102,10 @@ export default function ContactClient() {
               </div>
 
               <div className="card" style={{ background: 'var(--color-dark)', color: 'var(--color-white)', textAlign: 'center', padding: '1.75rem' }}>
-                <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', fontSize: '1.25rem' }}>Need an Instant Price Quote?</h3>
-                <p style={{ color: 'var(--color-gray-mid)', fontSize: '0.95rem', marginBottom: '1.25rem' }}>Calculate exact inspection fees based on square footage, age, and location in seconds.</p>
+                <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem', fontSize: '1.25rem' }}>Want Your Exact Price First?</h3>
+                <p style={{ color: 'var(--color-gray-mid)', fontSize: '0.95rem', marginBottom: '1.25rem' }}>Check your exact inspection fee by square footage, home age, and foundation in about 30 seconds.</p>
                 <Link href="/quote" className="btn btn-primary" style={{ display: 'inline-block', padding: '0.75rem 1.5rem', fontSize: '1rem' }}>
-                  Calculate Instant Price Quote &rarr;
+                  Check Your Price Quote &rarr;
                 </Link>
               </div>
             </div>
@@ -115,12 +115,12 @@ export default function ContactClient() {
               {submitStatus === 'success' ? (
                 <div style={{ padding: '2rem', textAlign: 'center', background: 'rgba(16, 185, 129, 0.08)', border: '2px solid #10b981', borderRadius: 'var(--radius-md)' }}>
                   <div style={{ fontSize: '2rem', fontWeight: 900, color: '#10b981', marginBottom: '0.5rem' }}>✓</div>
-                  <h3 style={{ marginBottom: '0.75rem', color: 'var(--color-dark)', fontSize: '1.4rem' }}>Message &amp; Request Received!</h3>
+                  <h3 style={{ marginBottom: '0.75rem', color: 'var(--color-dark)', fontSize: '1.4rem' }}>We Got Your Request</h3>
                   <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.5, maxWidth: '500px', margin: '0 auto 1.25rem' }}>
-                    Thank you for reaching out to Foresight Home Inspections! Please note that all online submissions are <strong>tentative requests</strong>. Our office will review your message and contact you within <strong>20 minutes</strong> by phone or text with your official appointment confirmation and inspection agreements to sign. To solidify all appointments on our master calendar, the 50% deposit along with your signed agreements are submitted after receiving our confirmation (the remaining 50% balance is due upon completion before your report is released).
+                    Thanks for reaching out to Foresight Home Inspections. Online messages start as <strong>tentative requests</strong>. Our office will review your details and call or text you within <strong>20 minutes</strong> with your confirmation and inspection agreement. Once you confirm, you&apos;ll submit the 50% deposit and signed agreement to lock your slot. The remaining 50% is due at completion before report release.
                   </p>
                   <p style={{ fontSize: '0.85rem', color: 'var(--color-gray-dark)', margin: '0 0 1.5rem 0' }}>
-                    Need immediate confirmation today? Call our dispatch line directly at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>678-480-2110</a>.
+                    Need a confirmed time right away? Call our dispatch line directly at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>678-480-2110</a>.
                   </p>
                   <button onClick={() => setSubmitStatus(null)} className="btn btn-outline" style={{ display: 'inline-block' }}>Send Another Message</button>
                 </div>
@@ -169,11 +169,11 @@ export default function ContactClient() {
                     color: 'var(--color-gray-dark)', 
                     lineHeight: 1.45 
                   }}>
-                    <strong>Tentative Inquiries &amp; Requests:</strong> All online contact submissions are tentative requests. Our office reviews property details and contacts you within 20 minutes with your official appointment confirmation and inspection agreements to sign. To solidify all appointments on our calendar, the 50% deposit along with your signed inspection agreements are completed after our office sends your appointment confirmation. The remaining 50% balance is due upon inspection completion before report release. Sunday is strictly by appointment only. Auxiliary services (Pool, Termite, Radon, Sewer Scope) are scheduled and coordinated alongside your primary inspection.
+                    <strong>How Online Requests Work:</strong> Online contact forms start as tentative requests. We&apos;ll review your home details and reach out within 20 minutes with your confirmation and agreement. You&apos;ll pay the 50% deposit and sign after we confirm your slot, with the other 50% due when we finish before report release. Sunday is By Appointment Only. Add-ons like Pool, Termite, Radon, or Sewer Scope are coordinated alongside your primary inspection.
                   </div>
 
                   {submitStatus === 'error' && (
-                    <p style={{ color: 'var(--color-red)', fontWeight: 500 }}>There was an error sending your message. Please try again or call us directly at 678-480-2110.</p>
+                    <p style={{ color: 'var(--color-red)', fontWeight: 500 }}>Something went wrong sending your message. Please try again or call us directly at 678-480-2110.</p>
                   )}
                   <button type="submit" className="btn btn-primary" disabled={isSubmitting} style={{ width: '100%', padding: '1rem', fontSize: '1.125rem', opacity: isSubmitting ? 0.7 : 1 }}>
                     {isSubmitting ? 'Sending...' : 'Send Message / Request &rarr;'}
@@ -190,9 +190,9 @@ export default function ContactClient() {
           {/* Google Maps Embed & Location Details — Critical for Local Pack Ranking */}
           <div style={{ marginTop: '4rem' }}>
             <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
-              <h2 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Our Headquarters & Service Territory</h2>
+              <h2 style={{ fontSize: '2rem', marginBottom: '0.5rem' }}>Where We Work Across Metro Atlanta</h2>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', maxWidth: '650px', margin: '0 auto' }}>
-                Based in Lithonia, GA — proudly dispatching dual-inspector teams across 87 cities in Metro Atlanta every day.
+                We&apos;re based in Lithonia, GA, and send two-inspector teams across 87 Metro Atlanta cities every day.
               </p>
             </div>
             
@@ -274,7 +274,7 @@ export default function ContactClient() {
                 <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>+</span>
               </summary>
               <p style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7, fontSize: '0.975rem' }}>
-                In most cases, Foresight can schedule your inspection within 24–48 hours of booking. During peak season (spring and summer), we recommend booking 3–5 days in advance. You can schedule instantly through our online booking system or call us directly at 678-480-2110.
+                In most cases, we can get two inspectors out within 24 to 48 hours. During busy spring and summer weeks, booking 3 to 5 days ahead gives you more time slots. You can book online anytime or call (678) 480-2110.
               </p>
             </details>
 
@@ -284,7 +284,7 @@ export default function ContactClient() {
                 <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>+</span>
               </summary>
               <p style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7, fontSize: '0.975rem' }}>
-                Foresight Home Inspections serves 87 cities across 20 Metro Atlanta counties, including Atlanta, Sandy Springs, Alpharetta, Johns Creek, Roswell, Marietta, Decatur, Lawrenceville, Duluth, Suwanee, Peachtree City, McDonough, Covington, and surrounding communities. View our complete <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>service areas directory</Link>.
+                We serve 87 cities across 20 Metro Atlanta counties, including Atlanta, Sandy Springs, Alpharetta, Johns Creek, Roswell, Marietta, Decatur, Lawrenceville, Duluth, Suwanee, Peachtree City, McDonough, and Covington. See our full <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>service areas directory</Link>.
               </p>
             </details>
 
@@ -294,7 +294,7 @@ export default function ContactClient() {
                 <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>+</span>
               </summary>
               <p style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7, fontSize: '0.975rem' }}>
-                On-site time scales naturally with your home's square footage, age, and foundation type so nothing is ever rushed. With two certified inspectors working simultaneously—one focused on exterior, roof, attic, and structure while the other evaluates electrical, plumbing, and HVAC—you get double the diagnostic thoroughness without solo-inspector fatigue and an efficient appointment window.
+                Time on site depends on your home&apos;s square footage, age, and foundation so nothing gets rushed. One inspector focuses on the roof, exterior, attic, and structure while the second checks electrical, plumbing, and HVAC. You get double the thoroughness without solo-inspector fatigue.
               </p>
             </details>
 
@@ -304,7 +304,7 @@ export default function ContactClient() {
                 <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>+</span>
               </summary>
               <p style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7, fontSize: '0.975rem' }}>
-                Absolutely. We encourage all clients to attend the inspection. Our inspectors will walk you through key findings in real-time, explain what to look for, and answer any questions you have about the property. It is the clearest way to understand the condition of your potential home.
+                Yes, we want you there. We&apos;ll walk you through what we find on site, explain what matters most, and answer your questions in plain English. Seeing the house alongside your inspectors is the easiest way to understand its condition.
               </p>
             </details>
           </div>

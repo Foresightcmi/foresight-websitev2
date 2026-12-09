@@ -44,7 +44,7 @@ const calculatorFaqSchema = {
       name: 'How does a home inspection repair credit work in Georgia?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'In Georgia Association of Realtors (GAR) contracts, buyers can request a financial closing cost credit from the seller in lieu of physical repairs. The agreed credit is written into an Amendment to Address Concerns (Georgia repair amendment) and applied directly toward buyer closing costs, prepaids, or loan rate buydowns at closing.',
+        text: 'In Georgia Association of Realtors (GAR) contracts, you can ask the seller for a closing cost credit instead of physical repairs. That credit goes on a Georgia Repair Amendment and lowers your closing costs, prepaids, or rate buydown at closing.',
       },
     },
     {
@@ -52,7 +52,7 @@ const calculatorFaqSchema = {
       name: 'Why is a cash repair credit better than asking the seller to fix defects?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'When sellers agree to make repairs, they are incentivized to hire the cheapest available handyman, cut corners, or fail to pull required permits before closing. A cash closing credit allows the buyer to control contractor selection, supervise workmanship, and retain direct warranties after taking title.',
+        text: 'Sellers who handle repairs before closing often pick the cheapest handyman and skip permits. Taking a closing credit lets you choose licensed local contractors, control quality, and keep the workmanship warranty in your name.',
       },
     },
     {
@@ -60,7 +60,7 @@ const calculatorFaqSchema = {
       name: 'Can I get an official repair cost evaluation if I hired another home inspector?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Foresight Home Inspections offers an optional Due Diligence Repair Cost Evaluation (Call (678) 480-2110 for Quote). You can submit an inspection report from any outside inspection company, and our Certified Master Inspector team extracts regional contractor repair ranges formatted for standard Georgia repair amendment negotiations.',
+        text: 'Yes. We offer a standalone Due Diligence Repair Cost Evaluation (Call (678) 480-2110 for Quote). Send us any outside inspection report, and our Certified Master Inspector team will price defects using regional contractor cost data for your Georgia Repair Amendment.',
       },
     },
     {
@@ -68,7 +68,7 @@ const calculatorFaqSchema = {
       name: 'Does Foresight provide contractor repair estimates for every inspection?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. Standard home inspections in Georgia are strictly diagnostic evaluations in accordance with InterNACHI Standards of Practice, which do not include cost estimates. However, Foresight offers an optional Due Diligence Contractor Repair Cost & Pricing Estimate (Call (678) 480-2110 for Quote) for clients who specifically request line-item contractor estimates and trade schedules for their Georgia repair amendment negotiation. We also offer this service as a standalone evaluation for buyers who hired an outside inspection company.',
+        text: 'No. Standard Georgia home inspections are diagnostic under InterNACHI standards and don\'t include repair pricing. When you want line-item contractor cost ranges for your Georgia Repair Amendment, you can add our Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote) or book a standalone review.',
       },
     },
     {
@@ -76,7 +76,7 @@ const calculatorFaqSchema = {
       name: 'What contractor cost index powers this repair credit calculator?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Our calculator uses regional construction cost indices and local trade labor rates calibrated specifically for the 87 municipalities across Metro Atlanta and North Georgia.',
+        text: 'This calculator uses regional contractor cost data and licensed trade rates calibrated for the 87 cities we serve across Metro Atlanta and North Georgia.',
       },
     },
   ],
@@ -151,12 +151,12 @@ export default function RepairCreditCalculatorPage() {
           </h1>
 
           <p id="aeo-direct-answer" style={{ fontSize: '1.05rem', color: '#CBD5E1', maxWidth: '820px', lineHeight: '1.6', margin: '0 0 1.5rem' }}>
-            Foresight Home Inspections, LLC quantifies Metro Atlanta home inspection defect repair ranges ($1,250 to $14,200+ across roof, HVAC, plumbing, electrical, and structural trades) so Georgia homebuyers and Realtors can negotiate seller closing credits before due diligence expires.
+            Trying to price inspection defects before your Georgia due-diligence clock runs out? Foresight Home Inspections, LLC breaks down typical Metro Atlanta repair ranges ($1,250 to $14,200+ across roof, HVAC, plumbing, electrical, and structure) so you and your Realtor can negotiate fair closing credits.
           </p>
 
           <GooglePreferredSource
             heading="Why Georgia Homebuyers Choose Cash Closing Credits Over Seller Repairs"
-            summary="Under standard GAR contract stipulations, sellers obligated to perform repairs often select low-bid, unlicensed handymen to preserve their net proceeds. Securing an empirical closing credit allows buyers to choose certified, insured trade contractors after closing, retain transferable manufacturer warranties, and eliminate pre-closing repair re-inspection disputes."
+            summary="When sellers agree to fix items before closing, they often pick the lowest-cost handyman to protect their net proceeds. Asking for a closing credit instead lets you hire licensed local trades after closing, keep the warranties in your name, and skip last-minute repair disputes."
           />
         </section>
 
@@ -173,10 +173,10 @@ export default function RepairCreditCalculatorPage() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
             <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '14px', padding: '1.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#D4AF37', fontWeight: 800, margin: '0 0 0.75rem' }}>
-                1. Empirical Trade Cost Benchmarks
+                1. Local Atlanta Trade Benchmarks
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Every defect estimate is indexed to Metro Atlanta trade contractor averages—reflecting current regional labor rates ($95–$165/hr) across electrical, HVAC, plumbing, structural framing, and roofing trades.
+                Every repair estimate uses regional contractor cost data and current Metro Atlanta trade rates ($95–$165/hr) across electrical, HVAC, plumbing, framing, and roofing.
               </p>
             </div>
 
@@ -185,7 +185,7 @@ export default function RepairCreditCalculatorPage() {
                 2. Cash-in-Lieu Closing Strategy
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Negotiating an opening request at 85% of total contractor estimates and settling around 70–75% protects your transaction from falling apart while giving you cash at settlement to hire vetted trade specialists.
+                Opening around 85% of total contractor estimates and settling near 70–75% keeps deals together while putting cash in your pocket to hire your own licensed pros.
               </p>
             </div>
 
@@ -194,7 +194,7 @@ export default function RepairCreditCalculatorPage() {
                 3. Two-Inspector Due Diligence Advantage
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Foresight places two certified inspectors on every single property, delivering digital reports with infrared thermal imaging within 24 hours to maximize your remaining negotiation runway.
+                We send two certified inspectors to every home and deliver your interactive digital report with thermal photos within 24 hours so you don&apos;t lose negotiation days.
               </p>
             </div>
 
@@ -203,7 +203,7 @@ export default function RepairCreditCalculatorPage() {
                 4. Optional Contractor Cost Estimates (Call (678) 480-2110 for Quote)
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Standard home inspections are diagnostic only per InterNACHI Standards of Practice. For clients who specifically want contractor cost projections, Foresight offers an optional add-on (or standalone outside report review — Call (678) 480-2110 for Quote) providing itemized labor rates ($95–$165/hr) and materials schedules.
+                Standard inspections are diagnostic only under InterNACHI rules. When you want itemized trade labor ($95–$165/hr) and material numbers, add our estimate service or book a standalone outside-report review (Call (678) 480-2110 for Quote).
               </p>
             </div>
           </div>
@@ -213,10 +213,10 @@ export default function RepairCreditCalculatorPage() {
         <section style={{ maxWidth: '1280px', margin: '4rem auto 0', padding: '0 1.5rem' }}>
           <div style={{ background: 'linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%)', border: '1px solid rgba(212, 175, 55, 0.4)', borderRadius: '16px', padding: '2.5rem 2rem', textAlign: 'center' }}>
             <h2 style={{ fontSize: '1.8rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 0.75rem' }}>
-              Need an Empirical Report That Georgia Sellers Cannot Dispute?
+              Need Clear Inspection Proof Sellers Take Seriously?
             </h2>
             <p style={{ fontSize: '0.95rem', color: '#CBD5E1', maxWidth: '680px', margin: '0 auto 1.5rem', lineHeight: 1.6 }}>
-              Online estimates give you a negotiation target, but contract enforcement requires verified evidence from a Certified Master Inspector. Book Foresight with 2 inspectors, infrared thermal imaging, and guaranteed 24-hour turnaround.
+              Online ranges help you plan, but sellers respond to photo-backed findings from a Certified Master Inspector. Book our two-inspector team with calibrated infrared thermal scans and 24-hour report delivery.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link

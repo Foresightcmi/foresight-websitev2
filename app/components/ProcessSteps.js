@@ -12,7 +12,7 @@ export default function ProcessSteps() {
         </svg>
       ),
       title: "Book Online",
-      description: "Schedule your inspection in 60 seconds via our 24/7 automated booking system. Pick your date, time, and add-ons."
+      description: "Book in 60 seconds through our 24/7 online scheduler. Pick your date, time, and any specialty add-ons."
     },
     {
       id: 2,
@@ -23,8 +23,8 @@ export default function ProcessSteps() {
           <line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
       ),
-      title: "Dual-Inspector evaluate",
-      description: "Two certified inspectors examine every system—roof, structure, HVAC, electrical, plumbing—using infrared thermal and drone technology."
+      title: "Two-Inspector Check",
+      description: "Two certified inspectors walk the home side by side, checking the roof, structure, HVAC, electrical, and plumbing with calibrated thermal cameras and 4K drones."
     },
     {
       id: 3,
@@ -38,7 +38,7 @@ export default function ProcessSteps() {
         </svg>
       ),
       title: "Same-Day Report",
-      description: "Receive a comprehensive digital report within 24 hours with HD photos, thermal scans, and clear repair recommendations."
+      description: "You'll get your interactive digital report within 24 hours with HD photos, thermal images, and plain repair recommendations."
     },
     {
       id: 4,
@@ -48,8 +48,8 @@ export default function ProcessSteps() {
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
         </svg>
       ),
-      title: "$10K Protection",
-      description: "Walk away with a $10,000 Elite Master Inspection Warranty at $0 deductible—included free on every job."
+      title: "$35K Protection",
+      description: "Walk away backed by our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee, included free."
     }
   ];
 
@@ -58,9 +58,9 @@ export default function ProcessSteps() {
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: '3rem', maxWidth: '800px', margin: '0 auto 3rem' }}>
           <span className="badge" style={{ backgroundColor: 'var(--color-gray-light)', color: 'var(--color-red)', padding: '0.25rem 0.75rem', borderRadius: '1rem', fontWeight: 'bold', fontSize: '0.85rem' }}>How It Works</span>
-          <h2 style={{ fontSize: '2.5rem', color: 'var(--color-dark)', margin: '1rem 0', fontFamily: 'var(--font-heading)' }}>Your Inspection Journey</h2>
+          <h2 style={{ fontSize: '2.5rem', color: 'var(--color-dark)', margin: '1rem 0', fontFamily: 'var(--font-heading)' }}>How Your Inspection Works</h2>
           <p style={{ fontSize: '1.1rem', color: 'var(--color-gray-dark)', lineHeight: '1.6' }}>
-            We make getting a professional home inspection fast, easy, and stress-free.
+            Four straightforward steps to protect your closing timeline during Georgia&apos;s due diligence window.
           </p>
         </div>
 

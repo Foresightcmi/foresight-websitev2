@@ -18,8 +18,8 @@ const SERVICE_MAP = {
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
     metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
-    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty!',
-    description: 'Every Foresight full home inspection includes two certified inspectors on site led by Christopher Boykin, Certified Master Inspector® (CMI). We evaluate the entire structural, mechanical, electrical, plumbing, roof, and attic systems, delivering comprehensive reports within 24 hours backed by up to $35,000 in combined warranty protection.',
+    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty.',
+    description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
@@ -34,8 +34,8 @@ const SERVICE_MAP = {
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
     metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
-    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty!',
-    description: 'Every Foresight full home inspection includes two certified inspectors on site led by Christopher Boykin, Certified Master Inspector® (CMI). We evaluate the entire structural, mechanical, electrical, plumbing, roof, and attic systems, delivering comprehensive reports within 24 hours backed by up to $35,000 in combined warranty protection.',
+    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty.',
+    description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
@@ -50,8 +50,8 @@ const SERVICE_MAP = {
     icon: '02',
     headline: 'Continuous 48-Hour Electronic Radon Testing Across Metro Atlanta',
     metaTitle: 'Electronic Radon Testing Atlanta GA | 48-Hr EPA Monitor',
-    metaDescription: 'EPA-certified 48-hour continuous electronic radon testing across Metro Atlanta. Precision hourly pCi/L graph & same-day report. Call 678-480-2110 for a quote!',
-    description: 'Radon is an odorless, invisible radioactive gas that represents the second leading cause of lung cancer in the United States. Northern Georgia geology contains significant granite bedrock with naturally occurring uranium deposits. Foresight uses state-of-the-art continuous electronic radon monitors delivering precision hourly graphs and EPA-compliant action reports.',
+    metaDescription: 'EPA-certified 48-hour continuous electronic radon testing across Metro Atlanta. Precision hourly pCi/L graph & same-day report. Call 678-480-2110 for a quote.',
+    description: 'Radon is an invisible, odorless gas and the second leading cause of lung cancer in the U.S. Because North Georgia sits on uranium-bearing granite rock, levels can vary street by street. We place continuous electronic radon monitors for 48 hours to give you hourly pCi/L readings and an EPA-compliant report.',
     included: [
       '48-hour continuous electronic active monitor placement',
       'Hourly air concentration measurement graph',
@@ -160,7 +160,7 @@ const SERVICE_MAP = {
     included: [
       'Complete two-inspector evaluation of roof, HVAC, electrical, plumbing & foundation',
       'Calibrated infrared thermal scan to catch hidden moisture or insulation gaps',
-      'Prioritized repair roadmap to eliminate buyer negotiation leverage',
+      'Prioritized repair roadmap to cut buyer surprise negotiations',
       'Shareable inspection report to build buyer confidence and justify asking price'
     ]
   },
@@ -234,8 +234,8 @@ const SERVICE_MAP = {
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
     metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | ASTM PCA',
-    metaDescription: '4.8★ Commercial real estate due diligence inspection services and ASTM E2018 Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Fast quotes!',
-    description: 'Commercial real estate acquisitions carry substantial capital expenditure liabilities. From flat commercial roofing membranes and 3-phase high-voltage electrical switchgear to multi-zone rooftop HVAC units and ADA accessibility compliance, Foresight Home Inspections delivers forensic Property Condition Assessments adhering to ASTM E2018-15 standards.',
+    metaDescription: '4.8★ Commercial property inspections and ASTM E2018 Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
+    description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) under ASTM E2018-15 (the national standard for commercial building checks). Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.',
     included: [
       'ASTM E2018-15 compliant Property Condition Assessment (PCA) & Baseline Report',
       'Evaluation of commercial roof membranes, rooftop HVAC package units, and 3-phase electrical switchgear',
@@ -343,7 +343,7 @@ export default async function ServiceHubPage({ params }) {
   const defaultFaqs = [
     {
       q: `Why does Foresight dispatch two certified inspectors for ${serviceData.name}?`,
-      a: `Our signature Two-Inspector Protocol pairs Lead Certified Master Inspector® Christopher Boykin with a senior inspector, completing thorough structural, mechanical, and diagnostic checks with dedicated two-inspector parallel coverage rather than an exhausted solo walkthrough, eliminating fatigue and delivering double verification.`
+      a: `Our Two-Inspector Standard pairs Lead Certified Master Inspector Christopher Boykin with a senior inspector. One checks the roof, structure, and exterior while the other checks mechanical, electrical, and plumbing systems, so nothing gets missed from solo fatigue.`
     },
     {
       q: `How fast do I receive the ${serviceData.name} report?`,
@@ -364,16 +364,16 @@ export default async function ServiceHubPage({ params }) {
   const complexFanOutFaq = canonicalService === 'commercial-property-inspection'
     ? {
         q: 'What is included in commercial real estate due diligence inspection services across Georgia, and how fast do SBA buyers receive capital reserve tables?',
-        a: 'Our ASTM E2018-15 Property Condition Assessments evaluate retail storefronts, office suites, medical buildings, flex spaces, light industrial warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect TPO and EPDM flat roof membranes via thermal drone, 3-phase electrical switchgear, rooftop HVAC package units, plumbing mains, and ADA Title III access, delivering immediate repair and 1-to-5 year capital reserve tables within 24 to 48 hours. Call (678) 480-2110 for a custom quote.'
+        a: 'Our ASTM E2018-15 (commercial building assessment) reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal drone, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
       }
     : canonicalService === '11-month-warranty-inspection'
     ? {
         q: 'When should Georgia new construction homeowners book an eleven-month builder warranty inspection, and how is the report formatted for builder portals?',
-        a: 'Book during Month 10 or early Month 11 so you have 2 to 4 weeks before Day 365 to upload findings to your builder warranty portal. Starting From $345 (Condos From $295), two certified inspectors check attic truss settlement, roof flashing seals via 4K drone, HVAC static airflow, crawlspace or slab moisture, and hidden insulation gaps with calibrated infrared thermal cameras, delivering a photo-documented punch list within 24 hours.'
+        a: 'Book during Month 10 or early Month 11 so you have 2 to 4 weeks before Day 365 to submit findings to your builder portal. Starting From $345 (Condos From $295), two certified inspectors check attic trusses, roof flashing via 4K drone, HVAC airflow, crawlspace or slab moisture, and hidden insulation gaps with thermal cameras. You get a photo-backed punch list within 24 hours.'
       }
     : {
         q: `How do I combine ${serviceData.name.toLowerCase()} with other due diligence checks during a tight Georgia inspection contingency window?`,
-        a: `Call (678) 480-2110 or book online to schedule ${serviceData.name.toLowerCase()} (${serviceData.price === 'Call for Quote' ? 'Call for Quote' : serviceData.price}) alongside sewer camera scoping, 48-hour electronic radon monitoring, mold air testing, or WDO termite clearance in a single coordinated visit with interactive digital reporting within 24 hours.`
+        a: `Call (678) 480-2110 or book online to bundle ${serviceData.name.toLowerCase()} (${serviceData.price === 'Call for Quote' ? 'Call for Quote' : serviceData.price}) with a sewer camera scope, 48-hour radon test, mold air sampling, or WDO termite check. We coordinate it in one visit and send your interactive digital report within 24 hours.`
       };
 
   const activeFaqs = [
@@ -585,9 +585,9 @@ export default async function ServiceHubPage({ params }) {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #F1F5F9', fontSize: '0.85rem', color: '#475569' }}>
               <div><strong>Lead Credential:</strong> Certified Master Inspector® (CMI)</div>
               <div><strong>Deployment:</strong> 2 Certified Inspectors (100% of jobs)</div>
-              <div><strong>👥 Coverage:</strong> Dedicated Structural + Mechanical Pair</div>
+              <div><strong>• Coverage:</strong> Dedicated Structural + Mechanical Pair</div>
               <div><strong>Turnaround:</strong> Under 24 Hours (Same-Day Evening Avg.)</div>
-              <div><strong>⭐ Rating:</strong> 4.8/5.0 (53+ Verified 5-Star Reviews)</div>
+              <div><strong>★ Rating:</strong> 4.8/5.0 (53+ Verified 5-Star Reviews)</div>
               <div><strong>Protection:</strong> $35,000 Warranty / Guarantee ($0 Deductible)</div>
             </div>
           </div>

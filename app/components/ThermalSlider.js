@@ -203,7 +203,7 @@ export default function ThermalSlider() {
             fontWeight: 800
           }}
         >
-          ⇄
+          ←→
         </div>
       </div>
 
@@ -226,7 +226,7 @@ export default function ThermalSlider() {
           }}
         />
         <div style={{ display: 'flex', justifyContent: 'space-between', color: '#94A3B8', fontSize: '0.78rem', marginTop: '0.25rem' }}>
-          <span>← Drag Left for calibrated infrared thermal</span>
+          <span>← Drag Left for Calibrated Infrared Thermal</span>
           <span>Drag Right for Visual Daylight View →</span>
         </div>
       </div>
@@ -247,12 +247,12 @@ export default function ThermalSlider() {
         </div>
         <div>
           <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Foresight Action</span>
-          <strong style={{ color: 'var(--color-gold)', fontSize: '0.9rem' }}>Flagged on Georgia repair amendment</strong>
+          <strong style={{ color: 'var(--color-gold)', fontSize: '0.9rem' }}>Flagged on Georgia Repair Amendment</strong>
         </div>
       </div>
 
       <p style={{ color: '#CBD5E1', fontSize: '0.8rem', marginTop: '0.85rem', marginBottom: 0, textAlign: 'center' }}>
-        <strong>Included Free:</strong> While other Atlanta inspection firms charge $75–$150 extra for thermal scans or omit them entirely, Foresight includes full Infrared Thermal Imaging evaluations on every full home inspection.
+        <strong>Included Free:</strong> Most Atlanta inspection firms charge $75 to $150 extra for thermal scans or skip them altogether. We include calibrated infrared thermal imaging free on every full home inspection.
       </p>
     </div>
   );

@@ -27,7 +27,7 @@ export default function CheckoutSuccessPage() {
         </h1>
 
         <p style={{ fontSize: '0.95rem', color: '#CBD5E1', lineHeight: 1.6, margin: '0 0 2rem' }}>
-          Thank you for choosing Foresight Home Inspections. Your findings have been processed against <strong>regional Metro Atlanta contractor pricing indices</strong>.
+          Thanks for trusting Foresight Home Inspections. We&apos;ve run your findings against <strong>regional Metro Atlanta contractor pricing indices</strong> so you have clear numbers before due diligence ends.
         </p>
 
         {/* Dynamic Instant Delivery Card (if pre-analyzed in browser) */}
@@ -36,24 +36,24 @@ export default function CheckoutSuccessPage() {
         {/* 4-Step Process Timeline */}
         <div style={{ background: 'rgba(15, 23, 42, 0.7)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.5rem', textAlign: 'left', marginBottom: '2rem' }}>
           <h2 style={{ fontSize: '0.85rem', color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '0.06em', margin: '0 0 1rem', fontWeight: 800 }}>
-            What Happens Next (Guaranteed 4-Hour Window):
+            What Happens Next (4-Hour Turnaround):
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.85rem', color: '#94A3B8' }}>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>1.</span>
-              <span><strong>Diagnostic Defect Extraction:</strong> We isolate safety hazards, mechanical failures, and major structural concerns.</span>
+              <span><strong>Defect Triage:</strong> We pull out safety hazards, mechanical failures, and major structural items first.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>2.</span>
-              <span><strong>Trade Labor Pricing:</strong> Applied Atlanta licensed trade rates ($95–$165/hr) and materials allowances.</span>
+              <span><strong>Local Trade Pricing:</strong> We apply licensed Atlanta trade rates ($95–$165/hr) and material allowances.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>3.</span>
-              <span><strong>REPAIR AMENDMENT EXHIBIT Creation:</strong> Clean amendment language formatted for your Realtor and closing attorney.</span>
+              <span><strong>REPAIR AMENDMENT EXHIBIT Draft:</strong> You get clean amendment wording formatted for your Realtor and closing attorney.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>4.</span>
-              <span><strong>Email &amp; SMS Delivery:</strong> Complete PDF evaluation package delivered straight to your inbox within 4 hours.</span>
+              <span><strong>Email &amp; Text Delivery:</strong> Your PDF evaluation package lands in your inbox within 4 hours.</span>
             </div>
           </div>
         </div>
@@ -68,10 +68,10 @@ export default function CheckoutSuccessPage() {
           marginBottom: '1.75rem'
         }}>
           <div style={{ fontSize: '0.75rem', color: '#D4AF37', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.35rem' }}>
-            🔍 Need Physical Verification Before Due Diligence Expires?
+            → Need On-Site Verification Before Due Diligence Ends?
           </div>
           <p style={{ fontSize: '0.85rem', color: '#E2E8F0', margin: '0 0 0.85rem 0', lineHeight: 1.5 }}>
-            If your outside inspector did not scope the underground sewer line or test for Radon, mold, or unincorporated DeKalb low-flow compliance, you can request any on-site Foresight diagnostic directly below:
+            If your outside inspector didn&apos;t scope the sewer line or test for radon, mold, or unincorporated DeKalb low-flow compliance, you can request an on-site check below:
           </p>
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
             <Link

@@ -160,7 +160,7 @@ export default function VslModal({ isOpen, onClose }) {
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
               <span style={{ color: '#60A5FA', fontWeight: 800, fontSize: '0.85rem', fontFamily: 'monospace' }}>03</span>
               <div>
-                <strong style={{ fontSize: '0.85rem', color: '#FFFFFF', display: 'block' }}>$10,000 Elite Warranty ($35k Combined)</strong>
+                <strong style={{ fontSize: '0.85rem', color: '#FFFFFF', display: 'block' }}>$10,000 Elite Master Warranty ($35K Combined)</strong>
                 <span style={{ fontSize: '0.78rem', color: '#94A3B8' }}>$0 deductible coverage for 90 days</span>
               </div>
             </div>
@@ -172,7 +172,7 @@ export default function VslModal({ isOpen, onClose }) {
               &ldquo;Because hindsight is expensive... <span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Choose Foresight!</span>&rdquo;
             </p>
             <span style={{ fontSize: '0.78rem', color: '#94A3B8', marginTop: '0.25rem', display: 'block' }}>
-              Google &ldquo;Foresight Home Inspections&rdquo; to explore our 4.8-star verified client track record.
+              Google &ldquo;Foresight Home Inspections&rdquo; to see our 4.8-star rating across 53 verified client reviews.
             </span>
           </div>
 

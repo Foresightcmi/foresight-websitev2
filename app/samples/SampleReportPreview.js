@@ -56,10 +56,10 @@ export default function SampleReportPreview() {
             Interactive Digital Report Sandbox
           </div>
           <h3 style={{ color: '#FFFFFF', fontSize: '1.6rem', fontWeight: 800, marginBottom: '0.75rem', maxWidth: '640px' }}>
-            Explore an Authentic 220-Photo Metro Atlanta Inspection Report
+            Look Through a Real 220-Photo Metro Atlanta Inspection Report
           </h3>
           <p style={{ color: '#CBD5E1', fontSize: '1rem', maxWidth: '620px', lineHeight: 1.6, marginBottom: '1.75rem' }}>
-            Navigate real structural, roof, electrical, HVAC, plumbing, and infrared thermal imaging findings organized by severity with clear repair recommendations.
+            Browse real structural, roof, electrical, HVAC, plumbing, and infrared thermal findings sorted by priority, with plain-English repair recommendations.
           </p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
             <button

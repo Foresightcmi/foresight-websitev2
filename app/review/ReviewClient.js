@@ -31,10 +31,10 @@ export default function ReviewClient() {
 
   // Dynamic Neutral Zero-Pressure Google-Compliant Email Templates
   const previousClientEmailSubject = `Optional note on ${address} from Christopher Boykin`;
-  const previousClientEmailBody = `Dear ${clientName || 'Valued Client'},\n\nI hope things are going smoothly at ${address}.\n\nChristopher Boykin here, founder of Foresight Home Inspections. It was a pleasure inspecting your property during your due diligence.\n\nNo pressure at all — if you happen to have 30 seconds, an honest Google review of your experience helps Metro Atlanta homebuyers know what to expect from our two-inspector team, calibrated infrared thermal camera scan, and interactive digital report:\n${directGoogleReviewUrl}\n\nOptional 1-line memory prompts if you ever want ideas:\n- Property City or Neighborhood (e.g., home inspection in your Metro Atlanta city)\n- Two-Inspector Team and calibrated infrared thermal camera scan\n- How the same-day interactive digital report helped with your repair priorities\n\nPrefer not to get review emails? Reply STOP anytime and I will remove you right away. My direct line is always open at (678) 480-2110 for any home questions.\n\nWith sincere gratitude,\n\nChristopher Boykin, CMI\nCertified Master Inspector (#MICB-1082)\nForesight Home Inspections, LLC\nPhone: (678) 480-2110\nWebsite: https://www.fhinspectionsatl.com`;
+  const previousClientEmailBody = `Hi ${clientName || 'Valued Client'},\n\nI hope things are going smoothly at ${address}.\n\nIt's Christopher Boykin, founder of Foresight Home Inspections. It was a pleasure inspecting your home during due diligence.\n\nNo pressure at all. If you've got 30 seconds, an honest Google review helps Metro Atlanta homebuyers know what to expect from our two-inspector team, calibrated infrared thermal camera scan, and interactive digital report:\n${directGoogleReviewUrl}\n\nOptional ideas if you're not sure what to write:\n- The Metro Atlanta city or neighborhood we inspected\n- Having two inspectors and our calibrated infrared thermal camera scan\n- How the same-day interactive digital report helped you sort repair priorities\n\nRather not get review emails? Reply STOP anytime and I'll take you right off the list. You can always call me at (678) 480-2110 if a home question comes up.\n\nThanks again,\n\nChristopher Boykin, CMI\nCertified Master Inspector (#MICB-1082)\nForesight Home Inspections, LLC\nPhone: (678) 480-2110\nWebsite: https://www.fhinspectionsatl.com`;
 
   const sameDayEmailSubject = `Your Interactive Digital Report + Any Questions for Foresight`;
-  const sameDayEmailBody = `Dear ${clientName || 'Valued Client'},\n\nThank you for trusting Foresight Home Inspections to evaluate ${address} today. Your same-day interactive digital report and calibrated infrared thermal camera photos are now ready — call or reply anytime at (678) 480-2110 if you want to walk through any finding by phone.\n\nCompletely optional and no pressure at all: once you have looked over your report, taking 30 seconds to share an honest Google review helps other Metro Atlanta families know what to expect from our two-inspector team and up to $35,000 in combined warranty and guarantee protection:\n${directGoogleReviewUrl}\n\nOptional 1-line memory prompts if you ever want ideas:\n- Property City or Neighborhood (e.g., home inspection in your Metro Atlanta city)\n- Two-Inspector Team and calibrated infrared thermal camera scan\n- How the same-day interactive digital report helped with your repair priorities\n\nPrefer not to receive review emails? Reply STOP anytime and I will take you right off the list.\n\nWarm regards,\n\nChristopher Boykin, CMI\nCertified Master Inspector (#MICB-1082)\nForesight Home Inspections, LLC\nPhone: (678) 480-2110\nWebsite: https://www.fhinspectionsatl.com`;
+  const sameDayEmailBody = `Hi ${clientName || 'Valued Client'},\n\nThanks for trusting Foresight Home Inspections with ${address} today. Your same-day interactive digital report and calibrated infrared thermal camera photos are ready. Call or reply anytime at (678) 480-2110 if you'd like to walk through any finding together.\n\nCompletely optional and zero pressure: once you've read your report, a 30-second Google review helps local families know what to expect from our two-inspector team and up to $35,000 in combined warranty and guarantee protection:\n${directGoogleReviewUrl}\n\nOptional ideas if you're not sure what to write:\n- The Metro Atlanta city or neighborhood we inspected\n- Having two inspectors and our calibrated infrared thermal camera scan\n- How the same-day interactive digital report helped you sort repair priorities\n\nRather not get review emails? Reply STOP anytime and I'll remove you right away.\n\nWarm regards,\n\nChristopher Boykin, CMI\nCertified Master Inspector (#MICB-1082)\nForesight Home Inspections, LLC\nPhone: (678) 480-2110\nWebsite: https://www.fhinspectionsatl.com`;
 
   const activeEmailSubject = dispatchMode === 'previous' ? previousClientEmailSubject : sameDayEmailSubject;
   const activeEmailBody = dispatchMode === 'previous' ? previousClientEmailBody : sameDayEmailBody;
@@ -129,7 +129,7 @@ export default function ReviewClient() {
               fontFamily: "'Outfit', sans-serif"
             }}
           >
-            Thank You for Choosing Foresight!
+            Thank You for Choosing Foresight
           </h1>
           <div
             style={{
@@ -184,7 +184,7 @@ export default function ReviewClient() {
               maxWidth: '420px',
             }}
           >
-            <span>⭐⭐⭐⭐⭐</span> Leave a Google Review
+            <span>★★★★★</span> Leave a Google Review
           </a>
           <div style={{ marginTop: '0.75rem', fontSize: '0.85rem', color: '#64748B' }}>
             Takes under 30 seconds &bull; Opens directly to Google Review dialog
@@ -400,7 +400,7 @@ export default function ReviewClient() {
                         cursor: 'pointer'
                       }}
                     >
-                      {copiedType === 'opensms_sending' ? 'Sending...' : copiedType === 'opensms_sent' ? '✓ Sent via OpenSMS' : copiedType === 'opensms_err' ? '⚠️ OpenSMS Error' : '📲 OpenSMS Direct'}
+                      {copiedType === 'opensms_sending' ? 'Sending...' : copiedType === 'opensms_sent' ? '✓ Sent via OpenSMS' : copiedType === 'opensms_err' ? '✕ OpenSMS Error' : '→ OpenSMS Direct'}
                     </button>
                     <button
                       onClick={handleSendSMS}
@@ -538,12 +538,12 @@ export default function ReviewClient() {
             Why Honest Client Reviews Matter in Metro Atlanta
           </h2>
           <p style={{ marginTop: 0, marginBottom: '0.85rem' }}>
-            Because Georgia does not require a state license to perform residential home inspections, verified feedback from real Metro Atlanta buyers, sellers, homeowners, and Realtors helps families distinguish a board-certified Certified Master Inspector two-inspector team from unvetted solo operators. Every Foresight residential inspection is led by Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) with two certified inspectors on site, calibrated infrared thermal camera scans, 4K drone roof photography, a same-day interactive digital report, and up to $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee).
+            Georgia doesn&apos;t license home inspectors, so real reviews matter when local families compare names on a list. Your feedback shows buyers what a Certified Master Inspector two-inspector team looks like in the field. Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads every residential inspection with two certified inspectors on site. We include calibrated infrared thermal camera scans, 4K roof drone photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee).
           </p>
           <p style={{ margin: 0 }}>
-            Have a follow-up question about a finding in your interactive digital report, seasonal maintenance, or your 11-Month Builder Warranty window? Call our office directly anytime at{' '}
-            <a href="tel:6784802110" style={{ color: '#B91C1C', fontWeight: 700, textDecoration: 'none' }}>(678) 480-2110</a>, explore our{' '}
-            <Link href="/homeowner-care" style={{ color: '#B91C1C', fontWeight: 700 }}>Post-Closing Homeowner Care Guide</Link>, or set up your utilities at zero charge via{' '}
+            Got a follow-up question on your report, seasonal upkeep, or your 11-Month Builder Warranty window? Call us anytime at{' '}
+            <a href="tel:6784802110" style={{ color: '#B91C1C', fontWeight: 700, textDecoration: 'none' }}>(678) 480-2110</a>, check our{' '}
+            <Link href="/homeowner-care" style={{ color: '#B91C1C', fontWeight: 700 }}>Post-Closing Homeowner Care Guide</Link>, or set up utilities free through{' '}
             <Link href="/free-utility-setup" style={{ color: '#B91C1C', fontWeight: 700 }}>Free Utility Concierge</Link>.
           </p>
         </div>
@@ -552,7 +552,7 @@ export default function ReviewClient() {
         <div style={{ textAlign: 'left' }}>
           <GooglePreferredSource 
             customTitle="Make Foresight a Preferred Source on Google AI"
-            customText="Already left a review? Click below to make Foresight a preferred source in your Google AI search results. You will always see our seasonal home maintenance advisories and Atlanta repair cost guides prioritized when you search."
+            customText="Already left a review? Set Foresight as a preferred source in Google so our seasonal maintenance reminders and Metro Atlanta repair guides show up first when you search."
           />
         </div>
       </div>

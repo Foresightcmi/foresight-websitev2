@@ -8,13 +8,13 @@ const PAGE_URL = `${SITE_URL}/homebuyer-red-flags`;
 export const metadata = {
   title: { absolute: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight' },
   description:
-    'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Translate Atlanta homebuyer symptoms into repair credit leverage.',
+    'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Turn Atlanta homebuyer red flags into clear repair credit numbers.',
   keywords: [
     'homebuying red flags Atlanta',
     'musty crawlspace smell house Georgia',
     'stair step brick cracks Atlanta clay soil',
     'does new construction need home inspection Georgia',
-    'Georgia due diligence repair credit leverage',
+    'Georgia due diligence repair credit calculator',
     'Foresight Home Inspections two inspector team',
   ],
   alternates: {
@@ -23,7 +23,7 @@ export const metadata = {
   openGraph: {
     title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
     description:
-      'Filter plain-English red flags by symptom and buyer awareness stage to see how Foresight’s two-inspector CMI team uncovers $1,250–$14,200+ in Repair Amendment leverage from $345.',
+      'Filter plain-English red flags by symptom and buying stage to see how our two-inspector CMI team uncovers $1,250–$14,200+ in Repair Amendment credits from $345.',
     url: PAGE_URL,
     type: 'website',
     images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Homebuyer Red Flags & Symptom Translator' }],
@@ -32,7 +32,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
     description:
-      'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Translate Atlanta homebuyer symptoms into repair credit leverage.',
+      'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Turn Atlanta homebuyer red flags into clear repair credit numbers.',
     images: [`${SITE_URL}/opengraph-image`],
   },
 };
@@ -40,27 +40,27 @@ export const metadata = {
 const BUYER_FAQS = [
   {
     q: 'Why does an Atlanta house smell musty near the crawlspace or basement?',
-    a: 'Over 60% of vented Georgia crawlspaces exceed 19% wood moisture due to Piedmont clay ground vapor and poor drainage. Wood-decay fungi weaken floor joists while the stack effect pulls up to 50% of crawlspace air upward into living spaces. Remediation frequently costs $3,500–$12,000+.',
+    a: 'More than 60% of vented Georgia crawlspaces go above 19% wood moisture because of Piedmont red-clay vapor and poor drainage. Wood-decay fungus weakens floor joists while the stack effect (warm air rising through the house) pulls crawlspace air upstairs. Fixing it often costs $3,500–$12,000+.',
   },
   {
     q: 'Are stair-step brick cracks or sloping floors normal in Georgia homes?',
-    a: 'Georgia shrink-swell Piedmont clay shifts dramatically between wet winters and dry summers. Minor hairline mortar shrinkage differs from progressive differential settlement or rotted rim joists behind moisture-trapping EIFS stucco. Two certified inspectors verify whether footing movement requires $4,200–$14,200+ in structural underpinning.',
+    a: 'Georgia Piedmont clay swells in wet winters and shrinks in dry summers. Hairline mortar cracks are common, but widening stair-step cracks or sagging floors can signal uneven settling or rotted rim joists behind bad siding flashing. Two certified inspectors help you spot when repairs could run $4,200–$14,200+.',
   },
   {
     q: 'Should I worry about one freshly painted patch on a ceiling or near a chimney?',
-    a: 'Yes. Over 80% of Georgia roof leaks originate at chimney counter-flashings, plumbing boots, and roof valleys, or above attic HVAC drain pans. Fresh localized drywall paint often conceals active moisture intrusion that calibrated infrared thermal cameras and 4K aerial drones expose without cutting drywall.',
+    a: 'Yes, it\'s worth checking. Over 80% of Georgia roof leaks start at chimney flashings, rubber plumbing boots, roof valleys, or attic HVAC drain pans. Fresh paint often hides active moisture that our calibrated infrared thermal cameras and 4K drones find without cutting drywall.',
   },
   {
     q: 'Does a brand-new house still need an independent inspection if the county passed code?',
-    a: 'Yes. Municipal inspectors conduct brief life-safety spot checks, whereas builders routinely leave unsealed roof penetrations, over-bored floor joists behind drywall, missing attic insulation baffles, or reverse-wired circuits. Foresight offers Phase 1 Pre-Drywall From $275, Final New Construction From $400, and 11-Month Warranty From $345.',
+    a: 'Yes. County inspectors only do quick minimum-code spot checks. Builders still miss unsealed roof flashings, over-notched joists behind drywall, missing attic baffles, and reversed wiring. We offer Phase 1 Pre-Drywall From $275, Final New Construction From $400, and 11-Month Warranty From $345.',
   },
   {
     q: 'What if an older Atlanta home has a Federal Pacific panel or grey polybutylene pipes?',
-    a: 'Federal Pacific Stab-Lok and Zinsco breakers exhibit a 25%–60% failure-to-trip rate, 1965–1973 aluminum branch wiring carries 55x outlet fire risk, and 1978–1995 grey Quest (PB2110) polybutylene plumbing oxidizes from municipal chlorine—frequently causing Georgia insurers to deny coverage until replaced ($1,800–$12,000+).',
+    a: 'Federal Pacific Stab-Lok and Zinsco breakers fail to trip 25%–60% of the time during overloads. Homes built from 1965–1973 can also have aluminum wiring with higher fire risk, while 1978–1995 grey polybutylene pipes break down from treated water. Georgia insurers often require replacement ($1,800–$12,000+).',
   },
   {
     q: 'How can I negotiate $1,250–$14,200+ in seller credits during a 3–7 day Georgia due diligence window?',
-    a: 'Waiting 48–72 hours for a solo inspector burns your negotiation runway. Foresight deploys two certified inspectors simultaneously for 2x diagnostic depth, delivers same-day interactive digital reports within 24 hours with a Digital Repair Request Builder, and lets you convert verified defects into closing credits using our Repair Credit Calculator.',
+    a: 'Waiting 48–72 hours for a solo inspector burns through your contract clock. We send two certified inspectors together, deliver your interactive digital report within 24 hours, and include our Digital Repair Request Builder. You can price documented defects with our Repair Credit Calculator right away.',
   },
 ];
 
@@ -74,7 +74,7 @@ export default function HomebuyerRedFlagsPage() {
         url: PAGE_URL,
         name: '3:00 AM Homebuyer Symptom & 4-Stage Awareness Translator | Foresight Home Inspections',
         description:
-          'Interactive diagnostic translator turning plain-English Metro Atlanta homebuyer symptoms and 4 buyer awareness stages into building science clarity and Georgia Repair Amendment leverage.',
+          'Interactive tool turning plain-English Metro Atlanta homebuyer red flags into clear building science and Georgia Repair Amendment credit ranges.',
         dateCreated: '2026-11-16T08:00:00-05:00',
         dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
@@ -183,12 +183,12 @@ export default function HomebuyerRedFlagsPage() {
             </h1>
 
             <p style={{ color: '#E2E8F0', fontSize: '1.12rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
-              Noticed a musty basement, stair-step brick crack, ceiling paint patch, or short Georgia due diligence deadline? Filter what you saw in plain English below to uncover the building science and $1,250–$14,200+ in seller repair credit leverage—led by CMI Christopher Boykin (#MICB-1082, #NACHI18051119).
+              Spotted a musty basement, stair-step brick crack, fresh ceiling paint, or a tight Georgia due-diligence window? Pick what you saw below to see what it means and what repairs typically cost ($1,250–$14,200+), reviewed by CMI Christopher Boykin (#MICB-1082, #NACHI18051119).
             </p>
 
             <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/repair-credit-calculator" className="btn btn-gold" style={{ padding: '0.9rem 1.75rem' }}>
-                Estimate Repair Credit Leverage &rarr;
+                Estimate Seller Repair Credits &rarr;
               </Link>
               <Link href="/quote" className="btn btn-outline-light" style={{ padding: '0.9rem 1.75rem' }}>
                 Get Instant Quote (From $345)

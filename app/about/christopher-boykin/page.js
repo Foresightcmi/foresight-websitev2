@@ -52,7 +52,7 @@ const CREDENTIAL_TABLE = [
     issuer: 'Master Inspector Certification Board',
     earned: 'September 2024 (Top 1%–3% Nationwide)',
     protectionImpact:
-      'Requires 1,000+ fee-paid inspections or verified hours, peer-reviewed standing, background vetting, and unlocks the $10,000 Elite Master Inspection Warranty ($0 deductible) for every client.',
+      'Requires 1,000+ fee-paid inspections or verified hours, peer-reviewed standing, background vetting, and includes the $10,000 Elite Master Inspection Warranty ($0 deductible) for every client.',
   },
   {
     credential: 'Certified Professional Inspector® (CPI)',
@@ -165,23 +165,23 @@ const AUTHORED_BLOG_STUDIES = [
 const FAQS = [
   {
     q: 'Why does hiring a Certified Master Inspector (CMI) matter in Georgia?',
-    a: 'Georgia does not require a state license to perform residential home inspections. Anyone can legally advertise as a home inspector without passing a licensing exam. Christopher Boykin holds CMI #MICB-1082 from the Master Inspector Certification Board, verifying 1,000+ completed inspections, clean background vetting, continuing education, and strict adherence to InterNACHI practice guidelines.',
+    a: 'Georgia doesn\'t require a state license to inspect homes, so anyone can legally advertise without passing an exam. Christopher Boykin holds CMI #MICB-1082 from the Master Inspector Certification Board. That verifies 1,000+ fee-paid inspections or hours, background checks, continuing education, and strict InterNACHI standards.',
   },
   {
     q: 'What does "BY Christopher Boykin" Dual-Team Protocol mean on inspection day?',
-    a: 'Instead of sending one fatigued solo inspector to spend 4+ hours alone, Foresight dispatches two certified inspectors on every property following Christopher Boykin’s dual-team protocol: one specialist covers the roof, 4K drone envelope, grading, foundation, and crawlspace while the second simultaneously evaluates electrical panels, HVAC delta-T, plumbing, thermal imaging, and interiors—delivering 2x diagnostic depth and property-scaled thoroughness.',
+    a: 'Instead of sending one tired solo inspector for 4+ hours, we send two certified inspectors on every home under Christopher Boykin\'s protocol. One focuses on the roof, 4K drone scans, grading, foundation, and crawlspace. The second checks electrical panels, HVAC temperature splits, plumbing, thermal scans, and interiors at the same time.',
   },
   {
     q: 'How can I verify Christopher Boykin’s official credentials and numbers?',
-    a: 'You can verify CMI #MICB-1082 directly through the Master Inspector Certification Board directory (certifiedmasterinspector.org) and InterNACHI CPI #NACHI18051119 / Member #176873 on InterNACHI’s official certified inspector registry (nachi.org/certified-inspectors/christopher-boykin-cmi-176873).',
+    a: 'You can verify CMI #MICB-1082 directly on the Master Inspector Certification Board directory (certifiedmasterinspector.org). You can also verify InterNACHI CPI #NACHI18051119 and Member #176873 on InterNACHI\'s official registry (nachi.org/certified-inspectors/christopher-boykin-cmi-176873).',
   },
   {
     q: 'What does a two-inspector CMI evaluation cost, and what protection is included?',
-    a: 'Primary residential inspections start From $345 for single-family homes (Buyer, Pre-Listing, and 11-Month Builder Warranty), From $295 for condos and townhomes (<= 1,000 sq ft = $295, > 1,000 sq ft = $325), From $275 for Phase 1 Pre-Drywall, and From $400 for Final New Construction ($200 Repair Re-Inspection). Every primary inspection includes calibrated infrared thermal scans, 4K aerial drone roof imagery, same-day interactive digital reporting, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+    a: 'Single-family inspections (Buyer, Pre-Listing, and 11-Month Warranty) start From $345, and condos or townhomes start From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Every primary inspection includes calibrated thermal scans, 4K roof drone photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
   },
   {
     q: 'How do complexity adjustments, Realtor courtesy discounts, and auxiliary services work?',
-    a: 'Homes with an unfinished crawlspace, unfinished basement, or 50+ year vintage carry a +$75 complexity adjustment each. Verified Licensed Georgia Realtors (active GREC License # required) receive a -$25 courtesy discount. Auxiliary and commercial evaluations—including Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificate, Commercial PCA, and Repair Cost Estimates—are custom-quoted by calling (678) 480-2110.',
+    a: 'Homes with an unfinished crawlspace, unfinished basement, or 50+ year age carry a +$75 complexity adjustment each. Verified Licensed Georgia Realtors with an active GREC License # receive a -$25 courtesy discount. Call (678) 480-2110 for quotes on Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificates, Commercial PCA, and Repair Cost Estimates.',
   },
 ];
 
@@ -407,7 +407,7 @@ export default function ChristopherBoykinCvPage() {
             </h1>
 
             <p style={{ color: '#E2E8F0', fontSize: '1.15rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
-              Founder &amp; Lead Certified Master Inspector at Foresight Home Inspections &mdash; 4.8★ across 53 Verified Google Reviews, deploying two certified inspectors on every Metro Atlanta home with active SUPRA eKEY access and $35,000 in combined protection.
+              Founder and Lead Certified Master Inspector at Foresight Home Inspections, rated 4.8★ across 53 Verified Google Reviews. We send two certified inspectors to every Metro Atlanta home with active SUPRA eKEY access and $35,000 in combined protection.
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -584,7 +584,7 @@ export default function ChristopherBoykinCvPage() {
               </div>
 
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.7, margin: 0 }}>
-                Because Georgia imposes zero state licensing requirements on home inspectors, homebuyers and Realtors rely on third-party board verification. Every Foresight appointment operates under Christopher Boykin’s documented inspection methodology, pairing master-level field judgment with calibrated diagnostic instrumentation across residential buyers, pre-listing sellers, phased new construction, and month-11 builder warranty clients.
+                Georgia doesn&apos;t require state licensing for home inspectors, so buyers and Realtors look for verified board credentials. Every Foresight visit follows Christopher Boykin&apos;s documented two-inspector process. We pair hands-on field judgment with calibrated thermal cameras and moisture tools for buyers, sellers, new construction, and 11-month builder warranties.
               </p>
             </div>
           </div>
@@ -604,7 +604,7 @@ export default function ChristopherBoykinCvPage() {
               BY Christopher Boykin: How Our Dual-Inspector CMI Protocol Scales Master-Level Rigor to Every Home
             </h2>
             <p style={{ color: '#CBD5E1', fontSize: '1.08rem', lineHeight: 1.7, margin: 0 }}>
-              Most boutique inspection firms hit a capacity ceiling where clients either gamble on an unvetted solo operator or wait days for one person to walk every roof, attic, crawlspace, panel, and plumbing manifold alone. Foresight engineers master-level rigor directly into our two-inspector field deployment on 100% of homes.
+              With most solo firms, you either gamble on an unvetted inspector or wait while one person tries to cover the roof, attic, crawlspace, panel, and plumbing alone. We put two certified inspectors on 100% of homes so nothing gets rushed.
             </p>
           </div>
 
@@ -778,14 +778,14 @@ export default function ChristopherBoykinCvPage() {
             }}
           >
             <h3 style={{ color: '#0F172A', fontSize: '1.35rem', marginBottom: '0.75rem' }}>
-              Transparent Pricing vs. $1,250–$14,200+ Georgia Repair Amendment Leverage
+              Transparent Pricing vs. $1,250–$14,200+ in Georgia Repair Credits
             </h3>
             <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-              A single concealed crawlspace moisture issue, hazardous panel, or polybutylene supply line regularly drives $1,250–$14,200+ in Metro Atlanta contractor repair estimates and Georgia Repair Amendment closing credits. Compare that return against Foresight’s published rates: Single-Family Homes (Buyer, Pre-Listing, 11-Month Builder Warranty) From $345; Condos &amp; Townhomes From $295 (&lt;= 1,000 sq ft = $295, &gt; 1,000 sq ft = $325); Phase 1 Pre-Drywall From $275; Final New Construction From $400 ($200 Repair Re-Inspection); +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr vintage; -$25 courtesy discount strictly for Verified Licensed Georgia Realtors (active GREC License # required). All auxiliary and commercial services (Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, DeKalb Low-Flow Certificate, Commercial PCA, and Repair Cost Estimates) are custom-quoted: Call (678) 480-2110 for Quote.
+              One hidden crawlspace leak, unsafe electrical panel, or polybutylene supply line often runs $1,250 to $14,200+ in Metro Atlanta repair quotes and Georgia Repair Amendment credits. Compare that to our published rates: Single-Family Homes (Buyer, Pre-Listing, 11-Month Warranty) start From $345, and Condos &amp; Townhomes start From $295 (&lt;= 1,000 sq ft = $295; &gt; 1,000 sq ft = $325). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Unfinished crawlspaces, unfinished basements, and 50+ year homes add $75 each, and Verified Licensed Georgia Realtors (active GREC License # required) receive a -$25 courtesy discount. Call (678) 480-2110 for Quote on Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, DeKalb Low-Flow Certificates, Commercial PCA, and Repair Cost Estimates.
             </p>
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <Link href="/repair-credit-calculator" className="btn btn-gold">
-                Model Seller Repair Credit Leverage &rarr;
+                Estimate Seller Repair Credits &rarr;
               </Link>
               <Link href="/quote" className="btn btn-outline">
                 Calculate Exact Inspection Quote

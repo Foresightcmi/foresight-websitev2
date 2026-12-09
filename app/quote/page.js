@@ -4,12 +4,12 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection Quote Calculator | From $345',
   },
-  description: 'Calculate your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos). 2 certified inspectors, thermal & 4K drones included!',
+  description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and drone scans.',
   keywords: ['home inspection cost calculator', 'home inspection cost calculator Atlanta', 'home inspection price quote Georgia', 'Atlanta home inspector cost', 'instant home inspection quote'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
     title: 'Atlanta Home Inspection Quote Calculator | From $345',
-    description: 'Calculate your exact home inspection cost in 30 seconds. Two certified inspectors on every job from $345.',
+    description: 'See your exact home inspection cost in 30 seconds. Two certified inspectors on every home from $345.',
     url: 'https://www.fhinspectionsatl.com/quote',
     type: 'website',
     images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Atlanta Home Inspection Quote Calculator' }],
@@ -17,7 +17,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Atlanta Home Inspection Quote Calculator | From $345',
-    description: 'Calculate your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos). 2 certified inspectors, thermal & 4K drones included!',
+    description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and drone scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -37,12 +37,12 @@ const webAppSchema = {
     },
     {
       "@type": "WebApplication",
-      "name": "Foresight Home Inspection Fee & Leverage Calculator",
+      "name": "Foresight Home Inspection Fee & Repair Credit Calculator",
       "url": "https://www.fhinspectionsatl.com/quote",
       "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "All",
-      "description": "Interactive fee estimator and buyer negotiation leverage calculator for Metro Atlanta home inspections.",
+      "description": "Interactive fee estimator and buyer repair credit calculator for Metro Atlanta home inspections.",
       "offers": {
         "@type": "Offer",
         "price": "0.00",
@@ -104,7 +104,7 @@ export default function QuotePage() {
       <section style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.25)', padding: '1rem 1.5rem' }}>
         <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
           <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.95rem', lineHeight: 1.55, color: '#E2E8F0' }}>
-            Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) prices single-family home inspections From $345, condos From $295, Pre-Drywall From $275, and Final New Construction From $400 across 87 Metro Atlanta cities, dispatching two certified inspectors led by Christopher Boykin, CMI (#MICB-1082) with calibrated infrared thermal scans and $35,000 combined protection; call (678) 480-2110 for specialty add-on quotes.
+            Buying in Metro Atlanta shouldn&apos;t come with surprise inspection fees. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) prices single-family inspections From $345, condos From $295, Pre-Drywall From $275, and Final New Construction From $400 across 87 cities. You get two certified inspectors led by Christopher Boykin, CMI (#MICB-1082), with calibrated infrared thermal scans and $35,000 combined protection. Call (678) 480-2110 for specialty add-on quotes.
           </p>
         </div>
       </section>
@@ -117,7 +117,7 @@ export default function QuotePage() {
                 Official Metro Atlanta Square-Footage Fee Schedule
               </h2>
               <p style={{ margin: 0, color: '#CBD5E1', fontSize: '0.94rem' }}>
-                Every primary inspection deploys two certified inspectors led by CMI Christopher Boykin (#MICB-1082) with free thermal imaging, 4K roof drone scans, and $35,000 combined protection.
+                Every primary inspection sends two certified inspectors led by CMI Christopher Boykin (#MICB-1082). Calibrated infrared thermal scans, 4K roof drone photos, and $35,000 combined protection are included at no extra cost.
               </p>
             </div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#D4AF37' }}>Last updated: December 2026</span>
@@ -155,7 +155,7 @@ export default function QuotePage() {
             </div>
             <div style={{ background: '#1E293B', border: '1px solid #334155', borderRadius: '10px', padding: '1rem 1.25rem' }}>
               <strong style={{ color: '#4ADE80', display: 'block', marginBottom: '0.3rem' }}>Specialty &amp; Commercial Add-Ons</strong>
-              Sewer Scope, 48-Hr Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, Unincorporated DeKalb Low-Flow Certificate, Commercial PCA, and Repair Cost Estimates: Call (678) 480-2110 for Quote.
+              Sewer Scope, 48-Hr Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, Unincorporated DeKalb Low-Flow Certificate, Commercial PCA, and Repair Cost Estimates are quoted by scope. Call (678) 480-2110 for Quote.
             </div>
           </div>
         </div>

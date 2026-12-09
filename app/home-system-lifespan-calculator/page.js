@@ -41,7 +41,7 @@ const faqSchema = {
       name: 'How long does an architectural shingle roof last in Metro Atlanta?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'While shingle manufacturers print 25-to-30-year labels, intense Georgia summer attic temperatures and severe convective hail/wind storms typically yield an effective service life of 16 to 20 years across Metro Atlanta.'
+        text: 'Shingle boxes often say 25 to 30 years, but hot Georgia attics and hail or wind storms shorten that fast. Across Metro Atlanta, most architectural shingle roofs last 16 to 20 years.'
       }
     },
     {
@@ -49,7 +49,7 @@ const faqSchema = {
       name: 'What is the average lifespan of an HVAC system in Georgia?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Central air conditioners and heat pumps operating through humid Georgia summers average 12 to 15 years before compressor or evaporator coil replacement becomes necessary.'
+        text: 'Central air conditioners and heat pumps run hard through humid Georgia summers. Most systems average 12 to 15 years before the compressor or evaporator coil needs replacement.'
       }
     }
   ]
@@ -66,7 +66,7 @@ export default function HomeSystemLifespanPage() {
       </h1>
 
       <div id="aeo-direct-answer" style={{ background: '#f8fafc', color: '#0f172a', borderLeft: '4px solid #D4AF37', padding: '16px 20px', borderRadius: '8px', marginBottom: '28px' }}>
-        <strong>Direct Answer:</strong> In Metro Atlanta, high summer attic heat and humidity shorten mechanical and roof service lives compared to northern climates: architectural shingle roofs average 16–20 years, central HVAC units average 12–15 years, and tank water heaters average 8–12 years. Buyers should pair system serial-plate decoding with a <Link href="/services/buyer-inspection">two-inspector buyer home inspection</Link> (From $345) before Georgia due diligence expires.
+        <strong>Direct Answer:</strong> Hot Georgia attics and summer humidity wear out major home systems faster than northern climates. In Metro Atlanta, shingle roofs average 16–20 years, central HVAC runs 12–15 years, and tank water heaters last 8–12 years. Pair age checks with a <Link href="/services/buyer-inspection">two-inspector buyer home inspection</Link> (From $345) before due diligence ends.
       </div>
 
       <LifespanGraderWrapper />
@@ -91,8 +91,20 @@ export default function HomeSystemLifespanPage() {
           </table>
         </div>
         <p style={{ marginTop: '14px', fontSize: '0.92rem' }}>
-          Compare appliance energy baselines at <a href="https://www.energy.gov/energysaver/water-heating" target="_blank" rel="noopener noreferrer">U.S. Department of Energy Energy Saver</a>, verify deadline windows with our <Link href="/due-diligence">Georgia Due Diligence Calculator</Link>, or call (678) 480-2110 for auxiliary diagnostics (Sewer Scope, Radon, Termite/WDO, Mold/IAQ, Pool/Spa — Call for Quote).
+          Check appliance benchmarks at <a href="https://www.energy.gov/energysaver/water-heating" target="_blank" rel="noopener noreferrer">U.S. Department of Energy Energy Saver</a> or confirm contract dates with our <Link href="/due-diligence">Georgia Due Diligence Calculator</Link>. For Sewer Scope, Radon, Termite/WDO, Mold/IAQ, or Pool/Spa pricing, call (678) 480-2110 for Quote.
         </p>
+      </section>
+
+      <section style={{ marginBottom: '32px' }}>
+        <h2 style={{ fontSize: '1.45rem', marginBottom: '14px' }}>Georgia Home System Lifespan FAQs</h2>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+          {faqSchema.mainEntity.map((faq) => (
+            <details key={faq.name} style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '8px', padding: '14px 18px' }}>
+              <summary style={{ fontWeight: 700, cursor: 'pointer', color: '#0f172a' }}>{faq.name}</summary>
+              <p style={{ margin: '10px 0 0', color: '#334155', lineHeight: 1.6 }}>{faq.acceptedAnswer.text}</p>
+            </details>
+          ))}
+        </div>
       </section>
     </main>
   );

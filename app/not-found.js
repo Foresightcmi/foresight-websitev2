@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Page Not Found',
-  description: 'The page you are looking for could not be found. Navigate back to Foresight Home Inspections to explore our services, service areas, blog, and more.',
+  description: 'We couldn\'t find that page. Head back to Foresight Home Inspections to view our Metro Atlanta services, service areas, or instant quote calculator.',
 };
 
 export default function NotFound() {
@@ -30,9 +30,9 @@ export default function NotFound() {
         </div>
 
         <div className="card" style={{ textAlign: 'left', padding: '2rem' }}>
-          <h3 style={{ marginBottom: '1.25rem', fontSize: '1.1rem', color: 'var(--color-dark)' }}>
+          <h2 style={{ marginBottom: '1.25rem', fontSize: '1.1rem', color: 'var(--color-dark)' }}>
             Helpful Links
-          </h3>
+          </h2>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
             <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--color-gray-dark)', fontWeight: 500, fontSize: '0.975rem' }}>
               <span style={{ color: 'var(--color-red)' }}>→</span> Home

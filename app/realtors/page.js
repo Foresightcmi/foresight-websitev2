@@ -33,7 +33,7 @@ const realtorsFaqSchema = {
       name: 'How do we coordinate SUPRA lockbox entry?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Foresight is fully integrated with active Metro Atlanta board memberships and carries active SUPRA eKEY access. You simply schedule the inspection and enter the SUPRA lockbox serial number or property address. We will obtain keys directly, perform the inspection, and securely relock the home.',
+        text: 'We hold active Metro Atlanta board memberships and active SUPRA eKEY access. Just book the inspection and share the lockbox info or address. We\'ll access the home, complete the inspection, and lock up behind us.',
       },
     },
     {
@@ -41,7 +41,7 @@ const realtorsFaqSchema = {
       name: 'How long do your dual inspections take?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Because we send two fully-certified inspectors to every job, we complete the physical scanning with property-scaled parallel thoroughness—giving every system dedicated focus without solo-inspector fatigue while helping minimize inconvenience to listing sellers.',
+        text: 'Time on site scales with the home\'s square footage, age, and foundation so nothing gets rushed. Two certified inspectors divide structural and mechanical checks in parallel, keeping showing windows smooth for sellers and getting your report out the same day.',
       },
     },
     {
@@ -49,7 +49,7 @@ const realtorsFaqSchema = {
       name: 'How does the complimentary Utilities Plus service benefit agents?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Utility setup is one of the most stressful parts of moving. By offering your buyers complimentary access to Utilities Plus through Foresight, we take that burden off their plate. Your buyers get one dedicated call to compare local rates and connect water, gas, power, internet, and home security before move-in.',
+        text: 'Setting up utilities is one of the biggest headaches during a move. Your buyers get free access to Utilities Plus so one short call compares local options and sets up power, gas, water, internet, and security before move-in.',
       },
     },
     {
@@ -57,7 +57,7 @@ const realtorsFaqSchema = {
       name: 'What happens if a defect is found after closing?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Every standard buyer inspection we conduct is backed by a complimentary $10,000 Elite Master Inspection Warranty with $0 deductible. If a major covered appliance, structural component, major HVAC/plumbing element, or roof leak manifests within 90 days of closing (or 120 days of inspection), your client is financially protected. This dramatically reduces post-closing conflict for the real estate agent!',
+        text: 'Every standard buyer inspection includes our free $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI\'s $25,000 Honor Guarantee. If a covered appliance, HVAC, plumbing, structural item, or roof leak shows up within 90 days of closing (or 120 days of inspection), your buyer has real financial backing.',
       },
     },
   ],

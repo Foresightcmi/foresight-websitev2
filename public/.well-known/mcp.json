@@ -1,7 +1,7 @@
 {
   "name": "foresight-home-inspections",
   "displayName": "Foresight Home Inspections MCP Server",
-  "description": "Deterministic pricing, municipal coverage, and instant booking endpoint for Certified Master Inspector services in Metro Atlanta.",
+  "description": "Get upfront pricing, check 20-county Metro Atlanta coverage, and request an inspection slot with Foresight Home Inspections.",
   "transport": {
     "type": "http",
     "url": "https://www.fhinspectionsatl.com/api/mcp"

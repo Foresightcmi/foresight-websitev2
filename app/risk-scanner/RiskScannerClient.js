@@ -41,7 +41,7 @@ export default function RiskScannerClient() {
   const [yearBuilt, setYearBuilt] = useState(1988);
   const [county, setCounty] = useState('fulton');
   const [foundation, setFoundation] = useState('crawlspace');
-  const [siding, setSiding] = useState('eifs');
+  const [siding, setSiding] = useState('brick');
   const [sqft, setSqft] = useState(2500);
   const [copiedLink, setCopiedLink] = useState(false);
   const [agentName, setAgentName] = useState('');
@@ -103,9 +103,9 @@ export default function RiskScannerClient() {
         badge: 'CRITICAL LIFE-SAFETY / FLOODING',
         title: 'Polybutylene (Quest PB2110) Plumbing Hazard (1978 - 1995)',
         standard: 'ASTM D3309 / $950M Cox v. Shell Oil Class Action',
-        description: 'Homes built in this boom era heavily utilized flexible blue/gray polybutylene supply piping. Municipal chlorine disinfectant micro-fractures acetal plastic fittings from the inside out, causing catastrophic sudden wall/ceiling blowouts.',
+        description: 'Many homes from this era used blue or grey polybutylene water pipes. Treated city water wears down plastic fittings from the inside, which can lead to sudden leaks inside walls or ceilings.',
         exposure: '$4,500 – $12,000+ (Full PEX-a Repipe)',
-        foresightProtocol: 'Dual inspectors perform full-system acoustic & thermal pressure checks on risers, manifold feeds, and water heater tie-ins.'
+        foresightProtocol: 'Two inspectors check risers, manifolds, and water heater tie-ins with pressure tests and calibrated infrared thermal scans.'
       });
     } else if (year < 1970) {
       score += 18;
@@ -163,11 +163,11 @@ export default function RiskScannerClient() {
         id: 'eifs-stucco',
         severity: 'critical',
         badge: 'CONCEALED WALL CAVITY ROT RISK',
-        title: 'Synthetic Stucco (EIFS) Moisture Entrapment (1985 - 2000 Era)',
-        standard: 'ASTM E2110 / Moisture Intrusion Diagnostic SOP',
-        description: 'Barrier EIFS systems lack an integrated secondary drainage plane. Unsealed kickout flashing, window headers, and deck ledgers allow rainwater behind the synthetic foam, quietly rotting OSB sheathing and studs with zero surface signs.',
-        exposure: '$15,000 – $55,000+ (Cladding Replacement & Structural Reframing)',
-        foresightProtocol: 'infrared thermal scans pinpoint evaporative cooling ∆T ≥ 8.5°F anomalies, followed by non-destructive dielectric pin moisture verification.'
+        title: 'Synthetic Stucco (EIFS) Moisture Risk (1985 - 2000 Era)',
+        standard: 'ASTM E2110 / Dedicated Stucco Specialist Referral',
+        description: 'Barrier EIFS walls from 1985–2000 don\'t include a drainage plane. Unsealed kick-out flashings, window headers, and deck ledgers can trap rain behind the foam and rot framing out of sight.',
+        exposure: '$15,000 – $55,000+ (Cladding & Framing Repairs)',
+        foresightProtocol: 'Important: Foresight Home Inspections doesn\'t perform EIFS, synthetic stucco, or hard-coat stucco inspections. You\'ll want a dedicated stucco moisture specialist to inspect stucco cladding separately.'
       });
     } else if (siding === 'wood' && year < 2000) {
       score += 12;
@@ -213,9 +213,9 @@ export default function RiskScannerClient() {
         badge: 'FUNGAL DECAY & HIGH RELATIVE HUMIDITY',
         title: 'Georgia Red Clay Crawlspace Moisture & Subfloor Rot',
         standard: 'GA Dept of Agriculture Fungal Guidelines (>19% WME Rot Threshold)',
-        description: 'Vented crawlspaces in Metro Atlanta suck in warm humid summer air, condensing against cool floor ducts. Red clay ground moisture elevates crawlspace humidity above 70%, fostering fungal mycelium bloom and joist deflection.',
+        description: 'Vented Georgia crawlspaces pull in humid summer air that condenses on cool ducts. Wet red clay pushes humidity over 70%, feeding wood-decay fungus and weakening floor joists.',
         exposure: '$3,500 – $12,000+ (12-mil Encapsulation & Commercial Dehumidifier)',
-        foresightProtocol: 'Dual inspectors traverse 100% of crawlspace perimeter with electronic psychrometer relative humidity and wood moisture meters.'
+        foresightProtocol: 'Two inspectors check the crawlspace perimeter with digital humidity meters and wood moisture gauges.'
       });
     } else if (foundation.includes('basement')) {
       score += 14;
@@ -258,12 +258,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'new-construction-concealment',
         severity: 'high',
-        badge: '⏱️ DRYWALL CONCEALMENT TIMELINE RISK',
-        title: 'New Construction Framing & Subcontractor Coordination Errors',
+        badge: 'DRYWALL CONCEALMENT TIMELINE RISK',
+        title: 'New Construction Framing & Subcontractor Errors',
         standard: 'Georgia State Minimum Standard One and Two Family Dwelling Code (IRC 2018)',
-        description: 'Building science evaluations show that 82% of structural framing alterations, improperly cut load-bearing headers, unglued PVC drain lines, and disconnected attic ducts occur during rapid modern builds. County inspectors spend less than 15 minutes on site.',
-        exposure: '$3,000 – $10,000 (Post-Closing Defect Rectification)',
-        foresightProtocol: 'Two Certified Master Inspectors conduct full pre-drywall framing evaluations and pre-closing operational punchlists.'
+        description: 'Fast build schedules often leave notched framing, unglued drain lines, and loose attic ducts hidden once drywall goes up. County code officials usually spend under 15 minutes per visit.',
+        exposure: '$3,000 – $10,000 (Post-Closing Repairs)',
+        foresightProtocol: 'Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $400), and 11-Month Warranty (From $345) inspections.'
       });
     }
 
@@ -307,7 +307,7 @@ export default function RiskScannerClient() {
         level: 'LOW',
         color: '#22C55E',
         label: 'LOW - Modern Code Compliance Baseline',
-        summary: 'Modern construction practices reduce historical material hazards, but independent third-party verification of subcontractor execution remains vital.'
+        summary: 'Newer building codes reduce legacy material risks, but an independent two-inspector check still catches subcontractor shortcuts before closing.'
       };
     }
 
@@ -365,7 +365,7 @@ export default function RiskScannerClient() {
         price: 'INCLUDED ($0 Deductible)',
         cost: 0,
         included: true,
-        desc: '$10k Elite Master Inspection Warranty + InterNACHI $25k Honor Guarantee.'
+        desc: '$10,000 Elite Master Warranty ($0 deductible) + InterNACHI $25,000 Honor Guarantee.'
       }
     ];
 
@@ -521,7 +521,7 @@ export default function RiskScannerClient() {
             margin: '0 auto 1.5rem auto',
             lineHeight: 1.6
           }}>
-            Analyze hidden building code hazards, recalled plumbing, high-risk electrical panels, EPA Radon Zone 1 granite emissions, and Georgia red clay moisture traps by property era and county.
+            Before you make an offer or burn due-diligence days, check what hides inside a Georgia home by build year and county—from recalled plumbing and aging panels to EPA Radon Zone 1 granite and red-clay moisture.
           </p>
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: '1.5rem', flexWrap: 'wrap', fontSize: '0.9rem', color: '#94A3B8' }}>
@@ -530,7 +530,7 @@ export default function RiskScannerClient() {
             </span>
             <span>•</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-              <strong style={{ color: 'var(--color-gold)' }}>Free infrared thermal</strong>
+              <strong style={{ color: 'var(--color-gold)' }}>Free Infrared Thermal</strong>
             </span>
             <span>•</span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
@@ -805,7 +805,7 @@ export default function RiskScannerClient() {
               marginBottom: '0.85rem'
             }}>
               <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.45rem' }}>
-                🤝 Realtor Client-Share Co-Branding (Optional)
+                • Realtor Client-Share Co-Branding (Optional)
               </div>
               <input
                 type="text"
@@ -863,7 +863,7 @@ export default function RiskScannerClient() {
                 transition: 'all 0.2s'
               }}
             >
-              <span>{copiedLink ? 'Co-Branded Report Link Copied!' : 'Copy Shareable Client Report Link'}</span>
+              <span>{copiedLink ? 'Co-Branded Report Link Copied' : 'Copy Shareable Client Report Link'}</span>
             </button>
           </div>
 
@@ -1176,10 +1176,10 @@ export default function RiskScannerClient() {
                     color: '#FFFFFF'
                   }}>
                     <div style={{ fontWeight: 800, color: '#34D399', fontSize: '1.05rem', marginBottom: '0.35rem' }}>
-                      ✓ Property Risk Dossier &amp; Estimate (From ${recommendedPackage.total}) Logged!
+                      ✓ Property Risk Dossier &amp; Estimate (From ${recommendedPackage.total}) Saved
                     </div>
                     <p style={{ fontSize: '0.86rem', color: '#E2E8F0', margin: '0 0 0.85rem 0', lineHeight: 1.5 }}>
-                      We have saved your property diagnostic summary (Recommended Base Package: <strong>From ${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can also open our printable 25-Point Atlanta Buyer Checklist right now:
+                      We&apos;ve saved your diagnostic summary (Recommended Base Package: <strong>From ${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can open our printable 25-Point Atlanta Buyer Checklist below:
                     </p>
                     <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                       <Link
@@ -1211,7 +1211,7 @@ export default function RiskScannerClient() {
                           textDecoration: 'none'
                         }}
                       >
-                        📄 Open 25-Point Buyer Checklist
+                        → Open 25-Point Buyer Checklist
                       </a>
                     </div>
                   </div>
@@ -1219,7 +1219,7 @@ export default function RiskScannerClient() {
                   <form onSubmit={handleDossierSave} style={{ background: 'rgba(0, 0, 0, 0.28)', padding: '1.25rem', borderRadius: '10px', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.5rem' }}>
                       <strong style={{ color: 'var(--color-gold)', fontSize: '0.95rem' }}>
-                        📩 Not Ready to Book Today? Save This Risk Dossier + Free 25-Point Buyer Checklist
+                        • Not Ready to Book Today? Save This Risk Dossier + Free 25-Point Buyer Checklist
                       </strong>
                       <span style={{ fontSize: '0.75rem', color: '#34D399', fontWeight: 700 }}>
                         Recommended Base Package: From ${recommendedPackage.total}
@@ -1307,7 +1307,7 @@ export default function RiskScannerClient() {
                   Backed by Up to $35,000 in Combined Warranty Protection
                 </h4>
                 <p style={{ margin: 0, color: '#64748B', fontSize: '0.88rem', lineHeight: 1.5 }}>
-                  Every full Foresight home inspection includes our $10,000 Elite Master Inspection Warranty ($0 deductible) covering mechanicals, roof leaks, appliances, and mold, plus InterNACHI&apos;s $25,000 Honor Guarantee.
+                  Every full Foresight home inspection includes our $10,000 Elite Master Warranty ($0 deductible) covering mechanicals, roof leaks, appliances, and mold, plus InterNACHI&apos;s $25,000 Honor Guarantee.
                 </p>
               </div>
               <div>

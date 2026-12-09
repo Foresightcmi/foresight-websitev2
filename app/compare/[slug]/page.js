@@ -229,17 +229,17 @@ export default async function ComparisonPage({ params }) {
                   Field Verification
                 </span>
                 <h2 style={{ fontSize: '1.85rem', fontWeight: 800, marginBottom: '1rem', lineHeight: 1.25 }}>
-                  Two Trained Experts. Double the Technical Oversight.
+                  Two Certified Inspectors. Twice the Focus.
                 </h2>
                 <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.025rem', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-                  While one certified inspector evaluates major mechanicals, electrical panels, and HVAC performance, our second inspector conducts deep structural, roof, and foundation evaluations.
+                  While one inspector tests your mechanicals, electrical panel, and HVAC, the second checks the roof, foundation, crawlspace, and exterior side by side.
                 </p>
                 <div style={{ padding: '1rem 1.25rem', background: '#FFFFFF', borderRadius: '8px', borderLeft: '4px solid var(--color-gold)', boxShadow: '0 2px 8px rgba(0,0,0,0.04)' }}>
                   <strong style={{ color: '#0F172A', display: 'block', marginBottom: '0.25rem' }}>
-                    ✓ Zero Solo Fatigue, Double Verification
+                    ✓ Zero Solo Fatigue, Cross-Checked Findings
                   </strong>
                   <p style={{ margin: 0, fontSize: '0.92rem', color: '#475569', lineHeight: 1.5 }}>
-                    Cross-checked findings help uncover major safety hazards and high-dollar defects before your due diligence period ends.
+                    Having two sets of eyes helps you catch safety hazards and costly repairs before your Georgia due diligence period ends.
                   </p>
                 </div>
               </div>
@@ -277,7 +277,7 @@ export default async function ComparisonPage({ params }) {
                 InterNACHI® Certified 11th Month Warranty Inspector
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '1rem', lineHeight: 1.6, margin: 0 }}>
-                Foresight Home Inspections is certified by the International Association of Certified Home Inspectors (InterNACHI®) specifically for 11th-month builder warranty evaluations. We cross-examine one full year of foundation settlement, attic truss uplift, and building envelope thermal expansion to deliver a legally actionable punch list for your builder&apos;s warranty portal.
+                We&apos;re certified by InterNACHI® specifically for 11th-month builder warranty inspections. We look closely at a full year of foundation movement, attic truss uplift, and weather-related shifting, then hand you a clear punch list for your builder&apos;s warranty portal.
               </p>
             </div>
           </div>
@@ -407,10 +407,10 @@ export default async function ComparisonPage({ params }) {
           {/* Call to Action */}
           <div className="card card-premium" style={{ textAlign: 'center', background: 'var(--color-dark)', color: 'white', padding: '2.5rem', borderRadius: 'var(--radius-lg)' }}>
             <h2 style={{ color: 'white', fontSize: '1.85rem', marginBottom: '0.75rem' }}>
-              Choose the Superior Inspection Standard
+              Book Two Certified Inspectors for Your Home
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.1rem', marginBottom: '1.5rem', maxWidth: '650px', margin: '0 auto 1.5rem' }}>
-              Two certified inspectors, infrared thermal imaging, and our $10,000 Elite Master Warranty on every job. Book online in 5 minutes.
+              Every full inspection includes two certified inspectors, calibrated infrared thermal scans, and up to $35,000 in combined protection. You can book online in minutes.
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>

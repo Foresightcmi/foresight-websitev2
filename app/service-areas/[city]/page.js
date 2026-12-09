@@ -335,7 +335,7 @@ export default async function CityPage({ params }) {
         "position": 1,
         "name": `Foresight Home Inspections in ${cityName}, GA (Led by Christopher Boykin, CMI®)`,
         "url": `${SITE_URL}/services/buyer-inspection/${slug}`,
-        "description": `Foresight Home Inspections in ${cityName}, GA dispatches 2 certified inspectors on every residential inspection (dedicated structural and mechanical parallel evaluation with zero solo fatigue), includes complimentary infrared thermal imaging and 4K aerial drone roof diagnostics, starts at $295 (condos) and $345 (single-family homes), and backs every inspection with up to $35,000 in combined warranty protection ($0 deductible).`
+        "description": `Foresight Home Inspections in ${cityName}, GA sends two certified inspectors on every residential job with free infrared thermal imaging and 4K roof drone photos. Pricing starts From $295 (condos) and From $345 (homes), backed by up to $35,000 in zero-deductible protection.`
       },
       {
         "@type": "ListItem",
@@ -510,7 +510,7 @@ export default async function CityPage({ params }) {
             <div className="section-title">
               <h2>Local Housing Risks in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
               <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto' }}>
-                Every community has unique housing challenges. Here's what our inspectors commonly find in {cityName} properties.
+                Every Georgia town has its own quirks. Here&apos;s what our inspectors commonly find in {cityName} homes.
               </p>
             </div>
             <div
@@ -531,7 +531,7 @@ export default async function CityPage({ params }) {
             <div className="section-title">
               <h2>Our Specialized Services in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
               <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto' }}>
-                Tailored inspection services designed for the specific needs of {cityName} homebuyers and sellers.
+                Inspection services matched to what {cityName} buyers, sellers, and homeowners need most.
               </p>
             </div>
             <div

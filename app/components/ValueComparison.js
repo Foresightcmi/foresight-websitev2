@@ -62,7 +62,7 @@ export default function ValueComparison() {
           {/* Column 3: The Foresight CMI Standard */}
           <div className="card card-premium bg-dark" style={{ border: '2px solid var(--color-red)', background: 'linear-gradient(145deg, #0f172a, #1e293b)', color: '#ffffff', padding: '2rem', borderRadius: 'var(--radius-lg)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', boxShadow: '0 12px 30px rgba(220, 38, 38, 0.25)', position: 'relative' }}>
             <div style={{ position: 'absolute', top: '-12px', right: '20px', background: 'var(--color-red)', color: '#ffffff', fontSize: '0.75rem', fontWeight: 800, padding: '0.25rem 0.85rem', borderRadius: '1rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-              BEST VALUE IN ATLANTA
+              COMPLETE VALUE IN ATLANTA
             </div>
             <div>
               <span style={{ fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.05em', color: '#fde047', fontWeight: 700, display: 'block' }}>The Foresight Standard</span>
@@ -72,8 +72,8 @@ export default function ValueComparison() {
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.875rem', fontSize: '0.94rem', color: '#ffffff' }}>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Two Certified Inspectors:</strong> Dual-team on every site (2x diagnostic depth + zero solo fatigue).</span></li>
-                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>$10,000 Elite Warranty:</strong> $0 deductible covering mechanicals, roof, mold &amp; appliances.</span></li>
-                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Free infrared thermal imaging:</strong> Advanced infrared moisture/electrical scans included free.</span></li>
+                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>$35,000 Combined Protection:</strong> $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.</span></li>
+                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Free Calibrated Infrared Thermal Scans:</strong> Non-invasive moisture and electrical heat checks included free.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Certified Master Inspector (CMI):</strong> Led by Christopher Boykin (Top 1% nationwide).</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Instant Transparent Pricing:</strong> 5-second quote calculator + same-day digital report.</span></li>
               </ul>
@@ -90,11 +90,11 @@ export default function ValueComparison() {
         {/* E-E-A-T CMI & InterNACHI Credential Trust Block */}
         <div style={{ background: 'var(--color-gray-light)', padding: '2.25rem', borderRadius: 'var(--radius-lg)', borderLeft: '5px solid var(--color-red)', display: 'flex', gap: '2rem', alignItems: 'center', flexWrap: 'wrap' }}>
           <div style={{ flex: '1 1 500px' }}>
-            <h4 style={{ fontSize: '1.25rem', marginBottom: '0.5rem', fontWeight: 700, color: 'var(--color-dark)' }}>
-              Why Elite Credentials Matter in Georgia Due Diligence
-            </h4>
+            <h3 style={{ fontSize: '1.25rem', marginBottom: '0.5rem', fontWeight: 700, color: 'var(--color-dark)' }}>
+              Why Verified CMI Credentials Matter During Georgia Due Diligence
+            </h3>
             <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '0.975rem', lineHeight: 1.6 }}>
-              The <strong>International Association of Certified Home Inspectors (InterNACHI)</strong> is the world&apos;s leading national inspection authority. With over a decade of hands-on field experience in Georgia, Christopher Boykin is credentialed as a <strong>Certified Master Inspector® (CMI)</strong>—the highest professional rank awarded in the inspection industry. Combined with our standard two-inspector team, you receive the most thorough, legally robust due diligence defense available in Metro Atlanta.
+              Georgia doesn&apos;t license home inspectors, so independent board credentials matter when you&apos;re buying a house. Christopher Boykin holds <strong>Certified Master Inspector® (CMI #MICB-1082)</strong> and <strong>InterNACHI (#NACHI18051119)</strong> credentials backed by over a decade of local field work. Paired with our two-inspector team, you get clear documentation to back up your Georgia Repair Amendment.
             </p>
           </div>
           <div style={{ display: 'flex', gap: '1rem', flexShrink: 0, flexWrap: 'wrap' }}>

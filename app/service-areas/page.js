@@ -5,7 +5,7 @@ import CitySearch from '../components/CitySearch';
 
 export const metadata = {
   title: { absolute: 'Home Inspection Service Areas Atlanta | 87 Cities' },
-  description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Select your city today!',
+  description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Pick your city.',
   openGraph: {
     title: 'Home Inspection Service Areas Atlanta | 87 Cities',
     description: '4.8★ home inspections across 87 Metro Atlanta cities with two certified inspectors on every job led by a Certified Master Inspector®.',
@@ -16,7 +16,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Home Inspection Service Areas Atlanta | 87 Cities',
-    description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Select your city today!',
+    description: '4.8★ home inspections across 87 Metro Atlanta municipalities. 2-inspector team led by a CMI from $345. Free thermal & 4K drones. Pick your city.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
   alternates: {
@@ -64,7 +64,7 @@ export default function ServiceAreasDirectory() {
         <div className="container">
           <h1 style={{ color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Areas We Serve</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '600px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Proudly providing premium two-inspector team services across Georgia. Find your city or ZIP code below to learn more about our local services.
+            Two certified inspectors on every Georgia home inspection, led by a Certified Master Inspector. Pick your city or ZIP code below to see local pricing and risks.
           </p>
         </div>
       </section>

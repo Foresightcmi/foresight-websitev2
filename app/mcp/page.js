@@ -38,11 +38,11 @@ export default function McpPage() {
       <div style={{ background: 'rgba(15, 23, 42, 0.72)', border: '1px solid rgba(212, 175, 55, 0.25)', borderRadius: '14px', padding: '1.5rem', marginBottom: '1.5rem' }}>
         <h2 style={{ fontSize: '1.3rem', marginBottom: '0.75rem' }}>Available MCP Tools &amp; Resources</h2>
         <ul style={{ color: '#CBD5E1', lineHeight: 1.75, paddingLeft: '1.25rem' }}>
-          <li><code>calculate_quote</code> — Deterministic residential inspection fee calculator (Single-Family From $345, Condos/Townhomes From $295, Pre-Drywall From $275 up to 2,500 sq ft / $300 for 2,501+ sq ft, New Construction From $400; auxiliary &amp; STR services return Call (678) 480-2110 for Quote).</li>
-          <li><code>check_city_coverage</code> — Verify 87 Metro Atlanta municipalities and 5-digit Georgia ZIP codes across 20 counties.</li>
-          <li><code>get_service_pricing</code> — Retrieve official scope, warranty coverage, and fee schedule tiers across residential, <code>pre-drywall</code>, <code>commercial</code>, and auxiliary services.</li>
-          <li><code>get_sample_report_summary</code> — Inspect interactive digital report deliverables with infrared thermal and 4K drone roof documentation.</li>
-          <li><code>book_inspection_slot</code> — Submit a tentative booking or callback request (validates required <code>clientName</code> and <code>clientPhone</code>, returning <code>isError: true</code> when omitted).</li>
+          <li><code>calculate_quote</code> — Exact residential fee calculator. Single-Family starts From $345, Condos/Townhomes From $295, Pre-Drywall From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft), and New Construction From $400. Auxiliary and STR services return Call (678) 480-2110 for Quote.</li>
+          <li><code>check_city_coverage</code> — Verify 87 Metro Atlanta cities and 5-digit Georgia ZIP codes across 20 counties.</li>
+          <li><code>get_service_pricing</code> — Get official scope, warranty details, and fee tiers across residential, <code>pre-drywall</code>, <code>commercial</code>, and auxiliary services.</li>
+          <li><code>get_sample_report_summary</code> — See what&apos;s inside our interactive digital report, including calibrated infrared thermal and 4K roof drone photos.</li>
+          <li><code>book_inspection_slot</code> — Submit a tentative booking or callback request. Requires <code>clientName</code> and <code>clientPhone</code> (returns <code>isError: true</code> if missing).</li>
           <li><code>resources/list</code> &amp; <code>resources/read</code> — Read <code>llms.txt</code>, privacy-redacted <code>#pricing-truth</code>, and <code>#service-coverage</code> directly over JSON-RPC 2.0.</li>
         </ul>
       </div>
@@ -50,7 +50,7 @@ export default function McpPage() {
       <div style={{ background: 'rgba(15, 23, 42, 0.72)', border: '1px solid rgba(148, 163, 184, 0.2)', borderRadius: '14px', padding: '1.5rem', marginBottom: '1.5rem' }}>
         <h2 style={{ fontSize: '1.3rem', marginBottom: '0.75rem' }}>Quick Configuration &amp; JSON-RPC 2.0 Protocol</h2>
         <p style={{ color: '#CBD5E1', lineHeight: 1.7, marginBottom: '1rem' }}>
-          The Foresight MCP endpoint implements stateless Streamable HTTP over standard JSON-RPC 2.0, allowing AI assistants in Claude Desktop, Cursor, Google Antigravity, ChatGPT Actions, and custom real estate due diligence workflows to query verified pricing, municipal service-area boundaries, and inspection availability without scraping HTML.
+          Our MCP endpoint runs stateless Streamable HTTP over standard JSON-RPC 2.0. Assistants in Claude Desktop, Cursor, Google Antigravity, ChatGPT Actions, or custom real estate workflows can check live pricing, service areas, and availability without scraping HTML.
         </p>
         <pre style={{ background: '#020617', color: '#E2E8F0', padding: '1rem', borderRadius: '10px', overflowX: 'auto', fontSize: '0.86rem', lineHeight: 1.5, border: '1px solid rgba(148, 163, 184, 0.2)', marginBottom: '1rem' }}>{`{
   "mcpServers": {
@@ -60,7 +60,7 @@ export default function McpPage() {
   }
 }`}</pre>
         <p style={{ color: '#CBD5E1', lineHeight: 1.7, margin: 0 }}>
-          Every response reflects our authoritative operational standards led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119): two certified inspectors on every full residential evaluation, complimentary calibrated infrared thermal camera imaging, 4K aerial drone roof scans, same-day interactive digital report delivery, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee). Verified Licensed Georgia Realtors with an active GREC license number qualify for a $25 courtesy Realtor adjustment.
+          Every response reflects our real field standards led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). We send two certified inspectors to every full home inspection with free calibrated infrared thermal scans, 4K drone roof photos, and a same-day interactive digital report. Every standard inspection also includes $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee). Verified Licensed Georgia Realtors with an active GREC license number receive a -$25 courtesy discount.
         </p>
       </div>
 

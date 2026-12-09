@@ -8,50 +8,50 @@ const MEDIA_QUOTES = [
     id: 'red-clay',
     topic: 'Georgia Red Clay & Foundation Shifts',
     context: 'On why Metro Atlanta homes suffer foundation settling and stair-step brick cracks:',
-    quote: 'Georgia red clay expands drastically when saturated and contracts severely during summer droughts. Without 6-foot downspout extensions and positive grading away from the slab or stem wall, hydraulic pressure forces foundation shifts within 3 to 5 years, leading to binding doors and stair-step mortar fractures.',
+    quote: 'Georgia red clay swells when it gets soaked and shrinks hard during summer droughts. Without 6-foot downspout extensions and grading that slopes away from the house, water pushes against the foundation. Within 3 to 5 years, you start seeing sticking doors and stair-step mortar cracks.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   },
   {
     id: 'polybutylene',
     topic: 'Polybutylene Plumbing Hazards (1978–1995 Homes)',
     context: 'On the hidden risk in Atlanta suburban subdivisions built in the 1980s and early 1990s:',
-    quote: 'Polybutylene pipes do not fail simply because of age; municipal micro-chlorination in Georgia public water supplies degrades the acetal plastic fittings from the inside out until catastrophic bursting occurs. A standard home buyer must demand visual verification of both interior supply risers and the exterior yard service line before contract contingency expires.',
+    quote: 'Polybutylene pipes don\'t just wear out from age. Chlorine in public water breaks down the plastic fittings from the inside until a line splits without warning. If you\'re buying an 1980s or early 1990s home, check both the interior supply risers and the main yard line before due diligence ends.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   },
   {
     id: 'radon',
     topic: 'Radon Gas in North Georgia Granite Bedrock',
     context: 'On environmental hazards in Fulton, Gwinnett, Cobb, and DeKalb counties:',
-    quote: 'Nearly one in three homes across North Metro Atlanta tests above the EPA action limit of 4.0 pCi/L due to the radioactive decay of naturally occurring uranium in our underlying granite bedrock. Because radon is invisible, odorless, and radioactive, continuous 48-hour active electronic monitoring during due diligence is essential to protect long-term respiratory health.',
+    quote: 'Nearly one in three homes across North Metro Atlanta tests above the EPA action limit of 4.0 pCi/L because uranium breaks down naturally in our granite bedrock. You can\'t see or smell radon. Running a 48-hour continuous electronic monitor during due diligence is the clearest way to protect your family.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   },
   {
     id: 'crawlspace',
     topic: 'Crawlspace Humidity & Mold Growth Dynamics',
     context: 'On traditional vented crawlspaces in the humid Southeast climate:',
-    quote: 'Vented crawlspaces in Georgia operate like moisture pumps in mid-summer. Hot, humid ambient air enters cool crawlspace ground-temperatures, spikes the relative humidity past 80%, and triggers fungal microbial growth on subflooring. A heavy 6-mil poly vapor barrier covering 100% of exposed earth is the single most cost-effective preventative measure against joist rot.',
+    quote: 'Vented crawlspaces in Georgia pull in humid summer air like a sponge. Warm outside air hits cool ground surfaces, pushing relative humidity past 80% and feeding mold on the subfloor. Covering 100% of exposed soil with a 6-mil poly vapor barrier is the simplest first defense against joist rot.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   },
   {
     id: 'due-diligence',
     topic: 'Georgia Due Diligence & 7-Day Negotiation Windows',
-    context: 'On the commercial impact of slow inspection turnarounds in competitive markets:',
-    quote: 'In standard Georgia Association of Realtors contracts, buyers frequently agree to a tight 5 to 7 day due diligence period. If an inspector takes 48 hours to deliver a PDF report, they have burned nearly half of the buyer\'s legal negotiation window. Deploying a two-inspector team allows on-site scanning in two hours and delivery of same-day reports so agents can draft repair amendments immediately.',
+    context: 'On the real-world cost of slow inspection reports in competitive markets:',
+    quote: 'In Georgia contracts, buyers often have just 5 to 7 days for due diligence. When an inspector takes 48 hours to send a PDF, you lose almost half your negotiating window. Sending two certified inspectors together gives every system focused attention and delivers a same-day report so agents can write a Georgia Repair Amendment right away.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   },
   {
     id: 'new-construction',
     topic: 'New Construction Deficiencies & 11-Month Warranty',
-    context: 'On common builder oversights in fast-growing Atlanta exurbs:',
-    quote: 'Municipal code inspectors check only for minimum life-safety compliance on a tight 10-minute municipal schedule. They do not traverse attics to confirm insulation depth, check HVAC duct commissioning, or thermal-scan exterior walls for missing insulation bats. An independent 11-month warranty inspection regularly discovers thousands of dollars in builder omissions before the developer\'s liability expires.',
+    context: 'On common builder oversights in fast-growing Atlanta suburbs:',
+    quote: 'City code inspectors check minimum safety rules in a quick 10-minute walkthrough. They don\'t crawl attics for missing insulation, check HVAC temperature splits, or scan exterior walls with an infrared thermal camera. An independent 11-month warranty inspection often catches thousands of dollars in fixes before the builder\'s one-year warranty expires.',
     author: 'Christopher Boykin, Certified Master Inspector® and Founder of Foresight Home Inspections'
   }
 ];
 
 const BIOS = {
-  short: 'Christopher Boykin is a Certified Master Inspector (CMI®)—the highest credential in North American property inspection—and founder of Foresight Home Inspections, LLC in Atlanta, Georgia. He leads a pioneering dual-inspector diagnostic team serving home buyers, sellers, and real estate professionals across 87 Metro Atlanta municipalities.',
-  medium: 'Christopher Boykin is a Certified Master Inspector (CMI®) and the founder of Foresight Home Inspections, LLC, based in Metro Atlanta. Holding credentials earned by fewer than 1% of inspectors in North America, Christopher brings deep expertise in residential building science, thermal imaging diagnostics, environmental hazards, and Georgia real estate contract due diligence. Through Foresight\'s dual-inspector operational model, Christopher and his team provide same-day comprehensive reporting and up to $35,000 in combined warranty protection.',
-  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC, Atlanta\'s premier residential inspection firm. Board-certified by the Master Inspector Certification Board and accredited by InterNACHI, Christopher represents the top tier of building diagnostic professionals in North America. With extensive hands-on experience in Southeastern structural framing, roof forensics, sewer scope diagnostics, and environmental testing (radon and mold), he frequently advises real estate agents, home buyers, and journalists on navigating Georgia\'s strict due diligence periods. He holds a 4.8-star rating across 53 verified reviews and has served property owners across 87 Metro Atlanta cities.'
+  short: 'Christopher Boykin is a Certified Master Inspector (CMI®), the highest credential in North American home inspection, and founder of Foresight Home Inspections, LLC in Metro Atlanta. He leads a two-inspector team serving buyers, sellers, and real estate agents across 87 Georgia cities.',
+  medium: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Earned by fewer than 3% of inspectors in North America, his CMI credential reflects deep hands-on experience in residential building science, calibrated infrared thermal scans, radon and mold testing, and Georgia due diligence timelines. Through Foresight\'s two-inspector model, every client receives a same-day interactive digital report and up to $35,000 in combined protection.',
+  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Board-certified by the Master Inspector Certification Board (CMI #MICB-1082) and accredited by InterNACHI (#NACHI18051119), he brings over a decade of field work in Southeastern framing, roof diagnostics, sewer camera evaluations, and environmental testing. He regularly helps buyers, real estate agents, and reporters make sense of Georgia\'s tight due diligence windows. He holds a 4.8-star rating across 53 verified reviews and serves 87 Metro Atlanta cities.'
 };
 
 export default function PressClient() {

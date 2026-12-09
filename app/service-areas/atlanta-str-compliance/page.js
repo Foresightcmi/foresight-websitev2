@@ -53,11 +53,11 @@ export async function generateMetadata() {
 const faqs = [
   {
     q: 'Does the City of Atlanta require an inspection for Short-Term Rental (STR) licenses?',
-    a: 'Yes. Under City of Atlanta Ordinance 20-O-1656, all residential short-term rental operators (Airbnb, Vrbo, Furnished Finder, and direct bookings) must verify compliance with life-safety codes, including working smoke and carbon monoxide detectors, emergency egress pathways, operational fire extinguishers, and electrical safety standards before receiving or renewing an annual operating license.',
+    a: 'Yes. Under City of Atlanta Ordinance 20-O-1656, residential short-term rentals (Airbnb, Vrbo, Furnished Finder, and direct bookings) must meet local life-safety rules before getting or renewing an annual license. That includes working smoke and carbon monoxide alarms, clear emergency exits, fire extinguishers, and safe electrical panels.',
   },
   {
     q: 'What is included in Foresight\'s City of Atlanta STR Inspection?',
-    a: 'Our two-inspector team conducts a comprehensive 45-point life-safety and municipal code evaluation. We verify interconnected smoke alarms in every sleeping room and hallway, carbon monoxide detector placement on every habitable level, emergency egress window clear openings (minimum 5.7 sq ft), 2A:10B:C fire extinguisher pressure and mounting, electrical service panel dead-front covers, and GFCI/AFCI wet-area protection. We deliver your official Certified Master Inspector-stamped inspection affidavit within 24 hours.',
+    a: 'Our two-inspector team runs a 45-point life-safety and city code check across your property. We test interconnected smoke alarms in every bedroom and hallway, carbon monoxide alarms on each floor, bedroom egress openings (at least 5.7 sq ft), and 2A:10B:C fire extinguishers. We also check electrical panel covers and GFCI wet-area outlets, then deliver your signed CMI affidavit within 24 hours.',
   },
   {
     q: 'How much does an Atlanta Short-Term Rental compliance inspection cost?',
@@ -287,7 +287,7 @@ export default function AtlantaSTRCompliancePage() {
           >
             <span>Certified Master Inspector® (CMI)</span>
             <span>24-Hour Portal Affidavit Delivery</span>
-            <span>⭐ 4.8-Star Highest Rated in Atlanta</span>
+            <span>★ 4.8-Star Rated Across 53 Reviews</span>
           </div>
         </div>
       </section>
@@ -337,7 +337,7 @@ export default function AtlantaSTRCompliancePage() {
                   fontSize: '1.05rem',
                 }}
               >
-                Under City of Atlanta Ordinance 20-O-1656, short-term rental operators cannot legally operate or maintain live listings on Airbnb or Vrbo without an approved annual operating license. A critical component of the application is a certified, professional property life-safety inspection affidavit verifying that the property satisfies local fire, life-safety, and building safety codes.
+                Under City of Atlanta Ordinance 20-O-1656, short-term rental hosts can&apos;t legally keep live Airbnb or Vrbo listings without an approved annual license. A key part of that permit is a signed life-safety inspection affidavit confirming your property meets local fire and safety codes.
               </p>
               <p
                 style={{
@@ -347,7 +347,7 @@ export default function AtlantaSTRCompliancePage() {
                   fontSize: '1.05rem',
                 }}
               >
-                Foresight Home Inspections eliminates bureaucratic delays. Our two-inspector team evaluates every required checkpoint on-site, generates comprehensive photographic proof, and provides the exact signed affidavit required by the City of Atlanta within 24 hours.
+                We help you skip the guesswork and permit delays. Our two-inspector team checks every item on site, documents it with clear photos, and sends your signed City of Atlanta affidavit within 24 hours.
               </p>
 
               <div

@@ -66,7 +66,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'Call for Quote',
     takeaways: [
       'Evaluates multi-speed circulation pumps, sand/cartridge/DE filtration housings, gas and heat-pump heaters, salt chlorine generators, and automated valves (Call for Quote).',
-      'Verifies NEC Article 680 equipotential electrical bonding, GFCI circuit protection, underwater luminaire safety, and child safety barrier compliance.',
+      'Verifies NEC Article 680 equipotential bonding (safety grounding around water), GFCI shock protection, underwater lights, and child safety barriers.',
       'Inspects plaster/pebble interior surfaces, coping stones, skimmer throats, and deck drainage gradients.'
     ]
   },
@@ -171,7 +171,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'Call for Quote',
     takeaways: [
       'Complete municipal STR life-safety and building code evaluation for Atlanta, Fulton, DeKalb, and Metro Atlanta hosts (Call for Quote).',
-      'Verifies interconnected smoke and carbon monoxide alarms, bedroom emergency egress window dimensions, fire extinguisher mounting, GFCI/AFCI protection, and deck load safety.',
+      'Verifies interconnected smoke and carbon monoxide alarms, bedroom emergency escape windows, fire extinguishers, GFCI/AFCI shock and arc-fault breakers, and deck safety.',
       'Includes a stamped Certified Master Inspector® (CMI®) Compliance Affidavit delivered within 24 hours.'
     ]
   }
@@ -376,13 +376,13 @@ export default async function ServiceVideoWatchPage({ params }) {
             How Foresight Executes {video.shortTitle} Across Metro Atlanta
           </h2>
           <p style={{ marginTop: 0, marginBottom: '1rem' }}>
-            Georgia does not license home inspectors at the state level, which makes verifiable field credentials and structured diagnostic workflows critical before your Georgia Purchase Agreement due diligence window closes. Every Foresight evaluation is governed by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) following InterNACHI Standards of Practice across 87 Metro Atlanta municipalities and 20 counties.
+            Georgia doesn&apos;t license home inspectors at the state level. That&apos;s why verified credentials and a clear process matter before your Georgia Purchase Agreement due diligence period ends. Every Foresight visit is led under Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), following InterNACHI Standards of Practice across 87 Metro Atlanta cities and 20 counties.
           </p>
           <p style={{ marginTop: 0, marginBottom: '1rem' }}>
-            On standard residential inspections (starting from $345 for single-family homes, from $295 for condos and townhomes, from $275 for Phase 1 Pre-Drywall, and from $400 for Final New Construction; Call (678) 480-2110 for Quote on specialty and auxiliary evaluations), Foresight dispatches two certified inspectors on every property for double the diagnostic depth and zero solo-inspector fatigue. Full residential inspections include complimentary calibrated infrared thermal camera scans, 4K aerial drone roof photography where airspace and weather permit, a same-day interactive digital report with our Digital Repair Request Builder, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee).
+            Single-family inspections start From $345, condos and townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Call (678) 480-2110 for Quote on specialty and auxiliary services. We send two certified inspectors to every home so nothing gets rushed or missed from solo fatigue. Every full residential visit includes calibrated infrared thermal camera scans, 4K drone roof photos where airspace and weather allow, and a same-day interactive digital report with our Digital Repair Request Builder. You also get $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee).
           </p>
           <p style={{ margin: 0 }}>
-            Documenting material structural, roofing, electrical, plumbing, or environmental defects early gives homebuyers and Realtors objective regional contractor cost data ($1,250 to $14,200+ in typical major-system repair exposure) to support a clean Georgia Repair Amendment seller credit negotiation before closing. Explore our <Link href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Repair Credit Calculator</Link>, <Link href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Homebuyer Red-Flag Symptom Guide</Link>, or <Link href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>87 Metro Atlanta City Guides</Link>.
+            Catching roof, framing, electrical, plumbing, or environmental issues early saves real money. You get regional contractor cost data ($1,250 to $14,200+ in typical major-system repair costs) to back up your Georgia Repair Amendment before closing. Try our <Link href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Repair Credit Calculator</Link>, <Link href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Homebuyer Red-Flag Symptom Guide</Link>, or <Link href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>87 Metro Atlanta City Guides</Link>.
           </p>
         </section>
 

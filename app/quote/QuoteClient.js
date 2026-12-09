@@ -509,7 +509,7 @@ export default function QuoteClient({ showValueComparison = true }) {
             Instant Home Inspection Fee Calculator
           </h1>
           <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0.5rem auto 0', fontSize: '1rem', lineHeight: 1.5 }}>
-            Calculate exact square-footage pricing in seconds. Every inspection includes two certified inspectors, complimentary thermal imaging, 4K drone scans, and up to $35,000 in warranty protection.
+            See your exact inspection price in about 30 seconds before you lock in a due-diligence slot. Every primary inspection includes two certified inspectors, calibrated infrared thermal scans, 4K drone roof photos, and $35,000 in combined protection.
           </p>
         </div>
 
@@ -581,7 +581,7 @@ export default function QuoteClient({ showValueComparison = true }) {
               }}>
                 <strong>Short-Term Rental (STR) Compliance Inspection:</strong>
                 <p style={{ margin: '0.25rem 0 0.5rem 0', fontSize: '0.825rem', color: 'var(--color-gray-dark)', lineHeight: 1.4 }}>
-                  Surrounding Atlanta counties require strict compliance. Our service assists hosts by inspecting standard safety benchmarks (Call 678-480-2110 for Quote):
+                  Local Atlanta counties enforce strict short-term rental safety rules. We check the core items inspectors look for (Call 678-480-2110 for Quote):
                 </p>
                 <ul style={{ paddingLeft: '1.25rem', margin: 0, display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
                   <li>Smoke detector placement & functional testing (each level & sleeping area).</li>
@@ -640,7 +640,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 color: 'var(--color-gray-dark)', 
                 lineHeight: 1.45 
               }}>
-                ℹ️ <strong>Additional Complexity Fees:</strong> Per our official fee schedule, an additional <strong>$75 fee</strong> is added for an unfinished crawlspace inspection, and <strong>$75</strong> for an unfinished/partially finished basement inspection.
+                • <strong>Property Complexity Fees:</strong> We add <strong>$75</strong> for an unfinished crawlspace and <strong>$75</strong> for an unfinished or partially finished basement.
               </div>
             )}
 
@@ -657,7 +657,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 color: 'var(--color-gray-dark)',
                 lineHeight: 1.5
               }}>
-                <strong>Specialty Service Scheduling &amp; Pricing:</strong> Specialized auxiliary inspections (Pool &amp; Spa, Termite/WDO, Radon Gas Testing, Sewer Scope, Mold/Air Quality, and Detached Structures) are coordinated alongside your main home inspection. Select any auxiliary services you would like to request below, or call our office directly at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a> for custom auxiliary pricing and scheduling.
+                <strong>Specialty Service Pricing:</strong> Add-ons like Pool &amp; Spa, Termite/WDO, Radon, Sewer Scope, Mold/Air Quality, and Detached Structures are scheduled alongside your main inspection. Check what you need below or call <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a> for custom add-on pricing.
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -677,7 +677,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                       Contractor Repair Cost &amp; Pricing Estimate (Call Us for Quote)
                     </span>
                     <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)', display: 'block', marginTop: '2px', lineHeight: 1.45 }}>
-                      <strong>Optional Due Diligence Add-On:</strong> Detailed contractor labor and materials estimates for reported defects, formatted for Georgia repair amendment negotiation. <em>(Standard home inspections are diagnostic only per InterNACHI SOP; we do not provide repair estimates unless specifically requested).</em>
+                      <strong>Optional Due-Diligence Add-On:</strong> Local contractor labor and material cost ranges for reported defects, ready for your Georgia Repair Amendment. <em>(Standard inspections don&apos;t include repair pricing unless you add this service.)</em>
                     </span>
                   </div>
                 </label>
@@ -821,11 +821,11 @@ export default function QuoteClient({ showValueComparison = true }) {
                       rel="noopener noreferrer" 
                       style={{ fontSize: '0.75rem', color: 'var(--color-red)', textDecoration: 'underline', fontWeight: 600 }}
                     >
-                      GREC Public Registry Lookup ↗
+                      GREC Public Registry Lookup &rarr;
                     </a>
                   </div>
                   <p style={{ fontSize: '0.8rem', color: 'var(--color-gray-dark)', margin: '0 0 0.85rem 0', lineHeight: 1.45 }}>
-                    Under Georgia real estate licensing standards and Foresight policy, agent partner concessions require proof of active licensure. All license numbers are cross-verified with the GREC database prior to dispatch.
+                    Our -$25 courtesy discount is strictly for Verified Licensed Georgia Realtors. We check every GREC license number in the public registry before dispatch.
                   </p>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
                     <div>
@@ -916,7 +916,7 @@ export default function QuoteClient({ showValueComparison = true }) {
 
               <div style={{ borderBottom: '1px solid var(--color-gray-dark)', paddingBottom: '1.25rem', marginBottom: '1.25rem' }}>
                 <h4 style={{ color: 'var(--color-white)', fontSize: '0.9rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.75rem' }}>
-                  Elite Two Person Inspection Team Package Includes:
+                  Two-Inspector Team Package Includes:
                 </h4>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', fontSize: '0.85rem' }}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem', borderBottom: '1px dashed rgba(255,255,255,0.1)', paddingBottom: '0.5rem', marginBottom: '0.5rem' }}>
@@ -964,7 +964,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   border: '1px solid rgba(211, 47, 47, 0.3)',
                   fontWeight: 600
                 }}>
-                  $724 in premium diagnostic &amp; protection value included at no extra charge!
+                  $724 in thermal, drone, warranty, and utility setup value included at $0 extra cost.
                 </div>
 
                 {(propertyType === 'single-family' && serviceType !== 'str' && (foundation === 'crawlspace' || foundation === 'basement')) || (serviceType !== 'str' && ageTier === 'over-50') ? (
@@ -1066,8 +1066,8 @@ export default function QuoteClient({ showValueComparison = true }) {
               <div style={{ background: 'rgba(211, 47, 47, 0.1)', padding: '1rem', borderRadius: 'var(--radius-md)', marginBottom: '1rem', border: '1px solid rgba(211, 47, 47, 0.2)' }}>
                 <p style={{ color: 'var(--color-white)', fontSize: '0.9rem', fontWeight: 500, lineHeight: 1.4, textAlign: 'center' }}>
                   {serviceType === 'str' 
-                    ? 'Verify your short-term rental compliance safety before county spot checks. Schedule online in seconds.' 
-                    : "Don't just get a checklist—get $10,000 in real legal and financial protection. Secure your home investment with Foresight."}
+                    ? 'Check your short-term rental safety setup before county inspections hit. Request your appointment online.' 
+                    : "Your inspection includes our $10,000 Elite Master Warranty ($0 deductible) plus the $25,000 InterNACHI Honor Guarantee."}
                 </p>
               </div>
 
@@ -1107,7 +1107,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 }}>
                   <div>
                     <span style={{ fontSize: '0.7rem', color: 'var(--color-gray-mid)', display: 'block', textTransform: 'uppercase', fontWeight: 600 }}>
-                      {serviceType === 'str' ? 'County Safety Compliance' : 'Negotiating Leverage'}
+                      {serviceType === 'str' ? 'County Safety Compliance' : 'Est. Repair Credit Potential'}
                     </span>
                     <strong style={{ fontSize: '1.4rem', color: '#34d399', letterSpacing: '-0.02em' }}>
                       {serviceType === 'str' ? 'Call for Quote' : `$${leverage.min.toLocaleString()} - $${leverage.max.toLocaleString()}+`}
@@ -1126,11 +1126,11 @@ export default function QuoteClient({ showValueComparison = true }) {
                 <p style={{ color: 'var(--color-gray-mid)', fontSize: '0.825rem', fontWeight: 400, lineHeight: 1.5, margin: 0 }}>
                   {serviceType === 'str' ? (
                     <span>
-                      Foresight inspects key safety parameters including smoke alarms, carbon monoxide detectors, fire extinguishers, and exit routes, helping ensure you meet your local jurisdiction's rules.
+                      We check smoke alarms, carbon monoxide detectors, fire extinguishers, and exit routes so you know where you stand with local rules.
                     </span>
                   ) : (
                     <span>
-                      Getting us to perform your physical inspection is designed to <strong>save you more money in the long run</strong>. We regularly save our clients thousands of dollars by uncovering hidden defects, giving you the undeniable leverage to secure <strong>upfront repairs</strong> from the seller/builder on their dime, or win heavy <strong>repair credits</strong> at the closing table.
+                      Finding hidden issues before Georgia&apos;s due-diligence window closes can save you thousands. Clear photo documentation backs up your request for <strong>seller repairs</strong> or <strong>closing credits</strong> before you sign.
                     </span>
                   )}
                 </p>
@@ -1206,10 +1206,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                     }}>
                       <div style={{ width: '48px', height: '48px', margin: '0 auto 0.75rem', borderRadius: '50%', background: 'rgba(16, 185, 129, 0.2)', border: '1px solid #10b981', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#10b981', fontSize: '1.5rem', fontWeight: 800 }}>✓</div>
                       <h4 style={{ color: '#34d399', fontSize: '1.2rem', marginBottom: '0.5rem', fontWeight: 800 }}>
-                        Tentative Request Received!
+                        Tentative Request Received
                       </h4>
                       <p style={{ fontSize: '0.9rem', color: '#f1f5f9', lineHeight: 1.4, marginBottom: '1rem' }}>
-                        Thank you, <strong>{leadName || 'Valued Client'}</strong>! We have logged your request for <strong>{leadAddress || 'your property'}</strong>.
+                        Thanks, <strong>{leadName || 'Valued Client'}</strong>. We&apos;ve logged your request for <strong>{leadAddress || 'your property'}</strong>.
                       </p>
                       <div style={{ 
                         background: 'rgba(0,0,0,0.4)', 
@@ -1225,10 +1225,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                           Next Steps (Pending Office Confirmation):
                         </p>
                         <ul style={{ margin: 0, paddingLeft: '1.1rem', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                          <li><strong>Office Confirmation &amp; Agreements:</strong> Our office reviews county tax records and contacts you within 20 minutes with your official appointment confirmation and inspection agreements to sign.</li>
-                          <li><strong>50% Deposit to Solidify:</strong> To solidify your appointment on our master calendar, the 50% deposit along with your signed inspection agreements are completed after our office sends your appointment confirmation. The remaining 50% balance is due upon inspection completion before report release.</li>
-                          <li><strong>Specialty Service Coordination:</strong> Dedicated auxiliary services (Pool, Termite, Radon, Sewer) are coordinated alongside your primary inspection window.</li>
-                          <li><strong>Sunday Inspection:</strong> Strictly by appointment only.</li>
+                          <li><strong>Office Confirmation &amp; Agreements:</strong> We&apos;ll check county tax records and reach out within 20 minutes with your confirmation and inspection agreement.</li>
+                          <li><strong>50% Deposit to Lock Your Slot:</strong> You&apos;ll pay the 50% deposit and sign after we confirm your time. The remaining 50% is due at completion before report release.</li>
+                          <li><strong>Add-On Coordination:</strong> Auxiliary services (Pool, Termite, Radon, Sewer) are scheduled alongside your primary inspection window.</li>
+                          <li><strong>Sunday Inspections:</strong> By Appointment Only.</li>
                         </ul>
                       </div>
                       {(!addons.repairEstimates || !addons.sewer || !addons.lowFlow) && (
@@ -1241,10 +1241,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                           textAlign: 'left'
                         }}>
                           <div style={{ fontSize: '0.75rem', color: 'var(--color-gold)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.35rem' }}>
-                            ⚡ Optional 1-Click Due Diligence Upgrades (Attach to Your Request):
+                            → Optional 1-Click Due-Diligence Add-Ons (Attach to Your Request):
                           </div>
                           <p style={{ fontSize: '0.78rem', color: '#cbd5e1', margin: '0 0 0.75rem 0', lineHeight: 1.4 }}>
-                            Want to maximize your closing table leverage before our office finalizes your agreement? Click once to attach any of these high-leverage add-ons to your reservation:
+                            Want extra documentation before our office sends your agreement? Click once to attach any of these add-ons to your request:
                           </p>
                           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                             {!addons.repairEstimates && (
@@ -1297,7 +1297,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                       )}
                       {Object.keys(upsellAdded).length > 0 && (
                         <div style={{ background: 'rgba(16, 185, 129, 0.25)', border: '1px solid #34d399', borderRadius: '6px', padding: '0.5rem 0.75rem', fontSize: '0.78rem', color: '#ecfdf5', marginBottom: '0.85rem', fontWeight: 700 }}>
-                          ✓ Auxiliary service request attached! Our office will confirm pricing when we call you.
+                          ✓ Add-on request attached. Our office will confirm pricing when we call you.
                         </div>
                       )}
                       <p style={{ fontSize: '0.8rem', color: 'var(--color-gray-mid)', margin: 0 }}>
@@ -1380,7 +1380,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                           style={{ padding: '0.6rem', borderRadius: '4px', border: '1px solid rgba(255,255,255,0.2)', width: '100%', background: 'rgba(0,0,0,0.3)', color: '#ffffff' }} 
                         />
                         <span style={{ fontSize: '0.68rem', color: '#94a3b8', display: 'block', marginTop: '3px' }}>
-                          Agents: Include your GREC License # to unlock priority SUPRA lockbox privileges &amp; verified partner perks.
+                          Agents: Add your GREC License # for SUPRA lockbox access and verified partner benefits.
                         </span>
                       </div>
 
@@ -1471,10 +1471,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                     {voucherStatus === 'sent' ? (
                       <div>
                         <strong style={{ color: '#34d399', fontSize: '0.88rem', display: 'block', marginBottom: '0.25rem' }}>
-                          ✓ Fee Estimate Saved (${total}) &amp; 25-Point Buyer Checklist Unlocked!
+                          ✓ Estimate Saved (${total}) &amp; 25-Point Buyer Checklist Ready
                         </strong>
                         <p style={{ fontSize: '0.78rem', color: '#e2e8f0', margin: '0 0 0.5rem 0', lineHeight: 1.4 }}>
-                          Your property estimate is saved for your search, and your printable 25-Point Atlanta Buyer Checklist is ready:
+                          We&apos;ve saved your property estimate, and your printable 25-Point Atlanta Buyer Checklist is ready:
                         </p>
                         <a
                           href="/dossiers/atlanta-buyer-inspection-checklist.html"
@@ -1482,18 +1482,18 @@ export default function QuoteClient({ showValueComparison = true }) {
                           rel="nofollow noopener noreferrer"
                           style={{ color: 'var(--color-gold)', fontSize: '0.8rem', fontWeight: 800, textDecoration: 'underline' }}
                         >
-                          📄 Open &amp; Print 25-Point Buyer Inspection Checklist &rarr;
+                          → Open &amp; Print 25-Point Buyer Inspection Checklist
                         </a>
                       </div>
                     ) : (
                       <form onSubmit={handleSaveVoucher}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.35rem' }}>
                           <strong style={{ color: 'var(--color-gold)', fontSize: '0.85rem' }}>
-                            📋 Still House Hunting? Save This Estimate + Free 25-Point Buyer Checklist
+                            • Still House Hunting? Save This Estimate + Free 25-Point Buyer Checklist
                           </strong>
                         </div>
                         <p style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', margin: '0 0 0.6rem 0', lineHeight: 1.35 }}>
-                          Don&apos;t have a final address or binding date yet? Enter your email to save this exact <strong>${total}</strong> quote and unlock our printable 25-Point Metro Atlanta Buyer Checklist.
+                          Don&apos;t have a final address or binding date yet? Enter your email to save this <strong>${total}</strong> quote and get our printable 25-Point Metro Atlanta Buyer Checklist.
                         </p>
                         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.45rem', marginBottom: '0.5rem' }}>
                           <input
@@ -1530,7 +1530,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                             cursor: voucherStatus === 'sending' ? 'not-allowed' : 'pointer'
                           }}
                         >
-                          {voucherStatus === 'sending' ? 'Saving Estimate...' : `Save $${total} Quote & Unlock Free 25-Point Checklist`}
+                          {voucherStatus === 'sending' ? 'Saving Estimate...' : `Save $${total} Quote & Get Free 25-Point Checklist`}
                         </button>
                       </form>
                     )}
@@ -1538,7 +1538,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 )}
 
                 <div style={{ textAlign: 'center', margin: '0.75rem 0' }}>
-                  <span style={{ fontSize: '0.8rem', color: 'var(--color-gray-mid)' }}>— OR SCHEDULE VIA HOMESCHEDULER —</span>
+                  <span style={{ fontSize: '0.8rem', color: 'var(--color-gray-mid)' }}>• OR SCHEDULE ONLINE 24/7 •</span>
                 </div>
 
                 <a 
@@ -1581,7 +1581,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 Why a Foresight Inspection Pays for Itself
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6, margin: 0 }}>
-                A professional physical inspection is engineered to save you thousands in unexpected repair costs. Our master-level reports identify hidden structural, electrical, and moisture issues upfront—providing you with clear, documented evidence to negotiate substantial seller repair credits or mandatory repairs before closing.
+                A thorough physical inspection often pays for itself many times over. We document hidden roof, electrical, and moisture problems clearly so you can ask the seller for repairs or closing credits before due diligence ends.
               </p>
             </div>
           </div>

@@ -8,7 +8,7 @@ export const metadata = {
   title: {
     absolute: 'Home Inspection Services Atlanta | Pricing From $295',
   },
-  description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included!',
+  description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
   keywords: [
     'home inspection services Atlanta',
     'home inspection pricing Georgia 2026',
@@ -36,7 +36,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Home Inspection Services Atlanta | Pricing From $295',
-    description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included!',
+    description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -47,7 +47,7 @@ export default function Services() {
       title: 'Estate & Luxury Home Inspection',
       price: 'Custom Quote',
       priceNote: 'Popular for $750k+ Estates & Custom Builds',
-      description: 'Dedicated 4+ hour comprehensive property inspection for luxury estates and complex architectural grounds. Led by a Certified Master Inspector® (CMI) with aerial drone scanning, thermal envelope diagnostics, and 1-on-1 strategy consultation.',
+      description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial drone scans, thermal imaging, and a 1-on-1 post-report call.',
       details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial drone roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
       image: '/images/drone-2.png',
       slug: 'what-does-home-inspector-look-for-buying-house',
@@ -57,7 +57,7 @@ export default function Services() {
       title: 'Standard Buyer Inspection',
       price: 'From $295',
       priceNote: 'Condos From $295 | Single Family From $345',
-      description: 'Our core comprehensive inspection covering the structure, roof, electrical, plumbing, HVAC, and all major systems. Two expert inspectors on site for maximum thoroughness.',
+      description: 'Our core full-home inspection covering the structure, roof, electrical, plumbing, HVAC, and built-in systems. Two certified inspectors walk the home together so nothing gets rushed.',
       details: ['Two inspectors on site', 'Thermal imaging scan included', 'Detailed digital report within 24 hours', '$10,000 Master Warranty included'],
       image: '/images/ac-pic.png',
       slug: 'what-does-home-inspector-look-for-buying-house',
@@ -67,7 +67,7 @@ export default function Services() {
       title: 'Pre-Listing Seller Inspection',
       price: 'From $345',
       priceNote: 'Prevent transaction deal-killers before listing',
-      description: 'Identify potential issues before putting your home on the market. Streamline negotiations, avoid last-minute surprises, and increase buyer confidence.',
+      description: 'Spot costly defects before your house hits the market. Fix or disclose issues on your timeline and avoid last-minute repair surprises during due diligence.',
       details: ['Full major systems review', 'Proactive repair planning tool', 'Increased transaction speed', 'Thermal scan included'],
       image: '/images/crawlspace.png',
       slug: 'pre-listing-seller-inspection-guide',
@@ -77,7 +77,7 @@ export default function Services() {
       title: 'New Construction Inspections',
       price: 'From $275',
       priceNote: 'Pre-Drywall From $275 | Final Move-In From $400',
-      description: 'Independent third-party quality assurance for your newly built home. We collaborate professionally with site superintendents to perform structural pre-drywall evaluations and comprehensive final move-in inspections.',
+      description: 'Independent third-party quality checks for your new build. We work smoothly alongside site superintendents on pre-drywall framing checks and final move-in inspections.',
       details: ['InterNACHI® Certified New Construction Inspector', 'Pre-drywall framing & mechanical evaluation', 'Final phase move-in inspection', 'Objective builder punch list', 'Workmanship & code-reference review'],
       image: '/images/drone-2.png',
       slug: 'why-new-construction-needs-inspections',
@@ -98,7 +98,7 @@ export default function Services() {
     {
       title: '11-Month Warranty Inspection',
       price: 'From $345',
-      description: 'Performed before your 1-year builder warranty expires. Receive an itemized, photo-documented punch list to ensure your builder warranty covers settlement, trade adjustments, and mechanical items before month 12.',
+      description: 'Booked before your 1-year builder warranty runs out. You get an itemized, photo-backed punch list so the builder covers settling, framing shifts, and mechanical fixes before month 12.',
       details: ['Detailed builder-ready report', 'Mechanical & structural check', 'Saves thousands in future repairs', 'Maximum warranty utilization'],
       image: '/images/gas-meter.png',
       slug: '11-month-warranty-inspection-guide',
@@ -119,7 +119,7 @@ export default function Services() {
     {
       title: 'Pool & Spa Inspections',
       price: 'Call for Quote',
-      description: 'Comprehensive mechanical and safety evaluation of residential swimming pools and spas. We test pumps, filters, heaters, electrical safety, plumbing lines, shell integrity, and safety boundaries.',
+      description: 'Detailed mechanical and safety check for residential pools and spas. We test pumps, filters, heaters, plumbing lines, shell condition, safety gates, and GFCI shock protection.',
       details: ['Comprehensive pool & spa inspection', 'Pump & heater functional tests', 'Safety barrier & GFCI electrical review', 'Filter and plumbing line evaluation'],
       image: '/images/pool-inspecting.png',
       slug: 'pool-and-spa-inspection-guide',
@@ -140,7 +140,7 @@ export default function Services() {
     {
       title: 'Sewer Scope Inspections',
       price: 'Call for Quote',
-      description: 'Using high-resolution sewer cameras, we inspect the main lateral sewer line from the cleanout to the municipal street main or septic connection. Highly recommended for older properties.',
+      description: 'We run a high-definition sewer camera down your main drain line from the cleanout to the street main or septic tank. It is a smart safeguard on older homes and tree-lined lots.',
       details: ['High-definition sewer video camera', 'Main lateral line inspection', 'Full digital video recording provided', 'Detects root intrusion, bellies, and cracks'],
       image: '/images/sewer-scope.png',
       slug: 'sewer-scope-inspection-guide',
@@ -161,7 +161,7 @@ export default function Services() {
     {
       title: 'Termite & WDO Inspections',
       price: 'Call for Quote',
-      description: 'Wood Destroying Organisms can cause catastrophic structural damage. We deliver the Official Georgia Wood Infestation Inspection Report (GAR compliant) required for real estate closings.',
+      description: 'Subterranean termites cause hidden framing damage across Georgia. We coordinate the Official Georgia Wood Infestation Inspection Report required for real estate closings.',
       details: ['Official GA WDO Inspection Report', 'Identifies active and past termite activity', 'Checks for wood-boring beetles & fungus', 'Standard requirement for mortgage approvals'],
       slug: 'termite-and-wdo-inspection-guide',
       serviceSlug: 'termite-inspection',
@@ -181,7 +181,7 @@ export default function Services() {
     {
       title: 'Radon Gas Testing',
       price: 'Call for Quote',
-      description: 'Radon is a cancer-causing, odorless radioactive gas common in Georgia granite bedrock. We deploy 48-hour continuous electronic radon monitors following strict EPA protocols.',
+      description: 'Radon is an invisible, odorless gas common in Georgia granite soil. We place 48-hour continuous electronic monitors following EPA testing rules so you get hourly readings.',
       details: ['Continuous electronic radon monitors', '48-hour professional deployment', 'Strict EPA protocol compliance'],
       slug: 'hidden-dangers-of-radon-gas-georgia',
       serviceSlug: 'radon-testing',
@@ -202,7 +202,7 @@ export default function Services() {
       title: 'Mold & Indoor Air Quality Testing',
       price: 'Call for Quote',
       priceNote: 'Certified Independent Microbiology Lab Analysis',
-      description: 'Georgia\'s humid subtropical climate and vented crawlspaces make toxic mold a serious hidden health hazard. We perform calibrated spore trap air sampling (indoor samples compared against outdoor baseline) analyzed by an accredited microbiology laboratory, with optional surface swabs or additional zone samples available if needed.',
+      description: 'Georgia humidity and vented crawlspaces create prime conditions for hidden mold. We collect calibrated indoor spore-trap air samples alongside an outdoor control sample for accredited lab testing.',
       details: ['InterNACHI® Certified Moisture Intrusion Inspector', 'Calibrated spore trap air sampling', 'Outdoor control baseline comparison', 'Accredited microbiology lab report', 'Infrared moisture mapping included', 'Optional surface swabs & species ID (Stachybotrys, etc.)'],
       image: '/images/crawlspace.png',
       slug: 'mold-testing-atlanta-indoor-air-quality-inspection-guide',
@@ -224,7 +224,7 @@ export default function Services() {
       title: 'Short-Term Rental (STR) Compliance Inspection',
       price: 'Call for Quote',
       priceNote: 'Airbnb & VRBO Safety & County Code Compliance',
-      description: 'Operating a short-term rental in Metro Atlanta requires strict adherence to life-safety codes, egress clearances, and guest protection standards. Foresight provides investor-focused inspections verifying smoke/CO alarms, egress paths, water heater capacity, HVAC performance, and structural reliability.',
+      description: 'Running an Airbnb or Vrbo in Metro Atlanta means meeting local safety and egress rules. We check smoke and CO alarms, exit routes, water heater capacity, HVAC performance, and structure.',
       details: ['Life-safety & egress clearance evaluation', 'High-occupancy mechanical load check', 'Thermal imaging of electrical & HVAC', 'Municipal STR compliance checklist support'],
       image: '/images/luxury-home.jpg',
       serviceSlug: 'str-short-term-rental-inspection',
@@ -245,7 +245,7 @@ export default function Services() {
       title: 'Contractor Repair Cost & Pricing Estimates',
       price: 'Call for Quote',
       priceNote: 'Optional Inspection Add-On or Standalone Outside Report Review',
-      description: 'Standard home inspections are diagnostic only per InterNACHI Standards of Practice. When requested, Foresight provides empirical contractor repair cost estimates and trade schedules (regional Metro Atlanta contractor data) formatted for standard Georgia repair amendment negotiation.',
+      description: 'Standard inspections are diagnostic only under InterNACHI rules. When you need numbers for negotiations, we prepare Metro Atlanta trade repair estimates formatted for Georgia repair amendments.',
       details: ['Trade labor & materials breakdowns', 'Sample Georgia repair amendment language', 'Available as an add-on for Foresight clients', 'Available for standalone outside report reviews'],
       image: '/images/ac-pic.png',
       guideHref: '/repair-credit-calculator',
@@ -264,7 +264,7 @@ export default function Services() {
       title: 'Municipal & Pre-Rehab Property Inspections',
       price: 'Call for Quote',
       priceNote: 'DeKalb Housing Bond, Housing Authorities & Non-Profit Rehab Scope',
-      description: 'Independent third-party pre-rehab baseline assessments and post-rehab contractor compliance sign-offs supporting municipal housing programs and affordable housing developers across DeKalb County and Metro Atlanta.',
+      description: 'Independent pre-rehab baseline checks and post-rehab contractor sign-offs for municipal housing programs and affordable housing builders across DeKalb County and Metro Atlanta.',
       details: ['Pre-rehab scope documentation', 'Post-rehab draw verification', 'DeKalb Low-Flow Plumbing compliance', 'CMI-led two-inspector team'],
       image: '/images/crawlspace.png',
       slug: 'pre-rehab-post-rehab-inspections-dekalb',
@@ -324,7 +324,7 @@ export default function Services() {
         "name": "What does a home inspection include?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A Foresight home inspection is a comprehensive evaluation of the property's major systems and components. This includes the structural foundation, roofing, electrical systems, plumbing, HVAC (heating, ventilation, and air conditioning), insulation, windows, doors, interior and exterior surfaces, and built-in appliances. We also perform a complimentary thermal imaging scan to detect hidden moisture intrusion, insulation gaps, and electrical hotspots not visible to the naked eye."
+          "text": "A Foresight inspection covers your home's major systems from roof to foundation. We check the structure, roofing, electrical, plumbing, HVAC, insulation, windows, doors, surfaces, and built-in appliances. Every full inspection also includes infrared thermal imaging to catch hidden moisture, insulation gaps, and hot wiring."
         }
       },
       {
@@ -332,7 +332,7 @@ export default function Services() {
         "name": "How long does a home inspection take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A typical home inspection takes between 2 and 3 hours depending on the size, age, and condition of the property. Because Foresight sends two certified inspectors on every appointment, we are able to cover more ground in less time while maintaining thoroughness that exceeds industry standards."
+          "text": "Inspection time depends on the home's size, age, and condition. Because we send two certified inspectors working side by side, one focuses on the roof and structure while the other checks electrical, plumbing, and HVAC. You get thorough coverage without solo fatigue."
         }
       },
       {
@@ -340,7 +340,7 @@ export default function Services() {
         "name": "When do I get my inspection report?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most of the time, you will receive your comprehensive digital report the very same day—and definitely within 24 hours of the completed inspection. The report includes high-resolution photos, video clips where applicable, and our clear 3-step reporting format: Observation, Implication, and Recommendation—written in plain English so you can negotiate with confidence."
+          "text": "Most of the time, you'll get your interactive digital report the same day, and always within 24 hours. It includes clear photos, video clips where needed, and our plain-English 3-step format: Observation, Implication, and Recommendation."
         }
       },
       {
@@ -348,7 +348,7 @@ export default function Services() {
         "name": "Do you offer a warranty?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Every Foresight inspection includes our $10,000 Elite Master Inspection Warranty at no additional cost. This warranty provides coverage for 90 days after closing on items that were inspected, giving you added financial protection and peace of mind during your transition into your new home."
+          "text": "Yes. Every full Foresight inspection includes our $10,000 Elite Master Warranty ($0 deductible) at no extra cost, covering inspected items for 90 days after closing, plus InterNACHI's $25,000 Honor Guarantee."
         }
       },
       {
@@ -356,7 +356,7 @@ export default function Services() {
         "name": "What areas do you serve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia. This includes Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and surrounding communities. Visit our Service Areas page for the full list of cities we cover."
+          "text": "Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia, including Atlanta, Marietta, Alpharetta, Roswell, Decatur, and Kennesaw. Visit our Service Areas page for the full list."
         }
       },
       {
@@ -364,7 +364,7 @@ export default function Services() {
         "name": "Does Foresight Home Inspections do mold testing in Atlanta?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline testing protocol includes calibrated spore-trap air sampling (2 indoor living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered within 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a custom quote."
+          "text": "Yes. We provide mold testing and indoor air quality checks across Metro Atlanta using calibrated spore-trap air sampling (2 indoor living areas compared to an outdoor baseline), with extra rooms or surface swabs available. An independent accredited microbiology lab sends certified spore counts and species results in 24 to 48 hours. Plus, our $10,000 Elite Master Warranty includes up to $2,250 in mold coverage. Call (678) 480-2110 for a quote."
         }
       }
     ]
@@ -723,7 +723,7 @@ export default function Services() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We utilize specialized camera drones to capture high-resolution imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. We inspect the entire property from the safest and most effective angles.
+                  We use specialized camera drones to capture clear photos of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on safely.
                 </p>
               </div>
             </div>
@@ -752,7 +752,7 @@ export default function Services() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Digital Moisture & Combustible Gas Detectors</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We employ electronic moisture scanners to trace active leaks through subflooring and walls, plus high-sensitivity combustible gas sniffers to check appliance lines and gas meters for micro-leaks.
+                  We use electronic moisture scanners to trace hidden leaks through subflooring and walls, plus combustible gas detectors to check appliance lines and gas meters for micro-leaks.
                 </p>
               </div>
             </div>
@@ -765,7 +765,7 @@ export default function Services() {
           <div className="section-title text-center" style={{ marginBottom: '3.5rem' }}>
             <h2 style={{ color: 'var(--color-white)', fontSize: '2.5rem' }}>Our 3-Step Report System</h2>
             <p style={{ color: 'var(--color-gray-mid)', maxWidth: '600px', margin: '1rem auto 0', fontSize: '1.125rem' }}>
-              We structure every finding to keep things simple, clear, and perfectly straightforward—written in plain English so you can negotiate with absolute confidence!
+              We write every finding in plain English so it's easy to read and even easier to use at the negotiating table.
             </p>
           </div>
 
@@ -801,7 +801,7 @@ export default function Services() {
               <div>
                 <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem' }}>Step 3: Our Recommendations</h3>
                 <p style={{ color: 'var(--color-gray-mid)', margin: 0, fontSize: '1.05rem' }}>
-                  To stay 100% InterNACHI compliant, our recommendations specify exactly who needs to evaluate the system further and perform repairs as needed, keeping you safe and within standards (e.g., &ldquo;Have a licensed plumbing contractor evaluate further and repair as needed.&rdquo;).
+                  To follow InterNACHI standards, our recommendations tell you which licensed trade should evaluate and repair each issue (e.g., &ldquo;Have a licensed plumbing contractor evaluate and repair as needed.&rdquo;).
                 </p>
               </div>
             </div>
@@ -845,7 +845,7 @@ export default function Services() {
               <div>
                 <h3 style={{ marginBottom: '0.75rem', fontWeight: 700 }}>Complimentary Utility Concierge Service</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '0.975rem', lineHeight: 1.6 }}>
-                  Moving is stressful enough. That's why every Foresight Home Inspection includes an exclusive partnership with <a href="https://utilities-plus.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. Once your inspection is booked and paid for, you'll receive a VIP email introduction to their concierge team. With one phone call, their team helps you compare local rates and set up your electricity, water, gas, internet, and home security at no further charge (with an easy opt-out if you prefer to handle utilities yourself).
+                  Moving is stressful enough. Once your inspection is paid, you&apos;ll get a VIP introduction to <a href="https://utilities-plus.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>Utilities Plus</a>. With one call, they help you compare local rates for power, water, gas, internet, and security at no charge, with an easy opt-out.
                 </p>
               </div>
             </div>
@@ -907,35 +907,35 @@ export default function Services() {
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>What does a home inspection include?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              A Foresight home inspection is a comprehensive evaluation of the property&apos;s major systems and components. This includes the structural foundation, roofing, electrical systems, plumbing, HVAC (heating, ventilation, and air conditioning), insulation, windows, doors, interior and exterior surfaces, and built-in appliances. We also perform a complimentary thermal imaging scan to detect hidden moisture intrusion, insulation gaps, and electrical hotspots not visible to the naked eye.
+              A Foresight inspection covers your home&apos;s major systems from roof to foundation. We check the structure, roofing, electrical, plumbing, HVAC, insulation, windows, doors, surfaces, and built-in appliances. Every full inspection also includes infrared thermal imaging to catch hidden moisture, insulation gaps, and hot wiring.
             </p>
           </details>
 
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>How long does a home inspection take?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              A typical home inspection takes between 2 and 3 hours depending on the size, age, and condition of the property. Because Foresight sends two certified inspectors on every appointment, we are able to cover more ground in less time while maintaining thoroughness that exceeds InterNACHI Standards of Practice.
+              Inspection time depends on the home&apos;s size, age, and condition. Because we send two certified inspectors working side by side, one focuses on the roof and structure while the other checks electrical, plumbing, and HVAC. You get thorough coverage without solo fatigue.
             </p>
           </details>
 
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>When do I get my inspection report?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Most of the time, you will receive your comprehensive digital report the very same day—and definitely within 24 hours of the completed inspection. The report includes high-resolution photos, video clips where applicable, and our clear 3-step reporting format: Observation, Implication, and Recommendation—written in plain English so you can negotiate with confidence.
+              Most of the time, you&apos;ll get your interactive digital report the same day, and always within 24 hours. It includes clear photos, video clips where needed, and our plain-English 3-step format: Observation, Implication, and Recommendation.
             </p>
           </details>
 
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>Do you offer a warranty?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Yes. Every Foresight inspection includes our $10,000 Elite Master Inspection Warranty at no additional cost. This warranty provides coverage for 90 days after closing on items that were inspected, giving you added financial protection and peace of mind during your transition into your new home.
+              Yes. Every full Foresight inspection includes our $10,000 Elite Master Warranty ($0 deductible) at no extra cost, covering inspected items for 90 days after closing, plus InterNACHI&apos;s $25,000 Honor Guarantee.
             </p>
           </details>
 
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>What areas do you serve?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia. This includes Atlanta, Marietta, Alpharetta, Roswell, Decatur, Kennesaw, and surrounding communities. Visit our <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Service Areas</Link> page for the full list of cities we cover.
+              Foresight Home Inspections serves 87 cities across 20 counties in Metro Atlanta and North Georgia, including Atlanta, Marietta, Alpharetta, Roswell, Decatur, and Kennesaw. Visit our <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Service Areas</Link> page for the full list.
             </p>
           </details>
 
@@ -956,7 +956,7 @@ export default function Services() {
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>Are home inspection costs part of closing costs?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              The home inspection fee is typically paid directly to the inspection company at the time of service, not through closing. However, it is considered part of your overall home-buying expenses. In Georgia, the buyer is responsible for scheduling and paying for the inspection. Many of our clients view it as the most valuable investment of the entire home-buying process since findings from the inspection frequently lead to repair credits or price reductions that far exceed the inspection cost itself.
+              The inspection fee is paid directly at the time of service rather than at closing. Still, it&apos;s part of your buying expenses, and Georgia buyers choose and pay their own inspector. Most clients see it pay for itself fast when findings lead to repair credits or price drops.
             </p>
           </details>
 
@@ -970,14 +970,14 @@ export default function Services() {
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>Do you provide mold testing and indoor air quality assessments in Atlanta?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Yes. Foresight Home Inspections provides certified mold testing and indoor air quality assessments across Metro Atlanta. Our baseline protocol includes calibrated spore-trap air sampling (2 interior living zones compared against an outdoor control baseline), while additional surface swabs or extra room air samples can be added on site. All samples are analyzed by an independent accredited microbiology laboratory, with certified spore count and species identification reports delivered in 24 to 48 hours. In addition, our included $10,000 Elite Master Warranty provides up to $2,250 in mold remediation coverage. Call our office at (678) 480-2110 for a quote.
+              Yes. We provide mold testing and indoor air quality checks across Metro Atlanta using calibrated spore-trap air sampling (2 indoor living areas compared to an outdoor baseline), with extra rooms or surface swabs available. An independent accredited microbiology lab sends certified spore counts and species results in 24 to 48 hours. Plus, our $10,000 Elite Master Warranty includes up to $2,250 in mold coverage. Call (678) 480-2110 for a quote.
             </p>
           </details>
 
           <details style={{ border: '1px solid var(--color-gray-mid)', borderRadius: 'var(--radius-lg)', padding: '1.5rem', marginBottom: '1rem', background: 'white' }}>
             <summary className="faq-question" style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>Can I see a sample inspection report before booking?</summary>
             <p className="speakable-answer" style={{ marginTop: '1rem', color: 'var(--color-gray-dark)', lineHeight: 1.7 }}>
-              Our inspection reports are delivered through an interactive <strong>cloud-based digital reporting portal</strong>. Each report includes high-resolution photographs, video clips of specific concerns, detailed descriptions using our Observation-Implication-Recommendation format, and the interactive <strong>Digital Repair Request List Builder</strong> tool that lets you and your agent build a repair amendment directly from the report. If you would like to see a sample before booking, please <Link href="/contact" style={{ color: 'var(--color-red)', fontWeight: 600 }}>contact us</Link> and we will be happy to share one.
+              You get an interactive <strong>cloud-based digital report</strong> with clear photos, video clips, and plain-English Observation-Implication-Recommendation notes. It also includes our <strong>Digital Repair Request List Builder</strong> so you and your agent can create a repair amendment in minutes. Want to see a sample first? Just <Link href="/contact" style={{ color: 'var(--color-red)', fontWeight: 600 }}>contact us</Link> and we&apos;ll send one over.
             </p>
           </details>
         </div>

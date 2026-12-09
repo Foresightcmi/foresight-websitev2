@@ -34,11 +34,11 @@ export default function CheckoutCancelPage() {
         </div>
 
         <h1 style={{ fontSize: '1.8rem', fontWeight: 900, margin: '0 0 1rem', color: '#FFFFFF', letterSpacing: '-0.02em' }}>
-          Your Checkout Was Not Completed
+          Your Checkout Wasn&apos;t Completed
         </h1>
 
         <p style={{ fontSize: '0.95rem', color: '#CBD5E1', lineHeight: 1.6, margin: '0 0 1.75rem' }}>
-          No charges were made to your account. If you experienced an issue with payment, need to confirm whether your outside report qualifies, or have an urgent due diligence deadline, our team is standing by to help.
+          Your card wasn&apos;t charged. If payment glitched, you&apos;re unsure whether your outside report qualifies, or your due-diligence clock is tight, call us and we&apos;ll help you sort it out.
         </p>
 
         <div style={{ background: 'rgba(15, 23, 42, 0.7)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.25rem', marginBottom: '2rem' }}>

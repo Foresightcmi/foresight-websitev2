@@ -67,7 +67,7 @@ export default function MunicipalRehabInspections() {
           <span className="badge" style={{ marginBottom: '1rem' }}>DeKalb Housing Bond & B2G Solutions</span>
           <h1 style={{ color: 'var(--color-white)', marginBottom: '1rem' }}>Municipal & Pre-Rehab Property Inspections</h1>
           <p style={{ color: 'var(--color-gray-mid)', maxWidth: '800px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.6 }}>
-            Providing independent third-party property evaluations, pre-rehab scope assessments, and post-rehab contractor compliance sign-offs for municipal programs, housing authorities, and non-profit development partners across DeKalb County and Metro Atlanta.
+            We provide independent third-party property evaluations, pre-rehab scope notes, and post-rehab contractor sign-offs for housing authorities, municipal programs, and non-profit builders across DeKalb County and Metro Atlanta.
           </p>
         </div>
       </section>
@@ -92,10 +92,10 @@ export default function MunicipalRehabInspections() {
               <span className="badge" style={{ marginBottom: '1rem' }}>Unbiased Public Investment Protection</span>
               <h2 style={{ fontSize: '2rem', marginBottom: '1.25rem' }}>Supporting DeKalb County&apos;s $155M Housing Investment Bond</h2>
               <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.7, marginBottom: '1rem' }}>
-                With public funds flowing into owner-occupied rehabilitation and affordable housing preservation, municipal agencies and developers need objective inspection partners. Foresight Home Inspections delivers thorough pre-rehab evaluations to document structural, mechanical, and safety hazards before funds are allocated.
+                When public funds go into owner-occupied rehab and affordable housing, agencies and builders need an objective partner on site. We deliver thorough pre-rehab checks that document structural, mechanical, and safety hazards before funds are committed.
               </p>
               <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.7, marginBottom: '1.5rem' }}>
-                Led by Certified Master Inspector Christopher Boykin, our dual-inspector teams verify that general contractor repairs comply with safety standards before final draw releases.
+                Led by Certified Master Inspector Christopher Boykin, our two-inspector team checks that contractor repairs meet safety standards before final draw release.
               </p>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="tel:678-480-2110" className="btn btn-primary">Call Direct: 678-480-2110</a>
@@ -128,13 +128,13 @@ export default function MunicipalRehabInspections() {
           <div className="card" style={{ padding: '2.25rem', marginBottom: '3rem', background: 'var(--color-white)' }}>
             <h2 style={{ fontSize: '1.6rem', marginBottom: '1rem' }}>Four-Stage Municipal &amp; Grant Rehabilitation Workflow</h2>
             <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-              Publicly funded owner-occupied rehabilitation grants, CDBG and HOME program allocations, land-bank dispositions, and non-profit affordable housing renovations require objective field documentation at every construction milestone so agency administrators protect taxpayer capital and resident safety:
+              Publicly funded rehab grants, CDBG and HOME programs, land-bank properties, and non-profit renovations need clear field proof at every milestone. Here&apos;s how we help protect taxpayer funds and resident safety:
             </p>
             <div className="grid grid-2" style={{ gap: '1.25rem' }}>
               <div style={{ padding: '1.25rem', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                 <strong style={{ display: 'block', color: 'var(--color-dark)', marginBottom: '0.35rem' }}>1. Pre-Rehab Scope &amp; Hazard Baseline</strong>
                 <p style={{ margin: 0, fontSize: '0.94rem', color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-                  Two certified inspectors evaluate roof life, structural framing, electrical panels, supply and drain plumbing, HVAC equipment, crawlspace moisture, and life-safety egress to establish a photo-verified scope of work before contractor bidding.
+                  Two certified inspectors check roof life, framing, electrical panels, plumbing, HVAC, crawlspace moisture, and egress. You get a photo-backed scope of work before contractors bid.
                 </p>
               </div>
               <div style={{ padding: '1.25rem', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>

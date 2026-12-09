@@ -28,7 +28,7 @@ const STATIC_ROUTE_HANDLERS = new Set([
 
 const FROZEN_ANCHORS = {
   '/': {
-    title: 'Atlanta, GA Home Inspection & Certified Home Inspectors | $345',
+    title: 'Atlanta Home Inspection & Certified Inspectors | From $345',
     h1: 'Atlanta Full Home Inspections Two Certified Inspectors on Every Job.',
   },
   '/about': {
@@ -44,7 +44,7 @@ const FROZEN_ANCHORS = {
     h1: 'Expert Building Science & Georgia Real Estate Commentary',
   },
   '/services': {
-    title: 'Home Inspection Services Atlanta | Pricing From $295 | Foresight',
+    title: 'Home Inspection Services Atlanta | Pricing From $295',
     h1: 'Inspection Services & Pricing',
   },
   '/services/radon-testing': {
@@ -52,8 +52,8 @@ const FROZEN_ANCHORS = {
     h1: 'Radon Gas Testing in Metro Atlanta',
   },
   '/defects/stucco-eifs-moisture-inspection': {
-    title: 'EIFS Synthetic Stucco Inspection Atlanta GA | Moisture Scan',
-    h1: 'Synthetic Stucco (EIFS) & Hard-Coat Stucco Inspection in Georgia',
+    title: 'EIFS Stucco Guide for Atlanta Home Buyers | Moisture Risks',
+    h1: 'Stucco and EIFS in Georgia Homes: What Buyers Should Know',
   },
 };
 

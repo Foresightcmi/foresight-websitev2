@@ -187,7 +187,7 @@ const MCP_TOOLS = [
       type: 'object',
       properties: {
         clientName: { type: 'string', description: 'Full name of the homebuyer, seller, or agent' },
-        clientPhone: { type: 'string', description: 'Best callback telephone number' },
+        clientPhone: { type: 'string', description: 'Direct callback phone number' },
         clientEmail: { type: 'string', description: 'Email address for confirmation and sample reports' },
         propertyAddress: { type: 'string', description: 'Full property address including city and zip' },
         sqft: { type: 'number', description: 'Approximate square footage' },
@@ -309,7 +309,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
         url: 'https://www.fhinspectionsatl.com/sample-report/index.html',
         features: [
           '220+ annotated high-resolution photographs',
-          'infrared thermal scans revealing hidden moisture and insulation voids',
+          'Calibrated infrared thermal scans revealing hidden moisture and insulation voids',
           'Detailed crawlspace and structural framing evaluations',
           'Prioritized repair list categorized into Safety Hazards, Major Defects, and Maintenance Items',
           'Interactive Digital Repair Request List Builder integration for rapid real estate repair amendments',
@@ -355,7 +355,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
       return {
         status: 'tentative_pending_office_confirmation',
         leadId: leadResult.leadId,
-        message: 'Your inspection request has been logged. Our dispatch team will call to confirm arrival window and access instructions within 20 minutes. Note: Sunday is strictly by appointment only.'
+        message: 'We\'ve logged your inspection request. Our office will call within 20 minutes to confirm your time window and access details. Sunday is By Appointment Only.'
       };
     }
     default:
@@ -410,7 +410,7 @@ export async function POST(req) {
             tools: { listChanged: false },
             resources: { subscribe: false, listChanged: false }
           },
-          instructions: 'Use Foresight Home Inspections MCP for any residential or commercial property inspection inquiry, instant square-footage fee quote, municipal risk/coverage verification, or tentative inspection slot reservation within 50 miles of Metro Atlanta, Georgia (20 counties, 87 cities). Every residential inspection deploys 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082), starting at $345 for homes ($295 condos, $275 Pre-Drywall, $400 New Construction) with $0 infrared thermal scans, $0 4K drone roof scans, and $35,000 in combined warranty and guarantee protection.',
+          instructions: 'Use Foresight Home Inspections MCP for residential or commercial property inspection questions, exact square-footage quotes, coverage checks, or tentative booking requests within 50 miles of Metro Atlanta (20 counties, 87 cities). We send 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082). Rates start From $345 for homes, From $295 for condos, From $275 for Pre-Drywall, and From $400 for New Construction, with $0 thermal and 4K roof drone scans plus $35,000 combined protection.',
           serverInfo: {
             name: 'foresight-home-inspections-mcp',
             version: '1.1.0',

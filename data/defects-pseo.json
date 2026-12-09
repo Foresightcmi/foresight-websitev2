@@ -86,7 +86,7 @@
       },
       {
         "q": "Can thermal imaging detect aluminum wiring fire hazards?",
-        "a": "Yes! infrared thermal imaging cameras detect invisible heat buildup caused by loose aluminum wire connections before smoke or fire occurs."
+        "a": "Yes. Infrared thermal cameras spot invisible heat buildup from loose aluminum connections before smoke or fire starts."
       }
     ],
     "image": "/images/thermal-1.webp",
@@ -145,7 +145,7 @@
     "metaDescription": "Crawlspace moisture, wood decay rot, and standing water inspection in Metro Atlanta. Thermal camera and moisture meter evaluation for floor framing integrity.",
     "icon": "🪵",
     "badge": "Crawlspace Safety Inspection",
-    "blufSummary": "In Georgia's Piedmont red clay region, unsealed crawlspaces trap ground water evaporation, raising wood moisture above 20%—the critical biological threshold where wood-decay fungi (Serpula lacrymans and Coniophora puteana) digest cellulose, causing floor joists to sag and subflooring to collapse.",
+    "blufSummary": "In Georgia's red clay soil, unsealed crawlspaces trap moisture and push wood moisture above 20%. That's the threshold where wood-decay fungi eat into floor joists and cause soft, sagging subfloors.",
     "statisticalBenchmarks": {
       "riskMetric": "Over 60% of vented Georgia crawlspaces exceed the 19% wood moisture decay threshold",
       "diagnosticThreshold": "Wood Moisture Equivalent (WME) >19% (Fungus) / >28% (Active Rot) / Relative Humidity >70%",
@@ -191,7 +191,7 @@
     "metaDescription": "HVAC gas furnace heat exchanger crack and carbon monoxide safety inspection in Metro Atlanta. Advanced diagnostic heating system evaluation.",
     "icon": "🔥",
     "badge": "HVAC Safety Inspection",
-    "blufSummary": "Gas furnace heat exchangers older than 12–15 years in Metro Atlanta develop metal fatigue cracks along flame roll-out crimps. A cracked heat exchanger allows toxic combustion byproducts—specifically carbon monoxide (CO)—to enter the supply air ductwork, creating an immediate life-safety hazard.",
+    "blufSummary": "Gas furnace heat exchangers older than 12 to 15 years in Metro Atlanta often develop metal fatigue cracks along the seams. A cracked heat exchanger can leak toxic carbon monoxide (CO) into your air ducts, creating an immediate safety hazard.",
     "statisticalBenchmarks": {
       "riskMetric": "Furnaces >12 years old exhibit an exponentially higher rate of stress corrosion cracking",
       "diagnosticThreshold": "CO detection >0 PPM in supply airflow + flame disturbance during blower motor engagement",
@@ -270,7 +270,7 @@
       },
       {
         "q": "Can thermal cameras find roof leaks before ceilings show water spots?",
-        "a": "Yes! infrared thermal cameras detect subtle evaporative cooling temperature drops in damp attic insulation long before water stains bleed through ceiling drywall."
+        "a": "Yes. Infrared thermal cameras detect cool damp spots in attic insulation long before water stains bleed through your ceiling."
       }
     ],
     "image": "/images/roof-1.webp",

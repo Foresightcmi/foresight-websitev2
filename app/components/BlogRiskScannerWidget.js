@@ -11,7 +11,7 @@ const ERA_PROFILES = {
   },
   '1978-1995': {
     label: '1978–1995 High-Liability Era',
-    risks: 'Polybutylene (PB2110) plumbing pipe micro-fractures, Federal Pacific / Zinsco circuit breaker failure, and unsealed EIFS synthetic stucco moisture rot.',
+    risks: 'Grey polybutylene (PB2110) water pipes, Federal Pacific / Zinsco breaker panels, and failed exterior siding flashing causing moisture rot.',
     highPriorityAddons: ['Infrared Thermal Scan (Included Free)', 'Sewer Scope (Call for Quote)', 'HVAC Load Evaluation']
   },
   '1996-2015': {
@@ -59,7 +59,7 @@ export default function BlogRiskScannerWidget() {
             Instant Georgia Property Risk &amp; Era Scanner
           </h3>
           <p style={{ color: '#CBD5E1', fontSize: '0.925rem', margin: 0 }}>
-            Select the approximate build year of the property you are evaluating to reveal critical regional hidden defect liabilities:
+            Pick the build era of the house you&apos;re looking at to see the hidden Georgia defects inspectors find most often:
           </p>
         </div>
       </div>
@@ -123,7 +123,7 @@ export default function BlogRiskScannerWidget() {
       {/* Action Footer */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', borderTop: '1px solid #334155', paddingTop: '1.25rem' }}>
         <div style={{ fontSize: '0.85rem', color: '#94A3B8' }}>
-          Need comprehensive Georgia contract due diligence planning?
+          Need to map out your Georgia due-diligence dates and repair credits?
         </div>
         <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
           <Link href="/risk-scanner" className="btn btn-outline-light" style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}>

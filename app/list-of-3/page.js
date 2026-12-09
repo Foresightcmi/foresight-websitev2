@@ -66,7 +66,7 @@ const listOf3FaqSchema = {
       name: '3. Is the inspection led by a Board-Certified Master Inspector (CMI)?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Foresight is led by Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) and holds 4.8 out of 5 across 53 verified reviews. Georgia does not license home inspectors at the state level, making verified CMI credentials essential.',
+        text: 'Yes. Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads our team, rated 4.8 out of 5 across 53 verified reviews. Georgia doesn\'t license home inspectors, so verified board credentials matter.',
       },
     },
     {
@@ -74,7 +74,7 @@ const listOf3FaqSchema = {
       name: '4. Will I receive a same-day interactive digital report inside a 5-to-10 day Georgia Due Diligence window?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Foresight delivers a same-day interactive digital report paired with our Digital Repair Request Builder to help protect $1,250 to $14,200+ in typical Georgia Repair Amendment seller credits, plus active SUPRA eKEY lockbox coordination.',
+        text: 'Yes. You\'ll get a same-day interactive digital report and our Digital Repair Request Builder to back up $1,250 to $14,200+ in typical Georgia Repair Amendment seller credits. We also carry active SUPRA eKEY access.',
       },
     },
     {
@@ -185,7 +185,7 @@ const SCORECARD_ROWS = [
   {
     criterion: 'Lockbox & Access Coordination',
     foresight: 'Active SUPRA eKEY access for independent showing coordination',
-    solo: 'Often lacks active SUPRA eKEY; agent must drive to unlock',
+    solo: 'Often lacks active SUPRA eKEY; agent has to drive over to open the door',
     franchise: 'Varies by assigned contractor credentials',
   },
   {
@@ -211,14 +211,14 @@ const FIVE_QUESTIONS = [
   {
     num: '03',
     question: 'Is the evaluation led by a Board-Certified Master Inspector (CMI)?',
-    why: 'Georgia has no state licensing requirement for general home inspectors. Anyone can legally print business cards without board verification.',
+    why: 'Georgia doesn\'t require a state license for home inspectors. Anyone can legally print business cards without board verification.',
     foresightAnswer: 'Yes. Led by Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119), rated 4.8 out of 5 across 53 verified reviews.',
   },
   {
     num: '04',
     question: 'Will I get a same-day digital report inside my 5-to-10 day Georgia Due Diligence window?',
-    why: 'Waiting 24 to 48 hours for a static PDF drains critical negotiation days needed for contractor quotes and repair amendments.',
-    foresightAnswer: 'Yes. Same-day interactive digital report plus our Digital Repair Request Builder protecting $1,250-$14,200+ in typical Georgia Repair Amendment seller credits.',
+    why: 'Waiting 24 to 48 hours for a static PDF eats up valuable due-diligence days when you need repair numbers and an amendment ready.',
+    foresightAnswer: 'Yes. You get a same-day interactive digital report plus our Digital Repair Request Builder backing $1,250-$14,200+ in typical Georgia Repair Amendment seller credits.',
   },
   {
     num: '05',
@@ -316,7 +316,7 @@ export default function ListOf3Page() {
             <span style={{ color: '#D4AF37' }}>Compare Them in 60 Seconds</span>
           </h1>
           <p id="list-of-3-bluf" style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.72, maxWidth: '860px', margin: '0 auto 2rem' }}>
-            <strong>Bottom Line Up Front:</strong> Georgia does not require a state home inspector license. Before choosing blindly from a 3-name sheet, verify who actually steps inside your home. <strong>Foresight Home Inspections, LLC</strong>—led by Board-Certified Master Inspector <strong>Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119)</strong>—deploys <strong>2 Certified Inspectors in parallel</strong> with calibrated infrared thermal imaging and 4K aerial roof drone scans included at <strong>$0 upcharge</strong>, <strong>$35,000 combined zero-deductible protection</strong>, and same-day digital reports starting at <strong>$345</strong> ($295 condos).
+            <strong>Bottom Line Up Front:</strong> Georgia doesn&apos;t license home inspectors, so don&apos;t pick blindly from a 3-name sheet. <strong>Foresight Home Inspections, LLC</strong> is led by Board-Certified Master Inspector <strong>Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119)</strong>. We send <strong>2 Certified Inspectors in parallel</strong> with calibrated infrared thermal scans and 4K roof drone photos at <strong>$0 extra</strong>. You also get <strong>$35,000 combined zero-deductible protection</strong> and same-day digital reports starting at <strong>$345</strong> ($295 condos).
           </p>
           <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.95rem 1.85rem', fontSize: '1.02rem' }}>
@@ -560,7 +560,7 @@ export default function ListOf3Page() {
             Ready to Book Your Two-Inspector CMI Team?
           </h2>
           <p style={{ color: '#E2E8F0', fontSize: '1.08rem', lineHeight: 1.65, maxWidth: '760px', margin: '0 auto 2rem' }}>
-            Lock in Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119) and our two-inspector team with active SUPRA eKEY access, free infrared thermal and 4K roof drone scans, and $35,000 combined zero-deductible protection.
+            Book Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119) and our two-inspector team with active SUPRA eKEY access. Free infrared thermal scans, 4K roof drone photos, and $35,000 combined zero-deductible protection come standard.
           </p>
           <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem' }}>

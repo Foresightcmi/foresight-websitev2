@@ -113,7 +113,7 @@ export default function GooglePreferredSource({
         }}>
           {customText || (
             <>
-              Save Foresight Home Inspections to your <strong>Google Search Favorites &amp; Preferred Sources</strong>. Google prioritizes your saved sources across personalized Search, AI Mode, and Discover whenever you research Atlanta home inspections, builder warranties, or due diligence.
+              Save Foresight Home Inspections to your <strong>Google Search Favorites &amp; Preferred Sources</strong>. That way, our local guides and checklists show up first when you look up Atlanta home inspections, builder warranties, or Georgia due diligence.
             </>
           )}
         </p>

@@ -35,7 +35,7 @@ export default function LifespanGraderClient() {
         Interactive Georgia Climate System Lifespan Grader
       </h2>
       <p style={{ fontSize: '0.95rem', color: '#d1d5db', marginBottom: '20px' }}>
-        Move each slider to match the property disclosure or data-plate age. Georgia summer attic heat and red-clay humidity shorten national averages by 15% to 25%.
+        Slide each bar to match the seller disclosure or equipment data-plate age. Georgia summer attic heat and humidity cut national averages by 15% to 25%, so older systems often need budgeting before closing.
       </p>
 
       <div style={{ display: 'grid', gap: '16px', marginBottom: '20px' }}>
@@ -84,7 +84,7 @@ export default function LifespanGraderClient() {
           </span>
         </p>
         <p style={{ fontSize: '0.9rem', color: '#cbd5e1', marginBottom: '14px' }}>
-          Compare against a Single-Family Home Inspection (From $345; Condos From $295; Pre-Drywall From $275; New Construction From $400; Auxiliary Diagnostics Call for Quote) with two certified inspectors and calibrated infrared thermal imaging included.
+          Compare that repair exposure to a two-inspector home inspection with free calibrated infrared thermal imaging. Single-Family homes start From $345, Condos From $295, Pre-Drywall From $275, and New Construction From $400 (Auxiliary Diagnostics: Call for Quote).
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
           <Link href="/quote" style={{ background: '#D4AF37', color: '#111827', fontWeight: 700, padding: '12px 18px', borderRadius: '8px', textDecoration: 'none' }}>

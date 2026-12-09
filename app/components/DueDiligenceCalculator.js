@@ -200,7 +200,7 @@ export default function DueDiligenceCalculator() {
         } catch (storageErr) {
           console.warn('localStorage error:', storageErr);
         }
-        setAuditMsg(`✓ Analyzed ${data.defectsCount} defect items (${data.pricingIndex.region})! Complete your $99 checkout below to unlock the itemized contractor cost schedule and Georgia Repair Amendment exhibit.`);
+        setAuditMsg(`✓ Analyzed ${data.defectsCount} defect items (${data.pricingIndex.region}). Complete your $99 checkout below to get your itemized contractor cost schedule and Georgia Repair Amendment exhibit.`);
       }
     } catch (err) {
       setAuditMsg('Failed to process file upload. You can still enter your cloud link or paste notes below.');
@@ -278,7 +278,7 @@ export default function DueDiligenceCalculator() {
       if (data.url) {
         window.location.href = data.url;
       } else if (data.setupMode) {
-        setAuditMsg(data.message || 'Intake received! We will contact you immediately.');
+        setAuditMsg(data.message || 'Intake received. We\'ll contact you right away.');
       } else {
         setAuditMsg(data.error || 'Unable to start checkout. Please call (678) 480-2110.');
       }
@@ -331,7 +331,7 @@ ${active.map((d, i) => `${i + 1}. [${d.category}] ${d.title}
    - Estimated Contractor Remediation: $${getItemCost(d).toLocaleString()}`).join('\n')}
 
 PROPOSED SETTLEMENT IN LIEU OF REPAIRS:
-In lieu of Seller performing actual physical repairs prior to closing, Seller agrees to credit Buyer the sum of $${openingDemand.toLocaleString()} at the time of closing to be applied toward Buyer's closing costs, prepaids, and/or loan rate buydown (or via reduction of the purchase price), subject to Buyer's lender approval.
+Instead of Seller completing physical repairs before closing, Seller agrees to credit Buyer $${openingDemand.toLocaleString()} at closing. Credit applies toward Buyer's closing costs, prepaids, or loan rate buydown (or as a price reduction), subject to Buyer's lender approval.
 
 All other terms and conditions of the Purchase and Sale Agreement remain in full force and effect.
 
@@ -429,7 +429,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
           Due Diligence Repair Credit &amp; Closing Negotiator
         </h3>
         <p style={{ color: '#94A3B8', fontSize: '1.05rem', maxWidth: '720px', margin: '0 auto', lineHeight: 1.5 }}>
-          Quantify inspection defect outlays, determine your optimal seller closing credit demand, and generate sample repair request wording in seconds.
+          Estimate what inspection repairs really cost in Metro Atlanta, set a realistic closing credit target, and copy clean Georgia Repair Amendment wording in minutes.
         </p>
 
         {/* Tab Switcher */}
@@ -472,7 +472,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
               gap: '6px'
             }}
           >
-            <span>⏱️</span> 7-Day Timeline Defense
+            7-Day Timeline Defense
           </button>
         </div>
       </div>
@@ -722,7 +722,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                   }}
                 >
                   {copiedAmendment ? <span>✓</span> : null}
-                  {copiedAmendment ? 'Sample Repair Amendment Clause Copied!' : 'Copy Sample Repair Amendment Clause'}
+                  {copiedAmendment ? 'Sample Repair Amendment Clause Copied' : 'Copy Sample Repair Amendment Clause'}
                 </button>
 
                 <a
@@ -770,7 +770,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                     Get the Official $99 Foresight Repair Cost &amp; Amendment Review
                   </div>
                   <p style={{ fontSize: '0.74rem', color: '#94A3B8', margin: 0, lineHeight: 1.4 }}>
-                    Hired a competitor who handed you an un-priced PDF? Upload your report (or paste findings) to have our Certified Master Inspector engine extract contractor repair costs and generate your Georgia Repair Amendment exhibit within 4 hours.
+                    Used another inspector and got a PDF with zero cost numbers? Upload your report or paste the findings. We&apos;ll price the defects using Atlanta trade rates and send your Georgia Repair Amendment exhibit within 4 hours.
                   </p>
                   <button
                     type="button"
@@ -872,7 +872,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                     American Home Shield® / Choice Protection
                   </h5>
                   <p style={{ fontSize: '0.8rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
-                    When sellers refuse to replace an aged HVAC compressor or 12-year-old water heater, demand an official \$750 seller closing credit to purchase a 1-year comprehensive home warranty covering unexpected mechanical failure.
+                    If the seller won&apos;t replace an aging HVAC unit or 12-year-old water heater, ask for a $750 closing credit toward a 1-year home warranty to cushion unexpected repairs.
                   </p>
                 </div>
                 <div style={{ marginTop: '1.25rem' }}>
@@ -1136,7 +1136,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                     {timeline.reportTarget}
                   </div>
                   <p style={{ fontSize: '0.8rem', color: '#9CA3AF', margin: 0, lineHeight: 1.4 }}>
-                    24-hour report delivered with 1-click Create Request List repair generator.
+                    24-hour interactive digital report with our 1-click Digital Repair Request Builder.
                   </p>
                 </div>
 
@@ -1256,7 +1256,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
             whiteSpace: 'nowrap'
           }}
         >
-          {copiedEmbed ? '✓ Embed Code Copied!' : 'Copy Embed Code'}
+          {copiedEmbed ? '✓ Embed Code Copied' : 'Copy Embed Code'}
         </button>
       </div>
 
@@ -1322,7 +1322,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
             </h3>
 
             <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: '0 0 1.25rem', lineHeight: 1.5 }}>
-              Standard home inspections are diagnostic only per InterNACHI SOP. If you hired another inspection company and received an un-priced PDF, our CMI team cross-references your findings against <strong>regional Metro Atlanta contractor trade rates ($95–$165/hr)</strong> and delivers a structured Georgia Repair Amendment exhibit within 4 hours for a flat $99 fee.
+              Standard Georgia inspections are diagnostic only under InterNACHI rules. If another inspector sent you an un-priced PDF, our CMI team checks your defects against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong>. You&apos;ll get a structured Georgia Repair Amendment exhibit within 4 hours for $99 flat.
             </p>
 
             <form onSubmit={handleStartAuditCheckout} style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
@@ -1444,7 +1444,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                 </span>
                 {auditAnalyzing && (
                   <div style={{ fontSize: '0.75rem', color: '#D4AF37', marginTop: '4px', fontWeight: 700 }}>
-                    ⏳ Parsing inspection findings and pricing contractor assemblies...
+                    Parsing inspection findings and pricing local trade repairs...
                   </div>
                 )}
                 {parsedAuditResult && (
@@ -1458,7 +1458,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                     fontSize: '0.75rem',
                     fontWeight: 700
                   }}>
-                    ✓ {parsedAuditResult.defectsCount} defect items isolated ({parsedAuditResult.pricingIndex.region}). Ready for instant unlock upon $99 payment!
+                    ✓ {parsedAuditResult.defectsCount} defect items isolated ({parsedAuditResult.pricingIndex.region}). Ready right after $99 checkout.
                   </div>
                 )}
               </div>

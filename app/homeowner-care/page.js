@@ -82,23 +82,23 @@ const SEASONAL_CHECKLIST = [
 const HOMEOWNER_FAQS = [
   {
     q: 'How does Foresight’s $35,000 combined warranty and guarantee protection work after closing?',
-    a: 'Every primary residential inspection led by CMI Christopher Boykin includes our $10,000 Elite Master Inspection Warranty ($0 deductible, active 90 days from closing or 120 days from inspection, covering up to $2,250 per mechanical/appliance/structural category, up to $2,250 mold remediation, and up to $1,000 roof leak protection) plus InterNACHI’s $25,000 Honor Guarantee.',
+    a: 'Every primary home inspection led by CMI Christopher Boykin includes our $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI’s $25,000 Honor Guarantee. Warranty coverage runs 90 days from closing or 120 days from inspection. It covers up to $2,250 per mechanical, appliance, or structural category, up to $2,250 for mold, and up to $1,000 for roof leaks.',
   },
   {
     q: 'When should new-build homeowners schedule an 11-Month Builder Warranty Inspection?',
-    a: 'Book your Month-11 Builder Warranty Inspection during Month 10 or early Month 11—2 to 4 weeks before your builder’s 365-day coverage expires. Starting From $345 for single-family homes (From $295 condos/townhomes), our two certified inspectors deliver a photo-documented digital punch list with calibrated infrared thermal and 4K aerial drone scans.',
+    a: 'Book your Month-11 Builder Warranty Inspection in Month 10 or early Month 11, about 2 to 4 weeks before your 365-day builder warranty ends. Starting From $345 for single-family homes (From $295 condos/townhomes), our two inspectors give you a photo punch list with thermal and 4K drone scans.',
   },
   {
     q: 'Why does crawlspace humidity below 60% matter so much in Metro Atlanta?',
-    a: 'When humid Georgia summer air enters vented crawlspaces, wood joists absorb moisture above 19% WME—supporting wood-decay fungi and musty indoor odors via the stack effect. Keeping relative humidity below 60% protects subfloor framing and indoor air quality.',
+    a: 'Humid Georgia summer air pushes crawlspace wood joists past 19% wood moisture (WME), which feeds decay fungus and sends musty air upstairs. Keeping relative humidity below 60% protects your floor framing and indoor air.',
   },
   {
     q: 'How do I claim my Free Utilities Plus Concierge Setup after booking?',
-    a: 'Every paid Foresight inspection automatically receives a VIP email introduction to Utilities Plus Concierge ($150 value at zero cost). One phone call compares local rates and connects electricity, gas, water, trash, and high-speed internet prior to move-in.',
+    a: 'Once your inspection is paid, you\'ll automatically get an email intro to Utilities Plus Concierge ($150 value at $0 cost). One quick phone call compares local options and sets up power, gas, water, trash, and internet before move-in.',
   },
   {
     q: 'How can past clients or Atlanta homeowners refer friends or schedule follow-up checks?',
-    a: 'Share our 3:00 AM Homebuyer Red-Flag Translator (/homebuyer-red-flags) with friends shopping in Metro Atlanta, leave feedback via our Verified Google Review link (4.8★ across 53 Verified Google Reviews), or call (678) 480-2110 for Repair Re-Inspections ($200) or custom quotes on Radon, Sewer Scope, Mold & Air Quality, Pool & Spa, or Termite/WDO testing. Sunday hours are By Appointment Only.',
+    a: 'Send friends shopping in Metro Atlanta our 3:00 AM Red-Flag Translator (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $200 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
   },
 ];
 
@@ -221,7 +221,7 @@ export default function HomeownerCarePage() {
             </h1>
 
             <p style={{ color: '#E2E8F0', fontSize: '1.12rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
-              Closing day is only the start of our partnership with Georgia homeowners and past Realtor clients. Protect your home equity year-round with seasonal Piedmont red-clay &amp; humidity guidance, $35,000 in included protection, Free Utilities Plus setup, and Month-11 Builder Warranty evaluations From $345.
+              Owning a home in Metro Atlanta comes with red clay, heavy rain, and sticky summers. We don&apos;t disappear after closing day. Use this hub for seasonal upkeep, your $35,000 included protection, Free Utilities Plus setup, and 11-Month Builder Warranty inspections From $345.
             </p>
 
             <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -265,7 +265,7 @@ export default function HomeownerCarePage() {
               className="ai-citation-bluf"
               style={{ fontSize: '1.05rem', lineHeight: 1.65, color: '#1E293B', margin: 0, fontWeight: 500 }}
             >
-              After closing, Metro Atlanta homeowners should follow a four-season Piedmont clay and humidity maintenance checklist, activate their $35,000 combined Foresight warranty protection, connect utilities free via Utilities Plus, and schedule an 11-Month Builder Warranty Inspection from $345.
+              After closing, follow our four-season Piedmont clay and humidity checklist to stop costly surprises early. You&apos;ll also want to keep your $35,000 Foresight protection handy, set up utilities free through Utilities Plus, and book an 11-Month Builder Warranty Inspection from $345 if you bought new construction.
             </p>
           </div>
 
@@ -329,7 +329,7 @@ export default function HomeownerCarePage() {
                   TIER 1 &bull; $0 DEDUCTIBLE
                 </div>
                 <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', marginBottom: '0.75rem' }}>
-                  $10,000 Elite Master Inspection Warranty
+                  $10,000 Elite Master Warranty
                 </h3>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.6rem', color: '#E2E8F0', fontSize: '0.94rem' }}>
                   <li>✓ Active for 90 days from closing or 120 days from inspection date</li>
@@ -362,7 +362,7 @@ export default function HomeownerCarePage() {
                   New-Build Homeowners: Month-11 Builder Warranty Inspection (From $345)
                 </h2>
                 <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1rem' }}>
-                  Seasonal temperature swings and settling in your first year expose grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow imbalances. Before Day 365 shuts your builder warranty window—turning $1,250–$14,200+ in hidden defects into your bill—our two-inspector team delivers a photo-verified punch list (Single-Family From $345, Condos/Townhomes From $295, $200 Repair Re-Inspection).
+                  Your first year of Georgia heat and rain brings out grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow issues. Don&apos;t let Day 365 turn $1,250–$14,200+ in builder defects into your own repair bill. Our two-inspector team gives you a photo-backed punch list (Single-Family From $345, Condos/Townhomes From $295, $200 Repair Re-Inspection).
                 </p>
               </div>
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -382,7 +382,7 @@ export default function HomeownerCarePage() {
                   Free Utilities Plus Concierge Setup
                 </h2>
                 <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1rem' }}>
-                  Skip waiting on hold with five utility companies during closing week. Every Foresight client receives a complimentary VIP introduction to Utilities Plus Concierge so one quick phone call compares local rates and connects electricity, gas, water, trash, and high-speed internet before move-in day.
+                  Skip sitting on hold with five utility companies during closing week. Every Foresight client gets a free intro to Utilities Plus Concierge, so one short call compares local options and connects power, gas, water, trash, and internet before move-in.
                 </p>
               </div>
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>

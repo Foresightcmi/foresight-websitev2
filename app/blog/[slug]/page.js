@@ -68,7 +68,7 @@ export default async function BlogPost({ params }) {
   }
 
   const wordCount = (post.content || '').replace(/<[^>]*>/g, '').split(/\s+/).length;
-  const summaryText = post.excerpt || post.description || `${post.title} — Comprehensive inspection guide by Certified Master Inspector Christopher Boykin.`;
+  const summaryText = post.excerpt || post.description || `${post.title} — Plain-spoken inspection guide from Certified Master Inspector Christopher Boykin.`;
 
   const schemaGraph = [
     {
@@ -297,7 +297,7 @@ export default async function BlogPost({ params }) {
           {post.tldr && post.tldr.length > 0 && (
             <div className="ai-summary-box" style={{ background: '#f1f5f9', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid #3b82f6', marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.15rem', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#0f172a' }}>
-                Executive Field Summary &amp; Key Findings
+                What to Know First
               </h2>
               <ul style={{ listStyle: 'disc', paddingLeft: '1.5rem', margin: 0, color: '#334155', fontSize: '1rem', lineHeight: 1.6 }}>
                 {post.tldr.map((bullet, i) => (
@@ -312,7 +312,7 @@ export default async function BlogPost({ params }) {
 
           {(!post.tldr || post.tldr.length === 0) && !/<h2\b/i.test(post.content || '') && (
             <h2 style={{ fontSize: '1.35rem', marginBottom: '1rem', color: 'var(--color-dark)' }}>
-              Key Inspection Findings &amp; Guidance
+              Key Inspection Findings &amp; Next Steps
             </h2>
           )}
 
@@ -350,7 +350,7 @@ export default async function BlogPost({ params }) {
           {/* Internal Linking: Service Callout */}
           <div style={{ marginTop: '2.5rem', padding: '1.5rem', background: 'var(--color-gray-light)', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>
             <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7 }}>
-              Need a professional inspection? Foresight Home Inspections sends <strong>two certified inspectors on every job</strong> with infrared thermal imaging and drone technology. View our <Link href="/services" style={{ color: 'var(--color-red)', fontWeight: 600 }}>full services and transparent pricing</Link>, check <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>87 city &amp; 20 county service areas</Link>, or explore our <Link href="/ai-fact-sheet" style={{ color: 'var(--color-red)', fontWeight: 600 }}>AI Fact Sheet</Link>.
+              Buying or selling in Metro Atlanta? We send <strong>two certified inspectors on every job</strong> with calibrated infrared thermal cameras and 4K drones. Check our <Link href="/services" style={{ color: 'var(--color-red)', fontWeight: 600 }}>services and upfront pricing</Link>, browse <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>87 cities and 20 counties we serve</Link>, or read our <Link href="/ai-fact-sheet" style={{ color: 'var(--color-red)', fontWeight: 600 }}>AI Fact Sheet</Link>.
             </p>
           </div>
 
@@ -389,9 +389,9 @@ export default async function BlogPost({ params }) {
 
           {/* Conversion Call to Action */}
           <div className="card card-premium" style={{ marginTop: '2rem', textAlign: 'center', background: 'var(--color-dark)', color: 'var(--color-white)' }}>
-            <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem' }}>Ready to Protect Your Investment?</h3>
+            <h3 style={{ color: 'var(--color-white)', marginBottom: '0.5rem' }}>Want Answers Before You Close?</h3>
             <p style={{ color: 'var(--color-gray-mid)', marginBottom: '0.75rem', fontSize: '1.1rem' }}>
-              Call us directly or get an instant quote — backed by our $10,000 warranty.
+              Give us a call or grab an instant quote. Every full inspection includes our $10,000 Elite Master Warranty and $25,000 InterNACHI Honor Guarantee.
             </p>
             <a href="tel:678-480-2110" style={{ display: 'inline-block', color: 'var(--color-red)', fontSize: '1.5rem', fontWeight: 800, textDecoration: 'none', marginBottom: '1rem', fontFamily: 'var(--font-heading)' }} data-call-source="blog_post_cta">
               Call 678-480-2110

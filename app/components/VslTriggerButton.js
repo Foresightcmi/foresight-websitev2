@@ -31,7 +31,9 @@ export default function VslTriggerButton() {
         }}
         aria-label="Watch 60-Sec Video about our dual inspection standard"
       >
-        <span style={{ fontSize: '1.2rem', color: '#D4AF37' }} aria-hidden="true">▶️</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#D4AF37" aria-hidden="true">
+          <polygon points="5 3 19 12 5 21 5 3" />
+        </svg>
         <span>Watch 60-Sec Video</span>
       </button>
 
