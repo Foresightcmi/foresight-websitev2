@@ -950,5 +950,45 @@
     "messageId": "<fcd85a07-af32-3ca7-9bca-edba9e484e72@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870905.html",
     "sentAt": "2026-12-09T20:10:28.437Z"
+  },
+  {
+    "recordId": "NC-7844066",
+    "address": "1808 Charles Place NW, Atlanta, GA 30318",
+    "recipient": "hannah.lockwood@ourmethod.com",
+    "messageId": "<710a32c6-f752-5ad3-2f9e-534fc71c92ea@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7844066.html",
+    "sentAt": "2026-12-09T20:33:56.554Z"
+  },
+  {
+    "recordId": "NC-7837346",
+    "address": "3547 Cedarvale Court, Powder Springs, GA 30127",
+    "recipient": "devonsmith@brockbuilt.com",
+    "messageId": "<4a237472-10f1-56b6-8b93-8463f36f8f22@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7837346.html",
+    "sentAt": "2026-12-09T20:34:18.340Z"
+  },
+  {
+    "recordId": "NC-7871570",
+    "address": "701 Highgrove Pass, Canton, GA 30115",
+    "recipient": "kristen.butler@llaneco.com",
+    "messageId": "<ec36b061-b5d2-d5ab-de46-cab73e21bd3a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7871570.html",
+    "sentAt": "2026-12-09T20:34:40.129Z"
+  },
+  {
+    "recordId": "NC-7811653",
+    "address": "542A Palm Street, Holly Springs, GA 30115",
+    "recipient": "kimackerman@beacham.com",
+    "messageId": "<6e1f8f57-9acc-ecfa-72eb-9f451d6ffcfe@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7811653.html",
+    "sentAt": "2026-12-09T20:35:02.277Z"
+  },
+  {
+    "recordId": "NC-7855809",
+    "address": "2285 Fern Circle, Alpharetta, GA 30076",
+    "recipient": "dwood@empirecommunities.com",
+    "messageId": "<9db6daf0-8d14-2e48-5001-756ab345df25@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855809.html",
+    "sentAt": "2026-12-09T20:35:23.145Z"
   }
 ]

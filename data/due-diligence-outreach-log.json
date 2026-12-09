@@ -38210,5 +38210,81 @@
     "city": "Oxford",
     "email": "dawnnorton@bellsouth.net",
     "timestamp": "2026-12-09T20:32:55.335Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_9eadc00f86_clinton@hestergrouprealtors.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Clinton Kitchens",
+    "brokerage": "Hester Group REALTORS",
+    "address": "1003 Sims Avenue",
+    "city": "Atlanta",
+    "email": "clinton@hestergrouprealtors.com",
+    "phone": "4045787795",
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T22:01:07.750Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_1e729eeb86_jwalkerrealtor@bellsouth.net",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "JOHNNY WALKER",
+    "brokerage": "Johnny Walker Realty",
+    "address": "2316 Saint Davids Sq NW 14",
+    "city": "Kennesaw",
+    "email": "jwalkerrealtor@bellsouth.net",
+    "phone": "4049939750",
+    "date": "2026-12-08",
+    "timestamp": "2026-12-09T22:01:27.331Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7849782_quinique.hollis@redfin.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Quinique Hollis",
+    "brokerage": "Redfin Corporation",
+    "address": "4437 Ben Hill Road",
+    "city": "Atlanta",
+    "email": "quinique.hollis@redfin.com",
+    "timestamp": "2026-12-09T22:01:56.336Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7864288_shauna@wrcgwinnett.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "SHAUNA BROWN",
+    "brokerage": "Watch Realty Co Gwinnett",
+    "address": "2546 Skyland Trail NE",
+    "city": "Atlanta",
+    "email": "shauna@wrcgwinnett.com",
+    "timestamp": "2026-12-09T22:02:15.879Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7877226_kellywade@atlcommunities.net",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "KELLY WADE",
+    "brokerage": "Atlanta Communities Real Estate Brokerage",
+    "address": "4354 Park Street",
+    "city": "Acworth",
+    "email": "kellywade@atlcommunities.net",
+    "timestamp": "2026-12-09T22:02:35.467Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10870426_renee@reneepruittsells.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Renee Pruitt",
+    "brokerage": "The Rezerve",
+    "address": "173 Laurelwood LN",
+    "city": "Alpharetta",
+    "email": "renee@reneepruittsells.com",
+    "timestamp": "2026-12-09T22:02:54.993Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7875452_yadi.h@mainstay.io",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Yadi Ramon Herrera",
+    "brokerage": "Mainstay Brokerage LLC",
+    "address": "5495 Koweta Road",
+    "city": "South Fulton",
+    "email": "yadi.h@mainstay.io",
+    "timestamp": "2026-12-09T22:03:14.487Z"
   }
 ]
