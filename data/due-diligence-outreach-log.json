@@ -38286,5 +38286,78 @@
     "city": "South Fulton",
     "email": "yadi.h@mainstay.io",
     "timestamp": "2026-12-09T22:03:14.487Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_3f4b0356a4_sally@hestergrouprealtors.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Sally Cohen",
+    "brokerage": "Hester Group REALTORS",
+    "address": "3939 Tall Pine Drive",
+    "city": "Marietta",
+    "email": "sally@hestergrouprealtors.com",
+    "phone": "4044958392",
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T22:31:14.785Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7794409_listings@mainstay.io",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Raquel Littlejohn",
+    "brokerage": "Mainstay Brokerage LLC",
+    "address": "562 Woodlawn Avenue NW",
+    "city": "Atlanta",
+    "email": "listings@mainstay.io",
+    "timestamp": "2026-12-09T22:31:44.205Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7855233_ruthp@serhant.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Ruth Parisca",
+    "brokerage": "Serhant Georgia, LLC",
+    "address": "1188 Russell Drive",
+    "city": "Decatur",
+    "email": "ruthp@serhant.com",
+    "timestamp": "2026-12-09T22:32:05.362Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7867741_matt@hestergrouprealtors.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "MATT HESTER",
+    "brokerage": "Hester Group REALTORS",
+    "address": "447 Michael Drive",
+    "city": "Alpharetta",
+    "email": "matt@hestergrouprealtors.com",
+    "timestamp": "2026-12-09T22:32:25.705Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7856237_roslyn.mcclure@redfin.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Roslyn McClure",
+    "brokerage": "Redfin Corporation",
+    "address": "1920 Wenton Place",
+    "city": "Lawrenceville",
+    "email": "roslyn.mcclure@redfin.com",
+    "timestamp": "2026-12-09T22:32:45.280Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7781210_stephanie@ourmethod.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Stephanie Frascione",
+    "brokerage": "Method Real Estate Advisors",
+    "address": "2114 Beacon Crest Drive",
+    "city": "Buford",
+    "email": "stephanie@ourmethod.com",
+    "timestamp": "2026-12-09T22:33:04.754Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7877324_ncolumbo@gonorton.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Nicole Columbo Haymore",
+    "brokerage": "The Norton Agency",
+    "address": "330 Lake Drive",
+    "city": "Dawsonville",
+    "email": "ncolumbo@gonorton.com",
+    "timestamp": "2026-12-09T22:33:25.093Z"
   }
 ]
