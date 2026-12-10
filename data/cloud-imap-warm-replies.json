@@ -41,9 +41,23 @@
     "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add weekday",
     "notifications@github.com|Re: [Foresightcmi/foresight-websitev2] feat(outreach): add",
     "info@email.citywinery.com|The wine you're still talking about after dessert",
-    "aws-marketing-email-replies@amazon.com|Register for the Best of AWS re:Invent for free"
+    "aws-marketing-email-replies@amazon.com|Register for the Best of AWS re:Invent for free",
+    "ltgates2012@gmail.com|Re: Home Inspection: 3286 Morris Hills Dr from FORESIGHT HOME",
+    "msendezera@gmail.com|=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?="
   ],
   "recentReplies": [
+    {
+      "email": "msendezera@gmail.com",
+      "subject": "=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?=",
+      "snippet": "M=YivOD2bDsv=pmEBRRYs_9zJ5KHz=Ov1g@mail.gmail.com> Subject: =?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?= =?UTF-8?Q?spection?= ) A4 OK Success",
+      "detectedAt": "2026-12-10T04:12:05.466Z"
+    },
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Home Inspection: 3286 Morris Hills Dr from FORESIGHT HOME",
+      "snippet": "Message-ID: <CAGhYXGMJbKE7Cmps9jJ9RV8=mt6hnVsz_-pFhwJnoyh5Rh=GYw@mail.gmail.com> Subject: Re: Home Inspection: 3286 Morris Hills Dr from FORESIGHT HOME INSPECTIONS, LLC )",
+      "detectedAt": "2026-12-10T04:12:05.325Z"
+    },
     {
       "email": "aws-marketing-email-replies@amazon.com",
       "subject": "Register for the Best of AWS re:Invent for free",
