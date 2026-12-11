@@ -43,9 +43,16 @@
     "info@email.citywinery.com|The wine you're still talking about after dessert",
     "aws-marketing-email-replies@amazon.com|Register for the Best of AWS re:Invent for free",
     "ltgates2012@gmail.com|Re: Home Inspection: 3286 Morris Hills Dr from FORESIGHT HOME",
-    "msendezera@gmail.com|=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?="
+    "msendezera@gmail.com|=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?=",
+    "marcoliver.md@gmail.com|Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067"
   ],
   "recentReplies": [
+    {
+      "email": "marcoliver.md@gmail.com",
+      "subject": "Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067",
+      "snippet": "essage-ID: <CAJwZCOri2Lh-HVfTYjRRS3GP1tNxU1m-HVom_oBOFeoaKCm6Sw@mail.gmail.com> Subject: Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067 ) A4 OK Success",
+      "detectedAt": "2026-12-11T06:38:36.347Z"
+    },
     {
       "email": "msendezera@gmail.com",
       "subject": "=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?=",
