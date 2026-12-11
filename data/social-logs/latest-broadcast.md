@@ -1,9 +1,9 @@
-# 📣 Active Multi-Channel Broadcast: Post #10
-**Title:** Sewer Scope Camera Diagnostics: The $15,000 Line Defense  
-**Topic:** Sewer Scope Camera Inspections  
-**Generated At:** 2026-12-10T06:22:37.836Z  
-**Target Booking Link:** [https://www.fhinspectionsatl.com/quote](https://www.fhinspectionsatl.com/quote)  
-**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/sewer-scope.webp](https://www.fhinspectionsatl.com/images/sewer-scope.webp)  
+# 📣 Active Multi-Channel Broadcast: Post #11
+**Title:** DeKalb County Plumbing Low-Flow Compliance Certificate (Call for Quote)  
+**Topic:** Municipal Compliance Certificate  
+**Generated At:** 2026-12-11T08:10:40.625Z  
+**Target Booking Link:** [https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance](https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance)  
+**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/dekalb-low-flow.webp](https://www.fhinspectionsatl.com/images/dekalb-low-flow.webp)  
 **Webhook Status:** `skipped`
 
 ---
@@ -12,24 +12,18 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-The most expensive defect in an older Atlanta home is often buried 6 feet underground.
+Buying a pre-1993 home in unincorporated DeKalb County? DeKalb County Watershed Management requires a signed Low-Flow Plumbing Certificate of Compliance before the new owner can turn on water service. Homes built in 1993 or later are exempt.
 
-Standard home inspections do not evaluate underground sewer laterals. If an older home in Atlanta, Decatur, or Kirkwood has collapsed clay pipes, tree root intrusion, or pipe belly blockages, replacing the sewer line can cost $8,000 to $15,000+ out of pocket.
+We verify all 4 required plumbing fixtures: toilets (1.6 GPF max), showerheads (2.5 GPM max), bathroom sink faucets (2.0 GPM max), and kitchen faucets (2.2 GPM max).
 
-Foresight Home Inspections deploys high-definition self-leveling sewer scope cameras to evaluate the entire main lateral line from the cleanout to the city sewer main or septic connection.
+We inspect all 4 fixtures and issue your official signed certificate the same day — call (678) 480-2110 for a quote.
 
-• High-definition video recording with distance meter telemetry
-• Clear identification of root infiltration, offset joints, and structural cracking
-• Call 678-480-2110 for a sewer scope inspection quote
-
-Add a sewer scope to your Atlanta inspection package today.
-
-Call 678-480-2110 or calculate your instant fee online.
+Book online 24/7: https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
-**Link:** https://www.fhinspectionsatl.com/quote  
-**Photo:** Attach `https://www.fhinspectionsatl.com/images/sewer-scope.webp`
+**Link:** https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance  
+**Photo:** Attach `https://www.fhinspectionsatl.com/images/dekalb-low-flow.webp`
 
 ---
 
@@ -37,21 +31,21 @@ Call 678-480-2110 or calculate your instant fee online.
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-The most expensive repair on your Atlanta home might be buried 6 feet underground... 🚽🕳️
+Buying a pre-1993 home in unincorporated DeKalb County? 💧📋
 
-Standard home inspections do NOT cover underground sewer lateral pipes. In established Metro Atlanta neighborhoods like Inman Park, Virginia-Highland, Decatur, and West End, underground clay and cast iron pipes are frequently 50 to 100 years old.
+DeKalb County Watershed Management requires a signed Low-Flow Plumbing Certificate of Compliance before the new owner can turn on water service. Homes built in 1993 or later are exempt.
 
-What happens when mature tree roots break through the clay joints or the pipe collapses? Raw sewage backs up into your home—and city code makes the homeowner 100% responsible for the $8,000 to $15,000 repair cost out to the street!
+We verify all 4 mandatory fixtures:
+✅ Toilets: 1.6 GPF max
+✅ Showerheads: 2.5 GPM max
+✅ Bathroom Sink Faucets: 2.0 GPM max
+✅ Kitchen Faucets: 2.2 GPM max
 
-Don't buy a home blind. Foresight's high-definition Sewer Scope Camera inspections provide a full digital video walkthrough of your underground line before closing.
+We inspect all 4 fixtures and sign your official certificate the same day — call (678) 480-2110 for a quote.
 
-"Hindsight is expensive... Choose Foresight!"
+👉 Book online 24/7: https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance
 
-👉 Add a Sewer Scope Camera inspection (Call for Quote):
-https://www.fhinspectionsatl.com/quote
-📞 Direct CMI Phone: (678) 480-2110
-
-#SewerScope #AtlantaRealEstate #OldHomesAtlanta #PlumbingFail #HomeBuyerTips #ForesightHomeInspections
+#DeKalbCounty #AtlantaRealEstate #WaterCertificate #HomeInspection #ForesightHomeInspections
 ```
 
 ---
@@ -60,19 +54,20 @@ https://www.fhinspectionsatl.com/quote
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-Atlanta Sewer Scope Camera Inspection (Call for Quote): Why underground sewer lines are the #1 hidden liability in older Metro Atlanta homes.
+DeKalb County Plumbing Low-Flow Certificate of Compliance (Call for Quote): Buying or closing on a pre-1993 home in unincorporated DeKalb County? DeKalb County Watershed Management requires an official signed Certificate of Compliance before water service can be established in the buyer's name.
 
-In Fulton, DeKalb, and Cobb counties, the homeowner is 100% financially responsible for the entire private sewer line from the foundation all the way to the city main in the street.
+Our Certified Master Inspector team verifies all 4 required plumbing fixtures on-site:
+• Toilets: 1.6 GPF max
+• Showerheads: 2.5 GPM max
+• Bathroom Sink Faucets: 2.0 GPM max
+• Kitchen Faucets: 2.2 GPM max
 
-🔍 What We Spotted: Tree root intrusion, cracked clay pipe joints, corroded cast iron, and low-slope pipe bellies 6 feet underground.
-💡 What This Could Mean: Raw sewage backups and $8,000 to $15,000+ in emergency yard and street excavation costs.
-🛠️ How We Protect You: Our high-definition Sewer Scope Camera inspection (Call (678) 480-2110 for a quote) records a full video walkthrough with linear-foot distance markers from your cleanout to the street main before your due diligence expires.
+Same-day signed certificate delivery — call (678) 480-2110 for a quote.
 
-Book your Sewer Scope Camera inspection online 24/7:
-https://www.fhinspectionsatl.com/services/sewer-scope-inspection
+Book online 24/7: https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance
 
-#SewerScope #PlumbingInspection #RealEstateInvestment #DueDiligence #AtlantaRealEstate #ForesightHomeInspections
+#DeKalbCounty #AtlantaRealEstate #AtlantaRealtors #HomeInspection #ForesightHomeInspections
 ```
 
 ---
-*Next post in rotation:* **Post #11: "DeKalb County Plumbing Low-Flow Compliance Certificate (Call for Quote)"**
+*Next post in rotation:* **Post #12: "HVAC Heat Exchanger Cracking & Carbon Monoxide Risks"**
