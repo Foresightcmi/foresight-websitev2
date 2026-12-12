@@ -44,9 +44,30 @@
     "aws-marketing-email-replies@amazon.com|Register for the Best of AWS re:Invent for free",
     "ltgates2012@gmail.com|Re: Home Inspection: 3286 Morris Hills Dr from FORESIGHT HOME",
     "msendezera@gmail.com|=?UTF-8?Q?Re=3A_Inquiry_=E2=80=93_Independent_New=2DConstruction_Home_In?=",
-    "marcoliver.md@gmail.com|Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067"
+    "marcoliver.md@gmail.com|Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067",
+    "thomaswalker@renaissancedataapp.com|Re: Nataki - proposal for Foresight Home Inspections",
+    "updates@watch.tubitv.com|=?UTF-8?B?V2XigJlyZQ==?= bad at gift wrapping.",
+    "friends@facebookmail.com|You're now friends with Tumeka Jinks! See her photos, posts and more."
   ],
   "recentReplies": [
+    {
+      "email": "friends@facebookmail.com",
+      "subject": "You're now friends with Tumeka Jinks! See her photos, posts and more.",
+      "snippet": "ith Tumeka Jinks! See her photos, posts and more. From: \"Tumeka on Facebook\" <friends@facebookmail.com> Message-ID: <d2a5d844-71ba-46f4-898f-1024d14714bf@facebookmail.com> )",
+      "detectedAt": "2026-12-12T06:35:11.967Z"
+    },
+    {
+      "email": "updates@watch.tubitv.com",
+      "subject": "=?UTF-8?B?V2XigJlyZQ==?= bad at gift wrapping.",
+      "snippet": "ECT MESSAGE-ID)] {153} From: Tubi <updates@watch.tubitv.com> Message-ID: <a7sjbKxKSaWmG8tvH9reBA@geopod-ismtpd-70> Subject: =?UTF-8?B?V2XigJlyZQ==?= bad at gift wrapping. )",
+      "detectedAt": "2026-12-12T06:35:11.925Z"
+    },
+    {
+      "email": "thomaswalker@renaissancedataapp.com",
+      "subject": "Re: Nataki - proposal for Foresight Home Inspections",
+      "snippet": "9f29-7956-a124-e23b1b0fd661@renaissancedataapp.com> From: Thomas Walker <thomaswalker@renaissancedataapp.com> Subject: Re: Nataki - proposal for Foresight Home Inspections )",
+      "detectedAt": "2026-12-12T06:35:11.792Z"
+    },
     {
       "email": "marcoliver.md@gmail.com",
       "subject": "Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067",
