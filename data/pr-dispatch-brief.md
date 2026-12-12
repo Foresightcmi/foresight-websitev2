@@ -1,6 +1,6 @@
 # Autonomous Digital PR & Media Pitch Dispatch Brief
 
-> **Generated**: Dec 10, 2026
+> **Generated**: Dec 12, 2026
 > **Lead Expert**: Christopher Boykin, Certified Master Inspector® (CMI)
 > **Status**: 13 Turnkey Pitches Ready for Immediate Media Placement
 
@@ -24,7 +24,16 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 3. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: ‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta
+### 3. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: Douglasville woman bought a new home for her family. Now she says it could cost $534K to fix – WSB-TV Channel 2 - Atlanta
+
+- **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
+- **Subject Line**: `Follow-up Data on "Douglasville woman bought a new home for her family. Now she s" — Certified Master Inspector Field Findings`
+- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
+- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
+
+### 4. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: ‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta
 
 - **Channel**: Atlanta Investigative Desk (Justin Gray)
 - **Subject Line**: `Follow-up Data on "‘$2.2 million teardown’: New home’s safety, structural issues " — Certified Master Inspector Field Findings`
@@ -33,19 +42,10 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 4. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta
+### 5. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta
 
 - **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
 - **Subject Line**: `Follow-up Data on "South Fulton residents face numerous issues from ‘one-stop sho" — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
-- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 5. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: ‘Bamboozled:’ Owner says developer sold her a defective metro Atlanta home – WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "‘Bamboozled:’ Owner says developer sold her a defective metro " — Certified Master Inspector Field Findings`
 - **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
 - **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
