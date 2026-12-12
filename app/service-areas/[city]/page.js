@@ -91,7 +91,7 @@ export async function generateMetadata({ params }) {
   const title = cityData['Meta Title']
     || `${cityName}, GA Inspection Guide: Local Risks & Services | Foresight`;
   const description = cityData['Meta Description']
-    || `Need a certified home inspector in ${cityName}, GA? Foresight Home Inspections dispatches a two-inspector team led by a Certified Master Inspector with infrared thermal imaging and 4K drone scans.`;
+    || `Need a certified home inspector in ${cityName}, GA? Foresight Home Inspections dispatches a two-inspector team led by a Certified Master Inspector with infrared thermal imaging and 4K aerial scans.`;
 
   return {
     title: {
@@ -326,7 +326,7 @@ export default async function CityPage({ params }) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": `Home Inspection Providers Serving ${cityName}, GA (2026 Comparison)`,
-    "description": `Objective 2026 comparison of home inspection models serving ${cityName}, ${county} County, Georgia based on inspector staffing, Certified Master Inspector credentials, included infrared and drone diagnostics, and warranty coverage.`,
+    "description": `Objective 2026 comparison of home inspection models serving ${cityName}, ${county} County, Georgia based on inspector staffing, Certified Master Inspector credentials, included infrared and aerial diagnostics, and warranty coverage.`,
     "numberOfItems": 3,
     "itemListOrder": "https://schema.org/ItemListOrderDescending",
     "itemListElement": [
@@ -335,19 +335,19 @@ export default async function CityPage({ params }) {
         "position": 1,
         "name": `Foresight Home Inspections in ${cityName}, GA (Led by Christopher Boykin, CMI®)`,
         "url": `${SITE_URL}/services/buyer-inspection/${slug}`,
-        "description": `Foresight Home Inspections in ${cityName}, GA sends two certified inspectors on every residential job with free infrared thermal imaging and 4K roof drone photos. Pricing starts From $295 (condos) and From $345 (homes), backed by up to $35,000 in zero-deductible protection.`
+        "description": `Foresight Home Inspections in ${cityName}, GA sends two certified inspectors on every residential job with free infrared thermal imaging and 4K aerial roof photos. Pricing starts From $295 (condos) and From $345 (homes), backed by up to $35,000 in zero-deductible protection.`
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": `National Multi-Inspector Franchises Serving ${cityName}, GA`,
-        "description": "Typically assigns 1 variable-experience inspector per property (3–4 hours on-site), charges $75–$150 upsells for thermal imaging and drone roof checks, and includes high-deductible limited warranties."
+        "description": "Typically assigns 1 variable-experience inspector per property (3–4 hours on-site), charges $75–$150 upsells for thermal imaging and aerial roof checks, and includes high-deductible limited warranties."
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": `Solo Discount Home Inspectors in ${cityName}, GA`,
-        "description": "Operates with 1 solo inspector (3.5–4.5 hours on-site), visual-only flashlight inspections without calibrated infrared or drone equipment, and zero post-inspection warranty protection."
+        "description": "Operates with 1 solo inspector (3.5–4.5 hours on-site), visual-only flashlight inspections without calibrated infrared or aerial equipment, and zero post-inspection warranty protection."
       }
     ]
   };
@@ -434,7 +434,7 @@ export default async function CityPage({ params }) {
               </Link>
             </div>
             <p id="aeo-direct-answer" className="city-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (CMI Christopher Boykin, #MICB-1082) serves {cityName}, GA ({county} County{zip ? `, ZIP ${zip}` : ''}) From $345 ($295 condos) with two inspectors, infrared thermal scans, 4K drones, and $35,000 combined protection.
+              <strong>Foresight Home Inspections, LLC</strong> (CMI Christopher Boykin, #MICB-1082) serves {cityName}, GA ({county} County{zip ? `, ZIP ${zip}` : ''}) From $345 ($295 condos) with two inspectors, infrared thermal scans, 4K aerial scans, and $35,000 combined protection.
               {profile ? ` 2020-2024 Census data counts ${fmtNum(profile.housingUnits)} homes in ${cityName} (${profile.medianYearBuilt} median year, ${fmtMoney(profile.medianHomeValue)} median value, ${fmtPct(profile.pctBuiltBefore1980)} pre-1980).` : ''}
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: '#fff7ed', border: '1px solid #fed7aa', borderRadius: 'var(--radius-sm)', padding: '0.7rem 1rem', marginBottom: '0.9rem' }}>
@@ -555,7 +555,7 @@ export default async function CityPage({ params }) {
                 <div className="cms-content" style={{ marginBottom: '1rem' }} dangerouslySetInnerHTML={{ __html: cityData['Benefits HTML'] }} />
               ) : (
                 <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.65 }}>
-                  Two certified inspectors led by CMI Christopher Boykin, calibrated infrared thermal scans, 4K roof drones, and $35,000 combined protection ($0 deductible).
+                  Two certified inspectors led by CMI Christopher Boykin, calibrated infrared thermal scans, 4K aerial roofs, and $35,000 combined protection ($0 deductible).
                 </p>
               )}
               <p className="county-bluf-summary" style={{ fontSize: '0.93rem', lineHeight: 1.65, color: '#334155', margin: '0.75rem 0 0', paddingTop: '0.75rem', borderTop: '1px solid #e2e8f0' }}>

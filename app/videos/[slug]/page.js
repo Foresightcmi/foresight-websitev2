@@ -24,7 +24,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'From $275 (Pre-Drywall) / From $400 (Final)',
     takeaways: [
       'Phase 1 Pre-Drywall Rough-In Inspection (from $275) evaluates load-bearing framing, shear walls, PEX plumbing manifolds, HVAC ductwork, and rough electrical wiring before insulation and drywall conceal defects.',
-      'Phase 2 Final Walkthrough Inspection (from $400) deploys two certified inspectors with calibrated infrared thermal cameras and 4K aerial drones to verify full mechanical, roof, and structural completion prior to closing.',
+      'Phase 2 Final Walkthrough Inspection (from $400) deploys two certified inspectors with calibrated infrared thermal cameras and 4K aerial scans to verify full mechanical, roof, and structural completion prior to closing.',
       'Backed by our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI® $25,000 Honor Guarantee.'
     ]
   },
@@ -45,7 +45,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'From $345',
     takeaways: [
       'Performed during Month 10 or 11 of ownership (starting from $345) before the builder 1-year workmanship warranty expires.',
-      'Includes two certified inspectors on site, calibrated infrared thermal imaging, and 4K aerial drone roof diagnostics at zero additional upsell.',
+      'Includes two certified inspectors on site, calibrated infrared thermal imaging, and 4K aerial roof diagnostics at zero additional upsell.',
       'Delivers a photo-annotated, builder-ready repair punch list within 24 hours so homeowners can submit documented warranty claims on time.'
     ]
   },
@@ -379,7 +379,7 @@ export default async function ServiceVideoWatchPage({ params }) {
             Georgia doesn&apos;t license home inspectors at the state level. That&apos;s why verified credentials and a clear process matter before your Georgia Purchase Agreement due diligence period ends. Every Foresight visit is led under Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), following InterNACHI Standards of Practice across 87 Metro Atlanta cities and 20 counties.
           </p>
           <p style={{ marginTop: 0, marginBottom: '1rem' }}>
-            Single-family inspections start From $345, condos and townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Call (678) 480-2110 for Quote on specialty and auxiliary services. We send two certified inspectors to every home so nothing gets rushed or missed from solo fatigue. Every full residential visit includes calibrated infrared thermal camera scans, 4K drone roof photos where airspace and weather allow, and a same-day interactive digital report with our Digital Repair Request Builder. You also get $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee).
+            Single-family inspections start From $345, condos and townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Call (678) 480-2110 for Quote on specialty and auxiliary services. We send two certified inspectors to every home so nothing gets rushed or missed from solo fatigue. Every full residential visit includes calibrated infrared thermal camera scans, 4K aerial roof photos where airspace and weather allow, and a same-day interactive digital report with our Digital Repair Request Builder. You also get $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee).
           </p>
           <p style={{ margin: 0 }}>
             Catching roof, framing, electrical, plumbing, or environmental issues early saves real money. You get regional contractor cost data ($1,250 to $14,200+ in typical major-system repair costs) to back up your Georgia Repair Amendment before closing. Try our <Link href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Repair Credit Calculator</Link>, <Link href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Homebuyer Red-Flag Symptom Guide</Link>, or <Link href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>87 Metro Atlanta City Guides</Link>.
@@ -440,7 +440,7 @@ export default async function ServiceVideoWatchPage({ params }) {
             Book Your Two-Inspector Diagnostic Evaluation
           </h2>
           <p style={{ color: '#CBD5E1', marginBottom: '1.5rem', fontSize: '0.98rem' }}>
-            Every standard inspection includes two certified inspectors, infrared thermal imaging, 4K drone roof scans, and up to $35,000 in combined warranty protection.
+            Every standard inspection includes two certified inspectors, infrared thermal imaging, 4K aerial roof scans, and up to $35,000 in combined warranty protection.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/quote" className="btn btn-gold" style={{ padding: '0.85rem 1.85rem', fontWeight: 700 }}>

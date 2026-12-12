@@ -115,7 +115,7 @@ const AUTHORED_DEFECT_GUIDES = [
   {
     title: 'Polybutylene (Quest PB2110) Pipe Rupture & Insurance Risk',
     href: '/defects/polybutylene-pipe-plumbing-defect-inspection',
-    metric: 'ASTM D3309 • 1978–1995 Chlorine Oxidation Failures',
+    metric: '1978–1995 Polybutylene Chlorine Oxidation Failures',
   },
   {
     title: 'Aluminum Branch Circuit Wiring Fire Hazard Diagnostics',
@@ -125,7 +125,7 @@ const AUTHORED_DEFECT_GUIDES = [
   {
     title: 'HVAC Heat Exchanger Fatigue & Roof Flashing Leak Guides',
     href: '/defects/unsealed-roof-flashing-water-leak-inspection',
-    metric: 'NRCA 80%+ Flashing Leak Origin • 4K Aerial Drone Protocol',
+    metric: 'NRCA 80%+ Flashing Leak Origin • 4K Aerial Protocol',
   },
 ];
 
@@ -169,7 +169,7 @@ const FAQS = [
   },
   {
     q: 'What does "BY Christopher Boykin" Dual-Team Protocol mean on inspection day?',
-    a: 'Instead of sending one tired solo inspector for 4+ hours, we send two certified inspectors on every home under Christopher Boykin\'s protocol. One focuses on the roof, 4K drone scans, grading, foundation, and crawlspace. The second checks electrical panels, HVAC temperature splits, plumbing, thermal scans, and interiors at the same time.',
+    a: 'Instead of sending one tired solo inspector for 4+ hours, we send two certified inspectors on every home under Christopher Boykin\'s protocol. One focuses on the roof, 4K aerial scans, grading, foundation, and crawlspace. The second checks electrical panels, HVAC temperature splits, plumbing, thermal scans, and interiors at the same time.',
   },
   {
     q: 'How can I verify Christopher Boykin’s official credentials and numbers?',
@@ -177,7 +177,7 @@ const FAQS = [
   },
   {
     q: 'What does a two-inspector CMI evaluation cost, and what protection is included?',
-    a: 'Single-family inspections (Buyer, Pre-Listing, and 11-Month Warranty) start From $345, and condos or townhomes start From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Every primary inspection includes calibrated thermal scans, 4K roof drone photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+    a: 'Single-family inspections (Buyer, Pre-Listing, and 11-Month Warranty) start From $345, and condos or townhomes start From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Every primary inspection includes calibrated thermal scans, 4K aerial roof photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
   },
   {
     q: 'How do complexity adjustments, Realtor courtesy discounts, and auxiliary services work?',
@@ -295,7 +295,7 @@ export default function ChristopherBoykinCvPage() {
           'Residential Structural Home Inspections',
           'Dual-Inspector Parallel Inspection Protocol',
           'Calibrated Infrared Thermal Diagnostics',
-          '4K Aerial Drone Roof Evaluations',
+          '4K Aerial Roof Evaluations',
           'Georgia Piedmont Red-Clay Foundation Settlement',
           'Crawlspace Moisture Intrusion & Fungal Decay Science',
           'New Construction Pre-Drywall & Month-11 Builder Warranty',
@@ -621,10 +621,10 @@ export default function ChristopherBoykinCvPage() {
                 INSPECTOR 01 &bull; STRUCTURAL &amp; ENVELOPE SPECIALIST
               </div>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', marginBottom: '1rem' }}>
-                Roof, 4K Drone, Foundation &amp; Crawlspace Focus
+                Roof, 4K Aerial, Foundation &amp; Crawlspace Focus
               </h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', color: '#E2E8F0', fontSize: '0.96rem' }}>
-                <li>✓ Walks accessible roof planes and captures 4K aerial drone scans of steep valleys, chimneys, and kick-out flashings</li>
+                <li>✓ Walks accessible roof planes and captures 4K aerial scans of steep valleys, chimneys, and kick-out flashings</li>
                 <li>✓ Evaluates Georgia Piedmont red-clay drainage grading, exterior siding clearances, and masonry settlement patterns</li>
                 <li>✓ Traverses crawlspaces and basements with electronic moisture meters checking joists, sill plates, and vapor barriers</li>
                 <li>✓ Checks attic framing, trusses, ventilation baffles, and insulation depth</li>
@@ -685,7 +685,7 @@ export default function ChristopherBoykinCvPage() {
               <div>
                 <h3 style={{ color: 'var(--color-gold)', fontSize: '1.05rem', marginBottom: '0.4rem' }}>Included Tech Suite</h3>
                 <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0 }}>
-                  Calibrated infrared thermal camera sweeps, 4K aerial drone roof captures, moisture scanners, and combustible gas checks included free.
+                  Calibrated infrared thermal camera sweeps, 4K aerial roof captures, moisture scanners, and combustible gas checks included free.
                 </p>
               </div>
             </div>

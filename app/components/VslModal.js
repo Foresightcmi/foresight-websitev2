@@ -153,7 +153,7 @@ export default function VslModal({ isOpen, onClose }) {
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
               <span style={{ color: '#34D399', fontWeight: 800, fontSize: '0.85rem', fontFamily: 'monospace' }}>02</span>
               <div>
-                <strong style={{ fontSize: '0.85rem', color: '#FFFFFF', display: 'block' }}>Infrared Thermal &amp; Drones</strong>
+                <strong style={{ fontSize: '0.85rem', color: '#FFFFFF', display: 'block' }}>Infrared Thermal &amp; Aerial</strong>
                 <span style={{ fontSize: '0.78rem', color: '#94A3B8' }}>Catch hidden leaks &amp; roof defects</span>
               </div>
             </div>

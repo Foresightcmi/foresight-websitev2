@@ -215,7 +215,7 @@ export default async function NeighborhoodPage({ params }) {
           </h1>
 
           <p style={{ color: '#F1F5F9', maxWidth: '780px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, aerial drones, and $35K combined warranty protection. From $345 ($295 condos).
+            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, aerials, and $35K combined warranty protection. From $345 ($295 condos).
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -255,7 +255,7 @@ export default async function NeighborhoodPage({ params }) {
                 What should homebuyers inspect in {hood.name} ({hood.city}, GA) and what does an inspection cost?
               </h2>
               <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA starting From $345 ($295 condos). We send <strong>two certified inspectors</strong> with free thermal imaging, 4K drone scans, and <strong>$35,000 protection</strong>. {hood.intro}
+                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA starting From $345 ($295 condos). We send <strong>two certified inspectors</strong> with free thermal imaging, 4K aerial scans, and <strong>$35,000 protection</strong>. {hood.intro}
               </p>
               <div style={{ padding: '1.1rem 1.25rem', background: 'var(--color-gray-light)', borderRadius: '8px', borderLeft: '4px solid var(--color-red)' }}>
                 <strong style={{ color: 'var(--color-dark)', display: 'block', marginBottom: '0.5rem', fontSize: '0.92rem' }}>
@@ -306,7 +306,7 @@ export default async function NeighborhoodPage({ params }) {
                   {hood.name} Two-Inspector Scope
                 </h3>
                 <p style={{ color: '#CBD5E1', fontSize: '0.92rem', lineHeight: 1.6, margin: 0 }}>
-                  Two certified inspectors led by CMI Christopher Boykin, infrared thermal scans, 4K drone roof views, and $35,000 combined protection ($0 deductible).
+                  Two certified inspectors led by CMI Christopher Boykin, infrared thermal scans, 4K aerial roof views, and $35,000 combined protection ($0 deductible).
                 </p>
               </div>
             )}

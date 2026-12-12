@@ -49,9 +49,9 @@ export default function QualityChecklist() {
     },
     {
       id: 'drone',
-      label: 'High-Resolution Aerial Drone Scan for Steep Roofs',
-      description: 'Specialized camera drones scan steep, tall, or delicate roofs that other inspectors mark as "inaccessible".',
-      foresight: 'Included (Drone imaging included for all inaccessible structures)',
+      label: 'High-Resolution Aerial Roof Scan for Steep Roofs',
+      description: 'Specialized aerial cameras scan steep, tall, or delicate roofs that other inspectors mark as "inaccessible".',
+      foresight: 'Included (Aerial imaging included for all inaccessible structures)',
       others: 'Not Included (Roof is marked "Not Inspected" if steep or wet)'
     },
     {

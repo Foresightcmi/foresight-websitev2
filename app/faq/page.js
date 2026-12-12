@@ -53,9 +53,9 @@ export default function FAQPage() {
       category: 'Inspection Process',
       questions: [
         { q: 'Why do you send two inspectors?', a: 'Two certified inspectors split the house from the start. One checks the roof, structure, foundation, and exterior while the second tests electrical, plumbing, HVAC, and interior systems. Splitting the work gives your home twice the focus with zero solo-inspector fatigue.' },
-        { q: 'What does a home inspection include?', a: 'We inspect the roof, structure, foundation, HVAC, electrical, plumbing, appliances, water heater, insulation, ventilation, exterior, and drainage. Calibrated infrared thermal scans and 4K drone roof photos come included free.' },
+        { q: 'What does a home inspection include?', a: 'We inspect the roof, structure, foundation, HVAC, electrical, plumbing, appliances, water heater, insulation, ventilation, exterior, and drainage. Calibrated infrared thermal scans and 4K aerial roof photos come included free.' },
         { q: 'How long does the inspection take?', a: 'On-site time scales with your home\'s size, age, and foundation so nothing gets rushed. Having two certified inspectors working side by side keeps appointments thorough and on schedule.' },
-        { q: 'Will I receive photos in the report?', a: 'Yes. Every interactive digital report includes high-resolution photos, calibrated infrared thermal images, and 4K drone roof photos.' },
+        { q: 'Will I receive photos in the report?', a: 'Yes. Every interactive digital report includes high-resolution photos, calibrated infrared thermal images, and 4K aerial roof photos.' },
         { q: 'How quickly do I get my report?', a: 'Most days you\'ll have your interactive digital report the same evening, and always within 24 hours.' },
       ],
     },
@@ -64,14 +64,14 @@ export default function FAQPage() {
       questions: [
         { q: 'What warranties and guarantees are included with an inspection?', a: 'Every standard buyer inspection includes up to $35,000 in combined protection at no extra charge. First is our $10,000 Elite Master Inspection Warranty ($0 deductible, 90 days) covering appliances ($2,250), structure ($2,250), HVAC/plumbing/electrical ($2,250), mold remediation ($2,250), and roof leaks ($1,000). Second is InterNACHI\'s $25,000 Honor Guarantee covering personal property replacement.' },
         { q: 'What is a Certified Master Inspector (CMI®) and why does it matter in Georgia?', a: 'Georgia doesn\'t license home inspectors, so anyone can legally inspect a house without passing an exam. A Certified Master Inspector® (CMI) is the highest designation in North America, awarded by the Master Inspector Certification Board. It requires 1,000+ fee-paid inspections or verified hours, background vetting, and strict InterNACHI standards. Christopher Boykin holds CMI #MICB-1082 (top 1% to 3% nationwide).' },
-        { q: 'What are the two possibilities when hiring a home inspector in Georgia?', a: 'Because Georgia doesn\'t license home inspectors, buyers face two very different paths. Path A is an unvetted solo inspector working 4+ hours alone, skipping thermal scans, taking 48 to 72 hours on the report, and offering $0 warranty. Path B is Foresight\'s two-inspector CMI standard led by Christopher Boykin. You get calibrated thermal and 4K drone scans, a same-day digital report with our Digital Repair Request Builder, and up to $35,000 in combined protection.' },
+        { q: 'What are the two possibilities when hiring a home inspector in Georgia?', a: 'Because Georgia doesn\'t license home inspectors, buyers face two very different paths. Path A is an unvetted solo inspector working 4+ hours alone, skipping thermal scans, taking 48 to 72 hours on the report, and offering $0 warranty. Path B is Foresight\'s two-inspector CMI standard led by Christopher Boykin. You get calibrated thermal and 4K aerial scans, a same-day digital report with our Digital Repair Request Builder, and up to $35,000 in combined protection.' },
       ],
     },
     {
       category: 'Service Areas & Specialties',
       questions: [
         { q: 'What areas do you serve?', a: '87 cities across 20 Metro Atlanta counties including Fulton, DeKalb, Gwinnett, Cobb, Forsyth, Clayton, Henry, and Rockdale counties.' },
-        { q: 'Do you inspect luxury and estate homes?', a: 'Yes, our Estate & Luxury Tier includes extended 4+ hour evaluation, CMI-led team, full drone scanning, and a private strategy call.' },
+        { q: 'Do you inspect luxury and estate homes?', a: 'Yes, our Estate & Luxury Tier includes extended 4+ hour evaluation, CMI-led team, full aerial scanning, and a private strategy call.' },
         { q: 'What add-on services do you offer?', a: 'We coordinate HD sewer scope camera inspections, 48-hour continuous radon testing, pool and spa checks, Official Georgia Termite / WDO inspections, and certified mold air-quality lab tests. We also handle DeKalb Low-Flow certificates and itemized contractor repair cost estimates. Call (678) 480-2110 for a quote on any specialty service.' },
         { q: 'Do you offer free utility setup?', a: 'Yes, complimentary Utilities Plus concierge sets up all utilities (power, gas, water, internet, security) at competitive local market rates.' },
       ],

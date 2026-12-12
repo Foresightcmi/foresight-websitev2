@@ -11,7 +11,7 @@ Most buyers wake up at 3:00 AM wondering if a musty hallway odor, a stair-step b
 Included at $0 extra charge on every full residential inspection:
 • Two Certified Inspectors working in parallel (dedicated structural + mechanical focus, zero solo fatigue)
 • Free Calibrated Infrared Thermal Moisture Imaging
-• Free 4K Aerial Drone Roof Photography (weather and airspace permitting)
+• Free 4K Aerial Roof Photography (weather and airspace permitting)
 • Same-Day Interactive Digital Report + 1-Click Digital Repair Request Builder
 • $35,000 Combined Protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee)
 
@@ -25,7 +25,7 @@ Match any house-showing symptom free at https://www.fhinspectionsatl.com/homebuy
 
   gbpQaQuestion: `What free tools and protections are included with a Foresight Home Inspection in Metro Atlanta, and what does an inspection cost?`,
 
-  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400 (with auxiliary Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K drone roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Symptom Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
+  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400 (with auxiliary Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Symptom Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
 
   carouselCaption: `Touring homes in Metro Atlanta this week? Save this before your Georgia due diligence clock starts ticking.
 
@@ -36,7 +36,7 @@ At Foresight Home Inspections, LLC, Certified Master Inspector Christopher Boyki
 Included at $0 extra charge on full residential inspections:
 ✅ Two Certified Inspectors on Site (zero solo fatigue)
 ✅ Free Calibrated Infrared Thermal Imaging
-✅ Free 4K Aerial Drone Roof Photography
+✅ Free 4K Aerial Roof Photography
 ✅ Same-Day Interactive Digital Report + Digital Repair Request Builder
 ✅ $35,000 Combined Warranty & Guarantee Protection ($0 deductible)
 
@@ -56,7 +56,7 @@ To help buyers and licensed Georgia Realtors move from uncertainty to clean Geor
 • Free Metro Atlanta Repair Credit Calculator: https://www.fhinspectionsatl.com/repair-credit-calculator
 • Free Post-Closing 4-Season Homeowner Care Hub: https://www.fhinspectionsatl.com/homeowner-care
 
-Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $400) dispatches Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K drone roof scans, and $35,000 in combined protection—plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
+Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $400) dispatches Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K aerial roof scans, and $35,000 in combined protection—plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
 
 Instant 24/7 scheduling: https://www.fhinspectionsatl.com/quote | Direct Desk: (678) 480-2110 (Sunday By Appointment Only)`,
 
@@ -64,7 +64,7 @@ Instant 24/7 scheduling: https://www.fhinspectionsatl.com/quote | Direct Desk: (
 
   reelCaption: `Saw a fresh square of white ceiling paint or smelled a musty closet at an Atlanta house showing? Do not guess during a 7-day Georgia due diligence window.
 
-Foresight Home Inspections sends Two Certified Inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) to every residential property—including Free Calibrated Infrared Thermal Scans, Free 4K Aerial Drone Roof Photography, Same-Day Interactive Reports, and $35,000 Combined Protection ($0 deductible).
+Foresight Home Inspections sends Two Certified Inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) to every residential property—including Free Calibrated Infrared Thermal Scans, Free 4K Aerial Roof Photography, Same-Day Interactive Reports, and $35,000 Combined Protection ($0 deductible).
 
 Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $400 (Auxiliary Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote).
 
@@ -96,7 +96,7 @@ const SLIDES = [
   { num: 1, url: '/social/omnichannel-pack/slide_1.png', label: 'Slide 1 — 3:00 AM Hook' },
   { num: 2, url: '/social/omnichannel-pack/slide_2.png', label: 'Slide 2 — Moisture & Brick' },
   { num: 3, url: '/social/omnichannel-pack/slide_3.png', label: 'Slide 3 — Paint, Pipes & Panels' },
-  { num: 4, url: '/social/omnichannel-pack/slide_4.png', label: 'Slide 4 — 2-CMI + 4K Drone' },
+  { num: 4, url: '/social/omnichannel-pack/slide_4.png', label: 'Slide 4 — 2-CMI + 4K Aerial' },
   { num: 5, url: '/social/omnichannel-pack/slide_5.png', label: 'Slide 5 — Rates & Free Tool' }
 ];
 

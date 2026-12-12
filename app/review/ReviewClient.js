@@ -538,7 +538,7 @@ export default function ReviewClient() {
             Why Honest Client Reviews Matter in Metro Atlanta
           </h2>
           <p style={{ marginTop: 0, marginBottom: '0.85rem' }}>
-            Georgia doesn&apos;t license home inspectors, so real reviews matter when local families compare names on a list. Your feedback shows buyers what a Certified Master Inspector two-inspector team looks like in the field. Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads every residential inspection with two certified inspectors on site. We include calibrated infrared thermal camera scans, 4K roof drone photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee).
+            Georgia doesn&apos;t license home inspectors, so real reviews matter when local families compare names on a list. Your feedback shows buyers what a Certified Master Inspector two-inspector team looks like in the field. Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads every residential inspection with two certified inspectors on site. We include calibrated infrared thermal camera scans, 4K aerial roof photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus the $25,000 InterNACHI Honor Guarantee).
           </p>
           <p style={{ margin: 0 }}>
             Got a follow-up question on your report, seasonal upkeep, or your 11-Month Builder Warranty window? Call us anytime at{' '}

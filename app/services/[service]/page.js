@@ -18,12 +18,12 @@ const SERVICE_MAP = {
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
     metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
-    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty.',
+    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K aerial scans & $35,000 warranty.',
     description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
-      'Aerial camera drone roof scanning for high or steep roofs',
+      'Aerial camera aerial roof scanning for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -34,12 +34,12 @@ const SERVICE_MAP = {
     icon: '01',
     headline: 'Full Home Inspection Services & Certified Home Inspectors Across Metro Atlanta',
     metaTitle: '4.8★ Home Inspection Services Atlanta GA | From $345',
-    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K drones & $35,000 warranty.',
+    metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K aerial scans & $35,000 warranty.',
     description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
-      'Aerial camera drone roof scanning for high or steep roofs',
+      'Aerial camera aerial roof scanning for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -233,11 +233,11 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
-    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | ASTM PCA',
-    metaDescription: '4.8★ Commercial property inspections and ASTM E2018 Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
-    description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) under ASTM E2018-15 (the national standard for commercial building checks). Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.',
+    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | Commercial PCA',
+    metaDescription: '4.8★ Commercial property inspections and Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
+    description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.',
     included: [
-      'ASTM E2018-15 compliant Property Condition Assessment (PCA) & Baseline Report',
+      'compliant Property Condition Assessment (PCA) & Baseline Report',
       'Evaluation of commercial roof membranes, rooftop HVAC package units, and 3-phase electrical switchgear',
       'Immediate life-safety repair vs. 1-to-5 year capital replacement reserve cost tables',
       'ADA Title III accessibility compliance checklist and building envelope moisture diagnostics',
@@ -347,7 +347,7 @@ export default async function ServiceHubPage({ params }) {
     },
     {
       q: `How fast do I receive the ${serviceData.name} report?`,
-      a: `All digital inspection reports are delivered within 24 hours (often the same evening). Reports include high-definition photos, thermal scans, drone imagery, and 1-click repair request list builders.`
+      a: `All digital inspection reports are delivered within 24 hours (often the same evening). Reports include high-definition photos, thermal scans, aerial imagery, and 1-click repair request list builders.`
     },
     {
       q: `What warranties are included with ${serviceData.name}?`,
@@ -364,12 +364,12 @@ export default async function ServiceHubPage({ params }) {
   const complexFanOutFaq = canonicalService === 'commercial-property-inspection'
     ? {
         q: 'What is included in commercial real estate due diligence inspection services across Georgia, and how fast do SBA buyers receive capital reserve tables?',
-        a: 'Our ASTM E2018-15 (commercial building assessment) reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal drone, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
+        a: 'Our (commercial building assessment) reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal aerial, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
       }
     : canonicalService === '11-month-warranty-inspection'
     ? {
         q: 'When should Georgia new construction homeowners book an eleven-month builder warranty inspection, and how is the report formatted for builder portals?',
-        a: 'Book during Month 10 or early Month 11 so you have 2 to 4 weeks before Day 365 to submit findings to your builder portal. Starting From $345 (Condos From $295), two certified inspectors check attic trusses, roof flashing via 4K drone, HVAC airflow, crawlspace or slab moisture, and hidden insulation gaps with thermal cameras. You get a photo-backed punch list within 24 hours.'
+        a: 'Book during Month 10 or early Month 11 so you have 2 to 4 weeks before Day 365 to submit findings to your builder portal. Starting From $345 (Condos From $295), two certified inspectors check attic trusses, roof flashing via 4K aerial imaging, HVAC airflow, crawlspace or slab moisture, and hidden insulation gaps with thermal cameras. You get a photo-backed punch list within 24 hours.'
       }
     : {
         q: `How do I combine ${serviceData.name.toLowerCase()} with other due diligence checks during a tight Georgia inspection contingency window?`,
@@ -564,7 +564,7 @@ export default async function ServiceHubPage({ params }) {
               ) : canonicalService === 'mold-testing' ? (
                 <>Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call <strong>(678) 480-2110</strong> for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
-                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors follow ASTM E2018-15 to review flat roofs by thermal drone, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
+                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors follow to review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
                 <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a townhome. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
               ) : canonicalService === 'pre-drywall-inspection' ? (
@@ -677,13 +677,13 @@ export default async function ServiceHubPage({ params }) {
               <div style={{ background: '#0F172A', color: '#FFFFFF', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(212,175,55,0.35)' }}>
                 <div style={{ fontSize: '0.8rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Foresight 2-Inspector Team</div>
                 <p style={{ margin: 0, fontSize: '0.92rem', color: '#E2E8F0', lineHeight: 1.55 }}>
-                  Two certified inspectors divide structural and mechanical checks in parallel with calibrated infrared thermal scans and 4K drone roof views included.
+                  Two certified inspectors divide structural and mechanical checks in parallel with calibrated infrared thermal scans and 4K aerial roof views included.
                 </p>
               </div>
               <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
                 <div style={{ fontSize: '0.8rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Typical Solo Inspector</div>
                 <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.55 }}>
-                  One inspector covers every system alone, often charging extra fees for thermal cameras or skipping steep roof elevations without a drone.
+                  One inspector covers every system alone, often charging extra fees for thermal cameras or skipping steep roof elevations without aerial imaging.
                 </p>
               </div>
               <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
@@ -713,7 +713,7 @@ export default async function ServiceHubPage({ params }) {
                     <td style={{ padding: '0.55rem 0.9rem', color: '#475569' }}>1 Solo Inspector</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #E2E8F0', background: '#F8FAFC' }}>
-                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Infrared Thermal &amp; 4K Drone</td>
+                    <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Infrared Thermal &amp; 4K Aerial</td>
                     <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803D' }}>
                       {serviceData.price === 'Call for Quote' ? 'Included on Full Home Inspections ($0 Upsell)' : 'Included Free ($0 Upsell)'}
                     </td>

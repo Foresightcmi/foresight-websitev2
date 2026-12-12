@@ -200,7 +200,7 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
   // 0c. Price difference objection ($25 or $50 cheaper elsewhere)
   if (matchesAny(['25', '50', 'cheaper', 'difference', 'another company', 'other company', 'another inspector', 'other inspector', 'save money', 'lower price', 'better price'])) {
     return {
-      text: "Picking a solo inspector to save 25 or 50 dollars can backfire fast. One inspector working alone for 4 hours gets tired, offers no warranty, and often charges extra for thermal cameras. Missing one 8,000 dollar roof leak or HVAC issue wipes out that small savings. We send two certified inspectors, include thermal and drone scans, and back you with up to 35,000 dollars in combined protection. Want me to run your exact quote?",
+      text: "Picking a solo inspector to save 25 or 50 dollars can backfire fast. One inspector working alone for 4 hours gets tired, offers no warranty, and often charges extra for thermal cameras. Missing one 8,000 dollar roof leak or HVAC issue wipes out that small savings. We send two certified inspectors, include thermal and aerial scans, and back you with up to 35,000 dollars in combined protection. Want me to run your exact quote?",
       preAudio: '/audio/receptionist-competitors.mp3'
     };
   }
@@ -216,12 +216,12 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
         ? ` including ${currentQuote.addonBreakdown.map(a => `${a.name} (${a.price})`).join(' and ')}` 
         : '';
       return {
-        text: `For your ${sqftStr}${propStr}${foundStr}, your exact fee is ${currentQuote.total} dollars with our two-inspector CMI team${addonsStr}. That includes calibrated infrared thermal scans, 4K drone roof photos, and up to 35,000 dollars in combined protection. The 50 percent deposit is ${deposit} dollars once we confirm. Would morning or afternoon work better?`,
+        text: `For your ${sqftStr}${propStr}${foundStr}, your exact fee is ${currentQuote.total} dollars with our two-inspector CMI team${addonsStr}. That includes calibrated infrared thermal scans, 4K aerial roof photos, and up to 35,000 dollars in combined protection. The 50 percent deposit is ${deposit} dollars once we confirm. Would morning or afternoon work better?`,
         preAudio: null
       };
     }
     return {
-      text: "Single-family inspections start From 345 dollars and condos From 295 dollars with two certified inspectors, free infrared thermal scans, and 4K roof drones included. What's the address or square footage so I can give you your exact flat rate?",
+      text: "Single-family inspections start From 345 dollars and condos From 295 dollars with two certified inspectors, free infrared thermal scans, and 4K aerial roofs included. What's the address or square footage so I can give you your exact flat rate?",
       preAudio: '/audio/receptionist-pricing.mp3'
     };
   }
@@ -253,7 +253,7 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
   // 2. Comprehensive Home Evaluation Process (Top-to-Bottom InterNACHI SOP)
   if (matchesAny(['process', 'evaluate', 'evaluation', 'how do you inspect', 'how you inspect', 'what do you inspect', 'what is inspected', 'what do you check', 'sop', 'standard', 'steps', 'procedure', 'how does it work'])) {
     return {
-      text: "We inspect the house top to bottom under InterNACHI standards. That covers the roof with 4K drones, attics, electrical panels, plumbing lines, HVAC splits, and foundations. We also include free infrared thermal scans to spot hidden leaks. Two certified inspectors split the work in parallel and deliver your report within 24 hours. What home are you looking at?",
+      text: "We inspect the house top to bottom under InterNACHI standards. That covers the roof with 4K aerial scans, attics, electrical panels, plumbing lines, HVAC splits, and foundations. We also include free infrared thermal scans to spot hidden leaks. Two certified inspectors split the work in parallel and deliver your report within 24 hours. What home are you looking at?",
       preAudio: '/audio/receptionist-process.mp3'
     };
   }
@@ -449,7 +449,7 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
   // Competitor & Franchise Comparison
   if (matchesAny(['compare', 'competitor', 'competitors', 'franchise', 'franchises', 'bpg', 'home-probe', 'inspect-all', 'pillar to post', 'why foresight', 'why choose you'])) {
     return {
-      text: "National franchises often charge 450 to 575 dollars and send whichever junior tech is next in line. Solo discount inspectors work 4 hours alone with zero warranty. Foresight sends two certified inspectors led by a Certified Master Inspector, free thermal and drone scans, and 35,000 dollars in combined protection starting From 345 dollars. Want a quick quote or open dates?",
+      text: "National franchises often charge 450 to 575 dollars and send whichever junior tech is next in line. Solo discount inspectors work 4 hours alone with zero warranty. Foresight sends two certified inspectors led by a Certified Master Inspector, free thermal and aerial scans, and 35,000 dollars in combined protection starting From 345 dollars. Want a quick quote or open dates?",
       preAudio: '/audio/receptionist-competitors.mp3'
     };
   }
@@ -504,7 +504,7 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
 
   if (matchesAny(['thermal', 'infrared', 'drone', 'drones', 'camera'])) {
     return {
-      text: "Yes. We include calibrated infrared thermal imaging and 4K roof drone scans free on every full inspection. Would you like to check our upcoming schedule?",
+      text: "Yes. We include calibrated infrared thermal imaging and 4K aerial roof scans free on every full inspection. Would you like to check our upcoming schedule?",
       preAudio: '/audio/receptionist-drone-thermal.mp3'
     };
   }
@@ -540,7 +540,7 @@ function generateChrisDialogueTurn(messages, lastUserMessage, currentQuote = nul
   // Roof & Attic Diagnostic Advice (InterNACHI SOP)
   if (matchesAny(['roof', 'roofs', 'shingle', 'shingles', 'chimney', 'gutter', 'gutters', 'attic', 'soffit', 'fascia'])) {
     return {
-      text: "Your roof is your home's main shield. We check shingles, flashings, pipe boots, and chimneys, using a 4K drone on steep roofs at zero extra cost. We also check attic insulation, ventilation, and roof decking. Want to check our open dates?",
+      text: "Your roof is your home's main shield. We check shingles, flashings, pipe boots, and chimneys, using 4K aerial imaging on steep roofs at zero extra cost. We also check attic insulation, ventilation, and roof decking. Want to check our open dates?",
       preAudio: null
     };
   }
@@ -625,7 +625,7 @@ export async function POST(request) {
           addonsRequested: quoteResult.addonBreakdown.map((a) => a.name),
           sanitizedTopic: lastUserMessage,
         });
-        const speechResponse = `For a ${quoteResult.sqft.toLocaleString()} square foot ${quoteResult.propertyType === 'condo' ? 'condo' : 'home'}${quoteResult.foundation === 'crawlspace' ? ' with a crawlspace' : quoteResult.foundation === 'basement' ? ' with a basement' : ''}, your base fee is ${quoteResult.total} dollars with our two-inspector CMI team.${quoteResult.addonBreakdown.length > 0 ? ` Auxiliary ${quoteResult.addonBreakdown.map(a => a.name).join(' and ')} services are quoted directly at 678-480-2110.` : ''} Drone roof scans and calibrated infrared thermal imaging come free. You'll pay the 50 percent deposit of ${deposit} dollars and sign after our office confirms your time. Would morning or afternoon work better?`;
+        const speechResponse = `For a ${quoteResult.sqft.toLocaleString()} square foot ${quoteResult.propertyType === 'condo' ? 'condo' : 'home'}${quoteResult.foundation === 'crawlspace' ? ' with a crawlspace' : quoteResult.foundation === 'basement' ? ' with a basement' : ''}, your base fee is ${quoteResult.total} dollars with our two-inspector CMI team.${quoteResult.addonBreakdown.length > 0 ? ` Auxiliary ${quoteResult.addonBreakdown.map(a => a.name).join(' and ')} services are quoted directly at 678-480-2110.` : ''} Aerial roof scans and calibrated infrared thermal imaging come free. You'll pay the 50 percent deposit of ${deposit} dollars and sign after our office confirms your time. Would morning or afternoon work better?`;
 
         const audio = (await synthesizeHumanVoice(speechResponse, voiceName, 'receptionist')) || '/audio/receptionist-pricing.mp3';
         return NextResponse.json({

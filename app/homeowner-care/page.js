@@ -86,7 +86,7 @@ const HOMEOWNER_FAQS = [
   },
   {
     q: 'When should new-build homeowners schedule an 11-Month Builder Warranty Inspection?',
-    a: 'Book your Month-11 Builder Warranty Inspection in Month 10 or early Month 11, about 2 to 4 weeks before your 365-day builder warranty ends. Starting From $345 for single-family homes (From $295 condos/townhomes), our two inspectors give you a photo punch list with thermal and 4K drone scans.',
+    a: 'Book your Month-11 Builder Warranty Inspection in Month 10 or early Month 11, about 2 to 4 weeks before your 365-day builder warranty ends. Starting From $345 for single-family homes (From $295 condos/townhomes), our two inspectors give you a photo punch list with thermal and 4K aerial scans.',
   },
   {
     q: 'Why does crawlspace humidity below 60% matter so much in Metro Atlanta?',

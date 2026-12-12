@@ -121,7 +121,7 @@ export default function TrueValueComparison() {
                 {/* Row 3 */}
                 <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.08)' }}>
                   <td style={{ padding: '1.15rem 1.5rem', fontWeight: 600, color: '#FFFFFF' }}>
-                    4K Aerial Drone Roof Scan
+                    4K Aerial Roof Scan
                   </td>
                   <td style={{ padding: '1.15rem 1.5rem', color: '#CBD5E1' }}>
                     <span style={{ color: '#EF4444', marginRight: '0.4rem', fontWeight: 800 }}>✗</span> +$75 to +$125 Extra <span style={{ fontSize: '0.85rem', color: '#94A3B8' }}>(or ground binoculars only)</span>

@@ -48,7 +48,7 @@ const BUYER_FAQS = [
   },
   {
     q: 'Should I worry about one freshly painted patch on a ceiling or near a chimney?',
-    a: 'Yes, it\'s worth checking. Over 80% of Georgia roof leaks start at chimney flashings, rubber plumbing boots, roof valleys, or attic HVAC drain pans. Fresh paint often hides active moisture that our calibrated infrared thermal cameras and 4K drones find without cutting drywall.',
+    a: 'Yes, it\'s worth checking. Over 80% of Georgia roof leaks start at chimney flashings, rubber plumbing boots, roof valleys, or attic HVAC drain pans. Fresh paint often hides active moisture that our calibrated infrared thermal cameras and 4K aerial scans find without cutting drywall.',
   },
   {
     q: 'Does a brand-new house still need an independent inspection if the county passed code?',

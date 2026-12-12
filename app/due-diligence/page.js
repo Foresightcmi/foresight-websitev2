@@ -58,7 +58,7 @@ const dueDiligenceFaqSchema = {
       name: 'When will I receive my digital inspection report?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'You\'ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal camera scans, 4K drone roof photos, and our Digital Repair Request Builder.',
+        text: 'You\'ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal camera scans, 4K aerial roof photos, and our Digital Repair Request Builder.',
       },
     },
     {
@@ -193,7 +193,7 @@ export default function DueDiligencePage() {
                 Same-Day Digital Report Delivery
               </h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.6, flexGrow: 1 }}>
-                You&apos;ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal scans, 4K drone photos, and our Digital Repair Request Builder.
+                You&apos;ll get your interactive digital report within 24 hours, and usually the same evening. It includes HD photos, calibrated infrared thermal scans, 4K aerial photos, and our Digital Repair Request Builder.
               </p>
             </div>
 
@@ -237,7 +237,7 @@ export default function DueDiligencePage() {
                   <div>
                     <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem' }}>Day 2–3: Dual-Inspector Diagnostic Evaluation</h3>
                     <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      Two certified inspectors evaluate structure, electrical, HVAC, plumbing, roof, and foundation with dedicated parallel coverage with infrared thermal and drones.
+                      Two certified inspectors evaluate structure, electrical, HVAC, plumbing, roof, and foundation with dedicated parallel coverage with infrared thermal and aerial scans.
                     </p>
                   </div>
                 </div>

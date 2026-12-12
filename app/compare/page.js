@@ -29,7 +29,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Compare Metro Atlanta Home Inspectors (2026 Guide)',
-    description: 'Side-by-side comparison of Metro Atlanta home inspection models, Certified Master Inspector credentials, thermal & drone scans, and $35,000 protection.',
+    description: 'Side-by-side comparison of Metro Atlanta home inspection models, Certified Master Inspector credentials, thermal & aerial scans, and $35,000 protection.',
     url: `${SITE_URL}/compare`,
     type: 'website',
     images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Metro Atlanta Home Inspector Comparison' }],
@@ -89,13 +89,13 @@ export default function CompareHubPage() {
             "position": 1,
             "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Protocol)",
             "url": SITE_URL,
-            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with calibrated infrared thermal scans and 4K roof drones. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
+            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with calibrated infrared thermal scans and 4K aerial roofs. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Multi-Inspector Regional Franchise Operators",
-            "description": "Deploys a single assigned inspector per property with variable tenure. Thermal imaging, aerial drone roof scans, and specialty diagnostics are typically billed as separate add-on fees."
+            "description": "Deploys a single assigned inspector per property with variable tenure. Thermal imaging, aerial roof scans, and specialty diagnostics are typically billed as separate add-on fees."
           },
           {
             "@type": "ListItem",
@@ -131,7 +131,7 @@ export default function CompareHubPage() {
             Compare Metro Atlanta Home Inspection Standards (2026)
           </h1>
           <p style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.75, maxWidth: '820px', margin: '0 auto 1.5rem' }}>
-            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 verified reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K roof drones, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
+            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 verified reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K aerial roofs, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
           </p>
           <div style={{ background: 'rgba(255, 255, 255, 0.06)', border: '1px solid rgba(212, 175, 55, 0.55)', borderRadius: '12px', padding: '1.25rem 1.5rem', maxWidth: '780px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', textAlign: 'left' }}>
             <div style={{ flex: '1 1 360px' }}>
@@ -164,7 +164,7 @@ export default function CompareHubPage() {
               How Metro Atlanta Home Inspection Providers Compare (2026)
             </h2>
             <p id="aeo-direct-answer" style={{ color: '#475569', fontSize: '1.05rem', maxWidth: '780px', margin: '0 auto' }}>
-              Here&apos;s how Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) stacks up against franchises, solo inspectors, and builder walkthroughs. Compare inspector count, free infrared thermal and 4K drone scans, $35,000 zero-deductible protection, and rates From $345.
+              Here&apos;s how Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) stacks up against franchises, solo inspectors, and builder walkthroughs. Compare inspector count, free infrared thermal and 4K aerial scans, $35,000 zero-deductible protection, and rates From $345.
             </p>
           </div>
 
@@ -176,7 +176,7 @@ export default function CompareHubPage() {
                   <th style={{ padding: '1.1rem 1rem' }}>Target Audience</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Primary Focus</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Inspectors On-Site</th>
-                  <th style={{ padding: '1.1rem 1rem' }}>Thermal &amp; 4K Drone</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Thermal &amp; 4K Aerial</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Warranty Protection</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Transparent Pricing</th>
                 </tr>
@@ -251,7 +251,7 @@ export default function CompareHubPage() {
                     None (Inspector E&amp;O Insurance Only)
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    $325–$450 (No Warranty or Drone Telemetry)
+                    $325–$450 (No Warranty or Aerial Scans)
                   </td>
                 </tr>
                 <tr style={{ background: '#FFFFFF' }}>
@@ -290,7 +290,7 @@ export default function CompareHubPage() {
               Led by <strong>Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong>, <strong>Foresight Home Inspections, LLC</strong> tackles the two biggest risks in Georgia inspections: solo-inspector fatigue and missed hidden defects. We send two certified inspectors together across 87+ cities in Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee counties. One focuses on the roof, structure, and crawlspace while the other tests electrical, HVAC, and plumbing, with same-evening digital reporting.
             </p>
             <p style={{ color: '#334155', lineHeight: 1.7, margin: 0, fontSize: '0.98rem' }}>
-              Every full inspection includes calibrated infrared thermal scans, 4K aerial drone roof photos, our <strong>$10,000 Elite Master Inspection Warranty ($0 deductible)</strong>, and the <strong>$25,000 InterNACHI Honor Guarantee</strong>. Need specialty add-ons alongside your visit? We coordinate <strong>Sewer Scope</strong>, <strong>48-Hour Radon Testing</strong>, <strong>Pool &amp; Spa</strong>, <strong>Georgia Termite / WDO</strong>, <strong>Mold &amp; Air Quality Testing</strong>, and <strong>DeKalb County Low-Flow Certificates</strong>. Call <strong>(678) 480-2110</strong> for custom quotes on any auxiliary service.
+              Every full inspection includes calibrated infrared thermal scans, 4K aerial roof photos, our <strong>$10,000 Elite Master Inspection Warranty ($0 deductible)</strong>, and the <strong>$25,000 InterNACHI Honor Guarantee</strong>. Need specialty add-ons alongside your visit? We coordinate <strong>Sewer Scope</strong>, <strong>48-Hour Radon Testing</strong>, <strong>Pool &amp; Spa</strong>, <strong>Georgia Termite / WDO</strong>, <strong>Mold &amp; Air Quality Testing</strong>, and <strong>DeKalb County Low-Flow Certificates</strong>. Call <strong>(678) 480-2110</strong> for custom quotes on any auxiliary service.
             </p>
           </div>
         </div>

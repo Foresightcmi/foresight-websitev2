@@ -509,7 +509,7 @@ export default function QuoteClient({ showValueComparison = true }) {
             Instant Home Inspection Fee Calculator
           </h1>
           <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0.5rem auto 0', fontSize: '1rem', lineHeight: 1.5 }}>
-            See your exact inspection price in about 30 seconds before you lock in a due-diligence slot. Every primary inspection includes two certified inspectors, calibrated infrared thermal scans, 4K drone roof photos, and $35,000 in combined protection.
+            See your exact inspection price in about 30 seconds before you lock in a due-diligence slot. Every primary inspection includes two certified inspectors, calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection.
           </p>
         </div>
 
@@ -935,7 +935,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                     </span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: 'var(--color-gray-mid)' }}>High-Resolution Aerial Drone Scan</span>
+                    <span style={{ color: 'var(--color-gray-mid)' }}>High-Resolution Aerial Roof Scan</span>
                     <span style={{ fontWeight: 600, color: '#34d399' }}>
                       <span style={{ textDecoration: 'line-through', color: '#94A3B8', marginRight: '0.5rem', fontSize: '0.8rem' }}>$125</span> FREE
                     </span>
@@ -964,7 +964,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   border: '1px solid rgba(211, 47, 47, 0.3)',
                   fontWeight: 600
                 }}>
-                  $724 in thermal, drone, warranty, and utility setup value included at $0 extra cost.
+                  $724 in thermal, aerial, warranty, and utility setup value included at $0 extra cost.
                 </div>
 
                 {(propertyType === 'single-family' && serviceType !== 'str' && (foundation === 'crawlspace' || foundation === 'basement')) || (serviceType !== 'str' && ageTier === 'over-50') ? (

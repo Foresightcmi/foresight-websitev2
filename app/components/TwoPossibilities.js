@@ -102,7 +102,7 @@ export default function TwoPossibilities() {
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: '#22C55E', fontWeight: 800, fontSize: '1.1rem', lineHeight: 1 }}>✓</span>
                   <div>
-                    <strong style={{ color: '#FFFFFF' }}>Calibrated Infrared Thermal &amp; 4K Drone Included:</strong> Infrared thermal cameras spot hidden leaks, missing insulation, and hot breakers. 4K drones inspect steep roofs and chimney flashings safely at no extra charge.
+                    <strong style={{ color: '#FFFFFF' }}>Calibrated Infrared Thermal &amp; 4K Aerial Included:</strong> Infrared thermal cameras spot hidden leaks, missing insulation, and hot breakers. 4K aerial scans inspect steep roofs and chimney flashings safely at no extra charge.
                   </div>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>

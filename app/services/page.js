@@ -8,7 +8,7 @@ export const metadata = {
   title: {
     absolute: 'Home Inspection Services Atlanta | Pricing From $295',
   },
-  description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
+  description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K aerial scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
   keywords: [
     'home inspection services Atlanta',
     'home inspection pricing Georgia 2026',
@@ -36,7 +36,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Home Inspection Services Atlanta | Pricing From $295',
-    description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K drone scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
+    description: 'Compare Atlanta home inspection pricing. 2-inspector team, free thermal & 4K aerial scans. Homes from $345, condos $295. Up to $35,000 warranty included.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -47,8 +47,8 @@ export default function Services() {
       title: 'Estate & Luxury Home Inspection',
       price: 'Custom Quote',
       priceNote: 'Popular for $750k+ Estates & Custom Builds',
-      description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial drone scans, thermal imaging, and a 1-on-1 post-report call.',
-      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial drone roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
+      description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial scans, thermal imaging, and a 1-on-1 post-report call.',
+      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
       image: '/images/drone-2.png',
       slug: 'what-does-home-inspector-look-for-buying-house',
       serviceSlug: 'buyer-inspection'
@@ -374,7 +374,7 @@ export default function Services() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Foresight Home Inspection Services Package",
-    "description": "Comprehensive two-inspector home inspections across Metro Atlanta led by Certified Master Inspector Christopher Boykin. Includes infrared thermal imaging, aerial drone scans, and $10,000 warranty.",
+    "description": "Comprehensive two-inspector home inspections across Metro Atlanta led by Certified Master Inspector Christopher Boykin. Includes infrared thermal imaging, aerial scans, and $10,000 warranty.",
     "image": [
       "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
       "https://www.fhinspectionsatl.com/images/luxury-home.jpg",
@@ -447,7 +447,7 @@ export default function Services() {
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Single-Family Buyer / Pre-Listing / 11-Month Warranty</td>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $345</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Free Infrared Thermal + Free 4K Drone + $35,000 Protection</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Free Infrared Thermal + Free 4K Aerial + $35,000 Protection</td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Phase 1 Pre-Drywall Framing Inspection</td>
@@ -457,7 +457,7 @@ export default function Services() {
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>New Construction Final Walkthrough</td>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $400</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Thermal + 4K Drone + Up to $35,000 Protection</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Thermal + 4K Aerial + Up to $35,000 Protection</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Specialty Add-Ons: Radon, Sewer Scope, Mold/IAQ, WDO, Pool &amp; Commercial</td>
@@ -549,7 +549,7 @@ export default function Services() {
                   <td style={{ padding: '1rem 1.5rem', textAlign: 'center', fontWeight: 700, color: '#34d399', borderLeft: '1px solid var(--color-gray-light)', background: 'rgba(211, 47, 47, 0.05)' }}>✓ Included Free</td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--color-gray-light)' }}>
-                  <td style={{ padding: '1rem 1.5rem', fontWeight: 600, color: 'var(--color-dark)' }}>Aerial Drone Roof Scan</td>
+                  <td style={{ padding: '1rem 1.5rem', fontWeight: 600, color: 'var(--color-dark)' }}>Aerial Roof Scan</td>
                   <td style={{ padding: '1rem 1.5rem', textAlign: 'center', color: 'var(--color-gray-dark)', borderLeft: '1px solid var(--color-gray-light)' }}>Rarely Offered</td>
                   <td style={{ padding: '1rem 1.5rem', textAlign: 'center', fontWeight: 700, color: '#34d399', borderLeft: '1px solid var(--color-gray-light)', background: 'rgba(211, 47, 47, 0.05)' }}>✓ Included Free</td>
                 </tr>
@@ -715,15 +715,15 @@ export default function Services() {
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
                   src="/images/drone-remote.png"
-                  alt="High-resolution aerial drone operator remote controller with telemetry screen"
+                  alt="High-resolution aerial operator remote controller with telemetry screen"
                   fill
                   style={{ objectFit: 'cover' }}
                 />
               </div>
               <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
+                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Imaging</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We use specialized camera drones to capture clear photos of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on safely.
+                  We use specialized aerial cameras to capture clear photos of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on safely.
                 </p>
               </div>
             </div>
@@ -862,7 +862,7 @@ export default function Services() {
             <span className="badge" style={{ marginBottom: '0.75rem' }}>87+ Metro Atlanta Cities Served</span>
             <h2>Popular Metro Atlanta Inspection Locations</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '720px', margin: '0.75rem auto 0' }}>
-              Compare 2-inspector availability, thermal &amp; 4K drone coverage, and transparent starting rates across high-demand Georgia communities.
+              Compare 2-inspector availability, thermal &amp; 4K aerial coverage, and transparent starting rates across high-demand Georgia communities.
             </p>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', justifyContent: 'center', marginBottom: '1.75rem' }}>

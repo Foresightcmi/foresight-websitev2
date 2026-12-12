@@ -108,7 +108,7 @@
     "slug": "new-construction-inspection",
     "name": "New Construction Inspection",
     "metaTitle": "4.8★ New Construction Inspection {city} | From $400",
-    "metaDescription": "4.8★ Certified new construction & new home final inspections in {city}, GA from $400. 2 inspectors, free thermal & 4K drone scans + $35,000 warranty.",
+    "metaDescription": "4.8★ Certified new construction & new home final inspections in {city}, GA from $400. 2 inspectors, free thermal & 4K aerial scans + $35,000 warranty.",
     "price": "From $400",
     "priceDetails": "New construction inspections From $400 based on square footage (Pre-Drywall From $275)",
     "icon": "🏗️",
@@ -116,7 +116,7 @@
     "heroSub": "Don't assume a brand-new home has zero defects. Municipal inspectors often spend only 15 minutes on site, while our two-inspector team gives your {city} build a full evaluation.",
     "overview": "Rushed building schedules, subcontractor turnover, and supply chain substitutions mean even custom brand-new homes in {city} frequently have major concealed defects. From missing attic insulation and improperly wired subpanels to unsealed roof flashings and reversed HVAC ducting, our independent two-inspector team evaluates every system in your new {city} build before final closing.",
     "standards": "Full multi-system evaluation covering structural framing, roof coverings, electrical subpanels, plumbing roughs, HVAC airflow balance, insulation depth, and exterior drainage against IRC and Georgia Residential Energy Code guidelines.",
-    "equipment": "Calibrated infrared cameras, aerial inspection drones, circuit load testers, laser levels, and digital moisture meters.",
+    "equipment": "Calibrated infrared cameras, aerial inspection aerial scans, circuit load testers, laser levels, and digital moisture meters.",
     "faqs": [
       {
         "q": "Doesn't the city inspector in {city} inspect my new home?",
@@ -178,7 +178,7 @@
     "slug": "pre-listing-inspection",
     "name": "Pre-Listing Seller Inspection",
     "metaTitle": "4.8★ Pre-Listing Inspection {city}, GA | From $345",
-    "metaDescription": "4.8★ Pre-listing home inspections & seller checklist in {city}, GA From $345 (Condos From $295). 2 certified inspectors, free thermal & 4K drone scans. Close faster.",
+    "metaDescription": "4.8★ Pre-listing home inspections & seller checklist in {city}, GA From $345 (Condos From $295). 2 certified inspectors, free thermal & 4K aerial scans. Close faster.",
     "price": "From $345",
     "priceDetails": "Condos From $295 | Single Family Homes From $345",
     "icon": "📋",
@@ -186,7 +186,7 @@
     "heroSub": "Avoid last-minute surprises during buyer due diligence. Inspect your {city} home before listing so you can fix or disclose issues on your own terms.",
     "overview": "When a buyer's inspector finds unexpected major defects in {city}, negotiations stall, price concessions skyrocket, or buyers walk away entirely. A Pre-Listing Seller Inspection by Foresight Home Inspections gives you complete transparency into your property's condition before hitting the MLS. You can make targeted repairs on your timeline or reflect known conditions accurately in your seller disclosures.",
     "standards": "Full InterNACHI standard evaluation covering all structural, mechanical, electrical, plumbing, roof, and HVAC systems with thermal imaging included.",
-    "equipment": "Calibrated infrared cameras, aerial drones, moisture detectors, and digital circuit analyzers.",
+    "equipment": "Calibrated infrared cameras, aerials, moisture detectors, and digital circuit analyzers.",
     "faqs": [
       {
         "q": "Why should I get a pre-listing inspection in {city}, GA?",
@@ -213,15 +213,15 @@
     "slug": "buyer-inspection",
     "name": "Buyer Home Inspection",
     "metaTitle": "4.8★ Home Inspection {city}, GA | From $345 (2-CMI)",
-    "metaDescription": "Certified Master Inspector (CMI) home inspection in {city}, GA From $345 (condos From $295). 2 inspectors, free thermal & 4K drone, 24-hr report.",
+    "metaDescription": "Certified Master Inspector (CMI) home inspection in {city}, GA From $345 (condos From $295). 2 inspectors, free thermal & 4K aerial, 24-hr report.",
     "price": "From $345",
     "priceDetails": "Condos From $295 | Single Family Homes From $345 based on square footage",
     "icon": "🏡",
     "badge": "Most Popular",
     "heroSub": "Don't buy a home in {city} with blind spots. Our two-inspector team evaluates every system from roof to foundation with same-day digital reporting.",
     "overview": "Buying a home in {city}, GA is a big step, and a rushed solo walkthrough can miss costly hidden problems. We send two certified home inspectors led by Certified Master Inspector Christopher Boykin to check your home together. One focuses on the roof, structure, and exterior while the other checks electrical, plumbing, and HVAC systems so nothing gets skipped from fatigue.",
-    "standards": "Conducted strictly to InterNACHI Standards of Practice with complimentary infrared thermal scans, 4K aerial roof drone evaluations, and up to $35,000 in warranty protection.",
-    "equipment": "Calibrated infrared cameras, aerial inspection drones, digital moisture meters, circuit load testers, and combustible gas sniffers.",
+    "standards": "Conducted strictly to InterNACHI Standards of Practice with complimentary infrared thermal scans, 4K aerial roof evaluations, and up to $35,000 in warranty protection.",
+    "equipment": "Calibrated infrared cameras, aerial inspection aerial scans, digital moisture meters, circuit load testers, and combustible gas sniffers.",
     "faqs": [
       {
         "q": "How much does a home inspection cost in {city}, GA?",
@@ -255,16 +255,16 @@
   {
     "slug": "commercial-property-inspection",
     "name": "Commercial Property Inspection",
-    "metaTitle": "4.8★ Commercial Inspection {city}, GA | ASTM PCA",
-    "metaDescription": "ASTM E2018-15 commercial building inspections & PCA in {city}, GA. 2-inspector CMI team, flat-roof thermal drone & HVAC checks. Call (678) 480-2110.",
+    "metaTitle": "4.8★ Commercial Inspection {city}, GA | Commercial PCA",
+    "metaDescription": "Commercial building inspections & PCA in {city}, GA. 2-inspector CMI team, flat-roof thermal aerial & HVAC checks. Call (678) 480-2110.",
     "price": "Call for Quote",
     "priceDetails": "Custom quote based on square footage and system complexity. Call (678) 480-2110 for a quote",
     "icon": "🏢",
-    "badge": "ASTM E2018 Standard",
+    "badge": "Commercial PCA Standard",
     "heroSub": "Protect your commercial real estate capital in {city}. Comprehensive Property Condition Assessments (PCA) for investors, lenders, and tenants.",
-    "overview": "Buying a commercial building in {city}, GA brings real repair risk if a roof or HVAC unit is near failure. We perform Property Condition Assessments (PCA) under ASTM E2018-15 (the national standard for commercial building checks). Our two-inspector team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.",
-    "standards": "Conducted to ASTM E2018 Standard Guide for Property Condition Assessments (PCA) and CCPIA guidelines with clear immediate repair vs. reserve study cost tables.",
-    "equipment": "High-resolution thermal drones for flat roof ponding, 3-phase power analyzers, industrial moisture meters, and fiber-optic pipe cameras.",
+    "overview": "Buying a commercial building in {city}, GA brings real repair risk if a roof or HVAC unit is near failure. We perform Property Condition Assessments (PCA) following national commercial building assessment standards. Our two-inspector team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.",
+    "standards": "Conducted to CCPIA commercial guidelines for Property Condition Assessments (PCA) with clear immediate repair vs. reserve study cost tables.",
+    "equipment": "High-resolution thermal aerial scans for flat roof ponding, 3-phase power analyzers, industrial moisture meters, and fiber-optic pipe cameras.",
     "faqs": [
       {
         "q": "What commercial property types do you inspect in {city}, GA?",
@@ -272,11 +272,11 @@
       },
       {
         "q": "How much does a commercial inspection cost in {city}, GA?",
-        "a": "Commercial inspections in {city}, GA are quoted by square footage, building age, roof access, and system complexity. Call (678) 480-2110 for a custom quote. Every commercial job includes two certified inspectors led by a Certified Master Inspector (CMI) plus thermal drone roof scans."
+        "a": "Commercial inspections in {city}, GA are quoted by square footage, building age, roof access, and system complexity. Call (678) 480-2110 for a custom quote. Every commercial job includes two certified inspectors led by a Certified Master Inspector (CMI) plus thermal aerial roof scans."
       },
       {
         "q": "Do your commercial inspection reports include capital reserve cost tables for {city} properties?",
-        "a": "Yes. Our ASTM E2018 reports include cost tables separating urgent safety fixes, 1-to-2-year upkeep, and long-term capital replacements. You get clear numbers for rooftop HVAC units, TPO or EPDM roofs, and parking lots to support your offer."
+        "a": "Yes. Our commercial PCA reports include cost tables separating urgent safety fixes, 1-to-2-year upkeep, and long-term capital replacements. You get clear numbers for rooftop HVAC units, TPO or EPDM roofs, and parking lots to support your offer."
       },
       {
         "q": "How fast is commercial inspection report turnaround in {city}, GA?",
@@ -338,15 +338,15 @@
     "slug": "11-month-warranty-inspection",
     "name": "11-Month Builder Warranty Inspection",
     "metaTitle": "4.8★ 11-Month Warranty Inspection {city} | From $345",
-    "metaDescription": "4.8★ Independent 11-month builder warranty inspections in {city}, GA From $345. 2 certified inspectors, free thermal, 4K drone & builder-ready punch list.",
+    "metaDescription": "4.8★ Independent 11-month builder warranty inspections in {city}, GA From $345. 2 certified inspectors, free thermal, 4K aerial & builder-ready punch list.",
     "price": "From $345",
     "priceDetails": "11-month warranty evaluations From $345 based on home square footage",
     "icon": "⏳",
     "badge": "One-Year Deadline",
     "heroSub": "Your builder's one-year warranty is about to expire. Uncover structural settlement, HVAC leaks, and roof flaws before the repair bill becomes yours in {city}.",
     "overview": "During your first year in a new {city} home, Georgia weather and settling often expose hidden builder defects. Our 11-Month Builder Warranty Inspection (eleven-month or eleventh-month check) gives you a Certified Master Inspector report covering framing shifts, nail pops, truss uplift, and drainage issues. You can hand that punch list to your builder before your one-year warranty expires.",
-    "standards": "Complete 1,600-point InterNACHI evaluation with thermal imaging, roof drone scans, and cosmetic/structural settlement evaluation.",
-    "equipment": "Calibrated infrared cameras, roof drones, laser leveling devices, and circuit analyzers.",
+    "standards": "Complete 1,600-point InterNACHI evaluation with thermal imaging, aerial roof scans, and cosmetic/structural settlement evaluation.",
+    "equipment": "Calibrated infrared cameras, aerial roofs, laser leveling devices, and circuit analyzers.",
     "faqs": [
       {
         "q": "Why shouldn't I just do the 11-month walkthrough myself in {city}?",
@@ -354,7 +354,7 @@
       },
       {
         "q": "How much does an 11-month builder warranty inspection cost in {city}, GA?",
-        "a": "An independent 11-month builder warranty inspection in {city}, GA starts From $345 based on square footage. It includes two certified inspectors, calibrated infrared thermal imaging, 4K drone roof scanning, and a builder-ready repair punch list within 24 hours."
+        "a": "An independent 11-month builder warranty inspection in {city}, GA starts From $345 based on square footage. It includes two certified inspectors, calibrated infrared thermal imaging, 4K aerial roof scanning, and a builder-ready repair punch list within 24 hours."
       },
       {
         "q": "When should I schedule my 11-month warranty inspection in {city}, GA?",

@@ -2527,7 +2527,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                 </span>
               </div>
               <p style={{ fontSize: '0.78rem', color: '#94A3B8', margin: '4px 0 6px 0' }}>
-                Based on {calculatedQuote.sqft.toLocaleString()} sq ft {calculatedQuote.propertyType}. Includes two-inspector team, aerial drone, and infrared thermal imaging.
+                Based on {calculatedQuote.sqft.toLocaleString()} sq ft {calculatedQuote.propertyType}. Includes two-inspector team, aerial, and infrared thermal imaging.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '10px', fontSize: '0.75rem' }}>
                 <span style={{ background: 'rgba(212, 175, 55, 0.15)', border: '1px solid rgba(212, 175, 55, 0.3)', color: '#fef08a', padding: '3px 8px', borderRadius: '4px' }}>
@@ -2635,7 +2635,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
             Firm Comparison
           </button>
           <button
-            onClick={() => handleSendQuery("Do you include infrared thermal imaging and aerial drone scans?")}
+            onClick={() => handleSendQuery("Do you include infrared thermal imaging and aerial scans?")}
             style={{
               padding: '3px 10px',
               borderRadius: '16px',
@@ -2648,7 +2648,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
               border: '1px solid rgba(255,255,255,0.1)'
             }}
           >
-            Included Thermal &amp; Drones
+            Included Thermal &amp; Aerial
           </button>
           <button
             onClick={() => handleSendQuery("How does your InterNACHI inspection report help me negotiate seller repairs or closing credits?")}

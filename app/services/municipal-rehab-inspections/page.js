@@ -144,9 +144,9 @@ export default function MunicipalRehabInspections() {
                 </p>
               </div>
               <div style={{ padding: '1.25rem', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                <strong style={{ display: 'block', color: 'var(--color-dark)', marginBottom: '0.35rem' }}>3. Calibrated Infrared Thermal &amp; Drone Verification</strong>
+                <strong style={{ display: 'block', color: 'var(--color-dark)', marginBottom: '0.35rem' }}>3. Calibrated Infrared Thermal &amp; Aerial Verification</strong>
                 <p style={{ margin: 0, fontSize: '0.94rem', color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-                  Non-invasive calibrated infrared thermal camera imaging and 4K aerial drone roof scans confirm envelope water-tightness, insulation continuity, and proper HVAC temperature splits.
+                  Non-invasive calibrated infrared thermal camera imaging and 4K aerial roof scans confirm envelope water-tightness, insulation continuity, and proper HVAC temperature splits.
                 </p>
               </div>
               <div style={{ padding: '1.25rem', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>

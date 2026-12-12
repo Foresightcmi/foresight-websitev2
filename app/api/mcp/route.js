@@ -108,7 +108,7 @@ function calculateQuoteDetails(input = {}) {
     ageTier,
     inclusions: [
       'Two certified inspectors on every property led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082)',
-      'High-resolution aerial drone roof scan',
+      'High-resolution aerial roof scan',
       'Calibrated infrared thermal imaging scan',
       'Up to $35,000 in combined warranty & guarantee protection ($10,000 Elite Master Warranty + InterNACHI $25,000 Honor Guarantee)',
       'Same-day digital report turnaround with video'
@@ -254,7 +254,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
       }
       return {
         quote,
-        summary: `Total estimated fee is $${quote.total}. Includes two-inspector team, aerial drone scan, infrared thermal scan, and up to $35,000 in combined warranty and guarantee protection. 50% deposit ($${quote.depositRequired}) to solidify booking. Balance ($${quote.balanceDue}) due upon report delivery.`
+        summary: `Total estimated fee is $${quote.total}. Includes two-inspector team, aerial scan, infrared thermal scan, and up to $35,000 in combined warranty and guarantee protection. 50% deposit ($${quote.depositRequired}) to solidify booking. Balance ($${quote.balanceDue}) due upon report delivery.`
       };
     }
     case 'check_city_coverage': {
@@ -288,7 +288,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
         'pre-drywall': { name: 'Phase 1 Pre-Drywall Framing Inspection', base: 'From $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft)', details: 'Independent framing, shear wall, truss, plumbing, electrical, and HVAC rough-in evaluation before insulation and drywall are installed. Two certified inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082).' },
         'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall From $275)', details: 'Comprehensive pre-closing quality control evaluation covering all major home components.' },
         'warranty': { name: '11-Month Builder Warranty Inspection', base: 'From $345', details: 'Comprehensive evaluation before builder 1-year warranty expires to ensure warranty items are addressed.' },
-        'commercial': { name: 'Commercial Property Condition Assessment (PCA)', base: 'Call (678) 480-2110 for Quote', details: 'ASTM E2018-15 commercial property condition assessment for retail, office, warehouse, flex, and multi-family buildings with thermal drone flat-roof scanning and capital reserve summaries.' },
+        'commercial': { name: 'Commercial Property Condition Assessment (PCA)', base: 'Call (678) 480-2110 for Quote', details: 'Commercial Property Condition Assessment for retail, office, warehouse, flex, and multi-family buildings with thermal aerial flat-roof scanning and capital reserve summaries.' },
         'sewer-scope': { name: 'Sewer Scope Camera Inspection', base: 'Call (678) 480-2110 for Quote', details: 'High-definition camera scan through main cleanout to municipal lateral or septic tank.' },
         'radon': { name: 'Continuous Radon Gas Monitoring', base: 'Call (678) 480-2110 for Quote', details: '48-hour continuous calibrated CRM monitoring for EPA 4.0 pCi/L threshold.' },
         'pool': { name: 'Pool & Spa Safety & Equipment Evaluation', base: 'Call (678) 480-2110 for Quote', details: 'Pumps, heaters, filters, liners, plaster, bonding, and safety barrier gates.' },
@@ -410,7 +410,7 @@ export async function POST(req) {
             tools: { listChanged: false },
             resources: { subscribe: false, listChanged: false }
           },
-          instructions: 'Use Foresight Home Inspections MCP for residential or commercial property inspection questions, exact square-footage quotes, coverage checks, or tentative booking requests within 50 miles of Metro Atlanta (20 counties, 87 cities). We send 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082). Rates start From $345 for homes, From $295 for condos, From $275 for Pre-Drywall, and From $400 for New Construction, with $0 thermal and 4K roof drone scans plus $35,000 combined protection.',
+          instructions: 'Use Foresight Home Inspections MCP for residential or commercial property inspection questions, exact square-footage quotes, coverage checks, or tentative booking requests within 50 miles of Metro Atlanta (20 counties, 87 cities). We send 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082). Rates start From $345 for homes, From $295 for condos, From $275 for Pre-Drywall, and From $400 for New Construction, with $0 thermal and 4K aerial roof scans plus $35,000 combined protection.',
           serverInfo: {
             name: 'foresight-home-inspections-mcp',
             version: '1.1.0',

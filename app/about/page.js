@@ -91,7 +91,7 @@ export default function About() {
         "knowsAbout": [
           "Residential Home Inspections",
           "Thermal Imaging Inspections",
-          "Drone Roof Inspections",
+          "Aerial Roof Inspections",
           "New Construction Phased Inspections",
           "Moisture Intrusion Diagnostics",
           "Mold and Indoor Air Quality Testing",
@@ -141,7 +141,7 @@ export default function About() {
             About <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.4)' }}>Foresight Home Inspections</span>
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Buying a home in Georgia is a big step, especially when the state doesn&apos;t license home inspectors. Founded by Certified Master Inspector Christopher Boykin (CMI), we send two certified inspectors to every home with calibrated thermal cameras, 4K drones, and up to $35,000 in warranty protection included free.
+            Buying a home in Georgia is a big step, especially when the state doesn&apos;t license home inspectors. Founded by Certified Master Inspector Christopher Boykin (CMI), we send two certified inspectors to every home with calibrated thermal cameras, 4K aerial scans, and up to $35,000 in warranty protection included free.
           </p>
         </div>
       </section>
@@ -156,7 +156,7 @@ export default function About() {
               <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Last updated: December 2026</span>
             </div>
             <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
-              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $400 Final New Construction). Calibrated infrared thermal scans, 4K roof drones, and $35,000 in $0-deductible protection come included.
+              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $400 Final New Construction). Calibrated infrared thermal scans, 4K aerial roofs, and $35,000 in $0-deductible protection come included.
             </p>
           </div>
         </div>
@@ -300,9 +300,9 @@ export default function About() {
                 UAV
               </div>
               <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
+                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Imaging</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Specialized camera drones capture detailed imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. Full exterior coverage from the safest angles.
+                  Specialized aerial cameras capture detailed imagery of roofs, chimneys, eaves, and gutters that are too steep, tall, or fragile to walk on. Full exterior coverage from the safest angles.
                 </p>
               </div>
             </div>
@@ -484,7 +484,7 @@ export default function About() {
               {
                 year: '2022',
                 title: 'Advanced Technology Integration',
-                description: 'Foresight integrates professional infrared thermal imaging cameras, high-resolution aerial drones, and digital moisture diagnostic equipment into every standard inspection.',
+                description: 'Foresight integrates professional infrared thermal imaging cameras, high-resolution aerials, and digital moisture diagnostic equipment into every standard inspection.',
               },
               {
                 year: '2021',

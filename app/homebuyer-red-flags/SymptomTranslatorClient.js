@@ -84,10 +84,10 @@ const SYMPTOM_CARDS = [
     buildingScience:
       'Over 80% of roof leaks start at cracked rubber plumbing boots, chimney flashings, and roof valleys rather than missing shingles. Ceiling spots also show up beneath overflowing attic HVAC drain pans or aging gas furnaces.',
     twoInspectorProtocol:
-      'Inspector 01 walks safe roof slopes, flies a 4K drone over steep pitches and chimneys, and checks attic wood beneath stains. Inspector 02 scans ceilings with a calibrated infrared thermal camera and checks HVAC temperature splits (delta-T).',
+      'Inspector 01 walks safe roof slopes, captures 4K aerial views over steep pitches and chimneys, and checks attic wood beneath stains. Inspector 02 scans ceilings with a calibrated infrared thermal camera and checks HVAC temperature splits (delta-T).',
     leverageRange: '$1,250 – $9,800+',
     leverageDetail:
-      'Flashing repairs, decking fixes, HVAC coil work, or roof replacement regularly back up $1,250–$9,800+ in Georgia Repair Amendment requests. Thermal and 4K drone scans come free on every From $345 inspection.',
+      'Flashing repairs, decking fixes, HVAC coil work, or roof replacement regularly back up $1,250–$9,800+ in Georgia Repair Amendment requests. Thermal and 4K aerial scans come free on every From $345 inspection.',
     defectLinks: [
       { label: 'Roof Flashing & Chimney Leak Guide', href: '/defects/unsealed-roof-flashing-water-leak-inspection' },
       { label: 'HVAC Heat Exchanger Safety Guide', href: '/defects/heat-exchanger-hvac-inspection' },
@@ -134,7 +134,7 @@ const SYMPTOM_CARDS = [
     buildingScience:
       'County code inspectors only have a few minutes per stop to check bare-minimum life-safety code. They don\'t check builder quality, over-notched floor joists before drywall, missing hurricane ties, unsealed roof flashings, or crushed underground sewer lines.',
     twoInspectorProtocol:
-      'Christopher Boykin is an InterNACHI Certified New Construction Inspector and 11th Month Warranty Inspector. Our two-inspector team covers Phase 1 Pre-Drywall (From $275), Final New Construction (From $400), and Month-11 Builder Warranty (From $345), with free thermal and 4K roof drone scans.',
+      'Christopher Boykin is an InterNACHI Certified New Construction Inspector and 11th Month Warranty Inspector. Our two-inspector team covers Phase 1 Pre-Drywall (From $275), Final New Construction (From $400), and Month-11 Builder Warranty (From $345), with free thermal and 4K aerial roof scans.',
     leverageRange: '$1,500 – $8,500+',
     leverageDetail:
       'Catching framing mistakes before drywall (From $275) or documenting HVAC, roof, and grading issues before closing (From $400) can save $1,500–$8,500+ out of pocket. We also offer $200 Repair Re-Inspections to verify builder fixes.',
@@ -160,7 +160,7 @@ const SYMPTOM_CARDS = [
     buildingScience:
       'Georgia doesn\'t license home inspectors. Waiting 48–72 hours for one tired inspector to finish a generic PDF leaves almost no time to get repair quotes or file a Georgia Repair Amendment before your earnest money locks in.',
     twoInspectorProtocol:
-      'We send two certified inspectors together under CMI Christopher Boykin’s protocol for 2x diagnostic depth and active SUPRA eKEY access. You get free thermal and 4K drone scans, a same-day interactive digital report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+      'We send two certified inspectors together under CMI Christopher Boykin’s protocol for 2x diagnostic depth and active SUPRA eKEY access. You get free thermal and 4K aerial scans, a same-day interactive digital report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
     leverageRange: '$1,250 – $14,200+',
     leverageDetail:
       'Same-day reports keep your due-diligence clock intact for $1,250–$14,200+ in seller closing credits (Single-Family From $345; Condos/Townhomes From $295 [<=1,000 sq ft = $295, >1,000 sq ft = $325]). For Radon, Termite/WDO, Sewer Scope, Pool & Spa, or Repair Cost Estimates, Call (678) 480-2110 for Quote.',

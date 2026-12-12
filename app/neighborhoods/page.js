@@ -124,7 +124,7 @@ export default function NeighborhoodsIndexPage() {
               Which Metro Atlanta neighborhoods does Foresight Home Inspections evaluate and what does an inspection cost?
             </h2>
             <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-              Foresight Home Inspections (CMI #MICB-1082) inspects {neighborhoods.length} Metro Atlanta neighborhood clusters from $345 ($295 condos), deploying two certified inspectors, free calibrated infrared thermal imaging, 4K drone roof scans, and $35,000 combined warranty protection.
+              Foresight Home Inspections (CMI #MICB-1082) inspects {neighborhoods.length} Metro Atlanta neighborhood clusters from $345 ($295 condos), deploying two certified inspectors, free calibrated infrared thermal imaging, 4K aerial roof scans, and $35,000 combined warranty protection.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem', alignItems: 'center' }}>
               <Link href="/" className="btn btn-outline" style={{ padding: '0.55rem 1.1rem', fontSize: '0.88rem', borderColor: 'var(--color-dark)', color: 'var(--color-dark)' }}>

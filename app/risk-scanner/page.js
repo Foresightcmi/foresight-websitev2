@@ -124,10 +124,10 @@ const softwareAppSchema = {
 };
 
 const BUILDING_ERA_MATRIX = [
-  ['Pre-1950 Historic', 'Galvanized / lead-solder water pipes, clay sewer laterals, ungrounded circuits, clay footing shifts', 'InterNACHI SOP / EPA SDWA / ASTM C12', '$3,500 – $14,000+'],
+  ['Pre-1950 Historic', 'Galvanized / lead-solder water pipes, clay sewer laterals, ungrounded circuits, clay footing shifts', 'InterNACHI SOP / EPA SDWA', '$3,500 – $14,000+'],
   ['1950 – 1964 Mid-Century', 'Cast iron drains, FPE / Zinsco panels, vented crawlspace humidity (>19% WME wood decay)', 'NJIT/IEEE / GA Dept. of Ag. Fungal Threshold', '$1,800 – $12,000+'],
   ['1965 – 1973 Aluminum Wire Era', 'Single-strand aluminum branch wiring (55x outlet fire risk), aging breaker panels', 'U.S. CPSC Pub #516 / NEC Art. 310', '$2,500 – $6,500'],
-  ['1978 – 1995 Suburban Boom', 'Polybutylene (Quest PB2110) supply pipes, FPE / Zinsco panels, aging sewer laterals', 'ASTM D3309 / NJIT/IEEE', '$4,500 – $12,000+'],
+  ['1978 – 1995 Suburban Boom', 'Polybutylene (Quest PB2110) supply pipes, FPE / Zinsco panels, aging sewer laterals', 'Polybutylene Risk / NJIT/IEEE', '$4,500 – $12,000+'],
   ['1985 – 2000 Exterior Flashing & Trim', 'Failed kick-out flashings, window-header leaks, and hidden sheathing rot (Note: Foresight does not inspect stucco/EIFS)', 'IRC R703 / Calibrated Infrared Thermal Camera', '$3,500 – $14,200+'],
   ['2001 – 2019 Modern Suburban', 'End-of-life HVAC systems, unsealed roof pipe boots, damaged crawlspace vapor barriers', 'NRCA Flashing Guidance / InterNACHI SOP', '$1,250 – $9,500+'],
   ['2020 – 2026 New Construction', 'Notched framing, detached attic ducts, unsealed roof flashings, grading runoff', 'IRC / InterNACHI SOP (Pre-Drywall From $275; Final From $400)', 'Builder Punch List'],

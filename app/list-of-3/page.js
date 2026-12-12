@@ -6,7 +6,7 @@ const BOOKING_URL = 'https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-d
 
 export const metadata = {
   title: { absolute: 'Compare Your 3 Home Inspectors in Atlanta | Foresight' },
-  description: 'Compare your Realtor list of 3 Atlanta home inspectors in 60 seconds. Two-inspector CMI team, free thermal and 4K roof drone, $35,000 protection, from $345.',
+  description: 'Compare your Realtor list of 3 Atlanta home inspectors in 60 seconds. Two-inspector CMI team, free thermal and 4K aerial roof, $35,000 protection, from $345.',
   keywords: [
     'compare home inspectors Atlanta',
     'realtor list of 3 home inspectors',
@@ -20,7 +20,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Compare Your 3 Home Inspectors in Atlanta | Foresight',
-    description: 'Got 3 home inspector names from your Realtor? Compare credentials, two-inspector coverage, free thermal and 4K drone scans, $35,000 protection, and flat rates.',
+    description: 'Got 3 home inspector names from your Realtor? Compare credentials, two-inspector coverage, free thermal and 4K aerial scans, $35,000 protection, and flat rates.',
     url: `${SITE_URL}/list-of-3`,
     type: 'website',
     images: [
@@ -35,7 +35,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Compare Your 3 Home Inspectors in Atlanta | Foresight',
-    description: 'Compare your Realtor list of 3 Atlanta home inspectors in 60 seconds. Two-inspector CMI team, free thermal and 4K roof drone, $35,000 protection, from $345.',
+    description: 'Compare your Realtor list of 3 Atlanta home inspectors in 60 seconds. Two-inspector CMI team, free thermal and 4K aerial roof, $35,000 protection, from $345.',
     images: [`${SITE_URL}/opengraph-image`],
   },
 };
@@ -55,10 +55,10 @@ const listOf3FaqSchema = {
     },
     {
       '@type': 'Question',
-      name: '2. Are calibrated infrared thermal and 4K aerial roof drone scans included at $0 upcharge?',
+      name: '2. Are calibrated infrared thermal and 4K aerial roof scans included at $0 upcharge?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Calibrated infrared thermal imaging and 4K aerial roof drone scans are included free ($0 upcharge) on every full inspection. Many competitors charge $75 to $175 extra or skip steep roofs altogether.',
+        text: 'Yes. Calibrated infrared thermal imaging and 4K aerial roof scans are included free ($0 upcharge) on every full inspection. Many competitors charge $75 to $175 extra or skip steep roofs altogether.',
       },
     },
     {
@@ -94,7 +94,7 @@ const listOf3ServiceSchema = {
   '@id': `${SITE_URL}/list-of-3#service`,
   name: 'Two-Inspector CMI Home Inspection (Metro Atlanta List-of-3 Benchmark)',
   serviceType: 'Residential Home Inspection',
-  description: 'Two Certified Inspectors in parallel with dedicated structural and mechanical focus and zero solo fatigue, calibrated infrared thermal imaging, 4K aerial roof drone scans, same-day interactive digital report, and $35,000 combined zero-deductible protection.',
+  description: 'Two Certified Inspectors in parallel with dedicated structural and mechanical focus and zero solo fatigue, calibrated infrared thermal imaging, 4K aerial roof scans, same-day interactive digital report, and $35,000 combined zero-deductible protection.',
   image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
   provider: {
     '@type': 'HomeAndConstructionBusiness',
@@ -165,8 +165,8 @@ const SCORECARD_ROWS = [
     franchise: 'Split across corporate call-center branches',
   },
   {
-    criterion: 'Infrared Thermal & 4K Roof Drone',
-    foresight: 'Calibrated infrared thermal + 4K aerial roof drone included ($0 upcharge)',
+    criterion: 'Infrared Thermal & 4K Aerial Roof',
+    foresight: 'Calibrated infrared thermal + 4K aerial roof included ($0 upcharge)',
     solo: '+$75 to +$150 extra fee or omitted on steep roofs',
     franchise: '+$125 to +$175 extra tiered package upcharge',
   },
@@ -191,7 +191,7 @@ const SCORECARD_ROWS = [
   {
     criterion: 'Published Starting Rates',
     foresight: 'Single-Family Homes from $345 ($295 Condos); published online 24/7',
-    solo: '$325-$450 base plus surprise add-on fees for thermal or drone',
+    solo: '$325-$450 base plus surprise add-on fees for thermal or aerial',
     franchise: '$450-$650+ often gated behind out-of-state call centers',
   },
 ];
@@ -204,9 +204,9 @@ const FIVE_QUESTIONS = [
   },
   {
     num: '02',
-    question: 'Are calibrated infrared thermal and 4K roof drone scans included free?',
+    question: 'Are calibrated infrared thermal and 4K aerial roof scans included free?',
     why: 'Concealed plumbing leaks behind tile, breaker hot spots, and steep-roof shingle damage stay invisible to flashlights and binoculars.',
-    foresightAnswer: 'Yes. Calibrated infrared thermal imaging and 4K aerial roof drone scans are included at $0 upcharge on every full inspection.',
+    foresightAnswer: 'Yes. Calibrated infrared thermal imaging and 4K aerial roof scans are included at $0 upcharge on every full inspection.',
   },
   {
     num: '03',
@@ -316,7 +316,7 @@ export default function ListOf3Page() {
             <span style={{ color: '#D4AF37' }}>Compare Them in 60 Seconds</span>
           </h1>
           <p id="list-of-3-bluf" style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.72, maxWidth: '860px', margin: '0 auto 2rem' }}>
-            <strong>Bottom Line Up Front:</strong> Georgia doesn&apos;t license home inspectors, so don&apos;t pick blindly from a 3-name sheet. <strong>Foresight Home Inspections, LLC</strong> is led by Board-Certified Master Inspector <strong>Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119)</strong>. We send <strong>2 Certified Inspectors in parallel</strong> with calibrated infrared thermal scans and 4K roof drone photos at <strong>$0 extra</strong>. You also get <strong>$35,000 combined zero-deductible protection</strong> and same-day digital reports starting at <strong>$345</strong> ($295 condos).
+            <strong>Bottom Line Up Front:</strong> Georgia doesn&apos;t license home inspectors, so don&apos;t pick blindly from a 3-name sheet. <strong>Foresight Home Inspections, LLC</strong> is led by Board-Certified Master Inspector <strong>Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119)</strong>. We send <strong>2 Certified Inspectors in parallel</strong> with calibrated infrared thermal scans and 4K aerial roof photos at <strong>$0 extra</strong>. You also get <strong>$35,000 combined zero-deductible protection</strong> and same-day digital reports starting at <strong>$345</strong> ($295 condos).
           </p>
           <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.95rem 1.85rem', fontSize: '1.02rem' }}>
@@ -440,10 +440,10 @@ export default function ListOf3Page() {
               Section 3: Transparent Starting Rates
             </span>
             <h2 style={{ fontSize: 'clamp(1.65rem, 3vw, 2.25rem)', fontWeight: 800, color: '#0F172A', marginBottom: '0.75rem' }}>
-              Published Metro Atlanta Inspection Rates (Zero Hidden Thermal or Drone Upcharges)
+              Published Metro Atlanta Inspection Rates (Zero Hidden Thermal or Aerial Upcharges)
             </h2>
             <p style={{ color: '#475569', fontSize: '1.04rem', maxWidth: '780px', margin: '0 auto' }}>
-              Every full inspection includes 2 Certified Inspectors in parallel, calibrated infrared thermal imaging, 4K aerial roof drone photography, active SUPRA eKEY entry, and $35,000 combined zero-deductible protection.
+              Every full inspection includes 2 Certified Inspectors in parallel, calibrated infrared thermal imaging, 4K aerial roof photography, active SUPRA eKEY entry, and $35,000 combined zero-deductible protection.
             </p>
           </div>
 
@@ -560,7 +560,7 @@ export default function ListOf3Page() {
             Ready to Book Your Two-Inspector CMI Team?
           </h2>
           <p style={{ color: '#E2E8F0', fontSize: '1.08rem', lineHeight: 1.65, maxWidth: '760px', margin: '0 auto 2rem' }}>
-            Book Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119) and our two-inspector team with active SUPRA eKEY access. Free infrared thermal scans, 4K roof drone photos, and $35,000 combined zero-deductible protection come standard.
+            Book Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119) and our two-inspector team with active SUPRA eKEY access. Free infrared thermal scans, 4K aerial roof photos, and $35,000 combined zero-deductible protection come standard.
           </p>
           <div style={{ display: 'flex', gap: '0.9rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem' }}>

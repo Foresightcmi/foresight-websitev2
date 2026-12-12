@@ -136,7 +136,7 @@ export async function POST(request) {
         finalText = (secondData.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
       }
       if (!finalText && toolOutput?.quote) {
-        finalText = `For your ${toolOutput.quote.sqft.toLocaleString()} sq ft ${toolOutput.quote.propertyType}, your exact inspection fee is $${toolOutput.quote.total} with our Two-Inspector CMI team (including free infrared thermal and 4K drone roof scans, plus $35,000 combined protection). ${OCGA_ESTIMATE_NOTICE}`;
+        finalText = `For your ${toolOutput.quote.sqft.toLocaleString()} sq ft ${toolOutput.quote.propertyType}, your exact inspection fee is $${toolOutput.quote.total} with our Two-Inspector CMI team (including free infrared thermal and 4K aerial roof scans, plus $35,000 combined protection). ${OCGA_ESTIMATE_NOTICE}`;
       }
     } else {
       finalText = firstParts.map((p) => p.text || '').join('');

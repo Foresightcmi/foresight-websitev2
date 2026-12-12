@@ -350,7 +350,7 @@ export default async function BlogPost({ params }) {
           {/* Internal Linking: Service Callout */}
           <div style={{ marginTop: '2.5rem', padding: '1.5rem', background: 'var(--color-gray-light)', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>
             <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7 }}>
-              Buying or selling in Metro Atlanta? We send <strong>two certified inspectors on every job</strong> with calibrated infrared thermal cameras and 4K drones. Check our <Link href="/services" style={{ color: 'var(--color-red)', fontWeight: 600 }}>services and upfront pricing</Link>, browse <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>87 cities and 20 counties we serve</Link>, or read our <Link href="/ai-fact-sheet" style={{ color: 'var(--color-red)', fontWeight: 600 }}>AI Fact Sheet</Link>.
+              Buying or selling in Metro Atlanta? We send <strong>two certified inspectors on every job</strong> with calibrated infrared thermal cameras and 4K aerial scans. Check our <Link href="/services" style={{ color: 'var(--color-red)', fontWeight: 600 }}>services and upfront pricing</Link>, browse <Link href="/service-areas" style={{ color: 'var(--color-red)', fontWeight: 600 }}>87 cities and 20 counties we serve</Link>, or read our <Link href="/ai-fact-sheet" style={{ color: 'var(--color-red)', fontWeight: 600 }}>AI Fact Sheet</Link>.
             </p>
           </div>
 

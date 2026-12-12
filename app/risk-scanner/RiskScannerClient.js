@@ -102,7 +102,7 @@ export default function RiskScannerClient() {
         severity: 'critical',
         badge: 'CRITICAL LIFE-SAFETY / FLOODING',
         title: 'Polybutylene (Quest PB2110) Plumbing Hazard (1978 - 1995)',
-        standard: 'ASTM D3309 / $950M Cox v. Shell Oil Class Action',
+        standard: '$950M Cox v. Shell Oil Class Action',
         description: 'Many homes from this era used blue or grey polybutylene water pipes. Treated city water wears down plastic fittings from the inside, which can lead to sudden leaks inside walls or ceilings.',
         exposure: '$4,500 – $12,000+ (Full PEX-a Repipe)',
         foresightProtocol: 'Two inspectors check risers, manifolds, and water heater tie-ins with pressure tests and calibrated infrared thermal scans.'
@@ -164,7 +164,7 @@ export default function RiskScannerClient() {
         severity: 'critical',
         badge: 'CONCEALED WALL CAVITY ROT RISK',
         title: 'Synthetic Stucco (EIFS) Moisture Risk (1985 - 2000 Era)',
-        standard: 'ASTM E2110 / Dedicated Stucco Specialist Referral',
+        standard: 'Dedicated Stucco Specialist Referral',
         description: 'Barrier EIFS walls from 1985–2000 don\'t include a drainage plane. Unsealed kick-out flashings, window headers, and deck ledgers can trap rain behind the foam and rot framing out of sight.',
         exposure: '$15,000 – $55,000+ (Cladding & Framing Repairs)',
         foresightProtocol: 'Important: Foresight Home Inspections doesn\'t perform EIFS, synthetic stucco, or hard-coat stucco inspections. You\'ll want a dedicated stucco moisture specialist to inspect stucco cladding separately.'
@@ -195,7 +195,7 @@ export default function RiskScannerClient() {
         severity: 'high',
         badge: 'CONCEALED UNDERGROUND COLLAPSE HAZARD',
         title: 'Aging Cast Iron / Vitrified Clay Sewer Lateral (30+ Years Old)',
-        standard: 'ASTM C12 / Municipal Lateral Maintenance Standard',
+        standard: 'Municipal Lateral Maintenance Standard',
         description: 'Homes built before 1995 across Metro Atlanta frequently have cast iron or clay sewer pipes beneath driveways and yards. Mature oak root systems penetrate joints, and acidic wastewater corrodes bottom channels into soil.',
         exposure: '$4,500 – $14,000+ (Underground Sewer Excavation & Trenchless Lining)',
         foresightProtocol: 'High-definition 150-ft self-leveling sewer scope camera deployed through exterior cleanout directly to the municipal main connection.'
@@ -354,11 +354,11 @@ export default function RiskScannerClient() {
         desc: 'Radiometric infrared detection of hidden moisture leaks and electrical panel hotspots.'
       },
       {
-        name: '4K Aerial Drone Roof Analysis',
+        name: '4K Aerial Roof Analysis',
         price: 'FREE ($125 Value)',
         cost: 0,
         included: true,
-        desc: '4K aerial drone inspection of steep roof planes, flashings, and boots.'
+        desc: '4K aerial inspection of steep roof planes, flashings, and boots.'
       },
       {
         name: 'Up to $35,000 Combined Warranty Protection',

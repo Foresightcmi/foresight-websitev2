@@ -11,7 +11,7 @@
     "statisticalBenchmarks": {
       "riskMetric": "Unsealed 1980s–90s barrier EIFS walls are prone to concealed framing rot",
       "diagnosticThreshold": "Dedicated EIFS specialists test for >19% wood moisture equivalent (WME)",
-      "authorityCitation": "ASTM E2110 & Georgia Residential Code R703",
+      "authorityCitation": "Georgia Residential Code R703",
       "remediationCost": "$15,000 – $60,000+ (Specialist remediation or recladding)"
     },
     "tableData": {
@@ -234,13 +234,13 @@
     "slug": "unsealed-roof-flashing-water-leak-inspection",
     "title": "Roof Flashing & Chimney Water Intrusion Inspection in Georgia",
     "metaTitle": "Roof Flashing & Chimney Leak Inspection Atlanta GA",
-    "metaDescription": "Aerial drone and thermal imaging roof flashing leak inspection in Metro Atlanta. Identify chimney, valley, and penetration water intrusion.",
+    "metaDescription": "Aerial and thermal imaging roof flashing leak inspection in Metro Atlanta. Identify chimney, valley, and penetration water intrusion.",
     "icon": "🏠",
     "badge": "Roof & Envelope Evaluation",
     "blufSummary": "Over 80% of roof leaks in Metro Atlanta originate at flashing junctures (chimneys, valleys, plumbing boots, roof-to-wall intersections) rather than shingle failure. Unsealed flashings channel stormwater behind roof decking, rotting structural rafters and attic insulation undetected for years.",
     "statisticalBenchmarks": {
       "riskMetric": "80%+ of residential roof water leaks occur at flashing transitions (NRCA)",
-      "diagnosticThreshold": "Infrared Thermal evaporative delta ΔT ≥ 6.0°F in attic sheathing + aerial 4K drone evaluation",
+      "diagnosticThreshold": "Infrared Thermal evaporative delta ΔT ≥ 6.0°F in attic sheathing + aerial 4K aerial evaluation",
       "authorityCitation": "National Roofing Contractors Association (NRCA) & IRC Section R905",
       "remediationCost": "$300 – $1,500 (Flashing retrofit) to $8,000+ (if decking is rotted)"
     },
@@ -257,12 +257,12 @@
       "Attic mold growth circulating into house HVAC ductwork",
       "Damaged ceiling drywall and ruined interior finishes"
     ],
-    "howWeInspect": "We walk accessible roofs and deploy high-resolution camera drones for steep or fragile surfaces. In the attic, we inspect roof decking under valleys and chimneys and use infrared thermal cameras to trace moisture paths.",
+    "howWeInspect": "We walk accessible roofs and deploy high-resolution camera aerial scans for steep or fragile surfaces. In the attic, we inspect roof decking under valleys and chimneys and use infrared thermal cameras to trace moisture paths.",
     "remediation": "Replacing damaged neoprene pipe boots, step flashings, and installing proper metal kick-out flashings typically costs $300 to $1,200.",
     "faqs": [
       {
-        "q": "How do drones help inspect roofs in Atlanta?",
-        "a": "Our camera drones capture crystal-clear high-definition photos of steep, slate, tile, or high-elevation roofs that cannot be safely walked without damaging materials."
+        "q": "How do aerial scans help inspect roofs in Atlanta?",
+        "a": "Our camera aerial scans capture crystal-clear high-definition photos of steep, slate, tile, or high-elevation roofs that cannot be safely walked without damaging materials."
       },
       {
         "q": "What is a kick-out flashing and why is it important?",
@@ -274,7 +274,7 @@
       }
     ],
     "image": "/images/roof-1.webp",
-    "imageCaption": "Aerial 4K drone and roof flashing inspection evaluating chimney counter-flashing, valleys, and roof penetrations in Atlanta, Georgia"
+    "imageCaption": "Aerial 4K aerial and roof flashing inspection evaluating chimney counter-flashing, valleys, and roof penetrations in Atlanta, Georgia"
   },
   {
     "slug": "polybutylene-pipe-plumbing-defect-inspection",
@@ -287,7 +287,7 @@
     "statisticalBenchmarks": {
       "riskMetric": "Subject of $950M national class action settlement (Cox v. Shell Oil) due to widespread bursting",
       "diagnosticThreshold": "Visual identification (PB2110 stamp / gray tubing) + infrared thermal scan for wall cavity dampness",
-      "authorityCitation": "ASTM D3309 Standard Specification for Polybutylene Plastic Distribution",
+      "authorityCitation": "Polybutylene Plastic Pipe Distribution Risk Standard",
       "remediationCost": "$4,500 – $12,000+ (Complete whole-home repipe with PEX-a or copper)"
     },
     "tableData": {

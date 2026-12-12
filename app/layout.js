@@ -29,7 +29,7 @@ export const metadata = {
     default: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
     template: '%s | Foresight',
   },
-  description: '4.8★ Atlanta home inspections led by a Certified Master Inspector®. Two certified inspectors on every home from $345, with free thermal & 4K drone scans.',
+  description: '4.8★ Atlanta home inspections led by a Certified Master Inspector®. Two certified inspectors on every home from $345, with free thermal & 4K aerial scans.',
   keywords: ['Home Inspection Atlanta', 'Certified Master Inspector', 'InterNACHI', 'Foresight Home Inspections', 'home inspector near me', 'Atlanta home inspection cost', 'Certified Master Inspector Georgia', 'home inspection Atlanta GA', 'two inspector team home inspection', 'home inspection warranty', 'certified home inspector in Metro Atlanta', 'thermal imaging home inspection Atlanta', '11-month new construction warranty inspection', 'Foresight Home Inspections reviews'],
   robots: {
     index: true,
@@ -515,7 +515,7 @@ export default function RootLayout({ children }) {
       "11-Month Builder Warranty Inspection",
       "Infrared Thermal Moisture Diagnostics",
       "DeKalb County Low-Flow Plumbing Certificate",
-      "Aerial Drone Roof Inspections",
+      "Aerial Roof Inspections",
       "InterNACHI Standards of Practice",
       "Radon Gas Testing",
       "Sewer Scope Inspection",

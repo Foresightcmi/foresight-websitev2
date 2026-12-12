@@ -41,7 +41,7 @@ export default function McpPage() {
           <li><code>calculate_quote</code> — Exact residential fee calculator. Single-Family starts From $345, Condos/Townhomes From $295, Pre-Drywall From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft), and New Construction From $400. Auxiliary and STR services return Call (678) 480-2110 for Quote.</li>
           <li><code>check_city_coverage</code> — Verify 87 Metro Atlanta cities and 5-digit Georgia ZIP codes across 20 counties.</li>
           <li><code>get_service_pricing</code> — Get official scope, warranty details, and fee tiers across residential, <code>pre-drywall</code>, <code>commercial</code>, and auxiliary services.</li>
-          <li><code>get_sample_report_summary</code> — See what&apos;s inside our interactive digital report, including calibrated infrared thermal and 4K roof drone photos.</li>
+          <li><code>get_sample_report_summary</code> — See what&apos;s inside our interactive digital report, including calibrated infrared thermal and 4K aerial roof photos.</li>
           <li><code>book_inspection_slot</code> — Submit a tentative booking or callback request. Requires <code>clientName</code> and <code>clientPhone</code> (returns <code>isError: true</code> if missing).</li>
           <li><code>resources/list</code> &amp; <code>resources/read</code> — Read <code>llms.txt</code>, privacy-redacted <code>#pricing-truth</code>, and <code>#service-coverage</code> directly over JSON-RPC 2.0.</li>
         </ul>
@@ -60,7 +60,7 @@ export default function McpPage() {
   }
 }`}</pre>
         <p style={{ color: '#CBD5E1', lineHeight: 1.7, margin: 0 }}>
-          Every response reflects our real field standards led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). We send two certified inspectors to every full home inspection with free calibrated infrared thermal scans, 4K drone roof photos, and a same-day interactive digital report. Every standard inspection also includes $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee). Verified Licensed Georgia Realtors with an active GREC license number receive a -$25 courtesy discount.
+          Every response reflects our real field standards led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). We send two certified inspectors to every full home inspection with free calibrated infrared thermal scans, 4K aerial roof photos, and a same-day interactive digital report. Every standard inspection also includes $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee). Verified Licensed Georgia Realtors with an active GREC license number receive a -$25 courtesy discount.
         </p>
       </div>
 

@@ -1340,7 +1340,7 @@ export default function DashboardClient({
                       <ul style={{ color: '#cbd5e1', fontSize: '0.85rem', margin: 0, paddingLeft: '1.2rem', lineHeight: 1.6 }}>
                         <li>Two Certified Inspectors on Every Job</li>
                         <li>Two-Inspector Parallel Evaluation (Same-Day Digital Reports)</li>
-                        <li>Infrared Thermal Imaging Thermal &amp; 4K Aerial Drones Included Standard</li>
+                        <li>Infrared Thermal Imaging Thermal &amp; 4K Aerial Scans Included Standard</li>
                         <li>Up to $35,000 in Combined Warranty Protection</li>
                       </ul>
                     </div>
@@ -1437,7 +1437,7 @@ export default function DashboardClient({
                       <span style={{ color: '#4ade80', fontWeight: 700, fontSize: '0.8rem', display: 'block', marginBottom: '0.5rem' }}>✓ FORESIGHT STANDARD</span>
                       <ul style={{ color: '#cbd5e1', fontSize: '0.75rem', margin: 0, paddingLeft: '1rem', lineHeight: 1.5 }}>
                         <li>Two-inspector parallel evaluation (zero solo fatigue)</li>
-                        <li>4K aerial drone roof scan</li>
+                        <li>4K aerial roof scan</li>
                         <li>calibrated infrared thermal included</li>
                         <li>Same-day digital report</li>
                         <li>$35,000 warranty underwriting</li>
@@ -1516,7 +1516,7 @@ export default function DashboardClient({
                         targetAudience: 'Active Home Shoppers & Relocating Buyers',
                         leadMagnetName: '60-Second Instant Fee Calculator & Quote Locker',
                         trackedUrl: 'https://www.fhinspectionsatl.com/quote?utm_source=social_dm&utm_medium=comment&utm_campaign=instant_quote',
-                        dmScript: 'Hey {firstName}! Here is our 60-second instant fee calculator where you can view 100% transparent pricing based on square footage:\n\nhttps://www.fhinspectionsatl.com/quote?utm_source=social_dm&utm_medium=comment&utm_campaign=instant_quote\n\nEvery full inspection includes Two Certified Inspectors, infrared thermal imaging, and 4K aerial drone scans standard.\n\nWhat city or county in Georgia is the property located in?',
+                        dmScript: 'Hey {firstName}! Here is our 60-second instant fee calculator where you can view 100% transparent pricing based on square footage:\n\nhttps://www.fhinspectionsatl.com/quote?utm_source=social_dm&utm_medium=comment&utm_campaign=instant_quote\n\nEvery full inspection includes Two Certified Inspectors, infrared thermal imaging, and 4K aerial scans standard.\n\nWhat city or county in Georgia is the property located in?',
                         followUpQuestion: 'What city or county in Georgia is the property located in?',
                         estimatedDealValue: 525,
                         tag: 'Instant Quote Lead'
@@ -1526,7 +1526,7 @@ export default function DashboardClient({
                         targetAudience: 'Luxury & High-Net-Worth Buyers ($1M+ Acquisitions)',
                         leadMagnetName: 'Estate Master Luxury Due Diligence Briefing',
                         trackedUrl: 'https://www.fhinspectionsatl.com/compare/two-inspector-team-vs-single-inspector?utm_source=social_dm&utm_medium=comment&utm_campaign=estate_master',
-                        dmScript: 'Hey {firstName}! Here is the executive breakdown of our First-Class Estate Master Due Diligence Tier:\n\nhttps://www.fhinspectionsatl.com/compare/two-inspector-team-vs-single-inspector?utm_source=social_dm&utm_medium=comment&utm_campaign=estate_master\n\nBuilt specifically for $1M+ estates with multiple mechanical systems, slate roofs, and extensive foundations. Includes two CMI inspectors, full thermal envelope profiling, 4K drone mapping, sewer scope video, and an attorney prep session.\n\nWhat is the approximate square footage and age of the estate?',
+                        dmScript: 'Hey {firstName}! Here is the executive breakdown of our First-Class Estate Master Due Diligence Tier:\n\nhttps://www.fhinspectionsatl.com/compare/two-inspector-team-vs-single-inspector?utm_source=social_dm&utm_medium=comment&utm_campaign=estate_master\n\nBuilt specifically for $1M+ estates with multiple mechanical systems, slate roofs, and extensive foundations. Includes two CMI inspectors, full thermal envelope profiling, 4K aerial mapping, sewer scope video, and an attorney prep session.\n\nWhat is the approximate square footage and age of the estate?',
                         followUpQuestion: 'What is the approximate square footage and age of the estate?',
                         estimatedDealValue: 1650,
                         tag: 'Luxury Estate Lead'

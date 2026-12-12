@@ -24,7 +24,7 @@ export default function ProcessSteps() {
         </svg>
       ),
       title: "Two-Inspector Check",
-      description: "Two certified inspectors walk the home side by side, checking the roof, structure, HVAC, electrical, and plumbing with calibrated thermal cameras and 4K drones."
+      description: "Two certified inspectors walk the home side by side, checking the roof, structure, HVAC, electrical, and plumbing with calibrated thermal cameras and 4K aerial scans."
     },
     {
       id: 3,

@@ -18,7 +18,7 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection & Certified Inspectors | From $345',
   },
-  description: '4.8★ full home inspections in Atlanta, GA from $345 ($295 condos). Two certified inspectors on every home, free thermal & drone scans, and $35,000 coverage.',
+  description: '4.8★ full home inspections in Atlanta, GA from $345 ($295 condos). Two certified inspectors on every home, free thermal & aerial scans, and $35,000 coverage.',
   keywords: [
     'full home inspection',
     'home inspection Atlanta GA',
@@ -35,7 +35,7 @@ export const metadata = {
     'pool and spa inspection Atlanta',
     'sewer scope inspection Atlanta',
     'thermal imaging home inspection Atlanta',
-    'aerial drone roof inspection Atlanta',
+    'aerial roof inspection Atlanta',
     '11 month warranty inspection Atlanta',
     'new construction inspection Atlanta',
     'pre-listing seller inspection Atlanta',
@@ -88,7 +88,7 @@ export const HOME_FAQS = [
   },
   {
     q: "What is the difference between a standard solo inspection and Foresight's Dual-Team CMI Protocol?",
-    a: "Because Georgia doesn't license home inspectors, quality varies widely. A solo inspector often spends four or more hours walking a house alone, where fatigue creeps in and thermal or drone scans cost extra. Under Christopher Boykin's Dual-Team CMI Protocol, two certified inspectors split the structure and mechanicals at the same time. You get calibrated infrared thermal scans, 4K drone roof photos, a same-day interactive digital report, and up to $35,000 in protection."
+    a: "Because Georgia doesn't license home inspectors, quality varies widely. A solo inspector often spends four or more hours walking a house alone, where fatigue creeps in and thermal or aerial scans cost extra. Under Christopher Boykin's Dual-Team CMI Protocol, two certified inspectors split the structure and mechanicals at the same time. You get calibrated infrared thermal scans, 4K aerial roof photos, a same-day interactive digital report, and up to $35,000 in protection."
   },
   {
     q: "What is covered under Foresight's up to $35,000 in warranties and guarantees?",
@@ -108,7 +108,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How do I schedule a certified home inspection near me in Metro Atlanta?",
-    a: "You can book online 24/7 or call (678) 480-2110, Monday through Saturday, with Sunday inspections available By Appointment Only. Every full inspection includes two certified inspectors, calibrated infrared thermal scans, 4K drone roof photos, and 24-hour digital reports."
+    a: "You can book online 24/7 or call (678) 480-2110, Monday through Saturday, with Sunday inspections available By Appointment Only. Every full inspection includes two certified inspectors, calibrated infrared thermal scans, 4K aerial roof photos, and 24-hour digital reports."
   },
   {
     q: "Can I get an itemized repair cost estimate for contractor repairs?",
@@ -203,7 +203,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-description">
-            Buying a home in Metro Atlanta is a big decision, and Georgia&apos;s 5-to-10 day due diligence window moves fast. Led by Certified Master Inspector® Christopher Boykin, we send two certified inspectors to every home across 20 counties. Every visit includes calibrated infrared thermal scans, 4K drone roof photos, and up to $35,000 in warranty protection.
+            Buying a home in Metro Atlanta is a big decision, and Georgia&apos;s 5-to-10 day due diligence window moves fast. Led by Certified Master Inspector® Christopher Boykin, we send two certified inspectors to every home across 20 counties. Every visit includes calibrated infrared thermal scans, 4K aerial roof photos, and up to $35,000 in warranty protection.
           </p>
 
           <div className="hero-cta-group">
@@ -488,7 +488,7 @@ export default function Home() {
                   Buyer Inspections From $345
                 </h3>
                 <p style={{ fontSize: '0.92rem', color: '#CBD5E1', lineHeight: 1.55, margin: 0 }}>
-                  Condos from $295, Pre-Drywall from $275, New Construction from $400. Free thermal, 4K drone scans &amp; $35,000 protection.
+                  Condos from $295, Pre-Drywall from $275, New Construction from $400. Free thermal, 4K aerial scans &amp; $35,000 protection.
                 </p>
               </div>
               <span style={{ marginTop: '1rem', fontSize: '0.88rem', fontWeight: 700, color: 'var(--color-gold)' }}>
@@ -590,7 +590,7 @@ export default function Home() {
                   </li>
                   <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
                     <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span>
-                    <div><strong>Free 4K Aerial Drone Roof Scan:</strong> High-definition shingle, chimney, flashing, and valley inspection on steep or high roofs.</div>
+                    <div><strong>Free 4K Aerial Roof Scan:</strong> High-definition shingle, chimney, flashing, and valley inspection on steep or high roofs.</div>
                   </li>
                   <li style={{ display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
                     <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span>
@@ -715,7 +715,7 @@ export default function Home() {
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                     <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Advanced Diagnostic Suite:</strong> Complimentary infrared thermal imaging and 4K aerial drone roof scans.</div>
+                    <div><strong>Advanced Diagnostic Suite:</strong> Complimentary infrared thermal imaging and 4K aerial roof scans.</div>
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                     <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
@@ -831,7 +831,7 @@ export default function Home() {
                 <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem 0', color: '#F1F5F9', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                   <li>✓ Lead <strong>Certified Master Inspector® (CMI)</strong> + Senior Inspector</li>
                   <li>✓ Extended 4+ hour dedicated property evaluation window</li>
-                  <li>✓ Full Aerial Drone Scanning + infrared thermal Envelope Diagnostics</li>
+                  <li>✓ Full Aerial Roof Scanning + infrared thermal Envelope Diagnostics</li>
                   <li>✓ Dedicated 1-on-1 post-inspection strategy call with lead CMI</li>
                   <li>✓ Priority report turnaround &amp; Up to $35,000 Warranty &amp; Guarantee Protection</li>
                 </ul>
@@ -908,10 +908,10 @@ export default function Home() {
                 Georgia doesn&apos;t require a state license to inspect homes, so training varies widely. Christopher Boykin earned the board-certified Certified Master Inspector® (CMI) designation, held by fewer than 3% of inspectors in North America.
               </p>
               <p style={{ marginBottom: '1.25rem', fontSize: '1rem', color: '#475569', lineHeight: 1.6 }}>
-                He pairs with a second certified inspector on every home, following InterNACHI Standards of Practice. We bring calibrated infrared thermal cameras, 4K drones, and moisture meters, and you&apos;ll have your interactive digital report within 24 hours.
+                He pairs with a second certified inspector on every home, following InterNACHI Standards of Practice. We bring calibrated infrared thermal cameras, 4K aerial scans, and moisture meters, and you&apos;ll have your interactive digital report within 24 hours.
               </p>
               <p style={{ marginBottom: '1.5rem', fontSize: '1rem', color: '#1E293B', lineHeight: 1.6, background: '#F8FAFC', padding: '1.25rem', borderLeft: '4px solid var(--color-gold)', borderRadius: 'var(--radius-sm)', boxShadow: '0 2px 8px rgba(0,0,0,0.03)' }}>
-                Every full inspection includes calibrated infrared thermal scans and aerial drone roof checks at no extra charge. You&apos;re also backed by up to $35,000 in combined protection: our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
+                Every full inspection includes calibrated infrared thermal scans and aerial roof checks at no extra charge. You&apos;re also backed by up to $35,000 in combined protection: our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI&rsquo;s $25,000 Honor Guarantee.
               </p>
               <ul className="cms-content" style={{ marginBottom: '2rem', listStyle: 'none' }}>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', fontWeight: 600, color: '#0F172A' }}>
@@ -933,7 +933,7 @@ export default function Home() {
                   <span style={{ color: 'var(--color-gold)' }}>✓</span> Termite &amp; Wood Destroying Organism (WDO) Evaluations
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', fontWeight: 600, color: '#0F172A' }}>
-                  <span style={{ color: 'var(--color-gold)' }}>✓</span> Certified Drone Pilot for Aerial Roof Scans
+                  <span style={{ color: 'var(--color-gold)' }}>✓</span> Certified Aerial Roof Imaging Specialist
                 </li>
               </ul>
               <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -1041,16 +1041,16 @@ export default function Home() {
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
                   src="/images/drone-remote.webp"
-                  alt="High-resolution aerial drone operator remote controller with telemetry screen"
+                  alt="High-resolution aerial operator remote controller with telemetry screen"
                   fill
                   sizes="90px"
                   style={{ objectFit: 'cover' }}
                 />
               </div>
               <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Drones</h3>
+                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>High-Resolution Aerial Imaging</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We fly 4K camera drones over roofs, chimneys, eaves, and gutters that are too steep, high, or fragile to walk safely. You still get clear close-ups of every shingle and flashing line.
+                  We capture 4K aerial imaging of roofs, chimneys, eaves, and gutters that are too steep, high, or fragile to walk safely. You still get clear close-ups of every shingle and flashing line.
                 </p>
               </div>
             </div>
@@ -1121,7 +1121,7 @@ export default function Home() {
             </div>
             <div className="card">
               <h3 style={{ marginBottom: '1rem' }}>Advanced Tech Included</h3>
-              <p>We use thermal imaging, drone technology, and electronic moisture meters to spot hidden defects.</p>
+              <p>We use thermal imaging, aerial imaging technology, and electronic moisture meters to spot hidden defects.</p>
             </div>
             <div className="card">
               <h3 style={{ marginBottom: '1rem' }}>Clear, Actionable Reports</h3>

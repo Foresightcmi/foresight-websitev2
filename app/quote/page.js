@@ -4,7 +4,7 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection Quote Calculator | From $345',
   },
-  description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and drone scans.',
+  description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
   keywords: ['home inspection cost calculator', 'home inspection cost calculator Atlanta', 'home inspection price quote Georgia', 'Atlanta home inspector cost', 'instant home inspection quote'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
@@ -17,7 +17,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Atlanta Home Inspection Quote Calculator | From $345',
-    description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and drone scans.',
+    description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -117,7 +117,7 @@ export default function QuotePage() {
                 Official Metro Atlanta Square-Footage Fee Schedule
               </h2>
               <p style={{ margin: 0, color: '#CBD5E1', fontSize: '0.94rem' }}>
-                Every primary inspection sends two certified inspectors led by CMI Christopher Boykin (#MICB-1082). Calibrated infrared thermal scans, 4K roof drone photos, and $35,000 combined protection are included at no extra cost.
+                Every primary inspection sends two certified inspectors led by CMI Christopher Boykin (#MICB-1082). Calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 combined protection are included at no extra cost.
               </p>
             </div>
             <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#D4AF37' }}>Last updated: December 2026</span>
