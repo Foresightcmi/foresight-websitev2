@@ -360,5 +360,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance"
+  },
+  {
+    "postId": 12,
+    "title": "HVAC Heat Exchanger Cracking & Carbon Monoxide Risks",
+    "publishedAt": "2026-12-12T08:22:48.806Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/quote"
   }
 ]
