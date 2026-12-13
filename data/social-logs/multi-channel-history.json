@@ -370,5 +370,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/quote"
+  },
+  {
+    "postId": 13,
+    "title": "Stucco & EIFS Moisture Intrusion Across Georgia Luxury Homes",
+    "publishedAt": "2026-12-13T06:34:54.092Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/defects/stucco-eifs-moisture-inspection"
   }
 ]
