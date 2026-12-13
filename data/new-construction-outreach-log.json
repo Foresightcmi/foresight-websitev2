@@ -1022,5 +1022,45 @@
     "messageId": "<6453ecb6-27ae-ed8b-88a6-fcba67461067@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7878262.html",
     "sentAt": "2026-12-13T16:11:09.687Z"
+  },
+  {
+    "recordId": "NC-7845411",
+    "address": "3404 Ripple Loop #130, Atlanta, GA 30349",
+    "recipient": "s.mason@pbgbuilt.com",
+    "messageId": "<04c26444-011f-8aa4-a5de-133d4e484ac8@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7845411.html",
+    "sentAt": "2026-12-13T18:49:39.965Z"
+  },
+  {
+    "recordId": "NC-7861591",
+    "address": "10765 Shallowford Road, Roswell, GA 30075",
+    "recipient": "robin.blass@harrynorman.com",
+    "messageId": "<8bd37c15-d01b-df0a-165a-b59c4cc13c70@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7861591.html",
+    "sentAt": "2026-12-13T18:50:02.388Z"
+  },
+  {
+    "recordId": "NC-7856065",
+    "address": "10745 Shallowford Road, Roswell, GA 30075",
+    "recipient": "igorark@gmail.com",
+    "messageId": "<62b1b628-7e66-aa1a-c5da-a0f23e80105f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856065.html",
+    "sentAt": "2026-12-13T18:50:24.340Z"
+  },
+  {
+    "recordId": "NC-7867260",
+    "address": "350 Lum Crowe Road, Roswell, GA 30075",
+    "recipient": "reid@reidcaseyteam.com",
+    "messageId": "<99e003c0-32bb-b3e3-ede2-73b318832a5b@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7867260.html",
+    "sentAt": "2026-12-13T18:50:45.326Z"
+  },
+  {
+    "recordId": "NC-7864420",
+    "address": "139 Fairway Drive, Acworth, GA 30101",
+    "recipient": "shelease@shelease.com",
+    "messageId": "<f7d29d78-637e-4755-0bac-541256b5996d@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864420.html",
+    "sentAt": "2026-12-13T18:51:07.820Z"
   }
 ]
