@@ -1062,5 +1062,45 @@
     "messageId": "<f7d29d78-637e-4755-0bac-541256b5996d@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864420.html",
     "sentAt": "2026-12-13T18:51:07.820Z"
+  },
+  {
+    "recordId": "NC-7840278",
+    "address": "508 Tune Row, Alpharetta, GA 30009",
+    "recipient": "tonyvalentino@brockbuilt.com",
+    "messageId": "<d7ff89f6-ca7c-c77a-d366-0223cf8b7006@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7840278.html",
+    "sentAt": "2026-12-13T20:48:01.284Z"
+  },
+  {
+    "recordId": "NC-7854576",
+    "address": "470 Gold Hill Drive SE, Acworth, GA 30102",
+    "recipient": "nikki@vonrudenandseal.com",
+    "messageId": "<5b3e50dc-29c0-e0e0-fcfb-297f260d3ca4@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854576.html",
+    "sentAt": "2026-12-13T20:48:23.326Z"
+  },
+  {
+    "recordId": "NC-7781573",
+    "address": "160 Lake Estates Drive, Roswell, GA 30075",
+    "recipient": "nicholas.brown@compass.com",
+    "messageId": "<32662445-81f5-af0b-fd9a-42bb57921c71@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7781573.html",
+    "sentAt": "2026-12-13T20:48:45.166Z"
+  },
+  {
+    "recordId": "NC-7869115",
+    "address": "5439 Baybrook Circle, South Fulton, GA 30349",
+    "recipient": "quincyjanuary@outlook.com",
+    "messageId": "<85de0c27-d878-427b-0a41-2b96838249df@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869115.html",
+    "sentAt": "2026-12-13T20:49:06.386Z"
+  },
+  {
+    "recordId": "NC-7859670",
+    "address": "15448 Hopewell Road, Milton, GA 30004",
+    "recipient": "bonniesmith@atlantafinehomes.com",
+    "messageId": "<75cffeae-0ee7-77d2-6de8-7aa5ceeed934@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7859670.html",
+    "sentAt": "2026-12-13T20:49:27.273Z"
   }
 ]
