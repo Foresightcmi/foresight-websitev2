@@ -47,9 +47,30 @@
     "marcoliver.md@gmail.com|Re: Home Inspection Quote - 4376 Blackland Drive, Marietta, GA 30067",
     "thomaswalker@renaissancedataapp.com|Re: Nataki - proposal for Foresight Home Inspections",
     "updates@watch.tubitv.com|=?UTF-8?B?V2XigJlyZQ==?= bad at gift wrapping.",
-    "friends@facebookmail.com|You're now friends with Tumeka Jinks! See her photos, posts and more."
+    "friends@facebookmail.com|You're now friends with Tumeka Jinks! See her photos, posts and more.",
+    "ltgates2012@gmail.com|Re: Your Post-Repair Re-Inspection has been Scheduled - Action",
+    "support@homegauge.com|FORESIGHT POST REPAIR RE-INSPECTION AGREEMENT for 3286 Morris Hills",
+    "ltgates2012@gmail.com|Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -"
   ],
   "recentReplies": [
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -",
+      "snippet": "Message-ID: <CAGhYXGM8t6WbD09uUHnfLR2B6DNanFkvu_t91ndQiPihpWfQXw@mail.gmail.com> Subject: Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC - Action Required )",
+      "detectedAt": "2026-12-13T05:15:25.497Z"
+    },
+    {
+      "email": "support@homegauge.com",
+      "subject": "FORESIGHT POST REPAIR RE-INSPECTION AGREEMENT for 3286 Morris Hills",
+      "snippet": "sage-ID: <234392847.85631797105233287.JavaMail.appuser@classic-web-76647bd68-r4qcf> Subject: FORESIGHT POST REPAIR RE-INSPECTION AGREEMENT for 3286 Morris Hills Dr Viewed )",
+      "detectedAt": "2026-12-13T05:15:25.276Z"
+    },
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Your Post-Repair Re-Inspection has been Scheduled - Action",
+      "snippet": "il.com> Message-ID: <CAGhYXGOY3ph9B3JOEUgxOGnH5gPLk9Wxx6yecXvwr-R1f9BZPQ@mail.gmail.com> Subject: Re: Your Post-Repair Re-Inspection has been Scheduled - Action Required )",
+      "detectedAt": "2026-12-13T05:15:24.997Z"
+    },
     {
       "email": "friends@facebookmail.com",
       "subject": "You're now friends with Tumeka Jinks! See her photos, posts and more.",
@@ -331,12 +352,6 @@
       "subject": "=?UTF-8?q?We're_Trying_Something_New!_Join_Our_First_Shmooze_Community_Cl?=",
       "snippet": "l?= =?UTF-8?q?eanup_=F0=9F=8D=91?= From: The Southern Shmooze Weekly <thesouthernshmooze@substack.com> Message-Id: <20261109182805.3.6d9f023ed19d2daa@mg-d1.substack.com> )",
       "detectedAt": "2026-11-12T03:53:34.969Z"
-    },
-    {
-      "email": "notification@facebookmail.com",
-      "subject": "=?UTF-8?B?U2hhbm5vbiBXaWxsaWFt?= =?UTF-8?B?cyBSZWFsdG9yIEVsZW1l?=",
-      "snippet": "c=?= =?UTF-8?B?IHRvLi4uIg==?= From: \"Shannon Williams... on Facebook\" <notification@facebookmail.com> Message-ID: <bc3f4d46-ea6a-48a2-bfe7-02fd2c1e11ff@facebookmail.com> )",
-      "detectedAt": "2026-11-12T03:53:34.651Z"
     }
   ]
 }
