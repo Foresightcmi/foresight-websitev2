@@ -16,6 +16,7 @@
 - [Streamable HTTP MCP Server](https://www.fhinspectionsatl.com/api/mcp): JSON-RPC 2.0 endpoint with calculate_quote, check_city_coverage, get_service_pricing, get_sample_report_summary, and book_inspection_slot. Manifest at https://www.fhinspectionsatl.com/.well-known/mcp.json.
 - [A2A Agent Card](https://www.fhinspectionsatl.com/.well-known/agent-card.json) and [OpenAPI 3.1 Spec](https://www.fhinspectionsatl.com/openapi.json) and [API Docs](https://www.fhinspectionsatl.com/developers).
 - [Instant Quote Calculator](https://www.fhinspectionsatl.com/quote): Upfront square-footage pricing and 24/7 online booking.
+- [New Georgia Realtor First-Inspection Survival Kit](https://www.fhinspectionsatl.com/first-deal): Field guide, buyer prep script, 267-home Metro Atlanta defect ranges, and zero-pitch 35-minute clinic resources for newly licensed agents (0-12 months).
 
 ## Core Inspection & Specialty Diagnostic Services (11 Total)
 - [Radon Gas Testing (Call for Quote)](https://www.fhinspectionsatl.com/services/radon-testing): Continuous 48-hour electronic radon monitoring. Call (678) 480-2110 for Quote.

@@ -990,5 +990,37 @@
     "messageId": "<9db6daf0-8d14-2e48-5001-756ab345df25@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855809.html",
     "sentAt": "2026-12-09T20:35:23.145Z"
+  },
+  {
+    "recordId": "NC-7846628",
+    "address": "2182 Prospect Road NE, Lawrenceville, GA 30043",
+    "recipient": "dewey.luong@serhant.com",
+    "messageId": "<e96f37ea-43ba-d74b-1311-4e98f11d602a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7846628.html",
+    "sentAt": "2026-12-13T16:10:03.709Z"
+  },
+  {
+    "recordId": "NC-7865309",
+    "address": "170 Rolison Way, Fayetteville, GA 30214",
+    "recipient": "chris.hammond@llaneco.com",
+    "messageId": "<57518e8f-6b66-f08c-1149-a23e47ade096@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7865309.html",
+    "sentAt": "2026-12-13T16:10:25.815Z"
+  },
+  {
+    "recordId": "NC-7873773",
+    "address": "67 Hartwell Court, Hoschton, GA 30548",
+    "recipient": "dfoster@gonorton.com",
+    "messageId": "<58072217-e831-5b70-57c9-7e3aa1b01fd5@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7873773.html",
+    "sentAt": "2026-12-13T16:10:47.261Z"
+  },
+  {
+    "recordId": "NC-7878262",
+    "address": "1328 Fagiolo Street, Mcdonough, GA 30253",
+    "recipient": "shantia.wilson@starlighthomes.com",
+    "messageId": "<6453ecb6-27ae-ed8b-88a6-fcba67461067@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7878262.html",
+    "sentAt": "2026-12-13T16:11:09.687Z"
   }
 ]

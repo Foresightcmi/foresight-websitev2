@@ -15,7 +15,7 @@ const GAR_PRESETS = [
     id: 'electrical',
     label: 'Electrical Panel',
     category: 'Electrical Service Panel',
-    repairClause: 'Seller agrees to hire a licensed electrician to inspect the main panel, fix double-tapped breakers, and properly bond neutral and ground buses. Seller will give Buyer the licensed electrician\'s paid invoice before closing.',
+    repairClause: 'Seller agrees to hire a licensed electrician to evaluate the main panel, fix double-tapped breakers, and properly bond neutral and ground buses. Seller will give Buyer the licensed electrician\'s paid invoice before closing.',
     defaultCredit: 1200,
   },
   {
@@ -356,6 +356,14 @@ export default function RealtorsClient() {
 
           {/* Generator Interface */}
           <div style={{ maxWidth: '960px', margin: '0 auto', background: '#1E293B', borderRadius: 'var(--radius-lg)', padding: '2.5rem', border: '1px solid #334155', boxShadow: '0 12px 40px rgba(0,0,0,0.35)' }}>
+            <div style={{ marginBottom: '1.75rem', padding: '1rem 1.25rem', background: 'rgba(15, 23, 42, 0.85)', borderLeft: '4px solid var(--color-gold)', borderRadius: '6px', border: '1px solid #334155' }}>
+              <p style={{ margin: '0 0 0.5rem', fontSize: '0.9rem', color: '#E2E8F0', lineHeight: 1.55 }}>
+                <strong>Georgia Legal &amp; Managing Broker Review Notice (O.C.G.A. &sect; 15-19-51):</strong> These physical defect scope notes are educational starting points only, not legal advice or contract drafting. Always review and finalize Georgia Repair Amendment stipulations with your Managing Broker or a Georgia closing attorney prior to your Due Diligence deadline.
+              </p>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--color-gold)' }}>
+                Brand-new Georgia agent (0&ndash;12 months licensed)? <Link href="/first-deal" style={{ color: '#FFFFFF', textDecoration: 'underline', fontWeight: 700 }}>Open the First-Inspection Survival Kit &rarr;</Link>
+              </p>
+            </div>
             
             {/* Step 1: Mode Switcher */}
             <div style={{ marginBottom: '2rem' }}>

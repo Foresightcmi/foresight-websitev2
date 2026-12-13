@@ -74,6 +74,7 @@ const TARGET_FILES = [
   'app/page.js',
   'app/realtors/RealtorsClient.js',
   'app/realtors/page.js',
+  'app/first-deal/page.js',
   'app/repair-credit-calculator/page.js',
   'app/components/DueDiligenceCalculator.js',
   'app/components/QualityChecklist.js',

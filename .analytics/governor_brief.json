@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-07T14:20:18.247862+00:00",
-  "retrieved_on": "2026-12-07",
+  "generated_at": "2026-12-13T16:08:03.571110+00:00",
+  "retrieved_on": "2026-12-13",
   "venture_slug": "foresight-home-inspections",
   "core_update_gate": {
-    "edit_mode": "NORMAL",
-    "readiness_mode": "PRE_ROLLOUT_PREP_WINDOW",
+    "edit_mode": "FREEZE",
+    "readiness_mode": "FREEZE_LOCKED",
     "active_rollout": false,
-    "blocking_updates": [],
+    "blocking_updates": [
+      {
+        "id": "heo3hA3QQ3rnMjqxFW5z",
+        "title": "December 2026 spam update",
+        "hashtag": "#DecemberSpamUpdate2026",
+        "begin": "2026-12-08T08:29:00+00:00",
+        "end": "2026-12-09T12:45:00+00:00",
+        "latest_status_text": "The rollout was complete as of December 9, 2026.",
+        "source_url": "https://status.search.google.com/incidents.json",
+        "retrieved_on": "2026-12-13",
+        "reason": "WITHIN_7D_POST_ROLLOUT_COOLDOWN"
+      }
+    ],
     "preannounced_updates": [
       {
         "id": "AXrqxXXdtSjj3672ux7X",
@@ -16,11 +28,21 @@
         "end": null,
         "latest_status_text": "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07",
+        "retrieved_on": "2026-12-13",
         "stage": "PRE_ROLLOUT_NOTICE"
       }
     ],
     "recent_ranking_updates": [
+      {
+        "id": "heo3hA3QQ3rnMjqxFW5z",
+        "title": "December 2026 spam update",
+        "hashtag": "#DecemberSpamUpdate2026",
+        "begin": "2026-12-08T08:29:00+00:00",
+        "end": "2026-12-09T12:45:00+00:00",
+        "latest_status_text": "The rollout was complete as of December 9, 2026.",
+        "source_url": "https://status.search.google.com/incidents.json",
+        "retrieved_on": "2026-12-13"
+      },
       {
         "id": "AXrqxXXdtSjj3672ux7X",
         "title": "December 2026 core update",
@@ -29,7 +51,7 @@
         "end": null,
         "latest_status_text": "Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "WLxcJyC6jMWMfryxsKMc",
@@ -39,7 +61,7 @@
         "end": "2026-11-24T14:03:00+00:00",
         "latest_status_text": "The rollout was complete as of November 24, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "XhUDXP7A67iHCD2kmbVu",
@@ -49,7 +71,7 @@
         "end": "2026-10-08T08:00:00+00:00",
         "latest_status_text": "The rollout was complete as of October 8, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "LEubPCm2octf2uMqCFKE",
@@ -59,7 +81,7 @@
         "end": "2026-08-21T08:49:00+00:00",
         "latest_status_text": "The rollout was complete as of August 21, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "YUX1peHev5a4fkxLDiUQ",
@@ -69,7 +91,7 @@
         "end": "2026-06-26T17:00:00+00:00",
         "latest_status_text": "The rollout was complete as of June 26, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "wdAXJk6LRRihEjpzEeWE",
@@ -79,7 +101,7 @@
         "end": "2026-06-02T12:40:00+00:00",
         "latest_status_text": "The rollout was complete as of June 2, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       },
       {
         "id": "7eTbAa2jWdToLkraZj5y",
@@ -89,33 +111,25 @@
         "end": "2026-04-08T13:00:00+00:00",
         "latest_status_text": "The rollout was complete as of April 8, 2026.",
         "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
-      },
-      {
-        "id": "VbnSXAH4SmEcxPtx4YSD",
-        "title": "March 2026 spam update",
-        "hashtag": "#MarchSpamUpdate2026",
-        "begin": "2026-03-24T19:00:00+00:00",
-        "end": "2026-03-25T14:30:00+00:00",
-        "latest_status_text": "The rollout was complete as of March 25, 2026.",
-        "source_url": "https://status.search.google.com/incidents.json",
-        "retrieved_on": "2026-12-07"
+        "retrieved_on": "2026-12-13"
       }
     ],
     "source_url": "https://status.search.google.com/incidents.json",
-    "retrieved_on": "2026-12-07"
+    "retrieved_on": "2026-12-13"
   },
-  "allow_existing_page_rewrites": true,
+  "allow_existing_page_rewrites": false,
   "sync_summary": {
     "window": [
-      "2026-10-10",
-      "2026-12-05"
+      "2026-10-16",
+      "2026-12-11"
     ],
-    "git_deploys_indexed": 1,
+    "git_deploys_indexed": 39,
     "auth_source": "service_account:ga4-key.json",
     "gsc_rows": 50000,
-    "ga4_rows": 1709,
-    "could_not_see": [],
+    "ga4_rows": 0,
+    "could_not_see": [
+      "ga4_sync_error:ConnectError"
+    ],
     "resolved_gsc_site": "https://www.fhinspectionsatl.com/",
     "fallback_snapshot_rows": 0
   },
@@ -126,125 +140,114 @@
     "/compare/foresight-vs-scott-home-services",
     "/service-areas/chattahoochee-hills",
     "/services",
-    "/services/11-month-warranty-inspection/acworth",
-    "/services/11-month-warranty-inspection/alpharetta",
     "/services/11-month-warranty-inspection/atlanta",
+    "/services/11-month-warranty-inspection/cartersville",
     "/services/11-month-warranty-inspection/kennesaw",
-    "/services/11-month-warranty-inspection/marietta",
     "/services/11-month-warranty-inspection/sandy-springs",
     "/services/11-month-warranty-inspection/smyrna",
     "/services/11-month-warranty-inspection/woodstock",
+    "/services/buyer-inspection/alpharetta",
     "/services/buyer-inspection/doraville",
     "/services/buyer-inspection/forest-park",
-    "/services/buyer-inspection/norcross",
+    "/services/buyer-inspection/hapeville",
+    "/services/buyer-inspection/morrow",
     "/services/commercial-property-inspection/alpharetta",
-    "/services/commercial-property-inspection/decatur",
     "/services/commercial-property-inspection/douglasville",
     "/services/commercial-property-inspection/duluth",
-    "/services/commercial-property-inspection/morrow",
     "/services/commercial-property-inspection/norcross",
+    "/services/mold-testing/dallas",
     "/services/mold-testing/stockbridge",
+    "/services/new-construction-inspection/acworth",
     "/services/new-construction-inspection/cartersville",
     "/services/new-construction-inspection/duluth",
     "/services/new-construction-inspection/smyrna",
-    "/services/pool-inspection/johns-creek",
     "/services/pool-inspection/powder-springs",
     "/services/pool-inspection/smyrna",
     "/services/pool-inspection/woodstock",
     "/services/pre-listing-inspection/acworth",
     "/services/pre-listing-inspection/canton",
+    "/services/pre-listing-inspection/powder-springs",
     "/services/pre-listing-inspection/sandy-springs",
     "/services/pre-listing-inspection/woodstock",
     "/services/radon-testing",
     "/services/radon-testing/acworth",
     "/services/sewer-scope-inspection/austell",
-    "/services/sewer-scope-inspection/griffin",
-    "/services/sewer-scope-inspection/peachtree-city"
+    "/services/sewer-scope-inspection/canton",
+    "/services/sewer-scope-inspection/griffin"
   ],
   "priority_internal_link_targets": [
     {
       "url": "/quote",
-      "sessions": 15,
+      "sessions": 17,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
       "conversion_rate_pct": 100.0,
-      "intent_events": 28.0,
+      "intent_events": 27.0,
       "gsc_clicks": 0.0,
-      "gsc_impressions": 379.0,
-      "avg_position": 40.7
+      "gsc_impressions": 297.0,
+      "avg_position": 37.69
     },
     {
-      "url": "/service-areas/sandy-springs",
+      "url": "/services/sewer-scope-inspection/atlanta",
       "sessions": 3,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
       "conversion_rate_pct": 100.0,
-      "intent_events": 6.0,
+      "intent_events": 5.0,
       "gsc_clicks": 0.0,
-      "gsc_impressions": 0.0,
-      "avg_position": 0.0
+      "gsc_impressions": 341.0,
+      "avg_position": 21.76
     },
     {
       "url": "/services",
-      "sessions": 6,
-      "revenue": 0.0,
-      "revenue_per_session": 0.0,
-      "conversion_rate_pct": 50.0,
-      "intent_events": 3.0,
-      "gsc_clicks": 0.0,
-      "gsc_impressions": 1132.0,
-      "avg_position": 55.65
-    },
-    {
-      "url": "/defects/stucco-eifs-moisture-inspection",
       "sessions": 5,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
-      "conversion_rate_pct": 20.0,
-      "intent_events": 1.0,
+      "conversion_rate_pct": 60.0,
+      "intent_events": 3.0,
       "gsc_clicks": 0.0,
-      "gsc_impressions": 721.0,
-      "avg_position": 6.67
-    },
-    {
-      "url": "/services/mold-testing/fayetteville",
-      "sessions": 7,
-      "revenue": 0.0,
-      "revenue_per_session": 0.0,
-      "conversion_rate_pct": 14.29,
-      "intent_events": 1.0,
-      "gsc_clicks": 1.0,
-      "gsc_impressions": 66.0,
-      "avg_position": 30.61
+      "gsc_impressions": 942.0,
+      "avg_position": 54.11
     },
     {
       "url": "/service-areas/marietta",
-      "sessions": 5,
+      "sessions": 4,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
-      "conversion_rate_pct": 20.0,
+      "conversion_rate_pct": 25.0,
       "intent_events": 1.0,
       "gsc_clicks": 0.0,
-      "gsc_impressions": 30.0,
-      "avg_position": 45.73
+      "gsc_impressions": 101.0,
+      "avg_position": 43.15
     },
     {
-      "url": "/service-areas/acworth",
-      "sessions": 3,
+      "url": "/services/mold-testing/fayetteville",
+      "sessions": 6,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
-      "conversion_rate_pct": 33.33,
+      "conversion_rate_pct": 16.67,
       "intent_events": 1.0,
-      "gsc_clicks": 0.0,
-      "gsc_impressions": 0.0,
-      "avg_position": 0.0
+      "gsc_clicks": 1.0,
+      "gsc_impressions": 61.0,
+      "avg_position": 30.97
     },
     {
       "url": "/services/new-construction-inspection",
-      "sessions": 10,
+      "sessions": 13,
       "revenue": 0.0,
       "revenue_per_session": 0.0,
-      "conversion_rate_pct": 10.0,
+      "conversion_rate_pct": 7.69,
+      "intent_events": 1.0,
+      "gsc_clicks": 0.0,
+      "gsc_impressions": 5.0,
+      "avg_position": 58.0
+    },
+    {
+      "url": "/(not set)",
+      "sessions": 17,
+      "revenue": 0.0,
+      "revenue_per_session": 0.0,
+      "conversion_rate_pct": 5.88,
       "intent_events": 1.0,
       "gsc_clicks": 0.0,
       "gsc_impressions": 0.0,
@@ -255,97 +258,105 @@
     {
       "query": "efis stucco evaluations",
       "url": "/defects/stucco-eifs-moisture-inspection",
-      "impressions": 347.0,
+      "impressions": 350.0,
       "clicks": 0.0,
-      "avg_position": 3.73,
-      "est_click_upside": 38.2
+      "avg_position": 4.23,
+      "est_click_upside": 38.5
     },
     {
       "query": "eifs stucco evaluations",
       "url": "/defects/stucco-eifs-moisture-inspection",
-      "impressions": 327.0,
+      "impressions": 326.0,
       "clicks": 0.0,
-      "avg_position": 4.28,
-      "est_click_upside": 36.0
-    },
-    {
-      "query": "mold inspection sandy springs",
-      "url": "/services/mold-testing/sandy-springs",
-      "impressions": 82.0,
-      "clicks": 0.0,
-      "avg_position": 6.7,
-      "est_click_upside": 9.0
-    },
-    {
-      "query": "commercial inspections fulton county",
-      "url": "/services/commercial-property-inspection/alpharetta",
-      "impressions": 75.0,
-      "clicks": 0.0,
-      "avg_position": 9.6,
-      "est_click_upside": 8.2
-    },
-    {
-      "query": "commercial inspections gwinnett county",
-      "url": "/services/commercial-property-inspection/duluth",
-      "impressions": 71.0,
-      "clicks": 0.0,
-      "avg_position": 6.45,
-      "est_click_upside": 7.8
-    },
-    {
-      "query": "home inspector in acworth, ga",
-      "url": "/services/buyer-inspection/acworth",
-      "impressions": 130.0,
-      "clicks": 0.0,
-      "avg_position": 17.65,
-      "est_click_upside": 7.8
-    },
-    {
-      "query": "digital inspection reports georgia",
-      "url": "/samples",
-      "impressions": 66.0,
-      "clicks": 0.0,
-      "avg_position": 4.74,
-      "est_click_upside": 7.3
-    },
-    {
-      "query": "home inspections sugar hill, ga",
-      "url": "/services/buyer-inspection/sugar-hill",
-      "impressions": 62.0,
-      "clicks": 0.0,
-      "avg_position": 9.81,
-      "est_click_upside": 6.8
-    },
-    {
-      "query": "property inspections johns creek, ga",
-      "url": "/service-areas/johns-creek",
-      "impressions": 61.0,
-      "clicks": 0.0,
-      "avg_position": 7.02,
-      "est_click_upside": 6.7
-    },
-    {
-      "query": "certified home inspectors woodstock, ga",
-      "url": "/services/buyer-inspection/woodstock",
-      "impressions": 60.0,
-      "clicks": 0.0,
-      "avg_position": 7.43,
-      "est_click_upside": 6.6
-    },
-    {
-      "query": "home inspectors fayetteville ga",
-      "url": "/services/buyer-inspection/fayetteville",
-      "impressions": 60.0,
-      "clicks": 0.0,
-      "avg_position": 9.62,
-      "est_click_upside": 6.6
+      "avg_position": 4.19,
+      "est_click_upside": 35.9
     },
     {
       "query": "air quality testing atlanta",
       "url": "/blog/mold-testing-atlanta-indoor-air-quality-inspection-guide",
-      "impressions": 103.0,
+      "impressions": 83.0,
       "clicks": 0.0,
-      "avg_position": 13.66,
+      "avg_position": 9.39,
+      "est_click_upside": 9.1
+    },
+    {
+      "query": "commercial inspections fulton county",
+      "url": "/services/commercial-property-inspection/alpharetta",
+      "impressions": 79.0,
+      "clicks": 0.0,
+      "avg_position": 9.27,
+      "est_click_upside": 8.7
+    },
+    {
+      "query": "mold inspection sandy springs",
+      "url": "/services/mold-testing/sandy-springs",
+      "impressions": 78.0,
+      "clicks": 0.0,
+      "avg_position": 7.35,
+      "est_click_upside": 8.6
+    },
+    {
+      "query": "commercial inspections gwinnett county",
+      "url": "/services/commercial-property-inspection/duluth",
+      "impressions": 73.0,
+      "clicks": 0.0,
+      "avg_position": 6.37,
+      "est_click_upside": 8.0
+    },
+    {
+      "query": "home inspector in acworth, ga",
+      "url": "/services/buyer-inspection/acworth",
+      "impressions": 134.0,
+      "clicks": 0.0,
+      "avg_position": 17.19,
+      "est_click_upside": 8.0
+    },
+    {
+      "query": "rental condition check inspections in canton, ga",
+      "url": "/services/pre-listing-inspection/canton",
+      "impressions": 67.0,
+      "clicks": 0.0,
+      "avg_position": 8.84,
+      "est_click_upside": 7.4
+    },
+    {
+      "query": "home inspections in acworth, ga",
+      "url": "/services/buyer-inspection/acworth",
+      "impressions": 117.0,
+      "clicks": 0.0,
+      "avg_position": 19.91,
+      "est_click_upside": 7.0
+    },
+    {
+      "query": "home inspectors fayetteville ga",
+      "url": "/services/buyer-inspection/fayetteville",
+      "impressions": 61.0,
+      "clicks": 0.0,
+      "avg_position": 9.72,
+      "est_click_upside": 6.7
+    },
+    {
+      "query": "property inspections johns creek, ga",
+      "url": "/service-areas/johns-creek",
+      "impressions": 60.0,
+      "clicks": 0.0,
+      "avg_position": 5.95,
+      "est_click_upside": 6.6
+    },
+    {
+      "query": "home inspections sugar hill, ga",
+      "url": "/services/buyer-inspection/sugar-hill",
+      "impressions": 57.0,
+      "clicks": 0.0,
+      "avg_position": 9.96,
+      "est_click_upside": 6.3
+    },
+    {
+      "query": "digital inspection reports georgia",
+      "url": "/samples",
+      "impressions": 56.0,
+      "clicks": 0.0,
+      "avg_position": 3.86,
       "est_click_upside": 6.2
     },
     {
@@ -353,64 +364,56 @@
       "url": "/services/mold-testing/cumming",
       "impressions": 56.0,
       "clicks": 0.0,
-      "avg_position": 7.52,
+      "avg_position": 7.3,
       "est_click_upside": 6.2
-    },
-    {
-      "query": "home inspections in acworth, ga",
-      "url": "/services/buyer-inspection/acworth",
-      "impressions": 102.0,
-      "clicks": 0.0,
-      "avg_position": 17.85,
-      "est_click_upside": 6.1
-    },
-    {
-      "query": "home inspection services sugar hill, ga",
-      "url": "/services/buyer-inspection/sugar-hill",
-      "impressions": 55.0,
-      "clicks": 0.0,
-      "avg_position": 8.18,
-      "est_click_upside": 6.0
-    },
-    {
-      "query": "home inspection lilburn ga",
-      "url": "/services/buyer-inspection/lilburn",
-      "impressions": 54.0,
-      "clicks": 0.0,
-      "avg_position": 4.3,
-      "est_click_upside": 5.9
-    },
-    {
-      "query": "home inspectors sugar hill, ga",
-      "url": "/services/buyer-inspection/sugar-hill",
-      "impressions": 54.0,
-      "clicks": 0.0,
-      "avg_position": 9.44,
-      "est_click_upside": 5.9
-    },
-    {
-      "query": "commercial building inspections alpharetta, ga",
-      "url": "/services/commercial-property-inspection/alpharetta",
-      "impressions": 53.0,
-      "clicks": 0.0,
-      "avg_position": 6.09,
-      "est_click_upside": 5.8
     },
     {
       "query": "home inspection fayetteville ga",
       "url": "/services/buyer-inspection/fayetteville",
-      "impressions": 95.0,
+      "impressions": 99.0,
       "clicks": 0.0,
-      "avg_position": 14.27,
+      "avg_position": 12.77,
+      "est_click_upside": 5.9
+    },
+    {
+      "query": "certified home inspectors woodstock, ga",
+      "url": "/services/buyer-inspection/woodstock",
+      "impressions": 53.0,
+      "clicks": 0.0,
+      "avg_position": 7.75,
+      "est_click_upside": 5.8
+    },
+    {
+      "query": "home inspection services sugar hill, ga",
+      "url": "/services/buyer-inspection/sugar-hill",
+      "impressions": 52.0,
+      "clicks": 0.0,
+      "avg_position": 10.0,
       "est_click_upside": 5.7
     },
     {
-      "query": "certified home inspections alpharetta, ga",
-      "url": "/services/buyer-inspection/alpharetta",
-      "impressions": 51.0,
+      "query": "commercial building inspections alpharetta, ga",
+      "url": "/services/commercial-property-inspection/alpharetta",
+      "impressions": 48.0,
       "clicks": 0.0,
-      "avg_position": 7.92,
-      "est_click_upside": 5.6
+      "avg_position": 4.85,
+      "est_click_upside": 5.3
+    },
+    {
+      "query": "home inspectors sugar hill, ga",
+      "url": "/services/buyer-inspection/sugar-hill",
+      "impressions": 48.0,
+      "clicks": 0.0,
+      "avg_position": 9.62,
+      "est_click_upside": 5.3
+    },
+    {
+      "query": "rental property inspections paulding county, ga",
+      "url": "/service-areas/counties/paulding-county",
+      "impressions": 48.0,
+      "clicks": 0.0,
+      "avg_position": 5.9,
+      "est_click_upside": 5.3
     }
   ],
   "complex_query_opportunities": {
@@ -482,199 +485,67 @@
         ]
       },
       {
-        "query": "commercial real estate due diligence inspection services",
-        "word_count": 7,
-        "url_count": 8,
-        "total_impressions": 430.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/commercial-property-inspection/alpharetta",
-        "urls": [
-          {
-            "url": "/services/commercial-property-inspection/alpharetta",
-            "impressions": 186.0,
-            "clicks": 0.0,
-            "avg_position": 12.54,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/canton",
-            "impressions": 58.0,
-            "clicks": 0.0,
-            "avg_position": 26.57,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/morrow",
-            "impressions": 52.0,
-            "clicks": 0.0,
-            "avg_position": 33.13,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/lilburn",
-            "impressions": 43.0,
-            "clicks": 0.0,
-            "avg_position": 23.88,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/gainesville",
-            "impressions": 39.0,
-            "clicks": 0.0,
-            "avg_position": 37.87,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/griffin",
-            "impressions": 33.0,
-            "clicks": 0.0,
-            "avg_position": 55.85,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/duluth",
-            "impressions": 16.0,
-            "clicks": 0.0,
-            "avg_position": 44.06,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/decatur",
-            "impressions": 3.0,
-            "clicks": 0.0,
-            "avg_position": 1.33,
-            "protected_from_301": true
-          }
-        ]
-      },
-      {
-        "query": "commercial property inspection in georgia",
-        "word_count": 5,
-        "url_count": 27,
-        "total_impressions": 372.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/commercial-property-inspection/griffin",
-        "urls": [
-          {
-            "url": "/services/commercial-property-inspection/griffin",
-            "impressions": 37.0,
-            "clicks": 0.0,
-            "avg_position": 71.84,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/cartersville",
-            "impressions": 36.0,
-            "clicks": 0.0,
-            "avg_position": 22.67,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/jonesboro",
-            "impressions": 30.0,
-            "clicks": 0.0,
-            "avg_position": 61.2,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/conyers",
-            "impressions": 27.0,
-            "clicks": 0.0,
-            "avg_position": 46.0,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/stonecrest",
-            "impressions": 21.0,
-            "clicks": 0.0,
-            "avg_position": 47.19,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/canton",
-            "impressions": 16.0,
-            "clicks": 0.0,
-            "avg_position": 46.56,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/alpharetta",
-            "impressions": 16.0,
-            "clicks": 0.0,
-            "avg_position": 48.0,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/union-city",
-            "impressions": 15.0,
-            "clicks": 0.0,
-            "avg_position": 46.6,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
         "query": "eleven month warranty home inspection cherokee county, ga",
         "word_count": 8,
-        "url_count": 32,
-        "total_impressions": 355.0,
+        "url_count": 28,
+        "total_impressions": 293.0,
         "total_clicks": 0.0,
         "recommended_hub_candidate": "/services/11-month-warranty-inspection/kennesaw",
         "urls": [
           {
             "url": "/services/11-month-warranty-inspection/kennesaw",
-            "impressions": 59.0,
+            "impressions": 60.0,
             "clicks": 0.0,
-            "avg_position": 12.27,
-            "protected_from_301": false
-          },
-          {
-            "url": "/videos/11-month-warranty-inspection",
-            "impressions": 50.0,
-            "clicks": 0.0,
-            "avg_position": 73.62,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/cumming",
-            "impressions": 38.0,
-            "clicks": 0.0,
-            "avg_position": 63.29,
+            "avg_position": 11.25,
             "protected_from_301": false
           },
           {
             "url": "/neighborhoods/woodstock-towne-lake-eagle-watch",
+            "impressions": 46.0,
+            "clicks": 0.0,
+            "avg_position": 13.2,
+            "protected_from_301": false
+          },
+          {
+            "url": "/videos/11-month-warranty-inspection",
+            "impressions": 40.0,
+            "clicks": 0.0,
+            "avg_position": 76.53,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/cumming",
             "impressions": 35.0,
             "clicks": 0.0,
-            "avg_position": 13.54,
+            "avg_position": 75.09,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/lawrenceville",
-            "impressions": 27.0,
+            "impressions": 30.0,
             "clicks": 0.0,
-            "avg_position": 67.52,
+            "avg_position": 68.17,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/lithonia",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 84.79,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/peachtree-corners",
             "impressions": 12.0,
             "clicks": 0.0,
-            "avg_position": 75.0,
+            "avg_position": 85.08,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/chamblee",
             "impressions": 11.0,
             "clicks": 0.0,
-            "avg_position": 83.27,
+            "avg_position": 85.64,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/peachtree-corners",
+            "impressions": 6.0,
+            "clicks": 0.0,
+            "avg_position": 67.0,
             "protected_from_301": false
           }
         ]
@@ -682,527 +553,65 @@
       {
         "query": "builder eleven month warranty inspections in marietta, ga",
         "word_count": 8,
-        "url_count": 24,
-        "total_impressions": 291.0,
+        "url_count": 21,
+        "total_impressions": 284.0,
         "total_clicks": 0.0,
         "recommended_hub_candidate": "/services/11-month-warranty-inspection/kennesaw",
         "urls": [
           {
             "url": "/services/11-month-warranty-inspection/kennesaw",
-            "impressions": 44.0,
+            "impressions": 43.0,
             "clicks": 0.0,
-            "avg_position": 9.77,
-            "protected_from_301": false
-          },
-          {
-            "url": "/videos/11-month-warranty-inspection",
-            "impressions": 44.0,
-            "clicks": 0.0,
-            "avg_position": 39.39,
+            "avg_position": 5.3,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/lawrenceville",
-            "impressions": 29.0,
+            "impressions": 35.0,
             "clicks": 0.0,
-            "avg_position": 43.83,
+            "avg_position": 37.74,
             "protected_from_301": false
           },
           {
-            "url": "/services/11-month-warranty-inspection/marietta",
-            "impressions": 25.0,
+            "url": "/videos/11-month-warranty-inspection",
+            "impressions": 35.0,
             "clicks": 0.0,
-            "avg_position": 4.88,
+            "avg_position": 45.23,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/peachtree-corners",
-            "impressions": 24.0,
+            "impressions": 29.0,
             "clicks": 0.0,
-            "avg_position": 80.71,
+            "avg_position": 78.86,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/lithonia",
-            "impressions": 22.0,
-            "clicks": 0.0,
-            "avg_position": 49.68,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/cumming",
-            "impressions": 16.0,
-            "clicks": 0.0,
-            "avg_position": 54.44,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 25.21,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "commercial real estate inspections georgia",
-        "word_count": 5,
-        "url_count": 27,
-        "total_impressions": 287.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/commercial-property-inspection/griffin",
-        "urls": [
-          {
-            "url": "/services/commercial-property-inspection/griffin",
-            "impressions": 35.0,
-            "clicks": 0.0,
-            "avg_position": 70.0,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/jonesboro",
-            "impressions": 33.0,
-            "clicks": 0.0,
-            "avg_position": 51.48,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/alpharetta",
             "impressions": 27.0,
             "clicks": 0.0,
-            "avg_position": 20.93,
+            "avg_position": 48.59,
             "protected_from_301": false
           },
           {
-            "url": "/services/commercial-property-inspection/stonecrest",
-            "impressions": 20.0,
+            "url": "/services/11-month-warranty-inspection/marietta",
+            "impressions": 18.0,
             "clicks": 0.0,
-            "avg_position": 36.7,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/conyers",
-            "impressions": 15.0,
-            "clicks": 0.0,
-            "avg_position": 48.13,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/marietta",
-            "impressions": 13.0,
-            "clicks": 0.0,
-            "avg_position": 12.46,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/canton",
-            "impressions": 13.0,
-            "clicks": 0.0,
-            "avg_position": 54.92,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/cartersville",
-            "impressions": 12.0,
-            "clicks": 0.0,
-            "avg_position": 29.0,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "eleventh month home inspection cherokee county, ga",
-        "word_count": 7,
-        "url_count": 28,
-        "total_impressions": 276.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/11-month-warranty-inspection/kennesaw",
-        "urls": [
-          {
-            "url": "/services/11-month-warranty-inspection/kennesaw",
-            "impressions": 40.0,
-            "clicks": 0.0,
-            "avg_position": 21.38,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/lawrenceville",
-            "impressions": 32.0,
-            "clicks": 0.0,
-            "avg_position": 67.75,
-            "protected_from_301": false
-          },
-          {
-            "url": "/videos/11-month-warranty-inspection",
-            "impressions": 32.0,
-            "clicks": 0.0,
-            "avg_position": 72.72,
-            "protected_from_301": false
-          },
-          {
-            "url": "/neighborhoods/woodstock-towne-lake-eagle-watch",
-            "impressions": 30.0,
-            "clicks": 0.0,
-            "avg_position": 14.77,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/cumming",
-            "impressions": 23.0,
-            "clicks": 0.0,
-            "avg_position": 65.52,
+            "avg_position": 6.89,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/chamblee",
-            "impressions": 18.0,
+            "impressions": 16.0,
             "clicks": 0.0,
-            "avg_position": 90.17,
-            "protected_from_301": false
-          },
-          {
-            "url": "/service-areas/counties/cherokee-county",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 7.21,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/marietta",
-            "impressions": 9.0,
-            "clicks": 0.0,
-            "avg_position": 53.67,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "buyer home inspections duluth, ga",
-        "word_count": 5,
-        "url_count": 20,
-        "total_impressions": 239.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/buyer-inspection/duluth",
-        "urls": [
-          {
-            "url": "/services/buyer-inspection/duluth",
-            "impressions": 48.0,
-            "clicks": 0.0,
-            "avg_position": 4.79,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/lilburn",
-            "impressions": 38.0,
-            "clicks": 0.0,
-            "avg_position": 58.0,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/mcdonough",
-            "impressions": 19.0,
-            "clicks": 0.0,
-            "avg_position": 61.53,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/douglasville",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 56.56,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/duluth",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 21.79,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/good-hope",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 59.5,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/norcross",
-            "impressions": 12.0,
-            "clicks": 0.0,
-            "avg_position": 26.42,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/morrow",
-            "impressions": 11.0,
-            "clicks": 0.0,
-            "avg_position": 56.09,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "commercial inspections powder springs, ga",
-        "word_count": 5,
-        "url_count": 16,
-        "total_impressions": 221.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/buyer-inspection/powder-springs",
-        "urls": [
-          {
-            "url": "/services/buyer-inspection/powder-springs",
-            "impressions": 55.0,
-            "clicks": 0.0,
-            "avg_position": 26.47,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/marietta",
-            "impressions": 48.0,
-            "clicks": 0.0,
-            "avg_position": 27.98,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/termite-inspection/powder-springs",
-            "impressions": 41.0,
-            "clicks": 0.0,
-            "avg_position": 53.73,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/conyers",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 54.67,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/morrow",
-            "impressions": 13.0,
-            "clicks": 0.0,
-            "avg_position": 57.62,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/lilburn",
-            "impressions": 11.0,
-            "clicks": 0.0,
-            "avg_position": 45.91,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/gainesville",
-            "impressions": 9.0,
-            "clicks": 0.0,
-            "avg_position": 32.44,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/stonecrest",
-            "impressions": 7.0,
-            "clicks": 0.0,
-            "avg_position": 51.71,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "commercial inspections sandy springs, ga",
-        "word_count": 5,
-        "url_count": 25,
-        "total_impressions": 221.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/commercial-property-inspection/conyers",
-        "urls": [
-          {
-            "url": "/services/commercial-property-inspection/conyers",
-            "impressions": 25.0,
-            "clicks": 0.0,
-            "avg_position": 42.28,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/sandy-springs",
-            "impressions": 22.0,
-            "clicks": 0.0,
-            "avg_position": 24.32,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/decatur",
-            "impressions": 19.0,
-            "clicks": 0.0,
-            "avg_position": 31.16,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/alpharetta",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 12.06,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/stonecrest",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 38.39,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/moreland",
-            "impressions": 13.0,
-            "clicks": 0.0,
-            "avg_position": 45.31,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/morrow",
-            "impressions": 12.0,
-            "clicks": 0.0,
-            "avg_position": 55.42,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/griffin",
-            "impressions": 10.0,
-            "clicks": 0.0,
-            "avg_position": 50.2,
-            "protected_from_301": false
-          }
-        ]
-      },
-      {
-        "query": "commercial inspections peachtree corners, ga",
-        "word_count": 5,
-        "url_count": 12,
-        "total_impressions": 220.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/pre-drywall-inspection/peachtree-corners",
-        "urls": [
-          {
-            "url": "/services/pre-drywall-inspection/peachtree-corners",
-            "impressions": 79.0,
-            "clicks": 0.0,
-            "avg_position": 17.24,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/peachtree-corners",
-            "impressions": 44.0,
-            "clicks": 0.0,
-            "avg_position": 36.77,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/stonecrest",
-            "impressions": 42.0,
-            "clicks": 0.0,
-            "avg_position": 63.64,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/peachtree-corners",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 5.11,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/tucker",
-            "impressions": 6.0,
-            "clicks": 0.0,
-            "avg_position": 25.67,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/moreland",
-            "impressions": 6.0,
-            "clicks": 0.0,
-            "avg_position": 29.17,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/canton",
-            "impressions": 6.0,
-            "clicks": 0.0,
-            "avg_position": 41.5,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/commercial-property-inspection/alpharetta",
-            "impressions": 5.0,
-            "clicks": 0.0,
-            "avg_position": 2.6,
-            "protected_from_301": true
-          }
-        ]
-      },
-      {
-        "query": "home eleven month warranty inspections in marietta, ga",
-        "word_count": 8,
-        "url_count": 14,
-        "total_impressions": 199.0,
-        "total_clicks": 0.0,
-        "recommended_hub_candidate": "/videos/11-month-warranty-inspection",
-        "urls": [
-          {
-            "url": "/videos/11-month-warranty-inspection",
-            "impressions": 45.0,
-            "clicks": 0.0,
-            "avg_position": 65.53,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/kennesaw",
-            "impressions": 42.0,
-            "clicks": 0.0,
-            "avg_position": 10.9,
+            "avg_position": 84.62,
             "protected_from_301": false
           },
           {
             "url": "/services/11-month-warranty-inspection/cumming",
-            "impressions": 25.0,
+            "impressions": 15.0,
             "clicks": 0.0,
-            "avg_position": 39.44,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/lawrenceville",
-            "impressions": 24.0,
-            "clicks": 0.0,
-            "avg_position": 60.12,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/marietta",
-            "impressions": 18.0,
-            "clicks": 0.0,
-            "avg_position": 2.83,
-            "protected_from_301": true
-          },
-          {
-            "url": "/service-areas/counties/cobb-county",
-            "impressions": 9.0,
-            "clicks": 0.0,
-            "avg_position": 13.56,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/lithonia",
-            "impressions": 9.0,
-            "clicks": 0.0,
-            "avg_position": 91.67,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/11-month-warranty-inspection/east-point",
-            "impressions": 8.0,
-            "clicks": 0.0,
-            "avg_position": 62.38,
+            "avg_position": 46.13,
             "protected_from_301": false
           }
         ]
@@ -1211,57 +620,57 @@
         "query": "pre-listing home inspections in powder springs, ga",
         "word_count": 7,
         "url_count": 12,
-        "total_impressions": 179.0,
+        "total_impressions": 250.0,
         "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/pre-listing-inspection/powder-springs",
+        "recommended_hub_candidate": "/services/buyer-inspection/powder-springs",
         "urls": [
           {
-            "url": "/services/pre-listing-inspection/powder-springs",
-            "impressions": 47.0,
+            "url": "/services/buyer-inspection/powder-springs",
+            "impressions": 78.0,
             "clicks": 0.0,
-            "avg_position": 3.53,
+            "avg_position": 22.18,
             "protected_from_301": false
           },
           {
-            "url": "/services/buyer-inspection/powder-springs",
-            "impressions": 46.0,
+            "url": "/services/pre-listing-inspection/powder-springs",
+            "impressions": 66.0,
             "clicks": 0.0,
-            "avg_position": 14.72,
-            "protected_from_301": false
+            "avg_position": 2.39,
+            "protected_from_301": true
           },
           {
             "url": "/services/termite-inspection/powder-springs",
-            "impressions": 44.0,
+            "impressions": 58.0,
             "clicks": 0.0,
-            "avg_position": 50.73,
+            "avg_position": 49.47,
             "protected_from_301": false
           },
           {
             "url": "/",
-            "impressions": 17.0,
+            "impressions": 24.0,
             "clicks": 0.0,
-            "avg_position": 82.24,
-            "protected_from_301": true
+            "avg_position": 82.25,
+            "protected_from_301": false
           },
           {
             "url": "/services/pre-listing-inspection/kennesaw",
-            "impressions": 7.0,
+            "impressions": 6.0,
             "clicks": 0.0,
-            "avg_position": 63.43,
+            "avg_position": 68.0,
             "protected_from_301": false
           },
           {
             "url": "/service-areas/counties/cobb-county",
-            "impressions": 4.0,
+            "impressions": 5.0,
             "clicks": 0.0,
-            "avg_position": 63.0,
+            "avg_position": 59.6,
             "protected_from_301": false
           },
           {
-            "url": "/services/pre-listing-inspection/acworth",
-            "impressions": 4.0,
+            "url": "/neighborhoods/woodstock-towne-lake-eagle-watch",
+            "impressions": 3.0,
             "clicks": 0.0,
-            "avg_position": 84.75,
+            "avg_position": 67.0,
             "protected_from_301": false
           },
           {
@@ -1274,147 +683,719 @@
         ]
       },
       {
-        "query": "seller home inspections duluth, ga",
+        "query": "eleventh month home inspection cherokee county, ga",
+        "word_count": 7,
+        "url_count": 22,
+        "total_impressions": 238.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/11-month-warranty-inspection/kennesaw",
+        "urls": [
+          {
+            "url": "/services/11-month-warranty-inspection/kennesaw",
+            "impressions": 42.0,
+            "clicks": 0.0,
+            "avg_position": 22.07,
+            "protected_from_301": false
+          },
+          {
+            "url": "/videos/11-month-warranty-inspection",
+            "impressions": 38.0,
+            "clicks": 0.0,
+            "avg_position": 74.08,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/lawrenceville",
+            "impressions": 34.0,
+            "clicks": 0.0,
+            "avg_position": 73.82,
+            "protected_from_301": false
+          },
+          {
+            "url": "/neighborhoods/woodstock-towne-lake-eagle-watch",
+            "impressions": 31.0,
+            "clicks": 0.0,
+            "avg_position": 14.84,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/cumming",
+            "impressions": 23.0,
+            "clicks": 0.0,
+            "avg_position": 65.52,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/chamblee",
+            "impressions": 21.0,
+            "clicks": 0.0,
+            "avg_position": 95.43,
+            "protected_from_301": false
+          },
+          {
+            "url": "/service-areas/counties/cherokee-county",
+            "impressions": 19.0,
+            "clicks": 0.0,
+            "avg_position": 4.53,
+            "protected_from_301": false
+          },
+          {
+            "url": "/faq/11-month-builder-warranty-inspection-checklist-georgia",
+            "impressions": 4.0,
+            "clicks": 0.0,
+            "avg_position": 51.25,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "commercial property inspection in georgia",
         "word_count": 5,
-        "url_count": 12,
-        "total_impressions": 175.0,
+        "url_count": 25,
+        "total_impressions": 222.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/commercial-property-inspection/jonesboro",
+        "urls": [
+          {
+            "url": "/services/commercial-property-inspection/jonesboro",
+            "impressions": 32.0,
+            "clicks": 0.0,
+            "avg_position": 64.59,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/griffin",
+            "impressions": 32.0,
+            "clicks": 0.0,
+            "avg_position": 75.59,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/cartersville",
+            "impressions": 31.0,
+            "clicks": 0.0,
+            "avg_position": 22.9,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/conyers",
+            "impressions": 21.0,
+            "clicks": 0.0,
+            "avg_position": 39.38,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/marietta",
+            "impressions": 14.0,
+            "clicks": 0.0,
+            "avg_position": 21.43,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/stonecrest",
+            "impressions": 14.0,
+            "clicks": 0.0,
+            "avg_position": 38.43,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/alpharetta",
+            "impressions": 8.0,
+            "clicks": 0.0,
+            "avg_position": 33.88,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/union-city",
+            "impressions": 8.0,
+            "clicks": 0.0,
+            "avg_position": 40.62,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "commercial inspections powder springs, ga",
+        "word_count": 5,
+        "url_count": 13,
+        "total_impressions": 216.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/commercial-property-inspection/marietta",
+        "urls": [
+          {
+            "url": "/services/commercial-property-inspection/marietta",
+            "impressions": 65.0,
+            "clicks": 0.0,
+            "avg_position": 29.31,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/powder-springs",
+            "impressions": 63.0,
+            "clicks": 0.0,
+            "avg_position": 24.62,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/termite-inspection/powder-springs",
+            "impressions": 55.0,
+            "clicks": 0.0,
+            "avg_position": 53.56,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/conyers",
+            "impressions": 8.0,
+            "clicks": 0.0,
+            "avg_position": 37.25,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/lilburn",
+            "impressions": 6.0,
+            "clicks": 0.0,
+            "avg_position": 37.67,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/gainesville",
+            "impressions": 5.0,
+            "clicks": 0.0,
+            "avg_position": 19.6,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/stonecrest",
+            "impressions": 5.0,
+            "clicks": 0.0,
+            "avg_position": 44.8,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/powder-springs",
+            "impressions": 2.0,
+            "clicks": 0.0,
+            "avg_position": 4.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "home eleven month warranty inspections in marietta, ga",
+        "word_count": 8,
+        "url_count": 14,
+        "total_impressions": 202.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/11-month-warranty-inspection/kennesaw",
+        "urls": [
+          {
+            "url": "/services/11-month-warranty-inspection/kennesaw",
+            "impressions": 45.0,
+            "clicks": 0.0,
+            "avg_position": 6.38,
+            "protected_from_301": false
+          },
+          {
+            "url": "/videos/11-month-warranty-inspection",
+            "impressions": 39.0,
+            "clicks": 0.0,
+            "avg_position": 71.05,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/lawrenceville",
+            "impressions": 31.0,
+            "clicks": 0.0,
+            "avg_position": 51.58,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/cumming",
+            "impressions": 26.0,
+            "clicks": 0.0,
+            "avg_position": 41.38,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/marietta",
+            "impressions": 17.0,
+            "clicks": 0.0,
+            "avg_position": 6.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/service-areas/counties/cobb-county",
+            "impressions": 10.0,
+            "clicks": 0.0,
+            "avg_position": 18.3,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/lithonia",
+            "impressions": 10.0,
+            "clicks": 0.0,
+            "avg_position": 90.7,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/east-point",
+            "impressions": 6.0,
+            "clicks": 0.0,
+            "avg_position": 67.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "commercial inspections peachtree corners, ga",
+        "word_count": 5,
+        "url_count": 10,
+        "total_impressions": 200.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/pre-drywall-inspection/peachtree-corners",
+        "urls": [
+          {
+            "url": "/services/pre-drywall-inspection/peachtree-corners",
+            "impressions": 81.0,
+            "clicks": 0.0,
+            "avg_position": 15.41,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/11-month-warranty-inspection/peachtree-corners",
+            "impressions": 44.0,
+            "clicks": 0.0,
+            "avg_position": 34.32,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/stonecrest",
+            "impressions": 37.0,
+            "clicks": 0.0,
+            "avg_position": 66.08,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/peachtree-corners",
+            "impressions": 18.0,
+            "clicks": 0.0,
+            "avg_position": 4.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/dunwoody",
+            "impressions": 7.0,
+            "clicks": 0.0,
+            "avg_position": 31.43,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/canton",
+            "impressions": 4.0,
+            "clicks": 0.0,
+            "avg_position": 42.75,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/tucker",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 23.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/moreland",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 26.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "commercial real estate inspections georgia",
+        "word_count": 5,
+        "url_count": 23,
+        "total_impressions": 179.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/commercial-property-inspection/griffin",
+        "urls": [
+          {
+            "url": "/services/commercial-property-inspection/griffin",
+            "impressions": 35.0,
+            "clicks": 0.0,
+            "avg_position": 72.09,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/jonesboro",
+            "impressions": 34.0,
+            "clicks": 0.0,
+            "avg_position": 49.56,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/alpharetta",
+            "impressions": 22.0,
+            "clicks": 0.0,
+            "avg_position": 14.95,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/stonecrest",
+            "impressions": 13.0,
+            "clicks": 0.0,
+            "avg_position": 26.77,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/conyers",
+            "impressions": 12.0,
+            "clicks": 0.0,
+            "avg_position": 21.25,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/marietta",
+            "impressions": 10.0,
+            "clicks": 0.0,
+            "avg_position": 11.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/cartersville",
+            "impressions": 7.0,
+            "clicks": 0.0,
+            "avg_position": 27.43,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/lilburn",
+            "impressions": 7.0,
+            "clicks": 0.0,
+            "avg_position": 29.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "commercial real estate due diligence inspection services",
+        "word_count": 7,
+        "url_count": 7,
+        "total_impressions": 177.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/commercial-property-inspection/alpharetta",
+        "urls": [
+          {
+            "url": "/services/commercial-property-inspection/alpharetta",
+            "impressions": 112.0,
+            "clicks": 0.0,
+            "avg_position": 9.29,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/gainesville",
+            "impressions": 21.0,
+            "clicks": 0.0,
+            "avg_position": 33.67,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/griffin",
+            "impressions": 17.0,
+            "clicks": 0.0,
+            "avg_position": 71.12,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/canton",
+            "impressions": 12.0,
+            "clicks": 0.0,
+            "avg_position": 15.42,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/lilburn",
+            "impressions": 7.0,
+            "clicks": 0.0,
+            "avg_position": 37.86,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/commercial-property-inspection/decatur",
+            "impressions": 5.0,
+            "clicks": 0.0,
+            "avg_position": 2.4,
+            "protected_from_301": true
+          },
+          {
+            "url": "/services/commercial-property-inspection/morrow",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 45.67,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "pre-listing home inspection checklist cobb county, ga",
+        "word_count": 7,
+        "url_count": 7,
+        "total_impressions": 177.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/blog/first-time-home-buyer-inspection-checklist-atlanta",
+        "urls": [
+          {
+            "url": "/blog/first-time-home-buyer-inspection-checklist-atlanta",
+            "impressions": 72.0,
+            "clicks": 0.0,
+            "avg_position": 28.14,
+            "protected_from_301": false
+          },
+          {
+            "url": "/service-areas/counties/cobb-county",
+            "impressions": 50.0,
+            "clicks": 0.0,
+            "avg_position": 6.7,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-listing-inspection/woodstock",
+            "impressions": 39.0,
+            "clicks": 0.0,
+            "avg_position": 80.31,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-listing-inspection/acworth",
+            "impressions": 7.0,
+            "clicks": 0.0,
+            "avg_position": 23.71,
+            "protected_from_301": false
+          },
+          {
+            "url": "/neighborhoods/powder-springs-lost-mountain-seven-springs",
+            "impressions": 5.0,
+            "clicks": 0.0,
+            "avg_position": 81.4,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-listing-inspection/kennesaw",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 18.33,
+            "protected_from_301": false
+          },
+          {
+            "url": "/samples",
+            "impressions": 1.0,
+            "clicks": 0.0,
+            "avg_position": 56.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "buyer home inspections duluth, ga",
+        "word_count": 5,
+        "url_count": 17,
+        "total_impressions": 164.0,
         "total_clicks": 0.0,
         "recommended_hub_candidate": "/services/buyer-inspection/duluth",
         "urls": [
           {
             "url": "/services/buyer-inspection/duluth",
-            "impressions": 37.0,
+            "impressions": 42.0,
             "clicks": 0.0,
-            "avg_position": 19.51,
+            "avg_position": 4.29,
             "protected_from_301": false
           },
           {
             "url": "/services/buyer-inspection/lilburn",
-            "impressions": 34.0,
+            "impressions": 38.0,
             "clicks": 0.0,
-            "avg_position": 57.15,
+            "avg_position": 54.66,
             "protected_from_301": false
           },
           {
             "url": "/services/commercial-property-inspection/duluth",
-            "impressions": 29.0,
+            "impressions": 15.0,
             "clicks": 0.0,
-            "avg_position": 32.14,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/douglasville",
-            "impressions": 16.0,
-            "clicks": 0.0,
-            "avg_position": 47.62,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/buyer-inspection/good-hope",
-            "impressions": 14.0,
-            "clicks": 0.0,
-            "avg_position": 52.43,
+            "avg_position": 21.33,
             "protected_from_301": false
           },
           {
             "url": "/services/buyer-inspection/mcdonough",
             "impressions": 14.0,
             "clicks": 0.0,
-            "avg_position": 65.71,
+            "avg_position": 80.07,
             "protected_from_301": false
           },
           {
-            "url": "/services/buyer-inspection/acworth",
+            "url": "/services/buyer-inspection/grayson",
+            "impressions": 9.0,
+            "clicks": 0.0,
+            "avg_position": 42.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/alpharetta",
+            "impressions": 9.0,
+            "clicks": 0.0,
+            "avg_position": 52.56,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/good-hope",
+            "impressions": 9.0,
+            "clicks": 0.0,
+            "avg_position": 78.56,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/douglasville",
             "impressions": 8.0,
             "clicks": 0.0,
-            "avg_position": 34.5,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/pre-listing-inspection/duluth",
-            "impressions": 7.0,
-            "clicks": 0.0,
-            "avg_position": 6.43,
+            "avg_position": 61.5,
             "protected_from_301": false
           }
         ]
       },
       {
-        "query": "pre-listing home inspections cobb county, ga",
-        "word_count": 6,
-        "url_count": 11,
-        "total_impressions": 161.0,
+        "query": "home inspection services dekalb county",
+        "word_count": 5,
+        "url_count": 10,
+        "total_impressions": 160.0,
         "total_clicks": 0.0,
-        "recommended_hub_candidate": "/services/pre-listing-inspection/powder-springs",
+        "recommended_hub_candidate": "/",
         "urls": [
           {
-            "url": "/services/pre-listing-inspection/powder-springs",
-            "impressions": 41.0,
-            "clicks": 0.0,
-            "avg_position": 26.51,
-            "protected_from_301": false
-          },
-          {
-            "url": "/service-areas/counties/cobb-county",
-            "impressions": 28.0,
-            "clicks": 0.0,
-            "avg_position": 7.29,
-            "protected_from_301": false
-          },
-          {
             "url": "/",
-            "impressions": 25.0,
+            "impressions": 59.0,
             "clicks": 0.0,
-            "avg_position": 81.28,
-            "protected_from_301": true
+            "avg_position": 43.83,
+            "protected_from_301": false
           },
+          {
+            "url": "/service-areas/counties/dekalb-county",
+            "impressions": 44.0,
+            "clicks": 0.0,
+            "avg_position": 15.25,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services",
+            "impressions": 31.0,
+            "clicks": 0.0,
+            "avg_position": 58.97,
+            "protected_from_301": false
+          },
+          {
+            "url": "/service-areas/dekalb-county-compliance",
+            "impressions": 11.0,
+            "clicks": 0.0,
+            "avg_position": 19.55,
+            "protected_from_301": false
+          },
+          {
+            "url": "/neighborhoods/brookhaven-ashford-park-historic-club",
+            "impressions": 6.0,
+            "clicks": 0.0,
+            "avg_position": 58.67,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/lilburn",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 16.33,
+            "protected_from_301": false
+          },
+          {
+            "url": "/service-areas/stone-mountain",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 30.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/buyer-inspection/doraville",
+            "impressions": 1.0,
+            "clicks": 0.0,
+            "avg_position": 12.0,
+            "protected_from_301": false
+          }
+        ]
+      },
+      {
+        "query": "pre-drywall inspections for new builds acworth, ga",
+        "word_count": 7,
+        "url_count": 13,
+        "total_impressions": 157.0,
+        "total_clicks": 0.0,
+        "recommended_hub_candidate": "/services/pre-listing-inspection/acworth",
+        "urls": [
           {
             "url": "/services/pre-listing-inspection/acworth",
-            "impressions": 18.0,
+            "impressions": 39.0,
             "clicks": 0.0,
-            "avg_position": 5.78,
+            "avg_position": 15.23,
             "protected_from_301": false
           },
           {
-            "url": "/services/buyer-inspection/smyrna",
-            "impressions": 17.0,
+            "url": "/services/11-month-warranty-inspection/acworth",
+            "impressions": 34.0,
             "clicks": 0.0,
-            "avg_position": 56.24,
-            "protected_from_301": false
-          },
-          {
-            "url": "/services/pre-listing-inspection/kennesaw",
-            "impressions": 10.0,
-            "clicks": 0.0,
-            "avg_position": 37.5,
+            "avg_position": 38.62,
             "protected_from_301": false
           },
           {
             "url": "/services/buyer-inspection/acworth",
-            "impressions": 10.0,
+            "impressions": 34.0,
             "clicks": 0.0,
-            "avg_position": 57.9,
+            "avg_position": 48.03,
             "protected_from_301": false
           },
           {
-            "url": "/services/pre-listing-inspection/smyrna",
-            "impressions": 7.0,
+            "url": "/services/pre-drywall-inspection/griffin",
+            "impressions": 21.0,
             "clicks": 0.0,
-            "avg_position": 56.29,
+            "avg_position": 75.43,
             "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-drywall-inspection/lilburn",
+            "impressions": 11.0,
+            "clicks": 0.0,
+            "avg_position": 52.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-drywall-inspection/carrollton",
+            "impressions": 4.0,
+            "clicks": 0.0,
+            "avg_position": 16.5,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-drywall-inspection/chattahoochee-hills",
+            "impressions": 3.0,
+            "clicks": 0.0,
+            "avg_position": 76.0,
+            "protected_from_301": false
+          },
+          {
+            "url": "/services/pre-drywall-inspection/acworth",
+            "impressions": 2.0,
+            "clicks": 0.0,
+            "avg_position": 1.5,
+            "protected_from_301": true
           }
         ]
       }
     ],
     "complex_striking_queries": [
-      {
-        "query": "commercial real estate due diligence inspection services",
-        "word_count": 7,
-        "url": "/services/commercial-property-inspection/alpharetta",
-        "impressions": 186.0,
-        "clicks": 0.0,
-        "avg_position": 12.54
-      },
       {
         "query": "wood destroying organism inspection georgia",
         "word_count": 5,
@@ -1427,89 +1408,113 @@
         "query": "home inspector in acworth, ga",
         "word_count": 5,
         "url": "/services/buyer-inspection/acworth",
-        "impressions": 130.0,
+        "impressions": 134.0,
         "clicks": 0.0,
-        "avg_position": 17.65
+        "avg_position": 17.19
       },
       {
         "query": "home inspections in acworth, ga",
         "word_count": 5,
         "url": "/services/buyer-inspection/acworth",
-        "impressions": 102.0,
+        "impressions": 117.0,
         "clicks": 0.0,
-        "avg_position": 17.85
+        "avg_position": 19.91
+      },
+      {
+        "query": "commercial real estate due diligence inspection services",
+        "word_count": 7,
+        "url": "/services/commercial-property-inspection/alpharetta",
+        "impressions": 112.0,
+        "clicks": 0.0,
+        "avg_position": 9.29
       },
       {
         "query": "commercial inspections peachtree corners, ga",
         "word_count": 5,
         "url": "/services/pre-drywall-inspection/peachtree-corners",
-        "impressions": 79.0,
+        "impressions": 81.0,
         "clicks": 0.0,
-        "avg_position": 17.24
+        "avg_position": 15.41
+      },
+      {
+        "query": "pre-listing home inspections in powder springs, ga",
+        "word_count": 7,
+        "url": "/services/buyer-inspection/powder-springs",
+        "impressions": 78.0,
+        "clicks": 0.0,
+        "avg_position": 22.18
       },
       {
         "query": "home construction inspections acworth, ga",
         "word_count": 5,
         "url": "/services/buyer-inspection/acworth",
-        "impressions": 73.0,
+        "impressions": 74.0,
         "clicks": 0.0,
-        "avg_position": 13.44
-      },
-      {
-        "query": "indoor air quality testing atlanta ga",
-        "word_count": 6,
-        "url": "/blog/mold-testing-atlanta-indoor-air-quality-inspection-guide",
-        "impressions": 67.0,
-        "clicks": 0.0,
-        "avg_position": 13.88
+        "avg_position": 12.27
       },
       {
         "query": "new construction inspections in acworth, ga",
         "word_count": 6,
         "url": "/services/buyer-inspection/acworth",
-        "impressions": 66.0,
+        "impressions": 74.0,
         "clicks": 0.0,
-        "avg_position": 15.61
+        "avg_position": 17.53
       },
       {
-        "query": "home inspections sugar hill, ga",
-        "word_count": 5,
-        "url": "/services/buyer-inspection/sugar-hill",
-        "impressions": 62.0,
+        "query": "pre-listing home inspection checklist cobb county, ga",
+        "word_count": 7,
+        "url": "/blog/first-time-home-buyer-inspection-checklist-atlanta",
+        "impressions": 72.0,
         "clicks": 0.0,
-        "avg_position": 9.81
-      },
-      {
-        "query": "property inspections johns creek, ga",
-        "word_count": 5,
-        "url": "/service-areas/johns-creek",
-        "impressions": 61.0,
-        "clicks": 0.0,
-        "avg_position": 7.02
-      },
-      {
-        "query": "certified home inspectors woodstock, ga",
-        "word_count": 5,
-        "url": "/services/buyer-inspection/woodstock",
-        "impressions": 60.0,
-        "clicks": 0.0,
-        "avg_position": 7.43
+        "avg_position": 28.14
       },
       {
         "query": "rental condition check inspections in canton, ga",
         "word_count": 7,
         "url": "/services/pre-listing-inspection/canton",
-        "impressions": 59.0,
+        "impressions": 67.0,
         "clicks": 0.0,
-        "avg_position": 11.42
+        "avg_position": 8.84
+      },
+      {
+        "query": "commercial inspections powder springs, ga",
+        "word_count": 5,
+        "url": "/services/commercial-property-inspection/marietta",
+        "impressions": 65.0,
+        "clicks": 0.0,
+        "avg_position": 29.31
+      },
+      {
+        "query": "commercial inspections powder springs, ga",
+        "word_count": 5,
+        "url": "/services/buyer-inspection/powder-springs",
+        "impressions": 63.0,
+        "clicks": 0.0,
+        "avg_position": 24.62
+      },
+      {
+        "query": "property inspections johns creek, ga",
+        "word_count": 5,
+        "url": "/service-areas/johns-creek",
+        "impressions": 60.0,
+        "clicks": 0.0,
+        "avg_position": 5.95
       },
       {
         "query": "eleven month warranty home inspection cherokee county, ga",
         "word_count": 8,
         "url": "/services/11-month-warranty-inspection/kennesaw",
+        "impressions": 60.0,
+        "clicks": 0.0,
+        "avg_position": 11.25
+      },
+      {
+        "query": "commercial inspections johns creek, ga",
+        "word_count": 5,
+        "url": "/service-areas/johns-creek",
         "impressions": 59.0,
         "clicks": 0.0,
-        "avg_position": 12.27
+        "avg_position": 29.88
       },
       {
         "query": "sewer scope inspection atlanta ga",
@@ -1517,15 +1522,7 @@
         "url": "/services/sewer-scope-inspection/atlanta",
         "impressions": 58.0,
         "clicks": 0.0,
-        "avg_position": 11.86
-      },
-      {
-        "query": "home inspections johns creek, ga",
-        "word_count": 5,
-        "url": "/service-areas/johns-creek",
-        "impressions": 58.0,
-        "clicks": 0.0,
-        "avg_position": 14.05
+        "avg_position": 11.93
       },
       {
         "query": "home inspectors henry county, ga",
@@ -1533,15 +1530,15 @@
         "url": "/services/buyer-inspection/mcdonough",
         "impressions": 58.0,
         "clicks": 0.0,
-        "avg_position": 26.03
+        "avg_position": 25.48
       },
       {
-        "query": "commercial real estate due diligence inspection services",
-        "word_count": 7,
-        "url": "/services/commercial-property-inspection/canton",
-        "impressions": 58.0,
+        "query": "home inspections sugar hill, ga",
+        "word_count": 5,
+        "url": "/services/buyer-inspection/sugar-hill",
+        "impressions": 57.0,
         "clicks": 0.0,
-        "avg_position": 26.57
+        "avg_position": 9.96
       },
       {
         "query": "indoor air quality testing in cumming ga",
@@ -1549,48 +1546,40 @@
         "url": "/services/mold-testing/cumming",
         "impressions": 56.0,
         "clicks": 0.0,
-        "avg_position": 7.52
+        "avg_position": 7.3
       },
       {
-        "query": "indoor air quality testing in atlanta ga",
-        "word_count": 7,
-        "url": "/blog/mold-testing-atlanta-indoor-air-quality-inspection-guide",
-        "impressions": 56.0,
-        "clicks": 0.0,
-        "avg_position": 19.09
-      },
-      {
-        "query": "home inspection services sugar hill, ga",
+        "query": "indoor air quality testing atlanta ga",
         "word_count": 6,
-        "url": "/services/buyer-inspection/sugar-hill",
-        "impressions": 55.0,
+        "url": "/blog/mold-testing-atlanta-indoor-air-quality-inspection-guide",
+        "impressions": 54.0,
         "clicks": 0.0,
-        "avg_position": 8.18
+        "avg_position": 15.07
       }
     ]
   },
   "ai_referral_velocity": {
-    "prev_ai_sessions": 26,
-    "cur_ai_sessions": 18,
-    "ai_session_delta": -8,
-    "pct_change": -30.77,
+    "prev_ai_sessions": 28,
+    "cur_ai_sessions": 14,
+    "ai_session_delta": -14,
+    "pct_change": -50.0,
     "top_ai_landing_pages": [
       {
-        "url": "/",
+        "url": "/services/new-construction-inspection/fayetteville",
         "ai_sessions": 2,
-        "total_sessions": 131,
-        "intent_events": 77.0
+        "total_sessions": 2,
+        "intent_events": 0.0
       },
       {
-        "url": "/quote",
+        "url": "/",
         "ai_sessions": 1,
-        "total_sessions": 15,
-        "intent_events": 28.0
+        "total_sessions": 107,
+        "intent_events": 45.0
       },
       {
         "url": "/service-areas/sandy-springs",
         "ai_sessions": 1,
-        "total_sessions": 3,
+        "total_sessions": 2,
         "intent_events": 6.0
       },
       {
@@ -1600,27 +1589,21 @@
         "intent_events": 4.0
       },
       {
-        "url": "/services/mold-testing/acworth",
+        "url": "/service-areas/locust-grove",
         "ai_sessions": 1,
         "total_sessions": 1,
-        "intent_events": 3.0
-      },
-      {
-        "url": "/service-areas/acworth",
-        "ai_sessions": 1,
-        "total_sessions": 3,
         "intent_events": 1.0
       },
       {
         "url": "/service-areas/marietta",
         "ai_sessions": 1,
-        "total_sessions": 5,
+        "total_sessions": 4,
         "intent_events": 1.0
       },
       {
         "url": "/samples",
         "ai_sessions": 1,
-        "total_sessions": 8,
+        "total_sessions": 7,
         "intent_events": 0.0
       },
       {
@@ -1632,7 +1615,13 @@
       {
         "url": "/service-areas/johns-creek",
         "ai_sessions": 1,
-        "total_sessions": 3,
+        "total_sessions": 2,
+        "intent_events": 0.0
+      },
+      {
+        "url": "/service-areas/peachtree-city",
+        "ai_sessions": 1,
+        "total_sessions": 1,
         "intent_events": 0.0
       }
     ]
@@ -1642,57 +1631,41 @@
       "query": "home inspection fairburn ga",
       "ranking_url": "/service-areas/fairburn",
       "expected_url": "/services/buyer-inspection/fairburn",
-      "impressions": 90.0,
+      "impressions": 92.0,
       "clicks": 0.0,
-      "avg_position": 7.4
+      "avg_position": 7.59
     },
     {
       "query": "home inspection cumming ga",
       "ranking_url": "/services/11-month-warranty-inspection/cumming",
       "expected_url": "/services/buyer-inspection/cumming",
-      "impressions": 83.0,
+      "impressions": 74.0,
       "clicks": 0.0,
-      "avg_position": 17.2
+      "avg_position": 17.62
     },
     {
       "query": "home inspection kennesaw ga",
       "ranking_url": "/services/11-month-warranty-inspection/kennesaw",
       "expected_url": "/services/buyer-inspection/kennesaw",
-      "impressions": 78.0,
-      "clicks": 1.0,
-      "avg_position": 16.49
-    },
-    {
-      "query": "home inspection buford ga",
-      "ranking_url": "/services/mold-testing/buford",
-      "expected_url": "/services/buyer-inspection/buford",
-      "impressions": 64.0,
+      "impressions": 73.0,
       "clicks": 0.0,
-      "avg_position": 18.62
-    },
-    {
-      "query": "home inspectors tyrone ga",
-      "ranking_url": "/services/pre-drywall-inspection/tyrone",
-      "expected_url": "/services/buyer-inspection/tyrone",
-      "impressions": 62.0,
-      "clicks": 0.0,
-      "avg_position": 33.1
+      "avg_position": 16.23
     },
     {
       "query": "home inspectors gwinnett county",
       "ranking_url": "/services/buyer-inspection/grayson",
       "expected_url": "/services/buyer-inspection/gwinnett-county",
-      "impressions": 60.0,
+      "impressions": 66.0,
       "clicks": 0.0,
-      "avg_position": 25.17
+      "avg_position": 27.59
     },
     {
-      "query": "home inspections johns creek, ga",
-      "ranking_url": "/service-areas/johns-creek",
-      "expected_url": "/services/buyer-inspection/johns-creek",
-      "impressions": 58.0,
+      "query": "home inspection roswell ga",
+      "ranking_url": "/services/new-construction-inspection/roswell",
+      "expected_url": "/services/buyer-inspection/roswell",
+      "impressions": 59.0,
       "clicks": 0.0,
-      "avg_position": 14.05
+      "avg_position": 16.92
     },
     {
       "query": "home inspectors henry county, ga",
@@ -1700,63 +1673,79 @@
       "expected_url": "/services/buyer-inspection/henry-county",
       "impressions": 58.0,
       "clicks": 0.0,
-      "avg_position": 26.03
+      "avg_position": 25.48
     },
     {
-      "query": "home inspection gainesville ga",
-      "ranking_url": "/services/commercial-property-inspection/gainesville",
-      "expected_url": "/services/buyer-inspection/gainesville",
-      "impressions": 54.0,
+      "query": "home inspectors tyrone ga",
+      "ranking_url": "/services/pre-drywall-inspection/tyrone",
+      "expected_url": "/services/buyer-inspection/tyrone",
+      "impressions": 58.0,
       "clicks": 0.0,
-      "avg_position": 19.93
-    },
-    {
-      "query": "home inspection griffin ga",
-      "ranking_url": "/services/mold-testing/griffin",
-      "expected_url": "/services/buyer-inspection/griffin",
-      "impressions": 53.0,
-      "clicks": 0.0,
-      "avg_position": 13.58
-    },
-    {
-      "query": "home inspection services douglasville, ga",
-      "ranking_url": "/services/buyer-inspection/douglasville",
-      "expected_url": "/services/buyer-inspection/services-douglasville",
-      "impressions": 53.0,
-      "clicks": 0.0,
-      "avg_position": 15.45
+      "avg_position": 32.33
     },
     {
       "query": "home inspection canton ga",
       "ranking_url": "/services/pre-listing-inspection/canton",
       "expected_url": "/services/buyer-inspection/canton",
-      "impressions": 52.0,
+      "impressions": 56.0,
       "clicks": 0.0,
-      "avg_position": 25.02
+      "avg_position": 24.3
     },
     {
-      "query": "home inspection roswell ga",
-      "ranking_url": "/services/new-construction-inspection/roswell",
-      "expected_url": "/services/buyer-inspection/roswell",
+      "query": "home inspections gwinnett county",
+      "ranking_url": "/service-areas/counties/gwinnett-county",
+      "expected_url": "/services/buyer-inspection/gwinnett-county",
+      "impressions": 53.0,
+      "clicks": 0.0,
+      "avg_position": 21.79
+    },
+    {
+      "query": "home inspection buford ga",
+      "ranking_url": "/services/mold-testing/buford",
+      "expected_url": "/services/buyer-inspection/buford",
       "impressions": 52.0,
       "clicks": 0.0,
-      "avg_position": 17.02
+      "avg_position": 19.06
+    },
+    {
+      "query": "home inspections johns creek, ga",
+      "ranking_url": "/service-areas/johns-creek",
+      "expected_url": "/services/buyer-inspection/johns-creek",
+      "impressions": 51.0,
+      "clicks": 0.0,
+      "avg_position": 11.9
+    },
+    {
+      "query": "home inspection gainesville ga",
+      "ranking_url": "/services/commercial-property-inspection/gainesville",
+      "expected_url": "/services/buyer-inspection/gainesville",
+      "impressions": 50.0,
+      "clicks": 0.0,
+      "avg_position": 20.08
+    },
+    {
+      "query": "home inspection griffin ga",
+      "ranking_url": "/services/mold-testing/griffin",
+      "expected_url": "/services/buyer-inspection/griffin",
+      "impressions": 49.0,
+      "clicks": 0.0,
+      "avg_position": 14.2
+    },
+    {
+      "query": "home inspection services douglasville, ga",
+      "ranking_url": "/services/buyer-inspection/douglasville",
+      "expected_url": "/services/buyer-inspection/services-douglasville",
+      "impressions": 49.0,
+      "clicks": 0.0,
+      "avg_position": 17.92
     },
     {
       "query": "home inspections henry county, ga",
       "ranking_url": "/services/buyer-inspection/mcdonough",
       "expected_url": "/services/buyer-inspection/henry-county",
-      "impressions": 50.0,
+      "impressions": 48.0,
       "clicks": 0.0,
-      "avg_position": 14.88
-    },
-    {
-      "query": "home inspectors fulton county",
-      "ranking_url": "/",
-      "expected_url": "/services/buyer-inspection/fulton-county",
-      "impressions": 49.0,
-      "clicks": 0.0,
-      "avg_position": 29.47
+      "avg_position": 17.42
     }
   ],
   "leaky_funnel_pages": [
@@ -1809,107 +1798,103 @@
       ]
     },
     {
+      "query": "pre-listing home inspections in powder springs, ga",
+      "competing_pages": 2,
+      "recommended_owner": "/services/buyer-inspection/powder-springs",
+      "pages": [
+        {
+          "url": "/services/buyer-inspection/powder-springs",
+          "clicks": 0.0,
+          "impressions": 78.0,
+          "avg_position": 22.18
+        },
+        {
+          "url": "/services/pre-listing-inspection/powder-springs",
+          "clicks": 0.0,
+          "impressions": 66.0,
+          "avg_position": 2.39
+        }
+      ]
+    },
+    {
+      "query": "commercial inspections peachtree corners, ga",
+      "competing_pages": 3,
+      "recommended_owner": "/services/pre-drywall-inspection/peachtree-corners",
+      "pages": [
+        {
+          "url": "/services/pre-drywall-inspection/peachtree-corners",
+          "clicks": 0.0,
+          "impressions": 81.0,
+          "avg_position": 15.41
+        },
+        {
+          "url": "/services/11-month-warranty-inspection/peachtree-corners",
+          "clicks": 0.0,
+          "impressions": 44.0,
+          "avg_position": 34.32
+        },
+        {
+          "url": "/services/commercial-property-inspection/peachtree-corners",
+          "clicks": 0.0,
+          "impressions": 18.0,
+          "avg_position": 4.0
+        }
+      ]
+    },
+    {
       "query": "commercial real estate due diligence inspection services",
-      "competing_pages": 4,
+      "competing_pages": 2,
       "recommended_owner": "/services/commercial-property-inspection/alpharetta",
       "pages": [
         {
           "url": "/services/commercial-property-inspection/alpharetta",
           "clicks": 0.0,
-          "impressions": 186.0,
-          "avg_position": 12.54
-        },
-        {
-          "url": "/services/commercial-property-inspection/canton",
-          "clicks": 0.0,
-          "impressions": 58.0,
-          "avg_position": 26.57
-        },
-        {
-          "url": "/services/commercial-property-inspection/morrow",
-          "clicks": 0.0,
-          "impressions": 52.0,
-          "avg_position": 33.13
-        },
-        {
-          "url": "/services/commercial-property-inspection/lilburn",
-          "clicks": 0.0,
-          "impressions": 43.0,
-          "avg_position": 23.88
-        }
-      ]
-    },
-    {
-      "query": "commercial inspection buford ga",
-      "competing_pages": 8,
-      "recommended_owner": "/services/commercial-property-inspection/doraville",
-      "pages": [
-        {
-          "url": "/services/commercial-property-inspection/doraville",
-          "clicks": 0.0,
-          "impressions": 19.0,
-          "avg_position": 18.32
-        },
-        {
-          "url": "/services/commercial-property-inspection/stonecrest",
-          "clicks": 0.0,
-          "impressions": 19.0,
-          "avg_position": 23.16
-        },
-        {
-          "url": "/services/commercial-property-inspection/decatur",
-          "clicks": 0.0,
-          "impressions": 19.0,
-          "avg_position": 28.32
-        },
-        {
-          "url": "/services/commercial-property-inspection/lilburn",
-          "clicks": 0.0,
-          "impressions": 18.0,
-          "avg_position": 28.56
-        },
-        {
-          "url": "/services/commercial-property-inspection/conyers",
-          "clicks": 0.0,
-          "impressions": 17.0,
-          "avg_position": 19.88
-        },
-        {
-          "url": "/services/commercial-property-inspection/griffin",
-          "clicks": 0.0,
-          "impressions": 17.0,
-          "avg_position": 28.24
-        },
-        {
-          "url": "/services/commercial-property-inspection/alpharetta",
-          "clicks": 0.0,
-          "impressions": 15.0,
-          "avg_position": 22.73
+          "impressions": 112.0,
+          "avg_position": 9.29
         },
         {
           "url": "/services/commercial-property-inspection/gainesville",
           "clicks": 0.0,
-          "impressions": 15.0,
-          "avg_position": 28.93
+          "impressions": 21.0,
+          "avg_position": 33.67
         }
       ]
     },
     {
-      "query": "home inspection fairburn ga",
+      "query": "commercial inspections powder springs, ga",
       "competing_pages": 2,
-      "recommended_owner": "/service-areas/fairburn",
+      "recommended_owner": "/services/commercial-property-inspection/marietta",
       "pages": [
         {
-          "url": "/service-areas/fairburn",
+          "url": "/services/commercial-property-inspection/marietta",
           "clicks": 0.0,
-          "impressions": 90.0,
-          "avg_position": 7.4
+          "impressions": 65.0,
+          "avg_position": 29.31
         },
         {
-          "url": "/services/buyer-inspection/lilburn",
+          "url": "/services/buyer-inspection/powder-springs",
           "clicks": 0.0,
-          "impressions": 32.0,
-          "avg_position": 21.16
+          "impressions": 63.0,
+          "avg_position": 24.62
+        }
+      ]
+    },
+    {
+      "query": "pre-listing home inspection checklist cobb county, ga",
+      "competing_pages": 2,
+      "recommended_owner": "/blog/first-time-home-buyer-inspection-checklist-atlanta",
+      "pages": [
+        {
+          "url": "/blog/first-time-home-buyer-inspection-checklist-atlanta",
+          "clicks": 0.0,
+          "impressions": 72.0,
+          "avg_position": 28.14
+        },
+        {
+          "url": "/service-areas/counties/cobb-county",
+          "clicks": 0.0,
+          "impressions": 50.0,
+          "avg_position": 6.7
         }
       ]
     },
@@ -1921,212 +1906,77 @@
         {
           "url": "/services/buyer-inspection/douglasville",
           "clicks": 0.0,
-          "impressions": 59.0,
-          "avg_position": 17.36
+          "impressions": 60.0,
+          "avg_position": 20.2
         },
         {
           "url": "/services/commercial-property-inspection/douglasville",
           "clicks": 0.0,
           "impressions": 48.0,
-          "avg_position": 30.04
+          "avg_position": 30.15
         }
       ]
     },
     {
-      "query": "commercial inspections powder springs, ga",
+      "query": "eleven month warranty home inspection cherokee county, ga",
       "competing_pages": 2,
-      "recommended_owner": "/services/buyer-inspection/powder-springs",
+      "recommended_owner": "/services/11-month-warranty-inspection/kennesaw",
       "pages": [
         {
-          "url": "/services/buyer-inspection/powder-springs",
+          "url": "/services/11-month-warranty-inspection/kennesaw",
           "clicks": 0.0,
-          "impressions": 55.0,
-          "avg_position": 26.47
+          "impressions": 60.0,
+          "avg_position": 11.25
         },
         {
-          "url": "/services/commercial-property-inspection/marietta",
+          "url": "/neighborhoods/woodstock-towne-lake-eagle-watch",
           "clicks": 0.0,
-          "impressions": 48.0,
-          "avg_position": 27.98
+          "impressions": 46.0,
+          "avg_position": 13.2
         }
       ]
     },
     {
-      "query": "home inspectors tyrone ga",
+      "query": "home inspections gwinnett county",
       "competing_pages": 2,
-      "recommended_owner": "/services/pre-drywall-inspection/tyrone",
+      "recommended_owner": "/service-areas/counties/gwinnett-county",
       "pages": [
         {
-          "url": "/services/pre-drywall-inspection/tyrone",
+          "url": "/service-areas/counties/gwinnett-county",
           "clicks": 0.0,
-          "impressions": 62.0,
-          "avg_position": 33.1
+          "impressions": 53.0,
+          "avg_position": 21.79
         },
         {
-          "url": "/services/buyer-inspection/tyrone",
+          "url": "/services/buyer-inspection/grayson",
           "clicks": 0.0,
-          "impressions": 38.0,
-          "avg_position": 6.24
+          "impressions": 46.0,
+          "avg_position": 30.76
         }
       ]
     },
     {
-      "query": "property inspections milton, ga",
+      "query": "new construction inspections in acworth, ga",
       "competing_pages": 2,
-      "recommended_owner": "/service-areas/milton",
+      "recommended_owner": "/services/buyer-inspection/acworth",
       "pages": [
         {
-          "url": "/service-areas/milton",
+          "url": "/services/buyer-inspection/acworth",
           "clicks": 0.0,
-          "impressions": 55.0,
-          "avg_position": 9.35
+          "impressions": 74.0,
+          "avg_position": 17.53
         },
         {
-          "url": "/services/commercial-property-inspection/milton",
+          "url": "/services/11-month-warranty-inspection/acworth",
           "clicks": 0.0,
-          "impressions": 43.0,
-          "avg_position": 24.3
-        }
-      ]
-    },
-    {
-      "query": "commercial inspections peachtree corners, ga",
-      "competing_pages": 2,
-      "recommended_owner": "/services/pre-drywall-inspection/peachtree-corners",
-      "pages": [
-        {
-          "url": "/services/pre-drywall-inspection/peachtree-corners",
-          "clicks": 0.0,
-          "impressions": 79.0,
-          "avg_position": 17.24
-        },
-        {
-          "url": "/services/commercial-property-inspection/peachtree-corners",
-          "clicks": 0.0,
-          "impressions": 18.0,
-          "avg_position": 5.11
-        }
-      ]
-    },
-    {
-      "query": "commercial inspections dekalb county",
-      "competing_pages": 2,
-      "recommended_owner": "/services/commercial-property-inspection/decatur",
-      "pages": [
-        {
-          "url": "/services/commercial-property-inspection/decatur",
-          "clicks": 0.0,
-          "impressions": 71.0,
-          "avg_position": 9.21
-        },
-        {
-          "url": "/services/commercial-property-inspection/stone-mountain",
-          "clicks": 0.0,
-          "impressions": 23.0,
-          "avg_position": 19.7
+          "impressions": 25.0,
+          "avg_position": 25.16
         }
       ]
     }
   ],
   "aio_ctr_compressed_queries": [],
   "gsc_ranking_feedback_packet": null,
-  "experiment_did_verifications": [
-    {
-      "experiment_id": 8,
-      "url": "/services/buyer-inspection/cumming",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": 0.0,
-      "control_pct_change": -50.0,
-      "did_lift_pct": 50.0,
-      "verdict": "WORKED"
-    },
-    {
-      "experiment_id": 7,
-      "url": "/services/buyer-inspection/chattahoochee-hills",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": 0.0,
-      "control_pct_change": -50.0,
-      "did_lift_pct": 50.0,
-      "verdict": "WORKED"
-    },
-    {
-      "experiment_id": 6,
-      "url": "/services/buyer-inspection/gainesville",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": null,
-      "control_pct_change": null,
-      "did_lift_pct": null,
-      "verdict": "NEW_PAGE_INDEXING"
-    },
-    {
-      "experiment_id": 5,
-      "url": "/services/buyer-inspection/johns-creek",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": 0.0,
-      "control_pct_change": -50.0,
-      "did_lift_pct": 50.0,
-      "verdict": "WORKED"
-    },
-    {
-      "experiment_id": 4,
-      "url": "/services/buyer-inspection/roswell",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": null,
-      "control_pct_change": null,
-      "did_lift_pct": null,
-      "verdict": "NEW_PAGE_INDEXING"
-    },
-    {
-      "experiment_id": 3,
-      "url": "/services/buyer-inspection/kennesaw",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": 0.0,
-      "control_pct_change": -50.0,
-      "did_lift_pct": 50.0,
-      "verdict": "WORKED"
-    },
-    {
-      "experiment_id": 2,
-      "url": "/services/buyer-inspection/buford",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": null,
-      "control_pct_change": null,
-      "did_lift_pct": null,
-      "verdict": "NEW_PAGE_INDEXING"
-    },
-    {
-      "experiment_id": 1,
-      "url": "/services/buyer-inspection/fairburn",
-      "template_cohort": "/services/*",
-      "window_days": 14,
-      "treated_clicks_before": 0.0,
-      "treated_clicks_after": 0.0,
-      "treated_pct_change": 0.0,
-      "control_pct_change": -50.0,
-      "did_lift_pct": 50.0,
-      "verdict": "WORKED"
-    }
-  ],
-  "staged_human_triage": "[EDIT MODE: NORMAL | PRE-ROLLOUT PREP WINDOW FOR December 2026 core update \u2014 HUMAN APPROVAL REQUIRED]\n[1] /: $0.0 rev (58.78% CVR) on 13.0 GSC clicks (pos 41.53) -> Approve title/internal-link boost\n[2] /quote: $0.0 rev (100.0% CVR) on 0.0 GSC clicks (pos 40.7) -> Approve title/internal-link boost\n[3] /services/bmv3lwnvbn [default]: 31 sessions, 0.0% CVR -> Audit above-fold CTA & mobile CWV\n[4] Query 'wood destroying organism inspection georgia': 4 URLs competing -> Consolidate/canonical to /services/termite-inspection/smyrna\n[5] Complex query 'wood destroying organism inspection georgia' (1094.0 impr): split across 9 spokes -> Consolidate hub link to /services/termite-inspection/smyrna\n\nReply shorthand: e.g. '1 approve, 2 skip'"
+  "experiment_did_verifications": [],
+  "staged_human_triage": "[CORE UPDATE FREEZE ACTIVE \u2014 DIAGNOSTICS ONLY; HOLD LIVE TITLE/H1 REWRITES]\n[1] /: $0.0 rev (42.06% CVR) on 11.0 GSC clicks (pos 43.73) -> Stage internal links only (freeze)\n[2] /quote: $0.0 rev (100.0% CVR) on 0.0 GSC clicks (pos 37.69) -> Stage internal links only (freeze)\n[3] /services/bmv3lwnvbn [default]: 31 sessions, 0.0% CVR -> Audit above-fold CTA & mobile CWV\n[4] Query 'wood destroying organism inspection georgia': 4 URLs competing -> Consolidate/canonical to /services/termite-inspection/smyrna\n[5] Complex query 'wood destroying organism inspection georgia' (1094.0 impr): split across 9 spokes -> Consolidate hub link to /services/termite-inspection/smyrna\n\nReply shorthand: e.g. '1 approve, 2 skip'"
 }

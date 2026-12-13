@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">3</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (3)</option>
+          <option value="ALL">📍 All Cities (2)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_822f1ca4f0","role":"LIST_AGENT","name":"Gregory Haff","first":"Gregory","phone":"(404) 786-4008","clean_phone":"4047864008","brokerage":"EXP Realty, LLC.","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"505 Dunbar Drive","price":"$179,000","raw_price":179000,"date":"2026-12-12"},{"id":"fmls_pending_5844e9bf56","role":"BUYER_AGENT","name":"Tarick Sanchez","first":"Tarick","phone":"(404) 621-7475","clean_phone":"4046217475","brokerage":"Redfin Corporation","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"811 Leila Lane","price":"$680,000","raw_price":680000,"date":"2026-12-12"},{"id":"fmls_pending_33013eb240","role":"LIST_AGENT","name":"CHRISTIAN L HAUCK","first":"CHRISTIAN","phone":"(706) 206-2064","clean_phone":"7062062064","brokerage":"Keller Williams Lanier Partners","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"811 Leila Lane","price":"$680,000","raw_price":680000,"date":"2026-12-12"}];
+    const underContractFilers = [{"id":"fmls_pending_4a408ca1cc","role":"LIST_AGENT","name":"Ricky H Rich","first":"Ricky","phone":"(404) 886-0829","clean_phone":"4048860829","brokerage":"RH Rich Properties, LLC","city":"Gainesville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"4370 Old Wyndoham Court","price":"$399,900","raw_price":399900,"date":"2026-12-12"},{"id":"fmls_pending_1440570171","role":"BUYER_AGENT","name":"W CASON FARR","first":"W","phone":"(404) 790-4463","clean_phone":"4047904463","brokerage":"Local Realty","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"4214 Karenwood Circle","price":"$499,900","raw_price":499900,"date":"2026-12-12"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
