@@ -5,11 +5,7 @@
   "jobsCreated": 1,
   "firstJobId": "job-comm-20261213-211507-8a74",
   "livePublish": true,
-  "publishedPlatforms": [
-    "tiktok",
-    "youtube",
-    "pinterest"
-  ],
+  "publishedPlatforms": [],
   "authChallenges": [],
   "dispatch": {
     "tiktok": {
@@ -70,5 +66,7 @@
         "url": "https://business.google.com/local/business/13295917577711269956/promote/updates?hl=en&dcs=0&ih=gmbweb&origin=https%3A%2F%2Fbusiness.google.com"
       }
     }
-  }
+  },
+  "takedownStatus": "TAKEN_DOWN_BY_OWNER",
+  "takedownAt": "2026-12-13T21:34:51.503428+00:00"
 }
