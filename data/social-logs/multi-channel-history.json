@@ -380,5 +380,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/defects/stucco-eifs-moisture-inspection"
+  },
+  {
+    "postId": 14,
+    "title": "Pre-Listing Seller Inspections: Eliminating Deal-Killing Surprises",
+    "publishedAt": "2026-12-14T06:39:53.053Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/pre-listing-inspection"
   }
 ]

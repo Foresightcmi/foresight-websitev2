@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-14T06:39:53.082Z",
+    "post_id": 3,
+    "topic": "Atlanta Pre-Drywall Inspection: Severed Trusses in New Construction",
+    "type": "deposit",
+    "webhook": {
+      "status": "skipped",
+      "reason": "manual_or_local_mode"
+    }
+  },
+  {
     "timestamp": "2026-12-13T06:34:54.121Z",
     "post_id": 2,
     "topic": "Two-Inspector Home Inspection Atlanta: The 45-Minute Solo Inspector Trap",
