@@ -97,7 +97,7 @@ export default function PressClient() {
             <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.45)' }}>Georgia Real Estate Commentary</span>
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '820px', margin: '0 auto 2.25rem', fontSize: '1.2rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Christopher Boykin, Certified Master Inspector® (Top 1% in North America), delivers deadline-ready analysis, verified data, and practical soundbites for journalists, real estate editors, and media producers.
+            Christopher Boykin, Certified Master Inspector® (Top 3% in North America), delivers deadline-ready analysis, verified data, and practical soundbites for journalists, real estate editors, and media producers.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <a
@@ -139,6 +139,20 @@ export default function PressClient() {
                 <a href="mailto:inspect@foresightcmi.com" style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '1.05rem', textDecoration: 'none' }}>inspect@foresightcmi.com</a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Direct Answer Summary Box for AEO & Media Search */}
+      <section id="aeo-direct-answer" aria-label="Quick Media Summary" style={{ background: '#FFFFFF', padding: '1.75rem 0', borderBottom: '1px solid #E2E8F0' }}>
+        <div className="container" style={{ maxWidth: '1000px' }}>
+          <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderLeft: '4px solid var(--color-gold)', borderRadius: '10px', padding: '1.25rem 1.5rem' }}>
+            <h2 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0F172A', margin: '0 0 0.45rem 0' }}>
+              Quick Media Summary: Foresight Home Inspections Press Desk
+            </h2>
+            <p style={{ margin: 0, color: '#334155', fontSize: '0.96rem', lineHeight: 1.6 }}>
+              Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), founder of Foresight Home Inspections (4.8/5 across 53 verified Google reviews), provides 2-business-hour on-record commentary on Georgia residential building science, red-clay foundations, radon, polybutylene, crawlspaces, and GAR contract due diligence across 87 Metro Atlanta cities at (678) 480-2110 or inspect@foresightcmi.com.
+            </p>
           </div>
         </div>
       </section>

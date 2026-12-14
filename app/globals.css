@@ -1485,6 +1485,38 @@ section[style*="linear-gradient"] span[style*="color: var(--color-red)"] {
   .process-steps-grid {
     grid-template-columns: 1fr !important;
   }
+  .geo-trust-banner {
+    padding: 0.28rem 0.5rem !important;
+  }
+  .geo-trust-inner {
+    flex-wrap: nowrap !important;
+    gap: 0.4rem !important;
+    padding: 0 0.35rem !important;
+  }
+  .geo-trust-tagline,
+  .geo-trust-online-text,
+  .geo-trust-sep {
+    display: none !important;
+  }
+  #geo-trust-city-pill {
+    max-width: 205px !important;
+    font-size: 0.69rem !important;
+    padding: 0.22rem 0.55rem !important;
+    min-height: 32px;
+  }
+  .geo-trust-phone {
+    white-space: nowrap;
+    font-size: 0.8rem !important;
+    min-height: 32px;
+  }
+  .nav-container {
+    min-height: 54px;
+    padding: 0.2rem 0;
+  }
+  .logo img {
+    height: 46px !important;
+    width: 54px !important;
+  }
 }
 
 

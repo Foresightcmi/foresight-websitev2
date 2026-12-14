@@ -3,14 +3,14 @@ import Image from 'next/image';
 import SampleReportPreview from './SampleReportPreview';
 
 export const metadata = {
-  title: { absolute: 'Digital Inspection Reports Georgia | Live Sample Report' },
+  title: { absolute: 'Digital Inspection Reports GA | Live 220-Photo Sample' },
   description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
   keywords: ['digital inspection reports georgia', 'sample home inspection report Atlanta', 'written inspection reports georgia', 'inspection checklist atlanta ga', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/samples',
   },
   openGraph: {
-    title: 'Digital Inspection Reports Georgia | Live Sample Report',
+    title: 'Digital Inspection Reports GA | Live 220-Photo Sample',
     description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
     url: 'https://www.fhinspectionsatl.com/samples',
     type: 'website',
@@ -18,7 +18,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Inspection Reports Georgia | Live Sample Report',
+    title: 'Digital Inspection Reports GA | Live 220-Photo Sample',
     description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },

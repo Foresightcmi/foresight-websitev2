@@ -149,10 +149,12 @@ export async function evaluatePostFreezeGate({ skipLiveCheck = false } = {}) {
     : await evaluateLiveCoreUpdateGate(ROOT);
 
   const editMode = (briefEditMode === 'FREEZE' || liveGate.editMode === 'FREEZE') ? 'FREEZE' : 'NORMAL';
+  const activeRollout = Boolean(brief?.core_update_gate?.active_rollout || liveGate?.activeRollout);
   const isFrozen = editMode === 'FREEZE' || !allowRewrites;
 
   return {
     editMode,
+    activeRollout,
     briefEditMode,
     liveEditMode: liveGate.editMode,
     readinessMode: liveGate.readinessMode || brief?.core_update_gate?.readiness_mode || 'FREEZE_LOCKED',
@@ -248,7 +250,7 @@ function applySpokeConsolidations(protectedUrls, todayIso) {
   return results;
 }
 
-export async function runPostFreezeUpgrade({ apply = false, skipLiveCheck = false } = {}) {
+export async function runPostFreezeUpgrade({ apply = false, skipLiveCheck = false, ownerOverrideCooldown = false } = {}) {
   const validationErrors = validateStagedItems();
   if (validationErrors.length > 0) {
     throw new Error(`Staged CTR validation failed:\n- ${validationErrors.join('\n- ')}`);
@@ -257,7 +259,19 @@ export async function runPostFreezeUpgrade({ apply = false, skipLiveCheck = fals
   const gate = await evaluatePostFreezeGate({ skipLiveCheck });
   const todayIso = new Date().toISOString().slice(0, 10);
 
-  if (gate.editMode === 'FREEZE' || gate.isFrozen) {
+  if (gate.activeRollout) {
+    return {
+      executed: false,
+      blockedByFreeze: true,
+      gate: { ...gate, protectedUrls: undefined },
+      stagedCtrCount: STAGED_CTR_UPGRADES.length,
+      stagedConsolidationCount: STAGED_SPOKE_CONSOLIDATIONS.length,
+      stagedCtrUpgrades: STAGED_CTR_UPGRADES,
+      stagedSpokeConsolidations: STAGED_SPOKE_CONSOLIDATIONS
+    };
+  }
+
+  if ((gate.editMode === 'FREEZE' || gate.isFrozen) && !ownerOverrideCooldown) {
     return {
       executed: false,
       blockedByFreeze: true,
@@ -284,6 +298,10 @@ export async function runPostFreezeUpgrade({ apply = false, skipLiveCheck = fals
 
   const ctrResults = [];
   for (const item of STAGED_CTR_UPGRADES) {
+    if (gate.protectedUrls.has(item.url)) {
+      ctrResults.push({ id: item.id, status: 'skipped_protected_url', url: item.url });
+      continue;
+    }
     const res = applyCtrItem(item, todayIso);
     ctrResults.push(res);
     if (res.status === 'applied') {
@@ -319,8 +337,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const apply = process.argv.includes('--apply');
   const asJson = process.argv.includes('--json');
   const skipLiveCheck = process.argv.includes('--skip-live-check');
+  const ownerOverrideCooldown = process.argv.includes('--owner-override-cooldown');
 
-  runPostFreezeUpgrade({ apply, skipLiveCheck })
+  runPostFreezeUpgrade({ apply, skipLiveCheck, ownerOverrideCooldown })
     .then((result) => {
       if (asJson) {
         console.log(JSON.stringify(result, null, 2));

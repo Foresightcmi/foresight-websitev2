@@ -342,6 +342,8 @@ export default async function ServiceVideoWatchPage({ params }) {
 
         {/* Key Diagnostic Takeaways */}
         <section
+          id="aeo-direct-answer"
+          aria-label="Direct Answer & Key Field Takeaways"
           style={{
             background: 'rgba(15, 23, 42, 0.75)',
             border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -350,9 +352,12 @@ export default async function ServiceVideoWatchPage({ params }) {
             marginBottom: '2rem',
           }}
         >
-          <h2 style={{ fontSize: '1.35rem', fontWeight: 700, color: '#FFFFFF', marginTop: 0, marginBottom: '1rem' }}>
+          <h2 style={{ fontSize: '1.35rem', fontWeight: 700, color: '#FFFFFF', marginTop: 0, marginBottom: '0.75rem' }}>
             Key Field Protocol &amp; Inspection Standards
           </h2>
+          <p style={{ color: '#CBD5E1', marginTop: 0, marginBottom: '0.9rem', lineHeight: 1.65 }}>
+            {video.description} Pricing: {video.startingPrice} across 87 Metro Atlanta cities.
+          </p>
           <ul style={{ margin: 0, paddingLeft: '1.25rem', color: '#E2E8F0', lineHeight: 1.7, display: 'grid', gap: '0.75rem' }}>
             {video.takeaways.map((point, idx) => (
               <li key={idx}>{point}</li>

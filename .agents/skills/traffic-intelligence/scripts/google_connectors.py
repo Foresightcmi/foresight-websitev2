@@ -13,19 +13,20 @@ from urllib.parse import quote
 import httpx
 
 
-def _request_with_connect_retry(client: httpx.Client, method: str, url: str, attempts: int = 2, **kwargs: Any) -> httpx.Response:
-    """Retry transient httpx.ConnectError with short backoff before raising."""
+def _request_with_connect_retry(client: httpx.Client, method: str, url: str, attempts: int = 3, **kwargs: Any) -> httpx.Response:
+    """Retry transient transport errors with short backoff before raising."""
     last_exc: Exception | None = None
+    transient = (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.RemoteProtocolError)
     for attempt in range(max(1, attempts)):
         try:
             resp = client.request(method, url, **kwargs)
             resp.raise_for_status()
             return resp
-        except httpx.ConnectError as exc:
+        except transient as exc:
             last_exc = exc
             if attempt + 1 >= attempts:
                 raise
-            time.sleep(0.5 * (attempt + 1))
+            time.sleep(0.6 * (attempt + 1))
     assert last_exc is not None
     raise last_exc
 
@@ -332,11 +333,11 @@ def fetch_ga4_landing_pages(
         "metrics": [{"name": "sessions"}],
         "limit": 25000,
     }
-    with httpx.Client(timeout=30.0) as client:
-        resp = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=base_body)
+    with httpx.Client(timeout=45.0) as client:
+        resp = _request_with_connect_retry(client, "POST", endpoint, attempts=3, headers=headers, json=base_body)
         data = resp.json()
-        evt_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=evt_body).json().get("rows", [])
-        ai_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=ai_body).json().get("rows", [])
+        evt_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=3, headers=headers, json=evt_body).json().get("rows", [])
+        ai_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=3, headers=headers, json=ai_body).json().get("rows", [])
 
     def _fmt_dt(raw: str) -> str:
         return f"{raw[:4]}-{raw[4:6]}-{raw[6:8]}" if len(raw) == 8 else raw

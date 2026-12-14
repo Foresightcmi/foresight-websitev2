@@ -118,6 +118,19 @@ export default function FirstDealPage() {
         </div>
       </section>
 
+      <section id="aeo-direct-answer" aria-label="Quick Summary" style={{ background: '#F8FAFC', padding: '1.75rem 0', borderBottom: '1px solid #E2E8F0' }}>
+        <div className="container" style={{ maxWidth: '960px' }}>
+          <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderLeft: '4px solid var(--color-gold)', borderRadius: '10px', padding: '1.25rem 1.5rem' }}>
+            <h2 style={{ fontSize: '1.05rem', fontWeight: 800, color: '#0F172A', margin: '0 0 0.45rem 0' }}>
+              Quick Summary: First-Deal Georgia Inspection Essentials
+            </h2>
+            <p style={{ margin: 0, color: '#334155', fontSize: '0.96rem', lineHeight: 1.65 }}>
+              Every full inspection sends two certified inspectors with active SUPRA eKEY access, thermal and 4K aerial roof scans, and up to $35,000 in zero-deductible combined protection: Single-Family From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $400, and auxiliary tests Call (678) 480-2110 for Quote. Per O.C.G.A. &sect; 15-19-51, field findings and cost ranges remain educational only, with final Repair Amendment language drafted by your Managing Broker or closing attorney.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="section bg-white" style={{ padding: '4rem 0' }}>
         <div className="container">
           <div className="grid grid-2" style={{ gap: '2.5rem', alignItems: 'start' }}>

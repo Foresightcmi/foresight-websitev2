@@ -6,6 +6,7 @@ export default function GeoTrustBanner() {
     <div
       role="banner"
       aria-label="Executive Announcement and Direct Dispatch Bar"
+      className="geo-trust-banner"
       style={{
         background: '#0B1120',
         borderBottom: '1px solid rgba(212, 175, 55, 0.22)',
@@ -20,7 +21,7 @@ export default function GeoTrustBanner() {
     >
       <GeoCityClientUpdater />
       <div
-        className="container"
+        className="container geo-trust-inner"
         style={{
           display: 'flex',
           alignItems: 'center',
@@ -32,7 +33,7 @@ export default function GeoTrustBanner() {
           padding: '0 1rem'
         }}
       >
-        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
+        <div className="geo-trust-left" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
           <Link
             id="geo-trust-city-pill"
             prefetch={false}
@@ -59,21 +60,22 @@ export default function GeoTrustBanner() {
             <span id="geo-trust-city-label">METRO ATLANTA &bull; 87+ CITIES &rarr;</span>
           </Link>
 
-          <span style={{ color: '#E2E8F0', fontWeight: 500, fontSize: '0.82rem' }}>
+          <span className="geo-trust-tagline" style={{ color: '#E2E8F0', fontWeight: 500, fontSize: '0.82rem' }}>
             Two Certified Inspectors &bull; Up to $35K Combined Warranty &bull; Free $150 Utility Setup
           </span>
         </div>
 
-        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
-          <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#94A3B8', fontSize: '0.82rem' }}>
+        <div className="geo-trust-right" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap' }}>
+          <span className="geo-trust-online-text" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: '#94A3B8', fontSize: '0.82rem' }}>
             <span style={{ width: '7px', height: '7px', borderRadius: '50%', background: '#22C55E', display: 'inline-block', boxShadow: '0 0 8px #22C55E' }}></span>
             <strong style={{ color: '#F1F5F9' }}>Online Booking 24/7</strong>
           </span>
 
-          <span style={{ color: '#334155' }}>|</span>
+          <span className="geo-trust-sep" style={{ color: '#334155' }}>|</span>
 
           <a
             href="tel:678-480-2110"
+            className="geo-trust-phone"
             aria-label="Call Foresight Home Inspections directly at (678) 480-2110"
             style={{
               color: 'var(--color-gold)',
