@@ -310,7 +310,7 @@ export default [
     era: '1880s Historic – 2020s Active Adult',
     intro: "Sun City Peachtree is a Del Webb active adult community in Griffin, with single-level homes built for easy living. Downtown Griffin, a few miles away, holds Victorian and early 1900s homes on tree-lined streets. Buyers at Sun City want a low-maintenance home with no surprises in retirement. Buyers downtown want historic character without a money pit. We check both carefully and explain every finding in plain terms.",
     defects: [
-      ['Active Adult Home Accessibility & Safety', 'Single-level homes still need safe entries, secure handrails, and slip-resistant showers. We note trip hazards and grab bar blocking where visible.'],
+      ['Single-Level Entry & Handrail Safety', 'Single-level homes still need safe entries, secure handrails, and even step transitions. We note visible trip hazards and loose handrails during our walkthrough.'],
       ['Slab Foundations & Settlement Cracks', 'Many newer Sun City homes sit on slabs. We look for cracks in floors, walls, and the garage, and note patterns that suggest movement.'],
       ['Historic Griffin Roofs & Chimneys', 'Older downtown homes have steep roofs and masonry chimneys that leak at flashing. Our drone and attic walk check both.'],
       ['Victorian Crawlspaces & Old Plumbing', 'Historic homes often sit over damp crawlspaces with aging galvanized or cast iron plumbing. We crawl, measure moisture, and test water flow.'],

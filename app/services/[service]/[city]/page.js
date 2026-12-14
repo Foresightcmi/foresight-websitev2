@@ -111,22 +111,22 @@ function buildServiceCityProtocol(svcSlug, city, county, zip, p, countyRank = 0)
       out: [`Same-day interactive digital report ready for Georgia Repair Amendment talks in ${city}.`, `Photo-backed Digital Repair Request export delivered under 24 hours for ${zTxt} buyers.`, `Itemized safety and capital-system findings formatted for ${city} closing-credit requests.`]
     }),
     'sewer-scope-inspection': () => ({
-      title: [`200-Ft Sewer Video Scope in ${city}`, `${city} Main Drain Camera Protocol`, `Buried Lateral Diagnostics (${zTxt})`, `Fiber-Optic Sewer Line Review for ${city}`],
+      title: [`200-Ft Sewer Video Scope in ${city}`, `${city} Main Drain Camera Checklist`, `Underground Sewer Line Check (${zTxt})`, `Fiber-Optic Sewer Line Review for ${city}`],
       items: [
         [`200-foot self-leveling HD fiber-optic push from cleanout to street tap in ${city}`, `full main-line sewer video run to the ${county} County municipal main or septic inlet`, `digital distance-counter lateral camera scan across ${zTxt} yards`],
-        [`clay tile offset, Orangeburg, and corroded cast-iron detection (${pre80} pre-1980 stock)`, `cast-iron scaling and joint separation mapping across ${city}'s ${topEra} homes`, `root-intrusion verification under mature ${city} tree canopies (${units} homes)`],
-        [`low-slope pipe belly and standing-water depth logging in ${county} clay`, `settling backfill sag checks beneath ${city} driveways and patios`, `hydrostatic shift and broken coupler identification along buried runs`],
-        [`crushed PVC and construction-debris screening on ${y20} post-2020 ${city} lots`, `Schedule 40 PVC tie-in checks for newer ${city} subdivisions (${medYr} median year)`, `pre-closing excavation risk screening protecting a ${medVal} ${city} purchase`]
+        [`clay tile shifts, Orangeburg, and rusted cast-iron pipe detection (${pre80} pre-1980 stock)`, `cast-iron scaling and pipe joint separation checks across ${city}'s ${topEra} homes`, `tree-root blockage checks under mature ${city} trees (${units} homes)`],
+        [`low pipe sags and standing-water depth checks in ${county} clay`, `settling soil sag checks beneath ${city} driveways and patios`, `water pressure shifts and broken pipe couplers along buried lines`],
+        [`crushed PVC and construction-debris screening on ${y20} post-2020 ${city} lots`, `Schedule 40 PVC tie-in checks for newer ${city} subdivisions (${medYr} median year)`, `pre-closing dig risk screening protecting a ${medVal} ${city} purchase`]
       ],
       out: [`Shareable HD sewer video link with exact footage markers for ${city} plumbers.`, `Footage-stamped lateral video report delivered same day across ${zTxt}.`, `Clear underground drain footage ready for ${city} seller credit negotiation.`]
     }),
     'radon-testing': () => ({
-      title: [`48-Hour Electronic Radon Protocol in ${city}`, `Closed-House CRM Radon Monitoring (${zTxt})`, `${city} Indoor Radon Screening (${radon})`, `Continuous Hourly Radon Testing in ${city}`],
+      title: [`48-Hour Electronic Radon Check in ${city}`, `Closed-House Radon Monitoring (${zTxt})`, `${city} Indoor Radon Screening (${radon})`, `Continuous Hourly Radon Testing in ${city}`],
       items: [
-        [`12-hour pre-test closed-house setup on the lowest livable floor in ${city}`, `EPA closed-house continuous monitor placement across ${zTxt} slabs and basements`, `tamper-monitored 48-hour electronic CRM deployment in ${county} County`],
-        [`hourly pCi/L logging tailored to ${radon} across ${city}'s ${units} dwellings`, `48 consecutive hourly radon concentration points rather than passive charcoal vials`, `barometric, humidity, and hourly gas-spike tracking in ${city} (${pop} residents)`],
-        [`foundation slab crack, sump crock, and dirt crawlspace entry-point review (${medYr} med. year)`, `stack-effect soil-gas pathway checks across ${topCount} ${topEra} ${city} homes`, `sub-slab pressure and basement perimeter seam checks (${det} detached stock)`],
-        [`EPA 4.0 pCi/L action-threshold verification before ${city} due diligence closes`, `documented average pCi/L readings to price active mitigation on ${medVal} homes`, `clear closed-house compliance log for ${county} County real estate addenda`]
+        [`12-hour pre-test closed-house setup on the lowest livable floor in ${city}`, `EPA closed-house continuous monitor placement across ${zTxt} slabs and basements`, `tamper-monitored 48-hour electronic radon setup in ${county} County`],
+        [`hourly pCi/L logging built for ${radon} across ${city}'s ${units} dwellings`, `48 consecutive hourly radon concentration points rather than passive charcoal vials`, `barometric, humidity, and hourly gas-spike tracking in ${city} (${pop} residents)`],
+        [`foundation slab crack, sump crock, and dirt crawlspace entry-point review (${medYr} med. year)`, `soil-gas pathway checks across ${topCount} ${topEra} ${city} homes`, `sub-slab and basement perimeter seam checks (${det} detached stock)`],
+        [`EPA 4.0 pCi/L action-threshold verification before ${city} due diligence closes`, `documented average pCi/L readings to price radon fans on ${medVal} homes`, `clear closed-house compliance log for ${county} County real estate addenda`]
       ],
       out: [`Automated 48-hour hourly pCi/L chart and EPA compliance summary for ${city}.`, `Time-stamped electronic radon graph delivered right at monitor pickup in ${zTxt}.`, `Clear EPA 4.0 pCi/L verification report ready for ${city} closing talks.`]
     }),
@@ -141,18 +141,18 @@ function buildServiceCityProtocol(svcSlug, city, county, zip, p, countyRank = 0)
       out: [`Official Georgia Wood Infestation Report accepted by ${city} mortgage lenders.`, `Lender-ready WDO clearance letter covering active pests and wood decay in ${zTxt}.`, `State-compliant termite and wood-rot findings formatted for ${city} closing.`]
     }),
     'new-construction-inspection': () => ({
-      title: [`Pre-Closing New-Build Check in ${city}`, `Final New Construction Scope (${zTxt})`, `${city} Builder Walkthrough Punch-List Protocol`, `Independent Final Phase Review in ${city}`],
+      title: [`Pre-Closing New-Build Check in ${city}`, `Final New Construction Scope (${zTxt})`, `${city} Builder Walkthrough Checklist`, `Independent Final Phase Review in ${city}`],
       items: [
-        [`lot grading slope, downspout splash routing, and siding clearance on ${y20} (2020+) ${city} lots`, `exterior envelope caulk, kickout flashing, and roof valley checks in ${zTxt}`, `4K aerial shingle alignment and exterior veneer verification across ${county} County`],
+        [`lot grading slope, downspout splash routing, and siding clearance on ${y20} (2020+) ${city} lots`, `exterior envelope caulk, kickout flashing, and roof valley checks in ${zTxt}`, `4K aerial shingle alignment and exterior siding checks across ${county} County`],
         [`attic truss bracing, bath-fan exhaust ducts, and blown insulation depth checks`, `roof-framing clips, ridge vent airflow, and thermal bypass scans in ${city}`, `ceiling-joist and attic access weather-stripping checks for ${medVal} builds`],
-        [`200A breaker labeling, GFCI/AFCI trip testing, and HVAC register airflow balance`, `water pressure, drain-trap leak tests, and condensate safety-switch verification`, `multi-zone heat-pump commissioning and panel torque review across ${city}`],
+        [`200A breaker labeling, GFCI/AFCI trip testing, and HVAC register airflow balance`, `water pressure, drain-trap leak tests, and condensate safety-switch verification`, `multi-zone heat-pump testing and breaker panel checks across ${city}`],
         [`appliance cycles, garage auto-reverse sensors, and stair handrail load checks`, `door/window sash latching and cabinet/tile finish alignment before ${city} closing`, `independent superintendent punch-list verification prior to closing funds`],
-        [`builder close-out commissioning across ${city}'s ${pop} residents and ${topEra2} secondary housing corridor`, `exterior meter bases, hose bib anti-siphon valves, and dryer booster ducts in ${zTxt} (${units} units)`, `garage fire-door self-closer springs, drywall fire taping, and attic scuttle gaskets in ${city}`]
+        [`final builder walkthrough across ${city}'s ${pop} residents and ${topEra2} housing areas`, `exterior meter bases, hose bib anti-siphon valves, and dryer booster ducts in ${zTxt} (${units} units)`, `garage fire-door self-closer springs, drywall fire taping, and attic scuttle gaskets in ${city}`]
       ],
       out: [`Trade-sorted builder punch list with photos ready before ${city} closing day.`, `Same-day superintendent correction list protecting your ${medVal} ${zTxt} build.`, `Clear new-build photo documentation delivered within 24 hours in ${city}.`]
     }),
     'pre-drywall-inspection': () => ({
-      title: [`Phase 1 Open-Wall Framing Review in ${city}`, `Pre-Drywall Rough-In Scope (${zTxt})`, `${city} Framing & Rough-MEP Checklist`, `Bare-Stud Construction Check in ${city}`],
+      title: [`Phase 1 Open-Wall Framing Review in ${city}`, `Pre-Drywall Rough-In Scope (${zTxt})`, `${city} Framing & Rough-In Checklist`, `Bare-Stud Construction Check in ${city}`],
       items: [
         [`load-bearing stud notches, header bearing, hurricane ties, and truss gusset plates`, `shear-wall nailing, foundation sill bolts, and engineered beam pockets in ${city}`, `open structural framing alignment across ${y20} post-2020 ${county} County lots`],
         [`window sill pans, house-wrap seam tape, and flashing integration before siding`, `exterior sheathing fastener schedules and roof-deck H-clip review in ${zTxt}`, `weather-resistive barrier continuity checks prior to wall closure in ${city}`],
@@ -166,7 +166,7 @@ function buildServiceCityProtocol(svcSlug, city, county, zip, p, countyRank = 0)
 
   Object.assign(specs, {
     '11-month-warranty-inspection': () => ({
-      title: [`Day-330 Builder Warranty Check in ${city}`, `${city} 11-Month Punch-List Protocol`, `One-Year Warranty Review (${zTxt})`, `Pre-Expiration Builder Claim Scope in ${city}`],
+      title: [`Day-330 Builder Warranty Check in ${city}`, `${city} 11-Month Punch-List Checklist`, `One-Year Warranty Review (${zTxt})`, `Pre-Expiration Builder Claim Scope in ${city}`],
       items: [
         [`first-year slab hairline cracking, truss-uplift drywall splits, and mortar separation`, `four-season foundation and framing movement tracking across ${city}'s ${y20} new builds`, `interior door racking, nail pops, and trim shrinkage logging in ${zTxt}`],
         [`4K aerial roof shingle lifting, vent-boot cracking, and valley flashing review`, `post-storm exterior sealant splits around windows, brick lintels, and siding in ${city}`, `thermal moisture mapping around showers and exterior walls (${medVal} market)`],
@@ -181,20 +181,20 @@ function buildServiceCityProtocol(svcSlug, city, county, zip, p, countyRank = 0)
       ]
     }),
     'pre-listing-inspection': () => ({
-      title: [`Seller Pre-Listing Scope in ${city}`, `Pre-MLS Equity Protection Check (${zTxt})`, `${city} Listing-Prep Inspection Protocol`, `Pre-Market Defect Triage for ${city} Sellers`],
+      title: [`Seller Pre-Listing Scope in ${city}`, `Pre-MLS Seller Inspection Check (${zTxt})`, `${city} Listing-Prep Inspection Checklist`, `Pre-Market Repair Check for ${city} Sellers`],
       items: [
         [`safety-item triage for double-tapped breakers, missing GFCIs, and roof wear`, `early detection of deal-stalling electrical and roof defects in ${city}'s ${medYr} homes`, `pre-photo exterior and 4K roof screening across ${topCount} ${topEra} units`],
         [`infrared moisture scans behind showers, ceilings, and exterior doors in ${city}`, `concealed leak and attic insulation checks before buyer showings start in ${zTxt}`, `crawlspace humidity and vapor-barrier review (${pre80} pre-1980 ${city} stock)`],
         [`HVAC delta-T, water-heater venting, and visible supply/drain readiness checks`, `mechanical maintenance verification to support a ${medVal} ${city} list price`, `service-life transparency across ${own} owner-occupied ${county} County homes`],
         [`repair-vs-disclose prioritization so ${city} sellers control contractor costs`, `avoiding last-minute buyer closing-credit demands during Georgia due diligence`, `clean pre-listing summary for ${city} listing agents and buyers`],
-        [`pre-MLS documentation of attic ventilation, sump discharge, and smoke/CO alarms across ${zTxt} (${pop} residents)`, `listing-ready defect triage tailored to ${city}'s ${topEra2} housing tier (${rent} renter, ${own} owner share)`]
+        [`pre-MLS checks of attic venting, sump drains, and smoke/CO alarms across ${zTxt} (${pop} residents)`, `listing-ready defect checks built for ${city}'s ${topEra2} housing stock (${rent} renter, ${own} owner share)`]
       ],
       out: [`Prioritized seller fix-or-disclose roadmap before ${city} MLS photos go live.`, `Same-day pre-listing report helping ${zTxt} sellers protect closing net proceeds.`, `Actionable pre-market repair summary delivered within 24 hours in ${city}.`]
     }),
     'pool-inspection': () => ({
-      title: [`NEC 680 Pool & Spa Review in ${city}`, `${city} Swimming Pool Safety Protocol`, `Backyard Pool Mechanical Scope (${zTxt})`, `Bonding & Hydraulic Pool Check in ${city}`],
+      title: [`NEC 680 Pool & Spa Review in ${city}`, `${city} Swimming Pool Safety Checklist`, `Backyard Pool Mechanical Scope (${zTxt})`, `Bonding & Pump Pool Check in ${city}`],
       items: [
-        [`NEC 680 equipotential bonding lugs, underwater light GFCI trips, and junction boxes`, `shock-hazard electrical bonding verification at ${city} pool equipment pads`, `timer, automation panel, and grounded pump circuit checks in ${zTxt}`],
+        [`NEC 680 pool safety bonding lugs, underwater light GFCI trips, and junction boxes`, `shock-hazard electrical bonding checks at ${city} pool equipment pads`, `timer, automation panel, and grounded pump circuit checks in ${zTxt}`],
         [`variable-speed pump seals, filter PSI gauges, salt cells, and gas/heat-pump heaters`, `hydraulic manifold leak checks, backwash valves, and booster lines in ${city}`, `equipment-pad mechanical life checks protecting a ${medVal} ${county} purchase`],
         [`plaster delamination, waterline tile cracks, skimmer throats, and coping joints`, `red-clay pool deck settlement and mastic expansion-joint review in ${city}`, `structural shell and tile-line wear checks across ${det} detached ${city} lots`],
         [`self-closing/self-latching perimeter gates, door alarms, and VGB dual drain covers`, `child-barrier latch height and entrapment-cover safety review in ${zTxt}`, `complete pool safety checklist prior to ${city} due-diligence expiration`]
@@ -202,24 +202,24 @@ function buildServiceCityProtocol(svcSlug, city, county, zip, p, countyRank = 0)
       out: [`Same-day pool mechanical, shell, and NEC 680 safety report for ${city} buyers.`, `Photo-tagged pool equipment and barrier findings delivered under 24 hours in ${zTxt}.`, `Clear repair-credit documentation for ${city} pool and spa systems.`]
     }),
     'mold-testing': () => ({
-      title: [`Spore-Trap Mold & Air Protocol in ${city}`, `Indoor Air & Moisture Diagnostics (${zTxt})`, `${city} Accredited Lab Mold Screening`, `Moisture & Spore Sampling Scope in ${city}`],
+      title: [`Spore-Trap Mold & Air Check in ${city}`, `Indoor Air & Moisture Testing (${zTxt})`, `${city} Accredited Lab Mold Screening`, `Moisture & Spore Sampling Scope in ${city}`],
       items: [
-        [`calibrated indoor spore-trap air cassettes paired with an outdoor ${city} baseline`, `timed living-room and basement air sampling against local ${zTxt} outdoor controls`, `independent AIHA-accredited lab genus counts for ${city} buyers and tenants`],
+        [`calibrated indoor spore-trap air cassettes paired with an outdoor ${city} baseline`, `timed living-room and basement air sampling against local ${zTxt} outdoor controls`, `independent AIHA-accredited lab spore counts for ${city} buyers and tenants`],
         [`crawlspace stack-effect moisture checks against the 19% wood-decay line`, `subfloor relative humidity testing across ${pre80} pre-1980 ${city} dwellings`, `basement masonry seepage and vapor-barrier review in ${county} County`],
         [`calibrated infrared camera scanning for cold evaporative wall and ceiling leaks`, `pinless hygrometer moisture tracing behind ${city} baths, windows, and siding`, `non-destructive water-source mapping across ${topCount} ${topEra} homes`],
-        [`HVAC evaporator coil, drain-pan, and insulated trunk condensation inspection`, `supply-register microbial vector checks on ${medVal} ${city} properties`, `source-fix recommendations paired with accredited laboratory spore counts`]
+        [`HVAC evaporator coil, drain-pan, and insulated trunk condensation inspection`, `supply-register mold checks on ${medVal} ${city} properties`, `leak-fix steps paired with accredited lab spore counts`]
       ],
       out: [`Independent AIHA-accredited laboratory spore report paired with ${city} moisture notes.`, `Indoor-vs-outdoor spore comparison and leak-source map for ${zTxt} properties.`, `Lab-certified indoor air quality findings formatted for ${city} negotiations.`]
     }),
     'commercial-property-inspection': () => ({
-      title: [`Commercial PCA in ${city}`, `${city} Commercial Building Scope (${zTxt})`, `Capital Reserve & MEP PCA in ${city}`, `Commercial Acquisition Review for ${city}`],
+      title: [`Commercial PCA in ${city}`, `${city} Commercial Building Scope (${zTxt})`, `Capital Reserve & Building PCA in ${city}`, `Commercial Acquisition Review for ${city}`],
       items: [
         [`low-slope TPO, EPDM, and modified-bitumen roof ponding, seams, and scuppers`, `commercial parapet flashing, coping caps, and rooftop drainage checks in ${city}`, `4K aerial roof membrane scanning across ${county} County commercial corridors`],
-        [`multi-ton rooftop HVAC units, heat exchangers, and 3-phase switchgear thermography`, `commercial electrical distribution panels, backflow preventers, and plumbing risers`, `MEP service-life inventory for ${zTxt} retail, office, and flex assets`],
-        [`asphalt parking-lot alligator cracking, stormwater catch basins, and ADA path slopes`, `site retaining walls, exterior masonry joints, and loading-bay drainage in ${city}`, `envelope and glazing sealant review for ${city} (${pop} residents) investors`],
+        [`multi-ton rooftop HVAC units, heat exchangers, and 3-phase electrical panel thermal scans`, `commercial electrical distribution panels, backflow preventers, and plumbing risers`, `roof, HVAC, and plumbing life-expectancy tables for ${zTxt} retail, office, and flex assets`],
+        [`asphalt parking-lot alligator cracking, concrete curbing, and stormwater catch basins`, `site retaining walls, exterior masonry joints, and loading-bay drainage in ${city}`, `exterior wall and window sealant review for ${city} (${pop} residents) investors`],
         [`fire-door closers, exit signage, immediate safety repairs, and 10-year capital reserves`, `immediate-vs-short-term cost tables for ${city} underwriting`, `lender-ready commercial condition summary across ${zTxt}`]
       ],
-      out: [`Property Condition Report with capital-reserve table for ${city}.`, `Executive commercial acquisition findings and immediate repair table in ${zTxt}.`, `Clear commercial building and MEP reserve documentation for ${city} buyers.`]
+      out: [`Property Condition Report with capital-reserve table for ${city}.`, `Executive commercial acquisition findings and immediate repair table in ${zTxt}.`, `Clear commercial building and equipment reserve report for ${city} buyers.`]
     })
   });
 
@@ -344,10 +344,10 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
         `On new construction across ${zTxt} (${units} total ${city} dwellings, ${y20} completed since 2020), independent final testing verifies every breaker circuit, plumbing trap, and attic baffle before your builder warranty clock begins.`,
         `Closing on a ${medVal} newly built ${city} property (${pop} residents) moves cleanly when our two certified inspectors deliver an itemized, photo-tagged builder orientation packet within 24 hours.`,
         `From exterior brick weep-hole clearance to attic knee-wall insulation in ${county} County, our closing-week evaluation confirms your ${city} home (${det} detached, ${att} attached) matches written build specs.`,
-        `Bringing calibrated infrared scans and 4K aerial roof photos to your ${zTxt} pre-closing walkthrough ensures framing, flashing, and HVAC commissioning slips get fixed while closing funds remain in escrow.`
+        `Bringing calibrated infrared scans and 4K aerial roof photos to your ${zTxt} pre-closing walkthrough helps get framing, flashing, and HVAC slips fixed while closing funds are still in escrow.`
       ]),
       faqs: [
-        { q: pick('q1', [`Why hire an independent new-build inspector if ${county} County already approved my ${city} home?`, `Does a ${city} Certificate of Occupancy replace a private final inspection?`, `What does a private final inspector catch in ${city} that code inspectors miss?`, `Are municipal code sign-offs enough on a ${city} new construction home?`]), a: pick('a1', [`County officials confirm minimum code milestones in brief visits, not workmanship flaws like missing kickout flashing, crushed attic ducts, or reversed outlets. Final inspections in ${city} start From $400.`, `No. A municipal sign-off in ${county} County verifies basic code compliance, whereas our two-inspector ${city} check tests every accessible outlet, valve, roof plane, and HVAC split.`, `We routinely flag unsealed bath vents, missing window flashing, unbalanced registers, and grading slopes toward ${zTxt} foundations that brief code walks overlook.`, `No. Local permit sign-offs spend minutes per trade, while our two certified inspectors spend hours verifying attic insulation, roof planes, and mechanical commissioning in ${city}.`]) },
+        { q: pick('q1', [`Why hire an independent new-build inspector if ${county} County already approved my ${city} home?`, `Does a ${city} Certificate of Occupancy replace a private final inspection?`, `What does a private final inspector catch in ${city} that code inspectors miss?`, `Are municipal code sign-offs enough on a ${city} new construction home?`]), a: pick('a1', [`County officials confirm minimum code milestones in brief visits, not workmanship flaws like missing kickout flashing, crushed attic ducts, or reversed outlets. Final inspections in ${city} start From $400.`, `No. A municipal sign-off in ${county} County verifies basic code compliance, whereas our two-inspector ${city} check tests every accessible outlet, valve, roof plane, and HVAC split.`, `We routinely flag unsealed bath vents, missing window flashing, unbalanced registers, and grading slopes toward ${zTxt} foundations that brief code walks overlook.`, `No. Local permit sign-offs spend minutes per trade, while our two certified inspectors spend hours checking attic insulation, roof planes, and heating/cooling performance in ${city}.`]) },
         { q: pick('q2', [`When should buyers schedule a final new construction inspection in ${city}, GA?`, `How many days before blue-tape orientation should I book in ${city}?`, `Should utilities be active for a ${city} final new-build inspection?`, `What utilities must be turned on before a ${city} final walkthrough?`]), a: pick('a2', [`Book 3 to 5 days ahead of your builder blue-tape walk in ${city} (${zTxt}) once water, gas, power, and appliances are operational so trades can clear corrections prior to closing.`, `Target the week before your closing orientation in ${county} County, right after final clean and utility activation, leaving time for a clean ${city} punch-list turnaround.`, `Yes. Active power, water, and gas in ${city} allow full testing of HVAC temperature splits, water heaters, ovens, dishwashers, and GFCI/AFCI safety devices.`, `Electric power, water supply, and gas service should all be turned on in ${zTxt} so heating, cooling, hot water, and built-in appliances operate under full test load.`]) },
         { q: pick('q3', [`Can ${city} new-build buyers bundle Pre-Drywall and Final phase checks?`, `What does a Final New Construction inspection cost in ${city}?`, `Are thermal and aerial roof checks included on ${city} new builds?`, `How soon after a ${city} final inspection do we receive the punch list?`]), a: pick('a3', [`Yes. Many ${county} County buyers schedule Phase 1 Pre-Drywall (From $275) before insulation and Phase 2 Final (From $400) before closing for complete structural and mechanical visibility in ${city}.`, `Final New Construction inspections in ${city} (${zTxt}) start From $400 with two certified inspectors, 4K aerial roof photos, calibrated infrared scans, and 24-hour digital reports.`, `Every final new-build visit in ${city} includes thermal insulation-gap checks and aerial 4K roof imaging at no extra fee.`, `Same-day interactive digital reports arrive within 24 hours in ${zTxt} so your agent can deliver trade-grouped punch items ahead of your builder orientation.`]) },
         { q: pick('q4', [`Do ${city} homebuilders allow third-party inspectors before closing?`, `Does a final new-build inspection cover attic insulation and roof flashing in ${city}?`, `What happens if major defects show up before closing on a ${city} new build?`]), a: pick('a4', [`Yes. Most national and custom builders across ${county} County allow independent inspectors carrying general liability insurance and active certification credentials like our CMI team in ${city}.`, `Yes. We walk accessible attic platforms to measure insulation depth and fly a 4K aerial over ${zTxt} roof valleys, chimneys, and ridge vents.`, `Documented mechanical, flashing, or framing findings give ${city} buyers solid grounds to require builder completion prior to closing escrow.`]) }
@@ -364,7 +364,7 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
         `Correcting a misplaced vent stack or missing joist hanger before drywall in ${city} costs your builder a fraction of cutting finished ceilings after closing.`,
         `Schedule your ${zTxt} pre-drywall visit right after rough plumbing, rough electrical, and HVAC duct trunks pass and right before insulation installers arrive.`,
         `Pre-Drywall inspections in ${city} start From $275 with same-day photo reports so construction schedules stay moving.`,
-        `Site managers across ${county} County clear annotated bare-stud items quickly while framing and MEP subcontractors are still working on site.`
+        `Site managers across ${county} County clear photo-marked bare-stud items quickly while framing, plumbing, electrical, and HVAC crews are still on site.`
       ]),
       p3: pick('p3', [
         `Open-cavity verification in ${city} catches subtle framing shortcuts, like cut web members, unbolted sill plates, and unsealed exterior sheathing seams, that thermal cameras alone cannot fully expose after closing.`,
@@ -446,11 +446,11 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
         `Indoor radon gas rises from uranium-bearing Piedmont granite through hairline slab cracks, basement wall seams, and vented crawlspaces across ${city} (${county} County, ${radon}).`,
         `Unlike passive charcoal vials that give a single averaged estimate, calibrated electronic continuous monitors capture 48 consecutive hourly pCi/L readings plus humidity and tilt-tamper checks inside your ${city} (${zTxt}) home.`,
         `Two neighboring houses in ${city}'s ${units}-unit housing stock (${medYr} median year) can register 1.2 pCi/L and 8.6 pCi/L during the same week; 48-hour electronic monitoring is the sole reliable way to know.`,
-        `Protecting indoor air quality on a ${medVal} ${zTxt} purchase means testing the lowest livable level before closing so mitigation costs fall under seller negotiation rather than post-move-in budgets.`
+        `Protecting indoor air on a ${medVal} ${zTxt} purchase starts with testing the lowest livable level before closing so radon fan costs stay in seller talks instead of your own budget.`
       ]),
       p2: pick('p2', [
-        `Maintain closed windows and exterior doors (beyond brief normal entry) for 12 hours prior and throughout the 48-hour run in ${city} so results meet EPA real estate protocols.`,
-        `When your ${zTxt} average reaches 4.0 pCi/L or higher, our automated hourly report backs active mitigation credits immediately. Call (678) 480-2110 for Quote.`,
+        `Keep windows and outside doors closed (beyond quick normal entry) for 12 hours before and throughout the 48-hour test in ${city} so readings follow EPA home-sale rules.`,
+        `When your ${zTxt} average reaches 4.0 pCi/L or higher, our hourly report backs up a seller credit for a radon system right away. Call (678) 480-2110 for Quote.`,
         `Barometric swings and storm fronts across ${county} County can spike hourly soil-gas pressure; electronic continuous logging captures peaks that single-point tests miss.`,
         `Pickup at hour 48 produces an on-site electronic graph ready to attach to your ${city} due-diligence amendment the same day.`
       ]),
@@ -461,7 +461,7 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
       ]),
       faqs: [
         { q: pick('q1', [`What closed-house rules apply during a 48-hour radon test in ${city}?`, `Can the AC or furnace run during radon monitoring in ${city}?`, `How do you detect window tampering during a ${city} radon test?`]), a: pick('a1', [`Exterior windows and doors must stay closed (beyond normal entry and exit) starting 12 hours before setup through all 48 hours in ${city} (${zTxt}), with HVAC operating normally. Call (678) 480-2110 for Quote.`, `Yes. Central heating and cooling run normally during ${county} County radon testing; only fresh-air ventilation dampers or whole-house attic fans should remain off for 48 hours.`, `Our continuous radon monitors track hourly barometric pressure, temperature, humidity, and motion alerts inside ${city} homes so unusual ventilation shifts show immediately.`]) },
-        { q: pick('q2', [`How quickly are electronic radon monitor results ready in ${city}, GA?`, `What radon level triggers EPA mitigation action in ${city}?`, `Can slab homes without basements test high for radon in ${city}?`]), a: pick('a2', [`Electronic continuous monitors generate hourly pCi/L graphs immediately at pickup after 48 hours in ${county} County with zero waiting for mail-in laboratories.`, `The U.S. EPA recommends active sub-slab mitigation at or above 4.0 pCi/L, and considering mitigation between 2.0 and 3.9 pCi/L across ${city} (${radon}).`, `Yes. Slab-on-grade houses in ${zTxt} pull soil gas through plumbing penetrations, expansion joints, and perimeter cracks just as readily as basement homes.`]) },
+        { q: pick('q2', [`How quickly are electronic radon monitor results ready in ${city}, GA?`, `What radon level calls for a radon fan in ${city}?`, `Can slab homes without basements test high for radon in ${city}?`]), a: pick('a2', [`Electronic continuous monitors generate hourly pCi/L graphs immediately at pickup after 48 hours in ${county} County with zero waiting for mail-in labs.`, `The U.S. EPA recommends installing a sub-slab radon vent system at 4.0 pCi/L or higher, and considering one between 2.0 and 3.9 pCi/L across ${city} (${radon}).`, `Yes. Slab-on-grade houses in ${zTxt} pull soil gas through plumbing openings, expansion seams, and concrete cracks just as easily as basement homes.`]) },
         { q: pick('q3', [`How do I schedule 48-hour radon testing alongside a ${city} home inspection?`, `Why choose electronic CRM monitoring over hardware-store radon kits in ${city}?`, `How do I get a quote for radon testing in ${city}, GA?`]), a: pick('a3', [`Call (678) 480-2110 for Quote to coordinate drop-off 48 hours before or on your ${city} inspection date so results clear well ahead of Georgia due-diligence deadlines.`, `Electronic continuous monitors log 48 hourly data points and tamper telemetry accepted by ${county} County closing attorneys, unlike passive mail-in canisters.`, `Because setup and retrieval routing varies across ${zTxt} and ${county} County, Call (678) 480-2110 for Quote for standalone or bundled radon testing.`]) }
       ]
     }),
@@ -481,42 +481,42 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
       p3: pick('p3', [
         `Mulch beds piled against siding, leaking porch steps, and unvented dirt crawlspaces across ${city} (${medYr} median build year) create prime subterranean mud-tube highways right into band joists.`,
         `Even newer ${city} builds (${y20} post-2020) lose soil-treatment continuity when landscaping, patio pours, or fence posts disturb perimeter termiticide barriers.`,
-        `Pairing licensed Georgia WDO clearance with crawlspace moisture readings gives ${zTxt} buyers both lender compliance and structural peace of mind.`
+        `Pairing licensed Georgia WDO clearance with crawlspace moisture readings gives ${zTxt} buyers both lender paperwork and confidence about the framing.`
       ]),
       faqs: [
         { q: pick('q1', [`How long is an Official Georgia Wood Infestation Report valid for ${city} closings?`, `Do VA and FHA loans require a termite clearance letter in ${city}, GA?`, `Who signs the Official Georgia WDO Report for ${city} properties?`]), a: pick('a1', [`Most Georgia mortgage lenders accept the Official Wood Infestation Report for 30 to 90 days prior to closing in ${city} (${zTxt}). Call (678) 480-2110 for Quote.`, `VA loans and many FHA or conventional underwriters across ${county} County require a clean state WDO report before releasing closing funds in ${city}.`, `Official Georgia Wood Infestation Inspection Reports are executed through licensed Georgia pest-control partners coordinated directly with your ${city} appointment.`]) },
         { q: pick('q2', [`What wood-destroying organisms are checked in a ${city} WDO inspection?`, `Does a ${city} termite inspection check for crawlspace wood-decay fungus?`, `What conducive conditions trigger flags on a ${city} termite report?`]), a: pick('a2', [`The Georgia state clearance checks eastern subterranean termites, drywood termites, powderpost beetles, old house borers, and wood-decaying fungi across accessible ${city} framing.`, `Yes. Subfloor wood moisture above 19% supports fungal rot on ${city}'s ${pre80} pre-1980 crawlspace joists and is explicitly documented on Georgia WDO forms.`, `Wood-to-soil contact, heavy mulch against foundations, stucco below grade, and standing crawlspace moisture are common ${county} County findings flagged for correction.`]) },
-        { q: pick('q3', [`Can I bundle termite clearance with my ${city} home inspection?`, `How do I get pricing for a WDO termite inspection in ${city}, GA?`, `What happens if active termites are found during ${city} due diligence?`]), a: pick('a3', [`Yes. Coordinating both visits in ${city} (${zTxt}) streamlines lockbox access and keeps your Georgia option period on track. Call (678) 480-2110 for Quote.`, `Because foundation footprint and crawlspace access vary across ${county} County, Call (678) 480-2110 for Quote for standalone or bundled WDO coordination.`, `Active findings give ${city} buyers documented grounds to request licensed perimeter treatment and structural framing repair before closing.`]) }
+        { q: pick('q3', [`Can I bundle termite clearance with my ${city} home inspection?`, `How do I get pricing for a WDO termite inspection in ${city}, GA?`, `What happens if active termites are found during ${city} due diligence?`]), a: pick('a3', [`Yes. Coordinating both visits in ${city} (${zTxt}) keeps lockbox access simple and keeps your Georgia option period on track. Call (678) 480-2110 for Quote.`, `Because foundation footprint and crawlspace access vary across ${county} County, Call (678) 480-2110 for Quote for standalone or bundled WDO coordination.`, `Active findings give ${city} buyers documented grounds to request licensed perimeter treatment and structural framing repair before closing.`]) }
       ]
     }),
     'mold-testing': () => ({
       p1: pick('p1', [
         `Humid Georgia summers pull damp outdoor air into vented ${city} (${zTxt}) crawlspaces and leaky wall cavities, feeding concealed fungal growth behind sheetrock and around HVAC cooling coils.`,
-        `Our mold and indoor air protocol pulls calibrated spore-trap air cassettes inside living zones and basements paired with a fresh ${city} outdoor baseline for independent AIHA-accredited lab counts.`,
+        `Our mold and air test collects indoor spore-trap samples from living areas and basements alongside a fresh ${city} outdoor sample for independent AIHA-accredited lab counts.`,
         `Combining laboratory spore analysis with calibrated infrared moisture scanning across ${city}'s ${medYr}-era dwellings shows both airborne spore elevations and the exact moisture source behind them.`,
         `Evaluating musty basements, past roof stains, or damp crawlspaces on a ${medVal} ${zTxt} property turns subjective odor worries into objective laboratory numbers.`
       ]),
       p2: pick('p2', [
         `Accredited lab reports break down spore genera (including Cladosporium, Penicillium/Aspergillus, and Stachybotrys) against same-day ${county} County outdoor controls.`,
         `Call (678) 480-2110 for Quote to schedule air-cassette or surface-swab mold sampling in ${city} whenever water stains, musty smells, or crawlspace dampness surface.`,
-        `Because we perform independent testing with zero remediation upsells, ${zTxt} buyers and homeowners receive unbiased laboratory data.`,
+        `Because we do independent testing with zero mold-cleanup upsells, ${zTxt} buyers and homeowners get honest lab numbers.`,
         `Pairing surface tape-lifts with indoor air cassettes confirms whether visible framing discoloration in ${city} is active microbial growth or inactive staining.`
       ]),
       p3: pick('p3', [
         `With ${pre80} of ${city}'s ${units} units predating 1980 and warm summer dew points across ${county} County, stack-effect airflow pulls up to half of crawlspace air straight into first-floor rooms.`,
-        `Pinless hygrometer checks and thermal framing scans locate cold evaporative water paths behind ${city} showers, windows, and HVAC trunks so remediation solves the root moisture driver.`,
+        `Moisture meters and thermal scans trace cold damp spots behind ${city} showers, windows, and HVAC ducts so contractors fix the actual water source.`,
         `Every sample ships under chain-of-custody to an independent AIHA-accredited lab so ${zTxt} buyers, tenants, and listing agents get defensible documentation.`
       ]),
       faqs: [
         { q: pick('q1', [`Why take an outdoor control air sample during mold testing in ${city}?`, `What spore types does an accredited lab identify for ${city} homes?`, `Should I choose air cassettes or surface swabs in ${city}, GA?`]), a: pick('a1', [`Outdoor Georgia air always carries background fungal spores; comparing indoor ${city} (${zTxt}) zones against a same-day outdoor baseline tells the lab whether indoor growth is amplifying counts. Call (678) 480-2110 for Quote.`, `Independent AIHA-accredited labs quantify indoor-vs-outdoor counts across Cladosporium, Aspergillus/Penicillium, Chaetomium, and Stachybotrys markers in ${county} County.`, `Air cassettes measure breathable airborne spores across a room in ${city}, while surface swabs confirm exact genus on visible crawlspace or drywall spots; many buyers pair both.`]) },
-        { q: pick('q2', [`When do ${city} mold laboratory results come back?`, `Do you also perform mold remediation in ${city}, GA?`, `Can mold testing locate hidden wall leaks in ${city} houses?`]), a: pick('a2', [`Independent AIHA-accredited laboratory turnaround normally runs 24 to 48 business hours after sample delivery from ${county} County.`, `No. Foresight handles unbiased diagnostic sampling and moisture tracing only in ${city} (${zTxt}), ensuring zero conflict of interest with remediation bids.`, `Yes. We pair spore sampling with calibrated infrared thermal imaging and hygrometer checks to trace hidden condensation or roof-leak sources inside ${city} walls.`]) },
+        { q: pick('q2', [`When do ${city} mold lab results come back?`, `Do you also do mold cleanup in ${city}, GA?`, `Can mold testing find hidden wall leaks in ${city} houses?`]), a: pick('a2', [`Independent AIHA-accredited lab results normally arrive in 24 to 48 business hours after sample delivery from ${county} County.`, `No. Foresight only does unbiased testing and leak tracing in ${city} (${zTxt}), so you never have to worry about a cleanup sales pitch.`, `Yes. We pair air sampling with infrared thermal cameras and moisture meters to find hidden leaks or condensation inside ${city} walls.`]) },
         { q: pick('q3', [`How many air samples should I order for a ${city} home?`, `How do I get pricing for mold and indoor air testing in ${city}?`, `When is mold sampling recommended during ${city} due diligence?`]), a: pick('a3', [`Most ${city} (${zTxt}) screenings use one outdoor baseline plus two to three interior cassettes targeting basements, crawlspaces, and primary living floors. Call (678) 480-2110 for Quote.`, `Pricing scales with total air cassettes and swab samples needed for your ${county} County property; Call (678) 480-2110 for Quote.`, `Order lab sampling in ${city} whenever you notice musty odors, past plumbing leaks, elevated crawlspace humidity, or unverified basement staining.`]) }
       ]
     }),
     'pool-inspection': () => ({
       p1: pick('p1', [
         `Backyard pools and attached spas across ${city} (${zTxt}) combine water, high-amp electrical circuits, gas or heat-pump heaters, and expansive ${county} County clay soils beneath concrete decks.`,
-        `We test NEC Article 680 equipotential bonding, underwater light GFCI protection, variable-speed pump seals, filter PSI, salt-chlorine cells, skimmer throats, and barrier gate latches across ${city}'s ${medVal} housing market.`,
+        `We test NEC Article 680 pool safety bonding, underwater light GFCI trips, variable-speed pump seals, filter pressure, saltwater cells, skimmers, and gate latches across ${city}'s ${medVal} housing market.`,
         `On ${city}'s ${det} detached lots (${medYr} median build year), hidden plumbing manifold leaks, cracked plaster shells, and shifted pool-deck coping routinely trigger five-figure post-closing bills if left unchecked.`,
         `Evaluating equipment pads, automation relays, and perimeter child barriers in ${zTxt} gives buyers documented safety and mechanical clarity before Georgia due diligence ends.`
       ]),
@@ -540,15 +540,15 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
     'commercial-property-inspection': () => ({
       p1: pick('p1', [
         `Commercial buyers acquiring retail strip centers, flex warehouses, offices, or multifamily buildings in ${city} (${zTxt}, ${pop} residents) rely on Property Condition Assessments covering roof membranes, RTUs, 3-phase switchgear, and site drainage.`,
-        `Our commercial building review logs deferred maintenance, immediate life-safety hazards, ADA access barriers, and multi-year capital reserve needs across ${county} County corridors.`,
+        `Our commercial building review logs deferred maintenance, immediate life-safety hazards, exterior drainage issues, and multi-year capital reserve needs across ${county} County corridors (we do not perform ADA assessments).`,
         `Before closing on a commercial asset in ${city}, two certified inspectors inspect low-slope TPO/EPDM roof ponds, parapet flashing, commercial HVAC heat exchangers, and parking-lot drainage.`,
         `Independent reporting in ${zTxt} gives investors, lenders, and syndication partners verifiable repair tables ahead of commercial financing lock.`
       ]),
       p2: pick('p2', [
         `Every ${city} PCA aligns immediate safety repair ranges with 5-to-10-year capital replacement reserves so lenders and partners underwrite cleanly. Call (678) 480-2110 for Quote.`,
-        `Call (678) 480-2110 for Quote with building square footage, roof system, and tenant suite count in ${zTxt} for a tailored commercial schedule.`,
+        `Call (678) 480-2110 for Quote with building square footage, roof type, and unit count in ${zTxt} for a custom commercial quote.`,
         `Combining 4K aerial roof views with calibrated infrared electrical panel scans speeds underwriting on ${county} County retail, office, and warehouse acquisitions.`,
-        `Clear executive summaries let commercial brokers and attorneys convert deferred MEP items into escrow holdbacks or price reductions in ${city}.`
+        `Clear executive summaries let commercial brokers and attorneys turn needed roof, HVAC, plumbing, or electrical repairs into price reductions in ${city}.`
       ]),
       p3: pick('p3', [
         `Low-slope commercial roofs across ${county} County face intense summer UV load and ponding around scuppers; documenting membrane seams and rooftop unit curb flashing early prevents costly tenant interior leaks.`,
@@ -556,9 +556,9 @@ function buildServiceCityDeepSection(svcSlug, city, county, zip, p, countyRank =
         `Whether evaluating a single-tenant storefront, medical suite, church, or light-industrial warehouse in ${zTxt}, every PCA is scoped directly to building size and mechanical complexity.`
       ]),
       faqs: [
-        { q: pick('q1', [`Does Foresight follow for commercial inspections in ${city}, GA?`, `What commercial property types do you inspect around ${city}?`, `Does a ${city} commercial inspection cover flat TPO and EPDM roofs?`]), a: pick('a1', [`Yes. Our ${city} (${zTxt}) Property Condition Assessments align with baselines covering building envelope, low-slope roofs, MEP equipment, and capital reserves. Call (678) 480-2110 for Quote.`, `We inspect retail storefronts, strip plazas, office suites, medical spaces, warehouses, churches, and small multifamily assets across ${county} County.`, `Yes. We evaluate low-slope TPO, EPDM, modified-bitumen, and metal roof membranes plus parapet coping, scuppers, and rooftop HVAC curbs in ${city}.`]) },
+        { q: pick('q1', [`Does Foresight follow national standards for commercial inspections in ${city}, GA?`, `What commercial property types do you inspect around ${city}?`, `Does a ${city} commercial inspection cover flat TPO and EPDM roofs?`]), a: pick('a1', [`Yes. Our ${city} (${zTxt}) Property Condition Assessments check building exteriors, flat roofs, HVAC, plumbing, electrical systems, and upcoming capital repair costs. Call (678) 480-2110 for Quote.`, `We inspect retail storefronts, strip plazas, office suites, medical spaces, warehouses, churches, and small multifamily assets across ${county} County.`, `Yes. We evaluate low-slope TPO, EPDM, modified-bitumen, and metal roof membranes plus parapet coping, scuppers, and rooftop HVAC curbs in ${city}.`]) },
         { q: pick('q2', [`Do ${city} commercial reports include immediate vs long-term repair tables?`, `Do you inspect 3-phase electrical panels and RTUs in ${city} commercial buildings?`, `How far in advance should buyers book a commercial PCA in ${city}?`]), a: pick('a2', [`Yes. Every ${city} (${zTxt}) report organizes findings into immediate life-safety items and short-to-long-term capital reserve projections for underwriting.`, `We perform visual and calibrated infrared scanning on accessible commercial switchgear, subpanels, rooftop packaged HVAC units, and domestic plumbing risers across ${county} County.`, `Call (678) 480-2110 for Quote as soon as your commercial letter of intent or contract executes in ${city} so tenant-access scheduling stays ahead of due diligence.`]) },
-        { q: pick('q3', [`How is a commercial property inspection priced in ${city}, GA?`, `Can you inspect multi-unit investment buildings in ${city}?`, `Do commercial PCA visits in ${city} include site parking and drainage?`]), a: pick('a3', [`Commercial fees depend on gross square footage, roof complexity, unit count, and mechanical equipment in ${county} County; Call (678) 480-2110 for Quote.`, `Yes. We inspect duplexes, fourplexes, mixed-use storefronts, and commercial multifamily buildings across ${city} (${zTxt}).`, `Yes. Asphalt alligator cracking, concrete curbing, retaining walls, accessible parking slopes, and stormwater drainage are all documented in your ${city} PCA.`]) }
+        { q: pick('q3', [`How is a commercial property inspection priced in ${city}, GA?`, `Can you inspect multi-unit investment buildings in ${city}?`, `Do commercial PCA visits in ${city} include site parking and drainage?`]), a: pick('a3', [`Commercial fees depend on gross square footage, roof complexity, unit count, and mechanical equipment in ${county} County; Call (678) 480-2110 for Quote.`, `Yes. We inspect duplexes, fourplexes, mixed-use storefronts, and commercial multifamily buildings across ${city} (${zTxt}).`, `Yes. Asphalt alligator cracking, concrete curbing, retaining walls, and stormwater drainage are all documented in your ${city} PCA (note: we do not perform ADA assessments).`]) }
       ]
     })
   };
@@ -596,40 +596,40 @@ const SERVICE_DEFECT_MAP = {
       desc: 'Radioactive decay across Georgia Piedmont granite belts entering homes through slabs and crawlspaces.'
     },
     {
-      title: 'Crawlspace Moisture, Wood Rot & Fungus Diagnostics',
+      title: 'Crawlspace Moisture, Wood Rot & Fungus Guide',
       slug: '/defects/crawlspace-fungus-joist-rot-inspection',
-      desc: 'Vented crawlspaces concentrating high humidity, microbial spores, and subterranean soil gases.'
+      desc: 'Vented crawlspaces trapping high humidity, wood-rot fungus, and underground radon.'
     }
   ],
   'termite-inspection': [
     {
-      title: 'Crawlspace Moisture, Wood Rot & Joist Defect Evaluation',
+      title: 'Crawlspace Moisture, Wood Rot & Joist Defect Guide',
       slug: '/defects/crawlspace-fungus-joist-rot-inspection',
-      desc: 'Subterranean termite entry vectors, shelter tubes, and fungal rot compromising structural framing.'
+      desc: 'Subterranean termite mud tubes and wood rot weakening crawlspace floor framing.'
     },
     {
-      title: 'Roof Flashing & Chimney Water Intrusion Diagnostics',
+      title: 'Roof Flashing & Chimney Water Leak Guide',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
-      desc: 'Moisture entry at roof-to-wall flashings and siding joints that attracts wood-destroying pests.'
+      desc: 'Leaks around roof-to-wall flashing and siding joints that attract wood-destroying pests.'
     }
   ],
   'new-construction-inspection': [
     {
-      title: 'Roof Flashing & Chimney Water Intrusion Diagnostics',
+      title: 'Roof Flashing & Chimney Water Leak Guide',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
-      desc: 'Rushed builder shortcuts, missing kickout flashing, and unsealed valley transitions.'
+      desc: 'Rushed builder shortcuts, missing kickout flashing, and unsealed roof valleys.'
     },
     {
       title: 'HVAC Heat Exchanger & Air Duct Defect Inspection',
       slug: '/defects/heat-exchanger-hvac-inspection',
-      desc: 'Subcontractor flex duct constriction, unbalanced static pressure, and equipment commissioning flaws.'
+      desc: 'Pinched flex ducts, poor airflow, and heating or cooling setup mistakes.'
     }
   ],
   'buyer-inspection': [
     {
       title: 'Federal Pacific & Zinsco Electrical Panel Hazards',
       slug: '/defects/federal-pacific-zinsco-panel-inspection',
-      desc: 'Breakers failing to trip under overcurrent load, buss bar arcing, and panel fire hazards.'
+      desc: 'Breakers failing to trip under heavy electrical load, loose busbar heat, and panel fire hazards.'
     },
     {
       title: 'Crawlspace Moisture, Wood Rot & Joist Defect Guide',
@@ -668,50 +668,50 @@ const SERVICE_DEFECT_MAP = {
   ],
   'mold-testing': [
     {
-      title: 'Crawlspace Moisture, Wood Rot & Fungus Diagnostics',
+      title: 'Crawlspace Moisture, Wood Rot & Fungus Guide',
       slug: '/defects/crawlspace-fungus-joist-rot-inspection',
-      desc: 'Spore concentration sources in humid crawlspaces venting upward into living quarters via stack effect.'
+      desc: 'Mold spore sources in damp crawlspaces rising into living rooms and bedrooms.'
     },
     {
-      title: 'Roof Flashing & Chimney Water Intrusion Diagnostics',
+      title: 'Roof Flashing & Chimney Water Leak Guide',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
       desc: 'Active roof-flashing and chimney leaks feeding indoor mold growth behind ceilings and drywall.'
     }
   ],
   'pool-inspection': [
     {
-      title: 'Roof Flashing & Ground Drainage Defect Analysis',
+      title: 'Roof Flashing & Yard Drainage Guide',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
-      desc: 'Grade drainage vectors, retaining wall hydrostatic pressure, and patio slope moisture intrusion.'
+      desc: 'Yard drainage slope, retaining wall water pressure, and patio pooling leaks.'
     },
     {
       title: 'Atlanta Red Clay Soil & Foundation Movement',
       slug: '/blog/atlanta-red-clay-soil-foundation-settlement',
-      desc: 'Expansive soils affecting pool shells, underground plumbing runs, and surrounding decking.'
+      desc: 'Shrinking and swelling Georgia clay affecting pool shells, underground pipes, and decks.'
     }
   ],
   'pre-drywall-inspection': [
     {
-      title: 'Roof Flashing & Wall Sheathing Water Intrusion',
+      title: 'Roof Flashing & Wall Sheathing Water Leak Guide',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
-      desc: 'Inspect weather-resistive barriers, flashing kickouts, and window pan flashing before drywall seals them.'
+      desc: 'Inspect house wrap, flashing kickouts, and window pan flashing before drywall seals them.'
     },
     {
       title: 'Aluminum & Branch Circuit Electrical Inspection',
       slug: '/defects/aluminum-wiring-inspection',
-      desc: 'Inspect electrical framing runs, box installation, rough-in wire routing, and nail plate protection.'
+      desc: 'Inspect framing wire runs, outlet box setup, and steel nail plates before drywall goes up.'
     }
   ],
   'commercial-property-inspection': [
     {
       title: 'HVAC Heat Exchanger & Commercial Roof Top Units',
       slug: '/defects/heat-exchanger-hvac-inspection',
-      desc: 'Commercial packaged HVAC inspection, thermal combustion evaluations, and distribution efficiency.'
+      desc: 'Commercial rooftop HVAC checks, heat exchanger safety, and airflow testing.'
     },
     {
-      title: 'Commercial Roof Flashing & Parapet Water Intrusion',
+      title: 'Commercial Roof Flashing & Parapet Leaks',
       slug: '/defects/unsealed-roof-flashing-water-leak-inspection',
-      desc: 'Low-slope roof drainage, scupper flashing, and commercial envelope leak diagnostics.'
+      desc: 'Flat roof ponding, scupper drains, and exterior wall leak checks.'
     }
   ]
 };
@@ -931,11 +931,11 @@ export default async function ServiceCityPage({ params }) {
       : {})
   };
 
-  const productJsonLd = serviceJsonLd.offers ? {
+  const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `${serviceName} Package in ${cityName}, GA`,
-    "description": `Two-inspector ${serviceName.toLowerCase()} in ${cityName}, GA led by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes diagnostic equipment, a digital report within 24 hours, and up to $35,000 in combined protection on qualifying home inspections ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible).`,
+    "description": `Two-inspector ${serviceName.toLowerCase()} in ${cityName}, GA led by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes infrared thermal cameras, a digital report within 24 hours, and up to $35,000 in combined protection on qualifying home inspections ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible).`,
     "image": [
       primaryProductImage,
       `${SITE_URL}/images/luxury-home.jpg`,
@@ -946,7 +946,6 @@ export default async function ServiceCityPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections, LLC"
     },
-    "offers": serviceJsonLd.offers,
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
@@ -954,7 +953,7 @@ export default async function ServiceCityPage({ params }) {
       "bestRating": "5",
       "worstRating": "1"
     }
-  } : null;
+  };
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -1025,7 +1024,7 @@ export default async function ServiceCityPage({ params }) {
     if (normalizedService === 'pool-inspection') {
       return `Buying a ${cityName} home with a pool or spa? Pool evaluations are quoted by phone at (678) 480-2110. Certified specialists check pumps, filters, heaters, NEC 680 electrical bonding, shell surfaces, and safety barriers before your Georgia due diligence deadline ends.`;
     }
-    return `Buying commercial property in ${cityName}? Property Condition Assessments across ${county} County are quoted by phone at (678) 480-2110. Two certified inspectors review flat roofs, rooftop HVAC units, 3-phase electrical panels, plumbing, and ADA access, with reserve tables delivered in 24 to 48 hours.`;
+    return `Buying commercial property in ${cityName}? Property Condition Assessments across ${county} County are quoted by phone at (678) 480-2110. Two certified inspectors review flat roofs, rooftop HVAC units, 3-phase electrical panels, plumbing, and exterior drainage (we do not perform ADA assessments), with reserve tables delivered in 24 to 48 hours.`;
   };
 
   return (
@@ -1035,12 +1034,10 @@ export default async function ServiceCityPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
-      {productJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
-        />
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}

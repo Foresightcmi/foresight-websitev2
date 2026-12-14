@@ -492,5 +492,23 @@ record(
   scriptLdOffenders.length ? `Offenders (${scriptLdOffenders.length}): ${scriptLdOffenders.join(', ')}` : '0 client-hydrated JSON-LD scripts'
 );
 
+const ADA_SCOPE_RE = /\bADA\s+(access|accessibility|path|barriers?|safety|checklist)\b/i;
+const adaCheckFiles = [
+  'app/services/[service]/page.js',
+  'app/services/[service]/[city]/page.js',
+  'data/services-pseo.json',
+  'lib/pseoLocalSynthesis.js',
+  'public/llms.txt',
+];
+const adaOffenders = adaCheckFiles.filter((rel) => {
+  const full = path.join(ROOT, rel);
+  return fs.existsSync(full) && ADA_SCOPE_RE.test(fs.readFileSync(full, 'utf8'));
+});
+record(
+  'Zero positive ADA assessment/access scope claims across service pages, pSEO data & llms.txt',
+  adaOffenders.length === 0,
+  adaOffenders.length ? `ADA offenders: ${adaOffenders.join(', ')}` : '0 ADA scope claims'
+);
+
 console.log(`\n[SUMMARY] Passed ${passedChecks}/${totalChecks} FirstIndex Truth checks (${fixedItems} items auto-healed).\n`);
 process.exit(passedChecks === totalChecks ? 0 : 1);

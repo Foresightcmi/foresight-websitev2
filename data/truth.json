@@ -27,7 +27,13 @@
       "internachiHonorGuarantee": "$25,000",
       "combinedProtection": "$35,000",
       "deductible": "$0"
-    }
+    },
+    "servicesNotOffered": [
+      "ADA assessments and ADA compliance inspections",
+      "EIFS inspections",
+      "Synthetic stucco inspections",
+      "Hard-coat stucco inspections"
+    ]
   },
   "pricing": {
     "singleFamily": "$345",

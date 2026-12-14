@@ -12,7 +12,7 @@
   - Final New Construction Inspection: From $400 ($200 Repair Re-Inspections).
   - Auxiliary & Commercial Add-Ons: Strictly Call for Quote or Call (678) 480-2110 for Quote. That includes sewer scope, radon, pool and spa, Termite/WDO, mold lab testing, STR compliance, unincorporated DeKalb low-flow certificates, commercial PCA, and repair cost estimates.
   - Complexity Adjustments & Realtor Discount: +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #. No non-Realtor discounts apply.
-  - Services Not Offered: We don't perform EIFS, synthetic stucco, or hard-coat stucco inspections.
+  - Services Not Offered: We don't perform ADA assessments, EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## 2. Target Audiences & Buying Triggers (JTBD Four Forces)
 1. Under-Contract Homebuyers (5-10 Day Georgia Due-Diligence Window):

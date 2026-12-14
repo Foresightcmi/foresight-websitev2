@@ -21,9 +21,9 @@ const SERVICE_MAP = {
     metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K aerial scans & $35,000 warranty.',
     description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
-      'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
-      'Infrared thermal imaging and moisture meter diagnostics included free',
-      '4K aerial roof scanning for high or steep roofs',
+      'Two certified inspectors on site so nothing gets rushed or missed',
+      'Infrared thermal imaging and moisture meter checks included free',
+      '4K aerial roof photos for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -37,9 +37,9 @@ const SERVICE_MAP = {
     metaDescription: '4.8★ Buyer home inspection in Atlanta, GA from $345 ($295 condos). 2 certified inspectors led by a CMI, free thermal, 4K aerial scans & $35,000 warranty.',
     description: 'Buying a home in Atlanta is a big step, and one solo inspector can miss costly details. We send two certified inspectors led by Christopher Boykin, Certified Master Inspector (CMI), to check the roof, structure, electrical, plumbing, HVAC, and attic together. You get a same-day interactive digital report within 24 hours, backed by up to $35,000 in protection.',
     included: [
-      'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
-      'Infrared thermal imaging and moisture meter diagnostics included free',
-      '4K aerial roof scanning for high or steep roofs',
+      'Two certified inspectors on site so nothing gets rushed or missed',
+      'Infrared thermal imaging and moisture meter checks included free',
+      '4K aerial roof photos for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -78,30 +78,30 @@ const SERVICE_MAP = {
     name: 'Pool & Spa Inspection',
     price: 'Call for Quote',
     icon: '04',
-    headline: 'Comprehensive Swimming Pool, Spa & Equipment Diagnostic Evaluations',
+    headline: 'Complete Swimming Pool, Spa & Equipment Inspections',
     metaTitle: 'Pool & Spa Inspection Atlanta GA | Certified Evaluation',
     metaDescription: 'Certified swimming pool & spa inspections in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier checks. Call (678) 480-2110 for quote.',
-    description: 'Swimming pools and integrated spas involve high-voltage electricity, pressurized plumbing, structural gunite/vinyl membranes, and complex heating systems. Our InterNACHI Certified Pool Inspector verifies equipment operation, safety coping, GFCI and bonding compliance, surface integrity, and safety fencing.',
+    description: 'Pools and spas involve high-voltage power, pressurized plumbing, plaster or vinyl shells, and heating gear. Our InterNACHI Certified Pool Inspector checks pumps, heaters, safety bonding and GFCI grounding, shell wear, and pool gates.',
     included: [
-      'Pump, filtration, and circulation system pressure testing',
-      'Pool heater ignition, burner, and heat exchanger evaluation',
-      'Electrical safety, GFCI, and equipotential bonding Check',
-      'Safety barriers, self-latching gates, and anti-entrapment drains'
+      'Pump, filter, and water circulation pressure checks',
+      'Pool heater ignition, burner, and heat exchanger test',
+      'Electrical safety, GFCI, and pool bonding ground check',
+      'Safety fences, self-latching gates, and drain cover checks'
     ]
   },
   'pool-spa-inspection': {
     name: 'Pool & Spa Inspection',
     price: 'Call for Quote',
     icon: '04',
-    headline: 'Comprehensive Swimming Pool, Spa & Equipment Diagnostic Evaluations',
+    headline: 'Complete Swimming Pool, Spa & Equipment Inspections',
     metaTitle: 'Pool & Spa Inspection Atlanta GA | Certified Evaluation',
     metaDescription: 'Certified swimming pool & spa inspections in Metro Atlanta. Pumps, heaters, electrical bonding, filtration & barrier checks. Call (678) 480-2110 for quote.',
-    description: 'Swimming pools and integrated spas involve high-voltage electricity, pressurized plumbing, structural gunite/vinyl membranes, and complex heating systems. Our InterNACHI Certified Pool Inspector verifies equipment operation, safety coping, GFCI and bonding compliance, surface integrity, and safety fencing.',
+    description: 'Pools and spas involve high-voltage power, pressurized plumbing, plaster or vinyl shells, and heating gear. Our InterNACHI Certified Pool Inspector checks pumps, heaters, safety bonding and GFCI grounding, shell wear, and pool gates.',
     included: [
-      'Pump, filtration, and circulation system pressure testing',
-      'Pool heater ignition, burner, and heat exchanger evaluation',
-      'Electrical safety, GFCI, and equipotential bonding Check',
-      'Safety barriers, self-latching gates, and anti-entrapment drains'
+      'Pump, filter, and water circulation pressure checks',
+      'Pool heater ignition, burner, and heat exchanger test',
+      'Electrical safety, GFCI, and pool bonding ground check',
+      'Safety fences, self-latching gates, and drain cover checks'
     ]
   },
   'termite-inspection': {
@@ -113,10 +113,10 @@ const SERVICE_MAP = {
     metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for buyers & mortgage loans in Metro Atlanta. Licensed scheduling: call (678) 480-2110.',
     description: 'Georgia is located in the highest-risk termite zone in North America (Zone 1). Subterranean termites, carpenter ants, and wood-boring beetles cause billions of dollars in structural damage annually. We inspect all crawlspaces, sill plates, foundation perimeters, and framing for active infestations and past damage.',
     included: [
-      'Comprehensive crawlspace, basement, and foundation perimeter sweep',
-      'Inspection for subterranean termites, carpenter ants, and powderpost beetles',
-      'Identification of wood rot, high-moisture contact, and earth-to-wood conditions',
-      'Official Georgia WDO clearance letter for lenders and mortgage closing'
+      'Full crawlspace, basement, and foundation perimeter sweep',
+      'Checks for subterranean termites, carpenter ants, and wood-boring beetles',
+      'Flags wood rot, wet wood, and soil touching siding',
+      'Official Georgia WDO clearance letter for mortgage closing'
     ]
   },
   'termite-wdo-inspection': {
@@ -126,12 +126,12 @@ const SERVICE_MAP = {
     headline: 'Official Georgia Wood Destroying Organism (WDO) Clearance Letters',
     metaTitle: 'Termite & WDO Clearance Inspection Atlanta GA | Zone 1',
     metaDescription: 'Official Georgia Wood Infestation (WDO) clearance letters for buyers & mortgage loans in Metro Atlanta. Licensed scheduling: call (678) 480-2110.',
-    description: 'Georgia is located in the highest-risk termite zone in North America (Zone 1). Subterranean termites, carpenter ants, and wood-boring beetles cause billions of dollars in structural damage annually. We inspect all crawlspaces, sill plates, foundation perimeters, and framing for active infestations and past damage.',
+    description: 'Georgia sits in the highest-risk termite zone in North America (Zone 1). Subterranean termites, carpenter ants, and wood-boring beetles cause billions of dollars in hidden damage every year. We inspect crawlspaces, sill plates, foundations, and framing for active pests and past damage.',
     included: [
-      'Comprehensive crawlspace, basement, and foundation perimeter sweep',
-      'Inspection for subterranean termites, carpenter ants, and powderpost beetles',
-      'Identification of wood rot, high-moisture contact, and earth-to-wood conditions',
-      'Official Georgia WDO clearance letter for lenders and mortgage closing'
+      'Full crawlspace, basement, and foundation perimeter sweep',
+      'Checks for subterranean termites, carpenter ants, and wood-boring beetles',
+      'Flags wood rot, wet wood, and soil touching siding',
+      'Official Georgia WDO clearance letter for mortgage closing'
     ]
   },
   'new-construction-inspection': {
@@ -171,7 +171,7 @@ const SERVICE_MAP = {
     headline: 'Protect Your New Construction Equity Before the 1-Year Builder Warranty Expires',
     metaTitle: '11-Month Warranty Inspection Atlanta | From $345',
     metaDescription: 'Independent 11-month builder warranty inspection in Metro Atlanta from $345. Two certified inspectors, infrared thermal scans & builder punch lists.',
-    description: 'Most new construction homes include a 1-year builder warranty covering materials and workmanship. Over the first year, homes settle, framing contracts, roof shingles experience storm cycles, and HVAC ductwork can detach. Our two-inspector team provides a comprehensive punch list backed by thermal imaging to submit directly to your builder.',
+    description: 'Most new homes come with a 1-year builder warranty on materials and workmanship. During year one, lumber shrinks, foundations settle, shingles take weather hits, and attic ducts can pull loose. Our two-inspector team puts together a clear punch list with thermal photos to send straight to your builder.',
     included: [
       'Two certified inspectors on site for complete dual coverage',
       'Calibrated infrared thermal imaging to verify attic and wall insulation integrity',
@@ -198,34 +198,34 @@ const SERVICE_MAP = {
     name: 'Mold & Indoor Air Quality Testing',
     price: 'Call for Quote',
     icon: '09',
-    headline: 'Certified Spore Trap Air Quality & Mold Lab Diagnostics in Metro Atlanta',
+    headline: 'Certified Mold & Indoor Air Quality Lab Testing in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
     metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
-    description: 'Georgia\'s high humidity, red clay soil, and vented crawlspaces create optimal conditions for hidden toxic mold blooms (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin combines precision infrared thermal moisture mapping with calibrated spore-trap air sampling analyzed by an accredited independent microbiology laboratory, with optional surface swabs or extra samples available as needed.',
+    description: 'Georgia humidity, red clay soil, and vented crawlspaces create prime conditions for hidden mold (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin pairs infrared thermal moisture checks with air-pump spore samples analyzed by an accredited independent lab, with surface swabs or extra rooms available if needed.',
     included: [
-      'Comprehensive moisture intrusion & thermal infrared wall/ceiling scan',
-      'Calibrated baseline sampling (indoor air samples vs. outdoor control baseline)',
-      'Spore trap cassette analysis for toxigenic & allergenic fungal species',
-      'Optional surface swabs or additional zone air samples available',
-      'Certified independent microbiology laboratory report within 24–48 hours',
-      'Actionable remediation protocol recommendations if elevated spore counts are detected'
+      'Full moisture & infrared thermal wall and ceiling scan',
+      'Indoor air samples compared against an outdoor control sample',
+      'Lab spore count breakdown for toxic and allergy-triggering molds',
+      'Optional surface swabs or extra room samples available',
+      'Certified independent lab report in 24 to 48 hours',
+      'Clear next-step cleanup advice if elevated mold spores show up'
     ]
   },
   'mold-inspection': {
     name: 'Mold & Indoor Air Quality Testing',
     price: 'Call for Quote',
     icon: '09',
-    headline: 'Certified Spore Trap Air Quality & Mold Lab Diagnostics in Metro Atlanta',
+    headline: 'Certified Mold & Indoor Air Quality Lab Testing in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
     metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
-    description: 'Georgia\'s high humidity, red clay soil, and vented crawlspaces create optimal conditions for hidden toxic mold blooms (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin combines precision infrared thermal moisture mapping with calibrated spore-trap air sampling analyzed by an accredited independent microbiology laboratory, with optional surface swabs or extra samples available as needed.',
+    description: 'Georgia humidity, red clay soil, and vented crawlspaces create prime conditions for hidden mold (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin pairs infrared thermal moisture checks with air-pump spore samples analyzed by an accredited independent lab, with surface swabs or extra rooms available if needed.',
     included: [
-      'Comprehensive moisture intrusion & thermal infrared wall/ceiling scan',
-      'Calibrated baseline sampling (indoor air samples vs. outdoor control baseline)',
-      'Spore trap cassette analysis for toxigenic & allergenic fungal species',
-      'Optional surface swabs or additional zone air samples available',
-      'Certified independent microbiology laboratory report within 24–48 hours',
-      'Actionable remediation protocol recommendations if elevated spore counts are detected'
+      'Full moisture & infrared thermal wall and ceiling scan',
+      'Indoor air samples compared against an outdoor control sample',
+      'Lab spore count breakdown for toxic and allergy-triggering molds',
+      'Optional surface swabs or extra room samples available',
+      'Certified independent lab report in 24 to 48 hours',
+      'Clear next-step cleanup advice if elevated mold spores show up'
     ]
   },
   'commercial-property-inspection': {
@@ -233,14 +233,14 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
-    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | Commercial PCA',
+    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | PCA',
     metaDescription: '4.8★ Commercial property inspections and Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
-    description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.',
+    description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and exterior drainage. Note: we do not perform ADA assessments.',
     included: [
       'Commercial Property Condition Assessment (PCA) & Baseline Report',
       'Evaluation of commercial roof membranes, rooftop HVAC package units, and 3-phase electrical switchgear',
       'Immediate life-safety repair vs. 1-to-5 year capital replacement reserve cost tables',
-      'ADA Title III accessibility compliance checklist and building envelope moisture diagnostics',
+      'Building exterior walls, parking-lot drainage, and moisture checks (excludes ADA assessments)',
       'Full digital engineer-ready report delivered within 24–48 hours for investor underwriting'
     ]
   },
@@ -251,7 +251,7 @@ const SERVICE_MAP = {
     headline: 'Independent Pre-Drywall Inspections for New Builds Across Metro Atlanta',
     metaTitle: '4.8★ Pre-Drywall Inspection Atlanta GA | From $275',
     metaDescription: '4.8★ Independent pre-drywall framing & mechanical inspections in Metro Atlanta from $275. Two certified inspectors check framing, rough plumbing & HVAC.',
-    description: 'Once drywall is hung, over 80% of your home structural framing, rough plumbing stacks, electrical loops, and HVAC ductwork become permanently sealed behind walls. Our two-inspector team conducts a comprehensive Phase 1 pre-drywall framing and mechanical evaluation before sheetrock concealment.',
+    description: 'Once drywall goes up, over 80% of your home\'s wood framing, rough plumbing pipes, wiring, and HVAC ducts get sealed behind the walls. Our two-inspector team checks everything in Phase 1 while the walls are still open.',
     included: [
       'Two certified inspectors on site evaluating structural framing, roof trusses, and load headers',
       'Rough-in plumbing DWV, supply line pressure, and nail plate puncture safety Inspection',
@@ -364,7 +364,7 @@ export default async function ServiceHubPage({ params }) {
   const complexFanOutFaq = canonicalService === 'commercial-property-inspection'
     ? {
         q: 'What is included in commercial real estate due diligence inspection services across Georgia, and how fast do SBA buyers receive capital reserve tables?',
-        a: 'Our commercial building assessment reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal aerial, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
+        a: 'Our commercial building assessment reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal aerial, 3-phase electrical gear, rooftop HVAC units, plumbing, and building exteriors (we do not perform ADA assessments). You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
       }
     : canonicalService === '11-month-warranty-inspection'
     ? {
@@ -450,11 +450,11 @@ export default async function ServiceHubPage({ params }) {
     } : {})
   };
 
-  const productJsonLd = serviceJsonLd.offers ? {
+  const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": `${serviceData.name} Package in Metro Atlanta`,
-    "description": `Comprehensive ${serviceData.name.toLowerCase()} in Metro Atlanta by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes two certified inspectors, professional diagnostic equipment, full digital report within 24 hours, and up to $35,000 in combined warranty protection on qualifying residential inspections.`,
+    "description": `Full ${serviceData.name.toLowerCase()} in Metro Atlanta led by Certified Master Inspector Christopher Boykin of Foresight Home Inspections. Includes two certified inspectors, thermal imaging, aerial roof photos, a digital report within 24 hours, and up to $35,000 in combined warranty protection on qualifying home inspections.`,
     "image": [
       primaryProductImage,
       `${SITE_URL}/images/luxury-home.jpg`,
@@ -465,7 +465,6 @@ export default async function ServiceHubPage({ params }) {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
     },
-    "offers": serviceJsonLd.offers,
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
@@ -473,7 +472,7 @@ export default async function ServiceHubPage({ params }) {
       "bestRating": "5",
       "worstRating": "1"
     }
-  } : null;
+  };
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -512,12 +511,10 @@ export default async function ServiceHubPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd).replace(/</g, '\\u003c') }}
       />
-      {productJsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
-        />
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, '\\u003c') }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
@@ -604,7 +601,7 @@ export default async function ServiceHubPage({ params }) {
               ) : canonicalService === 'mold-testing' ? (
                 <>Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call <strong>(678) 480-2110</strong> for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
-                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
+                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and exterior drainage (we do not perform ADA assessments), with capital reserve tables delivered in 24 to 48 hours.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
                 <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a townhome. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
               ) : canonicalService === 'pre-drywall-inspection' ? (
@@ -650,7 +647,7 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '220px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified New Construction Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Christopher Boykin holds specialized certification for phased residential builds, ensuring pre-pour foundation assessments, pre-drywall framing diagnostics, and pre-closing builder warranty inspections meet strict national structural standards.
+                    Christopher Boykin holds a specialty certification for new-build homes, checking your foundation before concrete pours, framing before drywall, and systems before closing.
                   </p>
                 </div>
               </div>
@@ -665,7 +662,7 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '240px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified 11th Month Warranty Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Specialized builder warranty verification. We evaluate structural settlement, roof truss movement, and envelope seal integrity to generate an airtight, photo-documented punch list formatted directly for your builder&apos;s warranty portal before month 12.
+                    Built for 1-year builder warranties. We check settling, attic trusses, and exterior seals to give you a clear photo list you can upload straight to your builder&apos;s warranty portal before month 12.
                   </p>
                 </div>
               </div>
@@ -677,7 +674,7 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '240px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Infrared Certified® Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Certified high-resolution radiometric infrared thermal imaging. We detect hidden plumbing seepage behind tile, electrical breaker hot spots, and missing attic insulation voids with zero drywall damage. Included on every inspection.
+                    Infrared thermal cameras spot hidden plumbing leaks behind tile, hot electrical breakers, and missing attic insulation without damaging drywall. Included free on every inspection.
                   </p>
                 </div>
               </div>
@@ -689,7 +686,7 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '220px' }}>
                   <h3 style={{ color: '#34d399', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified Moisture Intrusion Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Certified building envelope and moisture science diagnostics. We pinpoint active condensation points, plumbing seepage, and crawlspace relative humidity to identify mold breeding grounds before taking calibrated indoor air spore trap samples.
+                    Certified moisture and leak-tracing training. We spot damp wood, hidden condensation, and humid crawlspaces where mold grows before taking indoor air samples.
                   </p>
                 </div>
               </div>
@@ -909,7 +906,7 @@ export default async function ServiceHubPage({ params }) {
               </Link>
               <Link href="/compare" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
                 <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>Inspector Comparisons &rarr;</strong>
-                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Two-inspector CMI protocol vs. solo &amp; franchise models</span>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Our two-inspector team vs. solo &amp; franchise companies</span>
               </Link>
               <Link href="/home-system-lifespan-calculator" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
                 <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>System Lifespan Calculator &rarr;</strong>

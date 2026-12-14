@@ -10,7 +10,7 @@
     "badge": "EPA Recommended",
     "heroSub": "Radon is an invisible, odorless radioactive gas and the #1 cause of lung cancer in non-smokers. Protect your family in {city} with continuous electronic monitoring.",
     "overview": "Radon gas seeps into {city} homes through foundation slabs, crawlspaces, and basement walls. Because Georgia sits on granite-rich soil, radon levels can swing sharply even between houses on the same street. We coordinate a 48-hour continuous radon monitor with certified testing specialists so you get hourly picocuries per liter (pCi/L) readings and clear facts before closing.",
-    "standards": "Our radon testing protocols strictly adhere to U.S. Environmental Protection Agency (EPA) and InterNACHI standards. Action is recommended for any radon level at or above 4.0 pCi/L.",
+    "standards": "Our radon tests follow U.S. Environmental Protection Agency (EPA) and InterNACHI rules. The EPA recommends fixing a home when radon reads 4.0 pCi/L or higher.",
     "equipment": "Continuous Radon Monitors (CRM) with 48-hour hourly sampling, tamper detection, and digital reporting.",
     "faqs": [
       {
@@ -46,7 +46,7 @@
     "heroSub": "Subterranean termites cause over $5 billion in property damage annually. Get an Official Georgia Wood Infestation Clearance Report in {city}.",
     "overview": "Georgia's warm, humid climate creates an ideal environment for eastern subterranean termites and wood-decay fungi. In {city}, termite damage can compromise main floor joists, sills, support posts, and roof structures without obvious surface signs. Through our licensed pest control partners, Foresight Home Inspections delivers an Official Georgia Wood Infestation Report (WDO Report) required by FHA, VA, and conventional lenders prior to closing.",
     "standards": "Inspections cover active termites, past termite activity, evidence of previous chemical treatments, powderpost beetles, carpenter ants, and wood-rot decay fungi following Georgia Structural Pest Control Commission regulations.",
-    "equipment": "High-powered diagnostic flashlights, moisture probes, sounding hammers, and calibrated infrared cameras.",
+    "equipment": "High-powered flashlights, moisture meters, sounding hammers, and thermal cameras.",
     "faqs": [
       {
         "q": "Is a termite inspection required to buy a house in {city}, GA?",
@@ -80,7 +80,7 @@
     "badge": "HD Video Included",
     "heroSub": "Replacing a collapsed sewer line can cost $5,000 to $15,000+. Inspect the underground sewer pipe from house to street in {city} before you close.",
     "overview": "A standard home inspection can't see inside pipes buried four to ten feet underground. In {city}, mature tree roots, shifted clay pipes, cast iron rust, and crushed PVC can cause messy backups right after you move in. We run a self-leveling HD fiber-optic camera from the house cleanout to the street or septic tank so you see the pipe's true condition before closing.",
-    "standards": "Evaluates pipe material (cast iron, clay, PVC, Orangeburg), joint integrity, slope bellies, root intrusions, cracks, offset joints, and mineral buildup per InterNACHI Standards of Practice.",
+    "standards": "Checks pipe material (cast iron, clay, PVC, Orangeburg), pipe joints, low spots holding water, tree roots, cracks, and mineral buildup under InterNACHI rules.",
     "equipment": "200-foot rigid push-rod fiber-optic HD camera with self-leveling head, digital distance counter, and wireless video recording transmitter.",
     "faqs": [
       {
@@ -93,7 +93,7 @@
       },
       {
         "q": "What do I receive after a sewer scope in {city}?",
-        "a": "You receive a comprehensive written report with exact distance markers for any defects, plus a shareable link to the full HD video recording to share directly with your realtor and plumbers for repair estimates."
+        "a": "You get a clear written report showing exact distance markers for any damage, plus a shareable link to the full HD video recording for your realtor and plumbers."
       },
       {
         "q": "How much does a sewer scope inspection cost in {city}, GA?",
@@ -229,7 +229,7 @@
       },
       {
         "q": "Why do you send two certified home inspectors to every home inspection in {city}?",
-        "a": "Our Two-Inspector Standard ensures complete, uncompromised coverage with dedicated parallel focus and zero solo-inspector fatigue. One home inspector focuses on the exterior, roof, and foundation while the second inspector evaluates mechanicals, electrical panels, plumbing, and interiors, eliminating inspector fatigue."
+        "a": "Sending two inspectors means neither person has to rush. One inspector checks the exterior, roof, and foundation while the second tests electrical panels, plumbing, HVAC, and interior rooms."
       },
       {
         "q": "What warranties are included with a home inspection in {city}, GA?",
@@ -261,9 +261,9 @@
     "priceDetails": "Custom quote based on square footage and system complexity. Call (678) 480-2110 for a quote",
     "icon": "🏢",
     "badge": "Commercial PCA Standard",
-    "heroSub": "Protect your commercial real estate capital in {city}. Comprehensive Property Condition Assessments (PCA) for investors, lenders, and tenants.",
-    "overview": "Buying a commercial building in {city}, GA brings real repair risk if a roof or HVAC unit is near failure. We perform Property Condition Assessments (PCA) following national commercial building assessment standards. Our two-inspector team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.",
-    "standards": "Conducted to CCPIA commercial guidelines for Property Condition Assessments (PCA) with clear immediate repair vs. reserve study cost tables.",
+    "heroSub": "Protect your commercial property investment in {city}. Full Property Condition Assessments (PCA) for buyers, lenders, and tenants.",
+    "overview": "Buying a commercial building in {city}, GA brings real repair risk if a roof or HVAC unit is near failure. We perform Property Condition Assessments (PCA) following national commercial building assessment standards. Our two-inspector team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and exterior drainage. Note: we do not perform ADA assessments.",
+    "standards": "Conducted to CCPIA commercial guidelines for Property Condition Assessments (PCA) with clear immediate repair vs. reserve study cost tables. Excludes ADA compliance assessments.",
     "equipment": "High-resolution thermal aerial scans for flat roof ponding, 3-phase power analyzers, industrial moisture meters, and fiber-optic pipe cameras.",
     "faqs": [
       {
@@ -323,14 +323,14 @@
       },
       {
         "q": "How long does a pre-drywall home inspection take in {city}?",
-        "a": "Inspection time scales to the square footage, floor plan, and build complexity of your {city} home. Because Foresight sends a two-inspector team on every job, one inspector focuses on structural framing and exterior flashing while the other evaluates electrical, plumbing, and HVAC rough-ins for double the diagnostic depth without solo-inspector fatigue."
+        "a": "Inspection time scales to the square footage, floor plan, and build complexity of your {city} home. Foresight sends two certified inspectors together: one checks framing and exterior flashing while the other inspects rough plumbing, wiring, and HVAC ducts so nothing gets rushed."
       },
       {
         "q": "What happens if defects are found during a pre-drywall inspection in {city}?",
         "a": "You get a photo-documented, builder-ready digital punch list within 24 hours so your site superintendent can fix items before insulation and sheetrock go up. If you want independent verification after repairs are made, you can add a $200 Repair Re-Inspection by calling (678) 480-2110."
       }
     ],
-    "riskContext": "Subcontractors frequently notch or over-bore load-bearing joists for plumbing pipes, compromising structural integrity in new {city} framing.",
+    "riskContext": "Subcontractors sometimes notch or drill oversized holes in wood floor joists for pipes, weakening the framing in new {city} homes.",
     "relatedBlogSlug": "pre-drywall-framing-inspection-georgia-new-construction",
     "h1Title": "{city}, GA Pre-Drywall Framing Inspections for New Builds"
   },
@@ -350,7 +350,7 @@
     "faqs": [
       {
         "q": "Why shouldn't I just do the 11-month walkthrough myself in {city}?",
-        "a": "Homeowners catch cosmetic items like paint scuffs, but miss major issues like roof flashing leaks, improperly pitched gutters, missing attic insulation, unglued drain lines, and HVAC refrigerant leaks that require specialized diagnostic equipment."
+        "a": "Homeowners spot paint scuffs easily, but it's hard to catch roof flashing leaks, poor gutter slope, missing attic insulation, unglued drains, or AC leaks without moisture meters and thermal cameras."
       },
       {
         "q": "How much does an 11-month builder warranty inspection cost in {city}, GA?",
@@ -379,7 +379,7 @@
     "icon": "🧫",
     "badge": "Certified Lab Analysis",
     "heroSub": "Hidden mold triggers severe respiratory allergies and indicates active water leaks. Protect your family's health in {city} with certified air quality testing.",
-    "overview": "Georgia's high ambient humidity, heavy rainfall, and vented crawlspaces create prime conditions for toxic mold growth (including Stachybotrys and Aspergillus/Penicillium). If you detect musty odors, observe water stains, or family members experience unexplained allergy symptoms in {city}, Foresight collects calibrated spore-trap air samples and surface swabs analyzed by an independent accredited microbiology laboratory.",
+    "overview": "Georgia's humid summers, heavy rain, and vented crawlspaces create ideal conditions for mold growth (including Stachybotrys and Aspergillus/Penicillium). If you smell musty odors, spot water stains, or deal with unexplained allergies in {city}, Foresight collects air samples and surface swabs tested by an independent accredited lab.",
     "standards": "Conducted to IAC2 (International Association of Certified Indoor Air Consultants) standards and EPA indoor air quality guidance.",
     "equipment": "Calibrated high-volume air sampling pumps, Air-O-Cell spore trap cassettes, digital thermal hygrometers, and moisture meters.",
     "faqs": [

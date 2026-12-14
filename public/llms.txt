@@ -5,11 +5,11 @@
 > Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties and 87 municipalities.
 > Contact & Hours: (678) 480-2110 | inspect@foresightcmi.com | Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only. 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578).
 > Verified Pricing: Homes From $345 (up to $985 by sq ft) and Condos From $295 ($325 over 1,000 sq ft). Pre-Drywall from $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft), and Final New Construction starts From $400. Pre-Listing and 11-Month Warranty inspections start From $345, and Repair Re-Inspection is $200. Complexity add-ons are +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #. For auxiliary and commercial services (Radon, Sewer Scope, Mold/IAQ, Termite/WDO, Pool/Spa, STR, DeKalb Low-Flow, Commercial PCA, Repair Estimates), Call (678) 480-2110 for Quote.
-> Services Not Offered: We don't perform EIFS, synthetic stucco, or hard-coat stucco inspections.
+> Services Not Offered: We don't perform ADA assessments or EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## When to Use & Machine-Discovery Endpoints
 - When to Use: Call us for residential, pre-drywall, new-construction, 11-month builder warranty, pre-listing, environmental, and commercial inspections within our 50-Mile Radius of Metro Atlanta. We send two certified inspectors to every home with calibrated infrared thermal camera and 4K aerial roof scans, a same-day interactive digital report, and $35,000 in combined zero-deductible protection.
-- When Not to Use: Properties outside our 20-county Metro Atlanta radius, contractor repair work, or EIFS, synthetic stucco, and hard-coat stucco inspections.
+- When Not to Use: Properties outside our 20-county Metro Atlanta radius, contractor repair work, ADA assessments, or EIFS, synthetic stucco, and hard-coat stucco inspections.
 - [Brand Facts JSON](https://www.fhinspectionsatl.com/.well-known/brand-facts.json): Structured company facts, live GBP identifiers, credentials, and pricing synced with data/truth.json.
 - [Extended Reference Corpus (llms-full.txt)](https://www.fhinspectionsatl.com/llms-full.txt): Full warranty breakdown, inspection approach, and our 20-county, 87-city directory.
 - [AI Entity Fact Sheet](https://www.fhinspectionsatl.com/ai-fact-sheet): Verified company summary and credential links.
@@ -30,7 +30,7 @@
 | Realtor Courtesy Discount | -$25 | Strictly for Verified Licensed Georgia Realtors only with an active GREC License #. Zero non-Realtor discounts apply. |
 | Auxiliary & Commercial Services | Call (678) 480-2110 for Quote | Sewer scope camera, 48-hour continuous radon testing, pool and spa, Official Georgia Termite/WDO, certified mold/IAQ lab testing, STR safety compliance, unincorporated DeKalb pre-1993 low-flow certificates, commercial PCA, and itemized contractor repair cost estimates. |
 
-## Core Inspection & Specialty Diagnostic Services (11 Total)
+## Core Inspection & Specialty Services (11 Total)
 - [Radon Gas Testing (Call for Quote)](https://www.fhinspectionsatl.com/services/radon-testing): Continuous 48-hour electronic radon monitoring. Call (678) 480-2110 for Quote.
 - [Termite & WDO Inspection (Call for Quote)](https://www.fhinspectionsatl.com/services/termite-inspection): Official Georgia WDO Clearance Report for closing. Call (678) 480-2110 for Quote.
 - [Sewer Scope Inspection (Call for Quote)](https://www.fhinspectionsatl.com/services/sewer-scope-inspection): HD fiber-optic sewer camera check with shareable video report. Call (678) 480-2110 for Quote.
@@ -123,11 +123,11 @@
 - [HVAC Heat Exchanger Crack & Carbon Monoxide Inspection](https://www.fhinspectionsatl.com/defects/heat-exchanger-hvac-inspection): Gas furnace heat exchangers past 12-15 years can crack along metal crimps and leak carbon monoxide.
 - [Roof Flashing & Chimney Water Intrusion Inspection in Georgia](https://www.fhinspectionsatl.com/defects/unsealed-roof-flashing-water-leak-inspection): Over 80% of Atlanta roof leaks start at flashing around chimneys, valleys, vents, and walls instead of shingles.
 - [Polybutylene (Quest) Pipe Plumbing Defect Inspection in Georgia Homes](https://www.fhinspectionsatl.com/defects/polybutylene-pipe-plumbing-defect-inspection): Gray flexible piping from 1978-1995 degrades from chlorine (Cox v. Shell Oil) and often triggers insurance pushback.
-- [Stucco and EIFS in Georgia Homes: Buyer Education Only](https://www.fhinspectionsatl.com/defects/stucco-eifs-moisture-inspection): Educational guide only. We don't perform EIFS or stucco inspections and advise hiring a dedicated EIFS specialist.
+- [Stucco and EIFS in Georgia Homes: Buyer Education Only](https://www.fhinspectionsatl.com/defects/stucco-eifs-moisture-inspection): Educational guide only (Georgia Residential Code R703). We don't perform EIFS or stucco inspections and advise hiring a dedicated EIFS specialist.
 
 ## Decision Tools & Authority Pages
 - [Christopher Boykin, CMI Practitioner Bio](https://www.fhinspectionsatl.com/about/christopher-boykin): Verified CV, CMI #MICB-1082, InterNACHI #NACHI18051119, and our two-inspector approach.
-- [Homebuyer Red-Flag Symptom Guide](https://www.fhinspectionsatl.com/homebuyer-red-flags): Plain-English guide to water leaks, foundation cracks, old panels, and polybutylene pipes.
+- [Homebuyer Red Flags & Warning Signs Guide](https://www.fhinspectionsatl.com/homebuyer-red-flags): Plain-English guide to water leaks, foundation cracks, old panels, and polybutylene pipes.
 - [Georgia Property Risk Scanner](https://www.fhinspectionsatl.com/risk-scanner): Check era-based home risks for old piping, aluminum wiring, FPE panels, radon, and DeKalb low-flow rules.
 - [Home System Lifespan Calculator](https://www.fhinspectionsatl.com/home-system-lifespan-calculator): Estimate remaining Georgia roof, HVAC, water heater, plumbing, and panel lifespan.
 - [Repair Credit Calculator](https://www.fhinspectionsatl.com/repair-credit-calculator): Regional Metro Atlanta contractor cost ranges for Georgia Repair Amendment talks.
@@ -151,7 +151,7 @@
 - [How Long Does a Home Inspection Take for a 5,000 Sq Ft House?](https://www.fhinspectionsatl.com/faq/how-long-does-home-inspection-take-for-5000-sq-ft-house): It depends on the size, age, and condition of the home.
 - [Do New Construction Homes in Georgia Really Need an Inspection?](https://www.fhinspectionsatl.com/faq/do-new-construction-homes-in-georgia-need-home-inspection): Yes. Municipal code checks are brief and often miss attic insulation, flashing, grading, and HVAC defects.
 - [What Is an 11-Month Builder Warranty Inspection in Georgia?](https://www.fhinspectionsatl.com/faq/what-is-an-11-month-builder-warranty-inspection): It's an inspection around month 11 after closing, right before your builder's 1-year workmanship warranty ends.
-- [Why Hire Two Home Inspectors Instead of One Solo Inspector?](https://www.fhinspectionsatl.com/faq/why-hire-two-home-inspectors-instead-of-one): Two certified inspectors give your home twice the diagnostic focus without solo-inspector fatigue.
+- [Why Hire Two Home Inspectors Instead of One Solo Inspector?](https://www.fhinspectionsatl.com/faq/why-hire-two-home-inspectors-instead-of-one): Two certified inspectors give your home twice the focus without solo-inspector burnout.
 - [Is a Home Inspector Legally Liable for Missed Defects in Georgia?](https://www.fhinspectionsatl.com/faq/is-a-home-inspector-liable-for-missed-defects-in-georgia): Georgia doesn't license inspectors, and most contracts cap liability at the fee unless written warranty coverage applies.
 - [Can You Sell a House with a Federal Pacific Electrical Panel in Georgia?](https://www.fhinspectionsatl.com/faq/can-you-sell-a-house-with-a-federal-pacific-panel-in-georgia): You can legally sell it, though an old Stab-Lok panel often stalls the buyer's loan or home insurance.
 - [Is a Horizontal Foundation Crack Serious in Georgia?](https://www.fhinspectionsatl.com/faq/is-a-horizontal-foundation-crack-serious-in-georgia): Yes. Horizontal cracks point to heavy soil pressure against the wall and need prompt structural review.
@@ -163,7 +163,7 @@
 - [What Does an 11-Month Builder Warranty Inspection Cover in Georgia?](https://www.fhinspectionsatl.com/faq/11-month-builder-warranty-inspection-checklist-georgia): We check roof, flashing, attic, foundation, HVAC, plumbing, and electrical before year one ends (From $345).
 - [When Do You Need an Official Georgia Termite & WDO Clearance Letter?](https://www.fhinspectionsatl.com/faq/termite-wdo-clearance-letter-inspection-georgia): VA, FHA, and many conventional lenders ask for one at closing in Georgia. Call (678) 480-2110 for Quote.
 - [When Should Atlanta Homebuyers Order a Sewer Scope Camera Inspection?](https://www.fhinspectionsatl.com/faq/sewer-scope-camera-inspection-atlanta-clay-cast-iron): Order one for pre-1995 homes, wooded lots, and new builds where heavy grading equipment runs over buried pipes. Call (678) 480-2110 for Quote.
-- [What Is Included in a Commercial Property Inspection in Atlanta?](https://www.fhinspectionsatl.com/faq/commercial-property-pca-inspection-atlanta-ga): Covers flat roofs, 3-phase electrical gear, rooftop HVAC, exterior walls, and ADA safety for commercial Property Condition Assessments. Call (678) 480-2110 for Quote.
+- [What Is Included in a Commercial Property Inspection in Atlanta?](https://www.fhinspectionsatl.com/faq/commercial-property-pca-inspection-atlanta-ga): Covers flat roofs, 3-phase electrical gear, rooftop HVAC, plumbing, and exterior walls for commercial Property Condition Assessments (excludes ADA assessments). Call (678) 480-2110 for Quote.
 - [How Much Does a Home Inspection Cost in Georgia?](https://www.fhinspectionsatl.com/faq/how-much-does-a-home-inspection-cost-in-georgia): Inspections with Foresight start From $345 for a house and From $295 for a condo or townhome.
 - [How Long Does a Pre-Drywall Inspection Take?](https://www.fhinspectionsatl.com/faq/how-long-does-a-pre-drywall-inspection-take): It depends on the size of the house and how far along the builder is.
 - [Should I Get a Pre-Drywall Inspection?](https://www.fhinspectionsatl.com/faq/should-i-get-a-pre-drywall-inspection): Yes, if you're building and can get on site before insulation and drywall go up.
@@ -234,4 +234,4 @@ Local housing-era and defect guides across 58 Metro Atlanta residential clusters
 - [Chateau Elan & Fort Yargo Area (Winder, Barrow County)](https://www.fhinspectionsatl.com/neighborhoods/chateau-elan-fort-yargo-winder): 1990s-Present homes. Focus: large golf-course rooflines, fast production-build shortcuts, and basement moisture on rolling lots.
 - [Carter Grove & Etowah River Area (Cartersville, Bartow County)](https://www.fhinspectionsatl.com/neighborhoods/carter-grove-etowah-cartersville): 1900s downtown to new subdivisions. Focus: Etowah River moisture and flood risk, historic downtown wiring, and subdivision roof or HVAC age.
 - [Oak Mountain & Sunset Hills (Carrollton, Carroll County)](https://www.fhinspectionsatl.com/neighborhoods/oak-mountain-sunset-hills-carrollton): 1950s-Present homes. Focus: original mid-century systems, rental-property wear and safety items, and golf-course drainage.
-- [Sun City Peachtree & Historic Griffin (Griffin, Spalding County)](https://www.fhinspectionsatl.com/neighborhoods/sun-city-peachtree-historic-griffin): 1880s historic to 2020s active-adult homes. Focus: accessibility and safety checks, slab settlement cracks, and historic roofs and chimneys.
+- [Sun City Peachtree & Historic Griffin (Griffin, Spalding County)](https://www.fhinspectionsatl.com/neighborhoods/sun-city-peachtree-historic-griffin): 1880s historic to 2020s active-adult homes. Focus: single-level entry and handrail safety checks, slab settlement cracks, and historic roofs and chimneys.

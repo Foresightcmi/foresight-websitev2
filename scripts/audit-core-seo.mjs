@@ -40,7 +40,7 @@ const FROZEN_ANCHORS = {
     h1: 'Atlanta Home Inspection Guides, Tips, and Expert Insights',
   },
   '/press': {
-    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta Building Science Expert | Foresight',
+    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta GA',
     h1: 'Expert Building Science & Georgia Real Estate Commentary',
   },
   '/services': {
@@ -52,7 +52,7 @@ const FROZEN_ANCHORS = {
     h1: 'Radon Gas Testing in Metro Atlanta',
   },
   '/defects/stucco-eifs-moisture-inspection': {
-    title: 'EIFS Stucco Guide for Atlanta Home Buyers | Moisture Risks',
+    title: 'EIFS & Stucco Evaluation Guide GA | Buyer Moisture Risks',
     h1: 'Stucco and EIFS in Georgia Homes: What Buyers Should Know',
   },
 };
@@ -261,7 +261,7 @@ export function runCoreSeoAudit() {
   for (const [route, fullPath] of routeToFile.entries()) {
     const html = fs.readFileSync(fullPath, 'utf8');
     const meta = parsePageMeta(html);
-    const isFrozen = freezeLockedUrls.has(route);
+    const isFrozen = freezeLockedUrls.has(route) || Object.hasOwn(FROZEN_ANCHORS, route);
     if (!meta.noindex) indexedCount++;
 
     if (!meta.noindex) {
