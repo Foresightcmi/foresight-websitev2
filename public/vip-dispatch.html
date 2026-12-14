@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">1</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">10</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (1)</option>
+          <option value="ALL">📍 All Cities (10)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_1440570171","role":"BUYER_AGENT","name":"W CASON FARR","first":"W","phone":"(404) 790-4463","clean_phone":"4047904463","brokerage":"Local Realty","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"4214 Karenwood Circle","price":"$499,900","raw_price":499900,"date":"2026-12-12"}];
+    const underContractFilers = [{"id":"fmls_pending_04d0465032","role":"LIST_AGENT","name":"Rashanna Dingle","first":"Rashanna","phone":"(404) 723-6463","clean_phone":"4047236463","brokerage":"Virtual Properties Realty.com","city":"Jonesboro","quadrant":"SOUTH","mlsFeed":"FMLS","address":"250 Kendrick Estates Drive","price":"$225,000","raw_price":225000,"date":"2026-12-13"},{"id":"fmls_pending_690b0c2a81","role":"BUYER_AGENT","name":"Catherine Protopapadakis","first":"Catherine","phone":"(404) 403-9498","clean_phone":"4044039498","brokerage":"Hester Group REALTORS","city":"Lilburn","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"838 Guinevere Way","price":"$497,900","raw_price":497900,"date":"2026-12-13"},{"id":"fmls_pending_97154e8bd5","role":"BUYER_AGENT","name":"Meka Wilson","first":"Meka","phone":"(404) 618-4184","clean_phone":"4046184184","brokerage":"Keller Wms Re Atl Midtown","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1176 Ashley Lake Drive","price":"$465,000","raw_price":465000,"date":"2026-12-13"},{"id":"fmls_pending_5141240365","role":"LIST_AGENT","name":"Simon Law","first":"Simon","phone":"(404) 205-8884","clean_phone":"4042058884","brokerage":"Keller Williams Realty Partners","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"969 Gaston Street SW","price":"$299,900","raw_price":299900,"date":"2026-12-13"},{"id":"fmls_pending_cf8307942c","role":"BUYER_AGENT","name":"LaTina Douglas","first":"LaTina","phone":"(470) 878-9444","clean_phone":"4708789444","brokerage":"Norluxe Realty Atlanta","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"670 James Ridge Drive","price":"$375,000","raw_price":375000,"date":"2026-12-13"},{"id":"fmls_pending_e804e21352","role":"BUYER_AGENT","name":"Dawn Astin","first":"Dawn","phone":"(770) 617-7899","clean_phone":"7706177899","brokerage":"S & S Homes Realty West, LLC","city":"Dallas","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"414 Jane Harris Road","price":"$218,000","raw_price":218000,"date":"2026-12-13"},{"id":"fmls_pending_0ee606241d","role":"BUYER_AGENT","name":"Maria Ibarra","first":"Maria","phone":"(678) 775-2600","clean_phone":"6787752600","brokerage":"Keller Williams Realty Atlanta Partners","city":"Jefferson","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"61 Hawthorne Drive","price":"$354,000","raw_price":354000,"date":"2026-12-13"},{"id":"fmls_pending_6959874f2b","role":"BUYER_AGENT","name":"LAKIESHA SAMPSON","first":"LAKIESHA","phone":"(770) 731-4506","clean_phone":"7707314506","brokerage":"HomeSmart","city":"Auburn","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"306 Brook Landing Circle","price":"$315,340","raw_price":315340,"date":"2026-12-13"},{"id":"fmls_pending_7f376ff9cf","role":"LIST_AGENT","name":"Marsha Saunders","first":"Marsha","phone":"(404) 427-3431","clean_phone":"4044273431","brokerage":"Keller Williams Realty Atlanta Partners","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"670 James Ridge Drive","price":"$375,000","raw_price":375000,"date":"2026-12-13"},{"id":"fmls_pending_235d8a6ee9","role":"LIST_AGENT","name":"Gwen Foernsler","first":"Gwen","phone":"(678) 549-0051","clean_phone":"6785490051","brokerage":"Virtual Properties Realty.com","city":"Jefferson","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"61 Hawthorne Drive","price":"$354,000","raw_price":354000,"date":"2026-12-13"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
