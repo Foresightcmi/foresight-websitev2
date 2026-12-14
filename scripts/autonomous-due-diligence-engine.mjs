@@ -27,28 +27,81 @@ const UNSUBSCRIBED_FILE = fs.existsSync(LOCAL_UNSUB_FILE) ? LOCAL_UNSUB_FILE : L
 const MX_CACHE_FILE = path.join(ROOT_DIR, 'data', 'private', 'mx-cache.json');
 const MX_TTL_MS = 7 * 86400 * 1000;
 const EMAIL_SYNTAX_RX = /^([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})$/;
+const DOH_FALLBACK_DNS_CODES = new Set(['EREFUSED', 'ETIMEOUT', 'ETIMEDOUT', 'ECONNREFUSED', 'ESERVFAIL']);
 let ddMxCache = null;
 
-async function isDeliverableRecipient(rawEmail, nowMs) {
+export async function resolveMxViaDoH(domain, fetchImpl = globalThis.fetch) {
+  if (typeof fetchImpl !== 'function') return { status: 'TRANSIENT', valid: false, code: 'NO_FETCH' };
+  const endpoints = [
+    `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
+    `https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=MX`
+  ];
+  let lastCode = 'DOH_ERROR';
+  for (const url of endpoints) {
+    try {
+      const res = await fetchImpl(url, {
+        headers: { Accept: 'application/dns-json' },
+        signal: AbortSignal.timeout(4000)
+      });
+      if (!res || !res.ok) { lastCode = `DOH_HTTP_${res?.status || 0}`; continue; }
+      const data = await res.json();
+      if (data?.Status === 3) return { status: 'NXDOMAIN', valid: false, code: 'NXDOMAIN' };
+      if (data?.Status === 0) {
+        const valid = Array.isArray(data.Answer) && data.Answer.some((a) => a && a.type === 15);
+        return { status: 'OK', valid, code: valid ? 'OK_DOH_MX' : 'ENODATA' };
+      }
+      lastCode = `DOH_STATUS_${data?.Status}`;
+    } catch (err) {
+      lastCode = err?.name === 'TimeoutError' || err?.name === 'AbortError' ? 'DOH_TIMEOUT' : String(err?.code || 'DOH_ERROR');
+    }
+  }
+  return { status: 'TRANSIENT', valid: false, code: lastCode };
+}
+
+export async function isDeliverableRecipient(rawEmail, nowMs, {
+  cacheFile = MX_CACHE_FILE,
+  resolveMx = dns.resolveMx,
+  fetchImpl = globalThis.fetch
+} = {}) {
   const m = String(rawEmail || '').trim().toLowerCase().match(EMAIL_SYNTAX_RX);
   if (!m) return false;
   const domain = m[2];
-  if (!ddMxCache) {
-    try { ddMxCache = fs.existsSync(MX_CACHE_FILE) ? JSON.parse(fs.readFileSync(MX_CACHE_FILE, 'utf8')) : {}; } catch { ddMxCache = {}; }
+  let cache = null;
+  if (cacheFile === MX_CACHE_FILE) {
+    if (!ddMxCache) {
+      try { ddMxCache = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, 'utf8')) : {}; } catch { ddMxCache = {}; }
+    }
+    cache = ddMxCache;
+  } else {
+    try { cache = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, 'utf8')) : {}; } catch { cache = {}; }
   }
-  const hit = ddMxCache[domain];
+  const hit = cache[domain];
   if (hit && typeof hit.valid === 'boolean' && Number.isFinite(hit.checkedMs) && (nowMs - hit.checkedMs) < MX_TTL_MS) return hit.valid;
+  const persist = (entry) => {
+    cache[domain] = entry;
+    try { fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, JSON.stringify(cache, null, 2), 'utf8'); } catch {}
+  };
   try {
-    const recs = await dns.resolveMx(domain);
+    const recs = await resolveMx(domain);
     const valid = Array.isArray(recs) && recs.length > 0;
-    ddMxCache[domain] = { valid, checkedMs: nowMs };
-    fs.mkdirSync(path.dirname(MX_CACHE_FILE), { recursive: true });
-    fs.writeFileSync(MX_CACHE_FILE, JSON.stringify(ddMxCache, null, 2), 'utf8');
+    persist({ valid, checkedMs: nowMs });
     return valid;
   } catch (err) {
-    if (['ENOTFOUND', 'ENODATA', 'NXDOMAIN'].includes(String(err?.code || ''))) {
-      ddMxCache[domain] = { valid: false, checkedMs: nowMs };
-      try { fs.mkdirSync(path.dirname(MX_CACHE_FILE), { recursive: true }); fs.writeFileSync(MX_CACHE_FILE, JSON.stringify(ddMxCache, null, 2), 'utf8'); } catch {}
+    const code = String(err?.code || '');
+    if (DOH_FALLBACK_DNS_CODES.has(code)) {
+      const doh = await resolveMxViaDoH(domain, fetchImpl);
+      if (doh.status === 'OK') {
+        persist({ valid: doh.valid, checkedMs: nowMs, via: 'doh' });
+        return doh.valid;
+      }
+      if (doh.status === 'NXDOMAIN') {
+        persist({ valid: false, checkedMs: nowMs, code: 'NXDOMAIN', via: 'doh' });
+        return false;
+      }
+      return false;
+    }
+    if (['ENOTFOUND', 'ENODATA', 'NXDOMAIN'].includes(code)) {
+      persist({ valid: false, checkedMs: nowMs, code });
     }
     return false;
   }
@@ -545,6 +598,7 @@ async function main() {
     console.warn('⚠️ [Due Diligence Engine] EMAIL_PASSWORD not found in environment/secrets.');
   } else {
     try {
+      // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
       const testTransporter = nodemailer.createTransport({
         service: 'gmail',
         pool: true,
@@ -1086,9 +1140,11 @@ async function main() {
   console.log(`Summary: ${newPendingHarvested} New Pending, ${sentUnderContractCount} Under-Contract, ${sentWarranty11mCount} 11-Mo Warranty, ${sentPriceDropCount} Price-Drop, ${sentMicroTriggerCount} Micro-Trigger, ${sentB2bPartnersCount} B2B, ${sentLendersCount} Lenders, ${sentOpenSmsCount} OpenSMS.`);
 }
 
-main().catch(async (err) => {
-  releaseLock();
-  console.error('⚠️ [Due Diligence Engine] Engine completed with warning:', err.message);
-  process.exit(0);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
+  main().catch(async (err) => {
+    releaseLock();
+    console.error('⚠️ [Due Diligence Engine] Engine completed with warning:', err.message);
+    process.exit(0);
+  });
+}
 

@@ -47,6 +47,7 @@ async function verifySmtp() {
   }
 
   try {
+    // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
     const transporter = nodemailer.createTransport({
       service: 'gmail',
       auth: { user, pass }

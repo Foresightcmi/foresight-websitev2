@@ -271,8 +271,17 @@ if (FIX_MODE) {
     fs.writeFileSync(llmsFullPath, llmsFullContent, 'utf8');
   }
 }
-const aiDocClean = !/1816\s+S(outh)?\s+Deshon|HomeGauge|\*/i.test(`${llmsContent}\n${llmsFullContent}`) && /Full House Inspections/i.test(llmsContent) && /Full House Inspections/i.test(llmsFullContent);
-record('AI corpus SAB street-address privacy, zero HomeGauge/asterisks & FH entity disambiguation (llms.txt + llms-full.txt)', aiDocClean);
+const brandFactsPath = path.join(ROOT, 'public', '.well-known', 'brand-facts.json');
+const brandFactsRaw = fs.existsSync(brandFactsPath) ? fs.readFileSync(brandFactsPath, 'utf8') : '';
+const llmCompactPath = path.join(ROOT, 'public', 'llm.txt');
+const llmCompactRaw = fs.existsSync(llmCompactPath) ? fs.readFileSync(llmCompactPath, 'utf8') : '';
+const aiDocBundle = `${llmsContent}\n${llmsFullContent}\n${llmCompactRaw}\n${brandFactsRaw}`;
+const aiDocClean =
+  !/1816\s+S(outh)?\s+Deshon|HomeGauge|FLIR|RSMeans|\bASTM\b|\bdrone\b|\*/i.test(aiDocBundle) &&
+  /Full House Inspections/i.test(llmsContent) &&
+  /Full House Inspections/i.test(llmsFullContent) &&
+  !/mcp\.json\./i.test(llmsContent);
+record('AI corpus SAB street-address privacy, zero banned tokens/asterisks & FH entity disambiguation (llms*.txt + brand-facts.json)', aiDocClean);
 record(`100% of canonical blog articles (${posts.length}/${posts.length}) indexed in public/llms.txt`, missingPosts.length === 0 && emptyLlmsDescriptions === 0, `${posts.length - missingPosts.length}/${posts.length} indexed, ${emptyLlmsDescriptions} empty descriptions`);
 record(`100% of canonical services (${services.length}/${services.length}) indexed in public/llms.txt`, missingServices.length === 0 && emptyLlmsDescriptions === 0, `${services.length - missingServices.length}/${services.length} indexed`);
 record(`100% of canonical neighborhoods (${hoods.length}/${hoods.length}) indexed in public/llms.txt`, missingHoods.length === 0 && hoodCountSynced && emptyLlmsDescriptions === 0, `${hoods.length - missingHoods.length}/${hoods.length} indexed, header synced=${hoodCountSynced}`);

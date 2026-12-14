@@ -233,6 +233,7 @@ export async function main(argv = process.argv.slice(2)) {
 }
 
 async function sendBatch({ batch, state, stateFile, user, pass }) {
+  // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = nodemailer.createTransport({ host: 'smtp.gmail.com', port: 465, secure: true, auth: { user, pass } });
   let sent = 0;
   for (const item of batch) {

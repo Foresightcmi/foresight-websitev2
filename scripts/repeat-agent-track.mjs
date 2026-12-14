@@ -136,6 +136,7 @@ async function main() {
     const user = env('EMAIL_USER') || 'inspect@foresightcmi.com'; // ggignore
     const pass = env('EMAIL_PASSWORD'); // ggignore
     if (pass && remainingQuota24h > 0) {
+      // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
       const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
       const ledger = seedLedgerFromQueue(readJson(LEDGER, { byKey: {} }), readJson(QUEUE, []));
       try {

@@ -18,19 +18,26 @@ const CALL_QUOTE_SEGMENTS = [
 
 export default function StickyCallBar() {
   const pathname = usePathname() || '';
+  if (pathname === '/quote' || pathname === '/quote/') {
+    return null;
+  }
+
   const isCallQuotePage = CALL_QUOTE_SEGMENTS.some((seg) => pathname.includes(seg));
+  const callSourceLabel = isCallQuotePage ? 'sticky_call_quote_primary' : 'sticky_mobile_bar';
 
   return (
     <div className="sticky-call-bar">
       <a
         href="tel:678-480-2110"
+        data-tracked-tel="true"
+        data-call-source={callSourceLabel}
         aria-label="Call (678) 480-2110 — Foresight Home Inspections"
         className="sticky-call-btn sticky-call-btn--call"
         onClick={() => {
-          if (typeof window !== 'undefined' && window.gtag) {
+          if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
             window.gtag('event', 'phone_call_click', {
               event_category: 'conversion',
-              event_label: isCallQuotePage ? 'sticky_call_quote_primary' : 'sticky_mobile_bar',
+              event_label: callSourceLabel,
               value: 1,
             });
           }
@@ -66,10 +73,11 @@ export default function StickyCallBar() {
           href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
           target="_blank"
           rel="noopener noreferrer"
+          data-tracked-schedule="true"
           aria-label="Book Online 24/7 — Foresight Home Inspections"
           className="sticky-call-btn sticky-call-btn--schedule"
           onClick={() => {
-            if (typeof window !== 'undefined' && window.gtag) {
+            if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
               window.gtag('event', 'schedule_click', {
                 event_category: 'conversion',
                 event_label: 'sticky_mobile_bar',

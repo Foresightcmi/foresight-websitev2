@@ -23,7 +23,7 @@ const SERVICE_MAP = {
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
-      'Aerial camera aerial roof scanning for high or steep roofs',
+      '4K aerial roof scanning for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -39,7 +39,7 @@ const SERVICE_MAP = {
     included: [
       'Two certified inspectors on site for 2x diagnostic thoroughness with zero solo-inspector fatigue',
       'Infrared thermal imaging and moisture meter diagnostics included free',
-      'Aerial camera aerial roof scanning for high or steep roofs',
+      '4K aerial roof scanning for high or steep roofs',
       'Up to $35,000 in combined warranty protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)',
       'Free Utilities Plus VIP utility setup concierge ($150 value)'
     ]
@@ -237,7 +237,7 @@ const SERVICE_MAP = {
     metaDescription: '4.8★ Commercial property inspections and Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
     description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access.',
     included: [
-      'compliant Property Condition Assessment (PCA) & Baseline Report',
+      'Commercial Property Condition Assessment (PCA) & Baseline Report',
       'Evaluation of commercial roof membranes, rooftop HVAC package units, and 3-phase electrical switchgear',
       'Immediate life-safety repair vs. 1-to-5 year capital replacement reserve cost tables',
       'ADA Title III accessibility compliance checklist and building envelope moisture diagnostics',
@@ -364,7 +364,7 @@ export default async function ServiceHubPage({ params }) {
   const complexFanOutFaq = canonicalService === 'commercial-property-inspection'
     ? {
         q: 'What is included in commercial real estate due diligence inspection services across Georgia, and how fast do SBA buyers receive capital reserve tables?',
-        a: 'Our (commercial building assessment) reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal aerial, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
+        a: 'Our commercial building assessment reports cover retail storefronts, office suites, medical buildings, warehouses, and multi-family properties across 20 Metro Atlanta counties. Two certified inspectors led by Certified Master Inspector Christopher Boykin inspect flat TPO and EPDM roofs by thermal aerial, 3-phase electrical gear, rooftop HVAC units, plumbing, and ADA access. You get immediate repair and 1-to-5 year reserve tables within 24 to 48 hours; call (678) 480-2110 for a quote.'
       }
     : canonicalService === '11-month-warranty-inspection'
     ? {
@@ -488,6 +488,24 @@ export default async function ServiceHubPage({ params }) {
     }))
   };
 
+  const isQuoteByPhone = serviceData.price === 'Call for Quote';
+  const featuredSlugs = new Set([
+    'atlanta', 'alpharetta', 'marietta', 'decatur', 'sandy-springs', 'roswell',
+    'johns-creek', 'smyrna', 'lawrenceville', 'dunwoody', 'kennesaw', 'lithonia'
+  ]);
+  const getCitySlug = (city) => city.Slug || city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const featuredCities = cities.filter((city) => featuredSlugs.has(getCitySlug(city)));
+  const remainingCities = cities.filter((city) => !featuredSlugs.has(getCitySlug(city)));
+  const pseoServices = [
+    'radon-testing', 'termite-inspection', 'sewer-scope-inspection',
+    'new-construction-inspection', 'pool-inspection', 'pre-listing-inspection',
+    'mold-testing', 'buyer-inspection', '11-month-warranty-inspection',
+    'commercial-property-inspection', 'pre-drywall-inspection'
+  ];
+  const getCityHref = (citySlug) => pseoServices.includes(canonicalService)
+    ? `/services/${canonicalService}/${citySlug}`
+    : `/service-areas/${citySlug}`;
+
   return (
     <>
       <script
@@ -505,46 +523,68 @@ export default async function ServiceHubPage({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
 
-      <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
-        <div className="container" style={{ maxWidth: '900px' }}>
-          <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.2)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', marginBottom: '1.25rem' }}>
-            Specialized Inspection Service
+      <section className="service-hero">
+        <div className="container" style={{ maxWidth: '880px' }}>
+          <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.16)', color: 'var(--color-gold)', border: '1px solid rgba(212, 175, 55, 0.45)', marginBottom: '1.1rem' }}>
+            Metro Atlanta Certified Inspection Service
           </span>
-          <h1 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: '1.25rem', lineHeight: 1.2 }}>
+          <h1 style={{ fontSize: 'clamp(1.9rem, 4vw, 2.9rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: '1rem', lineHeight: 1.18 }}>
             {serviceData.name} in Metro Atlanta
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#E2E8F0', lineHeight: 1.7, maxWidth: '750px', margin: '0 auto 2rem' }}>
-            {serviceData.headline}. {serviceData.price === 'Call for Quote' ? <>Call <strong style={{ color: 'var(--color-gold)' }}>(678) 480-2110</strong> for a custom quote.</> : <>Transparent pricing starting at <strong style={{ color: 'var(--color-gold)' }}>{serviceData.price.replace(/^From\s+/i, '')}</strong>.</>}
+          <p style={{ fontSize: '1.08rem', color: '#E2E8F0', lineHeight: 1.65, maxWidth: '720px', margin: '0 auto 1.65rem' }}>
+            {serviceData.headline}. {isQuoteByPhone ? <>Call <strong style={{ color: 'var(--color-gold)' }}>(678) 480-2110</strong> for a custom quote.</> : <>Transparent pricing starting at <strong style={{ color: 'var(--color-gold)' }}>{serviceData.price.replace(/^From\s+/i, '')}</strong>.</>}
           </p>
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            {serviceData.price === 'Call for Quote' ? (
+          <div className="service-hero-ctas">
+            {isQuoteByPhone ? (
               <>
-                <a href="tel:678-480-2110" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
-                  Call (678) 480-2110 — Instant Quote
+                <a href="tel:678-480-2110" className="btn btn-gold service-hero-btn">
+                  Call (678) 480-2110 for Quote
                 </a>
                 <a
                   href={`sms:+16784802110?body=${encodeURIComponent(`Hi Christopher, I need a quote for ${serviceData.name} in Metro Atlanta.`)}`}
-                  className="btn btn-outline-light"
-                  style={{ padding: '0.9rem 2rem' }}
+                  className="btn btn-outline-light service-hero-btn"
                 >
-                  Text Us for Quote
+                  Text Us for a Quote
                 </a>
               </>
             ) : (
               <>
-                <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
-                  Schedule {serviceData.name}
-                </a>
-                <Link href="/quote" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem' }}>
-                  Calculate Instant Fee
+                <Link prefetch={false} href="/quote" className="btn btn-gold service-hero-btn">
+                  Get Instant Quote ({serviceData.price})
                 </Link>
+                <a
+                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-outline-light service-hero-btn"
+                >
+                  Schedule Online 24/7
+                </a>
               </>
             )}
+          </div>
+          <div>
+            {isQuoteByPhone ? (
+              <Link prefetch={false} href="/quote" className="service-hero-sublink">
+                Bundling with a full home inspection? Get an instant home quote &rarr;
+              </Link>
+            ) : (
+              <a href="tel:678-480-2110" className="service-hero-sublink">
+                Questions before booking? Call (678) 480-2110
+              </a>
+            )}
+          </div>
+          <div className="service-hero-trust">
+            <span>4.8/5 Google Rating (53 Reviews)</span>
+            <span aria-hidden="true">&bull;</span>
+            <span>2 Certified Inspectors</span>
+            <span aria-hidden="true">&bull;</span>
+            <span>Under 24-Hour Digital Report</span>
           </div>
         </div>
       </section>
 
-      {/* ── AEO / GEO DIRECT ANSWER & HARD-NUMBER EVIDENCE BOX (AI Overviews & LLM Scraping) ── */}
+      {/* ── AEO / GEO DIRECT ANSWER SUMMARY BOX (AI Overviews & LLM Scraping) ── */}
       <section style={{ background: '#F8FAFC', padding: '2rem 0', borderBottom: '1px solid #E2E8F0' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
           <div style={{ background: '#FFFFFF', border: '1px solid #CBD5E1', borderLeft: '5px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
@@ -564,7 +604,7 @@ export default async function ServiceHubPage({ params }) {
               ) : canonicalService === 'mold-testing' ? (
                 <>Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call <strong>(678) 480-2110</strong> for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
-                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors follow to review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
+                <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and ADA access, with capital reserve tables delivered in 24 to 48 hours.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
                 <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a townhome. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
               ) : canonicalService === 'pre-drywall-inspection' ? (
@@ -582,13 +622,13 @@ export default async function ServiceHubPage({ params }) {
             <p style={{ fontSize: '0.86rem', color: '#475569', margin: '0 0 0.85rem 0', paddingLeft: '0.75rem', borderLeft: '3px solid #CBD5E1' }}>
               Clear photo documentation before your Georgia deadline closes turns repair guesswork into concrete numbers you can act on.
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #F1F5F9', fontSize: '0.85rem', color: '#475569' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(175px, 1fr))', gap: '0.75rem', paddingTop: '0.85rem', borderTop: '1px solid #E2E8F0', fontSize: '0.85rem', color: '#475569' }}>
               <div><strong>Lead Credential:</strong> Certified Master Inspector® (CMI)</div>
-              <div><strong>Deployment:</strong> 2 Certified Inspectors (100% of jobs)</div>
-              <div><strong>• Coverage:</strong> Dedicated Structural + Mechanical Pair</div>
-              <div><strong>Turnaround:</strong> Under 24 Hours (Same-Day Evening Avg.)</div>
-              <div><strong>★ Rating:</strong> 4.8/5.0 (53+ Verified 5-Star Reviews)</div>
-              <div><strong>Protection:</strong> $35,000 Warranty / Guarantee ($0 Deductible)</div>
+              <div><strong>Inspection Team:</strong> 2 Certified Inspectors (100% of jobs)</div>
+              <div><strong>Coverage:</strong> Dedicated Structural + Mechanical Pair</div>
+              <div><strong>Turnaround:</strong> Under 24 Hours (Same-Day Avg.)</div>
+              <div><strong>Google Rating:</strong> 4.8/5.0 (53 Verified Reviews)</div>
+              <div><strong>Protection:</strong> Up to $35,000 ($0 Deductible)</div>
             </div>
           </div>
         </div>
@@ -605,9 +645,9 @@ export default async function ServiceHubPage({ params }) {
             </p>
 
             {canonicalService === 'new-construction-inspection' && (
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', background: '#0F172A', color: '#FFFFFF', padding: '1.5rem', borderRadius: 'var(--radius-md)', marginBottom: '2rem', border: '1px solid rgba(212,175,55,0.3)' }}>
+              <div className="service-cert-banner">
                 <Image src="/images/internachi_new_construction_inspector.webp" alt="InterNACHI Certified New Construction Inspector" width={140} height={95} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
-                <div>
+                <div style={{ flex: 1, minWidth: '220px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified New Construction Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Christopher Boykin holds specialized certification for phased residential builds, ensuring pre-pour foundation assessments, pre-drywall framing diagnostics, and pre-closing builder warranty inspections meet strict national structural standards.
@@ -644,9 +684,9 @@ export default async function ServiceHubPage({ params }) {
             )}
 
             {canonicalService === 'mold-testing' && (
-              <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', background: '#0F172A', color: '#FFFFFF', padding: '1.5rem', borderRadius: 'var(--radius-md)', marginBottom: '2rem', border: '1px solid rgba(52,211,153,0.3)' }}>
+              <div className="service-cert-banner" style={{ borderColor: 'rgba(52,211,153,0.3)' }}>
                 <Image src="/images/internachi_moisture_intrusion_inspector.webp" alt="InterNACHI Certified Moisture Intrusion Inspector" width={90} height={90} style={{ height: '90px', width: 'auto', objectFit: 'contain' }} />
-                <div>
+                <div style={{ flex: 1, minWidth: '220px' }}>
                   <h3 style={{ color: '#34d399', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified Moisture Intrusion Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
                     Certified building envelope and moisture science diagnostics. We pinpoint active condensation points, plumbing seepage, and crawlspace relative humidity to identify mold breeding grounds before taking calibrated indoor air spore trap samples.
@@ -659,38 +699,56 @@ export default async function ServiceHubPage({ params }) {
               <StrComplianceChecklist />
             )}
 
-            <div style={{ background: '#F8FAFC', padding: '2rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-gold)' }}>
-              <h3 style={{ fontSize: '1.2rem', color: '#0F172A', fontWeight: 700, marginBottom: '1rem' }}>
-                What&apos;s Included in Every Evaluation:
-              </h3>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                {serviceData.included.map((item, idx) => (
-                  <li key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem', color: '#334155', fontSize: '1rem' }}>
-                    <span style={{ color: 'var(--color-gold)', fontWeight: 'bold' }}>✓</span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <div className="service-overview-grid">
+              <div style={{ background: '#F8FAFC', padding: '1.75rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0', borderLeft: '4px solid var(--color-gold)' }}>
+                <h3 style={{ fontSize: '1.18rem', color: '#0F172A', fontWeight: 700, marginBottom: '1rem' }}>
+                  What&apos;s Included in Every Evaluation
+                </h3>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
+                  {serviceData.included.map((item, idx) => (
+                    <li key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem', color: '#334155', fontSize: '0.96rem', lineHeight: 1.55 }}>
+                      <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
 
-            <div style={{ marginTop: '2rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '1rem' }}>
-              <div style={{ background: '#0F172A', color: '#FFFFFF', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(212,175,55,0.35)' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Foresight 2-Inspector Team</div>
-                <p style={{ margin: 0, fontSize: '0.92rem', color: '#E2E8F0', lineHeight: 1.55 }}>
-                  Two certified inspectors divide structural and mechanical checks in parallel with calibrated infrared thermal scans and 4K aerial roof views included.
-                </p>
-              </div>
-              <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
-                <div style={{ fontSize: '0.8rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Typical Solo Inspector</div>
-                <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.55 }}>
-                  One inspector covers every system alone, often charging extra fees for thermal cameras or skipping steep roof elevations without aerial imaging.
-                </p>
-              </div>
-              <div style={{ background: '#F8FAFC', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #E2E8F0' }}>
-                <div style={{ fontSize: '0.8rem', color: '#0F172A', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>Fee &amp; Turnaround</div>
-                <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.55 }}>
-                  {serviceData.price === 'Call for Quote' ? 'Call (678) 480-2110 for Quote' : `${serviceData.price} starting rate`} • Interactive digital report within 24 hours.
-                </p>
+              <div className="service-action-card">
+                <div>
+                  <span style={{ fontSize: '0.76rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                    {isQuoteByPhone ? 'Custom Property Quote' : 'Transparent Starting Rate'}
+                  </span>
+                  <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#FFFFFF', margin: '0.35rem 0 0.5rem', lineHeight: 1.2 }}>
+                    {serviceData.price}
+                  </div>
+                  <p style={{ margin: 0, fontSize: '0.92rem', color: '#CBD5E1', lineHeight: 1.55 }}>
+                    {isQuoteByPhone
+                      ? 'Book standalone or bundle alongside a full residential home inspection. Same-day digital report within 24 hours.'
+                      : 'Includes two certified inspectors, calibrated infrared thermal scans, 4K aerial roof views, and up to $35,000 in protection.'}
+                  </p>
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                  {isQuoteByPhone ? (
+                    <>
+                      <a href="tel:678-480-2110" className="btn btn-gold" style={{ width: '100%', minHeight: '48px' }}>
+                        Call (678) 480-2110 for Quote
+                      </a>
+                      <Link prefetch={false} href="/quote" className="service-hero-sublink" style={{ fontSize: '0.88rem' }}>
+                        Or price a full home inspection &rarr;
+                      </Link>
+                    </>
+                  ) : (
+                    <>
+                      <Link prefetch={false} href="/quote" className="btn btn-gold" style={{ width: '100%', minHeight: '48px' }}>
+                        Calculate Instant Fee
+                      </Link>
+                      <a href="tel:678-480-2110" className="service-hero-sublink" style={{ fontSize: '0.88rem' }}>
+                        Call (678) 480-2110 to book by phone
+                      </a>
+                    </>
+                  )}
+                </div>
               </div>
             </div>
 
@@ -762,22 +820,15 @@ export default async function ServiceHubPage({ params }) {
           </div>
           <div>
             {activeFaqs.map((faq, i) => (
-              <details
-                key={i}
-                style={{
-                  border: '1px solid #E2E8F0',
-                  borderRadius: 'var(--radius-md)',
-                  marginBottom: '1rem',
-                  padding: '1.25rem 1.5rem',
-                  background: '#F8FAFC',
-                }}
-              >
-                <summary style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem', color: '#0F172A' }}>
+              <details key={i} className="faq-item" style={{ background: '#F8FAFC' }}>
+                <summary style={{ color: '#0F172A', minHeight: '48px' }}>
                   {faq.q}
                 </summary>
-                <p style={{ marginTop: '0.85rem', marginBottom: 0, lineHeight: 1.7, color: '#334155', fontSize: '0.975rem' }}>
-                  {faq.a}
-                </p>
+                <div className="faq-answer">
+                  <p style={{ margin: 0, lineHeight: 1.7, color: '#334155', fontSize: '0.975rem' }}>
+                    {faq.a}
+                  </p>
+                </div>
               </details>
             ))}
           </div>
@@ -785,64 +836,48 @@ export default async function ServiceHubPage({ params }) {
       </section>
 
       {/* 87 City Silo Directory Grid */}
-      <section className="section" style={{ background: '#F8FAFC', padding: '4.5rem 0' }}>
+      <section className="section" style={{ background: '#F8FAFC', padding: '4rem 0' }}>
         <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-            <h2 style={{ fontSize: '2.25rem', color: '#0F172A', fontWeight: 800, marginBottom: '0.75rem' }}>
+          <div style={{ textAlign: 'center', marginBottom: '2.25rem' }}>
+            <h2 style={{ fontSize: '2.1rem', color: '#0F172A', fontWeight: 800, marginBottom: '0.65rem' }}>
               {serviceData.name} Service Coverage by City
             </h2>
-            <p style={{ color: '#64748B', fontSize: '1.05rem', maxWidth: '700px', margin: '0 auto' }}>
-              Select your local municipality to view localized soil risks, local infrastructure notes, and dedicated scheduling options.
+            <p style={{ color: '#475569', fontSize: '1.02rem', maxWidth: '680px', margin: '0 auto' }}>
+              Select your city for local soil risks, municipal notes, and scheduling across all {cities.length} Metro Atlanta communities.
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '1rem' }}>
-            {cities.map((city) => {
-              const citySlug = city.Slug || city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
-              const cityName = city['City Name'];
-              const pseoServices = [
-                'radon-testing',
-                'termite-inspection',
-                'sewer-scope-inspection',
-                'new-construction-inspection',
-                'pool-inspection',
-                'pre-listing-inspection',
-                'mold-testing',
-                'buyer-inspection',
-                '11-month-warranty-inspection',
-                'commercial-property-inspection',
-                'pre-drywall-inspection'
-              ];
-              const href = pseoServices.includes(canonicalService)
-                ? `/services/${canonicalService}/${citySlug}`
-                : `/service-areas/${citySlug}`;
-
+          <div className="service-city-grid">
+            {featuredCities.map((city) => {
+              const citySlug = getCitySlug(city);
               return (
-                <Link
-                  key={citySlug}
-                  href={href}
-                  prefetch={false}
-                  style={{
-                    background: '#FFFFFF',
-                    borderRadius: 'var(--radius-sm)',
-                    padding: '1rem 1.25rem',
-                    border: '1px solid #E2E8F0',
-                    textDecoration: 'none',
-                    color: '#0F172A',
-                    fontWeight: 600,
-                    fontSize: '0.95rem',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    transition: 'border-color 0.2s, transform 0.2s'
-                  }}
-                >
-                  <span>{cityName}</span>
-                  <span style={{ color: 'var(--color-red)', fontSize: '0.85rem' }}>&rarr;</span>
+                <Link key={citySlug} href={getCityHref(citySlug)} prefetch={false} className="service-city-link">
+                  <span>{city['City Name']}</span>
+                  <span style={{ color: 'var(--color-red)', fontSize: '0.85rem' }} aria-hidden="true">&rarr;</span>
                 </Link>
               );
             })}
           </div>
+
+          {remainingCities.length > 0 && (
+            <details className="service-cities-more">
+              <summary className="service-cities-summary">
+                <span>View All {cities.length} Metro Atlanta Cities ({remainingCities.length} More)</span>
+                <span aria-hidden="true">&#9662;</span>
+              </summary>
+              <div className="service-city-grid">
+                {remainingCities.map((city) => {
+                  const citySlug = getCitySlug(city);
+                  return (
+                    <Link key={citySlug} href={getCityHref(citySlug)} prefetch={false} className="service-city-link">
+                      <span>{city['City Name']}</span>
+                      <span style={{ color: 'var(--color-red)', fontSize: '0.85rem' }} aria-hidden="true">&rarr;</span>
+                    </Link>
+                  );
+                })}
+              </div>
+            </details>
+          )}
 
           <div
             aria-label="Authority and Calculator Hubs"
@@ -863,14 +898,14 @@ export default async function ServiceHubPage({ params }) {
                 Explore Regional Codes, Defect Guides &amp; Lifespan Tools
               </h2>
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: '1rem' }}>
               <Link href="/service-areas/counties" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
                 <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>20 Metro Atlanta Counties &rarr;</strong>
                 <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Local county building codes, radon zones &amp; municipal guides</span>
               </Link>
               <Link href="/defects" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
                 <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>Red-Flag Defect Guides &rarr;</strong>
-                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Polybutylene, synthetic stucco, FPE panels &amp; crawlspace rot</span>
+                <span style={{ fontSize: '0.88rem', color: '#CBD5E1' }}>Polybutylene pipes, aluminum wiring, FPE panels &amp; crawlspace moisture</span>
               </Link>
               <Link href="/compare" prefetch={false} style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.16)', borderRadius: 'var(--radius-sm)', padding: '1rem 1.15rem', textDecoration: 'none', color: '#FFFFFF' }}>
                 <strong style={{ display: 'block', color: 'var(--color-gold)', marginBottom: '0.25rem' }}>Inspector Comparisons &rarr;</strong>

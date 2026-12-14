@@ -939,7 +939,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
 
         ws.send(JSON.stringify({
           setup: {
-            model: data.model || "models/gemini-3.1-flash-live-preview",
+            model: data.model || "models/gemini-4-live",
             generationConfig: {
               responseModalities: ["AUDIO"],
               speechConfig: {

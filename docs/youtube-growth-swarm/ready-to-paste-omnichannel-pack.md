@@ -117,7 +117,7 @@ Check any showing red flag free at https://www.fhinspectionsatl.com/homebuyer-re
 ## 4. LinkedIn Personal & Company Authority Post (Realtor & Buyer Network)
 
 ```text
-What protects a Metro Atlanta buyer's earnest money faster during a 5-day Georgia due diligence window: a 90-page PDF delivered three days late, or documented repair leverage delivered the same evening?
+What protects a Metro Atlanta buyer's earnest money faster during a 5-day Georgia due diligence window: a 90-page PDF delivered three days late, or documented repair use delivered the same evening?
 
 In our field evaluations across 20 Metro Atlanta counties, the most expensive post-closing surprises rarely announce themselves during a 20-minute showing:
 1. Reused 1950s–1980s clay or cast-iron sewer laterals hidden under renovated bungalows in Brookhaven, Decatur, and Intown Atlanta ($3,500 to $12,500+ excavation).

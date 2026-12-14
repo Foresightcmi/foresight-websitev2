@@ -703,7 +703,7 @@ function generateWarrantyDossierHtml(client) {
         <span class="check-icon">✓</span>
         <div>
           <div class="deliv-title">Optional Itemized Repair Estimate Report ($99)</div>
-          <div class="deliv-desc">Detailed contractor-grade pricing estimate for every identified defect, providing the exact financial leverage you need when negotiating builder repairs.</div>
+          <div class="deliv-desc">Detailed contractor-grade pricing estimate for every identified defect, providing the exact repair credit documentation you need when negotiating builder repairs.</div>
         </div>
       </div>
 

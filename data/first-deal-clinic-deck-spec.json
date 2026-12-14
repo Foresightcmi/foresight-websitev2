@@ -1,0 +1,87 @@
+{
+  "brand_profile": "foresight",
+  "style_pocket": "architectural_digest",
+  "title": "Surviving Your First Georgia Due Diligence Walkthrough",
+  "brand_footer": "FORESIGHT HOME INSPECTIONS · (678) 480-2110 · FHINSPECTIONSATL.COM/FIRST-DEAL",
+  "slides": [
+    {
+      "kicker": "GEORGIA DUE DILIGENCE CLINIC",
+      "title": "Surviving Your First",
+      "title_italic": "Georgia Walkthrough",
+      "subtitle": "A zero-pitch 35-minute field workshop for newly licensed Metro Atlanta agents.",
+      "image_url": "C:/Users/fores/.gemini/antigravity/scratch/foresight-website/public/images/two-inspectors-electrical-panel-inspection.jpg",
+      "caption": "01 · TWO CERTIFIED INSPECTORS IN PARALLEL",
+      "data_source": "Foresight Home Inspections Field Clinic (Dec 2026)"
+    },
+    {
+      "kicker": "PRE-INSPECTION BUYER FRAMING",
+      "title": "Keep Your Buyer Calm",
+      "title_italic": "Before Day One",
+      "subtitle": "Three plain sentences the evening before stop routine upkeep items from stalling closing.",
+      "points": [
+        "Explain beforehand that every solid house still shows normal maintenance items.",
+        "Focus buyer attention on safety, structure, roof, water intrusion, and major mechanicals.",
+        "Active SUPRA eKEY access protects your schedule across 87 Metro Atlanta cities."
+      ],
+      "image_url": "C:/Users/fores/.gemini/antigravity/scratch/foresight-website/public/images/luxury-home.jpg",
+      "caption": "02 · CALM WALKTHROUGH COACHING",
+      "data_source": "Metro Atlanta Buyer Coaching Workflow (2026)"
+    },
+    {
+      "kicker": "LOCAL METRO ATLANTA RECEIPTS",
+      "title": "Real Findings From",
+      "title_italic": "267 Local Homes",
+      "subtitle": "Separate routine cosmetic paint from system repairs backed by regional contractor cost data.",
+      "metrics": [
+        { "value": "267", "label": "Metro Atlanta Reports Analyzed" },
+        { "value": "$2,632-$8,399", "label": "Average Report Repair Range" },
+        { "value": "5-10 Days", "label": "Typical Georgia Due Diligence" }
+      ],
+      "image_url": "C:/Users/fores/.gemini/antigravity/scratch/foresight-website/public/images/roof-1.png",
+      "caption": "03 · ROOF & ENVELOPE NEGOTIATION TELEMETRY",
+      "data_source": "Foresight Anonymized Metro Atlanta Report Vault (Oct-Dec 2026)"
+    },
+    {
+      "kicker": "INCLUDED FIELD DIAGNOSTICS",
+      "title": "See Behind Paint",
+      "title_italic": "With Thermal & Aerial",
+      "subtitle": "Calibrated infrared thermal camera and 4K aerial roof scans come included at $0 upcharge.",
+      "points": [
+        "Spot hidden moisture plumes, missing insulation, and hot electrical connections early.",
+        "Inspect steep roofs safely with 4K aerial photography and full photo notes.",
+        "Foresight does not perform EIFS, synthetic stucco, or hard-coat stucco inspections."
+      ],
+      "image_url": "C:/Users/fores/.gemini/antigravity/scratch/foresight-website/public/images/thermal-1.png",
+      "caption": "04 · CALIBRATED INFRARED THERMAL DIAGNOSTICS",
+      "data_source": "Foresight Field Equipment Specification (2026)"
+    },
+    {
+      "kicker": "COMPLIANT DEAL EXECUTION",
+      "title": "From Same-Day Report",
+      "title_italic": "To Clean Closing",
+      "subtitle": "Use our Digital Repair Request Builder with your Managing Broker before deadline.",
+      "points": [
+        "Same-day interactive digital report keeps your Georgia Repair Amendment timeline safe.",
+        "Recommend licensed trade specialists evaluate flagged systems; review terms with Managing Broker.",
+        "Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400."
+      ],
+      "image_url": "C:/Users/fores/.gemini/antigravity/scratch/foresight-website/public/images/crawlspace.png",
+      "caption": "05 · CRAWLSPACE & STRUCTURAL VERIFICATION",
+      "data_source": "O.C.G.A. § 15-19-51 & Foresight Pricing Truth (2026)"
+    },
+    {
+      "kicker": "OPEN EDUCATIONAL TOOLKIT",
+      "title": "Bookmark Your Free",
+      "title_italic": "First-Deal Kit",
+      "subtitle": "Educational workshop compliant with 12 CFR 1024.14(g)(1)(vi) and GREC Rule 520-2-.03.",
+      "points": [
+        "Toolkit & 1-page handout: fhinspectionsatl.com/first-deal (Auxiliary services: Call for Quote).",
+        "Included protection: $10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee.",
+        "Questions or urgent slot: Christopher Boykin, CMI at (678) 480-2110."
+      ],
+      "image_url": "founder_portrait",
+      "caption": "06 · CHRISTOPHER BOYKIN, CMI #MICB-1082",
+      "data_source": "RESPA Section 8 & GREC Compliance (Dec 2026)"
+    }
+  ]
+}

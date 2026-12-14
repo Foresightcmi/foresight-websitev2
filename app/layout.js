@@ -701,56 +701,63 @@ export default function RootLayout({ children }) {
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `
-              document.addEventListener('click', function(e) {
-                // 1. Phone Call Clicks
-                var telLink = e.target.closest('a[href^="tel:"]');
-                if (telLink && typeof window.gtag === 'function') {
-                  var source = telLink.getAttribute('data-call-source') || window.location.pathname;
-                  window.gtag('event', 'click_to_call', {
-                    event_category: 'conversion',
-                    event_label: source,
-                    phone_number: '678-480-2110',
-                    page_path: window.location.pathname,
-                    value: 1
-                  });
-                  window.gtag('event', 'phone_call_click', {
-                    event_category: 'conversion',
-                    event_label: source,
-                    value: 1
-                  });
-                }
+              if (!window.__fhConversionTrackingBound) {
+                window.__fhConversionTrackingBound = true;
+                document.addEventListener('click', function(e) {
+                  var targetEl = e.target && typeof e.target.closest === 'function' ? e.target : (e.target && e.target.parentElement);
+                  if (!targetEl || typeof window.gtag !== 'function') return;
 
-                // 2. Schedule & Booking Clicks
-                var scheduleLink = e.target.closest('a[href*="schedulenow.homegauge.com"], a[href*="homegauge.com/schedule"], a[href*="homegauge.com/inspector"]');
-                if (scheduleLink && typeof window.gtag === 'function') {
-                  window.gtag('event', 'schedule_click', {
-                    event_category: 'conversion',
-                    event_label: scheduleLink.href,
-                    target_url: scheduleLink.href,
-                    page_path: window.location.pathname
-                  });
-                }
+                  // 1. Phone Call Clicks (single-source firing; skip links self-tracked via data-tracked-tel)
+                  var telLink = targetEl.closest('a[href^="tel:"]');
+                  if (telLink) {
+                    var trackedTel = telLink.getAttribute('data-tracked-tel');
+                    if (trackedTel === null || trackedTel === 'false') {
+                      var source = telLink.getAttribute('data-call-source') || window.location.pathname;
+                      window.gtag('event', 'phone_call_click', {
+                        event_category: 'conversion',
+                        event_label: source,
+                        phone_number: '678-480-2110',
+                        page_path: window.location.pathname,
+                        value: 1
+                      });
+                    }
+                  }
 
-                // 3. Review Link Clicks
-                var reviewLink = e.target.closest('a[href*="search.google.com/local/writereview"], a[href*="cid=7877073596469852578"]');
-                if (reviewLink && typeof window.gtag === 'function') {
-                  window.gtag('event', 'google_review_click', {
-                    event_category: 'social_proof',
-                    platform: 'google',
-                    page_path: window.location.pathname
-                  });
-                }
+                  // 2. Schedule & Booking Clicks (skip links self-tracked via data-tracked-schedule)
+                  var scheduleLink = targetEl.closest('a[href*="schedulenow.homegauge.com"], a[href*="homegauge.com/schedule"], a[href*="homegauge.com/inspector"]');
+                  if (scheduleLink) {
+                    var trackedSchedule = scheduleLink.getAttribute('data-tracked-schedule');
+                    if (trackedSchedule === null || trackedSchedule === 'false') {
+                      window.gtag('event', 'schedule_click', {
+                        event_category: 'conversion',
+                        event_label: scheduleLink.href,
+                        target_url: scheduleLink.href,
+                        page_path: window.location.pathname
+                      });
+                    }
+                  }
 
-                // 4. Google Preferred Sources Button Clicks
-                var prefLink = e.target.closest('a[href*="google.com/preferences/source"], [google-add-preferred-source-btn]');
-                if (prefLink && typeof window.gtag === 'function') {
-                  window.gtag('event', 'preferred_source_click', {
-                    event_category: 'ai_search_preference',
-                    platform: 'google_preferred_source',
-                    page_path: window.location.pathname
-                  });
-                }
-              });
+                  // 3. Review Link Clicks
+                  var reviewLink = targetEl.closest('a[href*="search.google.com/local/writereview"], a[href*="cid=7877073596469852578"]');
+                  if (reviewLink) {
+                    window.gtag('event', 'google_review_click', {
+                      event_category: 'social_proof',
+                      platform: 'google',
+                      page_path: window.location.pathname
+                    });
+                  }
+
+                  // 4. Google Preferred Sources Button Clicks
+                  var prefLink = targetEl.closest('a[href*="google.com/preferences/source"], [google-add-preferred-source-btn]');
+                  if (prefLink) {
+                    window.gtag('event', 'preferred_source_click', {
+                      event_category: 'ai_search_preference',
+                      platform: 'google_preferred_source',
+                      page_path: window.location.pathname
+                    });
+                  }
+                });
+              }
             `,
           }}
         />

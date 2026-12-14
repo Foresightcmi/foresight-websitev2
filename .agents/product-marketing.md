@@ -3,7 +3,7 @@
 > Shared positioning, audience, voice, and truth-lock reference for Foresight Home Inspections, LLC. Every marketing and social skill reads this file automatically, and it stays strictly scoped to Foresight.
 
 ## 1. Product & Service Overview
-- One-Line Positioning: Two certified Metro Atlanta inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). Every full inspection includes calibrated infrared thermal and 4K drone scans, a same-day interactive digital report, and $35,000 in zero-deductible protection.
+- One-Line Positioning: Two certified Metro Atlanta inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). Every full inspection includes calibrated infrared thermal and 4K aerial roof scans, a same-day interactive digital report, and $35,000 in zero-deductible protection.
 - Category: Residential and Commercial Property Inspection (Home inspector, GBP Store 264545). We cover 87 Metro Atlanta municipalities across 20 counties within a 50-mile radius.
 - Canonical Pricing (synced with data/truth.json):
   - Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345.
@@ -18,7 +18,7 @@
 1. Under-Contract Homebuyers (5-10 Day Georgia Due-Diligence Window):
    - Push: Buyers worry about inheriting a $1,250-$14,200+ hidden roof, electrical panel, sewer line, or crawlspace defect right after closing.
    - Pull: We send two certified inspectors on every home. One checks exterior, roof, and structure while the other checks interior, electrical, plumbing, and HVAC. You get double the focus without solo fatigue. Never claim a rigid stopwatch time window.
-   - Included Protection: Calibrated infrared thermal and 4K drone scans, same-day interactive digital report, and $35,000 combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee).
+   - Included Protection: Calibrated infrared thermal and 4K aerial roof scans, same-day interactive digital report, and $35,000 combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee).
 2. Top-Producing Buyer & Listing Realtors (Atlanta Communities, Compass, eXp, BHHS, KW; permanently excluding Ansley Real Estate):
    - Push: Agents hate waiting on slow inspectors who miss deadlines, panic buyers over cosmetic paint, or dump unreadable 90-page PDFs on the last afternoon of due diligence.
    - Pull: Active SUPRA eKEY access, calm on-site context, and our Digital Repair Request Builder for clean Georgia Repair Amendment talks. Agents can also self-book 24/7 at /quote (Sunday By Appointment Only).

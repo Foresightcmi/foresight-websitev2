@@ -408,10 +408,13 @@ export default async function CityPage({ params }) {
               {introParagraph}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '0.875rem 2.25rem', fontSize: '1.05rem', fontWeight: 700 }}>
+              <Link href={`/services/buyer-inspection/${slug}`} className="btn btn-primary" style={{ padding: '0.875rem 2.25rem', fontSize: '1.05rem', fontWeight: 700 }}>
+                {cityName} Buyer Inspection (From $345)
+              </Link>
+              <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}>
                 Schedule Your Inspection
               </a>
-              <Link href="/quote" className="btn btn-outline" style={{ padding: '0.875rem 2.25rem', fontSize: '1.05rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
+              <Link href="/quote" className="btn btn-outline" style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
                 Get Instant Quote
               </Link>
             </div>

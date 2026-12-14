@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import dynamic from 'next/dynamic';
 import { captureBrowserFirstTouch } from '../../lib/agentAttribution';
 
@@ -174,22 +174,38 @@ export default function QuoteClient({ showValueComparison = true }) {
   };
 
   const { total, isCustom } = calculateTotal();
+  const hasUserInteractedRef = useRef(false);
+  const hasFiredQuoteEventRef = useRef(false);
+  const [interactionTick, setInteractionTick] = useState(0);
+
+  const fireQuoteCalculatedEvent = () => {
+    if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
+      window.gtag('event', 'quote_calculated', {
+        event_category: 'quote_calculator',
+        value: typeof total === 'number' ? total : 0,
+        currency: 'USD',
+        property_type: propertyType,
+        service_type: serviceType,
+        sqft: Number(sqft) || 2000,
+      });
+      hasFiredQuoteEventRef.current = true;
+    }
+  };
+
+  const markUserInteraction = () => {
+    hasUserInteractedRef.current = true;
+    setInteractionTick((prev) => prev + 1);
+  };
 
   useEffect(() => {
+    if (!hasUserInteractedRef.current || interactionTick === 0) {
+      return undefined;
+    }
     const timer = setTimeout(() => {
-      if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-        window.gtag('event', 'quote_calculated', {
-          event_category: 'quote_calculator',
-          value: typeof total === 'number' ? total : 0,
-          currency: 'USD',
-          property_type: propertyType,
-          service_type: serviceType,
-          sqft: Number(sqft) || 2000,
-        });
-      }
-    }, 1500);
+      fireQuoteCalculatedEvent();
+    }, 800);
     return () => clearTimeout(timer);
-  }, [total, propertyType, serviceType, sqft]);
+  }, [interactionTick, total, propertyType, serviceType, sqft]);
 
   // Register Browser-Native WebMCP Tools (navigator.modelContext) for In-Browser AI Agents
   useEffect(() => {
@@ -326,10 +342,15 @@ export default function QuoteClient({ showValueComparison = true }) {
 
   const handleAddonToggle = (addon) => {
     setAddons(prev => ({ ...prev, [addon]: !prev[addon] }));
+    markUserInteraction();
   };
 
   const handleSaveVoucher = async (e) => {
     e.preventDefault();
+    if (!hasFiredQuoteEventRef.current) {
+      hasUserInteractedRef.current = true;
+      fireQuoteCalculatedEvent();
+    }
     setVoucherStatus('sending');
     const savedEstimate = isCustom ? 'Call (678) 480-2110 for Quote' : total;
     try {
@@ -395,6 +416,10 @@ export default function QuoteClient({ showValueComparison = true }) {
 
   const handleHoldSlot = async (e) => {
     e.preventDefault();
+    if (!hasFiredQuoteEventRef.current) {
+      hasUserInteractedRef.current = true;
+      fireQuoteCalculatedEvent();
+    }
     setLeadStatus('submitting');
     try {
       if (discount === 'realtor') {
@@ -499,16 +524,16 @@ export default function QuoteClient({ showValueComparison = true }) {
           })
         }}
       />
-      <section className="section bg-gray-light" style={{ paddingTop: '2.5rem', paddingBottom: '3.5rem' }}>
+      <section className="section bg-gray-light quote-calculator-section" style={{ paddingTop: '1.5rem', paddingBottom: '3.5rem' }}>
       <div className="container">
-        <div className="section-title" style={{ marginBottom: '2rem', textAlign: 'center' }}>
-          <span className="badge" style={{ backgroundColor: 'rgba(212, 175, 55, 0.15)', color: '#854d0e', border: '1px solid rgba(212, 175, 55, 0.4)', padding: '0.35rem 1rem', borderRadius: '2rem', fontWeight: 700, fontSize: '0.82rem', display: 'inline-block', marginBottom: '0.75rem' }}>
-            100% Transparent Flat-Rate Pricing &bull; Two Inspectors Included
-          </span>
-          <h1 style={{ fontSize: 'clamp(2rem, 3.8vw, 2.65rem)', fontWeight: 800, margin: '0.25rem 0 0.5rem', color: 'var(--color-dark)' }}>
+        <div className="section-title quote-hero-header" style={{ marginBottom: '1.75rem', textAlign: 'center' }}>
+          <h1 style={{ fontSize: 'clamp(1.75rem, 3.8vw, 2.65rem)', fontWeight: 800, margin: '0 0 0.6rem', color: 'var(--color-dark)', lineHeight: 1.15 }}>
             Instant Home Inspection Fee Calculator
           </h1>
-          <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0.5rem auto 0', fontSize: '1rem', lineHeight: 1.5 }}>
+          <span className="badge" style={{ backgroundColor: 'rgba(212, 175, 55, 0.15)', color: '#854d0e', border: '1px solid rgba(212, 175, 55, 0.4)', padding: '0.3rem 0.9rem', borderRadius: '2rem', fontWeight: 700, fontSize: '0.8rem', display: 'inline-block', marginBottom: '0.6rem' }}>
+            100% Transparent Flat-Rate Pricing &bull; Two Inspectors Included
+          </span>
+          <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0 auto', fontSize: '0.98rem', lineHeight: 1.5 }}>
             See your exact inspection price in about 30 seconds before you lock in a due-diligence slot. Every primary inspection includes two certified inspectors, calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection.
           </p>
         </div>
@@ -518,16 +543,18 @@ export default function QuoteClient({ showValueComparison = true }) {
             <h2 style={{ marginBottom: '2rem' }}>1. Property Type</h2>
             <div style={{ display: 'flex', gap: '1rem', marginBottom: '2rem' }}>
               <button 
+                type="button"
                 className={`btn ${propertyType === 'single-family' ? 'btn-primary' : 'btn-outline'}`}
-                style={{ flex: 1 }}
-                onClick={() => setPropertyType('single-family')}
+                style={{ flex: 1, minHeight: '44px' }}
+                onClick={() => { setPropertyType('single-family'); markUserInteraction(); }}
               >
                 Home / Townhouse
               </button>
               <button 
+                type="button"
                 className={`btn ${propertyType === 'condo' ? 'btn-primary' : 'btn-outline'}`}
-                style={{ flex: 1 }}
-                onClick={() => setPropertyType('condo')}
+                style={{ flex: 1, minHeight: '44px' }}
+                onClick={() => { setPropertyType('condo'); markUserInteraction(); }}
               >
                 Condo Unit
               </button>
@@ -540,7 +567,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 id="quote-service-type"
                 className="form-control" 
                 value={serviceType} 
-                onChange={(e) => setServiceType(e.target.value)}
+                onChange={(e) => { setServiceType(e.target.value); markUserInteraction(); }}
               >
                 <option value="buyer">Pre-Purchase Buyer Inspection (2 Inspectors)</option>
                 {propertyType === 'single-family' && <option value="new-construction">New Construction Inspection</option>}
@@ -563,7 +590,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 step="10"
                 className="form-control"
                 value={sqft}
-                onChange={(e) => setSqft(e.target.value)}
+                onChange={(e) => { setSqft(e.target.value); markUserInteraction(); }}
                 placeholder="e.g. 2000"
               />
             </div>
@@ -597,16 +624,16 @@ export default function QuoteClient({ showValueComparison = true }) {
               <>
                 <h2 style={{ marginBottom: '1.5rem' }}>4. Foundation Details</h2>
                 <div className="form-group" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer' }}>
-                    <input type="radio" name="foundation" checked={foundation === 'slab'} onChange={() => setFoundation('slab')} />
+                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', minHeight: '44px' }}>
+                    <input type="radio" name="foundation" checked={foundation === 'slab'} onChange={() => { setFoundation('slab'); markUserInteraction(); }} />
                     Slab
                   </label>
-                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer' }}>
-                    <input type="radio" name="foundation" checked={foundation === 'basement'} onChange={() => setFoundation('basement')} />
+                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', minHeight: '44px' }}>
+                    <input type="radio" name="foundation" checked={foundation === 'basement'} onChange={() => { setFoundation('basement'); markUserInteraction(); }} />
                     Unfinished/Partial Basement (+$75)
                   </label>
-                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer' }}>
-                    <input type="radio" name="foundation" checked={foundation === 'crawlspace'} onChange={() => setFoundation('crawlspace')} />
+                  <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', minHeight: '44px' }}>
+                    <input type="radio" name="foundation" checked={foundation === 'crawlspace'} onChange={() => { setFoundation('crawlspace'); markUserInteraction(); }} />
                     Unfinished Crawlspace (+$75)
                   </label>
                 </div>
@@ -621,7 +648,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   id="quote-age-tier"
                   className="form-control"
                   value={ageTier}
-                  onChange={(e) => setAgeTier(e.target.value)}
+                  onChange={(e) => { setAgeTier(e.target.value); markUserInteraction(); }}
                 >
                   <option value="under-50">Under 50 Years Old ($0 Surcharge)</option>
                   <option value="over-50">50+ Years Old (Built before ~1975) {serviceType !== 'str' && '(+ $75 Vintage Home Surcharge)'}</option>
@@ -790,6 +817,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   onChange={(e) => {
                     setDiscount(e.target.value);
                     setRealtorValidationMsg('');
+                    markUserInteraction();
                   }}
                 >
                   <option value="none">Standard Pricing ($0 Discount)</option>
@@ -1160,6 +1188,8 @@ export default function QuoteClient({ showValueComparison = true }) {
                       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.55rem' }}>
                         <a
                           href="tel:+16784802110"
+                          data-tracked-tel="true"
+                          data-call-source="quote_concierge"
                           onClick={() => {
                             if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
                               window.gtag('event', 'phone_call_click', { event_category: 'quote_concierge', value: typeof total === 'number' ? total : 345 });
@@ -1595,10 +1625,10 @@ export default function QuoteClient({ showValueComparison = true }) {
       bottom: 0,
       left: 0,
       right: 0,
-      zIndex: 99,
+      zIndex: 990,
       background: 'var(--color-black)',
       borderTop: '2px solid var(--color-red)',
-      padding: '0.75rem 1rem',
+      padding: '0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom, 0px)) 1rem',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'space-between',
@@ -1613,11 +1643,26 @@ export default function QuoteClient({ showValueComparison = true }) {
       <a 
         href="#quote-request-form" 
         className="btn btn-primary" 
-        style={{ padding: '0.6rem 1.25rem', fontSize: '0.9rem', fontWeight: 700 }}
+        style={{ padding: '0.6rem 1.25rem', fontSize: '0.9rem', fontWeight: 700, minHeight: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
       >
         Book / Request Online
       </a>
     </div>
+
+    <style dangerouslySetInnerHTML={{ __html: `
+      @media (max-width: 768px) {
+        .quote-calculator-section {
+          padding-top: 0.5rem !important;
+          padding-bottom: 5.5rem !important;
+        }
+        .quote-hero-header {
+          margin-bottom: 1.25rem !important;
+        }
+        .quote-hero-header h1 {
+          font-size: 1.65rem !important;
+        }
+      }
+    ` }} />
 
     {showValueComparison && <ValueComparison />}
     </>

@@ -456,7 +456,8 @@ export default async function CountyPage({ params }) {
                         <td style={{ padding: '0.55rem 0.75rem', color: '#0f172a' }}>{fmtMoney(c.medianHomeValue)}</td>
                         <td style={{ padding: '0.55rem 0.75rem', color: '#475569' }}>{fmtPct(c.pctBuiltBefore1980)}</td>
                         <td style={{ padding: '0.55rem 0.75rem', whiteSpace: 'nowrap' }}>
-                          <Link href={`/services/buyer-inspection/${c.slug}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none', marginRight: '0.75rem' }}>Buyer Inspection</Link>
+                          <Link href={`/services/buyer-inspection/${c.slug}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none', marginRight: '0.75rem' }}>{c.city} Buyer Inspection</Link>
+                          <Link href={`/services/commercial-property-inspection/${c.slug}`} style={{ color: '#0f172a', fontWeight: 600, textDecoration: 'none', marginRight: '0.75rem' }}>Commercial PCA</Link>
                           <Link href={`/service-areas/${c.slug}`} style={{ color: '#334155', fontWeight: 600, textDecoration: 'underline' }}>City Guide</Link>
                         </td>
                       </tr>
@@ -503,6 +504,8 @@ export default async function CountyPage({ params }) {
           <div style={{ background: '#ffffff', padding: '1.25rem 1.5rem', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', marginBottom: '2.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.65rem', alignItems: 'center', justifyContent: 'space-between' }}>
             <strong style={{ fontSize: '0.95rem', color: '#0f172a' }}>{county.name} Buyer Tools &amp; Hubs:</strong>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem' }}>
+              <Link href="/services/termite-inspection" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Georgia WDO &amp; Termite Inspection</Link>
+              <Link href="/services/commercial-property-inspection" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Commercial Property Inspection</Link>
               <Link href="/service-areas/counties" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>All 20 Counties</Link>
               <Link href="/home-system-lifespan-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>System Lifespan Calculator</Link>
               <Link href="/repair-credit-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Repair Credit Calculator</Link>

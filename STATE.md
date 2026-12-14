@@ -1,8 +1,18 @@
 # STATE.md — Foresight Home Inspections (`foresight-website`)
-**Last Updated**: 2026-12-04T21:35:00Z (`2026-12-04` `4:35 PM ET`)
+**Last Updated**: 2026-12-13T17:15:00Z (`2026-12-13` `12:15 PM ET`)
 **Active Branch**: `main`
 
-## 0. Completed Milestones (`2026-12-04` — Live Geo CDN Fix, 20-County 58-Neighborhood Expansion, Scrubbed Field Telemetry & GSC Intent Healing)
+## 0. Completed Milestones (`2026-12-13` — DoH MX Fallback, Voice Live Upgrade, Telemetry Hardening, Freeze-Safe Additive Linking & Mirror Parity)
+- **Outbound Pipeline DoH MX Fallback (`scripts/autonomous-due-diligence-engine.mjs`, `scripts/new-construction-outreach.mjs`)**:
+  - Added HTTPS DNS-over-HTTPS fallback (`cloudflare-dns.com/dns-query`, secondary `dns.google/resolve`, 4s timeout) whenever local UDP `dns.resolveMx` fails with `EREFUSED`, `ETIMEOUT`, `ETIMEDOUT`, `ECONNREFUSED`, or `ESERVFAIL`, unblocking Metro Atlanta brokerages (`gmail.com`, `kw.com`, `compass.com`, `cbrealty.com`, `atlantafinehomes.com`).
+- **Voice Live Model & Catalog Hygiene (`lib/gemini-model-resolver.mjs`, `app/api/voice/token/route.js`, `app/components/VoiceAgentModal.js`)**:
+  - Removed deprecated legacy Gemini 4 tier from metered candidate matching, returned dynamically resolved `models/gemini-4-live` (`gemini-3.8-live` fallback) from `/api/voice/token`, and replaced the `models/gemini-3.1-flash-live-preview` fallback in `VoiceAgentModal.js`.
+- **Telemetry & Mirror Parity (`.agents/skills/traffic-intelligence/scripts/google_connectors.py`, `GEMINI.md`, `AGENTS.md`)**:
+  - Raised GSC `max_rows` from `50000` to `150000` and added 2-attempt `httpx.ConnectError` retry across GSC/GA4 requests; restored exact UTF-8 no-BOM parity between `GEMINI.md` and `AGENTS.md`.
+- **Core-Update-Freeze Safe Additive Internal Linking (Zero `<title>` / `<h1>` Edits While `FREEZE_LOCKED`)**:
+  - Added direct buyer-inspection hero CTA on `/service-areas/[city]` (including `/service-areas/fairburn` -> `/services/buyer-inspection/fairburn`), consolidated WDO/termite spoke anchors onto `/services/termite-inspection`, and added contextual internal links to `/services/buyer-inspection/acworth` and `/services/commercial-property-inspection/*` across `/services` and `/service-areas/counties/[county]`.
+
+## 1. Completed Milestones (`2026-12-04` — Live Geo CDN Fix, 20-County 58-Neighborhood Expansion, Scrubbed Field Telemetry & GSC Intent Healing)
 - **Live Geo-Personalization & Lowercase Base64 Redirect Rescue (`app/api/geo/route.js`, `next.config.mjs`, `GeoTrustBanner.js`, `GeoCityClientUpdater.js`)**:
   - Overrode `next.config.mjs` catch-all `CDN-Cache-Control`/`Vercel-CDN-Cache-Control` (`public, s-maxage=31536000`) on `/api/geo` with `private, no-store` + `Vary: x-vercel-ip-country-region, x-vercel-ip-city`, eliminating the stale `"Roanoke, VA"` global cache leak.
   - Added lowercase Base64 service prefix 301 redirects for all 11 services (rescuing `/services/bmv3lwnvbn` 404s) while preserving mixed-case rules and zero root middleware.

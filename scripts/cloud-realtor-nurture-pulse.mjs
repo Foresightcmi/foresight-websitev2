@@ -199,6 +199,7 @@ async function main() {
     return;
   }
 
+  // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = nodemailer.createTransport({
     host: 'smtp.gmail.com',
     port: 465,

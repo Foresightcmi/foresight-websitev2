@@ -101,15 +101,15 @@ export default function QuotePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema).replace(/</g, '\\u003c') }}
       />
-      <section style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.25)', padding: '1rem 1.5rem' }}>
+      <QuoteClient />
+      <section style={{ background: '#0B1120', borderTop: '1px solid rgba(212, 175, 55, 0.25)', borderBottom: '1px solid rgba(212, 175, 55, 0.18)', padding: '1.5rem 1.5rem' }}>
         <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
           <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.95rem', lineHeight: 1.55, color: '#E2E8F0' }}>
             Buying in Metro Atlanta shouldn&apos;t come with surprise inspection fees. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) prices single-family inspections From $345, condos From $295, Pre-Drywall From $275, and Final New Construction From $400 across 87 cities. You get two certified inspectors led by Christopher Boykin, CMI (#MICB-1082), with calibrated infrared thermal scans and $35,000 combined protection. Call (678) 480-2110 for specialty add-on quotes.
           </p>
         </div>
       </section>
-      <QuoteClient />
-      <section style={{ background: '#0F172A', color: '#F8FAFC', padding: '3.5rem 1.5rem', borderTop: '1px solid rgba(212, 175, 55, 0.25)' }}>
+      <section style={{ background: '#0F172A', color: '#F8FAFC', padding: '3rem 1.5rem 3.5rem' }}>
         <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.25rem' }}>
             <div>

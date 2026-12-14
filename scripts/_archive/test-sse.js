@@ -7,7 +7,7 @@ async function testGeminiStream() {
     return;
   }
   
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:streamGenerateContent?alt=sse&key=${apiKey}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:streamGenerateContent?alt=sse&key=${apiKey}`;
   
   const contents = [
     { role: 'user', parts: [{ text: 'Write a haiku about home inspections.' }] }

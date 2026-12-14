@@ -2,7 +2,7 @@ const fs = require('fs');
 
 async function testGeminiStreamNewline() {
   const apiKey = process.env.GEMINI_API_KEY;
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:streamGenerateContent?alt=sse&key=${apiKey}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-4-hydrogen:streamGenerateContent?alt=sse&key=${apiKey}`;
   
   const contents = [
     { role: 'user', parts: [{ text: 'Say "hello\nworld" with a newline in the middle.' }] }

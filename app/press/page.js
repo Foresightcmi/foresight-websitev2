@@ -3,7 +3,9 @@ import PressClient from './PressClient';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta Building Science Expert',
+  title: {
+    absolute: 'Press & Media Kit | Christopher Boykin CMI | Atlanta GA',
+  },
   description: 'Media room for Christopher Boykin, CMI and founder of Foresight Home Inspections. On-record commentary on Georgia building science and due diligence.',
   keywords: [
     'Christopher Boykin CMI press kit',
@@ -17,7 +19,7 @@ export const metadata = {
     canonical: `${SITE_URL}/press`,
   },
   openGraph: {
-    title: 'Press & Media Center | Christopher Boykin CMI | Foresight Home Inspections',
+    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta GA',
     description: 'Expert commentary, on-record quotes, and media resources on Georgia building science, real estate contracts, and home safety.',
     url: `${SITE_URL}/press`,
     type: 'website',
@@ -32,7 +34,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta Building Science Expert',
+    title: 'Press & Media Kit | Christopher Boykin CMI | Atlanta GA',
     description: 'Media room for Christopher Boykin, CMI and founder of Foresight Home Inspections. On-record commentary on Georgia building science and due diligence.',
     images: [`${SITE_URL}/images/Christopher_Boykin.jpg`],
   },

@@ -200,6 +200,7 @@ async function run(cfg, queue, dryRun = false, forceWindow = false) {
   let remainingEmailQuota = govAllow ? Math.max(0, max24hCap - crossSent24h) : 0;
   const cool = readJson(COOLDOWN, {});
   const emailOk = remainingEmailQuota > 0 && !(cool.cooldownUntil && new Date(cool.cooldownUntil) > now);
+  // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = emailOk && pass ? nodemailer.createTransport({ service: 'gmail', auth: { user, pass } }) : null;
   const sent = [];
   for (const { entry, kind } of dueActions(queue, now, suppressed(), canceledIndex, ledger).slice(0, MAX_AUTO_BATCH)) {

@@ -11,6 +11,8 @@ export default function BackgroundAudioPlayer() {
 
   const audioRef = useRef(null);
   const pausedByConciergeRef = useRef(false);
+  const hasUserStartedRef = useRef(false);
+  const wasPlayingBeforeHideRef = useRef(false);
   const fadeTimerRef = useRef(null);
 
   // Target ambient volume (luxurious background presence without overwhelming speech)
@@ -45,74 +47,7 @@ export default function BackgroundAudioPlayer() {
     }, stepDuration);
   }, []);
 
-  // Safe Play helper
-  const startPlayback = useCallback(() => {
-    const audio = audioRef.current;
-    if (!audio) return;
-
-    // Do not play on concierge or admin routes
-    if (typeof window !== 'undefined' && window.location.pathname.startsWith('/concierge')) {
-      return;
-    }
-
-    if (!audio.src || audio.src === window.location.href) {
-      audio.src = '/audio/foresight-anthem.mp3';
-    }
-
-    audio.volume = 0.04;
-    const playPromise = audio.play();
-    if (playPromise !== undefined) {
-      playPromise
-        .then(() => {
-          setIsPlaying(true);
-          fadeVolume(0.04, TARGET_VOLUME, 450);
-        })
-        .catch((err) => {
-          // Browser Autoplay Policy blocked unmuted playback without user gesture
-          console.log('ℹ️ Ambient theme waiting for first user interaction:', err?.name || 'AutoplayPolicy');
-          setupFirstGestureTrigger();
-        });
-    }
-  }, [fadeVolume]);
-
-  // Fallback: Autoplay as soon as visitor clicks, taps, or presses a key (valid Web Audio activation gestures)
-  const setupFirstGestureTrigger = useCallback(() => {
-    const gestureEvents = ['click', 'touchstart', 'pointerdown', 'keydown'];
-
-    const handleFirstGesture = () => {
-      gestureEvents.forEach((evt) => window.removeEventListener(evt, handleFirstGesture));
-
-      const isDismissedCheck = sessionStorage.getItem('foresight_bg_audio_dismissed') === 'true';
-      const isPausedCheck = sessionStorage.getItem('foresight_bg_audio_paused') === 'true';
-      const isConciergeActive = pausedByConciergeRef.current || (typeof window !== 'undefined' && window.location.pathname.startsWith('/concierge'));
-
-      if (!isDismissedCheck && !isPausedCheck && !isConciergeActive) {
-        const audio = audioRef.current;
-        if (audio && audio.paused) {
-          if (!audio.src || audio.src === window.location.href) {
-            audio.src = '/audio/foresight-anthem.mp3';
-          }
-          audio.volume = 0.04;
-          audio.play()
-            .then(() => {
-              setIsPlaying(true);
-              fadeVolume(0.04, TARGET_VOLUME, 450);
-            })
-            .catch(() => {});
-        }
-      }
-    };
-
-    gestureEvents.forEach((evt) => {
-      window.addEventListener(evt, handleFirstGesture, { once: true, passive: true });
-    });
-
-    return () => {
-      gestureEvents.forEach((evt) => window.removeEventListener(evt, handleFirstGesture));
-    };
-  }, [fadeVolume]);
-
-  // Main lifecycle & Concierge Coordination
+  // Main lifecycle & Concierge Coordination (opt-in only: audio never autoplays on passive page clicks)
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
@@ -128,16 +63,7 @@ export default function BackgroundAudioPlayer() {
     audio.loop = true;
     audio.preload = 'none';
 
-    // 1. Wait for first valid user activation gesture before setting audio.src (prevents 2.45 MB MP3 download during initial page load / Lighthouse)
-    const userManuallyPaused = sessionStorage.getItem('foresight_bg_audio_paused') === 'true';
-    const isConciergeRoute = window.location.pathname.startsWith('/concierge');
-
-    let cleanupGestures = null;
-    if (!userManuallyPaused && !isConciergeRoute) {
-      cleanupGestures = setupFirstGestureTrigger();
-    }
-
-    // 2. CONCIERGE INTEGRATION: Instant pause when concierge opens or activates
+    // 1. CONCIERGE INTEGRATION: Instant pause when concierge opens or activates
     const handlePauseBgMusic = () => {
       if (audio && !audio.paused) {
         pausedByConciergeRef.current = true;
@@ -145,17 +71,15 @@ export default function BackgroundAudioPlayer() {
           audio.pause();
           setIsPlaying(false);
         });
-      } else {
-        pausedByConciergeRef.current = true;
       }
     };
 
-    // 3. CONCIERGE INTEGRATION: Smooth resume when concierge closes
+    // 2. CONCIERGE INTEGRATION: Smooth resume when concierge closes (only if user started playback)
     const handleResumeBgMusic = () => {
       const isStillPaused = sessionStorage.getItem('foresight_bg_audio_paused') === 'true';
       const onConcierge = window.location.pathname.startsWith('/concierge');
 
-      if (pausedByConciergeRef.current && !isStillPaused && !onConcierge && audio && audio.paused) {
+      if (hasUserStartedRef.current && pausedByConciergeRef.current && !isStillPaused && !onConcierge && audio && audio.paused && audio.src) {
         pausedByConciergeRef.current = false;
         audio.volume = 0.04;
         audio.play()
@@ -187,18 +111,20 @@ export default function BackgroundAudioPlayer() {
       }
     };
 
-    // 5. Page Visibility: pause when tab is minimized or switched, resume when returning
+    // 4. Page Visibility: pause when tab is minimized or switched, resume only if user had playback running
     const handleVisibilityChange = () => {
       if (document.hidden) {
         if (audio && !audio.paused) {
+          wasPlayingBeforeHideRef.current = true;
           audio.pause();
           setIsPlaying(false);
         }
-      } else {
+      } else if (wasPlayingBeforeHideRef.current) {
+        wasPlayingBeforeHideRef.current = false;
         const isManuallyPaused = sessionStorage.getItem('foresight_bg_audio_paused') === 'true';
         const isDismissedNow = sessionStorage.getItem('foresight_bg_audio_dismissed') === 'true';
         const onConciergeNow = window.location.pathname.startsWith('/concierge');
-        if (!isManuallyPaused && !isDismissedNow && !onConciergeNow && !pausedByConciergeRef.current) {
+        if (hasUserStartedRef.current && !isManuallyPaused && !isDismissedNow && !onConciergeNow && !pausedByConciergeRef.current && audio.src) {
           audio.play().then(() => setIsPlaying(true)).catch(() => {});
         }
       }
@@ -208,7 +134,6 @@ export default function BackgroundAudioPlayer() {
     document.addEventListener('visibilitychange', handleVisibilityChange);
 
     return () => {
-      if (cleanupGestures) cleanupGestures();
       window.removeEventListener('foresight_pause_bg_music', handlePauseBgMusic);
       window.removeEventListener('open_foresight_live_consultation', handlePauseBgMusic);
       window.removeEventListener('foresight_resume_bg_music', handleResumeBgMusic);
@@ -216,7 +141,7 @@ export default function BackgroundAudioPlayer() {
       document.removeEventListener('visibilitychange', handleVisibilityChange);
       if (fadeTimerRef.current) clearInterval(fadeTimerRef.current);
     };
-  }, [fadeVolume, setupFirstGestureTrigger]);
+  }, [fadeVolume]);
 
   // Route protection: If navigated to /concierge, mute immediately
   useEffect(() => {
@@ -227,8 +152,8 @@ export default function BackgroundAudioPlayer() {
         setIsPlaying(false);
         pausedByConciergeRef.current = true;
       }
-    } else if (pausedByConciergeRef.current) {
-      // Navigated back from concierge
+    } else if (hasUserStartedRef.current && pausedByConciergeRef.current) {
+      // Navigated back from concierge after user had started audio
       const userPaused = sessionStorage.getItem('foresight_bg_audio_paused') === 'true';
       if (!userPaused && audio && audio.paused && audio.src) {
         pausedByConciergeRef.current = false;
@@ -243,7 +168,7 @@ export default function BackgroundAudioPlayer() {
     }
   }, [pathname, fadeVolume]);
 
-  // User Interactive Controls
+  // User Interactive Controls (explicit toggle click only)
   const togglePlay = () => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -251,9 +176,12 @@ export default function BackgroundAudioPlayer() {
     if (isPlaying) {
       audio.pause();
       setIsPlaying(false);
+      hasUserStartedRef.current = false;
+      wasPlayingBeforeHideRef.current = false;
       pausedByConciergeRef.current = false;
       sessionStorage.setItem('foresight_bg_audio_paused', 'true');
     } else {
+      hasUserStartedRef.current = true;
       pausedByConciergeRef.current = false;
       sessionStorage.setItem('foresight_bg_audio_paused', 'false');
       if (!audio.src || audio.src === window.location.href) {
@@ -266,6 +194,7 @@ export default function BackgroundAudioPlayer() {
           fadeVolume(0.04, TARGET_VOLUME, 400);
         })
         .catch((err) => {
+          hasUserStartedRef.current = false;
           console.warn('Audio play interrupted:', err);
         });
     }
@@ -285,6 +214,8 @@ export default function BackgroundAudioPlayer() {
     if (audio) {
       audio.pause();
     }
+    hasUserStartedRef.current = false;
+    wasPlayingBeforeHideRef.current = false;
     setIsPlaying(false);
     setIsDismissed(true);
     sessionStorage.setItem('foresight_bg_audio_dismissed', 'true');
@@ -311,6 +242,8 @@ export default function BackgroundAudioPlayer() {
 
       <div
         className="foresight-bg-music-pill"
+        role="region"
+        aria-label="Foresight Anthem Audio Player"
         style={{
           position: 'fixed',
           bottom: '24px',
@@ -318,7 +251,8 @@ export default function BackgroundAudioPlayer() {
           zIndex: 9985,
           display: 'inline-flex',
           alignItems: 'center',
-          gap: '8px',
+          gap: '2px',
+          minHeight: '44px',
           background: 'rgba(15, 23, 42, 0.94)',
           backdropFilter: 'blur(14px)',
           WebkitBackdropFilter: 'blur(14px)',
@@ -327,54 +261,76 @@ export default function BackgroundAudioPlayer() {
             ? '0 10px 30px -5px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.35)'
             : '0 8px 20px -4px rgba(0, 0, 0, 0.45)',
           borderRadius: '9999px',
-          padding: '6px 12px 6px 10px',
+          padding: '2px 4px 2px 6px',
           color: '#ffffff',
-          cursor: 'pointer',
           transition: 'all 0.25s cubic-bezier(0.16, 1, 0.3, 1)',
           userSelect: 'none',
           fontFamily: 'inherit',
           fontSize: '0.82rem',
         }}
-        onClick={togglePlay}
-        title={isPlaying ? 'Pause Foresight Theme' : 'Play Foresight Theme'}
       >
-        {/* Play / Animated Equalizer Icon */}
-        <div
+        <button
+          type="button"
+          onClick={togglePlay}
+          aria-pressed={isPlaying}
+          aria-label={isPlaying ? 'Pause Foresight Theme' : 'Play Foresight Theme'}
+          title={isPlaying ? 'Pause Foresight Theme' : 'Play Foresight Theme'}
           style={{
-            width: '28px',
-            height: '28px',
-            borderRadius: '50%',
-            background: isPlaying ? 'linear-gradient(135deg, #d4af37, #f3e5ab)' : 'rgba(255, 255, 255, 0.12)',
-            color: isPlaying ? '#0f172a' : '#cbd5e1',
-            display: 'flex',
+            display: 'inline-flex',
             alignItems: 'center',
-            justifyContent: 'center',
-            flexShrink: 0,
-            transition: 'background 0.2s ease',
+            gap: '8px',
+            minHeight: '44px',
+            minWidth: '44px',
+            padding: '4px 8px 4px 4px',
+            background: 'transparent',
+            border: 'none',
+            borderRadius: '9999px',
+            color: 'inherit',
+            cursor: 'pointer',
+            textAlign: 'left',
+            fontFamily: 'inherit',
+            fontSize: 'inherit',
           }}
         >
-          {isPlaying ? (
-            <div style={{ display: 'flex', alignItems: 'center', gap: '2px', height: '12px' }}>
-              <span className="eq-bar eq-bar-1" />
-              <span className="eq-bar eq-bar-2" />
-              <span className="eq-bar eq-bar-3" />
-            </div>
-          ) : (
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style={{ marginLeft: '1px' }}>
-              <path d="M8 5v14l11-7z" />
-            </svg>
-          )}
-        </div>
+          {/* Play / Animated Equalizer Icon */}
+          <span
+            aria-hidden="true"
+            style={{
+              width: '28px',
+              height: '28px',
+              borderRadius: '50%',
+              background: isPlaying ? 'linear-gradient(135deg, #d4af37, #f3e5ab)' : 'rgba(255, 255, 255, 0.12)',
+              color: isPlaying ? '#0f172a' : '#cbd5e1',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
+              transition: 'background 0.2s ease',
+            }}
+          >
+            {isPlaying ? (
+              <span style={{ display: 'flex', alignItems: 'center', gap: '2px', height: '12px' }}>
+                <span className="eq-bar eq-bar-1" />
+                <span className="eq-bar eq-bar-2" />
+                <span className="eq-bar eq-bar-3" />
+              </span>
+            ) : (
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style={{ marginLeft: '1px' }}>
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            )}
+          </span>
 
-        {/* Text Status */}
-        <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.15, paddingRight: '4px' }}>
-          <span style={{ fontWeight: 700, fontSize: '0.8rem', color: isPlaying ? '#f8fafc' : '#cbd5e1' }}>
-            {isPlaying ? 'Foresight Anthem' : 'Play Anthem'}
+          {/* Text Status */}
+          <span style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.15, paddingRight: '2px' }}>
+            <span style={{ fontWeight: 700, fontSize: '0.8rem', color: isPlaying ? '#f8fafc' : '#cbd5e1' }}>
+              {isPlaying ? 'Foresight Anthem' : 'Play Anthem'}
+            </span>
+            <span style={{ fontSize: '0.67rem', color: isPlaying ? 'var(--color-gold, #d4af37)' : '#94a3b8' }}>
+              {isPlaying ? 'Official Theme Song' : 'Tap to Listen'}
+            </span>
           </span>
-          <span style={{ fontSize: '0.67rem', color: isPlaying ? 'var(--color-gold, #d4af37)' : '#94a3b8' }}>
-            {isPlaying ? 'Official Theme Song' : 'Tap to Listen'}
-          </span>
-        </div>
+        </button>
 
         {/* Mute Button (When playing) */}
         {isPlaying && (
@@ -387,12 +343,17 @@ export default function BackgroundAudioPlayer() {
               background: 'transparent',
               border: 'none',
               color: isMuted ? '#ef4444' : '#cbd5e1',
-              padding: '2px 4px',
+              width: '44px',
+              height: '44px',
+              minWidth: '44px',
+              minHeight: '44px',
+              padding: 0,
+              borderRadius: '50%',
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              opacity: 0.85,
+              opacity: 0.9,
               transition: 'opacity 0.2s ease',
             }}
           >
@@ -418,15 +379,19 @@ export default function BackgroundAudioPlayer() {
             background: 'transparent',
             border: 'none',
             color: '#94a3b8',
-            padding: '2px 4px',
-            marginLeft: '2px',
+            width: '44px',
+            height: '44px',
+            minWidth: '44px',
+            minHeight: '44px',
+            padding: 0,
+            borderRadius: '50%',
             cursor: 'pointer',
-            fontSize: '0.85rem',
+            fontSize: '1.1rem',
             lineHeight: 1,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            opacity: 0.8,
+            opacity: 0.85,
             transition: 'color 0.2s ease',
           }}
           onMouseEnter={(e) => (e.currentTarget.style.color = '#ffffff')}
@@ -461,11 +426,12 @@ export default function BackgroundAudioPlayer() {
 
         @media (max-width: 768px) {
           .foresight-bg-music-pill {
-            bottom: 68px !important;
-            left: 10px !important;
-            padding: 5px 8px 5px 8px !important;
-            font-size: 0.72rem !important;
-            max-width: 155px !important;
+            bottom: calc(98px + env(safe-area-inset-bottom, 0px)) !important;
+            left: 12px !important;
+            min-height: 44px !important;
+            padding: 2px 4px 2px 6px !important;
+            font-size: 0.75rem !important;
+            max-width: calc(100vw - 24px) !important;
           }
           .foresight-bg-music-pill span {
             white-space: nowrap;

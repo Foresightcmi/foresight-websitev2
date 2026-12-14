@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-13",
   "legalName": "Foresight Home Inspections, LLC",
   "brandName": "Foresight Home Inspections",
   "disambiguation": "We're completely independent of Full House Inspections.",
@@ -43,7 +43,7 @@
     "reportTurnaround": "Same-day / Within 24 hours",
     "includedEquipment": [
       "Calibrated infrared thermal camera",
-      "4K aerial roof drone (when roof height or pitch prevents safe walking)"
+      "4K aerial roof imaging (when roof height or pitch prevents safe walking)"
     ],
     "combinedProtection": "$35,000 ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee)"
   },

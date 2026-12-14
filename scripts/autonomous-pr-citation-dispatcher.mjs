@@ -82,6 +82,7 @@ export async function runAutonomousPrCitationDispatch({ dryRun = !process.argv.i
   if (!pass || !allowSend || fs.existsSync(LOCK_PATH)) return { dryRun: false, inWindow, eligibleCount: candidates.length, sentCount: 0 };
 
   fs.writeFileSync(LOCK_PATH, String(process.pid), 'utf8');
+  // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = nodemailer.createTransport({ service: 'gmail', auth: { user, pass } });
   let sentCount = 0;
   try {

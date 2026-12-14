@@ -4,7 +4,6 @@ import dynamic from 'next/dynamic';
 import { preload } from 'react-dom';
 import ProcessSteps from './components/ProcessSteps';
 import LatestPosts from './components/LatestPosts';
-import VslTriggerButton from './components/VslTriggerButton';
 
 const HomeVideoPlayer = dynamic(() => import('./components/HomeVideoPlayer'));
 const NewsletterSignup = dynamic(() => import('./components/NewsletterSignup'));
@@ -207,37 +206,48 @@ export default function Home() {
           </p>
 
           <div className="hero-cta-group">
-            <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '1.05rem 2.25rem', fontSize: '1.05rem', fontWeight: 800, borderRadius: 'var(--radius-md)', boxShadow: '0 6px 25px rgba(212, 175, 55, 0.45)' }}>
-              Schedule Inspection Now
-            </a>
-            <Link prefetch={false} href="/quote" className="btn btn-outline" style={{ padding: '1.05rem 2rem', fontSize: '1.02rem', fontWeight: 700, borderRadius: 'var(--radius-md)', background: 'rgba(15, 23, 42, 0.65)', border: '1px solid rgba(255, 255, 255, 0.28)', color: '#FFFFFF', backdropFilter: 'blur(8px)' }}>
-              Instant Fee Calculator
+            <Link prefetch={false} href="/quote" className="btn btn-gold hero-cta-primary">
+              Get Instant Quote
             </Link>
-            <a href="tel:678-480-2110" className="btn btn-outline" style={{ padding: '1.05rem 1.85rem', fontSize: '1.02rem', fontWeight: 700, borderRadius: 'var(--radius-md)', background: 'rgba(15, 23, 42, 0.78)', border: '1px solid rgba(212, 175, 55, 0.55)', color: 'var(--color-gold)', backdropFilter: 'blur(8px)' }}>
+            <a href="tel:678-480-2110" className="btn btn-outline-light hero-cta-secondary">
               Call (678) 480-2110
             </a>
-            <VslTriggerButton />
           </div>
 
-          <div style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem', color: '#E2E8F0', fontSize: '0.92rem', flexWrap: 'wrap' }}>
-            <span style={{ color: 'var(--color-gold)', letterSpacing: '2px' }}>★★★★★</span>
+          <div className="hero-sub-links">
+            <a
+              href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-text-link"
+            >
+              Schedule Online 24/7 &rarr;
+            </a>
+            <span className="hero-link-sep" aria-hidden="true">&bull;</span>
+            <a href="#field-video" className="hero-text-link">
+              Watch 60-Sec Field Video
+            </a>
+          </div>
+
+          <div className="hero-trust-row">
             <a
               href="https://g.page/r/CaK5MZOz_FBtEBM/review"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ color: '#E2E8F0', textDecoration: 'underline', textUnderlineOffset: '3px', fontWeight: 600 }}
+              className="hero-trust-rating"
             >
-              4.8/5 Rating &bull; 53 Verified Google Reviews
+              <span style={{ color: 'var(--color-gold)', letterSpacing: '2px' }} aria-hidden="true">★★★★★</span>
+              <span>4.8/5 Rating &bull; 53 Verified Google Reviews</span>
             </a>
-          </div>
-
-          <div style={{ display: 'inline-block', background: 'rgba(52, 211, 153, 0.1)', border: '1px solid rgba(52, 211, 153, 0.3)', color: '#34d399', padding: '0.45rem 1.25rem', borderRadius: '2rem', fontSize: '0.88rem', fontWeight: 600, marginBottom: '2rem', backdropFilter: 'blur(4px)' }}>
-            ✓ Includes Free Utilities Plus Concierge Setup ($150 Value)
+            <span className="hero-link-sep" aria-hidden="true">&bull;</span>
+            <span className="hero-trust-perk">
+              ✓ Free Utilities Plus Concierge ($150 Value)
+            </span>
           </div>
 
           <div className="hero-credentials-container">
             <div className="hero-credentials-eyebrow">
-              <span>★ Board-Certified Master Accreditations ★</span>
+              <span>Board-Certified Master Accreditations</span>
             </div>
 
             <div className="hero-credentials-dock">
@@ -286,64 +296,67 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Golden Accent Divider */}
-              <div className="hero-credentials-divider" />
+              {/* SECONDARY TIER: Specialized Diagnostic Certifications (Collapsed by Default) */}
+              <details className="hero-secondary-certs">
+                <summary className="hero-secondary-certs-summary">
+                  <span>View 4 Specialized InterNACHI® Diagnostic Certifications</span>
+                  <span className="hero-secondary-certs-chevron" aria-hidden="true" />
+                </summary>
+                <div className="hero-credentials-secondary-row">
+                  {/* Infrared Certified - High Contrast White Text */}
+                  <div className="hero-cred-subcard">
+                    <Image
+                      src="/images/infrared-certified-white-text.webp"
+                      alt="InterNACHI Infrared Certified Inspector"
+                      width={130}
+                      height={130}
+                      sizes="(max-width: 768px) 95px, 120px"
+                      className="hero-cred-img-secondary"
+                    />
+                    <span className="hero-cred-sublabel">Infrared Thermal Diagnostic</span>
+                  </div>
 
-              {/* SECONDARY TIER: Specialized Diagnostic Certifications */}
-              <div className="hero-credentials-secondary-row">
-                {/* Infrared Certified - High Contrast White Text */}
-                <div className="hero-cred-subcard">
-                  <Image
-                    src="/images/infrared-certified-white-text.webp"
-                    alt="InterNACHI Infrared Certified Inspector"
-                    width={130}
-                    height={130}
-                    sizes="(max-width: 768px) 95px, 120px"
-                    className="hero-cred-img-secondary"
-                  />
-                  <span className="hero-cred-sublabel">Infrared Thermal Diagnostic</span>
-                </div>
+                  {/* Moisture Intrusion Specialist */}
+                  <div className="hero-cred-subcard">
+                    <Image
+                      src="/images/internachi_moisture_intrusion_inspector.webp"
+                      alt="InterNACHI Certified Moisture Intrusion Inspector"
+                      width={125}
+                      height={125}
+                      sizes="(max-width: 768px) 90px, 115px"
+                      className="hero-cred-img-secondary"
+                    />
+                    <span className="hero-cred-sublabel">Moisture Intrusion Specialist</span>
+                  </div>
 
-                {/* Moisture Intrusion Specialist */}
-                <div className="hero-cred-subcard">
-                  <Image
-                    src="/images/internachi_moisture_intrusion_inspector.webp"
-                    alt="InterNACHI Certified Moisture Intrusion Inspector"
-                    width={125}
-                    height={125}
-                    sizes="(max-width: 768px) 90px, 115px"
-                    className="hero-cred-img-secondary"
-                  />
-                  <span className="hero-cred-sublabel">Moisture Intrusion Specialist</span>
-                </div>
+                  {/* New Construction Inspector */}
+                  <div className="hero-cred-subcard">
+                    <Image
+                      src="/images/internachi_new_construction_inspector.webp"
+                      alt="InterNACHI Certified New Construction Inspector"
+                      width={145}
+                      height={100}
+                      sizes="(max-width: 768px) 100px, 130px"
+                      className="hero-cred-img-secondary"
+                      style={{ height: '90px', width: 'auto' }}
+                    />
+                    <span className="hero-cred-sublabel">New Construction Certified</span>
+                  </div>
 
-                {/* New Construction Inspector */}
-                <div className="hero-cred-subcard">
-                  <Image
-                    src="/images/internachi_new_construction_inspector.webp"
-                    alt="InterNACHI Certified New Construction Inspector"
-                    width={145}
-                    height={100}
-                    sizes="(max-width: 768px) 100px, 130px"
-                    className="hero-cred-img-secondary"
-                    style={{ height: '90px', width: 'auto' }}
-                  />
-                  <span className="hero-cred-sublabel">New Construction Certified</span>
+                  {/* 11th Month Warranty Inspector */}
+                  <div className="hero-cred-subcard">
+                    <Image
+                      src="/images/11-month-warranty-white-text.webp"
+                      alt="InterNACHI Certified 11th Month Warranty Inspector"
+                      width={130}
+                      height={130}
+                      sizes="(max-width: 768px) 95px, 120px"
+                      className="hero-cred-img-secondary"
+                    />
+                    <span className="hero-cred-sublabel">11-Month Warranty Inspector</span>
+                  </div>
                 </div>
-
-                {/* 11th Month Warranty Inspector */}
-                <div className="hero-cred-subcard">
-                  <Image
-                    src="/images/11-month-warranty-white-text.webp"
-                    alt="InterNACHI Certified 11th Month Warranty Inspector"
-                    width={130}
-                    height={130}
-                    sizes="(max-width: 768px) 95px, 120px"
-                    className="hero-cred-img-secondary"
-                  />
-                  <span className="hero-cred-sublabel">11-Month Warranty Inspector</span>
-                </div>
-              </div>
+              </details>
             </div>
           </div>
         </div>
@@ -566,7 +579,7 @@ export default function Home() {
           </div>
 
           {/* ── FREE BENEFITS ($0 EXTRA CHARGE) & 5 FREE SELF-SERVE TOOLS SPOTLIGHT ── */}
-          <div style={{ marginTop: '2.5rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem', alignItems: 'stretch' }}>
+          <div style={{ marginTop: '2.5rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '1.5rem', alignItems: 'stretch' }}>
             {/* 6 Free Included Inspection Benefits ($0 Extra Charge) */}
             <div style={{ background: '#0F172A', color: '#FFFFFF', borderRadius: 'var(--radius-lg)', padding: '2rem', border: '1px solid #1E293B', borderTop: '4px solid var(--color-gold)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
               <div>
@@ -680,7 +693,7 @@ export default function Home() {
       </section>
 
       {/* VIDEO SHOWCASE SECTION (Home Systems Commercial & Field Proof) */}
-      <section className="section bg-dark text-white" style={{ padding: '4.5rem 0', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
+      <section id="field-video" className="section bg-dark text-white" style={{ padding: '4.5rem 0', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
         <div className="container">
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ background: 'rgba(211,47,47,0.2)', color: 'var(--color-red-light)', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
@@ -694,7 +707,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div style={{ maxWidth: '980px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2.5rem', alignItems: 'center' }}>
+          <div style={{ maxWidth: '980px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', alignItems: 'center' }}>
             {/* 9:16 Video Player Container */}
             <HomeVideoPlayer />
 
@@ -1238,7 +1251,7 @@ export default function Home() {
           </div>
 
           {/* Pillar 2: InterNACHI $25,000 Honor Guarantee */}
-          <div style={{ background: 'linear-gradient(145deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.95))', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: 'var(--radius-lg)', padding: '2.5rem', backdropFilter: 'blur(8px)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2.5rem', alignItems: 'center' }}>
+          <div style={{ background: 'linear-gradient(145deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.95))', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: 'var(--radius-lg)', padding: '2.5rem', backdropFilter: 'blur(8px)', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '2.5rem', alignItems: 'center' }}>
             <div style={{ textAlign: 'center' }}>
               <Image
                 src="/images/internachi_honor_guarantee_badge.webp"

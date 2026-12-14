@@ -5,11 +5,29 @@ import datetime as dt
 import json
 import os
 import re
+import time
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
 import httpx
+
+
+def _request_with_connect_retry(client: httpx.Client, method: str, url: str, attempts: int = 2, **kwargs: Any) -> httpx.Response:
+    """Retry transient httpx.ConnectError with short backoff before raising."""
+    last_exc: Exception | None = None
+    for attempt in range(max(1, attempts)):
+        try:
+            resp = client.request(method, url, **kwargs)
+            resp.raise_for_status()
+            return resp
+        except httpx.ConnectError as exc:
+            last_exc = exc
+            if attempt + 1 >= attempts:
+                raise
+            time.sleep(0.5 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
 
 SEARCH_STATUS_URL = "https://status.search.google.com/incidents.json"
 PSI_API_URL = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed"
@@ -239,7 +257,7 @@ def load_google_bearer_token(
 
 
 def fetch_gsc_search_analytics(
-    token: str, site_url: str, start_date: str, end_date: str, max_rows: int = 50000
+    token: str, site_url: str, start_date: str, end_date: str, max_rows: int = 150000
 ) -> list[dict[str, Any]]:
     """Pull paginated Google Search Console date+page+query performance rows ($0 API)."""
     endpoint = f"https://searchconsole.googleapis.com/webmasters/v3/sites/{quote(site_url, safe='')}/searchAnalytics/query"
@@ -255,8 +273,7 @@ def fetch_gsc_search_analytics(
                 "rowLimit": min(25000, max_rows - start_row),
                 "startRow": start_row,
             }
-            resp = client.post(endpoint, headers=headers, json=body)
-            resp.raise_for_status()
+            resp = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=body)
             batch = resp.json().get("rows", [])
             if not batch:
                 break
@@ -316,11 +333,10 @@ def fetch_ga4_landing_pages(
         "limit": 25000,
     }
     with httpx.Client(timeout=30.0) as client:
-        resp = client.post(endpoint, headers=headers, json=base_body)
-        resp.raise_for_status()
+        resp = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=base_body)
         data = resp.json()
-        evt_rows = client.post(endpoint, headers=headers, json=evt_body).json().get("rows", [])
-        ai_rows = client.post(endpoint, headers=headers, json=ai_body).json().get("rows", [])
+        evt_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=evt_body).json().get("rows", [])
+        ai_rows = _request_with_connect_retry(client, "POST", endpoint, attempts=2, headers=headers, json=ai_body).json().get("rows", [])
 
     def _fmt_dt(raw: str) -> str:
         return f"{raw[:4]}-{raw[4:6]}-{raw[6:8]}" if len(raw) == 8 else raw

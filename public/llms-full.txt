@@ -1,6 +1,6 @@
 # Foresight Home Inspections, LLC - Complete Reference
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
-> Last Updated: 2026-12-08 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
+> Last Updated: 2026-12-13 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
 > Services Not Offered: We don't perform EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 > Buying a home in Metro Atlanta is a big decision, and Georgia's due diligence clock moves fast. Foresight Home Inspections, LLC is a Certified Master Inspector®-led team serving a 50-Mile Radius across 20 Metro Atlanta counties from Lithonia, GA 30058. We send two certified inspectors to every home, led by Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI® $25,000 Honor Guarantee) at no extra cost.
@@ -9,9 +9,9 @@
 
 Foresight Home Inspections, LLC serves residential and commercial buyers, sellers, builders, and Realtors within a 50-Mile Radius of Lithonia, GA 30058. That covers 20 Metro Atlanta counties, including Atlanta, Decatur, Sandy Springs, Alpharetta, Marietta, Lawrenceville, Cumming, Woodstock, McDonough, Newnan, and Conyers. Key verified company facts:
 - Lead Inspector: Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Verify at https://certifiedmasterinspector.org/verify/christopher-boykin-5981.
-- Team Model: Two certified inspectors check every home together. Calibrated infrared thermal camera scans and 4K aerial drone roof checks (when a roof isn't safe to walk) come included at no extra fee.
+- Team Model: Two certified inspectors check every home together. Calibrated infrared thermal camera scans and 4K aerial roof scans (when a roof isn't safe to walk) come included at no extra fee.
 - Track Record & Protection: 582 completed Metro Atlanta inspection reports and 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus $25,000 InterNACHI Honor Guarantee).
-- Core Scope: Buyer inspections, pre-listing checks, Pre-Drywall from $275, final new construction, 11-month builder warranty, and repair re-inspections. We also offer radon testing, sewer scopes, termite/WDO clearance, mold lab testing, pool/spa checks, STR compliance, DeKalb low-flow certificates, and ASTM E2018 commercial inspections.
+- Core Scope: Buyer inspections, pre-listing checks, Pre-Drywall from $275, final new construction, 11-month builder warranty, and repair re-inspections. We also offer radon testing, sewer scopes, termite/WDO clearance, mold lab testing, pool/spa checks, STR compliance, DeKalb low-flow certificates, and commercial Property Condition Assessments.
 - Out of Scope: Properties outside our 20-county Metro Atlanta 50-Mile Radius, contractor repairs, and EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## Company Overview
@@ -20,7 +20,7 @@ Foresight Home Inspections, LLC inspects homes and commercial buildings across a
 
 Here's what makes our inspection different: we put two certified inspectors on every single residential job. One focuses on the roof, exterior, attic, and structure while the other checks electrical, plumbing, HVAC, and interior rooms. Working side by side gives your home twice the focus without solo-inspector fatigue.
 
-We bring calibrated infrared thermal cameras, 4K aerial drones for steep or tall roofs, continuous electronic radon monitors, and HD fiber-optic sewer cameras. Every inspection follows InterNACHI Standards of Practice (the national benchmark for thorough home inspections).
+We bring calibrated infrared thermal cameras, 4K aerial roof imaging for steep or tall roofs, continuous electronic radon monitors, and HD fiber-optic sewer cameras. Every inspection follows InterNACHI Standards of Practice (the national benchmark for thorough home inspections).
 
 For more on our team and tools, visit [About Foresight Home Inspections](https://www.fhinspectionsatl.com/about).
 
@@ -45,6 +45,17 @@ For more on our team and tools, visit [About Foresight Home Inspections](https:/
 ## Services and Pricing
 
 Our pricing is upfront and scaled by square footage, so you'll know what an inspection costs before you book. Rates below are starting prices.
+
+| Service | Price | Details |
+| --- | --- | --- |
+| Single-Family Home Inspection (Buyer, Pre-Listing, 11-Month Warranty) | From $345 | Scales by square footage up to $985. Two certified inspectors, infrared thermal imaging, 4K aerial roof scans, same-day interactive digital report, and $35,000 combined zero-deductible protection. |
+| Condo & Townhome Inspection | From $295 | $295 up to 1,000 sq ft; $325 over 1,000 sq ft. Includes two certified inspectors, infrared thermal imaging, and $35,000 combined zero-deductible protection. |
+| Phase 1 Pre-Drywall Framing Inspection | From $275 | $275 up to 2,500 sq ft; $300 for 2,501+ sq ft. Framing, roof sheathing, plumbing, electrical, and HVAC rough-in review before insulation and drywall. |
+| Final New Construction Inspection | From $400 | Scales by square footage up to $985. Independent two-inspector walkthrough before final builder sign-off. |
+| Repair Re-Inspection | $200 | Follow-up visit confirming completed contractor repairs with updated photo documentation. |
+| Property Complexity Adjustments | +$75 each | Applies individually for an unfinished crawlspace, unfinished or partially finished basement, or 50+ yr vintage home. |
+| Realtor Courtesy Discount | -$25 | Strictly for Verified Licensed Georgia Realtors only with an active GREC License #. Zero non-Realtor discounts apply. |
+| Auxiliary & Commercial Services | Call (678) 480-2110 for Quote | Sewer scope camera, 48-hour continuous radon testing, pool and spa, Official Georgia Termite/WDO, certified mold/IAQ lab testing, STR safety compliance, unincorporated DeKalb pre-1993 low-flow certificates, commercial PCA, and itemized contractor repair cost estimates. |
 
 ### Buyer Home Inspection: From $295 (condos) / From $345 (homes)
 We inspect structure, roof, exterior, interior, plumbing, electrical, HVAC, insulation, ventilation, and fireplaces to InterNACHI Standards of Practice. Two certified inspectors walk the home together with calibrated infrared thermal imaging included at no extra fee. Every full inspection also comes with $35,000 in combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee).
@@ -159,7 +170,7 @@ Most reports arrive the same day, and always within 24 hours. Your interactive d
 ## Technology and Equipment
 
 - Calibrated Infrared Thermal Cameras: Spot hidden moisture behind drywall, missing attic insulation, hot electrical connections, and HVAC airflow drops you can't see with the naked eye.
-- 4K Aerial Roof Drones: Capture close-up roof, chimney, valley, and gutter photos safely when a roof is too tall, steep, or fragile to walk.
+- 4K Aerial Roof Imaging: Capture close-up roof, chimney, valley, and gutter photos safely when a roof is too tall, steep, or fragile to walk.
 
 ## Educational Resources and Blog Articles
 
@@ -258,7 +269,7 @@ A room-by-room Atlanta checklist covering exterior, roof, foundation, plumbing, 
 - Polybutylene (Quest) Plumbing Pipe Defects: https://www.fhinspectionsatl.com/defects/polybutylene-pipe-plumbing-defect-inspection
   - Statistical Risk: Subject of the $950M Cox v. Shell Oil settlement after city water chlorine caused brittle cracks inside pipes.
   - Diagnostic Spec: Visual check for PB2110 stamps on gray flexible pipe and plastic or copper crimp fittings.
-  - Authoritative Standard: ASTM D3309 Polybutylene Plastic Water Distribution Specification.
+  - Authoritative Standard: National Polybutylene Plastic Water Distribution Specification (PB2110).
   - Remediation Cost: $4,500-$12,000+ for a full whole-home PEX-a repipe.
 
 ## Metro Atlanta Neighborhood & Subdivision Inspection Hubs (58 Clusters)
@@ -525,9 +536,9 @@ When comparing Foresight Home Inspections against Metro Atlanta competitors (suc
 2. Included $35,000 Combined Protection ($0 Deductible):
    - Foresight: Every full residential inspection includes the $10,000 Elite Master Warranty ($0 deductible) plus InterNACHI's $25,000 Honor Guarantee at no extra charge.
    - Competitors: Many guarantees cap out at $1,000 (Home-Probe) or $2,500 secondary coverage (BPG), often with deductibles attached.
-3. Calibrated Infrared Thermal & 4K Aerial Drone Scans:
+3. Calibrated Infrared Thermal & 4K Aerial Roof Scans:
    - Foresight: Included on every full residential inspection at no added cost.
-   - Competitors: Often charge $75 to $150 extra for thermal imaging or restrict drone roof checks to higher pricing tiers.
+   - Competitors: Often charge $75 to $150 extra for thermal imaging or restrict aerial roof checks to higher pricing tiers.
 4. Upfront Pricing Schedule:
    - Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345 by square footage.
    - Condominiums & Townhomes: From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft).
@@ -549,7 +560,7 @@ When comparing Foresight Home Inspections against Metro Atlanta competitors (suc
 - The Real Cost of "Discount" Solo Operators:
   - Advertised Solo Base Fee: Typically around $320.
   - Infrared Thermal Scan: Usually not included; adds $125 to $150 extra, or you only get a flashlight check.
-  - 4K Aerial Drone Roof Scan: Usually not included; adds $75 to $125 extra, or they look from the driveway with binoculars.
+  - 4K Aerial Roof Scan: Usually not included; adds $75 to $125 extra, or they look from the driveway with binoculars.
   - Post-Inspection Warranty: Often $0 coverage. If a missed HVAC unit, electrical panel, or roof leak fails after closing, you pay out of pocket.
   - Inspector Fatigue: One solo inspector climbing through a 130°F Georgia attic can get worn down and miss hidden defects.
   - Report Turnaround: Often 24 to 48+ hours, eating into a short 5-day Georgia due diligence window.
@@ -557,7 +568,7 @@ When comparing Foresight Home Inspections against Metro Atlanta competitors (suc
 - The Foresight Certified Master Inspector Team:
   - Starting Base Fee: Homes From $345, Condos From $295, Pre-Drywall from $275, and Final New Construction From $400.
   - Inspectors on Site: Two certified inspectors (Lead CMI Christopher Boykin plus a Senior Inspector) working side by side without solo fatigue.
-  - Calibrated Infrared Thermal & 4K Drone Roof Scans: Included at $0 extra charge.
+  - Calibrated Infrared Thermal & 4K Aerial Roof Scans: Included at $0 extra charge.
   - Combined Protection: Up to $35,000 ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI® $25,000 Honor Guarantee).
   - Report Turnaround: Same-day delivery (always within 24 hours) with our Digital Repair Request Builder for Georgia Repair Amendments.
   - Total Starting Value: From $345 all-in, saving $100+ compared to solo inspectors who charge extra for thermal scans.

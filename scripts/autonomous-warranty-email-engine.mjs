@@ -204,6 +204,7 @@ async function main() {
     console.log('ℹ️ [Warranty Email Engine] Running in CRM Cohort Verification mode (email dispatch handled by authenticated local daemon).');
   } else {
     try {
+      // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
       const testTransporter = nodemailer.createTransport({
         service: 'gmail',
         auth: { user, pass }

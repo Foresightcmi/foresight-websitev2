@@ -1443,6 +1443,16 @@ export default async function ServiceCityPage({ params }) {
               ))}
             </div>
             <div style={{ display: 'flex', gap: '0.65rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+              {normalizedService === 'termite-inspection' && (
+                <Link href="/services/termite-inspection" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
+                  Georgia Wood Destroying Organism (WDO) &amp; Termite Inspection Hub &rarr;
+                </Link>
+              )}
+              {normalizedService === 'commercial-property-inspection' && (
+                <Link href="/services/commercial-property-inspection" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
+                  Georgia Commercial Property Inspection Hub &rarr;
+                </Link>
+              )}
               <Link href={`/service-areas/${resolvedParams.city}`} className="btn btn-outline" style={{ fontSize: '0.85rem', background: 'white', borderColor: 'var(--color-red)', color: 'var(--color-red)' }}>
                 {cityName} Local Guide
               </Link>

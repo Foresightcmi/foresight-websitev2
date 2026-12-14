@@ -201,6 +201,7 @@ async function main() {
   }
 
   // Create real Gmail/Google Workspace SMTP transporter
+  // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = nodemailer.createTransport({
     service: 'gmail',
     pool: true,

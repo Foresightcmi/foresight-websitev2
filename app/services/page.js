@@ -887,11 +887,19 @@ export default function Services() {
             ))}
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center', fontSize: '0.88rem' }}>
+            <Link href="/services/buyer-inspection/acworth" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Acworth Buyer Home Inspection (From $345)</Link>
+            <Link href="/services/buyer-inspection/fairburn" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Fairburn Buyer Home Inspection (From $345)</Link>
+            <Link href="/services/termite-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Georgia Wood Destroying Organism (WDO) &amp; Termite Inspection</Link>
             <Link href="/services/new-construction-inspection/palmetto" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Palmetto New Construction (From $400)</Link>
             <Link href="/services/pre-drywall-inspection/tyrone" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Tyrone Pre-Drywall (From $275)</Link>
             <Link href="/services/mold-testing/woodstock" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Woodstock Mold Testing</Link>
             <Link href="/services/sewer-scope-inspection/atlanta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Atlanta Sewer Scope</Link>
             <Link href="/services/sewer-scope-inspection/suwanee" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Suwanee Sewer Scope</Link>
+            <Link href="/services/commercial-property-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Georgia Commercial Property Inspection Hub</Link>
+            <Link href="/services/commercial-property-inspection/alpharetta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Alpharetta Commercial Property Inspection</Link>
+            <Link href="/services/commercial-property-inspection/duluth" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Duluth Commercial Property Inspection</Link>
+            <Link href="/services/commercial-property-inspection/marietta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Marietta Commercial Property Inspection</Link>
+            <Link href="/services/commercial-property-inspection/peachtree-corners" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Peachtree Corners Commercial Property Inspection</Link>
             <Link href="/services/commercial-property-inspection/fairburn" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Fairburn Commercial Inspection</Link>
           </div>
         </div>

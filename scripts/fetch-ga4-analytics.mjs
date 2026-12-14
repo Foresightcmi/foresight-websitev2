@@ -1,12 +1,15 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import { fileURLToPath } from 'url';
 
-const PROPERTY_ID = '342062426';
-const KEY_PATH = path.resolve(process.cwd(), 'secrets', 'ga4-key.json');
+const PROPERTY_ID = process.env.GA4_PROPERTY_ID || '342062426';
+const KEY_PATH = process.env.GA4_KEY_PATH || path.resolve(process.cwd(), 'secrets', 'ga4-key.json');
 const OUTPUT_DIR = path.resolve(process.cwd(), 'data', 'analytics');
 const LEADS_PATH = path.resolve(process.cwd(), 'data', 'leads.json');
-const SERVICE_ACCOUNT_EMAIL = 'ga4-analytics-reporter@lead-generation-tool-79c91.iam.gserviceaccount.com';
+const DEFAULT_SERVICE_ACCOUNT_EMAIL = 'ga4-analytics-reporter@lead-generation-tool-79c91.iam.gserviceaccount.com';
+const RETRYABLE_HTTP_STATUS = new Set([408, 429, 500, 502, 503, 504]);
+const AI_SOURCE_RE = /(?:chatgpt\.com|openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|copilot\.microsoft\.com|grok\.com|x\.ai|meta\.ai|you\.com|ai-assistant)/i;
 
 function base64UrlEncode(str) {
   return Buffer.from(str)
@@ -16,20 +19,68 @@ function base64UrlEncode(str) {
     .replace(/\//g, '_');
 }
 
+function writeFileAtomic(filePath, content) {
+  const tmpPath = `${filePath}.${process.pid}.tmp`;
+  fs.writeFileSync(tmpPath, content, 'utf8');
+  fs.renameSync(tmpPath, filePath);
+}
+
+async function parseJsonSafe(res) {
+  const text = await res.text();
+  if (!text) return {};
+  try {
+    return JSON.parse(text);
+  } catch {
+    return { rawBody: text.slice(0, 400) };
+  }
+}
+
+async function fetchWithRetry(url, options = {}, { retries = 3, timeoutMs = 15000 } = {}) {
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const res = await fetch(url, {
+        ...options,
+        signal: AbortSignal.timeout(timeoutMs)
+      });
+      if (!RETRYABLE_HTTP_STATUS.has(res.status) || attempt === retries) {
+        return res;
+      }
+      const retryAfterSec = Number(res.headers.get('retry-after'));
+      const delayMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
+        ? Math.min(retryAfterSec * 1000, 10000)
+        : Math.min(500 * Math.pow(2, attempt) + Math.floor(Math.random() * 250), 8000);
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
+    } catch (err) {
+      lastErr = err;
+      if (attempt === retries) throw err;
+      const delayMs = Math.min(500 * Math.pow(2, attempt) + Math.floor(Math.random() * 250), 8000);
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
+    }
+  }
+  throw lastErr;
+}
+
 async function getSyncedEpochSeconds() {
   const localNow = Math.floor(Date.now() / 1000);
-  try {
-    const res = await fetch('https://oauth2.googleapis.com/token', { method: 'HEAD' });
-    const srvDate = res.headers.get('date');
-    if (srvDate) {
-      const parsed = Date.parse(srvDate);
-      if (!Number.isNaN(parsed)) {
-        const syncedEpoch = Math.floor(parsed / 1000);
-        return { syncedEpoch, clockDriftSeconds: syncedEpoch - localNow };
+  const endpoints = [
+    'https://oauth2.googleapis.com/token',
+    'https://analyticsdata.googleapis.com/'
+  ];
+  for (const endpoint of endpoints) {
+    try {
+      const res = await fetch(endpoint, { method: 'HEAD', signal: AbortSignal.timeout(8000) });
+      const srvDate = res.headers.get('date');
+      if (srvDate) {
+        const parsed = Date.parse(srvDate);
+        if (!Number.isNaN(parsed)) {
+          const syncedEpoch = Math.floor(parsed / 1000);
+          return { syncedEpoch, clockDriftSeconds: syncedEpoch - localNow };
+        }
       }
+    } catch {
+      // Try next endpoint or fall back to local clock
     }
-  } catch {
-    // Fallback to local clock when HEAD fails
   }
   return { syncedEpoch: localNow, clockDriftSeconds: 0 };
 }
@@ -62,7 +113,7 @@ async function getAccessToken(keyFilePath) {
 
   const jwt = `${signatureInput}.${encodedSignature}`;
 
-  const res = await fetch('https://oauth2.googleapis.com/token', {
+  const res = await fetchWithRetry('https://oauth2.googleapis.com/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({
@@ -71,16 +122,20 @@ async function getAccessToken(keyFilePath) {
     })
   });
 
-  const data = await res.json();
-  if (!res.ok) {
-    throw new Error(`Token exchange failed: ${JSON.stringify(data)}`);
+  const data = await parseJsonSafe(res);
+  if (!res.ok || !data?.access_token) {
+    throw new Error(`Token exchange failed (HTTP ${res.status}): ${JSON.stringify(data)}`);
   }
-  return { accessToken: data.access_token, clockDriftSeconds };
+  return {
+    accessToken: data.access_token,
+    clockDriftSeconds,
+    serviceAccountEmail: key.client_email || DEFAULT_SERVICE_ACCOUNT_EMAIL
+  };
 }
 
 async function runGA4Report(token, requestBody) {
   const url = `https://analyticsdata.googleapis.com/v1beta/properties/${PROPERTY_ID}:runReport`;
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     method: 'POST',
     headers: {
       'Authorization': `Bearer ${token}`,
@@ -89,9 +144,9 @@ async function runGA4Report(token, requestBody) {
     body: JSON.stringify(requestBody)
   });
 
-  const data = await res.json();
+  const data = await parseJsonSafe(res);
   if (!res.ok) {
-    const errorMsg = data?.error?.message || `HTTP ${res.status}`;
+    const errorMsg = data?.error?.message || data?.rawBody || `HTTP ${res.status}`;
     const errorStatus = data?.error?.status || 'UNKNOWN';
     const err = new Error(`GA4 API error: ${errorMsg}`);
     err.status = res.status;
@@ -103,15 +158,16 @@ async function runGA4Report(token, requestBody) {
 
 function loadLeadsSummary() {
   try {
-    if (!fs.existsSync(LEADS_PATH)) return { totalLeads: 0, pipelineValue: 0, leads: [] };
+    if (!fs.existsSync(LEADS_PATH)) return { totalLeads: 0, pipelineValue: 0, recentLeads: [] };
     const raw = fs.readFileSync(LEADS_PATH, 'utf8');
     const leads = JSON.parse(raw);
-    const validLeads = leads.filter(l => !l.isSpam);
+    if (!Array.isArray(leads)) return { totalLeads: 0, pipelineValue: 0, recentLeads: [] };
+    const validLeads = leads.filter(l => l && !l.isSpam);
     let pipeline = 0;
     for (const lead of validLeads) {
       if (lead.estimatedTotal) {
         const val = parseFloat(String(lead.estimatedTotal).replace(/[^0-9.]/g, ''));
-        if (!isNaN(val)) pipeline += val;
+        if (!Number.isNaN(val)) pipeline += val;
       }
     }
     return {
@@ -120,7 +176,7 @@ function loadLeadsSummary() {
       recentLeads: validLeads.slice(0, 5)
     };
   } catch {
-    return { totalLeads: 0, pipelineValue: 0, leads: [] };
+    return { totalLeads: 0, pipelineValue: 0, recentLeads: [] };
   }
 }
 
@@ -131,7 +187,7 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
   }
 
   const leadsSummary = loadLeadsSummary();
-  const { accessToken: token, clockDriftSeconds } = await getAccessToken(KEY_PATH);
+  const { accessToken: token, clockDriftSeconds, serviceAccountEmail } = await getAccessToken(KEY_PATH);
   console.log(`[GA4 ENGINE] Scoped OAuth token minted (clockDrift=${clockDriftSeconds}s).`);
 
   // 1. Core KPIs (Last 7 Days vs Prior 7 Days)
@@ -214,7 +270,7 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
       filter: {
         fieldName: 'eventName',
         inListFilter: {
-          values: ['quote_calculated', 'phone_call_click', 'click_to_call', 'schedule_click', 'generate_lead', 'form_submit']
+          values: ['quote_calculated', 'phone_call_click', 'click_to_call', 'schedule_click', 'sms_quote_click', 'generate_lead', 'form_submit']
         }
       }
     },
@@ -240,36 +296,32 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
   };
 
   const liveSnapshotPath = path.join(OUTPUT_DIR, 'snapshot-live.json');
-  fs.writeFileSync(liveSnapshotPath, JSON.stringify(rawSnapshot, null, 2), 'utf8');
+  writeFileAtomic(liveSnapshotPath, JSON.stringify(rawSnapshot, null, 2));
   console.log(`[GA4 ENGINE] Saved live snapshot to ${liveSnapshotPath}`);
 
-  // Format KPI metrics
+  // Format KPI metrics by explicit dateRange name (GA4 does not guarantee row index order)
   const kpiRows = kpiData.rows || [];
-  let curUsers = 0, prevUsers = 0;
-  let curSessions = 0, prevSessions = 0;
-  let curViews = 0, prevViews = 0;
-  let avgDuration = 0;
+  const curRow = kpiRows.find((r) => r.dimensionValues?.[0]?.value === 'current_period') || kpiRows[0];
+  const prevRow = kpiRows.find((r) => r.dimensionValues?.[0]?.value === 'previous_period')
+    || (kpiRows.length > 1 && kpiRows[1] !== curRow ? kpiRows[1] : null);
 
-  if (kpiRows.length > 0) {
-    // Current period row
-    const curMetricValues = kpiRows[0]?.metricValues || [];
-    curUsers = parseInt(curMetricValues[0]?.value || '0', 10);
-    curSessions = parseInt(curMetricValues[1]?.value || '0', 10);
-    curViews = parseInt(curMetricValues[2]?.value || '0', 10);
-    avgDuration = Math.round(parseFloat(curMetricValues[3]?.value || '0'));
+  const curMetricValues = curRow?.metricValues || [];
+  const prevMetricValues = prevRow?.metricValues || [];
+  const curUsers = parseInt(curMetricValues[0]?.value || '0', 10) || 0;
+  const curSessions = parseInt(curMetricValues[1]?.value || '0', 10) || 0;
+  const curViews = parseInt(curMetricValues[2]?.value || '0', 10) || 0;
+  const avgDuration = Math.round(parseFloat(curMetricValues[3]?.value || '0') || 0);
+  const bounceRatePct = Math.round((parseFloat(curMetricValues[4]?.value || '0') || 0) * 1000) / 10;
 
-    if (kpiRows.length > 1) {
-      const prevMetricValues = kpiRows[1]?.metricValues || [];
-      prevUsers = parseInt(prevMetricValues[0]?.value || '0', 10);
-      prevSessions = parseInt(prevMetricValues[1]?.value || '0', 10);
-      prevViews = parseInt(prevMetricValues[2]?.value || '0', 10);
-    }
-  }
+  const prevUsers = parseInt(prevMetricValues[0]?.value || '0', 10) || 0;
+  const prevSessions = parseInt(prevMetricValues[1]?.value || '0', 10) || 0;
+  const prevViews = parseInt(prevMetricValues[2]?.value || '0', 10) || 0;
 
   const calcGrowth = (curr, prev) => {
-    if (!prev || prev === 0) return '+100%';
-    const pct = (((curr - prev) / prev) * 100).toFixed(1);
-    return pct >= 0 ? `+${pct}%` : `${pct}%`;
+    if (!prev || prev === 0) return curr === 0 ? '0.0%' : '+100.0% (from 0)';
+    const pctNum = ((curr - prev) / prev) * 100;
+    const formatted = Math.abs(pctNum) < 0.05 ? '0.0' : pctNum.toFixed(1);
+    return pctNum >= 0 ? `+${formatted}%` : `${formatted}%`;
   };
 
   // Format Channels
@@ -279,7 +331,7 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
     const sourceMedium = row.dimensionValues?.[1]?.value || '';
     const sessions = row.metricValues?.[0]?.value || '0';
     const users = row.metricValues?.[1]?.value || '0';
-    const isAi = sourceMedium.toLowerCase().includes('chatgpt') || sourceMedium.toLowerCase().includes('ai');
+    const isAi = AI_SOURCE_RE.test(sourceMedium);
     const badge = isAi ? ' [AI Search Engine Citation]' : '';
     return `- **${group}** (${sourceMedium}${badge}): **${sessions} sessions**, ${users} active users`;
   });
@@ -317,12 +369,12 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
   const generatedAt = new Date().toLocaleString('en-US', {
     timeZone: 'America/New_York',
     dateStyle: 'full',
-    timeStyle: 'short'
+    timeStyle: 'long'
   });
 
   const briefing = [
     `# Executive Analytics Briefing | Foresight Home Inspections`,
-    `**Reporting Timestamp**: ${generatedAt} (EST)`,
+    `**Reporting Timestamp**: ${generatedAt}`,
     `**Property ID**: ${PROPERTY_ID} (foresight home inspections - GA4)`,
     `**Live Stream Connection**: 100% OPERATIONAL (Direct Google Analytics Data API)`,
     ``,
@@ -332,7 +384,7 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
     `- **Active Users**: **${curUsers} users** (${calcGrowth(curUsers, prevUsers)} vs prior 7 days)`,
     `- **Total Sessions**: **${curSessions} sessions** (${calcGrowth(curSessions, prevSessions)} vs prior 7 days)`,
     `- **Screen Page Views**: **${curViews} views** (${calcGrowth(curViews, prevViews)} vs prior 7 days)`,
-    `- **Average Session Duration**: **${avgDuration} seconds**`,
+    `- **Average Session Duration**: **${avgDuration} seconds** (Bounce Rate: ${bounceRatePct}%)`,
     `- **Verified Lead Inbound Pipeline**: **$${leadsSummary.pipelineValue.toLocaleString()}** across **${leadsSummary.totalLeads} qualified inquiries**`,
     ``,
     `---`,
@@ -358,11 +410,11 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
     `---`,
     ``,
     `## 6. System Health & Autonomous Monitoring`,
-    `The dedicated service account (\`${SERVICE_ACCOUNT_EMAIL}\`) is actively synchronized (OAuth server clock drift: ${clockDriftSeconds}s). Scheduled background runs will automatically update this briefing every Monday at 9:00 AM EST.`
+    `The dedicated service account (\`${serviceAccountEmail}\`) is actively synchronized (OAuth server clock drift: ${clockDriftSeconds}s). Scheduled background runs will automatically update this briefing every Monday at 9:00 AM ET.`
   ].join('\n');
 
   const reportFile = path.join(OUTPUT_DIR, 'executive-analytics-briefing.md');
-  fs.writeFileSync(reportFile, briefing, 'utf8');
+  writeFileAtomic(reportFile, briefing);
   console.log(`[GA4 ENGINE] Live executive report written to ${reportFile}`);
 
   if (sendPushAlert) {
@@ -378,6 +430,7 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
 
       await fetch('https://ntfy.sh/fores-antigravity-alerts-77', {
         method: 'POST',
+        signal: AbortSignal.timeout(10000),
         headers: {
           'Title': pushTitle,
           'Priority': 'default',
@@ -399,18 +452,19 @@ export async function fetchFullAnalytics({ sendPushAlert = false } = {}) {
     curSessions,
     curViews,
     avgDuration,
+    bounceRatePct,
     leadsSummary
   };
 }
 
-if (process.argv[1] && process.argv[1].endsWith('fetch-ga4-analytics.mjs')) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   fetchFullAnalytics({ sendPushAlert: process.argv.includes('--push') })
-    .then(res => {
+    .then(() => {
       console.log('[GA4 ENGINE] Live run completed successfully.');
-      process.exit(0);
+      process.exitCode = 0;
     })
     .catch(err => {
       console.error('[GA4 ENGINE] Live run failed:', err);
-      process.exit(1);
+      process.exitCode = 1;
     });
 }
