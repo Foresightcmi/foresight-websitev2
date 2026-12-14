@@ -51,3 +51,6 @@ review_requests.log
 
 # Local-only county deed & internal dispatch leads (keep out of public CDN/Git)
 data/eleven-month-deed-leads.json
+
+__pycache__/
+*.pyc
