@@ -50,9 +50,23 @@
     "friends@facebookmail.com|You're now friends with Tumeka Jinks! See her photos, posts and more.",
     "ltgates2012@gmail.com|Re: Your Post-Repair Re-Inspection has been Scheduled - Action",
     "support@homegauge.com|FORESIGHT POST REPAIR RE-INSPECTION AGREEMENT for 3286 Morris Hills",
-    "ltgates2012@gmail.com|Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -"
+    "ltgates2012@gmail.com|Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -",
+    "aws-marketing-email-replies@amazon.com|Best of AWS re:Invent is tomorrow and registration is free",
+    "michelle.stevens@sunshinelegacypropertiesllc.com|=?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?="
   ],
   "recentReplies": [
+    {
+      "email": "michelle.stevens@sunshinelegacypropertiesllc.com",
+      "subject": "=?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?=",
+      "snippet": "Q16L5Rm2WcVJ631u9N+eX738w@mail.gmail.com> Subject: =?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?= =?UTF-8?Q?_Priority_Due_Diligence_Slot?= )",
+      "detectedAt": "2026-12-15T10:51:21.717Z"
+    },
+    {
+      "email": "aws-marketing-email-replies@amazon.com",
+      "subject": "Best of AWS re:Invent is tomorrow and registration is free",
+      "snippet": "zon.com> Message-ID: <010001a2755bc64e-11d26d54-d0fe-441d-8630-cd2464749fb2-000000@email.amazonses.com> Subject: Best of AWS re:Invent is tomorrow and registration is free )",
+      "detectedAt": "2026-12-15T10:51:21.432Z"
+    },
     {
       "email": "ltgates2012@gmail.com",
       "subject": "Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -",
@@ -340,18 +354,6 @@
       "subject": "Re: [Login Caution] Your Client's Inspection Has Been Scheduled",
       "snippet": "uneedresults.com> Message-ID: <CAFtKr3bD0vVVAVJswhF3QS7Ae-9rwBAqzCqULvXDbzuqsV2qHg@mail.gmail.com> Subject: Re: [Login Caution] Your Client's Inspection Has Been Scheduled )",
       "detectedAt": "2026-11-12T03:53:35.197Z"
-    },
-    {
-      "email": "noreply-location-sharing@google.com",
-      "subject": "You're sharing your real-time location with Nataki Boykin",
-      "snippet": "GsTZ6aQ1dw@notifications.google.com> Subject: You're sharing your real-time location with Nataki Boykin From: Google Location Sharing <noreply-location-sharing@google.com> )",
-      "detectedAt": "2026-11-12T03:53:35.134Z"
-    },
-    {
-      "email": "thesouthernshmooze@substack.com",
-      "subject": "=?UTF-8?q?We're_Trying_Something_New!_Join_Our_First_Shmooze_Community_Cl?=",
-      "snippet": "l?= =?UTF-8?q?eanup_=F0=9F=8D=91?= From: The Southern Shmooze Weekly <thesouthernshmooze@substack.com> Message-Id: <20261109182805.3.6d9f023ed19d2daa@mg-d1.substack.com> )",
-      "detectedAt": "2026-11-12T03:53:34.969Z"
     }
   ]
 }
