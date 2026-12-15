@@ -50,7 +50,7 @@ export default function Services() {
       description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial scans, thermal imaging, and a 1-on-1 post-report call.',
       details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
       image: '/images/drone-2.webp',
-      imageAlt: 'Foresight aerial roof camera scanning a Metro Atlanta estate home',
+      imageAlt: 'Two certified Foresight home inspectors reviewing aerial roof imagery at a Metro Atlanta luxury estate',
       slug: 'what-does-home-inspector-look-for-buying-house',
       serviceSlug: 'buyer-inspection'
     },
@@ -171,7 +171,7 @@ export default function Services() {
       description: 'Subterranean termites cause hidden framing damage across Georgia. We coordinate the Official Georgia Wood Infestation Inspection Report required for real estate closings.',
       details: ['Official GA WDO Inspection Report', 'Identifies active and past termite activity', 'Checks for wood-boring beetles & fungus', 'Standard requirement for mortgage approvals'],
       image: '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp',
-      imageAlt: 'Christopher Boykin probing wood sill trim for termite and WDO clearance in Metro Atlanta, GA',
+      imageAlt: 'Christopher Boykin inspecting exterior foundation wood sill trim for termite and WDO clearance in Metro Atlanta, GA',
       slug: 'termite-and-wdo-inspection-guide',
       serviceSlug: 'termite-inspection',
       briefing: {
@@ -597,11 +597,11 @@ export default function Services() {
                     />
                   </div>
                 )}
-                <div style={{ flex: 1, minWidth: '240px' }}>
+                <div style={{ flex: 1, minWidth: 'min(240px, 100%)' }}>
                   <h3 style={{ marginBottom: '0.25rem' }}>{s.title}</h3>
-                  <div style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--color-red)', margin: '0.25rem 0' }}>{s.price}</div>
+                  <div style={{ fontSize: 'clamp(1.45rem, 4.5vw, 1.75rem)', fontWeight: 800, color: 'var(--color-red)', margin: '0.25rem 0' }}>{s.price}</div>
                   <p style={{ color: 'var(--color-gray-dark)', marginBottom: '0.75rem', fontSize: '0.95rem', lineHeight: 1.5 }}>{s.description}</p>
-                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.25rem' }}>
+                  <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(145px, 1fr))', gap: '0.25rem' }}>
                     {s.details.map((d, i) => (
                       <li key={i} style={{ fontSize: '0.85rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <span style={{ color: 'var(--color-red)' }}>✓</span> {d}
@@ -730,10 +730,11 @@ export default function Services() {
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
-                  src="/images/drone-remote.png"
-                  alt="High-resolution aerial operator remote controller with telemetry screen"
+                  src="/images/drone-remote.webp"
+                  alt="Christopher Boykin and a second certified inspector using an aerial roof controller in Metro Atlanta, GA"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  sizes="90px"
+                  style={{ objectFit: 'cover', objectPosition: '50% 20%' }}
                 />
               </div>
               <div>
@@ -745,7 +746,7 @@ export default function Services() {
             </div>
 
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
-              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}><Image src="/images/sewer-scope.png" alt="HD fiber-optic sewer scope camera and continuous electronic radon monitoring equipment" fill style={{ objectFit: 'cover' }} />
+              <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}><Image src="/images/sewer-scope.webp" alt="Christopher Boykin feeding a fiber-optic sewer camera into a residential cleanout" fill sizes="90px" style={{ objectFit: 'cover', objectPosition: '50% 20%' }} />
                 
               </div>
               <div>
@@ -759,10 +760,11 @@ export default function Services() {
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
-                  src="/images/moisture-meter.png"
-                  alt="Digital moisture detector being used to inspect home framing and walls"
+                  src="/images/moisture-meter.webp"
+                  alt="Christopher Boykin checking interior drywall moisture levels with a pinless scanner in Metro Atlanta, GA"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  sizes="90px"
+                  style={{ objectFit: 'cover', objectPosition: '50% 20%' }}
                 />
               </div>
               <div>

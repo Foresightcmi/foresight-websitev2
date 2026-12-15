@@ -182,7 +182,7 @@ const FIELD_GALLERY_PHOTOS = [
     w: 820,
     h: 820,
     alt: 'Christopher Boykin and a certified inspector scanning walls with a calibrated infrared thermal camera in Atlanta, GA',
-    caption: 'Two certified inspectors pairing calibrated infrared thermal imaging with digital moisture meters.',
+    caption: 'Two certified inspectors scanning walls and window headers with a calibrated infrared thermal camera and digital reporting tablet.',
   },
   {
     src: '/images/christopher-boykin-radon-testing-atlanta-ga.webp',

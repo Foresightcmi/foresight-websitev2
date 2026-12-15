@@ -39,7 +39,7 @@ const IMAGE_TITLES = {
   '/images/christopher-boykin-certified-master-inspector-atlanta.webp': 'Christopher Boykin, CMI — Foresight Home Inspections Founder Portrait in Atlanta, GA',
   '/images/two-inspectors-electrical-panel-inspection.webp': 'Christopher Boykin and second certified inspector inspecting a 200-amp electrical panel in Atlanta, GA',
   '/images/christopher-boykin-radon-testing-atlanta-ga.webp': 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in an Atlanta basement',
-  '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp': 'Christopher Boykin inspecting foundation sill wood for termite and WDO clearance in Metro Atlanta, GA',
+  '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp': 'Christopher Boykin inspecting exterior foundation wood sill trim for termite and WDO clearance in Metro Atlanta, GA',
   '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp': 'Two certified Foresight home inspectors evaluating Phase 1 pre-drywall framing in Metro Atlanta, GA',
   '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp': 'Christopher Boykin operating a calibrated mold spore-trap indoor air sampling pump in Atlanta, GA',
   '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp': 'Christopher Boykin reviewing digital inspection report findings with Atlanta homebuyers',
@@ -47,11 +47,12 @@ const IMAGE_TITLES = {
   '/images/ac-pic.webp': 'Two certified Foresight home inspectors evaluating an exterior HVAC AC condenser unit in Metro Atlanta, GA',
   '/images/crawlspace.webp': 'Two certified Foresight home inspectors evaluating an encapsulated crawlspace in Metro Atlanta, GA',
   '/images/gas-meter.webp': 'Christopher Boykin testing a gas water heater with a combustible gas detector in Atlanta, GA',
-  '/images/moisture-meter.webp': 'Christopher Boykin checking interior drywall moisture levels in Metro Atlanta, GA',
+  '/images/moisture-meter.webp': 'Christopher Boykin checking interior drywall moisture levels with a pinless scanner in Metro Atlanta, GA',
   '/images/pool-inspecting.webp': 'Christopher Boykin performing a residential swimming pool and spa inspection in Atlanta, GA',
+  '/images/drone-2.webp': 'Two certified Foresight home inspectors reviewing aerial roof imagery at a Metro Atlanta luxury estate',
   '/images/drone-remote.webp': 'Two certified Foresight home inspectors operating a 4K aerial roof inspection controller in Metro Atlanta, GA',
   '/images/sewer-scope.webp': 'Christopher Boykin running a fiber-optic sewer scope camera at a residential foundation cleanout',
-  '/images/sewer-scope-2.webp': 'Christopher Boykin inspecting a residential yard sewer cleanout with an HD sewer camera',
+  '/images/sewer-scope-2.webp': 'Christopher Boykin and a second certified inspector running an HD sewer camera into a residential yard cleanout',
   '/images/roof-1.webp': 'Christopher Boykin inspecting brick chimney flashing and roof shingles in Metro Atlanta, GA',
 };
 
