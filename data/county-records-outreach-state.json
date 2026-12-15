@@ -1,5 +1,21 @@
 {
-  "lastSentByEmail": {},
-  "totalSent": 0,
-  "lastRunAt": null
+  "lastSentByEmail": {
+    "georgiadreamhome@gmail.com": "2026-12-15T15:00:27.322Z",
+    "info@covenantpropertiesrealty.com": "2026-12-15T15:00:49.020Z",
+    "impactbrokerageco@gmail.com": "2026-12-15T15:01:10.361Z",
+    "nhkeenan@gmail.com": "2026-12-15T15:01:32.893Z",
+    "ilg3rd@gmail.com": "2026-12-15T15:01:54.311Z",
+    "zenagray778@gmail.com": "2026-12-15T15:02:15.943Z",
+    "markf@excaliburhomes.com": "2026-12-15T15:02:37.104Z",
+    "jcb@jcbradfordrealty.com": "2026-12-15T15:02:58.303Z",
+    "kebreabrs@gmail.com": "2026-12-15T15:03:19.794Z",
+    "treynewtonsells@gmail.com": "2026-12-15T15:03:41.118Z",
+    "phplamb@gmail.com": "2026-12-15T15:04:02.241Z",
+    "rivertherealtor@gmail.com": "2026-12-15T15:04:23.429Z"
+  },
+  "totalSent": 12,
+  "lastRunAt": "2026-12-15T15:04:23.429Z",
+  "bySegment": {
+    "res_unincorporated_dekalb_lowflow": 12
+  }
 }
