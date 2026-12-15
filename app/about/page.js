@@ -233,13 +233,28 @@ export default function About() {
       ═══════════════════════════════════════════════════════════════ */}
       <section className="section bg-gray-light" style={{ borderTop: '1px solid var(--color-gray-mid)' }}>
         <div className="container">
-          <div className="section-title" style={{ marginBottom: '4rem' }}>
+          <div className="section-title" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ marginBottom: '1rem' }}>The Foresight Difference</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Why Two Inspectors on Every Job?</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
               Most inspection companies send a single inspector to rush through your property. Foresight was built to be different from day one.
             </p>
           </div>
+
+          <figure style={{ margin: '0 auto 3rem', maxWidth: '920px', background: '#FFFFFF', border: '1px solid #CBD5E1', borderRadius: 'var(--radius-lg)', padding: '0.9rem', boxShadow: 'var(--shadow-md)' }}>
+            <Image
+              src="/images/foresight-two-inspector-team-atlanta-ga.webp"
+              alt="Christopher Boykin, CMI and Foresight Home Inspections diverse team of certified male and female inspectors in Metro Atlanta, GA"
+              width={1200}
+              height={675}
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, 900px"
+              style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-md)', display: 'block' }}
+            />
+            <figcaption style={{ marginTop: '0.75rem', fontSize: '0.94rem', color: '#334155', textAlign: 'center', lineHeight: 1.55 }}>
+              Our certified inspection team serves 87 Metro Atlanta cities in coordinated two-inspector pairs so every home receives structural and mechanical focus.
+            </figcaption>
+          </figure>
 
           <div className="grid grid-3">
             <div className="card card-premium" style={{ textAlign: 'center' }}>

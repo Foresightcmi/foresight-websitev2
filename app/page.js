@@ -1054,10 +1054,10 @@ export default function Home() {
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
                   src="/images/drone-remote.webp"
-                  alt="High-resolution aerial operator remote controller with telemetry screen"
+                  alt="Two certified Foresight inspectors operating a 4K aerial roof camera controller in Metro Atlanta, GA"
                   fill
                   sizes="90px"
-                  style={{ objectFit: 'cover' }}
+                  style={{ objectFit: 'cover', objectPosition: '50% 20%' }}
                 />
               </div>
               <div>
@@ -1126,6 +1126,21 @@ export default function Home() {
             <h2>Why Choose Foresight?</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0' }}>We go above and beyond the standard InterNACHI guidelines to ensure you have the complete picture.</p>
           </div>
+
+          <figure style={{ margin: '0 auto 2.5rem', maxWidth: '920px', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-lg)', padding: '0.85rem', boxShadow: 'var(--shadow-md)' }}>
+            <Image
+              src="/images/foresight-two-inspector-team-atlanta-ga.webp"
+              alt="Lead Certified Master Inspector Christopher Boykin and Foresight Home Inspections diverse two-inspector team in Metro Atlanta, GA"
+              width={1200}
+              height={675}
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, 900px"
+              style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-md)', display: 'block' }}
+            />
+            <figcaption style={{ marginTop: '0.75rem', fontSize: '0.94rem', color: '#334155', textAlign: 'center', lineHeight: 1.55 }}>
+              <strong>Meet the Foresight Team:</strong> Led by Christopher Boykin (CMI #MICB-1082), we send two certified inspectors on 100% of Metro Atlanta home inspections.
+            </figcaption>
+          </figure>
           
           <div className="grid grid-3">
             <div className="card card-premium">

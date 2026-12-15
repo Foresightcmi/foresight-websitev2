@@ -162,6 +162,51 @@ const AUTHORED_BLOG_STUDIES = [
   },
 ];
 
+const FIELD_GALLERY_PHOTOS = [
+  {
+    src: '/images/foresight-two-inspector-team-atlanta-ga.webp',
+    w: 1200,
+    h: 675,
+    alt: 'Lead Certified Master Inspector Christopher Boykin and Foresight Home Inspections diverse certified team in Metro Atlanta, GA',
+    caption: 'Christopher Boykin, CMI #MICB-1082 alongside our diverse team of certified Metro Atlanta home inspectors.',
+  },
+  {
+    src: '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp',
+    w: 820,
+    h: 820,
+    alt: 'Christopher Boykin and a second certified inspector checking Phase 1 pre-drywall framing in Metro Atlanta, GA',
+    caption: 'Two-inspector Phase 1 Pre-Drywall framing, hurricane tie, and rough-in plumbing checks before drywall.',
+  },
+  {
+    src: '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
+    w: 820,
+    h: 820,
+    alt: 'Christopher Boykin and a certified inspector scanning walls with a calibrated infrared thermal camera in Atlanta, GA',
+    caption: 'Two certified inspectors pairing calibrated infrared thermal imaging with digital moisture meters.',
+  },
+  {
+    src: '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
+    w: 820,
+    h: 820,
+    alt: 'Christopher Boykin setting up a 48-hour continuous electronic radon monitor in an Atlanta basement',
+    caption: '48-hour continuous electronic radon gas monitoring in Metro Atlanta granite bedrock homes.',
+  },
+  {
+    src: '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp',
+    w: 820,
+    h: 820,
+    alt: 'Christopher Boykin operating a calibrated mold spore-trap indoor air sampling pump in Atlanta, GA',
+    caption: 'Calibrated indoor spore-trap mold air sampling paired with an accredited microbiology lab report.',
+  },
+  {
+    src: '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
+    w: 1024,
+    h: 683,
+    alt: 'Christopher Boykin walking Atlanta homebuyers through a same-day digital inspection report',
+    caption: 'Walkthrough of interactive digital inspection findings and repair priorities with Atlanta homebuyers.',
+  },
+];
+
 const FAQS = [
   {
     q: 'Why does hiring a Certified Master Inspector (CMI) matter in Georgia?',
@@ -318,6 +363,26 @@ export default function ChristopherBoykinCvPage() {
           },
         })),
       },
+      ...FIELD_GALLERY_PHOTOS.map((photo, idx) => ({
+        '@type': 'ImageObject',
+        '@id': `${SITE_URL}${photo.src}#image-${idx + 1}`,
+        contentUrl: `${SITE_URL}${photo.src}`,
+        url: `${SITE_URL}${photo.src}`,
+        width: photo.w,
+        height: photo.h,
+        encodingFormat: 'image/webp',
+        name: photo.alt,
+        caption: photo.caption,
+        contentLocation: {
+          '@type': 'Place',
+          name: 'Metro Atlanta, Georgia',
+        },
+        creator: { '@id': `${SITE_URL}/#person-christopher-boykin` },
+        creditText: 'Foresight Home Inspections, LLC — Christopher Boykin, CMI #MICB-1082',
+        copyrightNotice: '© 2026 Foresight Home Inspections, LLC',
+        license: `${SITE_URL}/terms`,
+        acquireLicensePage: `${SITE_URL}/contact`,
+      })),
     ],
   };
 
@@ -596,7 +661,7 @@ export default function ChristopherBoykinCvPage() {
         style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', padding: '4.5rem 0' }}
       >
         <div className="container" style={{ maxWidth: '1080px' }}>
-          <div style={{ textAlign: 'center', maxWidth: '860px', margin: '0 auto 3rem' }}>
+          <div style={{ textAlign: 'center', maxWidth: '860px', margin: '0 auto 2.25rem' }}>
             <span className="badge" style={{ marginBottom: '1rem' }}>
               Buy You vs. BY You &bull; Dual-Team Scaling Architecture
             </span>
@@ -607,6 +672,21 @@ export default function ChristopherBoykinCvPage() {
               With most solo firms, you either gamble on an unvetted inspector or wait while one person tries to cover the roof, attic, crawlspace, panel, and plumbing alone. We put two certified inspectors on 100% of homes so nothing gets rushed.
             </p>
           </div>
+
+          <figure style={{ margin: '0 auto 2.5rem', maxWidth: '920px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: 'var(--radius-lg)', padding: '0.85rem' }}>
+            <Image
+              src="/images/foresight-two-inspector-team-atlanta-ga.webp"
+              alt="Christopher Boykin and Foresight Home Inspections diverse certified two-inspector team in Metro Atlanta, GA"
+              width={1200}
+              height={675}
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, 900px"
+              style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-md)', display: 'block' }}
+            />
+            <figcaption style={{ marginTop: '0.75rem', fontSize: '0.92rem', color: '#E2E8F0', textAlign: 'center', lineHeight: 1.5 }}>
+              Every Metro Atlanta evaluation pairs two certified inspectors from our team so structural and mechanical systems receive full attention.
+            </figcaption>
+          </figure>
 
           <div className="grid grid-2" style={{ gap: '2rem', marginBottom: '2.5rem' }}>
             <div
@@ -857,6 +937,40 @@ export default function ChristopherBoykinCvPage() {
                 </span>
               </Link>
             ))}
+          </div>
+
+          <div style={{ marginBottom: '3.5rem' }}>
+            <div style={{ textAlign: 'center', marginBottom: '2rem' }}>
+              <span className="badge" style={{ marginBottom: '0.65rem' }}>Field Documentation</span>
+              <h2 style={{ fontSize: '1.95rem', color: '#0F172A', marginBottom: '0.5rem' }}>
+                Christopher Boykin &amp; the Foresight Team in the Field
+              </h2>
+              <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto', fontSize: '1rem' }}>
+                Real field photography of Christopher Boykin and our certified team conducting residential, pre-drywall, radon, thermal, and air quality evaluations across Metro Atlanta.
+              </p>
+            </div>
+            <div className="grid grid-3" style={{ gap: '1.25rem' }}>
+              {FIELD_GALLERY_PHOTOS.map((photo) => (
+                <figure
+                  key={photo.src}
+                  className="card"
+                  style={{ margin: 0, padding: '0.85rem', background: '#FFFFFF', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.w}
+                    height={photo.h}
+                    loading="lazy"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    style={{ width: '100%', height: '220px', objectFit: 'cover', objectPosition: '50% 25%', borderRadius: 'var(--radius-md)' }}
+                  />
+                  <figcaption style={{ fontSize: '0.88rem', color: '#334155', lineHeight: 1.5 }}>
+                    {photo.caption}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
 
           <div style={{ maxWidth: '860px', margin: '0 auto 3rem' }}>

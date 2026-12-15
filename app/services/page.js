@@ -49,7 +49,8 @@ export default function Services() {
       priceNote: 'Popular for $750k+ Estates & Custom Builds',
       description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial scans, thermal imaging, and a 1-on-1 post-report call.',
       details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
-      image: '/images/drone-2.png',
+      image: '/images/drone-2.webp',
+      imageAlt: 'Foresight aerial roof camera scanning a Metro Atlanta estate home',
       slug: 'what-does-home-inspector-look-for-buying-house',
       serviceSlug: 'buyer-inspection'
     },
@@ -59,7 +60,8 @@ export default function Services() {
       priceNote: 'Condos From $295 | Single Family From $345',
       description: 'Our core full-home inspection covering the structure, roof, electrical, plumbing, HVAC, and built-in systems. Two certified inspectors walk the home together so nothing gets rushed.',
       details: ['Two inspectors on site', 'Thermal imaging scan included', 'Detailed digital report within 24 hours', '$10,000 Master Warranty included'],
-      image: '/images/ac-pic.png',
+      image: '/images/ac-pic.webp',
+      imageAlt: 'Two certified Foresight home inspectors testing an exterior HVAC AC condenser unit in Metro Atlanta, GA',
       slug: 'what-does-home-inspector-look-for-buying-house',
       serviceSlug: 'buyer-inspection'
     },
@@ -69,7 +71,8 @@ export default function Services() {
       priceNote: 'Prevent transaction deal-killers before listing',
       description: 'Spot costly defects before your house hits the market. Fix or disclose issues on your timeline and avoid last-minute repair surprises during due diligence.',
       details: ['Full major systems review', 'Proactive repair planning tool', 'Increased transaction speed', 'Thermal scan included'],
-      image: '/images/crawlspace.png',
+      image: '/images/crawlspace.webp',
+      imageAlt: 'Two certified Foresight home inspectors evaluating an encapsulated crawlspace in Metro Atlanta, GA',
       slug: 'pre-listing-seller-inspection-guide',
       serviceSlug: 'pre-listing-inspection'
     },
@@ -79,7 +82,8 @@ export default function Services() {
       priceNote: 'Pre-Drywall From $275 | Final Move-In From $400',
       description: 'Independent third-party quality checks for your new build. We work smoothly alongside site superintendents on pre-drywall framing checks and final move-in inspections.',
       details: ['InterNACHI® Certified New Construction Inspector', 'Pre-drywall framing & mechanical evaluation', 'Final phase move-in inspection', 'Objective builder punch list', 'Workmanship & code-reference review'],
-      image: '/images/drone-2.png',
+      image: '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp',
+      imageAlt: 'Christopher Boykin and a second certified inspector checking Phase 1 pre-drywall framing in Metro Atlanta, GA',
       slug: 'why-new-construction-needs-inspections',
       serviceSlug: 'new-construction-inspection',
       briefing: {
@@ -100,7 +104,8 @@ export default function Services() {
       price: 'From $345',
       description: 'Booked before your 1-year builder warranty runs out. You get an itemized, photo-backed punch list so the builder covers settling, framing shifts, and mechanical fixes before month 12.',
       details: ['Detailed builder-ready report', 'Mechanical & structural check', 'Saves thousands in future repairs', 'Maximum warranty utilization'],
-      image: '/images/gas-meter.png',
+      image: '/images/gas-meter.webp',
+      imageAlt: 'Christopher Boykin checking a gas water heater with a combustible gas detector in Atlanta, GA',
       slug: '11-month-warranty-inspection-guide',
       serviceSlug: '11-month-warranty-inspection',
       briefing: {
@@ -121,7 +126,8 @@ export default function Services() {
       price: 'Call for Quote',
       description: 'Detailed mechanical and safety check for residential pools and spas. We test pumps, filters, heaters, plumbing lines, shell condition, safety gates, and GFCI shock protection.',
       details: ['Comprehensive pool & spa inspection', 'Pump & heater functional tests', 'Safety barrier & GFCI electrical review', 'Filter and plumbing line evaluation'],
-      image: '/images/pool-inspecting.png',
+      image: '/images/pool-inspecting.webp',
+      imageAlt: 'Christopher Boykin inspecting residential pool equipment and water safety in Atlanta, GA',
       slug: 'pool-and-spa-inspection-guide',
       serviceSlug: 'pool-inspection',
       briefing: {
@@ -142,7 +148,8 @@ export default function Services() {
       price: 'Call for Quote',
       description: 'We run a high-definition sewer camera down your main drain line from the cleanout to the street main or septic tank. It is a smart safeguard on older homes and tree-lined lots.',
       details: ['High-definition sewer video camera', 'Main lateral line inspection', 'Full digital video recording provided', 'Detects root intrusion, bellies, and cracks'],
-      image: '/images/sewer-scope.png',
+      image: '/images/sewer-scope.webp',
+      imageAlt: 'Christopher Boykin running a fiber-optic sewer scope camera into a residential cleanout in Atlanta, GA',
       slug: 'sewer-scope-inspection-guide',
       serviceSlug: 'sewer-scope-inspection',
       briefing: {
@@ -163,6 +170,8 @@ export default function Services() {
       price: 'Call for Quote',
       description: 'Subterranean termites cause hidden framing damage across Georgia. We coordinate the Official Georgia Wood Infestation Inspection Report required for real estate closings.',
       details: ['Official GA WDO Inspection Report', 'Identifies active and past termite activity', 'Checks for wood-boring beetles & fungus', 'Standard requirement for mortgage approvals'],
+      image: '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp',
+      imageAlt: 'Christopher Boykin probing wood sill trim for termite and WDO clearance in Metro Atlanta, GA',
       slug: 'termite-and-wdo-inspection-guide',
       serviceSlug: 'termite-inspection',
       briefing: {
@@ -183,6 +192,8 @@ export default function Services() {
       price: 'Call for Quote',
       description: 'Radon is an invisible, odorless gas common in Georgia granite soil. We place 48-hour continuous electronic monitors following EPA testing rules so you get hourly readings.',
       details: ['Continuous electronic radon monitors', '48-hour professional deployment', 'Strict EPA protocol compliance'],
+      image: '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
+      imageAlt: 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in an Atlanta basement',
       slug: 'hidden-dangers-of-radon-gas-georgia',
       serviceSlug: 'radon-testing',
       briefing: {
@@ -204,7 +215,8 @@ export default function Services() {
       priceNote: 'Certified Independent Microbiology Lab Analysis',
       description: 'Georgia humidity and vented crawlspaces create prime conditions for hidden mold. We collect calibrated indoor spore-trap air samples alongside an outdoor control sample for accredited lab testing.',
       details: ['InterNACHI® Certified Moisture Intrusion Inspector', 'Calibrated spore trap air sampling', 'Outdoor control baseline comparison', 'Accredited microbiology lab report', 'Infrared moisture mapping included', 'Optional surface swabs & species ID (Stachybotrys, etc.)'],
-      image: '/images/crawlspace.png',
+      image: '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp',
+      imageAlt: 'Christopher Boykin setting up a calibrated mold spore-trap indoor air pump in Metro Atlanta, GA',
       slug: 'mold-testing-atlanta-indoor-air-quality-inspection-guide',
       serviceSlug: 'mold-testing',
       briefing: {
@@ -226,7 +238,8 @@ export default function Services() {
       priceNote: 'Airbnb & VRBO Safety & County Code Compliance',
       description: 'Running an Airbnb or Vrbo in Metro Atlanta means meeting local safety and egress rules. We check smoke and CO alarms, exit routes, water heater capacity, HVAC performance, and structure.',
       details: ['Life-safety & egress clearance evaluation', 'High-occupancy mechanical load check', 'Thermal imaging of electrical & HVAC', 'Municipal STR compliance checklist support'],
-      image: '/images/luxury-home.jpg',
+      image: '/images/luxury-home.webp',
+      imageAlt: 'Metro Atlanta short-term rental property inspected for STR safety compliance',
       serviceSlug: 'str-short-term-rental-inspection',
       briefing: {
         title: 'Short-Term Rental (STR) Inspection',
@@ -247,7 +260,8 @@ export default function Services() {
       priceNote: 'Optional Inspection Add-On or Standalone Outside Report Review',
       description: 'Standard inspections are diagnostic only under InterNACHI rules. When you need numbers for negotiations, we prepare Metro Atlanta trade repair estimates formatted for Georgia repair amendments.',
       details: ['Trade labor & materials breakdowns', 'Sample Georgia repair amendment language', 'Available as an add-on for Foresight clients', 'Available for standalone outside report reviews'],
-      image: '/images/ac-pic.png',
+      image: '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
+      imageAlt: 'Christopher Boykin reviewing digital inspection repair findings with Atlanta homebuyers',
       guideHref: '/repair-credit-calculator',
       briefing: {
         title: 'Contractor Repair Cost & Pricing Estimates',
@@ -266,7 +280,8 @@ export default function Services() {
       priceNote: 'DeKalb Housing Bond, Housing Authorities & Non-Profit Rehab Scope',
       description: 'Independent pre-rehab baseline checks and post-rehab contractor sign-offs for municipal housing programs and affordable housing builders across DeKalb County and Metro Atlanta.',
       details: ['Pre-rehab scope documentation', 'Post-rehab draw verification', 'DeKalb Low-Flow Plumbing compliance', 'CMI-led two-inspector team'],
-      image: '/images/crawlspace.png',
+      image: '/images/two-inspectors-electrical-panel-inspection.webp',
+      imageAlt: 'Christopher Boykin and second certified inspector evaluating a 200-amp electrical panel in Atlanta, GA',
       slug: 'pre-rehab-post-rehab-inspections-dekalb',
       serviceSlug: 'municipal-rehab-inspections'
     }
@@ -480,10 +495,10 @@ export default function Services() {
                   <div style={{ position: 'relative', width: '100%', height: '200px' }}>
                     <Image
                       src={s.image}
-                      alt={s.title}
+                      alt={s.imageAlt || s.title}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      style={{ objectFit: 'cover' }}
+                      style={{ objectFit: 'cover', objectPosition: '50% 25%' }}
                     />
                     {idx === 0 && <div className="badge" style={{ position: 'absolute', top: '1rem', left: '1rem', zIndex: 10 }}>Core Service</div>}
                   </div>
@@ -575,10 +590,10 @@ export default function Services() {
                   <div style={{ position: 'relative', width: '110px', height: '110px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                     <Image
                       src={s.image}
-                      alt={s.title}
+                      alt={s.imageAlt || s.title}
                       fill
                       sizes="110px"
-                      style={{ objectFit: 'cover' }}
+                      style={{ objectFit: 'cover', objectPosition: '50% 25%' }}
                     />
                   </div>
                 )}
@@ -697,10 +712,11 @@ export default function Services() {
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
-                  src="/images/thermal-1.png"
-                  alt="Infrared Thermal Imaging camera inspecting home electrical heat profile"
+                  src="/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp"
+                  alt="Christopher Boykin and a second certified inspector scanning residential walls with a calibrated infrared thermal camera in Atlanta, GA"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  sizes="90px"
+                  style={{ objectFit: 'cover', objectPosition: '50% 20%' }}
                 />
               </div>
               <div>

@@ -387,23 +387,40 @@ export default async function ServiceHubPage({ params }) {
   ];
 
   const serviceImages = {
-    'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.png`,
-    'pool-spa-inspection': `${SITE_URL}/images/pool-inspecting.png`,
-    'pool-inspection': `${SITE_URL}/images/pool-inspecting.png`,
-    'thermal-imaging': `${SITE_URL}/images/thermal-1.png`,
-    'mold-testing': `${SITE_URL}/images/thermal-1.png`,
-    'mold-inspection': `${SITE_URL}/images/thermal-1.png`,
-    'termite-inspection': `${SITE_URL}/images/crawlspace.png`,
-    'termite-wdo-inspection': `${SITE_URL}/images/crawlspace.png`,
-    '11-month-warranty-inspection': `${SITE_URL}/images/luxury-home.jpg`,
-    'pre-listing-inspection': `${SITE_URL}/images/luxury-home.jpg`,
-    'new-construction-inspection': `${SITE_URL}/images/luxury-home.jpg`,
-    'pre-drywall-inspection': `${SITE_URL}/images/luxury-home.jpg`,
-    'commercial-property-inspection': `${SITE_URL}/images/luxury-home.jpg`,
-    'buyer-inspection': `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
-    'home-buyer-inspection': `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`
+    'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.webp`,
+    'pool-spa-inspection': `${SITE_URL}/images/pool-inspecting.webp`,
+    'pool-inspection': `${SITE_URL}/images/pool-inspecting.webp`,
+    'thermal-imaging': `${SITE_URL}/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp`,
+    'mold-testing': `${SITE_URL}/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp`,
+    'mold-inspection': `${SITE_URL}/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp`,
+    'termite-inspection': `${SITE_URL}/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp`,
+    'termite-wdo-inspection': `${SITE_URL}/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp`,
+    'radon-testing': `${SITE_URL}/images/christopher-boykin-radon-testing-atlanta-ga.webp`,
+    '11-month-warranty-inspection': `${SITE_URL}/images/gas-meter.webp`,
+    'pre-listing-inspection': `${SITE_URL}/images/crawlspace.webp`,
+    'new-construction-inspection': `${SITE_URL}/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp`,
+    'pre-drywall-inspection': `${SITE_URL}/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp`,
+    'commercial-property-inspection': `${SITE_URL}/images/drone-remote.webp`,
+    'buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`,
+    'home-buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`
   };
-  const primaryProductImage = serviceImages[canonicalService] || `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`;
+  const serviceFieldPhotos = {
+    'radon-testing': { src: '/images/christopher-boykin-radon-testing-atlanta-ga.webp', alt: 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in a Metro Atlanta basement', caption: '48-hour continuous electronic radon monitoring placed on site in Metro Atlanta.' },
+    'termite-inspection': { src: '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp', alt: 'Christopher Boykin inspecting brick foundation and wood sill plate for termite and WDO clearance in Atlanta, GA', caption: 'Checking foundation sill plates and crawlspace access for Official Georgia WDO clearance.' },
+    'termite-wdo-inspection': { src: '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp', alt: 'Christopher Boykin inspecting brick foundation and wood sill plate for termite and WDO clearance in Atlanta, GA', caption: 'Checking foundation sill plates and crawlspace access for Official Georgia WDO clearance.' },
+    'mold-testing': { src: '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp', alt: 'Christopher Boykin setting up a calibrated mold spore-trap indoor air quality pump in Metro Atlanta', caption: 'Calibrated indoor spore-trap air sampling paired with an outdoor control baseline.' },
+    'new-construction-inspection': { src: '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp', alt: 'Christopher Boykin and a second certified inspector checking Phase 1 pre-drywall wood framing in Metro Atlanta, GA', caption: 'Two certified inspectors check pre-drywall framing, hurricane ties, and rough-in plumbing before walls close.' },
+    'pre-drywall-inspection': { src: '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp', alt: 'Christopher Boykin and a second certified inspector checking Phase 1 pre-drywall wood framing in Metro Atlanta, GA', caption: 'Two certified inspectors check pre-drywall framing, hurricane ties, and rough-in plumbing before walls close.' },
+    'sewer-scope-inspection': { src: '/images/sewer-scope.webp', alt: 'Christopher Boykin feeding a fiber-optic sewer camera into a residential cleanout in Atlanta, GA', caption: 'HD fiber-optic sewer lateral camera check from the yard cleanout to the street main.' },
+    'pool-inspection': { src: '/images/pool-inspecting.webp', alt: 'Christopher Boykin inspecting residential pool equipment and water safety in Metro Atlanta', caption: 'Full pump, filter, heater, shell, and electrical GFCI safety bonding check.' },
+    'pool-spa-inspection': { src: '/images/pool-inspecting.webp', alt: 'Christopher Boykin inspecting residential pool equipment and water safety in Metro Atlanta', caption: 'Full pump, filter, heater, shell, and electrical GFCI safety bonding check.' },
+    '11-month-warranty-inspection': { src: '/images/gas-meter.webp', alt: 'Christopher Boykin checking a gas water heater with a combustible gas detector in Atlanta, GA', caption: 'Month-11 mechanical, structural, and gas safety inspection before your builder warranty expires.' },
+    'pre-listing-inspection': { src: '/images/crawlspace.webp', alt: 'Two certified Foresight home inspectors checking encapsulated crawlspace joists in Metro Atlanta, GA', caption: 'Two certified inspectors walk your structure and crawlspace before hitting the MLS.' },
+    'buyer-inspection': { src: '/images/foresight-two-inspector-team-atlanta-ga.webp', alt: 'Christopher Boykin and Foresight Home Inspections diverse certified two-inspector team in Metro Atlanta, GA', caption: 'Two certified inspectors check structural and mechanical systems together on every home.' },
+    'home-buyer-inspection': { src: '/images/foresight-two-inspector-team-atlanta-ga.webp', alt: 'Christopher Boykin and Foresight Home Inspections diverse certified two-inspector team in Metro Atlanta, GA', caption: 'Two certified inspectors check structural and mechanical systems together on every home.' },
+  };
+  const activeFieldPhoto = serviceFieldPhotos[canonicalService] || { src: '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp', alt: 'Christopher Boykin and a certified inspector scanning a Metro Atlanta home with a calibrated infrared thermal camera', caption: 'Two certified inspectors with calibrated infrared thermal imaging and same-day digital reports.' };
+  const primaryProductImage = serviceImages[canonicalService] || `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`;
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -640,6 +657,21 @@ export default async function ServiceHubPage({ params }) {
             <p style={{ fontSize: '1.1rem', color: '#334155', lineHeight: 1.8, marginBottom: '1.5rem' }}>
               {serviceData.description}
             </p>
+            <figure style={{ margin: '0 0 1.75rem 0', background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-lg)', padding: '1rem', display: 'flex', gap: '1.25rem', alignItems: 'center', flexWrap: 'wrap' }}>
+              <Image
+                src={activeFieldPhoto.src}
+                alt={activeFieldPhoto.alt}
+                width={820}
+                height={820}
+                loading="lazy"
+                sizes="(max-width: 768px) 100vw, 240px"
+                style={{ width: '220px', maxWidth: '100%', height: 'auto', borderRadius: 'var(--radius-md)', objectFit: 'cover', flexShrink: 0 }}
+              />
+              <figcaption style={{ flex: 1, minWidth: '220px', fontSize: '0.96rem', color: '#334155', lineHeight: 1.6 }}>
+                <strong style={{ display: 'block', color: '#0F172A', marginBottom: '0.25rem' }}>Foresight Two-Inspector Team &bull; Metro Atlanta Field Photo</strong>
+                {activeFieldPhoto.caption}
+              </figcaption>
+            </figure>
 
             {canonicalService === 'new-construction-inspection' && (
               <div className="service-cert-banner">

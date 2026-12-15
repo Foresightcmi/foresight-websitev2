@@ -6,19 +6,19 @@ export const dynamic = 'force-static';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 const SERVICE_HUB_IMAGES = {
-  'buyer-inspection': ['/images/two-inspectors-electrical-panel-inspection.webp', '/images/luxury-home.webp'],
-  'radon-testing': ['/images/services/radon-testing-poster.webp'],
+  'buyer-inspection': ['/images/foresight-two-inspector-team-atlanta-ga.webp', '/images/two-inspectors-electrical-panel-inspection.webp', '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp', '/images/luxury-home.webp'],
+  'radon-testing': ['/images/christopher-boykin-radon-testing-atlanta-ga.webp', '/images/services/radon-testing-poster.webp'],
   'sewer-scope-inspection': ['/images/sewer-scope.webp', '/images/sewer-scope-2.webp', '/images/services/sewer-scope-poster.webp'],
   'pool-inspection': ['/images/pool-inspecting.webp', '/images/services/pool-and-spa-poster.webp'],
-  'termite-inspection': ['/images/crawlspace.webp', '/images/services/termite-inspection-poster.webp'],
-  'new-construction-inspection': ['/images/drone-2.webp', '/images/internachi_new_construction_inspector.webp', '/images/services/new-construction-poster.webp'],
-  'pre-listing-inspection': ['/images/luxury-home.webp', '/images/crawlspace.webp'],
-  '11-month-warranty-inspection': ['/images/11-month-warranty-logo.webp', '/images/services/11-month-warranty-poster.webp'],
+  'termite-inspection': ['/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp', '/images/crawlspace.webp', '/images/services/termite-inspection-poster.webp'],
+  'new-construction-inspection': ['/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp', '/images/drone-2.webp', '/images/internachi_new_construction_inspector.webp', '/images/services/new-construction-poster.webp'],
+  'pre-listing-inspection': ['/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp', '/images/crawlspace.webp', '/images/luxury-home.webp'],
+  '11-month-warranty-inspection': ['/images/gas-meter.webp', '/images/11-month-warranty-logo.webp', '/images/services/11-month-warranty-poster.webp'],
   'str-short-term-rental-inspection': ['/images/services/short-term-rental-poster.webp', '/images/luxury-home.webp'],
-  'mold-testing': ['/images/thermal-1.webp', '/images/services/mold-testing-poster.webp'],
-  'commercial-property-inspection': ['/images/luxury-home.webp', '/images/drone-2.webp'],
-  'pre-drywall-inspection': ['/images/drone-2.webp', '/images/luxury-home.webp'],
-  'municipal-rehab-inspections': ['/images/crawlspace.webp', '/images/two-inspectors-electrical-panel-inspection.webp'],
+  'mold-testing': ['/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp', '/images/moisture-meter.webp', '/images/services/mold-testing-poster.webp'],
+  'commercial-property-inspection': ['/images/drone-remote.webp', '/images/luxury-home.webp', '/images/drone-2.webp'],
+  'pre-drywall-inspection': ['/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp', '/images/drone-2.webp'],
+  'municipal-rehab-inspections': ['/images/two-inspectors-electrical-panel-inspection.webp', '/images/crawlspace.webp'],
 };
 
 const VIDEO_POSTERS = [
@@ -32,6 +32,28 @@ const VIDEO_POSTERS = [
   ['/videos/mold-indoor-air-quality-testing', '/images/services/mold-testing-poster.webp'],
   ['/videos/short-term-rental-str-compliance-inspection', '/images/services/short-term-rental-poster.webp'],
 ];
+
+const IMAGE_TITLES = {
+  '/images/Christopher_Boykin.webp': 'Christopher Boykin, CMI #MICB-1082 — Lead Certified Master Inspector in Metro Atlanta, GA',
+  '/images/foresight-two-inspector-team-atlanta-ga.webp': 'Lead Certified Master Inspector Christopher Boykin and Foresight Home Inspections diverse certified team in Metro Atlanta, GA',
+  '/images/christopher-boykin-certified-master-inspector-atlanta.webp': 'Christopher Boykin, CMI — Foresight Home Inspections Founder Portrait in Atlanta, GA',
+  '/images/two-inspectors-electrical-panel-inspection.webp': 'Christopher Boykin and second certified inspector inspecting a 200-amp electrical panel in Atlanta, GA',
+  '/images/christopher-boykin-radon-testing-atlanta-ga.webp': 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in an Atlanta basement',
+  '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp': 'Christopher Boykin inspecting foundation sill wood for termite and WDO clearance in Metro Atlanta, GA',
+  '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp': 'Two certified Foresight home inspectors evaluating Phase 1 pre-drywall framing in Metro Atlanta, GA',
+  '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp': 'Christopher Boykin operating a calibrated mold spore-trap indoor air sampling pump in Atlanta, GA',
+  '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp': 'Christopher Boykin reviewing digital inspection report findings with Atlanta homebuyers',
+  '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp': 'Two certified Foresight home inspectors scanning residential walls with a calibrated infrared thermal camera in Atlanta, GA',
+  '/images/ac-pic.webp': 'Two certified Foresight home inspectors evaluating an exterior HVAC AC condenser unit in Metro Atlanta, GA',
+  '/images/crawlspace.webp': 'Two certified Foresight home inspectors evaluating an encapsulated crawlspace in Metro Atlanta, GA',
+  '/images/gas-meter.webp': 'Christopher Boykin testing a gas water heater with a combustible gas detector in Atlanta, GA',
+  '/images/moisture-meter.webp': 'Christopher Boykin checking interior drywall moisture levels in Metro Atlanta, GA',
+  '/images/pool-inspecting.webp': 'Christopher Boykin performing a residential swimming pool and spa inspection in Atlanta, GA',
+  '/images/drone-remote.webp': 'Two certified Foresight home inspectors operating a 4K aerial roof inspection controller in Metro Atlanta, GA',
+  '/images/sewer-scope.webp': 'Christopher Boykin running a fiber-optic sewer scope camera at a residential foundation cleanout',
+  '/images/sewer-scope-2.webp': 'Christopher Boykin inspecting a residential yard sewer cleanout with an HD sewer camera',
+  '/images/roof-1.webp': 'Christopher Boykin inspecting brick chimney flashing and roof shingles in Metro Atlanta, GA',
+};
 
 function escapeXml(str) {
   return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -56,20 +78,46 @@ export async function GET() {
 
   addImages('', [
     '/images/luxury-home.webp',
+    '/images/Christopher_Boykin.webp',
+    '/images/foresight-two-inspector-team-atlanta-ga.webp',
     '/images/two-inspectors-electrical-panel-inspection.webp',
+    '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
+    '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
     '/images/cmi_logo.webp',
     '/images/cpi_logo.webp',
   ]);
-  addImages('/about', ['/images/Christopher_Boykin.webp', '/images/cmi_logo.webp']);
-  addImages('/about/christopher-boykin', ['/images/Christopher_Boykin.webp', '/images/cmi_logo.webp']);
+  addImages('/about', ['/images/Christopher_Boykin.webp', '/images/foresight-two-inspector-team-atlanta-ga.webp', '/images/christopher-boykin-certified-master-inspector-atlanta.webp', '/images/cmi_logo.webp']);
+  addImages('/about/christopher-boykin', [
+    '/images/Christopher_Boykin.webp',
+    '/images/foresight-two-inspector-team-atlanta-ga.webp',
+    '/images/christopher-boykin-certified-master-inspector-atlanta.webp',
+    '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp',
+    '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
+    '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
+    '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp',
+    '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
+    '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp',
+    '/images/cmi_logo.webp',
+  ]);
   addImages('/services', [
+    '/images/foresight-two-inspector-team-atlanta-ga.webp',
     '/images/two-inspectors-electrical-panel-inspection.webp',
+    '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp',
+    '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
+    '/images/christopher-boykin-termite-wdo-inspection-atlanta-ga.webp',
+    '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp',
+    '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
+    '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
     '/images/drone-2.webp',
+    '/images/drone-remote.webp',
     '/images/ac-pic.webp',
     '/images/crawlspace.webp',
     '/images/gas-meter.webp',
+    '/images/moisture-meter.webp',
     '/images/pool-inspecting.webp',
     '/images/sewer-scope.webp',
+    '/images/sewer-scope-2.webp',
+    '/images/roof-1.webp',
     '/images/luxury-home.webp',
   ]);
 
@@ -115,7 +163,11 @@ export async function GET() {
     .map(
       ([loc, imgs]) =>
         `  <url>\n    <loc>${escapeXml(loc)}</loc>\n${[...imgs]
-          .map((img) => `    <image:image>\n      <image:loc>${escapeXml(img)}</image:loc>\n    </image:image>`)
+          .map((img) => {
+            const rel = img.replace(SITE_URL, '');
+            const title = IMAGE_TITLES[rel];
+            return `    <image:image>\n      <image:loc>${escapeXml(img)}</image:loc>${title ? `\n      <image:title>${escapeXml(title)}</image:title>` : ''}\n    </image:image>`;
+          })
           .join('\n')}\n  </url>`
     )
     .join('\n');
