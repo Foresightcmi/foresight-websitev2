@@ -1,9 +1,9 @@
-# 📣 Active Multi-Channel Broadcast: Post #14
-**Title:** Pre-Listing Seller Inspections: Eliminating Deal-Killing Surprises  
-**Topic:** Pre-Listing Seller Inspections  
-**Generated At:** 2026-12-14T06:39:53.053Z  
-**Target Booking Link:** [https://www.fhinspectionsatl.com/services/pre-listing-inspection](https://www.fhinspectionsatl.com/services/pre-listing-inspection)  
-**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/luxury-home.webp](https://www.fhinspectionsatl.com/images/luxury-home.webp)  
+# 📣 Active Multi-Channel Broadcast: Post #15
+**Title:** Pre-Drywall Phase Inspections for New Construction (Starting at $275)  
+**Topic:** Pre-Drywall New Construction Inspections  
+**Generated At:** 2026-12-15T12:57:25.327Z  
+**Target Booking Link:** [https://www.fhinspectionsatl.com/services/pre-drywall-inspection](https://www.fhinspectionsatl.com/services/pre-drywall-inspection)  
+**High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/roof-1.webp](https://www.fhinspectionsatl.com/images/roof-1.webp)  
 **Webhook Status:** `skipped`
 
 ---
@@ -12,23 +12,20 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-Selling your home in Metro Atlanta? Don't let the buyer's inspector control your price and closing timeline!
+Building a new construction home in Metro Atlanta? Once the builder hangs sheetrock, 90% of your home's structural framing, plumbing pipes, electrical wiring, and HVAC ductwork is hidden forever.
 
-A Pre-Listing Inspection by Foresight Home Inspections lets you discover and fix defects on your own terms, before your home goes on the MLS.
+Our Pre-Drywall Phase Inspection (starting at $275) puts two Certified Inspectors on-site before insulation and drywall go up.
 
-• Eliminate last-minute deal-killing surprises.
-• Avoid rushed, overpriced contractor repairs during tight due diligence windows.
-• Provide prospective buyers with a Certified Master Inspector report and thermal scan proof.
-• Close faster and defend your asking price with confidence.
+🔍 What We Spotted: Cut load-bearing floor joists, missing framing nail plates over PEX plumbing, and disconnected attic ductwork.
+💡 What This Could Mean: Structural floor sag, punctured water pipes behind finished walls, and high utility bills.
+🛠️ How We Protect You: Starting at $275, our 2-Inspector team led by Certified Master Inspector® Christopher Boykin delivers a same-day photo punch list so the builder fixes every framing and rough-in defect on their dime before drywall installation.
 
-Foresight provides two certified inspectors on every job with same-day digital reporting and free thermal imaging.
-
-Call 678-480-2110 or get your instant quote online 24/7.
+Call 678-480-2110 or book online 24/7 at https://www.fhinspectionsatl.com/services/pre-drywall-inspection.
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
-**Link:** https://www.fhinspectionsatl.com/services/pre-listing-inspection  
-**Photo:** Attach `https://www.fhinspectionsatl.com/images/luxury-home.webp`
+**Link:** https://www.fhinspectionsatl.com/services/pre-drywall-inspection  
+**Photo:** Attach `https://www.fhinspectionsatl.com/images/roof-1.webp`
 
 ---
 
@@ -36,23 +33,21 @@ Call 678-480-2110 or get your instant quote online 24/7.
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-Planning to sell your home in Metro Atlanta this season? 🏡📈
+Building a new home in Metro Atlanta? Don't let the builder hang drywall before an independent Pre-Drywall Inspection! 🏗️🏠
 
-Nothing kills a real estate deal faster than a surprise defect discovery during the buyer's due diligence period. Suddenly, you're faced with panicked buyers demanding tens of thousands in repair credits, or walking away completely!
+Once the sheetrock goes up, your structural studs, load-bearing beams, PEX water lines, and electrical rough-ins are sealed behind walls forever.
 
-A Foresight Pre-Listing Seller Inspection puts YOU in the driver's seat:
-
-✅ Find & Fix First: Discover roof, plumbing, and electrical issues before the buyer does, fixing them on your schedule at reasonable contractor prices.
-✅ Defend Your Full Asking Price: Present buyers with an independent Certified Master Inspector report proving your home’s condition.
-✅ Zero Renegotiation Stress: Smooth closings with zero last-minute drama.
+🔍 What We Spotted: Notched floor joists, missing metal nail plates protecting plumbing pipes, and unsealed exterior wall penetrations.
+💡 What This Could Mean: Punctured water pipes when drywall screws are driven in, structural sagging, and hidden moisture intrusion.
+🛠️ How We Protect You: Starting at just $275, Foresight sends Two Certified Inspectors led by Certified Master Inspector® Christopher Boykin to evaluate every stud, truss, and rough-in before drywall goes up.
 
 "Hindsight is expensive... Choose Foresight!"
 
-👉 Schedule your Pre-Listing Home Inspection today:
-https://www.fhinspectionsatl.com/services/pre-listing-inspection
-📞 Call: 678-480-2110
+👉 Book your Pre-Drywall Inspection online 24/7 (Starting at $275):
+https://www.fhinspectionsatl.com/services/pre-drywall-inspection
+📞 Direct CMI Hotline: (678) 480-2110
 
-#SellerTips #AtlantaHomeSeller #RealEstateAtlanta #ListingAgent #HomeInspection #ForesightHomeInspections
+#NewConstructionAtlanta #PreDrywallInspection #HomeBuilding #AtlantaRealEstate #CertifiedMasterInspector #ForesightHomeInspections
 ```
 
 ---
@@ -61,19 +56,19 @@ https://www.fhinspectionsatl.com/services/pre-listing-inspection
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-Atlanta Pre-Listing Seller Home Inspection: Why pre-inspecting your listing before it hits GAMLS/FMLS protects your asking price and prevents due diligence cancellations.
+Pre-Drywall Phase Inspection in Metro Atlanta (Starting at $275): Why every new construction buyer needs an independent framing and rough-in inspection before sheetrock installation.
 
-When a seller lists a property without a pre-listing inspection, the buyer's inspector controls the narrative during due diligence.
+Municipal code inspectors in high-growth counties like Forsyth, Cherokee, Gwinnett, and Fulton often spend less than 15 minutes per lot. Once drywall is hung, structural and mechanical rough-in defects are concealed permanently.
 
-🔍 What We Spotted: Hidden roof flashing leaks, crawlspace moisture, and double-tapped panel breakers discovered before listing.
-💡 What This Could Mean: Fixing minor defects on your own schedule prevents $10,000+ last-minute buyer repair credit demands.
-🛠️ How We Protect You: Our 2-Inspector Certified Master Inspector team delivers a same-day report with free thermal imaging and 4K drone roof scans starting at $345 for single-family homes ($295 for condos).
+🔍 What We Spotted: Over-notched engineered I-joists, missing metal protective nail plates over PEX supply lines, loose anchor bolts, and disconnected HVAC supply boots.
+💡 What This Could Mean: Expensive post-closing drywall tear-outs, slab leaks, and structural deflection.
+🛠️ How We Protect You: Starting at $275 (up to 1,500 sq ft = $275; 1,501–2,500 = $300; 2,501–3,500 = $350; 3,501+ = $400), our 2-Inspector Certified Master Inspector team delivers a builder-ready same-day photo punch list.
 
-Schedule your Pre-Listing Seller Inspection online 24/7:
-https://www.fhinspectionsatl.com/services/pre-listing-inspection
+Book your Pre-Drywall Phase Inspection online:
+https://www.fhinspectionsatl.com/services/pre-drywall-inspection
 
-#RealEstateListing #ListingAgent #AtlantaRealEstate #CertifiedMasterInspector #AtlantaRealtors #ForesightHomeInspections
+#NewConstruction #PreDrywall #AtlantaRealtors #BuildingScience #CertifiedMasterInspector #ForesightHomeInspections
 ```
 
 ---
-*Next post in rotation:* **Post #15: "Pre-Drywall Phase Inspections for New Construction (Starting at $275)"**
+*Next post in rotation:* **Post #16: "Certified Mold & Indoor Air Quality Lab Testing (Call for Quote)"**

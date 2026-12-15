@@ -390,5 +390,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/pre-listing-inspection"
+  },
+  {
+    "postId": 15,
+    "title": "Pre-Drywall Phase Inspections for New Construction (Starting at $275)",
+    "publishedAt": "2026-12-15T12:57:25.327Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/pre-drywall-inspection"
   }
 ]
