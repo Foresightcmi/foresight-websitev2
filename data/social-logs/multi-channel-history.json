@@ -410,5 +410,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/mold-testing"
+  },
+  {
+    "postId": 17,
+    "title": "Norcross, GA Home Inspections — 2 Certified Inspectors & Same-Day Report",
+    "publishedAt": "2026-12-16T23:11:49.431Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/norcross"
   }
 ]
