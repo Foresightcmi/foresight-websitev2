@@ -1,13 +1,13 @@
 {
-  "targetKeyword": "property inspections johns creek, ga",
+  "targetKeyword": "home construction inspections acworth, ga",
   "relatedKeywords": [
-    "who is the best home inspector in my area",
-    "new construction inspection near me",
-    "what is the best home inspection certification",
-    "what is the best home inspection company",
-    "what is the best home inspection"
+    "rental condition check inspections in canton, ga",
+    "termite inspection cost near me",
+    "hvac inspection cost near me",
+    "property inspections johns creek, ga",
+    "termite inspection near me"
   ],
-  "score": 39,
+  "score": 52,
   "priorityInternalLinkTargets": [
     {
       "url": "/quote",
@@ -15,74 +15,70 @@
       "gscClicks": 0
     },
     {
-      "url": "/service-areas/sandy-springs",
+      "url": "/services",
       "conversionRatePct": 100,
       "gscClicks": 0
     },
     {
-      "url": "/services",
-      "conversionRatePct": 50,
+      "url": "/services/sewer-scope-inspection/atlanta",
+      "conversionRatePct": 100,
       "gscClicks": 0
     },
     {
-      "url": "/defects/stucco-eifs-moisture-inspection",
-      "conversionRatePct": 20,
+      "url": "/services/termite-inspection/smyrna",
+      "conversionRatePct": 100,
       "gscClicks": 0
     },
     {
-      "url": "/services/mold-testing/fayetteville",
-      "conversionRatePct": 14.29,
+      "url": "/services/mold-testing",
+      "conversionRatePct": 33.33,
       "gscClicks": 1
     }
   ],
   "allOpportunities": [
     {
+      "keyword": "home construction inspections acworth, ga",
+      "score": 52
+    },
+    {
+      "keyword": "rental condition check inspections in canton, ga",
+      "score": 42
+    },
+    {
+      "keyword": "termite inspection cost near me",
+      "score": 42
+    },
+    {
+      "keyword": "hvac inspection cost near me",
+      "score": 41
+    },
+    {
       "keyword": "property inspections johns creek, ga",
-      "score": 39
+      "score": 40
     },
     {
-      "keyword": "who is the best home inspector in my area",
-      "score": 36
-    },
-    {
-      "keyword": "new construction inspection near me",
+      "keyword": "termite inspection near me",
       "score": 34
     },
     {
-      "keyword": "what is the best home inspection certification",
-      "score": 33
-    },
-    {
-      "keyword": "what is the best home inspection company",
-      "score": 33
-    },
-    {
-      "keyword": "what is the best home inspection",
-      "score": 33
-    },
-    {
-      "keyword": "commercial inspections fulton county",
-      "score": 32
+      "keyword": "termite inspection companies near me",
+      "score": 34
     },
     {
       "keyword": "commercial inspections gwinnett county",
-      "score": 32
+      "score": 33
     },
     {
-      "keyword": "is it worth becoming a home inspector",
-      "score": 32
+      "keyword": "hvac inspection near me",
+      "score": 33
     },
     {
-      "keyword": "is it worth being a home inspector",
-      "score": 32
+      "keyword": "what is a radon test for home inspection",
+      "score": 33
     },
     {
-      "keyword": "is it worth getting a home inspector",
-      "score": 32
-    },
-    {
-      "keyword": "is infrared home inspection worth it",
-      "score": 31
+      "keyword": "what do home inspections cost",
+      "score": 33
     },
     {
       "keyword": "efis stucco evaluations",
@@ -93,30 +89,34 @@
       "score": 30
     },
     {
-      "keyword": "can you fail a home inspection",
-      "score": 30
-    },
-    {
       "keyword": "sewer scope inspection near me",
       "score": 28
     },
     {
-      "keyword": "why would a home inspection fail",
-      "score": 27
-    },
-    {
-      "keyword": "new construction inspection cost",
-      "score": 27
+      "keyword": "pre listing inspection near me",
+      "score": 28
     },
     {
       "keyword": "what if home inspection reveals problems",
       "score": 27
     },
     {
-      "keyword": "is home inspection worth it reddit",
-      "score": 25
+      "keyword": "how to pas nachi home inspection test",
+      "score": 27
+    },
+    {
+      "keyword": "why do home inspections take so long",
+      "score": 27
+    },
+    {
+      "keyword": "what do home inspections check for",
+      "score": 27
+    },
+    {
+      "keyword": "what do home inspections consist of",
+      "score": 27
     }
   ],
-  "discoveredAt": "2026-12-10T04:47:47.262Z",
+  "discoveredAt": "2026-12-16T21:58:29.243Z",
   "source": "seo-governor+google-suggest"
 }
