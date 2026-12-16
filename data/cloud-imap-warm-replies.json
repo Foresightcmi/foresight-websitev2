@@ -57,9 +57,16 @@
     "ashley_martin@fd.org|RE: [EXTERNAL] Fwd: Payment of a US District Court Violation Notice:",
     "volami488@gmail.com|Re: Inquiry About Home Inspection Services",
     "store-news@amazon.com|=?UTF-8?B?Q29uZ3JhdHMhIFlvdSdyZSBlbGlnaWI=?=",
-    "jsmith@theknowledgehouse.org|You're invited! Citi Tech Talk, Feb. 9 (first TKH alumni event of"
+    "jsmith@theknowledgehouse.org|You're invited! Citi Tech Talk, Feb. 9 (first TKH alumni event of",
+    "kkuhn@elitemga.com|Re: Need Assistance with filing a claim for condo"
   ],
   "recentReplies": [
+    {
+      "email": "kkuhn@elitemga.com",
+      "subject": "Re: Need Assistance with filing a claim for condo",
+      "snippet": "com> Subject: Re: Need Assistance with filing a claim for condo Message-ID: <SJ2PR22MB5058C8DD80BA40DC8E572AB7DC5E2@SJ2PR22MB5058.namprd22.prod.outlook.com> ) A4 OK Success",
+      "detectedAt": "2026-12-16T22:43:04.379Z"
+    },
     {
       "email": "jsmith@theknowledgehouse.org",
       "subject": "You're invited! Citi Tech Talk, Feb. 9 (first TKH alumni event of",
@@ -353,12 +360,6 @@
       "subject": "RE: SCHEDULED RADON TEST: 23 BLUE HERON POINT ACWORTH, GA",
       "snippet": "bject: RE: SCHEDULED RADON TEST: 23 BLUE HERON POINT ACWORTH, GA Message-ID: <BYAPR14MB287235EC7E7A11F1FE6D9A93BF7D2@BYAPR14MB2872.namprd14.prod.outlook.com> ) A4 OK Success",
       "detectedAt": "2026-11-16T01:11:40.743Z"
-    },
-    {
-      "email": "no_reply@communications.paypal.com",
-      "subject": "We're updating our terms and conditions",
-      "snippet": "age-ID: <C3.AA.08719.C37F8FA6@ccg13mail09> From: PayPal Communications <no_reply@communications.paypal.com> Subject: We're updating our terms and conditions ) A4 OK Success",
-      "detectedAt": "2026-11-15T01:09:12.799Z"
     }
   ]
 }
