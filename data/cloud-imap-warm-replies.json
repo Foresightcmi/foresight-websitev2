@@ -52,9 +52,30 @@
     "support@homegauge.com|FORESIGHT POST REPAIR RE-INSPECTION AGREEMENT for 3286 Morris Hills",
     "ltgates2012@gmail.com|Re: Inspection Agreement from FORESIGHT HOME INSPECTIONS, LLC -",
     "aws-marketing-email-replies@amazon.com|Best of AWS re:Invent is tomorrow and registration is free",
-    "michelle.stevens@sunshinelegacypropertiesllc.com|=?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?="
+    "michelle.stevens@sunshinelegacypropertiesllc.com|=?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?=",
+    "phyllis.clerk@usdoj.gov|RE: [EXTERNAL] Fwd: Payment of a US District Court Violation Notice:",
+    "ashley_martin@fd.org|RE: [EXTERNAL] Fwd: Payment of a US District Court Violation Notice:",
+    "volami488@gmail.com|Re: Inquiry About Home Inspection Services"
   ],
   "recentReplies": [
+    {
+      "email": "volami488@gmail.com",
+      "subject": "Re: Inquiry About Home Inspection Services",
+      "snippet": "\" <volami488@gmail.com> Message-ID: <CALYk8tV-BovEyozYsykUqd64HQJC63Tsp7ndqGTSBTpobo6EAQ@mail.gmail.com> Subject: Re: Inquiry About Home Inspection Services ) A4 OK Success",
+      "detectedAt": "2026-12-16T06:35:27.997Z"
+    },
+    {
+      "email": "ashley_martin@fd.org",
+      "subject": "RE: [EXTERNAL] Fwd: Payment of a US District Court Violation Notice:",
+      "snippet": "EXTERNAL] Fwd: Payment of a US District Court Violation Notice: NG62-E2861130 Message-ID: <SA1PR09MB803133FF54339DB2059BC1CDF45F2@SA1PR09MB8031.namprd09.prod.outlook.com> )",
+      "detectedAt": "2026-12-16T06:35:27.824Z"
+    },
+    {
+      "email": "phyllis.clerk@usdoj.gov",
+      "subject": "RE: [EXTERNAL] Fwd: Payment of a US District Court Violation Notice:",
+      "snippet": "[EXTERNAL] Fwd: Payment of a US District Court Violation Notice: NG62-E2861130 Message-ID: <SA1P110MB13425D50F58F76F9F216419EEB5FA@SA1P110MB1342.NAMP110.PROD.OUTLOOK.COM> )",
+      "detectedAt": "2026-12-16T06:35:27.607Z"
+    },
     {
       "email": "michelle.stevens@sunshinelegacypropertiesllc.com",
       "subject": "=?UTF-8?Q?Re=3A_Congrats_on_313_Angela_Avenue_=28Bowdon=29_=E2=80=94_24=2DHr?=",
@@ -336,24 +357,6 @@
       "subject": "Re: URGENT Field Guidance - Microsoft Outlook Outage - 11/12/2026",
       "snippet": "Message-ID: <CAMsuLW+YfXqowjjZkf73U4PaBj+06asBK74yHQiM-YQT1738gw@mail.gmail.com> Subject: Re: URGENT Field Guidance - Microsoft Outlook Outage - 11/12/2026 ) A4 OK Success",
       "detectedAt": "2026-11-12T20:51:05.429Z"
-    },
-    {
-      "email": "heather@themortgagepeach.com",
-      "subject": "Re: HOME INSPECTOR CREDENTIALS: 3286 MORRIS HILLS DRIVE DACULA, GA",
-      "snippet": "tgagepeach.com> Subject: Re: HOME INSPECTOR CREDENTIALS: 3286 MORRIS HILLS DRIVE DACULA, GA 30019 Message-Id: <4CF99E35-BE4D-4ECF-AF74-2B2CD74FE2D2@themortgagepeach.com> )",
-      "detectedAt": "2026-11-12T20:51:05.147Z"
-    },
-    {
-      "email": "ltgates2012@gmail.com",
-      "subject": "Re: HOME INSPECTOR CREDENTIALS: 3286 MORRIS HILLS DRIVE DACULA, GA",
-      "snippet": "-ID: <CAGhYXGO+Xzj6j5QVuH_7YFqrk0-NMz_YojEdnXurbzi_XAMDYA@mail.gmail.com> Subject: Re: HOME INSPECTOR CREDENTIALS: 3286 MORRIS HILLS DRIVE DACULA, GA 30019 ) A4 OK Success",
-      "detectedAt": "2026-11-12T03:53:35.255Z"
-    },
-    {
-      "email": "eanderson@youneedresults.com",
-      "subject": "Re: [Login Caution] Your Client's Inspection Has Been Scheduled",
-      "snippet": "uneedresults.com> Message-ID: <CAFtKr3bD0vVVAVJswhF3QS7Ae-9rwBAqzCqULvXDbzuqsV2qHg@mail.gmail.com> Subject: Re: [Login Caution] Your Client's Inspection Has Been Scheduled )",
-      "detectedAt": "2026-11-12T03:53:35.197Z"
     }
   ]
 }
