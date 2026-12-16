@@ -3128,6 +3128,26 @@
     "harvestedAt": "2026-12-07T16:16:08.480Z"
   },
   {
+    "recordId": "FOR-061535",
+    "jurisdiction": "Forsyth County (Cumming / North Metro)",
+    "permitName": "Brookemeade Trail — 2025 New Build (2612 sq ft)",
+    "permitType": "Residential New Construction (2025 Build — 11-Month Warranty Window)",
+    "address": "7360 CORNFLOWER CT, CUMMING, GA 30040",
+    "jobValue": 1647090,
+    "status": "Active 11-Month Warranty Window",
+    "statusDate": "2026-12-16",
+    "parcel": "061   535",
+    "quadrant": "Northeast (Forsyth)",
+    "ownerName": "Brookemeade Trail Homeowner",
+    "ownerEmail": null,
+    "ownerPhone": null,
+    "acaLink": "https://geo.forsythco.com/gis/rest/services/Public/Tax_Parcel/FeatureServer/0",
+    "streetView": "https://www.google.com/maps/search/?api=1&query=7360%20CORNFLOWER%20CT%2C%20CUMMING%2C%20GA%2030040",
+    "inspectionOpportunity": "11-Month Builder Warranty Inspection (2 Certified Inspectors + 4K Drone + Thermal)",
+    "estimatedInspectionFee": "From $345",
+    "harvestedAt": "2026-12-16T06:57:36.536Z"
+  },
+  {
     "recordId": "COB-2026-010001",
     "jurisdiction": "Cobb County (Marietta / Smyrna / West Metro)",
     "permitName": "Cobb New Home Permit #2026-010001",
