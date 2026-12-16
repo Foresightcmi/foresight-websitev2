@@ -1,5 +1,18 @@
 {
-  "lastSentByEmail": {},
-  "totalSent": 0,
-  "lastRunAt": null
+  "lastSentByEmail": {
+    "ae@dekalbrealtors.com": "2026-12-16T22:49:00.593Z",
+    "christy@namar.org": "2026-12-16T22:49:23.181Z",
+    "waltonbarrow@gmail.com": "2026-12-16T22:49:44.593Z",
+    "robin@atlcbr.com": "2026-12-16T22:50:05.937Z",
+    "mccrossing@thehdc.org": "2026-12-16T22:50:28.516Z",
+    "reservemc@thehdc.org": "2026-12-16T22:50:52.373Z",
+    "retreatmc@thehdc.org": "2026-12-16T22:51:14.975Z",
+    "hairston@thehdc.org": "2026-12-16T22:51:36.397Z",
+    "springhill@thehdc.org": "2026-12-16T22:52:00.132Z",
+    "springchase@thehdc.org": "2026-12-16T22:52:21.512Z",
+    "starnes@thehdc.org": "2026-12-16T22:52:42.865Z",
+    "avenuesnd@thehdc.org": "2026-12-16T22:53:04.224Z"
+  },
+  "totalSent": 12,
+  "lastRunAt": "2026-12-16T22:53:24.239Z"
 }
