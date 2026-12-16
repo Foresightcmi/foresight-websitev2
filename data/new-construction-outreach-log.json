@@ -1102,5 +1102,45 @@
     "messageId": "<75cffeae-0ee7-77d2-6de8-7aa5ceeed934@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7859670.html",
     "sentAt": "2026-12-13T20:49:27.273Z"
+  },
+  {
+    "recordId": "NC-7812442",
+    "address": "531 S main Street 110, Alpharetta, GA 30009",
+    "recipient": "mikel@thecollectivere.com",
+    "messageId": "<9fc0e916-bcef-a251-0dcb-138917db5d46@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7812442.html",
+    "sentAt": "2026-12-16T22:09:33.540Z"
+  },
+  {
+    "recordId": "NC-7864024",
+    "address": "769 High Falls Court, Jefferson, GA 30549",
+    "recipient": "kgh.realtor@gmail.com",
+    "messageId": "<e63a0117-f50e-a36a-9db6-b298a441fc78@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864024.html",
+    "sentAt": "2026-12-16T22:09:53.844Z"
+  },
+  {
+    "recordId": "NC-7860314",
+    "address": "615 Hickory Flat Road, Milton, GA 30004",
+    "recipient": "taylor@methodatlanta.com",
+    "messageId": "<d10a5980-9ed3-0927-49c5-9fd6bb76a798@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860314.html",
+    "sentAt": "2026-12-16T22:10:14.418Z"
+  },
+  {
+    "recordId": "NC-7727414",
+    "address": "4585 Ryker Road, Cumming, GA 30041",
+    "recipient": "holli@holliclem.com",
+    "messageId": "<db09a673-684d-7dc4-fd67-1c4bdc2d92c3@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7727414.html",
+    "sentAt": "2026-12-16T22:10:34.692Z"
+  },
+  {
+    "recordId": "NC-7789272",
+    "address": "8855 McKaskey Lane, Cumming, GA 30107",
+    "recipient": "bpowers@rockhavenga.com",
+    "messageId": "<b3229f26-49b5-8dd7-97a4-a6e0f0d810c2@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7789272.html",
+    "sentAt": "2026-12-16T22:10:55.045Z"
   }
 ]
