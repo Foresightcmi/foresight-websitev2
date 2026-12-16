@@ -6,8 +6,8 @@ export async function GET() {
   const videos = [
     {
       loc: `${SITE_URL}/videos/complete-home-systems-diagnostic`,
-      title: 'Complete Home Systems Diagnostic Field Demonstration - Foresight Home Inspections',
-      description: 'Lead Certified Master Inspector Christopher Boykin demonstrates our two-inspector diagnostic protocol across Metro Atlanta home systems, covering HVAC, 200A electrical service panels, structural crawlspaces, and infrared thermal imaging.',
+      title: 'Complete Home Systems Inspection Walkthrough - Foresight Home Inspections',
+      description: 'Lead Certified Master Inspector Christopher Boykin walks through our two-inspector home inspection across Metro Atlanta systems, covering HVAC, 200A electrical panels, crawlspaces, and infrared thermal imaging.',
       thumbnail: `${SITE_URL}/images/home-systems-poster.webp`,
       content: `${SITE_URL}/videos/foresight-home-systems.mp4`,
       player: `${SITE_URL}/videos/complete-home-systems-diagnostic`,
@@ -37,7 +37,7 @@ export async function GET() {
     {
       loc: `${SITE_URL}/videos/pool-and-spa-inspections`,
       title: 'Swimming Pool & Spa Inspection in Metro Atlanta - Foresight Inspection Video',
-      description: 'Comprehensive mechanical, plumbing, and electrical life-safety evaluation of swimming pools and spas (call 678-480-2110 for custom quote). Multi-speed pumps, sand/DE filters, heaters, GFCI bonding, and barriers.',
+      description: 'Full mechanical, plumbing, and electrical safety check of swimming pools and spas (call 678-480-2110 for custom quote). Multi-speed pumps, sand and DE filters, heaters, bonding, and barriers.',
       thumbnail: `${SITE_URL}/images/services/pool-and-spa-poster.webp`,
       content: `${SITE_URL}/videos/services/pool-and-spa.mp4`,
       player: `${SITE_URL}/videos/pool-and-spa-inspections`,
@@ -47,7 +47,7 @@ export async function GET() {
     {
       loc: `${SITE_URL}/videos/sewer-scope-inspections`,
       title: 'Sewer Scope Lateral Camera Inspection in Metro Atlanta - Foresight Inspection Video',
-      description: 'High-definition fiber-optic sewer lateral camera inspection from cleanout to city main (call 678-480-2110 for custom quote). Detect root intrusions, low-pitch bellies, and cracked lines before closing.',
+      description: 'High-definition fiber-optic sewer lateral camera inspection from cleanout to city main (call 678-480-2110 for custom quote). Spot tree roots, sagging bellies, and cracked lines before closing.',
       thumbnail: `${SITE_URL}/images/services/sewer-scope-poster.webp`,
       content: `${SITE_URL}/videos/services/sewer-scope.mp4`,
       player: `${SITE_URL}/videos/sewer-scope-inspections`,

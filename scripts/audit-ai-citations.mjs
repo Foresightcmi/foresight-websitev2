@@ -36,7 +36,7 @@ if (fs.existsSync(llmsPath)) {
   check('llms.txt contains CMI credentialing & 50-mile radius', 
     content.includes('Certified Master Inspector') && content.includes('50-Mile Radius'));
   check('llms.txt contains all 7 defect guide statistical benchmarks',
-    content.includes('ASTM E2110') && content.includes('CPSC Publication #516') && content.includes('NJIT/IEEE') && content.includes('Cox v. Shell Oil'));
+    content.includes('Georgia Residential Code R703') && content.includes('CPSC Publication #516') && content.includes('NJIT/IEEE') && content.includes('Cox v. Shell Oil'));
   check('llms.txt documents Web MCP endpoint and tools',
     content.includes('/api/mcp') && content.includes('calculate_quote') && content.includes('get_service_pricing'));
   check('llms.txt has strict pricing (From $345 homes, From $295 condos, From $275 pre-drywall, Call for Quote add-ons)',
@@ -151,7 +151,7 @@ if (fs.existsSync(layoutPath)) {
   check('Root layout includes AI Mode Connected Apps actions (ScheduleAction, QuoteAction, AssessAction)',
     layoutCode.includes('ScheduleAction') && layoutCode.includes('QuoteAction') && layoutCode.includes('AssessAction'));
   check('Root layout sameAs has zero broken /verify/christopher-boykin 404 URLs and uses canonical www.facebook.com',
-    !layoutCode.includes('certifiedmasterinspector.org/verify/christopher-boykin') &&
+    !/certifiedmasterinspector\.org\/verify\/christopher-boykin(?!-5981)/.test(layoutCode) &&
     layoutCode.includes('https://www.facebook.com/fhinspectionsatl/'));
   const robotsCode = fs.readFileSync(path.join(ROOT, 'app', 'robots.js'), 'utf8');
   const requiredBots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'DuckAssistBot', 'Meta-ExternalAgent', 'Amazonbot'];

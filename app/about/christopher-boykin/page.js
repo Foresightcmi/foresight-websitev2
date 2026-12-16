@@ -6,25 +6,25 @@ const PAGE_URL = `${SITE_URL}/about/christopher-boykin`;
 
 export const metadata = {
   title: {
-    absolute: 'Christopher Boykin, CMI | Master Inspector CV & Protocol',
+    absolute: 'Christopher Boykin, CMI | Lead Inspector Bio & Team',
   },
   description:
-    'Verified CV for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Foresight two-inspector protocol from $345 with $35,000 protection.',
+    'Verified bio for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Two certified inspectors from $345 with $35,000 protection.',
   keywords: [
     'Christopher Boykin CMI',
     'MICB-1082',
     'NACHI18051119',
     'Certified Master Inspector Atlanta',
-    'Foresight Home Inspections two inspector protocol',
+    'Foresight Home Inspections two inspector team',
     'unlicensed Georgia home inspector credential',
   ],
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: 'Christopher Boykin, CMI® | Practitioner CV & Dual-Team Protocol',
+    title: 'Christopher Boykin, CMI® | Lead Inspector Bio & Two-Inspector Team',
     description:
-      'Explore all 6 credentials held by Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082) and how Foresight deploys two certified inspectors on every Metro Atlanta home.',
+      'See all 6 credentials held by Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082) and how we send two certified inspectors to every Metro Atlanta home.',
     url: PAGE_URL,
     type: 'profile',
     images: [
@@ -38,9 +38,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Christopher Boykin, CMI | Master Inspector CV & Protocol',
+    title: 'Christopher Boykin, CMI | Lead Inspector Bio & Team',
     description:
-      'Verified CV for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Foresight two-inspector protocol from $345 with $35,000 protection.',
+      'Verified bio for Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Two certified inspectors from $345 with $35,000 protection.',
     images: [`${SITE_URL}/images/Christopher_Boykin.webp`],
   },
 };
@@ -76,7 +76,7 @@ const CREDENTIAL_TABLE = [
     issuer: 'InterNACHI Building Envelope Faculty',
     earned: '2024 — Active Standing',
     protectionImpact:
-      'Guides non-invasive electronic moisture diagnostics and psychrometric crawlspace, roof-flashing, and basement evaluations in humid Georgia clay conditions.',
+      'Guides hands-on electronic moisture checks in humid Georgia crawlspaces, roof flashing joints, and basements.',
   },
   {
     credential: 'InterNACHI® Infrared Certified® Inspector',
@@ -118,14 +118,14 @@ const AUTHORED_DEFECT_GUIDES = [
     metric: '1978–1995 Polybutylene Chlorine Oxidation Failures',
   },
   {
-    title: 'Aluminum Branch Circuit Wiring Fire Hazard Diagnostics',
+    title: 'Aluminum Branch Circuit Wiring Fire Hazard Guide',
     href: '/defects/aluminum-wiring-inspection',
     metric: 'CPSC #516 • 55x Higher Outlet Fire Risk vs Copper',
   },
   {
-    title: 'HVAC Heat Exchanger Fatigue & Roof Flashing Leak Guides',
+    title: 'HVAC Heat Exchanger Cracks & Roof Flashing Leak Guides',
     href: '/defects/unsealed-roof-flashing-water-leak-inspection',
-    metric: 'NRCA 80%+ Flashing Leak Origin • 4K Aerial Protocol',
+    metric: 'NRCA 80%+ Flashing Leak Origin • 4K Aerial Roof Scan',
   },
 ];
 
@@ -213,8 +213,8 @@ const FAQS = [
     a: 'Georgia doesn\'t require a state license to inspect homes, so anyone can legally advertise without passing an exam. Christopher Boykin holds CMI #MICB-1082 from the Master Inspector Certification Board. That verifies 1,000+ fee-paid inspections or hours, background checks, continuing education, and strict InterNACHI standards.',
   },
   {
-    q: 'What does "BY Christopher Boykin" Dual-Team Protocol mean on inspection day?',
-    a: 'Instead of sending one tired solo inspector for 4+ hours, we send two certified inspectors on every home under Christopher Boykin\'s protocol. One focuses on the roof, 4K aerial scans, grading, foundation, and crawlspace. The second checks electrical panels, HVAC temperature splits, plumbing, thermal scans, and interiors at the same time.',
+    q: 'What does "BY Christopher Boykin" dual-team inspection mean on inspection day?',
+    a: 'Instead of sending one tired solo inspector for 4+ hours, we send two certified inspectors on every home led BY Christopher Boykin. One focuses on the roof, 4K aerial photos, grading, foundation, and crawlspace. The second checks electrical panels, HVAC heating and cooling temps, plumbing, thermal scans, and interiors at the same time.',
   },
   {
     q: 'How can I verify Christopher Boykin’s official credentials and numbers?',
@@ -238,9 +238,9 @@ export default function ChristopherBoykinCvPage() {
         '@type': 'ProfilePage',
         '@id': `${PAGE_URL}#webpage`,
         url: PAGE_URL,
-        name: 'Christopher Boykin, CMI | Certified Master Inspector CV & Dual-Team Protocol',
+        name: 'Christopher Boykin, CMI | Certified Master Inspector Bio & Dual-Team Approach',
         description:
-          'Verified practitioner biography, 6-credential CV, and Dual-Inspector CMI protocol for Christopher Boykin (#MICB-1082, #NACHI18051119, Member #176873) at Foresight Home Inspections in Metro Atlanta, GA.',
+          'Verified bio, 6-credential CV, and two-inspector approach for Christopher Boykin (#MICB-1082, #NACHI18051119, Member #176873) at Foresight Home Inspections in Metro Atlanta, GA.',
         dateCreated: '2026-11-16T08:00:00-05:00',
         dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
@@ -338,8 +338,8 @@ export default function ChristopherBoykinCvPage() {
         ],
         knowsAbout: [
           'Residential Structural Home Inspections',
-          'Dual-Inspector Parallel Inspection Protocol',
-          'Calibrated Infrared Thermal Diagnostics',
+          'Dual-Inspector Team Inspections',
+          'Calibrated Infrared Thermal Scans',
           '4K Aerial Roof Evaluations',
           'Georgia Piedmont Red-Clay Foundation Settlement',
           'Crawlspace Moisture Intrusion & Fungal Decay Science',
@@ -608,7 +608,7 @@ export default function ChristopherBoykinCvPage() {
                     marginBottom: '0.5rem',
                   }}
                 >
-                  Verified Practitioner Summary &bull; Last updated: December 2026
+                  Verified Inspector Summary &bull; Last updated: December 2026
                 </span>
                 <h2 style={{ fontSize: '1.35rem', color: '#0F172A', marginBottom: '0.75rem', fontWeight: 800 }}>
                   Who is Christopher Boykin, CMI, and why does his credential matter in Georgia?
@@ -663,13 +663,13 @@ export default function ChristopherBoykinCvPage() {
         <div className="container" style={{ maxWidth: '1080px' }}>
           <div style={{ textAlign: 'center', maxWidth: '860px', margin: '0 auto 2.25rem' }}>
             <span className="badge" style={{ marginBottom: '1rem' }}>
-              Buy You vs. BY You &bull; Dual-Team Scaling Architecture
+              Two Certified Inspectors &bull; Dual-Team Approach
             </span>
             <h2 style={{ color: '#FFFFFF', fontSize: 'clamp(1.75rem, 3.6vw, 2.45rem)', marginBottom: '1rem' }}>
-              BY Christopher Boykin: How Our Dual-Inspector CMI Protocol Scales Master-Level Rigor to Every Home
+              BY Christopher Boykin: Why Two Certified Inspectors Check Every Home
             </h2>
             <p style={{ color: '#CBD5E1', fontSize: '1.08rem', lineHeight: 1.7, margin: 0 }}>
-              With most solo firms, you either gamble on an unvetted inspector or wait while one person tries to cover the roof, attic, crawlspace, panel, and plumbing alone. We put two certified inspectors on 100% of homes so nothing gets rushed.
+              With most solo inspectors, one tired person tries to cover the roof, attic, crawlspace, panel, and plumbing alone. We send two certified inspectors to 100% of homes so nothing gets rushed.
             </p>
           </div>
 
@@ -698,16 +698,16 @@ export default function ChristopherBoykinCvPage() {
               }}
             >
               <div style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--color-gold)', letterSpacing: '0.06em', marginBottom: '0.5rem' }}>
-                INSPECTOR 01 &bull; STRUCTURAL &amp; ENVELOPE SPECIALIST
+                INSPECTOR 01 &bull; STRUCTURE &amp; OUTSIDE
               </div>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', marginBottom: '1rem' }}>
-                Roof, 4K Aerial, Foundation &amp; Crawlspace Focus
+                Roof, 4K Aerial Photos, Foundation &amp; Crawlspace
               </h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', color: '#E2E8F0', fontSize: '0.96rem' }}>
-                <li>✓ Walks accessible roof planes and captures 4K aerial scans of steep valleys, chimneys, and kick-out flashings</li>
-                <li>✓ Evaluates Georgia Piedmont red-clay drainage grading, exterior siding clearances, and masonry settlement patterns</li>
-                <li>✓ Traverses crawlspaces and basements with electronic moisture meters checking joists, sill plates, and vapor barriers</li>
-                <li>✓ Checks attic framing, trusses, ventilation baffles, and insulation depth</li>
+                <li>✓ Walks safe roof slopes and takes 4K aerial photos of steep valleys, chimneys, and roof flashing</li>
+                <li>✓ Checks yard drainage, siding gaps, and brick cracks caused by Georgia red clay</li>
+                <li>✓ Crawls under the house and walks basements with moisture meters to check wood joists and vapor barriers</li>
+                <li>✓ Checks attic framing, trusses, airflow vents, and insulation depth</li>
               </ul>
             </div>
 
@@ -720,16 +720,16 @@ export default function ChristopherBoykinCvPage() {
               }}
             >
               <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#38BDF8', letterSpacing: '0.06em', marginBottom: '0.5rem' }}>
-                INSPECTOR 02 &bull; MECHANICAL, ELECTRICAL &amp; THERMAL SPECIALIST
+                INSPECTOR 02 &bull; INSIDE SYSTEMS &amp; THERMAL
               </div>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', marginBottom: '1rem' }}>
-                Panels, HVAC Delta-T, Plumbing &amp; Infrared Sweeps
+                Panels, HVAC Temps, Plumbing &amp; Infrared Scans
               </h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', color: '#E2E8F0', fontSize: '0.96rem' }}>
-                <li>✓ Evaluates main 200A panels for FPE Stab-Lok, Zinsco, aluminum wiring, double taps, and breaker thermal hotspots</li>
-                <li>✓ Conducts calibrated infrared thermal imaging across wet walls, ceilings, and recessed lighting junctions</li>
-                <li>✓ Tests HVAC supply-to-return delta-T differentials, gas furnace combustion safety, and condensate switches</li>
-                <li>✓ Verifies supply piping (screening for grey Quest PB2110), water heaters, windows, and GFCI/AFCI protection</li>
+                <li>✓ Opens 200A breaker boxes to check for FPE Stab-Lok, Zinsco, aluminum wiring, and hot spots</li>
+                <li>✓ Scans wet walls, ceilings, and lights with a calibrated infrared thermal camera</li>
+                <li>✓ Checks heating and cooling temp splits, gas furnace safety, and AC drain switches</li>
+                <li>✓ Checks water pipes (spotting grey Quest PB2110 pipes), water heaters, windows, and GFCI outlets</li>
               </ul>
             </div>
           </div>
@@ -745,9 +745,9 @@ export default function ChristopherBoykinCvPage() {
           >
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '1.5rem' }}>
               <div>
-                <h3 style={{ color: 'var(--color-gold)', fontSize: '1.05rem', marginBottom: '0.4rem' }}>2x Diagnostic Depth</h3>
+                <h3 style={{ color: 'var(--color-gold)', fontSize: '1.05rem', marginBottom: '0.4rem' }}>Twice the Focus</h3>
                 <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0 }}>
-                  Zero solo-inspector fatigue. Property-scaled thoroughness ensures large estates and historic homes get unhurried scrutiny without rushing showings.
+                  Zero solo-inspector fatigue. Large estates and older homes get the time they need without rushing your showing.
                 </p>
               </div>
               <div>
@@ -786,10 +786,10 @@ export default function ChristopherBoykinCvPage() {
           >
             <div style={{ maxWidth: '640px' }}>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', marginBottom: '0.5rem' }}>
-                Field Video Walkthrough: Watch Christopher Boykin’s Dual-Team Protocol Live
+                Field Video Walkthrough: Watch Our Two-Inspector Team Live
               </h3>
               <p style={{ color: '#E2E8F0', fontSize: '0.96rem', margin: 0 }}>
-                See our two-inspector team inspect HVAC delta-T splits, 200A electrical panels, infrared thermal scans, and structural crawlspace piers in Metro Atlanta.
+                See our two inspectors check HVAC temps, 200A breaker boxes, infrared thermal scans, and crawlspace piers in Metro Atlanta.
               </p>
             </div>
             <Link
@@ -797,7 +797,7 @@ export default function ChristopherBoykinCvPage() {
               className="btn btn-gold"
               style={{ padding: '0.95rem 1.75rem', whiteSpace: 'nowrap' }}
             >
-              Watch Complete Systems Diagnostic Video &rarr;
+              Watch Home Inspection Video &rarr;
             </Link>
           </div>
         </div>
@@ -806,7 +806,7 @@ export default function ChristopherBoykinCvPage() {
       <section className="section bg-white" style={{ padding: '4.5rem 0', borderBottom: '1px solid #E2E8F0' }}>
         <div className="container" style={{ maxWidth: '1080px' }}>
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Verified Practitioner CV</span>
+            <span className="badge" style={{ marginBottom: '0.75rem' }}>Verified Inspector Credentials</span>
             <h2 style={{ fontSize: '2.1rem', color: '#0F172A', marginBottom: '0.75rem' }}>
               Why Do All 6 Credentials Matter in Georgia’s Unlicensed Inspection Market?
             </h2>
@@ -888,7 +888,7 @@ export default function ChristopherBoykinCvPage() {
           </div>
 
           <h3 style={{ fontSize: '1.3rem', color: '#0F172A', marginBottom: '1rem' }}>
-            Diagnostic Defect Guides (/defects)
+            Common Defect &amp; Red-Flag Guides (/defects)
           </h3>
           <div className="grid grid-3" style={{ gap: '1.25rem', marginBottom: '2.75rem' }}>
             {AUTHORED_DEFECT_GUIDES.map((guide) => (
@@ -907,7 +907,7 @@ export default function ChristopherBoykinCvPage() {
                   </h4>
                 </div>
                 <span style={{ fontSize: '0.88rem', fontWeight: 700, color: 'var(--color-red)' }}>
-                  Read Defect Diagnostic Guide &rarr;
+                  Read Defect Guide &rarr;
                 </span>
               </Link>
             ))}
@@ -998,14 +998,14 @@ export default function ChristopherBoykinCvPage() {
               Continue Exploring Foresight Home Inspections
             </h2>
             <p style={{ color: '#CBD5E1', maxWidth: '680px', margin: '0 auto 1.5rem' }}>
-              Translate homebuyer red flags before closing, explore post-closing home care, or return to our Metro Atlanta homepage hub.
+              Check common house red flags before closing, read our post-closing care tips, or head back to our Metro Atlanta homepage.
             </p>
             <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/" className="btn btn-gold">
                 &larr; Atlanta Home Inspections Home
               </Link>
               <Link href="/homebuyer-red-flags" className="btn btn-outline-light">
-                3:00 AM Homebuyer Red-Flag Translator
+                Homebuyer Red Flags &amp; Warning Signs
               </Link>
               <Link href="/homeowner-care" className="btn btn-outline-light">
                 Post-Closing Homeowner Care Hub

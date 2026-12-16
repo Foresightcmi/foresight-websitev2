@@ -5,8 +5,8 @@ import { SERVICE_VIDEOS } from './[slug]/page';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: { absolute: 'Home Inspection Field Videos & Diagnostics | Foresight' },
-  description: 'Watch Certified Master Inspector® Christopher Boykin demonstrate thermal imaging, sewer scopes, radon tests, and home inspections across Metro Atlanta.',
+  title: { absolute: 'Home Inspection Field Videos & Guides | Foresight' },
+  description: 'Watch Certified Master Inspector® Christopher Boykin show thermal scans, sewer cameras, radon tests, and real Atlanta home inspections.',
   keywords: [
     'home inspection videos Atlanta',
     'certified master inspector videos Georgia',
@@ -16,16 +16,16 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/videos` },
   openGraph: {
-    title: 'Home Inspection Field Videos & Diagnostics | Foresight',
-    description: 'Explore on-site inspection demonstrations, thermal diagnostic videos, and technical system evaluations across Metro Atlanta.',
+    title: 'Home Inspection Field Videos & Guides | Foresight',
+    description: 'Watch real Atlanta home inspections, thermal camera checks, sewer camera runs, and step-by-step system walkthroughs.',
     url: `${SITE_URL}/videos`,
     type: 'website',
     images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Foresight Home Inspections Field Video Library' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Home Inspection Field Videos & Diagnostics | Foresight',
-    description: 'Watch Certified Master Inspector® Christopher Boykin demonstrate thermal imaging, sewer scopes, radon tests, and home inspections across Metro Atlanta.',
+    title: 'Home Inspection Field Videos & Guides | Foresight',
+    description: 'Watch Certified Master Inspector® Christopher Boykin show thermal scans, sewer cameras, radon tests, and real Atlanta home inspections.',
     images: [`${SITE_URL}/opengraph-image`],
   },
 };
@@ -36,7 +36,7 @@ export default function VideosHub() {
     '@type': 'CollectionPage',
     '@id': `${SITE_URL}/videos#collection`,
     name: 'Foresight Home Inspections Field Video Library',
-    description: 'Dedicated watch pages featuring Certified Master Inspector® Christopher Boykin evaluating Metro Atlanta residential systems, thermal imaging, sewer scopes, radon, and new construction.',
+    description: 'Watch Certified Master Inspector® Christopher Boykin inspect Metro Atlanta homes on site, including thermal scans, sewer cameras, radon tests, and new builds.',
     url: `${SITE_URL}/videos`,
     mainEntity: {
       '@type': 'ItemList',
@@ -44,7 +44,7 @@ export default function VideosHub() {
         {
           '@type': 'ListItem',
           position: 1,
-          name: 'Complete Home Systems Diagnostic Field Demonstration',
+          name: 'Complete Home Systems Inspection Walkthrough',
           url: `${SITE_URL}/videos/complete-home-systems-diagnostic`,
         },
         ...SERVICE_VIDEOS.map((v, idx) => ({
@@ -78,7 +78,7 @@ export default function VideosHub() {
             Field Video Library
           </div>
           <h1 style={{ fontSize: 'clamp(2rem, 4.5vw, 3rem)', fontWeight: 800, color: '#FFFFFF', margin: '0 0 1rem 0' }}>
-            Foresight Field Inspections &amp; Diagnostic Videos
+            Foresight Home Inspection Field Videos
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#94A3B8', maxWidth: '780px', margin: '0 auto', lineHeight: 1.6 }}>
             Want to see what happens during a real inspection before you book? Watch Certified Master Inspector® Christopher Boykin walk through Metro Atlanta homes on site.
@@ -88,7 +88,7 @@ export default function VideosHub() {
         {/* Featured Video Card */}
         <div style={{ marginBottom: '3.5rem' }}>
           <h2 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#FFFFFF', marginBottom: '1.25rem' }}>
-            Featured Field Demonstration
+            Featured Inspection Walkthrough
           </h2>
 
           <div 
@@ -119,7 +119,7 @@ export default function VideosHub() {
             >
               <Image
                 src="/images/home-systems-poster.webp"
-                alt="Complete Home Systems Diagnostic Field Demonstration"
+                alt="Complete Home Systems Inspection Walkthrough"
                 fill
                 sizes="(max-width: 768px) 100vw, 500px"
                 style={{ objectFit: 'cover' }}
@@ -139,15 +139,15 @@ export default function VideosHub() {
             {/* Description & CTAs */}
             <div>
               <span style={{ color: 'var(--color-gold)', fontSize: '0.85rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                Commercial &amp; Field Inspection
+                Field Inspection Walkthrough
               </span>
               <h3 style={{ fontSize: '1.5rem', fontWeight: 800, color: '#FFFFFF', margin: '0.5rem 0 0.85rem 0' }}>
                 <Link href="/videos/complete-home-systems-diagnostic" style={{ color: '#FFFFFF', textDecoration: 'none' }}>
-                  Complete Home Systems Diagnostic Field Demonstration
+                  Complete Home Systems Inspection Video
                 </Link>
               </h3>
               <p style={{ color: '#94A3B8', fontSize: '0.95rem', lineHeight: 1.6, margin: '0 0 1.25rem 0' }}>
-                Lead Certified Master Inspector® Christopher Boykin tests HVAC airflow, 200A breaker panels, crawlspace foundations, and calibrated infrared thermal scans on a real Metro Atlanta home.
+                Lead Certified Master Inspector® Christopher Boykin checks HVAC airflow, 200A breaker panels, crawlspace foundations, and thermal camera scans inside a real Metro Atlanta home.
               </p>
               
               <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
@@ -173,7 +173,7 @@ export default function VideosHub() {
         {/* Dedicated Service Video Watch Pages Grid */}
         <section>
           <h2 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#FFFFFF', marginBottom: '1.25rem' }}>
-            Specialty Inspection Videos (Dedicated Watch Pages)
+            Specialty Inspection Videos
           </h2>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>

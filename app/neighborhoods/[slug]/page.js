@@ -332,12 +332,12 @@ export default async function NeighborhoodPage({ params }) {
       <section className="section bg-light">
         <div className="container">
           <div className="section-title text-center" style={{ marginBottom: '3rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Diagnostic Priority Matrix</span>
+            <span className="badge" style={{ marginBottom: '0.75rem' }}>Local Defect Checklist</span>
             <h2 style={{ fontSize: '2.25rem', fontWeight: 800 }}>
-              Top Defect Risks Evaluated in {hood.name} Homes
+              Top Issues We Look For in {hood.name} Homes
             </h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0.5rem auto 0', fontSize: '1rem' }}>
-              Based on empirical field inspections conducted by Certified Master Inspector Christopher Boykin across {hood.county} County.
+              Based on real home inspections led by Certified Master Inspector Christopher Boykin in {hood.county} County.
             </p>
           </div>
 
@@ -369,7 +369,7 @@ export default async function NeighborhoodPage({ params }) {
       <section className="section bg-white">
         <div className="container">
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
-            <span className="badge" style={{ marginBottom: '0.75rem' }}>Recommended Diagnostic Add-Ons</span>
+            <span className="badge" style={{ marginBottom: '0.75rem' }}>Recommended Add-On Checks</span>
             <h2 style={{ fontSize: '2.2rem', fontWeight: 800 }}>
               Recommended Add-On Services for {hood.name}
             </h2>
@@ -381,7 +381,7 @@ export default async function NeighborhoodPage({ params }) {
                 'sewer-scope-inspection': 'Sewer Scope HD Camera',
                 'radon-testing': '48-Hour Continuous Radon Test',
                 'termite-inspection': 'Official GA WDO Termite Letter',
-                'pool-inspection': 'Pool & Spa Diagnostic Evaluation',
+                'pool-inspection': 'Pool & Spa Inspection',
                 'new-construction-inspection': 'New Construction Inspection (From $400)',
                 '11-month-warranty-inspection': '11-Month Builder Warranty (From $345)',
                 'pre-drywall-inspection': 'Pre-Drywall Framing Inspection (From $275)',
@@ -389,15 +389,15 @@ export default async function NeighborhoodPage({ params }) {
                 'mold-testing': 'Certified Mold & Air Quality Lab Testing'
               };
               const descriptions = {
-                'sewer-scope-inspection': '200ft high-def camera scan through main lateral line to detect root blockages, offset joints, and cracked clay pipes. Call (678) 480-2110 for Quote.',
-                'radon-testing': 'EPA-compliant electronic continuous monitors measuring airborne radon levels in living spaces and basements. Call (678) 480-2110 for Quote.',
-                'termite-inspection': 'Thorough inspection for subterranean termite activity, past treatments, and moisture-damaged framing with official state clearance. Call (678) 480-2110 for Quote.',
-                'pool-inspection': 'APSP & NEC 680 safety evaluation of pumps, chlorinators, filters, heaters, barriers, and electrical bonding. Call (678) 480-2110 for Quote.',
-                'new-construction-inspection': 'Independent final new-build evaluation documenting framing, mechanical, and envelope punch list items before closing.',
-                '11-month-warranty-inspection': 'Comprehensive two-inspector evaluation before your 1-year builder warranty expires so defects are repaired at builder expense.',
-                'pre-drywall-inspection': 'Phase 1 framing, rough electrical, rough plumbing, and structural shear check before insulation and drywall conceal defects.',
-                'pre-listing-inspection': 'Two-inspector seller pre-listing evaluation that uncovers repair priorities before hitting the MLS.',
-                'mold-testing': 'Calibrated spore-trap indoor air quality sampling analyzed by an accredited lab. Call (678) 480-2110 for Quote.'
+                'sewer-scope-inspection': '200ft HD camera run through the main sewer pipe to check for tree roots, shifted joints, or cracked clay lines. Call (678) 480-2110 for Quote.',
+                'radon-testing': 'Continuous digital monitors tracking radon gas levels inside basements and living areas for 48 hours. Call (678) 480-2110 for Quote.',
+                'termite-inspection': 'Full check for termites, old treatment signs, and wet wood framing with an official state clearance letter. Call (678) 480-2110 for Quote.',
+                'pool-inspection': 'Safety and equipment check covering pool pumps, heaters, filters, barriers, and grounding safety. Call (678) 480-2110 for Quote.',
+                'new-construction-inspection': 'Independent final walk-through catching framing, HVAC, and exterior items before you close with the builder.',
+                '11-month-warranty-inspection': 'Two-inspector full check before your 1-year builder warranty expires so the builder pays for needed repairs.',
+                'pre-drywall-inspection': 'Framing, rough wiring, and rough plumbing check before insulation and drywall cover everything up.',
+                'pre-listing-inspection': 'Pre-listing home check for sellers so you can fix surprise repair items before putting the home on the market.',
+                'mold-testing': 'Air sample and swab testing checked by an accredited lab. Call (678) 480-2110 for Quote.'
               };
 
               return (

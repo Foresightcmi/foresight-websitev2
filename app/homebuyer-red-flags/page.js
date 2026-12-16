@@ -6,7 +6,7 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/homebuyer-red-flags`;
 
 export const metadata = {
-  title: { absolute: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight' },
+  title: { absolute: 'Atlanta Homebuyer Red Flags & Warning Signs | Foresight' },
   description:
     'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Turn Atlanta homebuyer red flags into clear repair credit numbers.',
   keywords: [
@@ -21,16 +21,16 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
+    title: 'Atlanta Homebuyer Red Flags & Warning Signs | Foresight',
     description:
-      'Filter plain-English red flags by symptom and buying stage to see how our two-inspector CMI team uncovers $1,250–$14,200+ in Repair Amendment credits from $345.',
+      'Pick a warning sign and buying stage to see how our two-inspector team spots $1,250–$14,200+ in repair credits, starting From $345.',
     url: PAGE_URL,
     type: 'website',
-    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Homebuyer Red Flags & Symptom Translator' }],
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Homebuyer Red Flags & Warning Signs' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Atlanta Homebuyer Red Flags & Symptoms | Foresight',
+    title: 'Atlanta Homebuyer Red Flags & Warning Signs | Foresight',
     description:
       'Worried about musty crawlspace smells, brick cracks, or new-build shortcuts? Turn Atlanta homebuyer red flags into clear repair credit numbers.',
     images: [`${SITE_URL}/opengraph-image`],
@@ -72,9 +72,9 @@ export default function HomebuyerRedFlagsPage() {
         '@type': 'WebPage',
         '@id': `${PAGE_URL}#webpage`,
         url: PAGE_URL,
-        name: '3:00 AM Homebuyer Symptom & 4-Stage Awareness Translator | Foresight Home Inspections',
+        name: 'Atlanta Homebuyer Red Flags & Warning Signs Guide | Foresight Home Inspections',
         description:
-          'Interactive tool turning plain-English Metro Atlanta homebuyer red flags into clear building science and Georgia Repair Amendment credit ranges.',
+          'Interactive guide turning Metro Atlanta homebuyer red flags into plain-English answers and Georgia Repair Amendment credit ranges.',
         dateCreated: '2026-11-16T08:00:00-05:00',
         dateModified: '2026-12-05T08:00:00-05:00',
         isPartOf: { '@id': `${SITE_URL}/#website` },
@@ -175,11 +175,11 @@ export default function HomebuyerRedFlagsPage() {
                 marginBottom: '1rem',
               }}
             >
-              3:00 AM Homebuyer Symptom &amp; 4-Stage Awareness Translator
+              Common Homebuyer Red Flags &amp; Repair Cost Guide
             </span>
 
             <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(2rem, 4.3vw, 3.15rem)', marginBottom: '1rem' }}>
-              Atlanta Homebuyer <span style={{ color: 'var(--color-gold)' }}>Red Flags</span> &amp; Symptom Translator
+              Atlanta Homebuyer <span style={{ color: 'var(--color-gold)' }}>Red Flags</span> &amp; Warning Signs
             </h1>
 
             <p style={{ color: '#E2E8F0', fontSize: '1.12rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
@@ -260,7 +260,7 @@ export default function HomebuyerRedFlagsPage() {
                 </p>
               </div>
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
-                <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>Auxiliary &amp; Commercial Diagnostics</div>
+                <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>Specialty &amp; Commercial Services</div>
                 <p style={{ color: '#CBD5E1', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
                   Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, DeKalb Low-Flow, Commercial PCA, and Repair Cost Estimates: Call (678) 480-2110 for Quote.
                 </p>
@@ -299,7 +299,7 @@ export default function HomebuyerRedFlagsPage() {
 
           <div style={{ maxWidth: '880px', margin: '3.5rem auto 0' }}>
             <h2 style={{ fontSize: '1.85rem', textAlign: 'center', marginBottom: '1.5rem', color: '#0F172A' }}>
-              3:00 AM Homebuyer Questions Answered by CMI Christopher Boykin
+              Common Homebuyer Questions Answered by CMI Christopher Boykin
             </h2>
             {BUYER_FAQS.map((faq) => (
               <details key={faq.q} className="faq-item" style={{ background: '#FFFFFF' }}>

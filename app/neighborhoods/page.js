@@ -102,7 +102,7 @@ export default function NeighborhoodsIndexPage() {
             Atlanta Neighborhood &amp; Subdivision Hubs
           </h1>
           <p style={{ color: '#F1F5F9', maxWidth: '780px', margin: '0 auto 2rem', fontSize: '1.2rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Every Atlanta community has its own distinct architectural era, soil dynamics, and hidden defect profile. Explore our specialized due diligence guides for historic districts and luxury golf communities.
+            Each Atlanta neighborhood has its own home age, soil conditions, and common repair issues. Read our local buyer guides for historic districts and planned subdivisions.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/service-areas" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)' }}>
@@ -124,7 +124,7 @@ export default function NeighborhoodsIndexPage() {
               Which Metro Atlanta neighborhoods does Foresight Home Inspections evaluate and what does an inspection cost?
             </h2>
             <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-              Foresight Home Inspections (CMI #MICB-1082) inspects {neighborhoods.length} Metro Atlanta neighborhood clusters from $345 ($295 condos), deploying two certified inspectors, free calibrated infrared thermal imaging, 4K aerial roof scans, and $35,000 combined warranty protection.
+              Foresight Home Inspections (CMI #MICB-1082) covers {neighborhoods.length} Metro Atlanta neighborhoods starting From $345 ($295 for condos), with two certified inspectors, free thermal camera scans, aerial roof checks, and $35,000 in warranty protection.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.85rem', alignItems: 'center' }}>
               <Link href="/" className="btn btn-outline" style={{ padding: '0.55rem 1.1rem', fontSize: '0.88rem', borderColor: 'var(--color-dark)', color: 'var(--color-dark)' }}>
@@ -179,7 +179,7 @@ export default function NeighborhoodsIndexPage() {
                 </p>
 
                 <div style={{ padding: '0.85rem', background: 'var(--color-gray-light)', borderRadius: '6px', marginBottom: '1.5rem', fontSize: '0.88rem' }}>
-                  <strong style={{ color: 'var(--color-dark)' }}>Primary Diagnostic Priorities:</strong>
+                  <strong style={{ color: 'var(--color-dark)' }}>Top Things We Check Here:</strong>
                   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', color: 'var(--color-gray-dark)' }}>
                     {hood.keyDefects.slice(0, 2).map((kd, i) => (
                       <li key={i}>{kd.title}</li>
@@ -212,7 +212,7 @@ export default function NeighborhoodsIndexPage() {
             Need an Inspection in Another Neighborhood?
           </h2>
           <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.1rem', lineHeight: 1.6, marginBottom: '2rem' }}>
-            Foresight covers all 87 cities and hundreds of subdivisions throughout Metro Atlanta with our signature dual-inspector model and guaranteed 24-hour report turnaround.
+            Foresight covers all 87 cities and hundreds of neighborhoods across Metro Atlanta with two certified inspectors and same-day digital reports.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/service-areas" className="btn btn-primary">

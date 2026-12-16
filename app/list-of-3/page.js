@@ -47,10 +47,10 @@ const listOf3FaqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: '1. Do you deploy two certified inspectors simultaneously on every home?',
+      name: '1. Do you send two certified inspectors at the same time on every home?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Foresight Home Inspections deploys 2 Certified Inspectors in parallel on every full residential evaluation with dedicated structural and mechanical focus and zero solo fatigue. Most solo inspectors or franchises send one inspector working alone for 3.5 to 5 hours.',
+        text: 'Yes. Foresight Home Inspections sends 2 Certified Inspectors together on every full home inspection so one covers structure and roof while the other tests every outlet, appliance, and plumbing fixture. Most solo inspectors or franchises send one person working alone for 3.5 to 5 hours.',
       },
     },
     {

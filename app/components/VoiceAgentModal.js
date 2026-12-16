@@ -647,7 +647,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
           address: data.address || '',
           sqft: data.sqft ? parseInt(data.sqft, 10) : null,
           propertyType: data.propertyType || 'single-family',
-          serviceType: 'Full Comprehensive Inspection (2 Inspectors)',
+          serviceType: 'Full Home Inspection (2 Inspectors)',
           addons: data.addons || [],
           estimatedTotal: data.estimatedTotal || (calculatedQuote ? calculatedQuote.total : 345),
           preferredDate: data.preferredDate || 'Upcoming Window',
@@ -2429,7 +2429,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                   }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                       <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                        InterNACHI Standard Diagnostic Finding
+                        InterNACHI Standard Finding
                       </span>
                     </div>
 

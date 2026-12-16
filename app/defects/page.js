@@ -26,10 +26,10 @@ export const metadata = {
   },
   openGraph: {
     title: 'Atlanta Home Defects & Red-Flag Guides | Foresight',
-    description: 'Detailed diagnostic guides for major structural, electrical, and plumbing red-flags in Metro Atlanta.',
+    description: 'Plain-English guides for major structural, electrical, and plumbing red flags in Metro Atlanta.',
     url: `${SITE_URL}/defects`,
     type: 'website',
-    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Home Defects & Red-Flag Diagnostic Guides' }],
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Atlanta Home Defects & Red-Flag Guides' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -45,8 +45,8 @@ export default function DefectsHubPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Red-Flag Property Defect Diagnostic Guides",
-    "description": "Engineering and inspection guides for identifying dangerous or costly property defects in Georgia homes.",
+    "name": "Red-Flag Home Defect Guides",
+    "description": "Plain-English guides to help Georgia buyers spot dangerous or costly home defects.",
     "url": `${SITE_URL}/defects`,
     "dateModified": "2026-12-05",
     "provider": {
@@ -74,13 +74,13 @@ export default function DefectsHubPage() {
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '4.5rem 0 3.5rem', textAlign: 'center' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
           <span className="badge" style={{ background: 'rgba(211, 47, 47, 0.2)', color: 'var(--color-red-light)', border: '1px solid var(--color-red)', marginBottom: '1.25rem' }}>
-            Diagnostic Red-Flag Library
+            Red-Flag Defect Library
           </span>
           <h1 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, color: '#FFFFFF', marginBottom: '1.25rem', lineHeight: 1.2 }}>
-            Major Property Defect Inspection Guides
+            Major Home Defect &amp; Red-Flag Guides
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#E2E8F0', lineHeight: 1.7, maxWidth: '750px', margin: '0 auto 2rem' }}>
-            Learn how Foresight&apos;s two-inspector team diagnoses catastrophic building defects before closing, protecting your health, insurance eligibility, and home equity.
+            See how our two-inspector team spots costly home defects before closing, protecting your family&apos;s safety, insurance, and budget.
           </p>
         </div>
       </section>
@@ -104,7 +104,7 @@ export default function DefectsHubPage() {
               >
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
-                    <span className="font-mono text-xs font-bold text-primary">[DIAGNOSTIC]</span>
+                    <span className="font-mono text-xs font-bold text-primary">[RED FLAG GUIDE]</span>
                     <span style={{ fontSize: '0.75rem', fontWeight: 700, background: 'rgba(211, 47, 47, 0.1)', color: 'var(--color-red)', padding: '0.25rem 0.65rem', borderRadius: '1rem' }}>
                       {d.badge || 'Defect Alert'}
                     </span>
@@ -122,7 +122,7 @@ export default function DefectsHubPage() {
                   className="btn btn-outline"
                   style={{ width: '100%', textAlign: 'center', padding: '0.8rem', borderColor: 'var(--color-red)', color: 'var(--color-red)', fontWeight: 700 }}
                 >
-                  View Defect Analysis &rarr;
+                  Read Full Guide &rarr;
                 </Link>
               </div>
             ))}

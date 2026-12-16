@@ -5,8 +5,8 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/videos/complete-home-systems-diagnostic`;
 
 export const metadata = {
-  title: { absolute: 'Complete Home Systems Diagnostic Video | Foresight' },
-  description: 'Watch Certified Master Inspector Christopher Boykin demonstrate our two-inspector protocol across Atlanta HVAC, electrical, crawlspace, and thermal scans.',
+  title: { absolute: 'Complete Home Systems Inspection Video | Foresight' },
+  description: 'Watch Certified Master Inspector Christopher Boykin walk through a two-inspector Atlanta HVAC, electrical, crawlspace, and thermal check.',
   keywords: [
     'home inspection video Atlanta',
     'certified master inspector demonstration Georgia',
@@ -17,8 +17,8 @@ export const metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Complete Home Systems Diagnostic Video | Foresight',
-    description: 'Lead Certified Master Inspector® Christopher Boykin demonstrates major Atlanta home systems evaluations, diagnostic technology, and two-inspector thoroughness in the field.',
+    title: 'Complete Home Systems Inspection Video | Foresight',
+    description: 'Lead Certified Master Inspector® Christopher Boykin shows how two inspectors check Atlanta HVAC, electrical, crawlspace, and thermal systems.',
     url: PAGE_URL,
     type: 'video.other',
     videos: [
@@ -34,14 +34,14 @@ export const metadata = {
         url: `${SITE_URL}/images/home-systems-poster.webp`,
         width: 720,
         height: 1280,
-        alt: 'Certified Master Inspector Christopher Boykin evaluating Atlanta home systems'
+        alt: 'Certified Master Inspector Christopher Boykin inspecting Atlanta home systems'
       }
     ]
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Complete Home Systems Diagnostic Video | Foresight',
-    description: 'Watch Certified Master Inspector Christopher Boykin demonstrate our two-inspector protocol across Atlanta HVAC, electrical, crawlspace, and thermal scans.',
+    title: 'Complete Home Systems Inspection Video | Foresight',
+    description: 'Watch Certified Master Inspector Christopher Boykin walk through a two-inspector Atlanta HVAC, electrical, crawlspace, and thermal check.',
     images: [`${SITE_URL}/images/home-systems-poster.webp`],
   }
 };
@@ -52,8 +52,8 @@ const watchPageSchema = {
     {
       '@type': 'VideoObject',
       '@id': `${PAGE_URL}#video`,
-      name: 'Foresight Home Inspections: Complete Home Systems Diagnostic Commercial & Field Demonstration',
-      description: 'Lead Certified Master Inspector® Christopher Boykin demonstrates our two-inspector diagnostic protocol across Metro Atlanta home systems, covering HVAC, 200A electrical service panels, structural crawlspaces, and infrared thermal scans.',
+      name: 'Foresight Home Inspections: Complete Home Systems Field Walkthrough',
+      description: 'Lead Certified Master Inspector® Christopher Boykin walks through a two-inspector Metro Atlanta check covering HVAC, 200A breaker panels, crawlspaces, and thermal scans.',
       thumbnailUrl: [`${SITE_URL}/images/home-systems-poster.webp`],
       uploadDate: '2026-09-13T22:00:00Z',
       duration: 'PT1M19S',
@@ -80,7 +80,7 @@ const watchPageSchema = {
         },
         {
           '@type': 'Clip',
-          name: 'Electrical Panel & Infrared Thermal Diagnostics',
+          name: 'Electrical Panel & Infrared Thermal Scans',
           startOffset: 35,
           endOffset: 55,
           url: `${PAGE_URL}#t=35`
@@ -105,8 +105,8 @@ const watchPageSchema = {
       '@type': 'WebPage',
       '@id': `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: 'Complete Home Systems Diagnostic Field Demonstration | Foresight Home Inspections',
-      description: 'Official watch page for the Foresight Home Inspections complete home systems diagnostic field demonstration.',
+      name: 'Complete Home Systems Inspection Video | Foresight Home Inspections',
+      description: 'Watch page for the Foresight Home Inspections complete home systems walkthrough video.',
       isPartOf: { '@id': `${SITE_URL}/#website` },
       mainEntity: { '@id': `${PAGE_URL}#video` }
     },
@@ -128,7 +128,7 @@ const watchPageSchema = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Complete Home Systems Diagnostic',
+          name: 'Complete Home Systems Video',
           item: PAGE_URL
         }
       ]
@@ -154,19 +154,19 @@ export default function WatchPage() {
             <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
             <Link href="/videos" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Videos</Link>
             <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
-            <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Home Systems Diagnostic</span>
+            <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Home Systems Video</span>
           </nav>
 
           {/* Main Watch Page Header (H1) */}
           <header style={{ marginBottom: '2rem' }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(212,175,55,0.15)', border: '1px solid var(--color-gold)', color: 'var(--color-gold)', borderRadius: '9999px', padding: '0.35rem 0.95rem', fontSize: '0.8rem', fontWeight: 700, marginBottom: '0.75rem' }}>
-              Official Field Inspection Video
+              Field Inspection Video
             </div>
             <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.75rem)', fontWeight: 800, lineHeight: 1.2, color: '#FFFFFF', margin: '0 0 0.75rem 0' }}>
-              Complete Home Systems Diagnostic Field Demonstration
+              Complete Home Systems Inspection Walkthrough
             </h1>
             <p style={{ fontSize: '1.1rem', color: '#94A3B8', maxWidth: '820px', lineHeight: 1.6, margin: 0 }}>
-              Buying a house comes with big questions about what&apos;s behind the walls. Watch Lead Certified Master Inspector® <strong>Christopher Boykin</strong> walk through our two-inspector check on a real Metro Atlanta home—from HVAC and electrical panels to plumbing and crawlspaces.
+              Buying a house comes with big questions about what&apos;s behind the walls. Watch Lead Certified Master Inspector® <strong>Christopher Boykin</strong> walk through our two-inspector check on a real Metro Atlanta home, from HVAC and electrical panels to plumbing and crawlspaces.
             </p>
           </header>
 
@@ -218,10 +218,10 @@ export default function WatchPage() {
             </div>
           </div>
 
-          {/* Diagnostic Checkpoints Breakdown */}
+          {/* Checkpoints Breakdown */}
           <section style={{ marginBottom: '3.5rem' }}>
             <h2 style={{ fontSize: '1.75rem', fontWeight: 800, color: '#FFFFFF', marginBottom: '1.5rem', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '0.75rem' }}>
-              Technical Checkpoints Demonstrated in This Field Inspection
+              What We Check in This Video
             </h2>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
@@ -229,10 +229,10 @@ export default function WatchPage() {
               <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.5rem' }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem' }}>SYSTEM 01</span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0.35rem 0 0.5rem 0' }}>
-                  Mechanical & HVAC Temperature Differential (∆T)
+                  HVAC Cooling &amp; Heating Temperature Drop
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  We measure cooling and heating temperature drops (∆T, the temperature difference between supply and return vents) with calibrated digital meters, then check compressor draw and condensate drains.
+                  We check the temperature difference between supply vents and return vents using digital meters. We also check compressor amp draw and drain lines.
                 </p>
               </div>
 
@@ -240,10 +240,10 @@ export default function WatchPage() {
               <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.5rem' }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem' }}>SYSTEM 02</span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0.35rem 0 0.5rem 0' }}>
-                  200A Electrical Panel & Thermal Scanning
+                  200A Electrical Panel &amp; Thermal Scanning
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  We check main service wires, breaker sizes, and neutral bars under real load. Our calibrated infrared thermal camera spots hot breakers or loose connections before they become fire hazards.
+                  We check main service wires, breaker sizes, and neutral bars under real load. Our thermal camera spots hot breakers or loose wires before they turn into fire hazards.
                 </p>
               </div>
 
@@ -251,10 +251,10 @@ export default function WatchPage() {
               <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.5rem' }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem' }}>SYSTEM 03</span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0.35rem 0 0.5rem 0' }}>
-                  Crawlspace, Sill Plates & Pier Foundations
+                  Crawlspace, Wood Moisture &amp; Foundations
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  Physical traversal of the subfloor envelope checks wood moisture content (&lt;16%), masonry pier alignment, vapor barrier integrity (min 6 mil), and signs of fungal or wood-destroying organism damage.
+                  We crawl under the home to measure wood moisture (aiming under 16%), check brick piers and support beams, inspect the vapor barrier, and look for mold or termite activity.
                 </p>
               </div>
 
@@ -262,10 +262,10 @@ export default function WatchPage() {
               <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.5rem' }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem' }}>SYSTEM 04</span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FFFFFF', margin: '0.35rem 0 0.5rem 0' }}>
-                  Two-Inspector Parallel Workflow
+                  Two Inspectors Working Together
                 </h3>
                 <p style={{ fontSize: '0.9rem', color: '#94A3B8', lineHeight: 1.6, margin: 0 }}>
-                  While our Lead Certified Master Inspector checks the roof, attic, and major mechanicals, our second inspector tests every window, GFCI/AFCI safety outlet (shock and arc-fault protection), and plumbing fixture.
+                  While one Certified Master Inspector checks the roof, attic, and major systems, the second inspector tests every window, safety outlet (GFCI/AFCI), sink, and shower.
                 </p>
               </div>
             </div>
@@ -294,10 +294,10 @@ export default function WatchPage() {
                 <strong>[00:15 - Mechanical &amp; HVAC Systems]:</strong> &ldquo;We test your heating and air conditioning under real operating loads. We measure return and supply air temperatures, check evaporator coils and condensate safety switches, and make sure exhaust flues vent safely.&rdquo;
               </p>
               <p>
-                <strong>[00:35 - Electrical &amp; Thermal Diagnostics]:</strong> &ldquo;Inside the main breaker panel, we check wire sizing and test GFCI and AFCI safety breakers. Then we scan the panel with a calibrated infrared thermal camera to spot hot spots or loose connections that a visual check can miss.&rdquo;
+                <strong>[00:35 - Electrical &amp; Thermal Checks]:</strong> &ldquo;Inside the main breaker panel, we check wire sizing and test GFCI and AFCI safety breakers. Then we scan the panel with a thermal camera to spot hot spots or loose connections that a visual check can miss.&rdquo;
               </p>
               <p>
-                <strong>[00:55 - Crawlspace &amp; Structural Envelope]:</strong> &ldquo;From the attic trusses down to the crawlspace piers and subflooring, we check the foundation, wood moisture levels, and water supply lines. You get a clear, honest picture of the home&apos;s real condition.&rdquo;
+                <strong>[00:55 - Crawlspace &amp; Foundation]:</strong> &ldquo;From the attic rafters down to the crawlspace piers and subfloor, we check the foundation, wood moisture levels, and water pipes. You get a clear, honest picture of the home&apos;s real condition.&rdquo;
               </p>
               <p>
                 <strong>[01:10 - Same-Day Reporting &amp; Warranty]:</strong> &ldquo;You&apos;ll get your interactive digital report the same day with HD photos, thermal images, and up to $35,000 in warranty and guarantee protection. Visit fhinspectionsatl.com or call 678-480-2110 to book your two-inspector team.&rdquo;
@@ -312,7 +312,7 @@ export default function WatchPage() {
             </h3>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', fontSize: '0.9rem' }}>
               <Link href="/services/buyer-inspection" style={{ color: 'var(--color-gold)', textDecoration: 'none' }}>
-                Buyer Inspection Protocol →
+                Buyer Home Inspection Details →
               </Link>
               <Link href="/due-diligence" style={{ color: 'var(--color-gold)', textDecoration: 'none' }}>
                 Georgia Due Diligence Guide →

@@ -47,7 +47,7 @@ export default function CountiesHubPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Metro Atlanta County Inspection Coverage Directory",
-    "description": "Comprehensive directory of home inspection services across 20 Metro Atlanta and North Georgia counties.",
+    "description": "Full directory of home inspection services across 20 Metro Atlanta and North Georgia counties.",
     "url": `${SITE_URL}/service-areas/counties`,
     "dateModified": "2026-12-05",
     "provider": {

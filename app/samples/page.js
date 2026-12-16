@@ -47,7 +47,7 @@ export default function SampleReports() {
           <span className="badge" style={{ marginBottom: '1rem', background: 'rgba(212,175,55,0.15)', color: 'var(--color-gold)', border: '1px solid rgba(212,175,55,0.45)', backdropFilter: 'blur(8px)' }}>Transparent Quality Assurance</span>
           <h1 style={{ color: '#FFFFFF', marginBottom: '1rem', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>Sample Written Inspection Reports &amp; Checklists</h1>
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.65, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            You shouldn&apos;t have to guess what your inspection report will look like until after you pay. See a real sample right here—delivered within 24 hours with clear photos, thermal scans, and plain-English repair priorities.
+            You shouldn&apos;t have to guess what your inspection report will look like until after you pay. See a real sample right here, delivered within 24 hours with clear photos, thermal scans, and plain-English repair priorities.
           </p>
         </div>
       </section>
@@ -97,7 +97,7 @@ export default function SampleReports() {
                 <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Two Certified Inspectors
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
-                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> 220+ Diagnostic Photos
+                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> 220+ Inspection Photos
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Infrared Thermal Scan Included
@@ -135,7 +135,7 @@ export default function SampleReports() {
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>1. The Observation</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  We document exactly what we found—like moisture staining in the attic, an outdated breaker panel, or a missing GFCI (ground-fault safety) outlet.
+                  We show you clearly what we found, like moisture staining in the attic, an outdated breaker panel, or a missing GFCI (ground-fault safety) outlet.
                 </p>
               </div>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-dark)' }}>
@@ -207,13 +207,13 @@ export default function SampleReports() {
               <div className="card card-premium" style={{ background: '#FFFFFF', padding: '1.75rem', borderTop: '4px solid var(--color-gold)' }}>
                 <div style={{ fontSize: '1.5rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '0.5rem' }}>02</div>
                 <h3 style={{ fontSize: '1.2rem', marginBottom: '0.75rem', color: 'var(--color-dark)' }}>
-                  Infrared Thermal Anomaly Delta Guide
+                  Thermal Temperature Scan Guide
                 </h3>
                 <p style={{ fontSize: '0.925rem', color: 'var(--color-gray-dark)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Explains the 5°F to 10°F infrared temperature differential that unmasks hidden moisture leaks behind tile, missing insulation batts, and overloaded circuit breakers.
+                  Shows how a 5°F to 10°F temperature shift spots hidden pipe leaks behind tile, missing wall insulation, and overloaded electrical breakers.
                 </p>
                 <div style={{ padding: '0.75rem', background: 'var(--color-gray-light)', borderRadius: '6px', fontSize: '0.8rem', color: '#475569' }}>
-                  <strong>Key Takeaway:</strong> Non-invasive detection finds concealed water intrusion without cutting into finished drywall.
+                  <strong>Key Takeaway:</strong> Thermal cameras spot hidden water leaks without cutting open drywall.
                 </div>
               </div>
 
@@ -221,10 +221,10 @@ export default function SampleReports() {
               <div className="card card-premium" style={{ background: '#FFFFFF', padding: '1.75rem', borderTop: '4px solid var(--color-dark)' }}>
                 <div style={{ fontSize: '1.5rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '0.5rem' }}>03</div>
                 <h3 style={{ fontSize: '1.2rem', marginBottom: '0.75rem', color: 'var(--color-dark)' }}>
-                  Atlanta Red Clay Soil & Foundation Matrix
+                  Atlanta Red Clay Soil &amp; Foundation Guide
                 </h3>
                 <p style={{ fontSize: '0.925rem', color: 'var(--color-gray-dark)', lineHeight: 1.6, marginBottom: '1rem' }}>
-                  Diagnoses stair-step brick cracks, hydrostatic crawlspace pressure, and soil shrinkage voids across North Georgia topography.
+                  Explains stair-step brick cracks, water pressure on basement walls, and shifting soil across North Georgia neighborhoods.
                 </p>
                 <div style={{ padding: '0.75rem', background: 'var(--color-gray-light)', borderRadius: '6px', fontSize: '0.8rem', color: '#475569' }}>
                   <strong>Key Takeaway:</strong> Proper 6-foot gutter discharge prevents 85% of soil expansion settlement defects.
@@ -243,7 +243,7 @@ export default function SampleReports() {
                 </span>
               </div>
               <p style={{ color: 'var(--color-gray-mid)', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '1.25rem' }}>
-                Feel free to use our diagnostic data, sample report summaries, and due diligence frameworks on your real estate blog or client guides. Simply provide link attribution back to Foresight Home Inspections.
+                Feel free to share our sample report summaries, local cost ranges, and due-diligence timelines on your real estate blog or buyer guides with a link back to Foresight Home Inspections.
               </p>
               <div style={{ background: 'rgba(0,0,0,0.5)', padding: '1rem', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)', fontFamily: 'monospace', fontSize: '0.85rem', overflowX: 'auto', color: '#38bdf8' }}>
                 {`<!-- Foresight Home Inspections Attribution Badge -->\n<a href="https://www.fhinspectionsatl.com" target="_blank" rel="noopener">\n  <img src="https://www.fhinspectionsatl.com/images/Logopng.png" alt="Foresight Home Inspections Atlanta Certified Master Inspector" width="200" height="150" />\n</a>\n<p>Inspection data provided by <a href="https://www.fhinspectionsatl.com">Foresight Home Inspections Atlanta</a></p>`}

@@ -729,7 +729,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   />
                   <div>
                     <span style={{ fontWeight: 600, display: 'block' }}>48-Hour Radon Gas Test (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Continuous 48-hour electronic monitoring following strict EPA protocols.</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Continuous 48-hour digital radon test following EPA guidelines.</span>
                   </div>
                 </label>
 
@@ -741,7 +741,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                   />
                   <div>
                     <span style={{ fontWeight: 600, display: 'block' }}>Pool &amp; Spa Inspection (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Comprehensive pump, filter, heater, electrical bonding, and shell safety evaluation.</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Full pump, filter, heater, bonding safety check, and shell review.</span>
                   </div>
                 </label>
 
@@ -1296,7 +1296,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', background: 'rgba(255,255,255,0.05)', padding: '0.6rem 0.75rem', borderRadius: '6px', border: '1px solid rgba(255,255,255,0.1)' }}>
                                 <div>
                                   <strong style={{ fontSize: '0.82rem', color: '#ffffff', display: 'block' }}>Fiber-Optic Sewer Scope Camera Inspection</strong>
-                                  <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Detects hidden root intrusion, bellies, and crushed underground sewer laterals.</span>
+                                  <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Spots hidden tree roots, low pipe bellies, and crushed underground sewer lines.</span>
                                 </div>
                                 <button
                                   type="button"
@@ -1331,7 +1331,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                         </div>
                       )}
                       <p style={{ fontSize: '0.8rem', color: 'var(--color-gray-mid)', margin: 0 }}>
-                        Need immediate dispatch or tight 5-day due diligence hold? Call or text Christopher directly at <a href="tel:678-480-2110" style={{ color: '#34d399', fontWeight: 700 }}>678-480-2110</a>.
+                        Need a fast booking during a short 5-day due-diligence window? Call or text Christopher directly at <a href="tel:678-480-2110" style={{ color: '#34d399', fontWeight: 700 }}>678-480-2110</a>.
                       </p>
                     </div>
                   ) : (

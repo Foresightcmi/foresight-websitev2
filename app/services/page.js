@@ -28,7 +28,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Home Inspection Services & Pricing | Foresight Atlanta',
-    description: 'Comprehensive home inspection services starting at $295 with two certified inspectors on every job. Servicing Lithonia, Decatur, Atlanta, and surrounding North Georgia.',
+    description: 'Full home inspection services starting at $295 with two certified inspectors on every job across Metro Atlanta and North Georgia.',
     url: 'https://www.fhinspectionsatl.com/services',
     type: 'website',
     images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Home Inspection Services & Pricing | Foresight Atlanta' }],
@@ -47,8 +47,8 @@ export default function Services() {
       title: 'Estate & Luxury Home Inspection',
       price: 'Custom Quote',
       priceNote: 'Popular for $750k+ Estates & Custom Builds',
-      description: 'An extended 4+ hour evaluation for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial scans, thermal imaging, and a 1-on-1 post-report call.',
-      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hour dedicated evaluation window', 'Aerial roof & grounds scan', 'Infrared thermal imaging & envelope diagnostics', 'Direct 1-on-1 post-report strategy consultation', '$10,000 Warranty protection included'],
+      description: 'An extended 4+ hour check for luxury estates and large grounds. Led by a Certified Master Inspector (CMI), it includes aerial roof photos, thermal scans, and a 1-on-1 call after your report.',
+      details: ['Lead Certified Master Inspector® (CMI) + Senior Inspector', 'Extended 4+ hours on site', 'Aerial roof & grounds photos', 'Infrared thermal moisture & heat scans', '1-on-1 phone walkthrough after the report', '$10,000 Warranty protection included'],
       image: '/images/drone-2.webp',
       imageAlt: 'Two certified Foresight home inspectors reviewing aerial roof imagery at a Metro Atlanta luxury estate',
       slug: 'what-does-home-inspector-look-for-buying-house',
@@ -102,8 +102,8 @@ export default function Services() {
     {
       title: '11-Month Warranty Inspection',
       price: 'From $345',
-      description: 'Booked before your 1-year builder warranty runs out. You get an itemized, photo-backed punch list so the builder covers settling, framing shifts, and mechanical fixes before month 12.',
-      details: ['Detailed builder-ready report', 'Mechanical & structural check', 'Saves thousands in future repairs', 'Maximum warranty utilization'],
+      description: 'Booked before your 1-year builder warranty runs out. You get an itemized, photo-backed repair list so the builder fixes settling, framing shifts, and mechanical issues before month 12.',
+      details: ['Detailed builder-ready report', 'Mechanical & structural check', 'Saves thousands in future repairs', 'Get full value from your builder warranty'],
       image: '/images/gas-meter.webp',
       imageAlt: 'Christopher Boykin checking a gas water heater with a combustible gas detector in Atlanta, GA',
       slug: '11-month-warranty-inspection-guide',
@@ -124,8 +124,8 @@ export default function Services() {
     {
       title: 'Pool & Spa Inspections',
       price: 'Call for Quote',
-      description: 'Detailed mechanical and safety check for residential pools and spas. We test pumps, filters, heaters, plumbing lines, shell condition, safety gates, and GFCI shock protection.',
-      details: ['Comprehensive pool & spa inspection', 'Pump & heater functional tests', 'Safety barrier & GFCI electrical review', 'Filter and plumbing line evaluation'],
+      description: 'Full mechanical and safety check for backyard pools and spas. We test pumps, filters, heaters, pipes, pool shells, safety gates, and GFCI shock protection.',
+      details: ['Full pool & spa inspection', 'Pump & heater working tests', 'Safety fence & GFCI shock check', 'Filter and pipe leak check'],
       image: '/images/pool-inspecting.webp',
       imageAlt: 'Christopher Boykin inspecting residential pool equipment and water safety in Atlanta, GA',
       slug: 'pool-and-spa-inspection-guide',
@@ -133,13 +133,13 @@ export default function Services() {
       briefing: {
         title: 'Pool & Spa Inspections',
         duration: '40-Sec Video',
-        tagline: 'Specialized Mechanical, Plumbing & Electrical Safety Verification',
+        tagline: 'Mechanical, Plumbing & Electrical Safety Checks',
         videoSrc: '/videos/services/pool-and-spa.mp4',
         poster: '/images/services/pool-and-spa-poster.webp',
         takeaways: [
-          'Comprehensive operational testing of multi-speed pumps, sand/DE filters, and gas/heat-pump heaters.',
-          'Critical life-safety checks: GFCI protection, underwater luminaire grounding, and pool safety barriers.',
-          'Plaster shell, coping, vinyl liner integrity, and deck drainage evaluation.'
+          'Working tests on pool pumps, sand or DE filters, and gas or electric heaters.',
+          'Life-safety checks: GFCI shock protection, underwater light grounding, and child safety gates.',
+          'Pool plaster, coping, vinyl liner, and patio drainage checks.'
         ]
       }
     },
@@ -191,7 +191,7 @@ export default function Services() {
       title: 'Radon Gas Testing',
       price: 'Call for Quote',
       description: 'Radon is an invisible, odorless gas common in Georgia granite soil. We place 48-hour continuous electronic monitors following EPA testing rules so you get hourly readings.',
-      details: ['Continuous electronic radon monitors', '48-hour professional deployment', 'Strict EPA protocol compliance'],
+      details: ['Continuous electronic radon monitors', '48-hour active monitoring', 'Follows EPA testing rules'],
       image: '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
       imageAlt: 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in an Atlanta basement',
       slug: 'hidden-dangers-of-radon-gas-georgia',
@@ -199,13 +199,13 @@ export default function Services() {
       briefing: {
         title: 'Continuous Radon Gas Testing',
         duration: '30-Sec Video',
-        tagline: '48-Hour Electronic Monitor Deployment for Georgia Granite Bedrock',
+        tagline: '48-Hour Electronic Monitor Setup for Georgia Granite Soil',
         videoSrc: '/videos/services/radon-testing.mp4',
         poster: '/images/services/radon-testing-poster.webp',
         takeaways: [
-          'Metro Atlanta sits on granite bedrock known for producing colorless, odorless radioactive radon gas.',
-          'We deploy calibrated continuous electronic monitors over a 48-hour testing window.',
-          'Generates an EPA-compliant report for official seller radon mitigation requests.'
+          'Metro Atlanta sits on granite rock that can give off invisible, odorless radon gas.',
+          'We place continuous electronic monitors for 48 hours to track hourly levels.',
+          'Gives you an EPA-compliant report you can use to ask the seller for a radon fan.'
         ]
       }
     },
@@ -226,8 +226,8 @@ export default function Services() {
         videoSrc: '/videos/services/mold-testing.mp4',
         poster: '/images/services/mold-testing-poster.webp',
         takeaways: [
-          'High ambient Georgia humidity creates concealed fungal blooms behind drywall and inside HVAC ducts.',
-          'We deploy calibrated high-volume air pumps and Air-O-Cell spore trap cassettes indoors and outdoors.',
+          'High Georgia humidity causes hidden mold behind drywall and inside HVAC ducts.',
+          'We bring calibrated air pumps and spore-trap cassettes to test indoor rooms against outdoor air.',
           'Independent accredited microbiology lab returns certified spore counts and species identification in 24–48 hours.'
         ]
       }
@@ -258,19 +258,19 @@ export default function Services() {
       title: 'Contractor Repair Cost & Pricing Estimates',
       price: 'Call for Quote',
       priceNote: 'Optional Inspection Add-On or Standalone Outside Report Review',
-      description: 'Standard inspections are diagnostic only under InterNACHI rules. When you need numbers for negotiations, we prepare Metro Atlanta trade repair estimates formatted for Georgia repair amendments.',
-      details: ['Trade labor & materials breakdowns', 'Sample Georgia repair amendment language', 'Available as an add-on for Foresight clients', 'Available for standalone outside report reviews'],
+      description: 'Standard inspections find problems but don\'t list repair prices under InterNACHI rules. When you need hard numbers for talks with the seller, we write up local repair estimates formatted for Georgia repair requests.',
+      details: ['Local labor & material breakdowns', 'Sample Georgia repair request wording', 'Available as an add-on for Foresight clients', 'Available for outside inspection reports'],
       image: '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
       imageAlt: 'Christopher Boykin reviewing digital inspection repair findings with Atlanta homebuyers',
       guideHref: '/repair-credit-calculator',
       briefing: {
         title: 'Contractor Repair Cost & Pricing Estimates',
         duration: '45-Sec Video',
-        tagline: 'Bridge the Diagnostic Gap with Regional Metro Atlanta Trade Pricing',
+        tagline: 'Get Real Metro Atlanta Repair Costs for Your Inspection Report',
         takeaways: [
-          'InterNACHI SOP is diagnostic only; this optional add-on calculates true dollar repair costs.',
-          'Itemizes trade labor and materials using localized regional construction cost data.',
-          'Includes ready-to-copy repair amendment wording to secure maximum seller credits.'
+          'Standard home inspections list defects without prices. This add-on adds real repair estimates.',
+          'Breaks down local labor and materials using current Metro Atlanta contractor cost data.',
+          'Includes sample wording you can paste straight into your Georgia Repair Amendment.'
         ]
       }
     },
@@ -313,15 +313,15 @@ export default function Services() {
       "@type": "OfferCatalog",
       "name": "Home Inspection Services",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Standard Buyer Home Inspection", "description": "Comprehensive inspection covering structure, roof, electrical, plumbing, HVAC, and all major systems with two certified inspectors and $10,000 warranty." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo & Townhome Inspection", "description": "Focused interior and mechanical systems inspection tailored for condominium units." }, "price": "295.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "295.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Listing Seller Inspection", "description": "Identify potential issues before listing. Streamline negotiations and increase buyer confidence." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Standard Buyer Home Inspection", "description": "Full home inspection covering structure, roof, electrical, plumbing, HVAC, and all major systems with two certified inspectors and a $10,000 warranty." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo & Townhome Inspection", "description": "Focused interior and mechanical inspection made for condos and townhomes." }, "price": "295.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "295.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Listing Seller Inspection", "description": "Spot repairs before listing so your closing goes smoothly and buyers stay confident." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection", "description": "Independent third-party structural framing, rough plumbing, electrical, and HVAC evaluation before drywall installation." }, "price": "275.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "275.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Inspection", "description": "Independent third-party quality assurance for your newly built home with complete builder punch list." }, "price": "400.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "400.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Warranty Inspection", "description": "Professional code-referenced punch list before your 1-year builder warranty expires." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Service", "name": "Pool & Spa Inspection", "url": "https://www.fhinspectionsatl.com/services/pool-inspection", "description": "Evaluation of pumps, filters, heaters, electrical, plumbing, shell integrity, and safety boundaries. Call (678) 480-2110 for Quote." },
         { "@type": "Service", "name": "Termite & WDO Inspection", "url": "https://www.fhinspectionsatl.com/services/termite-inspection", "description": "Official Georgia Wood Infestation Report by licensed pest control specialists. Call (678) 480-2110 for Quote." },
-        { "@type": "Service", "name": "Radon Gas Testing", "url": "https://www.fhinspectionsatl.com/services/radon-testing", "description": "48-hour continuous electronic monitor radon testing following EPA protocols. Call (678) 480-2110 for Quote." },
+        { "@type": "Service", "name": "Radon Gas Testing", "url": "https://www.fhinspectionsatl.com/services/radon-testing", "description": "48-hour continuous electronic radon monitor testing following EPA guidelines. Call (678) 480-2110 for Quote." },
         { "@type": "Service", "name": "HD Sewer Scope Camera Inspection", "url": "https://www.fhinspectionsatl.com/services/sewer-scope-inspection", "description": "Fiber-optic video inspection of main underground lateral sewer line from house to municipal street main. Call (678) 480-2110 for Quote." },
         { "@type": "Service", "name": "Mold & Indoor Air Quality Testing", "url": "https://www.fhinspectionsatl.com/services/mold-testing", "description": "Certified mold inspection, calibrated spore trap air sampling, and accredited independent microbiology laboratory analysis. Call (678) 480-2110 for Quote." },
         { "@type": "Service", "name": "Short-Term Rental (STR) Compliance Inspection", "url": "https://www.fhinspectionsatl.com/services/str-short-term-rental-inspection", "description": "Safety evaluations, egress route checks, and alarm pre-screening mapped to Metro Atlanta county guidelines. Call (678) 480-2110 for Quote." },
@@ -389,7 +389,7 @@ export default function Services() {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Foresight Home Inspection Services Package",
-    "description": "Comprehensive two-inspector home inspections across Metro Atlanta led by Certified Master Inspector Christopher Boykin. Includes infrared thermal imaging, aerial scans, and $10,000 warranty.",
+    "description": "Two-inspector home inspections across Metro Atlanta led by Certified Master Inspector Christopher Boykin. Includes infrared thermal imaging, aerial scans, and $10,000 warranty.",
     "image": [
       "https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg",
       "https://www.fhinspectionsatl.com/images/luxury-home.jpg",
@@ -467,7 +467,7 @@ export default function Services() {
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Phase 1 Pre-Drywall Framing Inspection</td>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $275</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>Structural Framing, Rough MEP &amp; Builder Punch List</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>Structural Framing, Rough Plumbing/Electrical/HVAC &amp; Builder Punch List</td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>New Construction Final Walkthrough</td>
@@ -477,7 +477,7 @@ export default function Services() {
                 <tr>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Specialty Add-Ons: Radon, Sewer Scope, Mold/IAQ, WDO, Pool &amp; Commercial</td>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700 }}>Call (678) 480-2110 for Quote</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>Property-specific diagnostic testing &amp; accredited lab / camera reporting</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>Property-specific testing &amp; accredited lab or camera reports</td>
                 </tr>
               </tbody>
             </table>
@@ -670,12 +670,12 @@ export default function Services() {
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.95rem' }}>
                   <li><strong>Life-Safety Alarms:</strong> Placement and functional testing of smoke detectors (minimum one per level and inside every sleeping room) and carbon monoxide alarms (minimum one per level).</li>
                   <li><strong>Fire Extinguishers:</strong> Verification and documentation of visible, accessible fire extinguishers (at least one per level).</li>
-                  <li><strong>Egress Safety:</strong> Detailed checks of stairs, handrails, guards, and exit routes to ensure clear emergency egress paths.</li>
+                  <li><strong>Exit Safety:</strong> Checks of stairs, handrails, guards, and escape windows for clear emergency exits.</li>
                 </ul>
                 <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.95rem' }}>
-                  <li><strong>Local Agent Signage:</strong> Checking that the mandatory 24-hour local contact information and evacuation maps are clearly posted.</li>
-                  <li><strong>Historic Exclusions:</strong> Pre-screening checks for localized historic district restrictions to safeguard your non-refundable government portal application fees.</li>
-                  <li><strong>Custom Quote:</strong> Contact our office at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a> for custom pricing tailored to your property size and your county&apos;s specific STR ordinance rules.</li>
+                  <li><strong>Local Agent Signage:</strong> Checking that mandatory 24-hour local contact info and exit maps are posted clearly.</li>
+                  <li><strong>Historic Rules:</strong> Pre-checks for local historic district rules so you don't waste non-refundable application fees.</li>
+                  <li><strong>Custom Quote:</strong> Call our office at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a> for pricing based on your home's size and county STR rules.</li>
                 </ul>
               </div>
 
@@ -696,15 +696,15 @@ export default function Services() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
-          HIGH-TECH DIAGNOSTIC SUITE
+          ADVANCED INSPECTION TOOLS
       ═══════════════════════════════════════════════════════════════ */}
       <section className="section" style={{ background: 'var(--color-white)', borderBottom: '1px solid var(--color-gray-mid)' }}>
         <div className="container">
           <div className="section-title" style={{ marginBottom: '4rem' }}>
             <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Equipment</span>
-            <h2>Our High-Tech Diagnostic Suite</h2>
+            <h2>Tools We Bring to Every Home</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              We don't just perform a physical inspection. Foresight equips every two-inspector team with calibrated diagnostic technology to see hidden issues and protect your home investment.
+              We go far beyond a flashlight walk-through. Foresight brings infrared cameras, moisture meters, and high-resolution roof viewers on every job to catch hidden problems early.
             </p>
           </div>
 
@@ -752,7 +752,7 @@ export default function Services() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>HD Sewer Scope &amp; Continuous Radon Monitors</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We deploy self-leveling HD fiber-optic lateral cameras to inspect underground sewer lines from cleanout to street main, along with 48-hour continuous electronic radon monitors calibrated for Georgia&apos;s granite bedrock.
+                  We run self-leveling HD fiber-optic cameras down underground sewer lines from cleanout to street main, along with 48-hour continuous electronic radon monitors built for Georgia&apos;s granite soil.
                 </p>
               </div>
             </div>

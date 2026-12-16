@@ -87,27 +87,27 @@ export default function CompareHubPage() {
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Protocol)",
+            "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Team)",
             "url": SITE_URL,
-            "description": "Metro Atlanta two-inspector protocol led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with calibrated infrared thermal scans and 4K aerial roofs. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
+            "description": "Metro Atlanta two-inspector team led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with thermal cameras and aerial roof scans. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Multi-Inspector Regional Franchise Operators",
-            "description": "Deploys a single assigned inspector per property with variable tenure. Thermal imaging, aerial roof scans, and specialty diagnostics are typically billed as separate add-on fees."
+            "description": "Sends one inspector per home with experience varying by who's free. Thermal scans, aerial roof checks, and extra tests usually cost more on top of the base price."
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Solo Independent Home Inspectors",
-            "description": "Single operator inspecting the entire property over 3.5 to 5 hours. Higher cognitive fatigue risk during tight 5-to-7 day Georgia due diligence windows and limited post-closing warranty coverage."
+            "description": "One inspector checks the whole house alone over 3.5 to 5 hours. Fatigue is more likely during short 5-to-7 day Georgia due diligence windows, and warranty coverage is often limited."
           },
           {
             "@type": "ListItem",
             "position": 4,
             "name": "Builder Walkthrough / Municipal Code Minimum Sign-Off",
-            "description": "7-to-15 minute municipal code check or builder representative cosmetic walkthrough. Does not evaluate long-term building envelope moisture, attic truss deflection, or latent MEP defects for the buyer."
+            "description": "7-to-15 minute city code check or builder cosmetic walk-through. It doesn't test for hidden moisture inside walls, weak attic framing, or electrical and plumbing defects before you close."
           }
         ]
       }
@@ -193,7 +193,7 @@ export default function CompareHubPage() {
                     Metro Atlanta Homebuyers, Luxury Estate Buyers, New Construction Owners &amp; Realtors
                   </td>
                   <td style={{ padding: '1.15rem 1rem', color: '#1E293B' }}>
-                    1,600-Point Forensic Structural, Roof, Crawlspace &amp; MEP Due Diligence (2x Parallel Coverage)
+                    1,600-Point Structural, Roof, Crawlspace, Plumbing &amp; Electrical Check (2 Inspectors)
                   </td>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 700, color: '#15803D' }}>
                     2 Certified Inspectors on Every Job
@@ -228,7 +228,7 @@ export default function CompareHubPage() {
                     Limited 90-Day Basic Coverage With Deductibles
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    $425–$650+ Before Diagnostic Add-Ons
+                    $425–$650+ Before Add-On Fees
                   </td>
                 </tr>
                 <tr style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0' }}>
@@ -300,10 +300,10 @@ export default function CompareHubPage() {
         <div className="container" style={{ maxWidth: '1000px' }}>
           <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
             <h2 style={{ fontSize: '1.85rem', fontWeight: 800, color: '#0F172A', marginBottom: '0.5rem' }}>
-              In-Depth Head-to-Head Comparison Frameworks
+              Side-by-Side Comparison Guides
             </h2>
             <p style={{ color: '#64748B', fontSize: '1.05rem' }}>
-              Select a specific comparison guide below to review detailed feature matrices, building science diagnostics, and cost impact analyses.
+              Pick a guide below to compare real inspection steps, included tools, and total costs.
             </p>
           </div>
 

@@ -119,7 +119,7 @@ export default function MunicipalRehabInspections() {
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-red)', fontWeight: 'bold' }}>✓</span>
-                  <span><strong>Infrared Thermal &amp; Moisture Diagnostics:</strong> Thermal scanning for active leaks, insulation voids, and electrical fire risks.</span>
+                  <span><strong>Infrared Thermal &amp; Moisture Scans:</strong> Thermal scans for hidden leaks, missing insulation, and hot electrical panels.</span>
                 </li>
               </ul>
             </div>

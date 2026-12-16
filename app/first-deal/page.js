@@ -33,7 +33,7 @@ const firstDealFaqSchema = {
       name: 'How do brand-new Georgia agents keep buyers calm when a long inspection report arrives?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Prepare your buyer before inspection day with a two-minute talk: every house has routine upkeep items, and the inspection focuses on safety, structure, roof, water intrusion, and major mechanical systems.',
+        text: 'Prepare your buyer before inspection day with a two-minute talk: every house has small upkeep items, and the inspection focuses on safety, structure, roof condition, water leaks, and major systems.',
       },
     },
     {
@@ -65,7 +65,7 @@ const firstDealFaqSchema = {
 
 const BIG_FIVE_SYSTEMS = [
   { system: 'Roof & Flashing Assemblies', range: '$1,500–$14,200', cosmetic: 'Moss on gutter edges or aged caulk around a trim board', note: 'Missing shingles, lifted flashing, or chimney chase leaks need a licensed roofer to evaluate.' },
-  { system: 'Crawlspace & Moisture Intrusion', range: '$1,800–$6,400', cosmetic: 'Light storage debris or minor surface dust on joists', note: 'Standing water, high wood moisture, or missing vapor barriers need drainage and structural evaluation.' },
+  { system: 'Crawlspace & Moisture Leaks', range: '$1,800–$6,400', cosmetic: 'Light storage debris or minor surface dust on joists', note: 'Standing water, high wood moisture, or missing vapor barriers need drainage and foundation review.' },
   { system: 'Main Electrical Panel & Safety', range: '$650–$3,200', cosmetic: 'Missing directory labels on modern breaker switches', note: 'Double-tapped breakers, scorched bus bars, or recalled panels need a licensed electrician to evaluate.' },
   { system: 'HVAC & Condensate Systems', range: '$950–$7,800', cosmetic: 'Dusty return grilles or an overdue disposable air filter', note: 'Low cooling splits, rusted drain pans, or failed heat strips need a licensed HVAC tech to evaluate.' },
   { system: 'Plumbing Supply, Drain & Pressure', range: '$850–$9,500', cosmetic: 'Slow bathroom sink pop-up stopper or loose toilet seat', note: 'Active leaks, high water pressure, or aging supply piping need a licensed plumber to evaluate.' },
@@ -143,7 +143,7 @@ export default function FirstDealPage() {
                 Send or say these three plain-English sentences to your buyer before the inspector arrives. Setting expectations early stops cosmetic items from feeling like deal-breakers.
               </p>
               <blockquote style={{ margin: 0, padding: '1.25rem', background: '#FFFFFF', borderLeft: '4px solid var(--color-red)', borderRadius: '6px', color: '#0F172A', fontSize: '0.98rem', lineHeight: 1.65 }}>
-                &ldquo;Tomorrow&apos;s report is going to list plenty of small upkeep items, even on a great house. Our inspectors are there to detect and document every visible issue so nothing surprises you after closing. Once we get the same-day report, we will focus together on safety, structure, roof, water intrusion, and major mechanical systems.&rdquo;
+                &ldquo;Tomorrow&apos;s report is going to list plenty of small upkeep items, even on a great house. Our inspectors check and show you every visible issue so nothing surprises you after closing. Once we get the same-day report, we will focus together on safety, structure, the roof, water leaks, and major systems.&rdquo;
               </blockquote>
             </div>
             <div className="card card-premium" style={{ background: '#0F172A', color: '#FFFFFF', padding: '2rem', borderRadius: '12px', borderTop: '4px solid var(--color-red)' }}>
@@ -154,7 +154,7 @@ export default function FirstDealPage() {
                 Active SUPRA eKEY &amp; Two-Inspector Calm
               </h2>
               <ul style={{ margin: 0, paddingLeft: '1.25rem', color: '#E2E8F0', lineHeight: 1.75, fontSize: '0.98rem' }}>
-                <li>Active SUPRA eKEY access means you never lose hours driving just to unlock a door.</li>
+                <li>Active SUPRA eKEY access means you never lose hours driving just to open the front door.</li>
                 <li>Two certified inspectors split structure and mechanicals in parallel for deeper focus with zero solo fatigue.</li>
                 <li>Calibrated infrared thermal camera and 4K aerial roof scans come included at $0 upcharge.</li>
                 <li>Same-day interactive digital report plus our Digital Repair Request Builder protect your 5-to-10 day clock.</li>
@@ -198,7 +198,7 @@ export default function FirstDealPage() {
           </div>
           <div style={{ marginTop: '1.5rem', padding: '1.25rem 1.5rem', background: '#FFFFFF', borderLeft: '4px solid var(--color-gold)', borderRadius: '8px', border: '1px solid #CBD5E1' }}>
             <p style={{ margin: 0, fontSize: '0.92rem', color: '#334155', lineHeight: 1.6 }}>
-              <strong>Georgia Legal, Scope &amp; RESPA Notice (O.C.G.A. &sect; 15-19-51 &amp; 12 U.S.C. &sect; 2607):</strong> Physical inspection notes and regional contractor cost data are diagnostic and educational tools only, not legal advice or contract drafting. Always review any Georgia Repair Amendment or Purchase Agreement wording with your Managing Broker or a Georgia closing attorney before your Due Diligence deadline. Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. Zero referral fees or kickbacks apply, and buyers are free to choose any qualified inspector.
+              <strong>Georgia Legal, Scope &amp; RESPA Notice (O.C.G.A. &sect; 15-19-51 &amp; 12 U.S.C. &sect; 2607):</strong> Inspection notes and local contractor cost ranges are educational tools only, not legal advice or contract drafting. Always review any Georgia Repair Amendment or Purchase Agreement wording with your Managing Broker or a Georgia closing attorney before your Due Diligence deadline. Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. Zero referral fees or kickbacks apply, and buyers are free to choose any qualified inspector.
             </p>
           </div>
         </div>

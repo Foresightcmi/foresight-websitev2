@@ -86,8 +86,8 @@ export const HOME_FAQS = [
     a: "Georgia doesn't require a state license for home inspectors, so credentials matter. Christopher Boykin holds the Certified Master Inspector® (CMI #MICB-1082) designation, the highest credential in North America. It verifies over 1,000 fee-paid inspections or equivalent hours, background vetting, continuing education, and strict InterNACHI Standards of Practice."
   },
   {
-    q: "What is the difference between a standard solo inspection and Foresight's Dual-Team CMI Protocol?",
-    a: "Because Georgia doesn't license home inspectors, quality varies widely. A solo inspector often spends four or more hours walking a house alone, where fatigue creeps in and thermal or aerial scans cost extra. Under Christopher Boykin's Dual-Team CMI Protocol, two certified inspectors split the structure and mechanicals at the same time. You get calibrated infrared thermal scans, 4K aerial roof photos, a same-day interactive digital report, and up to $35,000 in protection."
+    q: "What is the difference between a solo home inspection and Foresight's two-inspector team?",
+    a: "Georgia doesn't license home inspectors, so quality varies a lot. One solo inspector often spends four or more hours walking a house alone, getting tired near the end, and charging extra for thermal or aerial roof photos. With Foresight, two certified inspectors split the work at the same time. You get calibrated infrared thermal scans, 4K aerial roof photos, a same-day digital report, and up to $35,000 in protection."
   },
   {
     q: "What is covered under Foresight's up to $35,000 in warranties and guarantees?",
@@ -299,7 +299,7 @@ export default function Home() {
               {/* SECONDARY TIER: Specialized Diagnostic Certifications (Collapsed by Default) */}
               <details className="hero-secondary-certs">
                 <summary className="hero-secondary-certs-summary">
-                  <span>View 4 Specialized InterNACHI® Diagnostic Certifications</span>
+                  <span>See Our 4 Extra InterNACHI® Certifications</span>
                   <span className="hero-secondary-certs-chevron" aria-hidden="true" />
                 </summary>
                 <div className="hero-credentials-secondary-row">
@@ -313,7 +313,7 @@ export default function Home() {
                       sizes="(max-width: 768px) 95px, 120px"
                       className="hero-cred-img-secondary"
                     />
-                    <span className="hero-cred-sublabel">Infrared Thermal Diagnostic</span>
+                    <span className="hero-cred-sublabel">Infrared Thermal Certified</span>
                   </div>
 
                   {/* Moisture Intrusion Specialist */}
@@ -383,7 +383,7 @@ export default function Home() {
             </div>
             <div style={{ padding: '0.5rem' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#38BDF8' }}>2 Inspectors</div>
-              <div style={{ fontSize: '0.82rem', color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.25rem' }}>Deployed on 100% of Jobs</div>
+              <div style={{ fontSize: '0.82rem', color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.25rem' }}>On Every Inspection</div>
             </div>
             <div style={{ padding: '0.5rem' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#34D399' }}>2x Depth</div>
@@ -405,18 +405,18 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── MALL-ENTRANCE BUYER & 3:00 AM SYMPTOM QUICK-ROUTER ── */}
+      {/* ── QUICK NAVIGATION FOR BUYERS & AGENTS ── */}
       <section className="section bg-white" style={{ padding: '4rem 0', borderBottom: '1px solid #E2E8F0' }}>
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: '780px', margin: '0 auto 2.5rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem', fontWeight: 700 }}>
-              Quick-Router Navigation
+              Start Here
             </span>
             <h2 style={{ fontSize: '2.2rem', fontWeight: 800, color: '#0F172A', marginBottom: '0.75rem' }}>
               What Brings You Here Today?
             </h2>
             <p style={{ color: '#475569', fontSize: '1.05rem', lineHeight: 1.6, margin: 0 }}>
-              Pick where you&apos;d like to start. Whether you&apos;re decoding a 3:00 AM house symptom, verifying Christopher Boykin&apos;s credentials, or estimating seller repair credits, you&apos;ll find plain answers here.
+              Pick where you&apos;d like to start. Whether you spotted a red flag at a showing, want to check Christopher Boykin&apos;s credentials, or need to estimate repair costs, you&apos;ll find plain answers here.
             </p>
           </div>
 
@@ -429,17 +429,17 @@ export default function Home() {
             >
               <div>
                 <span style={{ fontSize: '0.76rem', fontWeight: 700, color: 'var(--color-red)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                  Noticed a Symptom?
+                  Spotted a Warning Sign?
                 </span>
                 <h3 style={{ fontSize: '1.18rem', fontWeight: 800, color: '#0F172A', margin: '0.4rem 0 0.6rem' }}>
-                  3:00 AM Red-Flag &amp; Symptom Translator
+                  Homebuyer Red Flags &amp; Warning Signs
                 </h3>
                 <p style={{ fontSize: '0.92rem', color: '#334155', lineHeight: 1.55, margin: 0 }}>
-                  Musty crawlspace odors, stair-step brick cracks, or vintage electrical panels? Decode hidden risks in plain English.
+                  Smell musty air in a crawlspace, or spot brick cracks or an old breaker box? See what they mean in plain English.
                 </p>
               </div>
               <span style={{ marginTop: '1rem', fontSize: '0.88rem', fontWeight: 700, color: 'var(--color-red)' }}>
-                Decode Your Symptom →
+                Check Common Red Flags →
               </span>
             </Link>
 
@@ -451,13 +451,13 @@ export default function Home() {
             >
               <div>
                 <span style={{ fontSize: '0.76rem', fontWeight: 700, color: '#92400E', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                  Practitioner Authority
+                  Meet Your Lead Inspector
                 </span>
                 <h3 style={{ fontSize: '1.18rem', fontWeight: 800, color: '#0F172A', margin: '0.4rem 0 0.6rem' }}>
-                  Meet Lead CMI Christopher Boykin &amp; Our Dual-Team Protocol
+                  Meet Christopher Boykin, CMI &amp; Our Two-Inspector Team
                 </h3>
                 <p style={{ fontSize: '0.92rem', color: '#334155', lineHeight: 1.55, margin: 0 }}>
-                  Inspect CMI #MICB-1082 &amp; InterNACHI #NACHI18051119 credentials and learn how two parallel inspectors work on every home.
+                  Check CMI #MICB-1082 &amp; InterNACHI #NACHI18051119 credentials and see how two certified inspectors cover every home.
                 </p>
               </div>
               <span style={{ marginTop: '1rem', fontSize: '0.88rem', fontWeight: 700, color: '#0F172A' }}>
@@ -649,8 +649,8 @@ export default function Home() {
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                   <Link prefetch={false} href="/homebuyer-red-flags" style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '8px', padding: '0.85rem 1rem', textDecoration: 'none', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem' }}>
                     <div>
-                      <strong style={{ color: '#0F172A', display: 'block', fontSize: '0.96rem' }}>1. 3:00 AM Red-Flag &amp; Symptom Translator</strong>
-                      <span style={{ color: '#475569', fontSize: '0.85rem' }}>Translate musty odors, cracks &amp; aging systems into building science</span>
+                      <strong style={{ color: '#0F172A', display: 'block', fontSize: '0.96rem' }}>1. Homebuyer Red Flags &amp; Warning Signs</strong>
+                      <span style={{ color: '#475569', fontSize: '0.85rem' }}>See what musty odors, cracks, and old panels actually mean</span>
                     </div>
                     <span style={{ color: 'var(--color-red)', fontWeight: 800, flexShrink: 0 }}>Open →</span>
                   </Link>
@@ -697,7 +697,7 @@ export default function Home() {
         <div className="container">
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ background: 'rgba(211,47,47,0.2)', color: 'var(--color-red-light)', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
-              Field Diagnostics In Action
+              See Our Inspectors at Work
             </span>
             <h2 style={{ color: 'var(--color-white)', fontSize: '2.4rem', fontWeight: 800 }}>
               Watch Our Two-Inspector Team Check an Atlanta Home
@@ -728,7 +728,7 @@ export default function Home() {
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                     <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Advanced Diagnostic Suite:</strong> Complimentary infrared thermal imaging and 4K aerial roof scans.</div>
+                    <div><strong>Included Thermal &amp; Roof Tools:</strong> Free infrared thermal imaging and 4K aerial roof photos.</div>
                   </li>
                   <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                     <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
@@ -788,7 +788,7 @@ export default function Home() {
         <div className="container">
           <div style={{ textAlign: 'center', maxWidth: '750px', margin: '0 auto 3rem' }}>
             <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.15)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', marginBottom: '1rem' }}>
-              Tailored Inspection Solutions
+              Inspection Options
             </span>
             <h2 style={{ color: '#FFFFFF', fontSize: '2.25rem', marginBottom: '1rem' }}>
               Choose the Home Inspection Tier Right for Your Property
@@ -839,12 +839,12 @@ export default function Home() {
                   Estate &amp; Luxury Home Inspection
                 </h3>
                 <p style={{ color: '#94A3B8', marginBottom: '1.5rem', fontSize: '1rem', lineHeight: 1.6 }}>
-                  Tailored for high-value estates, custom luxury builds, and complex architectural grounds in Buckhead, Alpharetta, and Milton.
+                  Built for larger estates, custom homes, and properties with big lots in Buckhead, Alpharetta, and Milton.
                 </p>
                 <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 2rem 0', color: '#F1F5F9', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                   <li>✓ Lead <strong>Certified Master Inspector® (CMI)</strong> + Senior Inspector</li>
-                  <li>✓ Extended 4+ hour dedicated property evaluation window</li>
-                  <li>✓ Full Aerial Roof Scanning + infrared thermal Envelope Diagnostics</li>
+                  <li>✓ Extended 4+ hour inspection time for large properties</li>
+                  <li>✓ Full 4K aerial roof photos + infrared thermal wall and ceiling scans</li>
                   <li>✓ Dedicated 1-on-1 post-inspection strategy call with lead CMI</li>
                   <li>✓ Priority report turnaround &amp; Up to $35,000 Warranty &amp; Guarantee Protection</li>
                 </ul>
@@ -937,7 +937,7 @@ export default function Home() {
                   <span style={{ color: 'var(--color-gold)' }}>✓</span> InterNACHI® Certified Moisture Intrusion Inspector
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', fontWeight: 600, color: '#0F172A' }}>
-                  <span style={{ color: 'var(--color-gold)' }}>✓</span> Certified Mold Testing &amp; Indoor Air Quality Diagnostics
+                  <span style={{ color: 'var(--color-gold)' }}>✓</span> Certified Mold &amp; Indoor Air Quality Testing
                 </li>
                 <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', fontWeight: 600, color: '#0F172A' }}>
                   <span style={{ color: 'var(--color-gold)' }}>✓</span> Certified Pool &amp; Spa Inspections
@@ -980,7 +980,7 @@ export default function Home() {
               <h3 style={{ fontSize: '1.85rem', color: '#0F172A', marginBottom: '0.25rem', fontWeight: 800 }}>82%</h3>
               <h4 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#1E293B' }}>Thermal Leak Detection Rate</h4>
               <p style={{ color: '#475569', fontSize: '0.95rem', margin: 0, lineHeight: 1.6 }}>
-                Over 80% of hidden moisture intrusion in Atlanta crawlspaces and subfloors is invisible to the naked eye and only detected via infrared thermal imaging cameras.
+                Over 80% of hidden leaks in Atlanta crawlspaces and under floors can&apos;t be seen with the naked eye. Thermal cameras find damp spots behind walls and floors before wood rots.
               </p>
             </div>
 
@@ -996,7 +996,7 @@ export default function Home() {
               <h3 style={{ fontSize: '1.85rem', color: '#0F172A', marginBottom: '0.25rem', fontWeight: 800 }}>87</h3>
               <h4 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#1E293B' }}>Georgia Cities Served</h4>
               <p style={{ color: '#475569', fontSize: '0.95rem', margin: 0, lineHeight: 1.6 }}>
-                Foresight provides comprehensive two-inspector team coverage across Fulton, DeKalb, Gwinnett, Cobb, and Forsyth counties.
+                Our two-inspector team covers 87 cities across Fulton, DeKalb, Gwinnett, Cobb, Forsyth, and 15 nearby counties.
               </p>
             </div>
           </div>
@@ -1021,10 +1021,10 @@ export default function Home() {
       <section className="section" style={{ background: 'var(--color-white)', borderTop: '1px solid var(--color-gray-mid)', borderBottom: '1px solid var(--color-gray-mid)' }}>
         <div className="container">
           <div className="section-title" style={{ marginBottom: '4rem' }}>
-            <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Equipment</span>
-            <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Our High-Tech Diagnostic Suite</h2>
+            <span className="badge" style={{ marginBottom: '1rem' }}>Included Equipment</span>
+            <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Tools We Bring to Every Inspection</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              Every two-inspector team brings calibrated diagnostic tools on site to locate hidden leaks, electrical hazards, and roof defects before closing.
+              Every two-inspector team brings thermal cameras, aerial roof cameras, and moisture meters to find hidden leaks, fire risks, and roof damage before closing.
             </p>
           </div>
 
@@ -1081,7 +1081,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>HD Sewer Scope &amp; Continuous Radon Monitors</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We run self-leveling HD fiber-optic cameras through underground sewer lines from the cleanout to the street main. For North Georgia&apos;s granite bedrock, we also deploy 48-hour continuous electronic radon monitors.
+                  We run HD fiber-optic cameras through underground sewer pipes from the house cleanout to the street or septic tank. For North Georgia&apos;s granite soil, we also offer 48-hour continuous electronic radon monitors.
                 </p>
               </div>
             </div>
@@ -1099,7 +1099,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Digital Moisture &amp; Combustible Gas Detectors</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  We employ electronic moisture scanners to trace active leaks through subflooring and walls, plus high-sensitivity combustible gas sniffers to check appliance lines and gas meters for micro-leaks.
+                  We use digital moisture meters to trace hidden leaks under floors and behind walls, plus sensitive gas leak detectors around gas meters and appliances.
                 </p>
               </div>
             </div>
@@ -1111,7 +1111,7 @@ export default function Home() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Calibrated Mold Spore-Trap Air Pumps</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Calibrated high-volume air sampling pumps and Air-O-Cell cassettes capture airborne fungal spores across interior living spaces vs. an outdoor baseline, analyzed by an independent accredited microbiology lab.
+                  We take indoor air samples and compare them against outside air at an accredited lab to see if hidden mold is raising spore counts in your home.
                 </p>
               </div>
             </div>
@@ -1124,7 +1124,7 @@ export default function Home() {
         <div className="container">
           <div className="section-title">
             <h2>Why Choose Foresight?</h2>
-            <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0' }}>We go above and beyond the standard InterNACHI guidelines to ensure you have the complete picture.</p>
+            <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0' }}>We go beyond the basic checklist so you get the full picture before you buy.</p>
           </div>
 
           <figure style={{ margin: '0 auto 2.5rem', maxWidth: '920px', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-lg)', padding: '0.85rem', boxShadow: 'var(--shadow-md)' }}>
@@ -1144,16 +1144,16 @@ export default function Home() {
           
           <div className="grid grid-3">
             <div className="card card-premium">
-              <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>The Due Diligence Accelerator (2-Inspector Team)</h3>
-              <p>In Atlanta&apos;s fast market, your 5-to-10 day due diligence window disappears quickly. Our two-inspector team splits structural and mechanical checks so neither inspector gets fatigued. You&apos;ll get your interactive digital report within 24 hours with clear proof for repair negotiations.</p>
+              <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>Two-Inspector Team</h3>
+              <p>In Atlanta&apos;s fast market, your 5-to-10 day due diligence window disappears quickly. Our two-inspector team splits structural and mechanical checks so neither inspector gets tired. You&apos;ll get your digital report within 24 hours with clear proof for repair talks.</p>
             </div>
             <div className="card">
-              <h3 style={{ marginBottom: '1rem' }}>Advanced Tech Included</h3>
-              <p>We use thermal imaging, aerial imaging technology, and electronic moisture meters to spot hidden defects.</p>
+              <h3 style={{ marginBottom: '1rem' }}>Thermal &amp; Aerial Included</h3>
+              <p>We include thermal cameras, 4K aerial roof photos, and digital moisture meters on every full inspection to catch hidden issues.</p>
             </div>
             <div className="card">
-              <h3 style={{ marginBottom: '1rem' }}>Clear, Actionable Reports</h3>
-              <p>Receive an easy-to-read, comprehensive digital report with high-res photos and video within 24 hours of your inspection.</p>
+              <h3 style={{ marginBottom: '1rem' }}>Clear, Easy-to-Read Reports</h3>
+              <p>Get a clear digital report with photos and video within 24 hours of your inspection.</p>
             </div>
           </div>
         </div>

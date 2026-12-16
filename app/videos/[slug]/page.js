@@ -24,7 +24,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'From $275 (Pre-Drywall) / From $400 (Final)',
     takeaways: [
       'Phase 1 Pre-Drywall Rough-In Inspection (from $275) evaluates load-bearing framing, shear walls, PEX plumbing manifolds, HVAC ductwork, and rough electrical wiring before insulation and drywall conceal defects.',
-      'Phase 2 Final Walkthrough Inspection (from $400) deploys two certified inspectors with calibrated infrared thermal cameras and 4K aerial scans to verify full mechanical, roof, and structural completion prior to closing.',
+      'Phase 2 Final Walkthrough Inspection (from $400) sends two certified inspectors with infrared thermal cameras and 4K roof scans to check HVAC, plumbing, electrical, roof, and structure before closing.',
       'Backed by our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI® $25,000 Honor Guarantee.'
     ]
   },
@@ -45,7 +45,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'From $345',
     takeaways: [
       'Performed during Month 10 or 11 of ownership (starting from $345) before the builder 1-year workmanship warranty expires.',
-      'Includes two certified inspectors on site, calibrated infrared thermal imaging, and 4K aerial roof diagnostics at zero additional upsell.',
+      'Includes two certified inspectors on site, calibrated infrared thermal imaging, and 4K roof checks at zero extra cost.',
       'Delivers a photo-annotated, builder-ready repair punch list within 24 hours so homeowners can submit documented warranty claims on time.'
     ]
   },
@@ -66,7 +66,7 @@ export const SERVICE_VIDEOS = [
     startingPrice: 'Call for Quote',
     takeaways: [
       'Evaluates multi-speed circulation pumps, sand/cartridge/DE filtration housings, gas and heat-pump heaters, salt chlorine generators, and automated valves (Call for Quote).',
-      'Verifies NEC Article 680 equipotential bonding (safety grounding around water), GFCI shock protection, underwater lights, and child safety barriers.',
+      'Checks NEC Article 680 pool bonding (safety grounding around water), GFCI shock protection, underwater lights, and child safety gates.',
       'Inspects plaster/pebble interior surfaces, coping stones, skimmer throats, and deck drainage gradients.'
     ]
   },
@@ -128,8 +128,8 @@ export const SERVICE_VIDEOS = [
     serviceHref: '/services/radon-testing',
     startingPrice: 'Call for Quote',
     takeaways: [
-      'Deploys calibrated continuous electronic radon monitors for a minimum 48-hour closed-building test period (Call for Quote).',
-      'Produces hour-by-hour pCi/L barometric and tamper-verified telemetry rather than delayed charcoal mail-in canisters.',
+      'Sets up calibrated continuous electronic radon monitors for a 48-hour closed-house test period (Call for Quote).',
+      'Records hour-by-hour radon readings, air pressure, and tamper logs rather than mail-in charcoal kits.',
       'Identifies properties exceeding the 4.0 pCi/L EPA action threshold so buyers can negotiate sub-slab depressurization mitigation ($1,200–$1,800) prior to closing.'
     ]
   },
@@ -149,9 +149,9 @@ export const SERVICE_VIDEOS = [
     serviceHref: '/services/mold-testing',
     startingPrice: 'Call for Quote',
     takeaways: [
-      'Combines calibrated volumetric air cassette sampling (15 liters/minute) with outdoor baseline control comparison and direct surface tape/swab sampling (Call for Quote).',
-      'Pairs biological sampling with non-invasive infrared thermography and pinless dielectric moisture metering to pinpoint the hidden water source feeding fungal growth.',
-      'Delivers accredited laboratory genus-level spore counts (including Stachybotrys, Aspergillus/Penicillium, and Chaetomium).'
+      'Combines calibrated volumetric air cassette sampling (15 liters/minute) with an outdoor baseline check and direct surface swab sampling (Call for Quote).',
+      'Pairs lab samples with thermal cameras and moisture meters to track down the hidden water source feeding mold.',
+      'Sends back accredited lab spore counts (including Stachybotrys, Aspergillus/Penicillium, and Chaetomium).'
     ]
   },
   {
@@ -160,7 +160,7 @@ export const SERVICE_VIDEOS = [
     shortTitle: 'Short-Term Rental (STR) Safety & Code Compliance',
     metaTitle: 'Atlanta Airbnb & STR Safety Video | CMI Compliance',
     metaDescription: 'See how Foresight conducts Atlanta & Metro municipal Short-Term Rental (STR) life-safety, egress, and electrical inspections. Call for quote.',
-    description: 'See how Foresight Home Inspections conducts municipal Short-Term Rental (STR) life-safety, egress, occupancy load, and electrical compliance inspections with a signed CMI® Affidavit (Call for Quote).',
+    description: 'See how Foresight Home Inspections checks municipal Short-Term Rental (STR) life-safety, fire escape windows, occupancy limits, and electrical wiring with a signed CMI® report (Call for Quote).',
     videoUrl: '/videos/services/short-term-rental.mp4',
     posterUrl: '/images/services/short-term-rental-poster.webp',
     durationIso: 'PT31S',
@@ -170,9 +170,9 @@ export const SERVICE_VIDEOS = [
     serviceHref: '/services/str-short-term-rental-inspection',
     startingPrice: 'Call for Quote',
     takeaways: [
-      'Complete municipal STR life-safety and building code evaluation for Atlanta, Fulton, DeKalb, and Metro Atlanta hosts (Call for Quote).',
-      'Verifies interconnected smoke and carbon monoxide alarms, bedroom emergency escape windows, fire extinguishers, GFCI/AFCI shock and arc-fault breakers, and deck safety.',
-      'Includes a stamped Certified Master Inspector® (CMI®) Compliance Affidavit delivered within 24 hours.'
+      'Covers city and county STR safety rules for Atlanta, Fulton, DeKalb, and Metro Atlanta hosts (Call for Quote).',
+      'Checks linked smoke and carbon monoxide alarms, bedroom escape windows, fire extinguishers, GFCI/AFCI safety breakers, and deck framing.',
+      'Includes a signed Certified Master Inspector® (CMI®) Compliance Affidavit delivered within 24 hours.'
     ]
   }
 ];
@@ -353,7 +353,7 @@ export default async function ServiceVideoWatchPage({ params }) {
           }}
         >
           <h2 style={{ fontSize: '1.35rem', fontWeight: 700, color: '#FFFFFF', marginTop: 0, marginBottom: '0.75rem' }}>
-            Key Field Protocol &amp; Inspection Standards
+            Key Inspection Highlights &amp; Standards
           </h2>
           <p style={{ color: '#CBD5E1', marginTop: 0, marginBottom: '0.9rem', lineHeight: 1.65 }}>
             {video.description} Pricing: {video.startingPrice} across 87 Metro Atlanta cities.
@@ -391,7 +391,7 @@ export default async function ServiceVideoWatchPage({ params }) {
             {video.slug === 'termite-and-wdo-inspections' && (
               <> See our main <Link href="/services/termite-inspection" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Georgia Wood Destroying Organism (WDO) &amp; Termite Inspection</Link> page for Official Georgia Wood Infestation Report details.</>
             )}{' '}
-            Try our <Link href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Repair Credit Calculator</Link>, <Link href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Homebuyer Red-Flag Symptom Guide</Link>, or <Link href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>87 Metro Atlanta City Guides</Link>.
+            Try our <Link href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Repair Credit Calculator</Link>, <Link href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Homebuyer Red-Flag &amp; Warning Signs Guide</Link>, or <Link href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>87 Metro Atlanta City Guides</Link>.
           </p>
         </section>
 
@@ -446,7 +446,7 @@ export default async function ServiceVideoWatchPage({ params }) {
           }}
         >
           <h2 style={{ fontSize: '1.5rem', fontWeight: 800, color: '#FFFFFF', marginTop: 0, marginBottom: '0.65rem' }}>
-            Book Your Two-Inspector Diagnostic Evaluation
+            Book Your Two-Inspector Home Check
           </h2>
           <p style={{ color: '#CBD5E1', marginBottom: '1.5rem', fontSize: '0.98rem' }}>
             Every standard inspection includes two certified inspectors, infrared thermal imaging, 4K aerial roof scans, and up to $35,000 in combined warranty protection.

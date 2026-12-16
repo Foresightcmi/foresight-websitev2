@@ -232,7 +232,7 @@ export default function ReviewClient() {
             <div style={{ backgroundColor: '#ffffff', padding: '0.75rem 1rem', borderRadius: '0.5rem', border: '1px solid #E2E8F0' }}>
               <strong style={{ color: '#0F172A', fontSize: '0.9rem' }}>2. Two-Inspector Team &amp; Calibrated Infrared Thermal Camera Scan:</strong>
               <p style={{ margin: '0.25rem 0 0 0', fontSize: '0.85rem', color: '#64748B' }}>
-                Having two certified inspectors on-site for 2x diagnostic depth, dedicated structural and mechanical focus, and calibrated infrared thermal camera scans.
+                Having two certified inspectors on site checks both structure and mechanical systems thoroughly, including thermal camera scans.
               </p>
             </div>
             <div style={{ backgroundColor: '#ffffff', padding: '0.75rem 1rem', borderRadius: '0.5rem', border: '1px solid #E2E8F0', gridColumn: '1 / -1' }}>

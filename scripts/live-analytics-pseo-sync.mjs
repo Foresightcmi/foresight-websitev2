@@ -30,26 +30,26 @@ function compassCorridor(lat, lon) {
 }
 
 const COUNTY_FOCUS = {
-  Fulton: 'EPA Zone 1 granite radon screening, Piedmont red-clay drainage grading, and multi-zone HVAC delta-T splits',
-  DeKalb: 'Stone Mountain granite radon gas, mature cast-iron/clay sewer laterals, and unincorporated pre-1993 low-flow fixture checks',
-  Gwinnett: '1978-1995 polybutylene supply piping, synthetic stucco (EIFS) moisture probing, and new-build attic truss framing',
-  Cobb: 'rolling Cecil red-clay basement wall deflection, roof valley flashing via 4K drone, and crawlspace vapor barriers',
-  Forsyth: 'Lake Lanier corridor custom-roofline drone scans, multi-unit HVAC static pressure, and granite bedrock radon',
-  Cherokee: 'Etowah foothill lot grading, retaining-wall hydrostatic drainage, and Phase 1 Pre-Drywall rough-in checks',
-  Clayton: 'mid-century Federal Pacific/Zinsco breaker panels, galvanized supply piping, and sewer lateral root intrusion',
-  Henry: 'post-tension slab perimeter grading, builder 11-month warranty truss/roof checks, and underground PVC sewer compaction',
-  Fayette: 'custom estate roofline flashing geometries, stucco envelope moisture scans, and crawlspace wood-moisture levels',
-  Coweta: 'historic pier-and-curtain foundations alongside I-85 new-construction framing and WDO termite vectors',
-  Douglas: 'Sweetwater basin hillside runoff, crawlspace relative-humidity control, and electrical panel grounding',
-  Paulding: 'high-velocity production-builder Pre-Drywall rough-ins, missing kickout flashings, and attic duct connections',
-  Rockdale: 'granite gneiss perched water-table moisture beneath slabs/basements and calibrated infrared thermal scans',
-  Newton: 'Alcovy/Yellow River watershed crawlspace humidity, fungal joist protection, and roof boot flashing wear',
-  Walton: 'high-plasticity red-clay differential settlement, brick veneer lintels, and full MEP safety verification',
-  Barrow: 'Hwy 316 corridor new-construction shingle fastening, HVAC supply balancing, and exterior penetration sealing',
-  Bartow: 'ridge-and-valley clay/limestone footing stability, attic thermal bypasses, and furnace combustion safety',
-  Carroll: 'West Georgia shrink-swell clay foundations, subterranean WDO shelter-tube checks, and crawlspace framing',
-  Hall: 'Lake Lanier shoreline slope drainage, multi-level deck ledger through-bolting, and steep-roof 4K drone scans',
-  Spalding: 'early-century cast-iron drain stacks, branch-circuit grounding, and crawlspace moisture remediation ranges'
+  Fulton: 'EPA Zone 1 granite radon testing, red-clay yard drainage, and multi-zone HVAC temperature checks',
+  DeKalb: 'Stone Mountain granite radon gas, older cast-iron and clay sewer pipes, and pre-1993 low-flow plumbing certificates',
+  Gwinnett: '1978-1995 gray polybutylene water pipes, stucco moisture flags, and new-build attic roof framing',
+  Cobb: 'red-clay basement wall bowing, aerial roof valley checks, and crawlspace vapor barriers',
+  Forsyth: 'Lake Lanier custom-roofline aerial scans, multi-unit HVAC airflow, and granite bedrock radon',
+  Cherokee: 'Etowah foothill yard grading, retaining-wall drainage, and Phase 1 Pre-Drywall framing checks',
+  Clayton: 'older Federal Pacific or Zinsco breaker panels, rusted galvanized pipes, and tree roots in sewer lines',
+  Henry: 'slab foundation drainage grading, 11-month builder warranty roof checks, and new-build PVC sewer lines',
+  Fayette: 'custom roofline flashing, stucco water-risk checks, and crawlspace wood-moisture levels',
+  Coweta: 'historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks',
+  Douglas: 'Sweetwater basin hill runoff, crawlspace humidity control, and electrical panel grounding',
+  Paulding: 'production-builder Pre-Drywall framing checks, missing kickout roof flashing, and attic duct seals',
+  Rockdale: 'granite groundwater seeping under slabs or basements and free thermal camera scans',
+  Newton: 'Alcovy and Yellow River crawlspace humidity, wood-rot prevention, and worn roof pipe boots',
+  Walton: 'expanding red-clay foundation settling, brick lintels, and plumbing, heating, and wiring safety checks',
+  Barrow: 'Hwy 316 new-build roof shingle nailing, HVAC balancing, and exterior siding seals',
+  Bartow: 'ridge-and-valley clay and limestone footings, missing attic insulation, and furnace safety checks',
+  Carroll: 'West Georgia clay soil shifting, termite mud-tube checks, and crawlspace floor joists',
+  Hall: 'Lake Lanier steep-slope drainage, multi-level deck bolts, and steep-roof aerial scans',
+  Spalding: 'older cast-iron drain pipes, outlet grounding, and crawlspace moisture cleanup costs'
 };
 
 export function sanitizeCityHtml(str = '') {
@@ -136,15 +136,15 @@ export function runLiveAnalyticsPseoSync() {
     const zip = c.Zip || '30058';
     const milesAtl = haversineMiles(33.749, -84.388, c.Latitude, c.Longitude);
     const corridor = compassCorridor(c.Latitude, c.Longitude);
-    const focus = COUNTY_FOCUS[county] || 'Piedmont red-clay foundation grading, roof flashing, and full MEP diagnostics';
+    const focus = COUNTY_FOCUS[county] || 'red-clay foundation drainage, roof flashing, and full HVAC, electrical, and plumbing checks';
     const localHoods = hoods.filter((h) => String(h.city || '').toLowerCase() === name.toLowerCase()).map((h) => h.name).slice(0, 2);
     const gscResTop = cityResGscMap.get(slug) || [];
     const gscCommTop = cityCommGscMap.get(slug) || [];
     const demandNote = gscResTop.length > 0
-      ? `Active ${name} buyer demand centers on "${gscResTop[0].q}" — book your dedicated <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> early in Georgia due diligence.`
+      ? `Local buyers often search "${gscResTop[0].q}". Book your <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> early in your Georgia due-diligence window.`
       : gscCommTop.length > 0
-      ? `Active ${name} commercial demand centers on "${gscCommTop[0].q}" — request a custom <a href="/services/commercial-property-inspection/${slug}">Commercial Property Inspection in ${name}, GA</a> (Call (678) 480-2110 for Quote).`
-      : `Schedule your two-inspector <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> with same-day interactive digital reporting before due diligence closes.`;
+      ? `Local owners often search "${gscCommTop[0].q}". Call (678) 480-2110 for a <a href="/services/commercial-property-inspection/${slug}">Commercial Property Inspection in ${name}, GA</a> quote.`
+      : `Schedule our two-inspector <a href="/services/buyer-inspection/${slug}">Home Inspection in ${name}, GA (From $345)</a> with same-day digital reports before due diligence closes.`;
     const hoodText = localHoods.join(' and ');
     const hasAreaNoun = /(subdivisions?|communities|corridor|estates|villages|area)\b/i.test(hoodText);
     const hoodClause = localHoods.length ? ` including ${hoodText}${hasAreaNoun ? '' : ' subdivisions'},` : '';
@@ -162,7 +162,7 @@ export function runLiveAnalyticsPseoSync() {
     if (!c['Services HTML'].includes(`/services/buyer-inspection/${slug}`)) {
       c['Services HTML'] = c['Services HTML'].replace('</ul>', `<li data-gsc="home"><a href="/services/buyer-inspection/${slug}">Home inspection in ${name}, GA</a> starts From $345 ($295 condos) with two certified inspectors, infrared thermal scans, and $35,000 combined protection.</li></ul>`);
     }
-    c['Seasonal Tip'] = `<strong>${name}, GA (${county} County ZIP ${zip} • ${milesAtl} mi from Downtown Atlanta, ${corridor}):</strong> Across ${name}${hoodClause} our two-inspector CMI team prioritizes ${focus}, documenting $1,250–$14,200+ in typical regional contractor repair credit leverage. ${demandNote}`;
+    c['Seasonal Tip'] = `<strong>${name}, GA (${county} County ZIP ${zip} • ${milesAtl} mi from Downtown Atlanta, ${corridor}):</strong> Across ${name}${hoodClause}, our two Certified Inspectors prioritize ${focus}, backing up $1,250–$14,200+ in common Atlanta repair requests. ${demandNote}`;
     c['Last Refreshed'] = today;
 
     if (c['JSON-LD Schema']) {

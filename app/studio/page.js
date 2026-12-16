@@ -21,11 +21,11 @@ Transparent Starting Pricing:
 • Phase 1 Pre-Drywall Framing: From $275 | Final New Construction: From $400
 • Sewer Scope, Radon, Termite/WDO, Pool & Spa, Mold/Air Quality, Unincorporated DeKalb Low-Flow & Commercial PCA: Call (678) 480-2110 for Quote
 
-Match any house-showing symptom free at https://www.fhinspectionsatl.com/homebuyer-red-flags or lock in your 60-second instant quote at https://www.fhinspectionsatl.com/quote`,
+Match any showing warning sign free at https://www.fhinspectionsatl.com/homebuyer-red-flags or lock in your 60-second instant quote at https://www.fhinspectionsatl.com/quote`,
 
   gbpQaQuestion: `What free tools and protections are included with a Foresight Home Inspection in Metro Atlanta, and what does an inspection cost?`,
 
-  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400 (with auxiliary Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Symptom Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
+  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400 (with specialty Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Red-Flag & Warning Signs Guide (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
 
   carouselCaption: `Touring homes in Metro Atlanta this week? Save this before your Georgia due diligence clock starts ticking.
 
@@ -52,38 +52,38 @@ In our field evaluations across 20 Metro Atlanta counties, the most expensive po
 3. Rushed production framing and unsealed attic ductwork caught before sheetrock on Phase 1 Pre-Drywall evaluations (From $275) and Month-11 Builder Warranty evaluations (From $345).
 
 To help buyers and licensed Georgia Realtors move from uncertainty to clean Georgia Repair Amendment numbers in minutes, we shipped three free public resources on fhinspectionsatl.com:
-• Free 3:00 AM Homebuyer Red-Flag & Symptom Translator: https://www.fhinspectionsatl.com/homebuyer-red-flags
+• Free Homebuyer Red Flags & Warning Signs Guide: https://www.fhinspectionsatl.com/homebuyer-red-flags
 • Free Metro Atlanta Repair Credit Calculator: https://www.fhinspectionsatl.com/repair-credit-calculator
 • Free Post-Closing 4-Season Homeowner Care Hub: https://www.fhinspectionsatl.com/homeowner-care
 
-Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $400) dispatches Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K aerial roof scans, and $35,000 in combined protection—plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
+Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $400) sends Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K aerial roof scans, and $35,000 in combined protection, plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
 
 Instant 24/7 scheduling: https://www.fhinspectionsatl.com/quote | Direct Desk: (678) 480-2110 (Sunday By Appointment Only)`,
 
-  linkedInComment: `Try the free 3:00 AM Homebuyer Red-Flag Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) or lock your instant 60-second inspection quote: https://www.fhinspectionsatl.com/quote`,
+  linkedInComment: `Try the free Homebuyer Red Flags & Warning Signs Guide (https://www.fhinspectionsatl.com/homebuyer-red-flags) or lock your instant 60-second inspection quote: https://www.fhinspectionsatl.com/quote`,
 
-  reelCaption: `Saw a fresh square of white ceiling paint or smelled a musty closet at an Atlanta house showing? Do not guess during a 7-day Georgia due diligence window.
+  reelCaption: `Saw a fresh square of white ceiling paint or smelled a musty closet at an Atlanta house showing? Don't guess during a 7-day Georgia due diligence window.
 
-Foresight Home Inspections sends Two Certified Inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) to every residential property—including Free Calibrated Infrared Thermal Scans, Free 4K Aerial Roof Photography, Same-Day Interactive Reports, and $35,000 Combined Protection ($0 deductible).
+Foresight Home Inspections sends Two Certified Inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) to every residential property, including Free Calibrated Infrared Thermal Scans, Free 4K Aerial Roof Photography, Same-Day Interactive Reports, and $35,000 Combined Protection ($0 deductible).
 
-Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $400 (Auxiliary Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote).
+Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $400 (Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote).
 
-Test our free Homebuyer Red-Flag Translator at https://www.fhinspectionsatl.com/homebuyer-red-flags or book 24/7 at https://www.fhinspectionsatl.com/quote #AtlantaRealEstate #AtlantaHomeBuyer #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
+Check our free Homebuyer Red Flags Guide at https://www.fhinspectionsatl.com/homebuyer-red-flags or book 24/7 at https://www.fhinspectionsatl.com/quote #AtlantaRealEstate #AtlantaHomeBuyer #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
 
   homeownerEmail: `Subject: Your Metro Atlanta Seasonal Home Care Checklist (+ $35,000 Warranty Hub)
 
 Hi {{FirstName}},
 
-Thank you again for trusting our Two-Inspector Certified Master Inspector team with your property evaluation. Because protecting your home does not end at the closing table, we built a free Post-Closing Homeowner Care Hub tailored specifically to Georgia red-clay drainage, summer crawlspace humidity, and seasonal HVAC protection:
+Thank you again for trusting our Two-Inspector Certified Master Inspector team with your home inspection. Protecting your home doesn't stop at closing, so we built a free Post-Closing Homeowner Care Hub built around Georgia red-clay drainage, summer crawlspace humidity, and seasonal HVAC care:
 
 https://www.fhinspectionsatl.com/homeowner-care
 
 Three quick ways this hub saves you money this year:
-1. 4-Season Georgia Maintenance Checklist: Keep roof valleys, downspouts, water pressure regulators, and crawlspace humidity dialed in before small drips turn into major contractor bills.
-2. Bought New Construction? Bookmark Month 10–11: Before your builder's 365-day warranty expires, schedule an independent Two-Inspector 11-Month Builder Warranty Inspection (From $345) so the builder fixes settlement, roof flashing, and attic defects on their dime.
-3. Free Move-In Utility Setup & Warranty Details: Access complimentary electric, gas, water, and fiber setup at https://www.fhinspectionsatl.com/free-utility-setup plus your $35,000 combined protection details.
+1. 4-Season Georgia Maintenance Checklist: Keep roof valleys, downspouts, water pressure regulators, and crawlspace humidity in check before small drips turn into big contractor bills.
+2. Bought New Construction? Bookmark Month 10-11: Before your builder's 365-day warranty ends, schedule an independent Two-Inspector 11-Month Builder Warranty Inspection (From $345) so the builder fixes settling, roof flashing, and attic defects on their dime.
+3. Free Move-In Utility Setup & Warranty Details: Get free electric, gas, water, and fiber setup at https://www.fhinspectionsatl.com/free-utility-setup plus your $35,000 combined protection details.
 
-If our team gave you peace of mind, sharing a quick note about your city and inspection experience on Google means the world to our local family business:
+If our team helped you feel confident about your home, sharing a quick note about your city and inspection experience on Google means the world to our local family business:
 https://g.page/r/CaK5MZOz_FBtEBM/review
 
 Here whenever you, a neighbor, or your Realtor need a second set of CMI eyes,

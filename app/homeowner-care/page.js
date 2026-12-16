@@ -73,7 +73,7 @@ const SEASONAL_CHECKLIST = [
     focus: 'Freeze Prevention & Thermal Envelope',
     items: [
       'Disconnect all exterior garden hoses before the first freeze and snap insulated covers onto exterior hose bibs.',
-      'Check exposed crawlspace, garage, and attic water lines for pipe insulation continuity and ensure interior shut-off valves turn cleanly.',
+      'Check exposed crawlspace, garage, and attic water pipes for intact insulation, and make sure interior shut-off valves turn smoothly.',
       'Inspect attic soffit baffles and door weatherstripping during cold snaps to limit heat loss and roof decking condensation.',
     ],
   },
@@ -98,7 +98,7 @@ const HOMEOWNER_FAQS = [
   },
   {
     q: 'How can past clients or Atlanta homeowners refer friends or schedule follow-up checks?',
-    a: 'Send friends shopping in Metro Atlanta our 3:00 AM Red-Flag Translator (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $200 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
+    a: 'Send friends shopping in Metro Atlanta our Homebuyer Red Flags & Warning Signs guide (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $200 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
   },
 ];
 

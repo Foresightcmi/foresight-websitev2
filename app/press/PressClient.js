@@ -51,7 +51,7 @@ const MEDIA_QUOTES = [
 const BIOS = {
   short: 'Christopher Boykin is a Certified Master Inspector (CMI®), the highest credential in North American home inspection, and founder of Foresight Home Inspections, LLC in Metro Atlanta. He leads a two-inspector team serving buyers, sellers, and real estate agents across 87 Georgia cities.',
   medium: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Earned by fewer than 3% of inspectors in North America, his CMI credential reflects deep hands-on experience in residential building science, calibrated infrared thermal scans, radon and mold testing, and Georgia due diligence timelines. Through Foresight\'s two-inspector model, every client receives a same-day interactive digital report and up to $35,000 in combined protection.',
-  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Board-certified by the Master Inspector Certification Board (CMI #MICB-1082) and accredited by InterNACHI (#NACHI18051119), he brings over a decade of field work in Southeastern framing, roof diagnostics, sewer camera evaluations, and environmental testing. He regularly helps buyers, real estate agents, and reporters make sense of Georgia\'s tight due diligence windows. He holds a 4.8-star rating across 53 verified reviews and serves 87 Metro Atlanta cities.'
+  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Board-certified by the Master Inspector Certification Board (CMI #MICB-1082) and accredited by InterNACHI (#NACHI18051119), he brings over a decade of field work in Southeastern framing, roof checks, sewer camera evaluations, and environmental testing. He regularly helps buyers, real estate agents, and reporters make sense of Georgia\'s tight due diligence windows. He holds a 4.8-star rating across 53 verified reviews and serves 87 Metro Atlanta cities.'
 };
 
 export default function PressClient() {
@@ -202,7 +202,7 @@ export default function PressClient() {
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Expert Source</span>
             <h2 style={{ fontSize: '2.4rem', fontWeight: 800 }}>About Christopher Boykin, CMI®</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '750px', margin: '0.75rem auto 0', fontSize: '1.1rem' }}>
-              A trusted voice in Southeastern residential property diagnostics, risk mitigation, and construction quality standards.
+              Trusted voice on Southeastern home construction, safety checks, and Georgia repair standards.
             </p>
           </div>
 
@@ -219,7 +219,7 @@ export default function PressClient() {
               <div style={{ fontSize: '1.5rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1rem' }}>02</div>
               <h3 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem' }}>Building Science Authority</h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6, margin: 0 }}>
-                Specialized in Southeastern building envelope failures, slab settlement on Piedmont red clay, crawlspace psychrometrics, calibrated infrared thermal analysis, and sewer video diagnostics.
+                Focused on Southern home leaks, slab shifting on Georgia red clay, damp crawlspaces, thermal camera scans, and sewer line camera checks.
               </p>
             </div>
 

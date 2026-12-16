@@ -79,7 +79,7 @@ export async function POST(req) {
           `   Code Reference: ${d.codeRef}`,
           `   Cost Breakdown: ${d.laborHours} hrs @ $${d.laborRate}/hr + $${d.materialCost} materials + $${d.permitCost} permit`,
           `   Range: ${fmt(d.costLow)} (Low) | ${fmt(d.costMedian)} (Median) | ${fmt(d.costHigh)} (High)`,
-          `   Remediation Basis: ${d.justification}`,
+          `   Repair Basis: ${d.justification}`,
           ''
         );
       });
@@ -106,12 +106,12 @@ export async function POST(req) {
         calc.closingAttorneyDraft,
         '',
         '================================================================================',
-        'DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic property inspection',
-        'firm and not a licensed general contractor, law firm, or real estate brokerage. Repair cost',
+        'DISCLAIMER: Foresight Home Inspections, LLC is an independent home inspection',
+        'company and not a licensed general contractor, law firm, or real estate brokerage. Repair cost',
         'calculations reflect regional Metro Atlanta construction indices and trade averages for',
         'preliminary negotiation planning. Sample amendment wording must be formally reviewed, prepared,',
         'and submitted by the consumer\'s licensed Georgia Real Estate Broker or closing attorney on',
-        'standard contract forms. All defect remediations should be independently quoted by licensed trades.',
+        'standard contract forms. All defect repairs should be independently quoted by licensed trades.',
         '================================================================================'
       );
 

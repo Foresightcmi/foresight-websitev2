@@ -3,8 +3,8 @@ import RiskScannerClient from './RiskScannerClient';
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
 export const metadata = {
-  title: { absolute: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight' },
-  description: 'Free Metro Atlanta property risk scanner. Check structural, plumbing, electrical, radon, and Piedmont clay crawlspace risks by year built and county.',
+  title: { absolute: 'Georgia Property Risk & Age Scanner | Foresight' },
+  description: 'Free Metro Atlanta property risk scanner. Check foundation, plumbing, electrical, radon, and Georgia red-clay crawlspace risks by year built and county.',
   keywords: [
     'Georgia property risk calculator',
     'Atlanta home inspection risk scanner',
@@ -19,15 +19,15 @@ export const metadata = {
   ],
   alternates: { canonical: `${SITE_URL}/risk-scanner` },
   openGraph: {
-    title: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight',
-    description: 'Instant building science diagnostic evaluation. Enter year built, foundation, and county to uncover hidden electrical, plumbing, radon, and structural risks before closing.',
+    title: 'Georgia Property Risk & Age Scanner | Foresight',
+    description: 'Free Metro Atlanta home-age risk checker. Enter year built, foundation, and county to spot wiring, plumbing, radon, and crawlspace risks before closing.',
     url: `${SITE_URL}/risk-scanner`,
     type: 'website',
-    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Georgia Property Risk & Age Diagnostic Scanner' }],
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: 'Georgia Property Risk & Age Scanner' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Georgia Property Risk & Age Diagnostic Scanner | Foresight',
+    title: 'Georgia Property Risk & Age Scanner | Foresight',
     description: 'Free Metro Atlanta property risk scanner. Check structural, plumbing, electrical, radon, and Piedmont clay crawlspace risks by year built and county.',
     images: [`${SITE_URL}/opengraph-image`],
   },
@@ -84,7 +84,7 @@ const scannerFaqSchema = {
 const softwareAppSchema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  name: 'Georgia Property Risk & Age Diagnostic Scanner',
+  name: 'Georgia Property Risk & Age Scanner',
   image: `${SITE_URL}/images/Logopng.png`,
   applicationCategory: 'RealEstateApplication',
   operatingSystem: 'All',
@@ -155,7 +155,7 @@ export default function RiskScannerPage() {
         style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.35)', padding: '0.9rem 1rem', color: '#E2E8F0', fontSize: '0.86rem', lineHeight: 1.55 }}
       >
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin link or street address below before due diligence ends. You&apos;ll see build-era risks ($1,250 to $14,200+ in typical repair credit items), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow rules. We send two certified inspectors to every home (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400; Specialty Diagnostics Call 678-480-2110 for Quote) with same-day interactive reports and $35,000 combined protection.
+          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin link or street address below before due diligence ends. You&apos;ll see build-era risks ($1,250 to $14,200+ in typical repair credit items), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow rules. We send two certified inspectors to every home (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400; Specialty Services Call 678-480-2110 for Quote) with same-day interactive reports and $35,000 combined protection.
         </div>
       </aside>
       <RiskScannerClient />
@@ -178,7 +178,7 @@ export default function RiskScannerPage() {
                 <tr style={{ background: '#0B1120', color: '#D4AF37', borderBottom: '1px solid #334155' }}>
                   <th style={{ padding: '0.8rem 1rem' }}>Construction Era</th>
                   <th style={{ padding: '0.8rem 1rem' }}>Primary Metro Atlanta Defects</th>
-                  <th style={{ padding: '0.8rem 1rem' }}>Reference Standard / Protocol</th>
+                  <th style={{ padding: '0.8rem 1rem' }}>Safety Source / Standard</th>
                   <th style={{ padding: '0.8rem 1rem' }}>Typical Exposure</th>
                 </tr>
               </thead>

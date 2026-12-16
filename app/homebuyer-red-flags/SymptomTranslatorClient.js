@@ -3,8 +3,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 
-const SYMPTOMS = [
-  'All Symptoms',
+const RED_FLAGS = [
+  'All Red Flags',
   'Musty crawlspace or basement odor',
   'Stair-step brick cracks or sloping floors',
   'Fresh ceiling paint patch or roof age',
@@ -13,28 +13,28 @@ const SYMPTOMS = [
   'Short 3-7 day Georgia due diligence window',
 ];
 
-const AWARENESS_STAGES = [
+const BUYING_STAGES = [
   'All Stages',
-  '1. New Build / Hidden Risk Check',
-  '2. I Noticed a Red Flag',
-  '3. Comparing Georgia Inspectors',
-  '4. Negotiating Seller Credits',
+  '1. Thinking About New Construction',
+  '2. Spotted a Red Flag at a Showing',
+  '3. Comparing Atlanta Inspectors',
+  '4. Asking the Seller for Repairs or Credits',
 ];
 
-const SYMPTOM_CARDS = [
+const RED_FLAG_CARDS = [
   {
     id: 'crawlspace-odor',
-    symptom: 'Musty crawlspace or basement odor',
-    badge: 'Moisture & Subfloor Decay',
+    warningSign: 'Musty crawlspace or basement odor',
+    badge: 'Moisture & Subfloor Rot',
     stages: [
-      '2. I Noticed a Red Flag',
-      '3. Comparing Georgia Inspectors',
-      '4. Negotiating Seller Credits',
+      '2. Spotted a Red Flag at a Showing',
+      '3. Comparing Atlanta Inspectors',
+      '4. Asking the Seller for Repairs or Credits',
     ],
     buildingScience:
-      'In Georgia’s humid red-clay soil, vented crawlspaces and unsealed basements trap ground vapor and runoff. Once wood moisture (WME) passes 19%, decay fungus eats into floor joists. The stack effect (warm air rising) also pulls up to 50% of crawlspace air straight into bedrooms.',
+      'In Georgia’s humid red-clay soil, vented crawlspaces and unsealed basements trap damp air and rainwater runoff. Once wood moisture goes over 19%, rot fungus starts eating into floor joists. Warm air rising through the house also pulls crawlspace air straight into bedrooms.',
     twoInspectorProtocol:
-      'Inspector 01 crawls the full subfloor with digital moisture meters to check piers, vapor barriers, and fungal growth. Inspector 02 runs calibrated infrared thermal scans across interior floors and vents. Need lab spore testing? Call (678) 480-2110 for a Mold & Air Quality quote.',
+      'Inspector 01 crawls under the house with digital moisture meters to check piers, vapor barriers, and wood rot. Inspector 02 scans interior floors and vents with a thermal camera. Need lab air testing too? Call (678) 480-2110 for a Mold & Air Quality quote.',
     leverageRange: '$3,500 – $12,000+',
     leverageDetail:
       'Metro Atlanta contractors typically charge $3,500–$12,000+ for encapsulation, dehumidifiers, French drains, or joist sistering. Catching that before closing starts with a From $345 single-family inspection (+$75 unfinished crawlspace or basement).',
@@ -49,15 +49,15 @@ const SYMPTOM_CARDS = [
   },
   {
     id: 'brick-cracks-sloping',
-    symptom: 'Stair-step brick cracks or sloping floors',
-    badge: 'Foundation & Envelope Movement',
+    warningSign: 'Stair-step brick cracks or sloping floors',
+    badge: 'Foundation & Siding Movement',
     stages: [
-      '2. I Noticed a Red Flag',
-      '3. Comparing Georgia Inspectors',
-      '4. Negotiating Seller Credits',
+      '2. Spotted a Red Flag at a Showing',
+      '3. Comparing Atlanta Inspectors',
+      '4. Asking the Seller for Repairs or Credits',
     ],
     buildingScience:
-      'Georgia Piedmont clay swells when downspouts dump water near the foundation and shrinks during dry summers. That cycle causes uneven footing movement and stair-step mortar cracks. Missing kick-out flashings also let rain rot load-bearing rim joists behind siding.',
+      'Georgia red clay swells when downspouts dump water near the foundation and shrinks during dry summers. That back-and-forth cycle causes uneven settling and stair-step mortar cracks. Missing siding flashing also lets rainwater rot load-bearing wood beams behind the walls.',
     twoInspectorProtocol:
       'Inspector 01 checks yard grading, retaining walls, footing settlement patterns, and siding clearances. At the same time, Inspector 02 checks interior floor slopes, sticky doors and windows, and exterior walls with a calibrated infrared thermal camera.',
     leverageRange: '$4,200 – $14,200+',
@@ -74,12 +74,12 @@ const SYMPTOM_CARDS = [
   },
   {
     id: 'ceiling-patch-roof',
-    symptom: 'Fresh ceiling paint patch or roof age',
-    badge: 'Active Water Intrusion & HVAC',
+    warningSign: 'Fresh ceiling paint patch or roof age',
+    badge: 'Active Leaks & HVAC Drains',
     stages: [
-      '2. I Noticed a Red Flag',
-      '3. Comparing Georgia Inspectors',
-      '4. Negotiating Seller Credits',
+      '2. Spotted a Red Flag at a Showing',
+      '3. Comparing Atlanta Inspectors',
+      '4. Asking the Seller for Repairs or Credits',
     ],
     buildingScience:
       'Over 80% of roof leaks start at cracked rubber plumbing boots, chimney flashings, and roof valleys rather than missing shingles. Ceiling spots also show up beneath overflowing attic HVAC drain pans or aging gas furnaces.',
@@ -99,12 +99,12 @@ const SYMPTOM_CARDS = [
   },
   {
     id: 'old-panel-grey-pipes',
-    symptom: '1970s-1990s electrical panel or grey plumbing pipes',
-    badge: 'Insurance & Fire / Flood Risk',
+    warningSign: '1970s-1990s electrical panel or grey plumbing pipes',
+    badge: 'Insurance & Fire / Leak Risk',
     stages: [
-      '2. I Noticed a Red Flag',
-      '3. Comparing Georgia Inspectors',
-      '4. Negotiating Seller Credits',
+      '2. Spotted a Red Flag at a Showing',
+      '3. Comparing Atlanta Inspectors',
+      '4. Asking the Seller for Repairs or Credits',
     ],
     buildingScience:
       'Federal Pacific Stab-Lok and Zinsco breakers fail to trip 25%–60% of the time during overloads (IEEE/NJIT). Homes built from 1965–1973 can have aluminum wiring with higher outlet fire risk (CPSC #516). Grey 1978–1995 polybutylene (Quest PB2110) pipes also break down from treated water and can block Georgia home insurance.',
@@ -125,11 +125,11 @@ const SYMPTOM_CARDS = [
   },
   {
     id: 'new-build-code-myth',
-    symptom: 'Brand-new builder house — county passed code',
+    warningSign: 'Brand-new builder house — county passed code',
     badge: 'New Construction Oversight',
     stages: [
-      '1. New Build / Hidden Risk Check',
-      '3. Comparing Georgia Inspectors',
+      '1. Thinking About New Construction',
+      '3. Comparing Atlanta Inspectors',
     ],
     buildingScience:
       'County code inspectors only have a few minutes per stop to check bare-minimum life-safety code. They don\'t check builder quality, over-notched floor joists before drywall, missing hurricane ties, unsealed roof flashings, or crushed underground sewer lines.',
@@ -150,17 +150,17 @@ const SYMPTOM_CARDS = [
   },
   {
     id: 'short-due-diligence',
-    symptom: 'Short 3-7 day Georgia due diligence window',
-    badge: 'Speed + Master-Level Clarity',
+    warningSign: 'Short 3-7 day Georgia due diligence window',
+    badge: 'Same-Day Speed & Backup',
     stages: [
-      '1. New Build / Hidden Risk Check',
-      '3. Comparing Georgia Inspectors',
-      '4. Negotiating Seller Credits',
+      '1. Thinking About New Construction',
+      '3. Comparing Atlanta Inspectors',
+      '4. Asking the Seller for Repairs or Credits',
     ],
     buildingScience:
-      'Georgia doesn\'t license home inspectors. Waiting 48–72 hours for one tired inspector to finish a generic PDF leaves almost no time to get repair quotes or file a Georgia Repair Amendment before your earnest money locks in.',
+      'Georgia doesn\'t license home inspectors. Waiting 48–72 hours for one tired inspector to finish a generic PDF leaves almost no time to get repair quotes or ask the seller for credits before your earnest money locks in.',
     twoInspectorProtocol:
-      'We send two certified inspectors together under CMI Christopher Boykin’s protocol for 2x diagnostic depth and active SUPRA eKEY access. You get free thermal and 4K aerial scans, a same-day interactive digital report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+      'We send two certified inspectors together led by CMI Christopher Boykin, with active SUPRA lockbox access. You get free thermal and 4K aerial scans, a same-day interactive report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
     leverageRange: '$1,250 – $14,200+',
     leverageDetail:
       'Same-day reports keep your due-diligence clock intact for $1,250–$14,200+ in seller closing credits (Single-Family From $345; Condos/Townhomes From $295 [<=1,000 sq ft = $295, >1,000 sq ft = $325]). For Radon, Termite/WDO, Sewer Scope, Pool & Spa, or Repair Cost Estimates, Call (678) 480-2110 for Quote.',
@@ -177,19 +177,19 @@ const SYMPTOM_CARDS = [
 ];
 
 export default function SymptomTranslatorClient() {
-  const [selectedSymptom, setSelectedSymptom] = useState('All Symptoms');
+  const [selectedFlag, setSelectedFlag] = useState('All Red Flags');
   const [selectedStage, setSelectedStage] = useState('All Stages');
 
-  const filteredCards = SYMPTOM_CARDS.filter((card) => {
-    const matchesSymptom =
-      selectedSymptom === 'All Symptoms' || card.symptom === selectedSymptom;
+  const filteredCards = RED_FLAG_CARDS.filter((card) => {
+    const matchesFlag =
+      selectedFlag === 'All Red Flags' || card.warningSign === selectedFlag;
     const matchesStage =
       selectedStage === 'All Stages' || card.stages.includes(selectedStage);
-    return matchesSymptom && matchesStage;
+    return matchesFlag && matchesStage;
   });
 
   const resetFilters = () => {
-    setSelectedSymptom('All Symptoms');
+    setSelectedFlag('All Red Flags');
     setSelectedStage('All Stages');
   };
 
@@ -216,17 +216,17 @@ export default function SymptomTranslatorClient() {
               marginBottom: '0.75rem',
             }}
           >
-            Step 1: What You See, Smell, or Worry About at 3:00 AM
+            Step 1: Pick What You Saw or Smelled at the House
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
-            {SYMPTOMS.map((symptom) => {
-              const isActive = selectedSymptom === symptom;
+            {RED_FLAGS.map((flag) => {
+              const isActive = selectedFlag === flag;
               return (
                 <button
-                  key={symptom}
+                  key={flag}
                   type="button"
                   aria-pressed={isActive}
-                  onClick={() => setSelectedSymptom(symptom)}
+                  onClick={() => setSelectedFlag(flag)}
                   style={{
                     padding: '0.6rem 1rem',
                     borderRadius: '9999px',
@@ -239,7 +239,7 @@ export default function SymptomTranslatorClient() {
                     transition: 'all 0.15s ease',
                   }}
                 >
-                  {symptom}
+                  {flag}
                 </button>
               );
             })}
@@ -257,10 +257,10 @@ export default function SymptomTranslatorClient() {
               marginBottom: '0.75rem',
             }}
           >
-            Step 2: Filter by Your Current Homebuying Stage
+            Step 2: Where You Are Right Now
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
-            {AWARENESS_STAGES.map((stage) => {
+            {BUYING_STAGES.map((stage) => {
               const isActive = selectedStage === stage;
               return (
                 <button
@@ -300,9 +300,9 @@ export default function SymptomTranslatorClient() {
           }}
         >
           <span style={{ fontSize: '0.92rem', fontWeight: 700, color: '#334155' }}>
-            Showing {filteredCards.length} of {SYMPTOM_CARDS.length} Diagnostic Translations
+            Showing {filteredCards.length} of {RED_FLAG_CARDS.length} Common Red Flags
           </span>
-          {(selectedSymptom !== 'All Symptoms' || selectedStage !== 'All Stages') && (
+          {(selectedFlag !== 'All Red Flags' || selectedStage !== 'All Stages') && (
             <button
               type="button"
               onClick={resetFilters}
@@ -334,14 +334,14 @@ export default function SymptomTranslatorClient() {
           }}
         >
           <h3 style={{ color: '#0F172A', marginBottom: '0.75rem' }}>
-            No single symptom combines both selected filters
+            No red flag matches both filters
           </h3>
           <p style={{ color: '#475569', marginBottom: '1.25rem' }}>
-            Try selecting &ldquo;All Stages&rdquo; for your chosen symptom, or reset both filters to compare all 6 Metro Atlanta red flags.
+            Try picking &ldquo;All Stages&rdquo; for this warning sign, or reset both filters to view all 6 Atlanta red flags.
           </p>
           <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <button type="button" onClick={() => setSelectedStage('All Stages')} className="btn btn-gold">
-              Show Selected Symptom Across All Stages
+              Show This Red Flag Across All Stages
             </button>
             <button type="button" onClick={resetFilters} className="btn btn-outline">
               Show All 6 Red Flags
@@ -353,7 +353,7 @@ export default function SymptomTranslatorClient() {
           {filteredCards.map((item) => (
             <article
               key={item.id}
-              data-symptom-card={item.id}
+              data-red-flag-card={item.id}
               style={{
                 background: '#FFFFFF',
                 border: '1px solid #CBD5E1',
@@ -393,7 +393,7 @@ export default function SymptomTranslatorClient() {
                     {item.badge}
                   </span>
                   <h3 style={{ fontSize: '1.45rem', color: '#0F172A', margin: 0, fontWeight: 800 }}>
-                    {item.symptom}
+                    {item.warningSign}
                   </h3>
                 </div>
                 <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
@@ -433,7 +433,7 @@ export default function SymptomTranslatorClient() {
                   }}
                 >
                   <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0369A1', textTransform: 'uppercase', marginBottom: '0.45rem' }}>
-                    (A) Technical Building Science Meaning
+                    (A) What Causes This Problem
                   </div>
                   <p style={{ fontSize: '0.94rem', color: '#334155', lineHeight: 1.6, margin: 0 }}>
                     {item.buildingScience}
@@ -450,7 +450,7 @@ export default function SymptomTranslatorClient() {
                   }}
                 >
                   <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--color-gold)', textTransform: 'uppercase', marginBottom: '0.45rem' }}>
-                    (B) Foresight Two-Inspector CMI Diagnosis
+                    (B) How Our Two Inspectors Check It
                   </div>
                   <p style={{ fontSize: '0.94rem', color: '#E2E8F0', lineHeight: 1.6, margin: 0 }}>
                     {item.twoInspectorProtocol}
@@ -466,7 +466,7 @@ export default function SymptomTranslatorClient() {
                   }}
                 >
                   <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#92400E', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-                    (C) Metro Atlanta Repair Credit Range
+                    (C) Typical Atlanta Repair Costs
                   </div>
                   <div style={{ fontSize: '1.35rem', fontWeight: 900, color: 'var(--color-red)', marginBottom: '0.4rem' }}>
                     {item.leverageRange}
@@ -490,7 +490,7 @@ export default function SymptomTranslatorClient() {
               >
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
                   <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#475569' }}>
-                    Verified Guides &amp; Services:
+                    Helpful Guides &amp; Services:
                   </span>
                   {item.defectLinks.map((lnk) => (
                     <Link

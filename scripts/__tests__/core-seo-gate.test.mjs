@@ -54,7 +54,7 @@ test('[2] data/defects-pseo.json frames stucco-eifs as educational non-service g
   assert.ok(stucco, 'stucco-eifs-moisture-inspection entry must exist');
   assert.equal(stucco.notOffered, true, 'stucco entry must carry notOffered: true so page omits stucco booking CTAs');
   assert.equal(stucco.title, 'Stucco and EIFS in Georgia Homes: What Buyers Should Know');
-  assert.equal(stucco.metaTitle, 'EIFS Stucco Guide for Atlanta Home Buyers | Moisture Risks');
+  assert.equal(stucco.metaTitle, 'EIFS & Stucco Evaluation Guide GA | Buyer Moisture Risks');
   assert.ok(stucco.metaTitle.length <= 60, `stucco metaTitle > 60 chars (${stucco.metaTitle.length})`);
   assert.match(stucco.identification, /EFIS stucco/i, 'stucco identification must naturally mention EFIS stucco');
   assert.match(stucco.blufSummary, /does not perform/i, 'stucco blufSummary must state Foresight does not perform stucco inspections');

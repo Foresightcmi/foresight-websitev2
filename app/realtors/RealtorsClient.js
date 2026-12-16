@@ -245,7 +245,7 @@ export default function RealtorsClient() {
 
             {/* Pillar 3: Utilities Plus */}
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', borderTop: '4px solid var(--color-red)', padding: '2.5rem', display: 'flex', flexDirection: 'column', height: '100%' }}>
-              <div className="font-mono text-sm font-bold text-primary mb-3">[DIAGNOSTICS]</div>
+              <div className="font-mono text-sm font-bold text-primary mb-3">[TOOLS INCLUDED]</div>
               <h3 style={{ marginBottom: '1rem', fontWeight: 700 }}>Free Utility Concierge Service</h3>
               <p style={{ color: 'var(--color-gray-dark)', flexGrow: 1, fontSize: '1.025rem', lineHeight: 1.6 }}>
                 Take moving-week chores off your buyers&apos; plate. Through <strong>Utilities Plus</strong>, every Foresight buyer gets free concierge help setting up water, gas, power, internet, and home security in one call.
@@ -650,7 +650,7 @@ export default function RealtorsClient() {
                 New Realtor Pre-Offer Utility
               </span>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', fontWeight: 800, margin: '0.5rem 0 0.25rem 0' }}>
-                Georgia Property Risk &amp; Age Diagnostic Scanner
+                Georgia Property Risk &amp; Age Scanner
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0, lineHeight: 1.5 }}>
                 Showing buyers an older Metro Atlanta home? Enter the year built and county to flag era-specific risks like polybutylene pipe, aluminum wiring, Federal Pacific panels, and Radon Zone 1 before you write the offer.
@@ -698,7 +698,7 @@ export default function RealtorsClient() {
                 Itemized Contractor Repair Cost Estimates &amp; Outside Report Reviews (Call (678) 480-2110 for Quote)
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0, lineHeight: 1.5 }}>
-                Standard Georgia inspections are diagnostic only under InterNACHI standards. When you need local trade numbers for a Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> built from regional Atlanta contractor cost data. <em>We also offer a 4-hour standalone review if your client already used another inspector.</em>
+                Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. When you need local trade numbers for a Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> built from regional Atlanta contractor cost data. <em>We also offer a 4-hour standalone review if your client already used another inspector.</em>
               </p>
             </div>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>

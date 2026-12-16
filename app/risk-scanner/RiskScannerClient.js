@@ -115,11 +115,11 @@ export default function RiskScannerClient() {
         id: 'galvanized-lead',
         severity: 'high',
         badge: 'HIGH CONTAMINATION & RESTRICTION',
-        title: 'Galvanized Steel & Lead Solder Water Supply (Pre-1970)',
-        standard: 'EPA Safe Drinking Water Act / InterNACHI SOP Plumbing §3.1',
-        description: 'Interior zinc coatings corrode internally into heavy rust buildup, cutting water volume to a trickle. Solder connections on pre-1986 copper lines may introduce heavy metal lead particulates.',
-        exposure: '$3,500 – $9,000+ (Supply Line Replacement)',
-        foresightProtocol: 'Concurrent fixture dynamic pressure drops measured across both levels with lead test visual screenings.'
+        title: 'Galvanized Steel & Lead-Solder Water Pipes (Pre-1970)',
+        standard: 'EPA Safe Drinking Water Act / InterNACHI Standards',
+        description: 'Old steel pipes rust from the inside out, choking water pressure down to a trickle. Lead solder on copper pipes made before 1986 can also put lead in drinking water.',
+        exposure: '$3,500 – $9,000+ (Repiping)',
+        foresightProtocol: 'Two inspectors run sinks, tubs, and showers together to test pressure drops and look for old steel or lead-soldered lines.'
       });
     }
 
@@ -132,11 +132,11 @@ export default function RiskScannerClient() {
         id: 'aluminum-wiring',
         severity: 'critical',
         badge: 'CRITICAL RESIDENTIAL FIRE HAZARD',
-        title: 'Single-Strand Aluminum Branch Circuit Wiring (1965 - 1973)',
-        standard: 'U.S. CPSC Publication #516 (55x Fire Hazard Rating) / NEC Art. 310',
-        description: 'Single-strand aluminum wiring expands at a higher thermal rate than copper, loosening connections at switches and outlets. Terminal oxidation causes resistive micro-arcing that can ignite structural wall framing.',
-        exposure: '$2,500 – $6,500 (COPALUM / AlumiConn Pig-tailing or Rewiring)',
-        foresightProtocol: 'Every electrical breaker and junction box is scanned with a calibrated infrared thermal camera to detect ∆T ≥ 15°F thermal anomalies.'
+        title: 'Single-Strand Aluminum Wiring (1965 - 1973)',
+        standard: 'U.S. CPSC Safety Alert #516 / National Electrical Code',
+        description: 'Aluminum wire heats up and expands more than copper, which loosens connections behind switches and outlets. Loose, corroded connections spark and overheat, raising fire risk.',
+        exposure: '$2,500 – $6,500 (Safety Connectors or Rewiring)',
+        foresightProtocol: 'We scan every breaker and junction box with a thermal camera to catch hot spots (15°F+ warmer than normal) before they cause trouble.'
       });
     } else if (year < 1990) {
       score += 20;
@@ -145,12 +145,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'fpe-zinsco',
         severity: 'high',
-        badge: 'LIFE-SAFETY OVERCURRENT FAILURE',
-        title: 'Federal Pacific Electric (FPE) Stab-Lok & Zinsco Breaker Panels',
-        standard: 'NJIT / IEEE Study (25% - 60% Failure-to-Trip Rate)',
-        description: 'Standard circuit breakers trip to shut off power during an electrical overload. Independent lab tests prove FPE Stab-Lok and Zinsco breakers fail to trip up to 60% of the time, allowing wiring inside walls to melt and burn.',
-        exposure: '$1,800 – $3,800 (Full 200A Service Panel Replacement)',
-        foresightProtocol: 'Certified Master Inspector panel deadfront removal, bus bar arcing inspection, and infrared thermal sweep.'
+        badge: 'BREAKER PANEL FIRE HAZARD',
+        title: 'Federal Pacific (FPE) Stab-Lok & Zinsco Breaker Panels',
+        standard: 'Independent Lab Testing (25% - 60% Failure-to-Trip Rate)',
+        description: 'Normal breakers trip to shut off power during an overload. Lab tests show FPE Stab-Lok and Zinsco breakers often fail to trip, letting wires overheat inside your walls.',
+        exposure: '$1,800 – $3,800 (New 200A Breaker Panel)',
+        foresightProtocol: 'Our Certified Master Inspector pulls the panel cover to check the bus bar for burn marks and scans every breaker with a thermal camera.'
       });
     }
 
@@ -176,12 +176,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'lp-siding',
         severity: 'moderate',
-        badge: 'WOOD MOISTURE WICKING & SUBTERRANEAN TERMITES',
-        title: 'Hardboard / LP Inner-Seal Siding Deterioration & Fungal Wicking',
-        standard: 'InterNACHI Exterior SOP §3.2 / Georgia Structural Pest Rules',
-        description: 'Composite wood sidings without minimum 6-inch ground clearances absorb capillary moisture from Georgia red clay soil, swelling and creating hidden bridge tunnels for subterranean termites.',
+        badge: 'MOISTURE ROT & TERMITES',
+        title: 'Wood / Hardboard Siding Rot & Termite Risk',
+        standard: 'InterNACHI Exterior Standards / Georgia Termite Rules',
+        description: 'Wood or composite siding that sits closer than 6 inches to red clay soil wicks up rain water. Wet wood swells, rots, and creates an easy path for termites.',
         exposure: '$2,000 – $6,000 (Siding Repairs & Termite Treatment)',
-        foresightProtocol: 'Ground clearance measurement, moisture probe reading, and Official Georgia WDO-100 wood-destroying insect inspection.'
+        foresightProtocol: 'We measure ground clearance, test siding moisture, and offer an Official Georgia Termite Letter (WDO).'
       });
     }
 
@@ -193,12 +193,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'sewer-lateral',
         severity: 'high',
-        badge: 'CONCEALED UNDERGROUND COLLAPSE HAZARD',
-        title: 'Aging Cast Iron / Vitrified Clay Sewer Lateral (30+ Years Old)',
-        standard: 'Municipal Lateral Maintenance Standard',
-        description: 'Homes built before 1995 across Metro Atlanta frequently have cast iron or clay sewer pipes beneath driveways and yards. Mature oak root systems penetrate joints, and acidic wastewater corrodes bottom channels into soil.',
-        exposure: '$4,500 – $14,000+ (Underground Sewer Excavation & Trenchless Lining)',
-        foresightProtocol: 'High-definition 150-ft self-leveling sewer scope camera deployed through exterior cleanout directly to the municipal main connection.'
+        badge: 'HIDDEN UNDERGROUND PIPE DAMAGE',
+        title: 'Older Cast Iron or Clay Sewer Line (30+ Years Old)',
+        standard: 'Homeowner Main Line Responsibility',
+        description: 'Atlanta homes built before 1995 often have cast iron or clay drain pipes under yards and driveways. Tree roots push into joints, and old iron rusts through at the bottom.',
+        exposure: '$4,500 – $14,000+ (Sewer Line Repair or Replacement)',
+        foresightProtocol: 'We push a 150-ft waterproof HD camera from the house cleanout all the way to the street connection.'
       });
     }
 
@@ -224,12 +224,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'hydrostatic-pressure',
         severity: 'moderate',
-        badge: 'HYDROSTATIC RED CLAY LATERAL SHEAR',
-        title: 'Hydrostatic Soil Pressure & Basement Wall Shear Cracking',
-        standard: 'IRC R404 Foundation Walls / Georgia Red Clay Expansion Index',
-        description: 'Heavy Georgia red clay expands dramatically when saturated with winter rain, exerting severe lateral hydrostatic pressure against concrete block basement walls, manifesting as horizontal shear cracks.',
-        exposure: '$2,500 – $8,000 (Carbon Fiber Strapping or Helical Pier Tiebacks)',
-        foresightProtocol: 'Laser level horizontal deflection scan and Infrared Thermal Imaging water table intrusion diagnostic.'
+        badge: 'RED CLAY WATER PRESSURE ON WALLS',
+        title: 'Red-Clay Soil Pressure & Basement Wall Cracks',
+        standard: 'Georgia Building Code Foundation Standards',
+        description: 'Wet Georgia red clay swells up after heavy rain and pushes hard against concrete block basement walls. Over time, that side pressure can cause long horizontal cracks.',
+        exposure: '$2,500 – $8,000 (Wall Straps or Pier Anchors)',
+        foresightProtocol: 'We check basement walls with laser levels for bowing and scan for hidden water leaks with a thermal camera.'
       });
     }
 
@@ -241,12 +241,12 @@ export default function RiskScannerClient() {
       items.push({
         id: 'radon-zone-1',
         severity: 'critical',
-        badge: 'EPA RADON ZONE 1 CARCINOGENIC HAZARD',
+        badge: 'EPA RADON ZONE 1 HEALTH HAZARD',
         title: `EPA Radon Zone 1 Warning: ${countyInfo.name}`,
-        standard: 'EPA Action Level 4.0 pCi/L / Piedmont Granite Geological Belt',
-        description: 'North Metro Atlanta sits atop a massive subterranean granite bedrock formation. Naturally decaying uranium releases odorless, invisible radioactive radon gas that seeps directly through basement slabs and crawlspace soils.',
-        exposure: '$1,500 – $2,500 (Active Sub-Slab Depressurization Mitigation System)',
-        foresightProtocol: 'Continuous 48-hour electronic CRM radon monitor calibrated to take hourly automated readings following strict EPA closed-building protocols.'
+        standard: 'EPA Action Level 4.0 pCi/L / North Georgia Granite Belt',
+        description: 'North Metro Atlanta sits over deep granite rock. As uranium in that rock breaks down, invisible radioactive radon gas rises into basements and crawlspaces. You can\'t smell or see it.',
+        exposure: '$1,500 – $2,500 (Radon Venting System)',
+        foresightProtocol: 'We set up a 48-hour continuous digital radon monitor that logs hourly readings under EPA closed-house test rules.'
       });
     }
 
@@ -284,23 +284,23 @@ export default function RiskScannerClient() {
     let tier = {
       level: 'MODERATE',
       color: '#EAB308',
-      label: 'MODERATE - Age-Related Deferred Maintenance',
-      summary: 'Property exhibits typical mid-life mechanical wear. Requires thorough mechanical testing and targeted lateral line diagnostics.'
+      label: 'MODERATE - Normal Wear for Its Age',
+      summary: 'This home shows normal wear for its age. Plan on testing major systems carefully and camera-scoping the main sewer line.'
     };
 
     if (clampedScore >= 75) {
       tier = {
         level: 'CRITICAL',
         color: '#EF4444',
-        label: 'CRITICAL - High Defect Vulnerability & Life-Safety Exposure',
-        summary: 'Multiple high-liability building code hazards detected (hazardous wiring, recalled plumbing, or high moisture trap risk). Full forensic dual-inspector evaluation is essential.'
+        label: 'CRITICAL - Major Safety & Repair Risks',
+        summary: 'Multiple high-cost hazards stand out for this build year and home setup (like recalled panels, old pipes, or moisture traps). Having two inspectors go through the home carefully is essential.'
       };
     } else if (clampedScore >= 50) {
       tier = {
         level: 'HIGH',
         color: '#F97316',
-        label: 'HIGH - Significant Material & Environmental Hazards',
-        summary: 'Substantial structural or environmental vulnerabilities identified based on regional geological conditions and era building practices.'
+        label: 'HIGH - Key Age & Soil Risks Found',
+        summary: 'Several common high-cost issues show up based on Georgia red clay, radon zones, and the year this home was built.'
       };
     } else if (clampedScore < 30) {
       tier = {
@@ -497,9 +497,9 @@ export default function RiskScannerClient() {
       }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto', textAlign: 'center' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(212, 175, 55, 0.15)', border: '1px solid var(--color-gold)', padding: '0.35rem 1rem', borderRadius: '50px', marginBottom: '1.25rem' }}>
-            <span className="font-mono text-xs font-bold text-primary mr-1">[DIAGNOSTIC]</span>
+            <span className="font-mono text-xs font-bold text-primary mr-1">[RISK SCAN]</span>
             <span style={{ color: 'var(--color-gold)', fontWeight: 700, fontSize: '0.85rem', letterSpacing: '0.05em', textTransform: 'uppercase' }}>
-              Building Science Diagnostic Intelligence
+              Georgia Home Risk Checker
             </span>
           </div>
 
@@ -511,7 +511,7 @@ export default function RiskScannerClient() {
             marginBottom: '1rem',
             color: '#FFFFFF'
           }}>
-            Georgia Property Risk &amp; Age Diagnostic Scanner
+            Georgia Property Risk &amp; Age Scanner
           </h1>
 
           <p style={{
@@ -521,7 +521,7 @@ export default function RiskScannerClient() {
             margin: '0 auto 1.5rem auto',
             lineHeight: 1.6
           }}>
-            Before you make an offer or burn due-diligence days, check what hides inside a Georgia home by build year and county—from recalled plumbing and aging panels to EPA Radon Zone 1 granite and red-clay moisture.
+            Before you make an offer or lose due-diligence days, see what tends to hide in a Georgia home by build year and county. Check for recalled pipes, older panels, radon zones, and red-clay moisture.
           </p>
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: '1.5rem', flexWrap: 'wrap', fontSize: '0.9rem', color: '#94A3B8' }}>
@@ -956,7 +956,7 @@ export default function RiskScannerClient() {
               </div>
 
               <p style={{ color: '#475569', fontSize: '0.95rem', margin: 0, lineHeight: 1.6 }}>
-                <strong>Diagnostic Summary:</strong> {diagnostic.tier.summary} Analysis benchmarked against Georgia Association of Realtors (GAR) due diligence standards, EPA Radon surveys, and Georgia State Minimum Standard Construction Codes.
+                <strong>Risk Summary:</strong> {diagnostic.tier.summary} Based on Georgia Association of Realtors due-diligence timelines, EPA radon maps, and Georgia home building codes.
               </p>
             </div>
 
@@ -1025,7 +1025,7 @@ export default function RiskScannerClient() {
                       fontSize: '0.88rem',
                       color: '#0F172A'
                     }}>
-                      <strong style={{ color: 'var(--color-gold-hover)' }}>Foresight Master Diagnostic Protocol:</strong>{' '}
+                      <strong style={{ color: 'var(--color-gold-hover)' }}>How Our Two Inspectors Check This:</strong>{' '}
                       {item.foresightProtocol}
                     </div>
                   </div>
@@ -1056,7 +1056,7 @@ export default function RiskScannerClient() {
                     display: 'inline-block',
                     marginBottom: '0.5rem'
                   }}>
-                    Tailored Due Diligence Solution
+                    Recommended Inspection Plan
                   </span>
                   <h3 style={{
                     fontFamily: 'var(--font-heading)',
@@ -1065,10 +1065,10 @@ export default function RiskScannerClient() {
                     color: '#FFFFFF',
                     margin: 0
                   }}>
-                    Recommended Foresight Diagnostic Package
+                    Recommended Foresight Inspection Package
                   </h3>
                   <p style={{ color: '#94A3B8', fontSize: '0.92rem', margin: '0.35rem 0 0 0' }}>
-                    Engineered to neutralize all identified hazards for {yearBuilt} build in {countyInfo.name}.
+                    Built to check the main risks for a {yearBuilt} home in {countyInfo.name}.
                   </p>
                 </div>
 
@@ -1179,7 +1179,7 @@ export default function RiskScannerClient() {
                       ✓ Property Risk Dossier &amp; Estimate (From ${recommendedPackage.total}) Saved
                     </div>
                     <p style={{ fontSize: '0.86rem', color: '#E2E8F0', margin: '0 0 0.85rem 0', lineHeight: 1.5 }}>
-                      We&apos;ve saved your diagnostic summary (Recommended Base Package: <strong>From ${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can open our printable 25-Point Atlanta Buyer Checklist below:
+                      We&apos;ve saved your risk summary (Recommended Base Package: <strong>From ${recommendedPackage.total}</strong>) for {dossierAddress || countyInfo.name}. You can open our printable 25-Point Atlanta Buyer Checklist below:
                     </p>
                     <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                       <Link

@@ -3,7 +3,7 @@ import Image from 'next/image';
 import TwoPossibilities from '../components/TwoPossibilities';
 
 export const metadata = {
-  title: 'Meet Christopher Boykin CMI | Certified Master Inspector Atlanta',
+  title: 'Christopher Boykin, CMI | Master Inspector',
   description: 'Meet Christopher Boykin, Certified Master Inspector® and founder of Foresight Home Inspections. Two-inspector team and $35,000 combined protection.',
   keywords: ['certified master inspector Atlanta', 'about Foresight Home Inspections', 'Christopher Boykin CMI', 'home inspector Lithonia GA', 'InterNACHI certified inspector Atlanta'],
   alternates: {
@@ -93,13 +93,13 @@ export default function About() {
           "Thermal Imaging Inspections",
           "Aerial Roof Inspections",
           "New Construction Phased Inspections",
-          "Moisture Intrusion Diagnostics",
+          "Hidden Moisture Thermal Checks",
           "Mold and Indoor Air Quality Testing",
           "Radon Gas Testing",
           "Sewer Scope Inspections",
           "Pool and Spa Inspections",
           "Termite and WDO Inspections",
-          "Moisture Diagnostics"
+          "Crawlspace Moisture Checks"
         ],
         "sameAs": [
           "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
@@ -220,7 +220,7 @@ export default function About() {
                   className="btn btn-outline"
                   style={{ borderWidth: '2px', borderColor: 'var(--color-red)', color: 'var(--color-red)', fontWeight: 700 }}
                 >
-                  View Christopher Boykin&rsquo;s Full CMI® CV, Credentials &amp; Dual-Team Protocol &rarr;
+                  View Christopher Boykin&rsquo;s Full CMI® Bio &amp; Two-Inspector Guide &rarr;
                 </Link>
               </div>
             </div>
@@ -259,23 +259,23 @@ export default function About() {
           <div className="grid grid-3">
             <div className="card card-premium" style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1rem' }}>01</div>
-              <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>Dual Coverage</h3>
+              <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>Two Pairs of Eyes</h3>
               <p style={{ color: 'var(--color-gray-dark)' }}>
-                One inspector evaluates the roof, structure, and exterior while the second simultaneously reviews interior plumbing, electrical, and HVAC. Two sets of expert eyes dramatically reduce the chance of missed defects.
+                One inspector checks the roof, structure, and outside while the other checks plumbing, electrical, and HVAC inside. Having two trained eyes cuts the chance of missing a costly issue.
               </p>
             </div>
             <div className="card" style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1rem' }}>02</div>
-              <h3 style={{ marginBottom: '1rem' }}>Zero Solo-Inspector Fatigue</h3>
+              <h3 style={{ marginBottom: '1rem' }}>No Tired Solo Shortcuts</h3>
               <p style={{ color: 'var(--color-gray-dark)' }}>
-                Because two certified inspectors divide structural and mechanical systems in parallel, every component receives unhurried, dedicated focus scaled to your home&rsquo;s size &mdash; keeping showing schedules smooth without rushing.
+                Because two certified inspectors split the work, neither one gets worn out near the end of a long walkthrough. We take the time your home needs without rushing.
               </p>
             </div>
             <div className="card" style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1rem' }}>03</div>
-              <h3 style={{ marginBottom: '1rem' }}>CMI-Led Accuracy</h3>
+              <h3 style={{ marginBottom: '1rem' }}>Master-Level Oversight</h3>
               <p style={{ color: 'var(--color-gray-dark)' }}>
-                A lead Certified Master Inspector is on site at every single appointment, paired with another fully certified professional inspector. This team structure exceeds every InterNACHI standard.
+                A Certified Master Inspector leads every visit alongside a second certified inspector. That team setup goes well beyond Georgia&rsquo;s unlicensed market.
               </p>
             </div>
           </div>
@@ -290,10 +290,10 @@ export default function About() {
       <section className="section" style={{ background: 'var(--color-white)', borderTop: '1px solid var(--color-gray-mid)', borderBottom: '1px solid var(--color-gray-mid)' }}>
         <div className="container">
           <div className="section-title" style={{ marginBottom: '4rem' }}>
-            <span className="badge" style={{ marginBottom: '1rem' }}>Advanced Diagnostics</span>
+            <span className="badge" style={{ marginBottom: '1rem' }}>Included Inspection Tools</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Technology That Sees the Invisible</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              Every Foresight inspection integrates professional-grade diagnostic technology &mdash; all included at no extra charge.
+              Every full inspection includes thermal cameras, aerial roof cameras, and moisture meters at no extra charge.
             </p>
           </div>
 
@@ -305,7 +305,7 @@ export default function About() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Infrared Thermal Imaging</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Professional infrared cameras scan walls, ceilings, and electrical panels to locate hidden plumbing leaks, electrical fire hazards, and missing insulation &mdash; without damaging drywall.
+                  Infrared cameras scan walls, ceilings, and breaker panels to spot hidden water leaks, hot wires, and missing insulation without cutting drywall.
                 </p>
               </div>
             </div>
@@ -327,9 +327,9 @@ export default function About() {
                 H2O
               </div>
               <div>
-                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Moisture &amp; Gas Diagnostics</h3>
+                <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>Moisture &amp; Gas Leak Checks</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Electronic moisture scanners trace active leaks through subflooring and walls. High-sensitivity combustible gas sniffers check appliance lines and gas meters for micro-leaks.
+                  Digital moisture meters trace damp spots under floors and behind walls. Sensitive gas detectors also check gas lines and meters for small leaks.
                 </p>
               </div>
             </div>
@@ -341,7 +341,7 @@ export default function About() {
               <div>
                 <h3 style={{ marginBottom: '0.5rem', fontWeight: 700 }}>24-Hour Digital Reports</h3>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1rem', lineHeight: 1.6 }}>
-                  Receive a comprehensive, easy-to-read digital inspection report with high-resolution photos and video within 24 hours. Our 3-step format (Observation, Implication, Recommendation) is written in plain English.
+                  You&rsquo;ll get a clear, easy-to-read digital report with photos and video within 24 hours. Each note explains what we saw, why it matters, and what to do next in plain English.
                 </p>
               </div>
             </div>
@@ -488,18 +488,18 @@ export default function About() {
               {
                 year: '2024',
                 title: 'InterNACHI® Certified New Construction & Moisture Intrusion Inspector',
-                description: 'Christopher Boykin achieves dual specialized certifications for phased new construction framing, IRC code compliance, pre-closing builder evaluations, and building envelope moisture intrusion diagnostics.',
+                description: 'Christopher earned specialty certifications for new-build framing, building code checks, final walkthroughs, and finding hidden moisture behind walls and crawlspaces.',
                 highlight: true,
               },
               {
                 year: '2023',
                 title: 'Two-Inspector Model Established',
-                description: 'Foresight formally adopts its signature two-inspector team model, deploying two fully certified inspectors on every single appointment for maximum accuracy and efficiency.',
+                description: 'Foresight moved to a two-inspector team on every appointment so two certified inspectors check your home without rushing.',
               },
               {
                 year: '2022',
-                title: 'Advanced Technology Integration',
-                description: 'Foresight integrates professional infrared thermal imaging cameras, high-resolution aerials, and digital moisture diagnostic equipment into every standard inspection.',
+                title: 'Thermal & Aerial Tools Included',
+                description: 'We added infrared thermal cameras, 4K aerial roof cameras, and digital moisture meters to every standard home inspection.',
               },
               {
                 year: '2021',

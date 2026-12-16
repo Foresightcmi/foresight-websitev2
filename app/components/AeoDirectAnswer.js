@@ -40,7 +40,7 @@ export default function AeoDirectAnswer({
           padding: '0.2rem 0.6rem',
           borderRadius: '4px'
         }}>
-          Direct Diagnostic Answer (AEO / Fast Answer)
+          Direct Answer (Quick Facts)
         </span>
       </div>
 

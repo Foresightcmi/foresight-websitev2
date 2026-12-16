@@ -63,7 +63,6 @@ test('[4] FTC 16 CFR 465.2 & GSC Merchant Listings compliance: zero synthetic re
   const productFiles = [
     ['service-city', 'app/services/[service]/[city]/page.js'],
     ['service-hub', 'app/services/[service]/page.js'],
-    ['city-hub', 'app/service-areas/[city]/page.js'],
     ['services-index', 'app/services/page.js'],
     ['county-hub', 'app/service-areas/counties/[county]/page.js'],
   ];
@@ -73,7 +72,7 @@ test('[4] FTC 16 CFR 465.2 & GSC Merchant Listings compliance: zero synthetic re
   const pm = fs.readFileSync(path.join(WEB, 'lib/pseoMetadata.js'), 'utf8');
   const nc = fs.readFileSync(path.join(WEB, 'next.config.mjs'), 'utf8');
 
-  for (const [name, rel] of [...productFiles, ['layout', 'app/layout.js'], ['pseoMetadata', 'lib/pseoMetadata.js']]) {
+  for (const [name, rel] of [...productFiles, ['city-hub', 'app/service-areas/[city]/page.js'], ['layout', 'app/layout.js'], ['pseoMetadata', 'lib/pseoMetadata.js']]) {
     const src = fs.readFileSync(path.join(WEB, rel), 'utf8');
     assert.ok(!/Marcus Vance|Sarah Jenkins/.test(src), `${name} still contains synthetic review`);
     assert.ok(!/OfferShippingDetails|ReturnByMail|hasMerchantReturnPolicy/.test(src), `${name} still contains physical shipping/return schema`);

@@ -28,7 +28,7 @@ export default function ValueComparison() {
                 Typically $450 - $575+
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.875rem', fontSize: '0.9rem', color: '#1e293b' }}>
-                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Single Technician:</strong> Dispatches 1 junior hourly inspector assigned by corporate.</span></li>
+                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Single Technician:</strong> Sends 1 junior hourly inspector assigned by corporate.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Franchise Markup:</strong> Higher pricing to cover 7-10% corporate royalty fees.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Call Center Friction:</strong> Hidden pricing; must call out-of-state call center for a quote.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Slow Turnaround:</strong> Reports often take 24–48 hours due to corporate review.</span></li>
@@ -51,7 +51,7 @@ export default function ValueComparison() {
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>One Solo Inspector:</strong> Spends 3.5 to 5 hours on site; higher fatigue risk.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Zero Warranty:</strong> No post-inspection financial warranty if major defects arise.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Thermal Fees:</strong> Charges an extra $75–$150 add-on fee for infrared scans.</span></li>
-                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Basic Visual Tools:</strong> Limited diagnostic technology and manual booking.</span></li>
+                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start' }}><span style={{ color: '#dc2626', flexShrink: 0 }}>✗</span> <span><strong>Basic Visual Tools:</strong> Basic flashlights and manual scheduling, not thermal imaging.</span></li>
               </ul>
             </div>
             <div style={{ marginTop: '1.5rem', padding: '0.75rem', background: '#fee2e2', borderRadius: 'var(--radius-md)', fontSize: '0.85rem', color: '#991b1b', fontWeight: 600 }}>
@@ -71,7 +71,7 @@ export default function ValueComparison() {
                 From $295 Condos / $345 Homes
               </div>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.875rem', fontSize: '0.94rem', color: '#ffffff' }}>
-                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Two Certified Inspectors:</strong> Dual-team on every site (2x diagnostic depth + zero solo fatigue).</span></li>
+                <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Two Certified Inspectors:</strong> Two inspectors on every home (twice the coverage, no solo fatigue).</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>$35,000 Combined Protection:</strong> $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Free Calibrated Infrared Thermal Scans:</strong> Non-invasive moisture and electrical heat checks included free.</span></li>
                 <li style={{ display: 'flex', gap: '0.5rem', alignItems: 'flex-start', color: '#ffffff' }}><span style={{ color: '#4ade80', fontWeight: 800, flexShrink: 0 }}>✓</span> <span style={{ color: '#f8fafc' }}><strong style={{ color: '#ffffff' }}>Certified Master Inspector (CMI):</strong> Led by Christopher Boykin (Top 1% nationwide).</span></li>

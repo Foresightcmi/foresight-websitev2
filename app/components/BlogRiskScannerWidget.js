@@ -21,7 +21,7 @@ const ERA_PROFILES = {
   },
   '2016-present': {
     label: '2016–Present Modern & New Builds',
-    risks: 'Rushed subcontractor framing, missing attic energy baffles, unsealed roof penetrations, crushed underground sewer laterals from grading, and HVAC duct disconnects.',
+    risks: 'Rushed builder framing, missing attic insulation baffles, unsealed roof vents and pipe boots, crushed sewer lines from grading, and disconnected HVAC ducts.',
     highPriorityAddons: ['Pre-Drywall (From $275)', '11-Month Warranty (From $345)', 'Sewer Scope (Call for Quote)']
   }
 };
@@ -97,7 +97,7 @@ export default function BlogRiskScannerWidget() {
         marginBottom: '1.5rem'
       }}>
         <div style={{ fontSize: '0.8rem', color: 'var(--color-gold, #D4AF37)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-          {profile.label} Diagnostic Profile
+          {profile.label} Risk Summary
         </div>
         <p style={{ margin: '0 0 1rem 0', color: '#F1F5F9', fontSize: '0.95rem', lineHeight: 1.6 }}>
           <strong>Key Due Diligence Red Flags:</strong> {profile.risks}

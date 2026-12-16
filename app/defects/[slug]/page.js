@@ -70,7 +70,7 @@ export default async function DefectPage({ params }) {
   const canonicalUrl = `${SITE_URL}/defects/${resolvedParams.slug}`;
   const isNotOffered = Boolean(defect.notOffered);
   const imageUrl = defect.image ? `${SITE_URL}${defect.image}` : `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`;
-  const imageCaption = defect.imageCaption || `${defect.title} diagnostic evaluation by Foresight Home Inspections in Metro Atlanta`;
+  const imageCaption = defect.imageCaption || `${defect.title} inspection check by Foresight Home Inspections in Metro Atlanta`;
   const relatedDefects = defects.filter(d => d.slug !== defect.slug).slice(0, 3);
 
   const articleJsonLd = {
@@ -88,7 +88,7 @@ export default async function DefectPage({ params }) {
       "caption": imageCaption,
       "name": defect.title,
       "representativeOfPage": true,
-      "creditText": "Foresight Home Inspections, LLC — Certified Master Inspector® Field Diagnostics",
+      "creditText": "Foresight Home Inspections, LLC — Certified Master Inspector® Field Inspections",
       "copyrightNotice": "© Foresight Home Inspections, LLC. All rights reserved.",
       "license": `${SITE_URL}/terms`,
       "acquireLicensePage": `${SITE_URL}/contact`,
@@ -145,7 +145,7 @@ export default async function DefectPage({ params }) {
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL },
-      { "@type": "ListItem", "position": 2, "name": "Defect Diagnostic Guides", "item": `${SITE_URL}/defects` },
+      { "@type": "ListItem", "position": 2, "name": "Defect Guides", "item": `${SITE_URL}/defects` },
       { "@type": "ListItem", "position": 3, "name": defect.title, "item": canonicalUrl }
     ]
   };
@@ -174,7 +174,7 @@ export default async function DefectPage({ params }) {
           <ol style={{ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '0.5rem', margin: 0, padding: 0, fontSize: '0.875rem' }}>
             <li><Link href="/" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Home</Link></li>
             <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
-            <li><Link href="/defects" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Defect Diagnostic Guides</Link></li>
+            <li><Link href="/defects" style={{ color: 'var(--color-gray-dark)', textDecoration: 'none' }}>Defect Guides</Link></li>
             <li style={{ color: 'var(--color-gray-mid)' }}>/</li>
             <li style={{ color: 'var(--color-red)', fontWeight: 600 }}>{defect.badge || defect.title}</li>
           </ol>
@@ -203,7 +203,7 @@ export default async function DefectPage({ params }) {
             marginBottom: '1.25rem'
           }}>
             <span>{defect.icon}</span>
-            <span>{defect.badge || 'Technical Defect Diagnostic Guide'}</span>
+            <span>{defect.badge || 'Home Defect Guide'}</span>
           </div>
 
           <h1 style={{
@@ -320,15 +320,15 @@ export default async function DefectPage({ params }) {
                   <div style={{ fontSize: '0.9rem', color: '#991b1b', fontWeight: 700 }}>{defect.statisticalBenchmarks.riskMetric}</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>Diagnostic Threshold</div>
+                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>What to Watch For</div>
                   <div style={{ fontSize: '0.9rem', color: '#0369a1', fontWeight: 700 }}>{defect.statisticalBenchmarks.diagnosticThreshold}</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>Governing Authority</div>
+                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>Code / Safety Source</div>
                   <div style={{ fontSize: '0.9rem', color: '#15803d', fontWeight: 700 }}>{defect.statisticalBenchmarks.authorityCitation}</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>Remediation Benchmark</div>
+                  <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#64748b', fontWeight: 700, marginBottom: '0.25rem' }}>Typical Repair Cost</div>
                   <div style={{ fontSize: '0.9rem', color: '#b45309', fontWeight: 700 }}>{defect.statisticalBenchmarks.remediationCost}</div>
                 </div>
               </div>
@@ -388,7 +388,7 @@ export default async function DefectPage({ params }) {
                 />
               </div>
               <figcaption style={{ padding: '0.75rem 1rem', fontSize: '0.85rem', color: '#cbd5e1', background: '#0f172a', lineHeight: 1.5 }}>
-                <strong>Field Visual Reference (Google Lens &amp; Multimodal Diagnostic):</strong> {imageCaption}
+                <strong>Inspection Photo Example:</strong> {imageCaption}
               </figcaption>
             </figure>
           </div>
@@ -535,7 +535,7 @@ export default async function DefectPage({ params }) {
                       <span style={{ fontSize: '1.5rem', display: 'block', marginBottom: '0.5rem' }}>{rd.icon}</span>
                       <h3 style={{ fontSize: '1.05rem', marginBottom: '0.5rem', color: '#0f172a', lineHeight: 1.3 }}>{rd.title}</h3>
                       <p style={{ fontSize: '0.85rem', color: 'var(--color-red)', fontWeight: 600, margin: 0 }}>
-                        Read Diagnostic Guide &rarr;
+                        Read Defect Guide &rarr;
                       </p>
                     </div>
                   </Link>

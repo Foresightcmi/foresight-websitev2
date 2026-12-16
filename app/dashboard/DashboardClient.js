@@ -1952,14 +1952,14 @@ export default function DashboardClient({
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
                 <span style={{ color: '#38bdf8', fontSize: '0.85rem', fontWeight: 700 }}>High-Converting SMS Template</span>
                 <button
-                  onClick={() => handleCopyText(`Hi ${reviewClientName}, this is Christopher with Foresight Home Inspections. Thank you for trusting us with your home inspection in ${reviewClientCity}! If our 2-inspector team gave you peace of mind, would you take 45 seconds to leave us a quick review on Google? It means the world to our local family business: https://g.page/r/CaK5MZOz_FBtEBM/review`, 'sms_review')}
+                  onClick={() => handleCopyText(`Hi ${reviewClientName}, this is Christopher with Foresight Home Inspections. Thank you for trusting us with your home inspection in ${reviewClientCity}! If our two-inspector team helped you feel confident about the house, would you take 45 seconds to leave us a quick review on Google? It means the world to our local family business: https://g.page/r/CaK5MZOz_FBtEBM/review`, 'sms_review')}
                   style={{ background: '#334155', color: copiedKey === 'sms_review' ? '#4ade80' : '#ffffff', border: 'none', padding: '0.35rem 0.75rem', borderRadius: '4px', cursor: 'pointer', fontSize: '0.8rem' }}
                 >
                   {copiedKey === 'sms_review' ? '✓ Copied' : 'Copy SMS'}
                 </button>
               </div>
               <p style={{ color: '#cbd5e1', fontSize: '0.9rem', margin: 0, lineHeight: 1.5 }}>
-                &ldquo;Hi {reviewClientName}, this is Christopher with Foresight Home Inspections. Thank you for trusting us with your home inspection in {reviewClientCity}! If our 2-inspector team gave you peace of mind, would you take 45 seconds to leave us a quick review on Google? It means the world to our local family business: <strong style={{ color: '#38bdf8' }}>https://g.page/r/CaK5MZOz_FBtEBM/review</strong>&rdquo;
+                &ldquo;Hi {reviewClientName}, this is Christopher with Foresight Home Inspections. Thank you for trusting us with your home inspection in {reviewClientCity}! If our two-inspector team helped you feel confident about the house, would you take 45 seconds to leave us a quick review on Google? It means the world to our local family business: <strong style={{ color: '#38bdf8' }}>https://g.page/r/CaK5MZOz_FBtEBM/review</strong>&rdquo;
               </p>
             </div>
           </div>
@@ -2317,9 +2317,9 @@ export default function DashboardClient({
                     {(colonyAuditData?.moneyPages || [
                       { url: '/realtors', targetName: '1-Click Georgia repair amendment Due Diligence Repair Clause Generator', feederCount: 3, authorityScore: 100, feeders: ['can-seller-refuse-repairs-georgia-due-diligence', 'who-is-responsible-for-tree-roots-in-sewer-line-georgia', 'what-is-the-create-request-list-feature-in-homegauge'] },
                       { url: '/compare/two-inspector-team-vs-single-inspector', targetName: 'Estate Master Luxury Due Diligence Tier', feederCount: 3, authorityScore: 100, feeders: ['how-long-does-home-inspection-take-for-5000-sq-ft-house', 'why-hire-two-home-inspectors-instead-of-one', 'is-thermal-imaging-necessary-during-a-home-inspection'] },
-                      { url: '/defects', targetName: 'Atlanta Defect Library & Diagnostic Guides', feederCount: 3, authorityScore: 100, feeders: ['what-defects-fail-a-home-inspection-in-georgia', 'why-does-georgia-red-clay-cause-foundation-settling', 'is-a-horizontal-foundation-crack-serious-in-georgia'] },
-                      { url: '/services/buyer-inspection', targetName: 'Comprehensive Buyer Inspection with Thermal Scan', feederCount: 2, authorityScore: 85, feeders: ['does-seller-have-to-disclose-prior-inspection-report-georgia', 'can-sewer-scope-inspection-be-done-on-slab-foundation'] },
-                      { url: '/services/radon-testing', targetName: 'Continuous 48-Hour Electronic Radon Diagnostic Testing', feederCount: 2, authorityScore: 85, feeders: ['is-radon-common-in-metro-atlanta-homes', 'what-radon-level-requires-mitigation-in-georgia'] },
+                      { url: '/defects', targetName: 'Atlanta Defect Library & Guides', feederCount: 3, authorityScore: 100, feeders: ['what-defects-fail-a-home-inspection-in-georgia', 'why-does-georgia-red-clay-cause-foundation-settling', 'is-a-horizontal-foundation-crack-serious-in-georgia'] },
+                      { url: '/services/buyer-inspection', targetName: 'Full Two-Inspector Buyer Inspection with Thermal Scan', feederCount: 2, authorityScore: 85, feeders: ['does-seller-have-to-disclose-prior-inspection-report-georgia', 'can-sewer-scope-inspection-be-done-on-slab-foundation'] },
+                      { url: '/services/radon-testing', targetName: 'Continuous 48-Hour Electronic Radon Testing', feederCount: 2, authorityScore: 85, feeders: ['is-radon-common-in-metro-atlanta-homes', 'what-radon-level-requires-mitigation-in-georgia'] },
                       { url: '/compare/11-month-warranty-vs-builder-walkthrough', targetName: '11-Month Builder Warranty Inspection', feederCount: 2, authorityScore: 85, feeders: ['do-new-construction-homes-in-georgia-need-home-inspection', 'what-is-an-11-month-builder-warranty-inspection'] },
                       { url: '/quote', targetName: '60-Second Transparent Fee Calculator', feederCount: 1, authorityScore: 70, feeders: ['who-pays-for-home-inspection-in-georgia'] }
                     ]).map((mp, mIdx) => (

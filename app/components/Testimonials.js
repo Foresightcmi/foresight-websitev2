@@ -6,14 +6,14 @@ export default function Testimonials() {
       rating: 5,
       saving: 'Saved $24,500',
       tag: 'Foundation & Sewer Issues',
-      text: '“Foresight’s two person inspection team made all the difference. They found a major structural foundation crack hidden behind basement paneling and a collapsed clay pipe. Their crystal-clear report gave our realtor massive negotiating leverage, and she successfully secured a $24,500 seller repair credit at closing!”',
+      text: '“Foresight’s two-person inspection team made all the difference. They found a major foundation crack hidden behind basement paneling and a collapsed clay pipe. Their clear report gave our realtor solid proof to negotiate a $24,500 seller repair credit at closing!”',
     },
     {
       name: 'David L.',
       location: 'Alpharetta, GA',
       rating: 5,
       saving: 'Saved $18,000',
-      tag: 'HVAC & Water Intrusion',
+      tag: 'HVAC & Water Leaks',
       text: '“Christopher Boykin used his infrared thermal camera to locate active moisture leaks in the second-story subfloor and cracked heat exchangers in both HVAC systems venting carbon monoxide. Armed with this detailed report, our agent negotiated a full $18,000 price reduction to cover total HVAC replacements before closing.”',
     },
     {

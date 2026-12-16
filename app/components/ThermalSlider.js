@@ -47,7 +47,7 @@ export default function ThermalSlider() {
           <Image src="/images/infrared-certified-white-text.webp" alt="InterNACHI Infrared Certified" width={48} height={48} sizes="48px" style={{ height: '44px', width: 'auto', objectFit: 'contain' }} />
           <div>
             <span className="badge" style={{ background: 'rgba(212,175,55,0.2)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', fontSize: '0.8rem', padding: '0.25rem 0.75rem', marginBottom: '0.35rem', display: 'inline-block' }}>
-              Interactive Diagnostic Comparison
+              Interactive Camera Comparison
             </span>
             <h3 style={{ color: '#FFFFFF', fontSize: '1.4rem', fontWeight: 800, margin: 0 }}>
               Visual Daylight vs. Calibrated Infrared Thermal Scan
@@ -231,19 +231,19 @@ export default function ThermalSlider() {
         </div>
       </div>
 
-      {/* Forensic Diagnostics Telemetry Grid */}
+      {/* Thermal Scan Readings Grid */}
       <div style={{ marginTop: '1.25rem', background: '#030712', borderRadius: 'var(--radius-sm)', padding: '1rem', border: '1px solid #1E293B', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.75rem', fontSize: '0.85rem' }}>
         <div>
           <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Drywall Surface Temp</span>
-          <strong style={{ color: '#FFFFFF', fontSize: '1rem' }}>72.4°F (Ambient)</strong>
+          <strong style={{ color: '#FFFFFF', fontSize: '1rem' }}>72.4°F (Normal Room Temp)</strong>
         </div>
         <div>
-          <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Thermal Anomaly ∆T</span>
-          <strong style={{ color: '#60A5FA', fontSize: '1rem' }}>63.8°F (-8.6°F Delta)</strong>
+          <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Cold Spot Reading</span>
+          <strong style={{ color: '#60A5FA', fontSize: '1rem' }}>63.8°F (-8.6°F Drop)</strong>
         </div>
         <div>
-          <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Wood Moisture Equiv (WME)</span>
-          <strong style={{ color: '#F87171', fontSize: '1rem' }}>24.2% (Active Fungal Risk)</strong>
+          <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Wood Moisture Level</span>
+          <strong style={{ color: '#F87171', fontSize: '1rem' }}>24.2% (Active Mold &amp; Rot Risk)</strong>
         </div>
         <div>
           <span style={{ color: '#94A3B8', display: 'block', fontSize: '0.75rem' }}>Foresight Action</span>

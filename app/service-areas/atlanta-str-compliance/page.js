@@ -154,7 +154,7 @@ export default function AtlantaSTRCompliancePage() {
     {
       icon: '02',
       title: 'Emergency Egress & Escape Openings',
-      desc: 'Measurement of bedroom egress windows ensuring minimum 5.7 sq ft net clear opening, maximum 44-inch sill height, and unobstructed exit corridors.',
+      desc: 'Measuring bedroom escape windows so they meet 5.7 sq ft clear openings, max 44-inch sill height, and clear exit hallways.',
     },
     {
       icon: '03',
@@ -363,7 +363,7 @@ export default function AtlantaSTRCompliancePage() {
                   What City Regulators Specifically Look For:
                 </div>
                 <div style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.6 }}>
-                  Accela Citizen Access portal reviewers strictly verify working interconnected smoke alarms, operational carbon monoxide detectors, unobstructed egress pathways, active fire extinguishers with inspection tags, and electrical panel integrity. An incomplete or uncertified submission will cause application rejection.
+                  City reviewers check working interconnected smoke alarms, carbon monoxide detectors, clear fire escape routes, tagged fire extinguishers, and safe electrical panels. Missing or uncertified items will hold up your permit.
                 </div>
               </div>
             </div>

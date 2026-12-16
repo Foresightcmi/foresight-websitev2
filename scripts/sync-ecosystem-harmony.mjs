@@ -40,19 +40,19 @@ const STRIKING_SOCIAL_POSTS = [
     targetPage: '/services/commercial-property-inspection/cumming',
     title: 'Cumming, GA Commercial Property Inspections & PCA Evaluations',
     topic: 'GSC Page-1 Booster: Cumming Commercial Inspection',
-    imageUrl: 'https://www.fhinspectionsatl.com/images/drone-2.webp',
+    imageUrl: 'https://www.fhinspectionsatl.com/images/roof-1.webp',
     city: 'Cumming',
     serviceName: 'Commercial Property Inspection',
-    priceHook: 'custom-quoted per square footage (Call 678-480-2110 for Quote) with 24–48 hour ASTM E2018 digital report turnaround'
+    priceHook: 'custom-quoted per square footage (Call 678-480-2110 for Quote) with 24–48 hour commercial digital report turnaround'
   },
   {
     targetPage: '/services/buyer-inspection/lilburn',
-    title: 'Lilburn, GA Home Inspections — Dual-Inspector Due Diligence',
+    title: 'Lilburn, GA Home Inspections — Two-Inspector Due Diligence',
     topic: 'GSC Page-1 Booster: Lilburn Buyer Inspection',
     imageUrl: 'https://www.fhinspectionsatl.com/images/crawlspace-inspection.webp',
     city: 'Lilburn',
     serviceName: 'Buyer Home Inspection',
-    priceHook: 'starting at $345 with free thermal imaging and 4K drone roof scans'
+    priceHook: 'starting From $345 with free thermal imaging and 4K aerial roof scans'
   },
   {
     targetPage: '/services/pre-drywall-inspection/dallas',
@@ -110,16 +110,16 @@ export function auditAndSyncEcosystemHarmony() {
       const link = `https://www.fhinspectionsatl.com${sp.targetPage}`;
       const isCommercial = sp.targetPage.includes('commercial-property-inspection');
       const turnaroundBullet = isCommercial
-        ? '• Comprehensive ASTM E2018 digital report delivered in 24 to 48 hours.'
-        : '• Same-day digital report delivered after our thorough two-inspector on-site evaluation.';
+        ? '• Full commercial PCA digital report delivered in 24 to 48 hours.'
+        : '• Same-day digital report delivered after our thorough two-inspector on-site check.';
       const postPayload = {
         title: sp.title,
         topic: sp.topic,
         link,
         imageUrl: sp.imageUrl,
-        gbp: `Buying or building in ${sp.city}, GA? Foresight Home Inspections deploys Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city} (${sp.priceHook}).\n\n• Led by Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews).\n• Free calibrated infrared thermal imaging and 4K aerial drone roof scans included on full inspections.\n• Up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).\n${turnaroundBullet}\n\nCall (678) 480-2110 or book online 24/7: ${link}`,
-        facebook: `Buying or building in ${sp.city}, GA? 🏡🔍\n\nDon't rely on a solo inspector rushing through your due diligence window. Foresight Home Inspections puts Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city}, GA (${sp.priceHook})!\n\n✅ 4.8★ Across 53 Verified Google Reviews\n✅ Led by Certified Master Inspector® Christopher Boykin\n✅ Free Calibrated Infrared Thermal & 4K Drone Roof Scans\n✅ Up to $35,000 in Combined Warranty & Guarantee Protection\n\n👉 Check instant pricing and book online 24/7:\n${link}\n📞 Direct CMI Hotline: (678) 480-2110\n\n#${sp.city}GA #AtlantaRealEstate #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
-        linkedin: `${sp.city}, GA ${sp.serviceName}: Why ${sp.city} homebuyers, commercial investors, and realtors trust Foresight Home Inspections (${sp.priceHook}).\n\nLed by board-certified Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews), our Two-Inspector team completes cross-checked evaluations with free infrared thermal imaging, 4K drone roof scans, and up to $35,000 in combined warranty and guarantee protection.\n\nSchedule your ${sp.city}, GA inspection online 24/7:\n${link}\n\n#${sp.city}RealEstate #AtlantaRealtors #DueDiligence #CertifiedMasterInspector #ForesightHomeInspections`
+        gbp: `Buying or building in ${sp.city}, GA? Foresight Home Inspections sends Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city} (${sp.priceHook}).\n\n• Led by Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews).\n• Free thermal camera scans and 4K aerial roof photos included on full inspections.\n• Up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).\n${turnaroundBullet}\n\nCall (678) 480-2110 or book online 24/7: ${link}`,
+        facebook: `Buying or building in ${sp.city}, GA? 🏡🔍\n\nDon't rely on one solo inspector rushing through your due diligence window. Foresight Home Inspections puts Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city}, GA (${sp.priceHook})!\n\n✅ 4.8★ Across 53 Verified Google Reviews\n✅ Led by Certified Master Inspector® Christopher Boykin\n✅ Free Thermal Camera & 4K Aerial Roof Scans\n✅ Up to $35,000 in Combined Warranty & Guarantee Protection\n\n👉 Check instant pricing and book online 24/7:\n${link}\n📞 Direct CMI Hotline: (678) 480-2110\n\n#${sp.city}GA #AtlantaRealEstate #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
+        linkedin: `${sp.city}, GA ${sp.serviceName}: Why ${sp.city} homebuyers, commercial investors, and realtors trust Foresight Home Inspections (${sp.priceHook}).\n\nLed by board-certified Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews), our Two-Inspector team completes cross-checked evaluations with free infrared thermal imaging, 4K aerial roof scans, and up to $35,000 in combined warranty and guarantee protection.\n\nSchedule your ${sp.city}, GA inspection online 24/7:\n${link}\n\n#${sp.city}RealEstate #AtlantaRealtors #DueDiligence #CertifiedMasterInspector #ForesightHomeInspections`
       };
       const existingIdx = parsedQueue.findIndex(item => item.link === link);
       if (existingIdx === -1) {
@@ -222,7 +222,13 @@ export function auditAndSyncEcosystemHarmony() {
       if (files.includes('companion_guide.html')) {
         const html = fs.readFileSync(path.join(jp, 'companion_guide.html'), 'utf8');
         const m = html.match(/<title>([^<]+)<\/title>/i) || html.match(/<h1[^>]*>([^<]+)<\/h1>/i);
-        if (m) title = m[1].trim();
+        if (m) {
+          title = m[1].trim()
+            .replace(/\b4K\s+drone\s+roof\s+scan\b/gi, '4K roof views')
+            .replace(/\bdrone\b/gi, 'aerial')
+            .replace(/\bDiagnostics\b/gi, 'Checks')
+            .replace(/Hidden Stucco & Crawlspace Moisture (?:Checks|Diagnostics) in Metro A[a-z]*/gi, 'Stucco Buyer Education & Crawlspace Moisture Checks in Metro Atlanta');
+        }
       }
       return {
         jobId,

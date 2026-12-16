@@ -11,7 +11,7 @@ const DEFECT_ITEMS = [
     title: 'Federal Pacific Stab-Lok / Zinsco Panel Replacement',
     cost: 3450,
     severity: 'critical',
-    desc: 'Documented failure to trip on dead short circuits. Uninsurable fire risk requiring immediate 200A breaker service upgrade.',
+    desc: 'Known to fail to trip during electrical shorts. Most insurers won\'t cover them, so the panel needs a full 200A upgrade.',
     sponsorCategory: 'home_warranty'
   },
   {
@@ -20,7 +20,7 @@ const DEFECT_ITEMS = [
     title: 'Ungrounded Outlets / Missing Dual-Function GFCI & AFCI',
     cost: 1250,
     severity: 'moderate',
-    desc: 'Installation of dual-function GFCI/AFCI breakers for kitchen, bath, exterior, and garage wet locations to meet current NEC code.',
+    desc: 'Adding GFCI shock and AFCI arc-fault breakers for kitchen, bath, exterior, and garage outlets to meet current safety rules.',
     sponsorCategory: 'contractor'
   },
 
@@ -28,10 +28,10 @@ const DEFECT_ITEMS = [
   {
     id: 'hvac_expired',
     category: 'Heating & Cooling (HVAC)',
-    title: 'HVAC Split System Exceeding ASHRAE Service Life (>15 yrs)',
+    title: 'HVAC System Past Normal 15-Year Lifespan',
     cost: 7200,
     severity: 'high',
-    desc: 'Compressor mechanical wear and phased-out R-410A refrigerant. Full high-efficiency heat pump split system replacement.',
+    desc: 'Worn-out compressor and older R-410A refrigerant. Needs a full heat-pump or AC split system replacement.',
     sponsorCategory: 'home_warranty'
   },
   {
@@ -40,7 +40,7 @@ const DEFECT_ITEMS = [
     title: 'Cracked Gas Furnace Heat Exchanger (Carbon Monoxide Risk)',
     cost: 4950,
     severity: 'critical',
-    desc: 'Immediate life-safety carbon monoxide hazard. Unit requires mandatory red-tag shutdown and emergency equipment replacement.',
+    desc: 'Immediate carbon monoxide safety hazard. The gas furnace must be shut off and replaced right away.',
     sponsorCategory: 'home_warranty'
   },
 
@@ -51,25 +51,25 @@ const DEFECT_ITEMS = [
     title: 'Polybutylene (Quest PB2110) Whole-Home Supply Repipe',
     cost: 8800,
     severity: 'critical',
-    desc: 'Defective resin subject to sudden chlorine degradation and catastrophic ceiling/drywall flooding. Full PEX repiping required.',
+    desc: 'Older plastic pipe fittings break down from treated city water and can burst inside walls or ceilings. Needs a full PEX repipe.',
     sponsorCategory: 'contractor'
   },
   {
     id: 'sewer_line_root_intrusion',
     category: 'Plumbing Infrastructure',
-    title: 'Main Sewer Lateral Root Intrusion / Pipe Deflection',
+    title: 'Main Sewer Line Tree Roots or Sagged Pipe',
     cost: 6500,
     severity: 'high',
-    desc: 'Sewer camera reveals offset joints or heavy Georgia red clay root intrusion requiring hydro-jetting or trenchless epoxy pipe relining.',
+    desc: 'Sewer camera shows shifted pipe joints or tree roots blocking the line, needing high-pressure clearing or pipe lining.',
     sponsorCategory: 'contractor'
   },
   {
     id: 'water_heater_expired',
     category: 'Plumbing Infrastructure',
-    title: 'Water Heater Aged >12 Years or Active Tank Corrosion',
+    title: 'Water Heater Over 12 Years Old or Rusted',
     cost: 1950,
     severity: 'moderate',
-    desc: 'Aged 50-gallon tank with expired sacrificial anode rod. High risk of bottom blowout; replacement with thermal expansion tank.',
+    desc: 'Old 50-gallon tank near the end of its life with a high risk of bottom tank leaks. Needs replacement plus a thermal expansion tank.',
     sponsorCategory: 'home_warranty'
   },
 
@@ -77,19 +77,19 @@ const DEFECT_ITEMS = [
   {
     id: 'roof_replacement',
     category: 'Roofing & Attic Structure',
-    title: 'Architectural Shingle Roof Past Service Life (>20 yrs)',
+    title: 'Shingle Roof Past Useful Life (20+ Years)',
     cost: 11200,
     severity: 'high',
-    desc: 'Severe granule loss, brittle fiberglass matting, and hail bruising. Complete architectural shingle tear-off and reroofing.',
+    desc: 'Heavy granule loss, brittle shingles, and hail damage. Needs a full tear-off and new shingle roof.',
     sponsorCategory: 'contractor'
   },
   {
     id: 'roof_flashing_leaks',
     category: 'Roofing & Attic Structure',
-    title: 'Chimney / Valley Step Flashing & Pipe Boot Collar Failure',
+    title: 'Worn Chimney Flashing & Roof Pipe Boots',
     cost: 1650,
     severity: 'moderate',
-    desc: 'Deteriorated neoprene pipe collars and unsealed step flashing permitting active moisture infiltration into attic insulation.',
+    desc: 'Cracked rubber pipe boots and loose chimney flashing letting rain leak into the attic.',
     sponsorCategory: 'contractor'
   },
 
@@ -97,19 +97,19 @@ const DEFECT_ITEMS = [
   {
     id: 'foundation_settling_cracks',
     category: 'Foundation & Substructure',
-    title: 'Foundation Differential Settling / Stair-Step Mortar Cracks',
+    title: 'Foundation Settling / Stair-Step Brick Cracks',
     cost: 9800,
     severity: 'critical',
-    desc: 'Shear deflection from Georgia red clay soil expansion/contraction. Requires structural engineer review and helical steel piering.',
+    desc: 'Wall cracks from shifting Georgia red clay soil. Needs a structural engineer look and steel foundation piers.',
     sponsorCategory: 'contractor'
   },
   {
     id: 'crawlspace_moisture_fungus',
     category: 'Foundation & Substructure',
-    title: 'Crawlspace Standing Water / Microbial Fungal Growth (>70% RH)',
+    title: 'Crawlspace Standing Water & Mold Risk (>70% Humidity)',
     cost: 5800,
     severity: 'high',
-    desc: 'Subfloor relative humidity exceeding 70% causing active wood-decay rot. Requires full 12-mil vapor encapsulation and commercial dehumidifier.',
+    desc: 'Damp air under the house over 70% humidity feeding wood-decay rot. Needs 12-mil moisture barrier wrap and a dehumidifier.',
     sponsorCategory: 'contractor'
   },
 
@@ -117,10 +117,10 @@ const DEFECT_ITEMS = [
   {
     id: 'radon_elevated',
     category: 'Environmental & Air Quality',
-    title: 'Elevated Indoor Radon Gas Concentration (≥ 4.0 pCi/L)',
+    title: 'High Indoor Radon Gas Levels (4.0 pCi/L or Higher)',
     cost: 1850,
     severity: 'high',
-    desc: 'EPA Zone 1 Piedmont granite belt radiation risk. Class A carcinogen requiring active sub-slab/sub-membrane depressurization fan system.',
+    desc: 'North Georgia granite rock releases invisible radioactive radon gas. Needs a sub-slab vent fan system to pull gas safely outside.',
     sponsorCategory: 'insurance'
   }
 ];
@@ -335,7 +335,7 @@ Instead of Seller completing physical repairs before closing, Seller agrees to c
 
 All other terms and conditions of the Purchase and Sale Agreement remain in full force and effect.
 
-DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic property inspection firm and not a licensed general contractor, law firm, or real estate brokerage. This sample wording is diagnostic summary text provided strictly for review, modification, and preparation by the consumer's licensed Georgia Real Estate Broker or closing attorney on official contract forms (such as a Georgia repair amendment). Foresight does not draft binding legal contracts and disclaims all liability for contract negotiations, seller disputes, or contractor price variances. All defect remediations must be independently evaluated, quoted, and confirmed by licensed, insured trade specialists prior to contract closing. Georgia Association of REALTORS® and GAR® are registered trademarks of the Georgia Association of REALTORS®. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS®.
+DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspection company and not a licensed general contractor, law firm, or real estate brokerage. This sample wording is informational summary text provided strictly for review, modification, and preparation by the consumer's licensed Georgia Real Estate Broker or closing attorney on official contract forms (such as a Georgia repair amendment). Foresight does not draft binding legal contracts and disclaims all liability for contract negotiations, seller disputes, or contractor price variances. All defect repairs must be independently evaluated, quoted, and confirmed by licensed, insured trade specialists prior to contract closing. Georgia Association of REALTORS® and GAR® are registered trademarks of the Georgia Association of REALTORS®. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS®.
 `.trim();
 
     return {
@@ -807,7 +807,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                   <strong style={{ color: '#94A3B8', display: 'block', marginBottom: '3px' }}>
                     Statutory Due Diligence, Trademark &amp; Legal Disclaimer:
                   </strong>
-                  Foresight Home Inspections, LLC is an independent diagnostic property inspection firm and not a licensed general contractor, law firm, or real estate brokerage. Repair cost calculations reflect regional construction benchmarks and trade labor averages for preliminary negotiation planning. Sample repair amendment text is diagnostic summary language provided strictly for review, modification, and formal submission by the consumer&apos;s licensed Georgia Real Estate Broker or closing attorney on official contract forms. Foresight does not draft binding legal contracts and disclaims all liability for contract disputes, seller negotiations, or contractor pricing variances. Georgia Association of REALTORS&reg; and GAR&reg; are registered trademarks of the Georgia Association of REALTORS&reg;. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS&reg;.
+                  Foresight Home Inspections, LLC is an independent property inspection company and not a licensed general contractor, law firm, or real estate brokerage. Repair cost calculations reflect regional construction benchmarks and trade labor averages for preliminary negotiation planning. Sample repair amendment text is informational summary language provided strictly for review, modification, and formal submission by the consumer&apos;s licensed Georgia Real Estate Broker or closing attorney on official contract forms. Foresight does not draft binding legal contracts and disclaims all liability for contract disputes, seller negotiations, or contractor pricing variances. Georgia Association of REALTORS&reg; and GAR&reg; are registered trademarks of the Georgia Association of REALTORS&reg;. Foresight Home Inspections, LLC is not affiliated with, sponsored by, or endorsed by the Georgia Association of REALTORS&reg;.
                 </div>
               </div>
             </div>
@@ -920,7 +920,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                     Angi® / Networx Trade Verification
                   </h5>
                   <p style={{ fontSize: '0.8rem', color: '#94A3B8', lineHeight: 1.5, margin: 0 }}>
-                    Listing agents routinely push back on credit demands without formal contractor bids. Submit your zip code to dispatch 3 licensed Georgia electricians, roofers, and plumbers for competitive written estimates.
+                    Listing agents often push back on repair credit requests without real trade quotes. Enter your zip code to connect with 3 licensed Georgia electricians, roofers, or plumbers for written estimates.
                   </p>
                 </div>
                 <div style={{ marginTop: '1.25rem' }}>
@@ -1098,7 +1098,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
                 }}
               >
                 <option value="crawlspace">Crawlspace (Red Clay Moisture Exposure)</option>
-                <option value="basement">Basement (Hydrostatic Pressure / Radon)</option>
+                <option value="basement">Basement (Groundwater Pressure / Radon)</option>
                 <option value="slab">Slab on Grade</option>
               </select>
             </div>
@@ -1322,7 +1322,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent diagnostic propert
             </h3>
 
             <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: '0 0 1.25rem', lineHeight: 1.5 }}>
-              Standard Georgia inspections are diagnostic only under InterNACHI rules. If another inspector sent you an un-priced PDF, our CMI team checks your defects against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong>. You&apos;ll get a structured Georgia Repair Amendment exhibit within 4 hours for $99 flat.
+              Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. If another inspector sent you an un-priced PDF, our CMI team checks your defects against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong>. You&apos;ll get a clear Georgia Repair Amendment summary within 4 hours for $99 flat.
             </p>
 
             <form onSubmit={handleStartAuditCheckout} style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>

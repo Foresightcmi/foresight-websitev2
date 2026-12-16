@@ -133,22 +133,22 @@ export default function ContactClient() {
                   </div>
                   <div>
                     <label className="form-label" htmlFor="name">Full Name (Required)</label>
-                    <input type="text" id="name" name="name" className="form-control" placeholder="e.g. Jane Doe" required />
+                    <input type="text" id="name" name="name" autoComplete="name" className="form-control" placeholder="e.g. Jane Doe" required />
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                     <div>
                       <label className="form-label" htmlFor="phone">Phone Number (Required)</label>
-                      <input type="tel" id="phone" name="phone" className="form-control" placeholder="(678) 000-0000" required />
+                      <input type="tel" id="phone" name="phone" autoComplete="tel" className="form-control" placeholder="(678) 000-0000" required />
                     </div>
                     <div>
                       <label className="form-label" htmlFor="email">Email Address (Required)</label>
-                      <input type="email" id="email" name="email" className="form-control" placeholder="jane@example.com" required />
+                      <input type="email" id="email" name="email" autoComplete="email" className="form-control" placeholder="jane@example.com" required />
                     </div>
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                     <div>
                       <label className="form-label" htmlFor="address">Property Address / City (Any Size)</label>
-                      <input type="text" id="address" name="address" className="form-control" placeholder="e.g. 123 Main St, Atlanta, GA" />
+                      <input type="text" id="address" name="address" autoComplete="street-address" className="form-control" placeholder="e.g. 123 Main St, Atlanta, GA" />
                     </div>
                     <div>
                       <label className="form-label" htmlFor="preferredDate">Requested Inspection Date</label>

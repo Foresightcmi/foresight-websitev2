@@ -147,12 +147,12 @@ export default function SouthFultonRentalCompliancePage() {
     {
       icon: '01',
       title: 'Structural & Exterior Envelope',
-      desc: 'Roof shingles, flashings, gutters, foundation walls, exterior siding, and weather-tightness verification to ensure zero active water penetration.',
+      desc: 'Checks roof shingles, flashing, gutters, foundation walls, and siding so rain stays out and the building stays solid.',
     },
     {
       icon: '02',
       title: 'HVAC Heating & Air Quality',
-      desc: 'Operational testing of the primary heating system ensuring reliable winter capacity (min 68°F), filter cleanliness, and flue venting integrity.',
+      desc: 'Tests the main furnace or heat pump to confirm it reaches at least 68°F, has a clean filter, and vents exhaust safely.',
     },
     {
       icon: '03',
@@ -345,7 +345,7 @@ export default function SouthFultonRentalCompliancePage() {
                   fontSize: '1.05rem',
                 }}
               >
-                Foresight Home Inspections delivers fast, reliable compliance evaluations tailored specifically to South Fulton’s checklist. Led by Certified Master Inspector Christopher Boykin, our team identifies any potential violations before they become municipal code enforcement citations, ensuring full regulatory compliance and smooth tenant move-ins.
+                Foresight Home Inspections follows South Fulton&rsquo;s exact rental inspection checklist. Led by Certified Master Inspector Christopher Boykin, our team catches code issues before they turn into city fines or tenant move-in delays.
               </p>
 
               <div
@@ -383,7 +383,7 @@ export default function SouthFultonRentalCompliancePage() {
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span>
-                  <span><strong>Roof & Water Intrusion:</strong> Zero active leaks or exterior siding damage.</span>
+                  <span><strong>Roof &amp; Water Leaks:</strong> No active roof leaks or rotted exterior siding.</span>
                 </li>
                 <li style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
                   <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span>

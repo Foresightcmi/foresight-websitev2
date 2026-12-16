@@ -41,23 +41,23 @@ export default function LocalDispatchTelemetryCard({ cityName, citySlug, countyN
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.25rem', alignItems: 'center' }}>
           <div>
             <div style={{ color: 'var(--color-gold)', fontSize: '0.78rem', fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-              Active Corridor Dispatch &bull; {areaLabel}
+              Serving {areaLabel}
             </div>
             <p style={{ margin: 0, fontSize: '0.94rem', color: '#E2E8F0', lineHeight: 1.5 }}>
-              Two-inspector deployment via <strong>{corridor.highwayCorridors}</strong> covering {corridor.primaryHousingEras}.
+              Two certified inspectors covering {corridor.primaryHousingEras} along <strong>{corridor.highwayCorridors}</strong>.
             </p>
           </div>
           <div>
             <div style={{ color: '#94A3B8', fontSize: '0.76rem', fontWeight: 700, textTransform: 'uppercase', marginBottom: '0.35rem' }}>
-              Verified Field Experience
+              Local Field Experience
             </div>
             <p style={{ margin: 0, fontSize: '0.94rem', color: '#FFFFFF', lineHeight: 1.5 }}>
-              <strong>{experienceLine}</strong> — focusing on {corridor.topSystemFocus}.
+              <strong>{experienceLine}</strong>, checking {corridor.topSystemFocus}.
             </p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
             <div style={{ fontSize: '0.84rem', color: '#CBD5E1', lineHeight: 1.45 }}>
-              <strong style={{ color: 'var(--color-gold)' }}>$1,250–$14,200+</strong> typical Georgia Repair Amendment leverage (Homes From $345 &bull; Condos From $295)
+              <strong style={{ color: 'var(--color-gold)' }}>$1,250–$14,200+</strong> in typical seller repair credits (Homes From $345 &bull; Condos From $295)
             </div>
             <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
               <Link href="/quote" className="btn btn-primary" style={{ padding: '0.45rem 0.9rem', fontSize: '0.82rem' }}>Instant Quote</Link>

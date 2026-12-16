@@ -271,7 +271,7 @@ async function handleToolCall(name, args, reqMeta = {}) {
           county: match.County,
           coordinates: { lat: match.Latitude, lng: match.Longitude },
           localAdvisory: match['Local Risks HTML'] ? match['Local Risks HTML'].replace(/<[^>]+>/g, ' ').trim() : 'Standard Piedmont red clay foundation settlement and moisture advisories apply.',
-          turnaround: 'Same-day report delivery with 2-inspector deployment'
+          turnaround: 'Same-day report delivery with 2 certified inspectors'
         };
       }
       return {
@@ -286,8 +286,8 @@ async function handleToolCall(name, args, reqMeta = {}) {
         'condo': { name: 'Condominium & Townhome Inspection', base: 'From $295', details: 'Interior systems, HVAC, plumbing, electrical, balconies, and accessible common areas.' },
         'pre-listing': { name: 'Pre-Listing Seller Inspection', base: 'From $345 ($295 for condos)', details: 'Full pre-MLS evaluation to identify potential issues before listing.' },
         'pre-drywall': { name: 'Phase 1 Pre-Drywall Framing Inspection', base: 'From $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft)', details: 'Independent framing, shear wall, truss, plumbing, electrical, and HVAC rough-in evaluation before insulation and drywall are installed. Two certified inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082).' },
-        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall From $275)', details: 'Comprehensive pre-closing quality control evaluation covering all major home components.' },
-        'warranty': { name: '11-Month Builder Warranty Inspection', base: 'From $345', details: 'Comprehensive evaluation before builder 1-year warranty expires to ensure warranty items are addressed.' },
+        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall From $275)', details: 'Full pre-closing walkthrough covering framing, roof, electrical, plumbing, and HVAC systems.' },
+        'warranty': { name: '11-Month Builder Warranty Inspection', base: 'From $345', details: 'Full two-inspector check before your 1-year builder warranty expires so needed repairs get fixed.' },
         'commercial': { name: 'Commercial Property Condition Assessment (PCA)', base: 'Call (678) 480-2110 for Quote', details: 'Commercial Property Condition Assessment for retail, office, warehouse, flex, and multi-family buildings with thermal aerial flat-roof scanning and capital reserve summaries.' },
         'sewer-scope': { name: 'Sewer Scope Camera Inspection', base: 'Call (678) 480-2110 for Quote', details: 'High-definition camera scan through main cleanout to municipal lateral or septic tank.' },
         'radon': { name: 'Continuous Radon Gas Monitoring', base: 'Call (678) 480-2110 for Quote', details: '48-hour continuous calibrated CRM monitoring for EPA 4.0 pCi/L threshold.' },

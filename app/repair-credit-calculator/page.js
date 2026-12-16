@@ -139,7 +139,7 @@ export default function RepairCreditCalculatorPage() {
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(212, 175, 55, 0.12)', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: '9999px', padding: '6px 14px', marginBottom: '1.25rem' }}>
             <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: '#10B981', display: 'inline-block' }}></span>
             <span style={{ fontSize: '0.78rem', color: '#FDE047', fontWeight: 700, letterSpacing: '0.04em', fontFamily: 'monospace' }}>
-              Georgia Association of Realtors® (GAR) Due Diligence Protocol
+              Georgia Association of Realtors® (GAR) Due Diligence Guide
             </span>
           </div>
 
@@ -203,7 +203,7 @@ export default function RepairCreditCalculatorPage() {
                 4. Optional Contractor Cost Estimates (Call (678) 480-2110 for Quote)
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Standard inspections are diagnostic only under InterNACHI rules. When you want itemized trade labor ($95–$165/hr) and material numbers, add our estimate service or book a standalone outside-report review (Call (678) 480-2110 for Quote).
+                Standard home inspections find and explain what&apos;s broken without quoting repairs. When you want itemized labor ($95–$165/hr) and material numbers, add our estimate service or send an outside report for review (Call (678) 480-2110 for Quote).
               </p>
             </div>
           </div>
