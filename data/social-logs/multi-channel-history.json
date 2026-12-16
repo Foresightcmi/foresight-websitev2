@@ -400,5 +400,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/pre-drywall-inspection"
+  },
+  {
+    "postId": 16,
+    "title": "Certified Mold & Indoor Air Quality Lab Testing (Call for Quote)",
+    "publishedAt": "2026-12-16T07:45:37.725Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/mold-testing"
   }
 ]
