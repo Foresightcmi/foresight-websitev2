@@ -58,9 +58,30 @@
     "volami488@gmail.com|Re: Inquiry About Home Inspection Services",
     "store-news@amazon.com|=?UTF-8?B?Q29uZ3JhdHMhIFlvdSdyZSBlbGlnaWI=?=",
     "jsmith@theknowledgehouse.org|You're invited! Citi Tech Talk, Feb. 9 (first TKH alumni event of",
-    "kkuhn@elitemga.com|Re: Need Assistance with filing a claim for condo"
+    "kkuhn@elitemga.com|Re: Need Assistance with filing a claim for condo",
+    "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 276 - White",
+    "ylevettawhite@gmail.com|Re: Fw: Approved - Private Home Inspection - HP 276 - White",
+    "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 282 - White"
   ],
   "recentReplies": [
+    {
+      "email": "rae.remer@lennar.com",
+      "subject": "Re: Approved - Private Home Inspection - HP 282 - White",
+      "snippet": "bject: Re: Approved - Private Home Inspection - HP 282 - White Message-ID: <DM6SPR01MB0105440684F47849207EA3639A5D2@DM6SPR01MB0105.namprd07.prod.outlook.com> ) A4 OK Success",
+      "detectedAt": "2026-12-17T03:17:16.000Z"
+    },
+    {
+      "email": "ylevettawhite@gmail.com",
+      "subject": "Re: Fw: Approved - Private Home Inspection - HP 276 - White",
+      "snippet": "vettawhite@gmail.com> Message-ID: <CAAHfcNJfNX73kqDmjPb=HZvpr-jW1hv5dZxdFjD9haOr=i-YRg@mail.gmail.com> Subject: Re: Fw: Approved - Private Home Inspection - HP 276 - White )",
+      "detectedAt": "2026-12-17T03:17:15.875Z"
+    },
+    {
+      "email": "rae.remer@lennar.com",
+      "subject": "Re: Approved - Private Home Inspection - HP 276 - White",
+      "snippet": "lennar.com> Subject: Re: Approved - Private Home Inspection - HP 276 - White Message-ID: <DM6SPR01MB01059CEA5AB208E6B9A3F87C9A5D2@DM6SPR01MB0105.namprd07.prod.outlook.com> )",
+      "detectedAt": "2026-12-17T03:17:15.662Z"
+    },
     {
       "email": "kkuhn@elitemga.com",
       "subject": "Re: Need Assistance with filing a claim for condo",
@@ -342,24 +363,6 @@
       "subject": "RE: FW: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW,",
       "snippet": "RE: FW: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW, GA 30144 Message-ID: <DM4PR18MB426938AF50E79C49713CE314B17C2@DM4PR18MB4269.namprd18.prod.outlook.com> )",
       "detectedAt": "2026-11-16T22:55:25.120Z"
-    },
-    {
-      "email": "nspire@spgroupusa.com",
-      "subject": "Re: Weekly Bulletin - NSPIRED Podcast - November 16, 2026",
-      "snippet": "<nspire@spgroupusa.com> Message-ID: <CAMsuLWKHcHguPjxdA9De7=r3acsXefa54AjKGyn_FnHkRNH4JQ@mail.gmail.com> Subject: Re: Weekly Bulletin - NSPIRED Podcast - November 16, 2026 )",
-      "detectedAt": "2026-11-16T22:55:24.838Z"
-    },
-    {
-      "email": "tiffany@willowandwest.living",
-      "subject": "Re: Your Client's Inspection Has Been Scheduled",
-      "snippet": "ffany@willowandwest.living> Subject: Re: Your Client's Inspection Has Been Scheduled Message-ID: <CB3B4AF9-0A54-4EB2-B724-D6391F74D5BD@willowandwest.living> ) A4 OK Success",
-      "detectedAt": "2026-11-16T02:45:30.190Z"
-    },
-    {
-      "email": "radon@cutcliffradonservices.com",
-      "subject": "RE: SCHEDULED RADON TEST: 23 BLUE HERON POINT ACWORTH, GA",
-      "snippet": "bject: RE: SCHEDULED RADON TEST: 23 BLUE HERON POINT ACWORTH, GA Message-ID: <BYAPR14MB287235EC7E7A11F1FE6D9A93BF7D2@BYAPR14MB2872.namprd14.prod.outlook.com> ) A4 OK Success",
-      "detectedAt": "2026-11-16T01:11:40.743Z"
     }
   ]
 }
