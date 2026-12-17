@@ -1,5 +1,27 @@
 [
   {
+    "recordId": "DKB-3192350",
+    "jurisdiction": "DeKalb County",
+    "permitName": "STORAGE SHED FOR JULIA KNIGHT",
+    "permitType": "New Construction",
+    "address": "1236 OLDFIELD RD, DeKalb County, GA",
+    "jobValue": 10000,
+    "status": "Open",
+    "statusDate": "2026-11-30",
+    "parcel": "1574758",
+    "quadrant": "District 4",
+    "primaryContactType": "1",
+    "ownerName": "JULIA STOVALL KNIGHT",
+    "ownerEmail": "julia@juliaknight.com",
+    "ownerPhone": "(770)334-6467",
+    "comments": "INSTALL PREFAB WOOD STORAGE SHED ON NEW CONCRETE SLAB",
+    "acaLink": "https://aca-prod.accela.com/DEKALB/Cap/GlobalSearchResults.aspx?QueryText=3192350",
+    "streetView": "https://www.google.com/maps/search/?api=1&query=1236%20OLDFIELD%20RD%20",
+    "inspectionOpportunity": "Pre-Drywall Inspection + 11-Month Builder Warranty + DeKalb Low-Flow Certificate",
+    "estimatedInspectionFee": "Pre-Drywall From $275 | Final From $400 | 11-Month From $345 | Low-Flow: Call (678) 480-2110 for Quote",
+    "harvestedAt": "2026-12-17T18:57:34.408Z"
+  },
+  {
     "recordId": "DKB-3175824",
     "jurisdiction": "DeKalb County",
     "permitName": "laurel oaks",
