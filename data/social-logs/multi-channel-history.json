@@ -420,5 +420,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/norcross"
+  },
+  {
+    "postId": 18,
+    "title": "Cumming, GA Commercial Property Inspections & PCA Evaluations",
+    "publishedAt": "2026-12-17T20:43:04.143Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/commercial-property-inspection/cumming"
   }
 ]
