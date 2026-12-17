@@ -64,9 +64,16 @@
     "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 282 - White",
     "support@homegauge.com|Post Repair Re-Inspection Report for 3286 Morris Hills Dr Viewed",
     "ltgates2012@gmail.com|Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT",
-    "adam@katama.co|RE: A one-page punch-list handout for your new-construction clients"
+    "adam@katama.co|RE: A one-page punch-list handout for your new-construction clients",
+    "barrylanger@me.com|Re: Quote request: sewer camera inspection through lowest-level"
   ],
   "recentReplies": [
+    {
+      "email": "barrylanger@me.com",
+      "subject": "Re: Quote request: sewer camera inspection through lowest-level",
+      "snippet": "P. Langer\" <barrylanger@me.com> Subject: Re: Quote request: sewer camera inspection through lowest-level toilet Message-Id: <0ED2B8C2-1C54-4052-A963-5671DD963B06@me.com> )",
+      "detectedAt": "2026-12-17T19:50:32.950Z"
+    },
     {
       "email": "adam@katama.co",
       "subject": "RE: A one-page punch-list handout for your new-construction clients",
@@ -360,12 +367,6 @@
       "subject": "=?UTF-8?B?V2XigJlyZSB1cGRhdGluZyBvdXIgRGlnaXRhbCBTZXJ2aWNlcyBB?=",
       "snippet": "ject: =?UTF-8?B?V2XigJlyZSB1cGRhdGluZyBvdXIgRGlnaXRhbCBTZXJ2aWNlcyBB?= =?UTF-8?B?Z3JlZW1lbnQ=?= Message-ID: <eb89ee55-cedc-4f48-8ec7-8de44a903329@las1s04mta0149.xt.local> )",
       "detectedAt": "2026-11-21T04:00:08.616Z"
-    },
-    {
-      "email": "thomas.sobeck@gmail.com",
-      "subject": "Re: 11-month warranty inspection quote, 1074 Fleming St SE, Smyrna",
-      "snippet": "eck@gmail.com> Message-ID: <CABF45j4kByeum97pAsT+NTbKxoOtFNMaifZt5eLcfcvKVxihnQ@mail.gmail.com> Subject: Re: 11-month warranty inspection quote, 1074 Fleming St SE, Smyrna )",
-      "detectedAt": "2026-11-21T04:00:08.607Z"
     }
   ]
 }
