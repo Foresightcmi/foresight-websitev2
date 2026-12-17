@@ -159,6 +159,8 @@ export default function DueDiligenceCalculator() {
   const [auditMsg, setAuditMsg] = useState('');
   const [auditAnalyzing, setAuditAnalyzing] = useState(false);
   const [parsedAuditResult, setParsedAuditResult] = useState(null);
+  const [auditTier, setAuditTier] = useState('instant'); // 'instant' ($49) | 'cmi' ($99)
+  const [auditLegalAccepted, setAuditLegalAccepted] = useState(false);
 
   const handleAuditFileUpload = async (e) => {
     const file = e.target.files?.[0];
@@ -211,6 +213,10 @@ export default function DueDiligenceCalculator() {
 
   const handleStartAuditCheckout = async (e) => {
     e.preventDefault();
+    if (!auditLegalAccepted) {
+      setAuditMsg('Please check the acknowledgment box confirming you understand these are non-binding cost benchmarks based on your supplied report.');
+      return;
+    }
     setAuditLoading(true);
     setAuditMsg('');
 
@@ -264,14 +270,14 @@ export default function DueDiligenceCalculator() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          serviceType: 'outside-report-audit',
+          serviceType: auditTier === 'cmi' ? 'cmi-reviewed-audit' : 'outside-report-audit',
           name: auditName,
           email: auditEmail,
           phone: auditPhone,
           address: auditAddress || propertyAddress,
           reportLink: auditReportLink,
           notes: `${auditNotes || ''}${finalParsed ? ` [Parsed ${finalParsed.defectsCount} defects: $${finalParsed.calculations.totalMedian} median]` : ''}`,
-          amount: 49
+          amount: auditTier === 'cmi' ? 99 : 49
         })
       });
       const data = await res.json();
@@ -1194,25 +1200,72 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                     Already Hired Another Inspector &amp; Running Out of Due Diligence Days?
                   </strong>
                   <span style={{ color: '#94A3B8', fontSize: '0.8rem' }}>
-                    Upload any outside inspection PDF to download a branded $49 Metro Atlanta Repair Cost &amp; Amendment Exhibit in seconds.
+                    Upload any outside inspection PDF for a $49 instant branded repair cost PDF—or upgrade to a $99 CMI-reviewed package (Same Business Day / Next Morning).
                   </span>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => setShowAuditModal(true)}
-                  style={{
-                    padding: '10px 16px',
-                    borderRadius: '8px',
-                    background: 'linear-gradient(135deg, #D4AF37 0%, #B89628 100%)',
-                    color: '#0F172A',
-                    fontWeight: 800,
-                    fontSize: '0.82rem',
-                    border: 'none',
-                    cursor: 'pointer'
-                  }}
-                >
-                  Get $49 Instant Repair Cost PDF →
-                </button>
+                <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                  <button
+                    type="button"
+                    onClick={() => { setAuditTier('instant'); setShowAuditModal(true); }}
+                    style={{
+                      padding: '10px 16px',
+                      borderRadius: '8px',
+                      background: 'linear-gradient(135deg, #D4AF37 0%, #B89628 100%)',
+                      color: '#0F172A',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      border: 'none',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    $49 Instant PDF →
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => { setAuditTier('cmi'); setShowAuditModal(true); }}
+                    style={{
+                      padding: '10px 16px',
+                      borderRadius: '8px',
+                      background: 'rgba(16, 185, 129, 0.15)',
+                      color: '#34D399',
+                      fontWeight: 800,
+                      fontSize: '0.82rem',
+                      border: '1px solid rgba(16, 185, 129, 0.45)',
+                      cursor: 'pointer'
+                    }}
+                  >
+                    $99 CMI-Reviewed →
+                  </button>
+                </div>
+              </div>
+              <div style={{
+                marginTop: '0.75rem',
+                background: 'rgba(15, 23, 42, 0.65)',
+                border: '1px solid rgba(56, 189, 248, 0.25)',
+                borderRadius: '10px',
+                padding: '0.9rem 1.15rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                flexWrap: 'wrap',
+                gap: '0.75rem'
+              }}>
+                <div>
+                  <strong style={{ color: '#E2E8F0', fontSize: '0.86rem', display: 'block' }}>
+                    Georgia Buyer&apos;s Agent or Still Need a Full Home Inspection?
+                  </strong>
+                  <span style={{ color: '#94A3B8', fontSize: '0.78rem' }}>
+                    Every full two-inspector Foresight inspection includes thermal imaging, aerial roof photos, and our Repair Request Builder—typically scheduled within 48 hours.
+                  </span>
+                </div>
+                <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                  <a href="/quote" style={{ padding: '8px 14px', borderRadius: '7px', background: '#38BDF8', color: '#0F172A', fontWeight: 800, fontSize: '0.78rem', textDecoration: 'none' }}>
+                    Book Full Inspection →
+                  </a>
+                  <a href="/realtors" style={{ padding: '8px 14px', borderRadius: '7px', background: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.2)', color: '#FFFFFF', fontWeight: 700, fontSize: '0.78rem', textDecoration: 'none' }}>
+                    Realtor Partner Hub
+                  </a>
+                </div>
               </div>
             </div>
           )}
@@ -1313,16 +1366,51 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
 
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'rgba(212, 175, 55, 0.12)', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: '9999px', padding: '4px 10px', marginBottom: '0.75rem' }}>
               <span style={{ fontSize: '0.72rem', color: '#FDE047', fontWeight: 800, textTransform: 'uppercase', fontFamily: 'monospace' }}>
-                Instant Outside Report Pricing • $49 Flat
+                Outside Report Pricing • Choose Your Tier
               </span>
             </div>
 
             <h3 style={{ fontSize: '1.35rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 0.5rem', letterSpacing: '-0.01em' }}>
-              $49 Instant Repair Cost &amp; Amendment Exhibit (PDF + CSV)
+              {auditTier === 'cmi' ? '$99 CMI-Reviewed Repair Cost & Amendment Package' : '$49 Instant Repair Cost & Amendment Exhibit (PDF + CSV)'}
             </h3>
 
-            <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: '0 0 1.25rem', lineHeight: 1.5 }}>
-              Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. Upload another inspector&apos;s PDF or paste the findings—our AI pricing engine indexes every defect against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong> and unlocks your branded PDF exhibit, CSV worksheet, and Georgia Repair Amendment wording right after checkout.
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.6rem', marginBottom: '1rem' }}>
+              <button
+                type="button"
+                onClick={() => setAuditTier('instant')}
+                style={{
+                  textAlign: 'left',
+                  padding: '0.75rem',
+                  borderRadius: '10px',
+                  cursor: 'pointer',
+                  background: auditTier === 'instant' ? 'rgba(212, 175, 55, 0.16)' : 'rgba(255,255,255,0.04)',
+                  border: auditTier === 'instant' ? '2px solid #D4AF37' : '1px solid rgba(255,255,255,0.14)',
+                  color: '#FFFFFF'
+                }}
+              >
+                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#FDE047', textTransform: 'uppercase' }}>Instant AI • $49</div>
+                <div style={{ fontSize: '0.76rem', color: '#CBD5E1', marginTop: '2px' }}>Immediate PDF + CSV download</div>
+              </button>
+              <button
+                type="button"
+                onClick={() => setAuditTier('cmi')}
+                style={{
+                  textAlign: 'left',
+                  padding: '0.75rem',
+                  borderRadius: '10px',
+                  cursor: 'pointer',
+                  background: auditTier === 'cmi' ? 'rgba(16, 185, 129, 0.16)' : 'rgba(255,255,255,0.04)',
+                  border: auditTier === 'cmi' ? '2px solid #10B981' : '1px solid rgba(255,255,255,0.14)',
+                  color: '#FFFFFF'
+                }}
+              >
+                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#34D399', textTransform: 'uppercase' }}>CMI-Reviewed • $99</div>
+                <div style={{ fontSize: '0.76rem', color: '#CBD5E1', marginTop: '2px' }}>Instant PDF + CMI review (Same Day / Next AM)</div>
+              </button>
+            </div>
+
+            <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: '0 0 1.1rem', lineHeight: 1.5 }}>
+              Upload another inspector&apos;s PDF or paste the findings. Our engine indexes defects against <strong>Metro Atlanta trade averages ($95–$165/hr)</strong> and unlocks your branded PDF, CSV worksheet, and sample Georgia amendment wording right after checkout{auditTier === 'cmi' ? '—plus personal CMI review delivered Same Business Day or Next Business Morning.' : '.'}
             </p>
 
             <form onSubmit={handleStartAuditCheckout} style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
@@ -1522,9 +1610,24 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                 </div>
               )}
 
+              <label style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', fontSize: '0.73rem', color: '#CBD5E1', lineHeight: 1.45, cursor: 'pointer', background: 'rgba(255,255,255,0.03)', padding: '10px', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.1)' }}>
+                <input
+                  type="checkbox"
+                  required
+                  checked={auditLegalAccepted}
+                  onChange={(e) => setAuditLegalAccepted(e.target.checked)}
+                  style={{ marginTop: '2px', accentColor: '#D4AF37' }}
+                />
+                <span>
+                  I understand this worksheet provides non-binding Metro Atlanta repair cost benchmarks based solely on the outside report I supply—not a physical inspection by Foresight, a licensed contractor bid, or legal advice. Digital exhibits are non-refundable once unlocked. I agree to the{' '}
+                  <a href="/terms" target="_blank" rel="noopener noreferrer" style={{ color: '#FDE047', textDecoration: 'underline' }}>Terms</a> and{' '}
+                  <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: '#FDE047', textDecoration: 'underline' }}>Privacy Policy</a>.
+                </span>
+              </label>
+
               <button
                 type="submit"
-                disabled={auditLoading}
+                disabled={auditLoading || !auditLegalAccepted}
                 style={{
                   padding: '13px 20px',
                   borderRadius: '10px',
@@ -1533,18 +1636,18 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                   fontWeight: 900,
                   fontSize: '0.95rem',
                   border: 'none',
-                  cursor: auditLoading ? 'not-allowed' : 'pointer',
+                  cursor: auditLoading || !auditLegalAccepted ? 'not-allowed' : 'pointer',
                   boxShadow: '0 4px 15px rgba(212, 175, 55, 0.35)',
-                  marginTop: '0.5rem',
+                  marginTop: '0.35rem',
                   transition: 'opacity 0.2s',
-                  opacity: auditLoading ? 0.7 : 1
+                  opacity: auditLoading || !auditLegalAccepted ? 0.55 : 1
                 }}
               >
-                {auditLoading ? 'Connecting to Secure Checkout...' : 'Proceed to Secure $49 Stripe Checkout →'}
+                {auditLoading ? 'Connecting to Secure Checkout...' : `Proceed to Secure $${auditTier === 'cmi' ? '99' : '49'} Stripe Checkout →`}
               </button>
 
               <div style={{ fontSize: '0.72rem', color: '#64748B', textAlign: 'center', lineHeight: 1.4 }}>
-                256-Bit Encrypted Stripe Processing • Instant PDF &amp; CSV Download • Questions? Call (678) 480-2110
+                256-Bit Encrypted Stripe Processing • {auditTier === 'cmi' ? 'Instant PDF + Same Business Day / Next AM CMI Review' : 'Instant PDF & CSV Download'} • Questions? Call (678) 480-2110
               </div>
             </form>
           </div>

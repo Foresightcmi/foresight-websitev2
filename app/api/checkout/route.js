@@ -44,6 +44,15 @@ export async function POST(req) {
     const stripeKey = process.env.STRIPE_SECRET_KEY;
     const stripeReady = isStripeKeyConfigured(stripeKey);
 
+    const isInstantAudit = serviceType === 'outside-report-audit';
+    const isCmiReview = serviceType === 'cmi-reviewed-audit';
+    const tierPrice = isInstantAudit ? 49 : isCmiReview ? 99 : Math.max(49, Math.min(5000, Number(amount) || 49));
+    const tierLabel = isCmiReview
+      ? '$99 CMI-Reviewed Exhibit (Same Business Day / Next Morning)'
+      : isInstantAudit
+        ? '$49 Instant Repair Cost Exhibit'
+        : `$${tierPrice} Inspection Deposit`;
+
     // Log intake durably to Google Sheets + ntfy.sh + local leads.json
     await recordLead({
       name,
@@ -51,23 +60,22 @@ export async function POST(req) {
       email,
       address,
       serviceType,
-      estimatedTotal: '$49',
-      message: `${reportLink ? `Report Link: ${reportLink} | ` : ''}${notes || 'Initiated $49 Instant Repair Cost Exhibit checkout'}`,
-      source: stripeReady ? '$49 Instant Exhibit Checkout Initiated' : '$49 Instant Exhibit Request (Stripe Pending Setup)',
+      estimatedTotal: `$${tierPrice}`,
+      message: `${reportLink ? `Report Link: ${reportLink} | ` : ''}${notes || `Initiated ${tierLabel} checkout`}`,
+      source: stripeReady ? `${tierLabel} Checkout Initiated` : `${tierLabel} Request (Stripe Pending Setup)`,
     }).catch((err) => console.warn('[CHECKOUT] Lead intake warning:', err.message));
 
     if (!stripeReady) {
       return NextResponse.json({
         setupMode: true,
-        message: 'Your $49 Instant Repair Cost Exhibit request has been logged! Stripe live billing is being finalized—our office has been alerted and will reach out to you at ' + (phone || email) + '.',
+        message: `Your ${tierLabel} request has been logged! Stripe live billing is being finalized—our office has been alerted and will reach out to you at ` + (phone || email) + '.',
         contactPhone: '678-480-2110',
         directEmail: 'inspect@foresightcmi.com',
       });
     }
 
     const stripe = new Stripe(stripeKey.trim());
-    const isAudit = serviceType === 'outside-report-audit';
-    const unitCents = Math.round((isAudit ? 49 : Math.max(49, Math.min(5000, Number(amount) || 49))) * 100);
+    const unitCents = Math.round(tierPrice * 100);
 
     const session = await stripe.checkout.sessions.create({
       line_items: [
@@ -75,10 +83,16 @@ export async function POST(req) {
           price_data: {
             currency: 'usd',
             product_data: {
-              name: isAudit ? 'Foresight Instant Repair Cost & Georgia Amendment Exhibit ($49)' : 'Foresight Home Inspection Service Deposit',
-              description: isAudit
-                ? 'Instant downloadable Metro Atlanta contractor repair cost PDF, CSV spreadsheet, and Georgia Repair Amendment stipulation exhibit.'
-                : 'Initial deposit for scheduled home inspection services with Foresight Home Inspections, LLC.',
+              name: isCmiReview
+                ? 'Foresight CMI-Reviewed Repair Cost & Amendment Package ($99)'
+                : isInstantAudit
+                  ? 'Foresight Instant Repair Cost & Georgia Amendment Exhibit ($49)'
+                  : 'Foresight Home Inspection Service Deposit',
+              description: isCmiReview
+                ? 'Instant downloadable Metro Atlanta repair cost PDF + CSV, plus personal Certified Master Inspector review delivered Same Business Day / Next Business Morning.'
+                : isInstantAudit
+                  ? 'Instant downloadable Metro Atlanta contractor repair cost PDF, CSV spreadsheet, and Georgia Repair Amendment stipulation exhibit.'
+                  : 'Initial deposit for scheduled home inspection services with Foresight Home Inspections, LLC.',
               images: ['https://www.fhinspectionsatl.com/images/Logopng.png'],
             },
             unit_amount: unitCents,

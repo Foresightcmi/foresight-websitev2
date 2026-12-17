@@ -141,11 +141,16 @@ export default function InstantAuditDelivery() {
       </div>
 
       <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 0.5rem' }}>
-        Your Official Repair Cost Schedule &amp; Georgia Repair Amendment Exhibit
+        Your Repair Cost Benchmark Worksheet &amp; Sample Amendment Wording
       </h2>
-      <p style={{ fontSize: '0.85rem', color: '#CBD5E1', margin: '0 0 1.25rem', lineHeight: 1.5 }}>
-        Extracted directly from your inspection report and indexed to Georgia licensed trade labor averages and materials schedules.
+      <p style={{ fontSize: '0.85rem', color: '#CBD5E1', margin: '0 0 1rem', lineHeight: 1.5 }}>
+        Extracted from the inspection report you supplied and indexed to Metro Atlanta licensed trade labor averages and materials benchmarks.
       </p>
+      {sessionDetails?.serviceType === 'cmi-reviewed-audit' && (
+        <div style={{ background: 'rgba(16, 185, 129, 0.12)', border: '1px solid rgba(16, 185, 129, 0.45)', borderRadius: '10px', padding: '0.85rem 1rem', marginBottom: '1.25rem', fontSize: '0.82rem', color: '#A7F3D0', lineHeight: 1.5 }}>
+          <strong style={{ color: '#34D399' }}>CMI Personal Review Included ($99 Tier):</strong> Your instant PDF &amp; CSV exhibit is unlocked below right now. Certified Master Inspector Christopher Boykin will also personally review your submitted report and follow up <strong>Same Business Day / Next Business Morning</strong>.
+        </div>
+      )}
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '0.75rem', marginBottom: '1.25rem' }}>
         <div style={{ background: 'rgba(0,0,0,0.4)', padding: '0.85rem', borderRadius: '10px', border: '1px solid rgba(255,255,255,0.08)' }}>
@@ -205,6 +210,9 @@ export default function InstantAuditDelivery() {
           {exportingTxt ? 'Generating TXT...' : 'Download TXT Summary'}
         </button>
       </div>
+      <p style={{ fontSize: '0.7rem', color: '#64748B', margin: '1rem 0 0', lineHeight: 1.45 }}>
+        Informational cost benchmarks only—not a binding contractor bid, physical inspection, or legal advice. Based solely on the third-party report supplied. Have your licensed Georgia real estate broker or closing attorney review any amendment wording and obtain written bids from licensed contractors before closing.
+      </p>
     </div>
   );
 }
