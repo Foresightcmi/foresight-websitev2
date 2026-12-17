@@ -36,24 +36,24 @@ export default function CheckoutSuccessPage() {
         {/* 4-Step Process Timeline */}
         <div style={{ background: 'rgba(15, 23, 42, 0.7)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '12px', padding: '1.5rem', textAlign: 'left', marginBottom: '2rem' }}>
           <h2 style={{ fontSize: '0.85rem', color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '0.06em', margin: '0 0 1rem', fontWeight: 800 }}>
-            What Happens Next (4-Hour Turnaround):
+            How To Use Your Exhibit Right Now:
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.85rem', color: '#94A3B8' }}>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>1.</span>
-              <span><strong>Defect Triage:</strong> We pull out safety hazards, mechanical failures, and major structural items first.</span>
+              <span><strong>Download the Branded PDF:</strong> Click &ldquo;Download Branded PDF Exhibit&rdquo; above to get your itemized Metro Atlanta trade cost schedule.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>2.</span>
-              <span><strong>Local Trade Pricing:</strong> We apply licensed Atlanta trade rates ($95–$165/hr) and material allowances.</span>
+              <span><strong>Copy the Amendment Wording:</strong> Send the Georgia Repair Amendment clause and PDF directly to your buyer&apos;s agent.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>3.</span>
-              <span><strong>REPAIR AMENDMENT EXHIBIT Draft:</strong> You get clean amendment wording formatted for your Realtor and closing attorney.</span>
+              <span><strong>Adjust Line Items in CSV:</strong> Open the CSV worksheet in Excel or Google Sheets if you want to remove minor items or tweak your ask.</span>
             </div>
             <div style={{ display: 'flex', gap: '10px' }}>
               <span style={{ color: '#10B981', fontWeight: 800 }}>4.</span>
-              <span><strong>Email &amp; Text Delivery:</strong> Your PDF evaluation package lands in your inbox within 4 hours.</span>
+              <span><strong>Receipt Sent:</strong> A confirmation email with your permanent order link has been sent to your inbox.</span>
             </div>
           </div>
         </div>

@@ -33,7 +33,7 @@ export async function POST(req) {
       address = '',
       reportLink = '',
       notes = '',
-      amount = 99,
+      amount = 49,
     } = body;
 
     if (!name || !email) {
@@ -51,15 +51,15 @@ export async function POST(req) {
       email,
       address,
       serviceType,
-      estimatedTotal: '$99',
-      message: `${reportLink ? `Report Link: ${reportLink} | ` : ''}${notes || 'Initiated $99 Outside Report Evaluation checkout'}`,
-      source: stripeReady ? '$99 Evaluation Checkout Initiated' : '$99 Evaluation Request (Stripe Pending Setup)',
+      estimatedTotal: '$49',
+      message: `${reportLink ? `Report Link: ${reportLink} | ` : ''}${notes || 'Initiated $49 Instant Repair Cost Exhibit checkout'}`,
+      source: stripeReady ? '$49 Instant Exhibit Checkout Initiated' : '$49 Instant Exhibit Request (Stripe Pending Setup)',
     }).catch((err) => console.warn('[CHECKOUT] Lead intake warning:', err.message));
 
     if (!stripeReady) {
       return NextResponse.json({
         setupMode: true,
-        message: 'Your $99 Due Diligence Evaluation request has been logged! Stripe live billing is being finalized—our office has been alerted and will reach out to you immediately at ' + (phone || email) + '.',
+        message: 'Your $49 Instant Repair Cost Exhibit request has been logged! Stripe live billing is being finalized—our office has been alerted and will reach out to you at ' + (phone || email) + '.',
         contactPhone: '678-480-2110',
         directEmail: 'inspect@foresightcmi.com',
       });
@@ -67,7 +67,7 @@ export async function POST(req) {
 
     const stripe = new Stripe(stripeKey.trim());
     const isAudit = serviceType === 'outside-report-audit';
-    const unitCents = Math.round((isAudit ? 99 : Math.max(99, Math.min(5000, Number(amount) || 99))) * 100);
+    const unitCents = Math.round((isAudit ? 49 : Math.max(49, Math.min(5000, Number(amount) || 49))) * 100);
 
     const session = await stripe.checkout.sessions.create({
       line_items: [
@@ -75,9 +75,9 @@ export async function POST(req) {
           price_data: {
             currency: 'usd',
             product_data: {
-              name: isAudit ? 'Foresight 4-Hour Due Diligence Repair Cost Evaluation ($99)' : 'Foresight Home Inspection Service Deposit',
+              name: isAudit ? 'Foresight Instant Repair Cost & Georgia Amendment Exhibit ($49)' : 'Foresight Home Inspection Service Deposit',
               description: isAudit
-                ? 'Certified Master Inspector extraction of regional Metro Atlanta contractor repair costs and formatted Georgia Repair Amendment exhibit.'
+                ? 'Instant downloadable Metro Atlanta contractor repair cost PDF, CSV spreadsheet, and Georgia Repair Amendment stipulation exhibit.'
                 : 'Initial deposit for scheduled home inspection services with Foresight Home Inspections, LLC.',
               images: ['https://www.fhinspectionsatl.com/images/Logopng.png'],
             },

@@ -1,9 +1,10 @@
 import { NextResponse } from 'next/server';
 import { computeConcession } from '../../../lib/repairEngine';
+import { generateRepairCostPdf } from '../../../lib/repairPdfGenerator';
 
 export async function POST(req) {
   try {
-    const { format = 'csv', propertyInfo = {}, defects = [], strategy = 'balanced' } = await req.json();
+    const { format = 'pdf', propertyInfo = {}, defects = [], strategy = 'balanced' } = await req.json();
 
     if (!Array.isArray(defects) || defects.length === 0) {
       return NextResponse.json({ error: 'No defects to export' }, { status: 400 });
@@ -12,6 +13,17 @@ export async function POST(req) {
     const calc = computeConcession(defects, strategy, propertyInfo);
     const dateStr = new Date().toISOString().split('T')[0];
     const safeAddress = (propertyInfo.address || 'Inspection').replace(/[^a-zA-Z0-9_-]/g, '_').substring(0, 30);
+
+    if (format === 'pdf') {
+      const pdfBytes = await generateRepairCostPdf({ propertyInfo, defects, calc });
+      return new NextResponse(Buffer.from(pdfBytes), {
+        status: 200,
+        headers: {
+          'Content-Type': 'application/pdf',
+          'Content-Disposition': `attachment; filename="Foresight_Repair_Cost_Exhibit_${safeAddress}_${dateStr}.pdf"`,
+        },
+      });
+    }
 
     if (format === 'csv') {
       const rows = [

@@ -200,7 +200,7 @@ export default function DueDiligenceCalculator() {
         } catch (storageErr) {
           console.warn('localStorage error:', storageErr);
         }
-        setAuditMsg(`✓ Analyzed ${data.defectsCount} defect items (${data.pricingIndex.region}). Complete your $99 checkout below to get your itemized contractor cost schedule and Georgia Repair Amendment exhibit.`);
+        setAuditMsg(`✓ Analyzed ${data.defectsCount} defect items (${data.pricingIndex.region}). Complete your $49 checkout below to download your branded PDF repair cost exhibit, CSV worksheet, and Georgia Repair Amendment wording immediately.`);
       }
     } catch (err) {
       setAuditMsg('Failed to process file upload. You can still enter your cloud link or paste notes below.');
@@ -271,7 +271,7 @@ export default function DueDiligenceCalculator() {
           address: auditAddress || propertyAddress,
           reportLink: auditReportLink,
           notes: `${auditNotes || ''}${finalParsed ? ` [Parsed ${finalParsed.defectsCount} defects: $${finalParsed.calculations.totalMedian} median]` : ''}`,
-          amount: 99
+          amount: 49
         })
       });
       const data = await res.json();
@@ -763,14 +763,14 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                       Already Booked Another Inspector?
                     </span>
                     <span style={{ fontSize: '0.72rem', background: 'rgba(16, 185, 129, 0.18)', color: '#34D399', border: '1px solid rgba(16, 185, 129, 0.4)', padding: '2px 7px', borderRadius: '999px', fontWeight: 800, fontFamily: 'monospace' }}>
-                      $99 Flat
+                      $49 Instant
                     </span>
                   </div>
                   <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#ffffff' }}>
-                    Get the Official $99 Foresight Repair Cost &amp; Amendment Review
+                    Get the Official $49 Instant Repair Cost &amp; Amendment PDF
                   </div>
                   <p style={{ fontSize: '0.74rem', color: '#94A3B8', margin: 0, lineHeight: 1.4 }}>
-                    Used another inspector and got a PDF with zero cost numbers? Upload your report or paste the findings. We&apos;ll price the defects using Atlanta trade rates and send your Georgia Repair Amendment exhibit within 4 hours.
+                    Used another inspector and got a PDF with zero cost numbers? Upload your report or paste the findings to download an itemized Metro Atlanta trade cost PDF and Georgia Repair Amendment exhibit right after checkout.
                   </p>
                   <button
                     type="button"
@@ -789,7 +789,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                       boxShadow: '0 4px 12px rgba(212, 175, 55, 0.25)'
                     }}
                   >
-                    Start $99 Outside Report Evaluation →
+                    Get $49 Instant Repair Cost PDF →
                   </button>
                 </div>
 
@@ -1194,7 +1194,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                     Already Hired Another Inspector &amp; Running Out of Due Diligence Days?
                   </strong>
                   <span style={{ color: '#94A3B8', fontSize: '0.8rem' }}>
-                    Upload any outside inspection report for our $99 4-Hour CMI Repair Cost &amp; Amendment Evaluation.
+                    Upload any outside inspection PDF to download a branded $49 Metro Atlanta Repair Cost &amp; Amendment Exhibit in seconds.
                   </span>
                 </div>
                 <button
@@ -1211,7 +1211,7 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                     cursor: 'pointer'
                   }}
                 >
-                  Start $99 Outside Report Evaluation →
+                  Get $49 Instant Repair Cost PDF →
                 </button>
               </div>
             </div>
@@ -1313,16 +1313,16 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
 
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'rgba(212, 175, 55, 0.12)', border: '1px solid rgba(212, 175, 55, 0.35)', borderRadius: '9999px', padding: '4px 10px', marginBottom: '0.75rem' }}>
               <span style={{ fontSize: '0.72rem', color: '#FDE047', fontWeight: 800, textTransform: 'uppercase', fontFamily: 'monospace' }}>
-                Standalone Outside Report Review • $99 Flat
+                Instant Outside Report Pricing • $49 Flat
               </span>
             </div>
 
             <h3 style={{ fontSize: '1.35rem', fontWeight: 900, color: '#FFFFFF', margin: '0 0 0.5rem', letterSpacing: '-0.01em' }}>
-              $99 4-Hour Due Diligence Repair Cost Evaluation
+              $49 Instant Repair Cost &amp; Amendment Exhibit (PDF + CSV)
             </h3>
 
             <p style={{ fontSize: '0.8rem', color: '#94A3B8', margin: '0 0 1.25rem', lineHeight: 1.5 }}>
-              Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. If another inspector sent you an un-priced PDF, our CMI team checks your defects against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong>. You&apos;ll get a clear Georgia Repair Amendment summary within 4 hours for $99 flat.
+              Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. Upload another inspector&apos;s PDF or paste the findings—our AI pricing engine indexes every defect against <strong>regional Metro Atlanta trade rates ($95–$165/hr)</strong> and unlocks your branded PDF exhibit, CSV worksheet, and Georgia Repair Amendment wording right after checkout.
             </p>
 
             <form onSubmit={handleStartAuditCheckout} style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
@@ -1540,11 +1540,11 @@ DISCLAIMER: Foresight Home Inspections, LLC is an independent property inspectio
                   opacity: auditLoading ? 0.7 : 1
                 }}
               >
-                {auditLoading ? 'Connecting to Secure Checkout...' : 'Proceed to Secure $99 Stripe Checkout →'}
+                {auditLoading ? 'Connecting to Secure Checkout...' : 'Proceed to Secure $49 Stripe Checkout →'}
               </button>
 
               <div style={{ fontSize: '0.72rem', color: '#64748B', textAlign: 'center', lineHeight: 1.4 }}>
-                256-Bit Encrypted Stripe Processing • Guaranteed 4-Hour Turnaround • Questions? Call (678) 480-2110
+                256-Bit Encrypted Stripe Processing • Instant PDF &amp; CSV Download • Questions? Call (678) 480-2110
               </div>
             </form>
           </div>

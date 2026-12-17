@@ -9,6 +9,7 @@ export default function InstantAuditDelivery() {
   const [paymentVerified, setPaymentVerified] = useState(false);
   const [sessionDetails, setSessionDetails] = useState(null);
   const [copiedStip, setCopiedStip] = useState(false);
+  const [exportingPdf, setExportingPdf] = useState(false);
   const [exportingCsv, setExportingCsv] = useState(false);
   const [exportingTxt, setExportingTxt] = useState(false);
 
@@ -62,10 +63,10 @@ export default function InstantAuditDelivery() {
           Stripe Session Verification Required
         </div>
         <p style={{ fontSize: '0.86rem', color: '#CBD5E1', margin: '0 0 1rem', lineHeight: 1.5 }}>
-          To unlock instant CSV/TXT downloads and your Georgia Repair Amendment exhibit, please complete the $99 evaluation checkout on the calculator page (or open the confirmation link sent to your email).
+          To unlock your branded PDF exhibit, CSV worksheet, and Georgia Repair Amendment wording, complete the $49 instant checkout on the calculator page (or open the confirmation link sent to your email).
         </p>
         <Link href="/repair-credit-calculator" style={{ display: 'inline-block', background: '#D4AF37', color: '#0F172A', padding: '8px 16px', borderRadius: '8px', fontSize: '0.82rem', fontWeight: 800, textDecoration: 'none' }}>
-          Open $99 Evaluation Tool &rarr;
+          Open $49 Repair Cost Exhibit Tool &rarr;
         </Link>
       </div>
     );
@@ -75,10 +76,10 @@ export default function InstantAuditDelivery() {
     return (
       <div style={{ background: 'rgba(16, 185, 129, 0.1)', border: '1.5px solid rgba(16, 185, 129, 0.45)', borderRadius: '14px', padding: '1.5rem', marginBottom: '2rem', textAlign: 'left' }}>
         <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#34D399', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.4rem' }}>
-          Payment Verified &bull; ${sessionDetails?.amountPaid || '99.00'} Paid
+          Payment Verified &bull; ${sessionDetails?.amountPaid || '49.00'} Paid
         </div>
         <p style={{ fontSize: '0.88rem', color: '#E2E8F0', margin: 0, lineHeight: 1.55 }}>
-          Thank you, <strong>{sessionDetails?.clientName || 'Valued Buyer'}</strong>. Our Certified Master Inspector desk has received your report submission for <strong>{sessionDetails?.propertyAddress || 'your property'}</strong> and started your guaranteed 4-hour evaluation delivery clock.
+          Thank you, <strong>{sessionDetails?.clientName || 'Valued Buyer'}</strong>. Your payment for <strong>{sessionDetails?.propertyAddress || 'your property'}</strong> is confirmed. If you opened this link on a different device than the one you uploaded your report on, re-upload your PDF on the calculator or reply to your confirmation email and we&apos;ll help right away.
         </p>
       </div>
     );
@@ -94,8 +95,10 @@ export default function InstantAuditDelivery() {
   };
 
   const handleDownload = async (format) => {
+    const isPdf = format === 'pdf';
     const isCsv = format === 'csv';
-    if (isCsv) setExportingCsv(true);
+    if (isPdf) setExportingPdf(true);
+    else if (isCsv) setExportingCsv(true);
     else setExportingTxt(true);
 
     try {
@@ -109,7 +112,7 @@ export default function InstantAuditDelivery() {
       const url = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `Foresight_Due_Diligence_${format.toUpperCase()}_${new Date().toISOString().split('T')[0]}.${format}`;
+      a.download = `Foresight_Repair_Cost_Exhibit_${new Date().toISOString().split('T')[0]}.${format}`;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -117,7 +120,8 @@ export default function InstantAuditDelivery() {
     } catch {
       alert('Unable to generate file export. Please try printing or copying the stipulation directly.');
     } finally {
-      if (isCsv) setExportingCsv(false);
+      if (isPdf) setExportingPdf(false);
+      else if (isCsv) setExportingCsv(false);
       else setExportingTxt(false);
     }
   };
@@ -128,7 +132,7 @@ export default function InstantAuditDelivery() {
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
           <span style={{ display: 'inline-block', width: '10px', height: '10px', borderRadius: '50%', background: '#10B981' }} />
           <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#D4AF37', textTransform: 'uppercase', letterSpacing: '0.06em', fontFamily: 'monospace' }}>
-            Payment Verified (${sessionDetails?.amountPaid || '99.00'}) &bull; Instant Fulfillment Ready
+            Payment Verified (${sessionDetails?.amountPaid || '49.00'}) &bull; Instant Downloads Ready
           </span>
         </div>
         <span style={{ fontSize: '0.75rem', color: '#94A3B8' }}>
@@ -191,14 +195,14 @@ export default function InstantAuditDelivery() {
       )}
 
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
+        <button type="button" onClick={() => handleDownload('pdf')} disabled={exportingPdf} style={{ padding: '10px 18px', borderRadius: '8px', background: 'linear-gradient(135deg, #D4AF37 0%, #B89628 100%)', border: 'none', color: '#0F172A', fontWeight: 900, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}>
+          {exportingPdf ? 'Generating PDF...' : 'Download Branded PDF Exhibit'}
+        </button>
         <button type="button" onClick={() => handleDownload('csv')} disabled={exportingCsv} style={{ padding: '10px 16px', borderRadius: '8px', background: 'rgba(16, 185, 129, 0.15)', border: '1px solid #10B981', color: '#34D399', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}>
           {exportingCsv ? 'Generating CSV...' : 'Download CSV Worksheet'}
         </button>
         <button type="button" onClick={() => handleDownload('txt')} disabled={exportingTxt} style={{ padding: '10px 16px', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.15)', border: '1px solid #38BDF8', color: '#38BDF8', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '6px' }}>
-          {exportingTxt ? 'Generating TXT...' : 'Download TXT Dossier'}
-        </button>
-        <button type="button" onClick={() => window.print()} style={{ padding: '10px 16px', borderRadius: '8px', background: 'rgba(255, 255, 255, 0.1)', border: '1px solid rgba(255, 255, 255, 0.25)', color: '#FFFFFF', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}>
-          Print / Save PDF
+          {exportingTxt ? 'Generating TXT...' : 'Download TXT Summary'}
         </button>
       </div>
     </div>

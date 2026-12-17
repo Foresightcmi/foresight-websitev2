@@ -34,7 +34,7 @@ export async function GET(req) {
     return NextResponse.json({
       paid: isPaid,
       sessionId: session.id,
-      amountPaid: ((session.amount_total || 9900) / 100).toFixed(2),
+      amountPaid: ((session.amount_total || 4900) / 100).toFixed(2),
       clientName: metadata.client_name || session.customer_details?.name || 'Valued Client',
       clientEmail: session.customer_email || metadata.client_email || session.customer_details?.email || '',
       propertyAddress: metadata.property_address || '',
