@@ -359,5 +359,55 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_JCK-BLDR-26-0394.html",
     "type": "permit_homeowner",
     "timestamp": "2026-12-06T22:12:11.093Z"
+  },
+  {
+    "leadId": "ext_DKB-3011923",
+    "name": "YASHWANT K KARRY",
+    "address": "380 GLENDALE RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "yashkarry@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3011923.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-17T19:22:35.380Z"
+  },
+  {
+    "leadId": "ext_DKB-3066302",
+    "name": "HOWARD   BROWN",
+    "address": "3861 ROCKEY VALLEY DR, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "suntrus52@yahoo.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3066302.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-17T19:22:39.299Z"
+  },
+  {
+    "leadId": "ext_DKB-3078196",
+    "name": "Shiwanda Dean",
+    "address": "4173 CEDAR COMMONS WAY, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "sdean@completepermitting.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3078196.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-17T19:22:43.199Z"
+  },
+  {
+    "leadId": "ext_DKB-3088184",
+    "name": "Shiwanda Dean",
+    "address": "2033 CEDAR GROVE RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "sdean@completepermitting.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3088184.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-17T19:22:47.047Z"
+  },
+  {
+    "leadId": "ext_DKB-3088112",
+    "name": "Shiwanda Dean",
+    "address": "4221 CEDAR COMMONS WAY, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "sdean@completepermitting.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3088112.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-17T19:22:50.957Z"
   }
 ]
