@@ -486,7 +486,6 @@
     "in_cooldown": false
   },
   {
-<<<<<<< Updated upstream
     "id": "fmls_pending_17841c0b24",
     "listing_ref": "LIST_AGENT::team@southernreo.com::2608 barge road sw",
     "mlsFeed": "FMLS",
@@ -514,8 +513,6 @@
     "in_cooldown": false
   },
   {
-=======
->>>>>>> Stashed changes
     "id": "fmls_pending_eef292a319",
     "listing_ref": "LIST_AGENT::taya@tayadarling.com::3662 tulip drive",
     "mlsFeed": "FMLS",
