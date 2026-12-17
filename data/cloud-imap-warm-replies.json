@@ -61,9 +61,30 @@
     "kkuhn@elitemga.com|Re: Need Assistance with filing a claim for condo",
     "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 276 - White",
     "ylevettawhite@gmail.com|Re: Fw: Approved - Private Home Inspection - HP 276 - White",
-    "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 282 - White"
+    "rae.remer@lennar.com|Re: Approved - Private Home Inspection - HP 282 - White",
+    "support@homegauge.com|Post Repair Re-Inspection Report for 3286 Morris Hills Dr Viewed",
+    "ltgates2012@gmail.com|Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT",
+    "adam@katama.co|RE: A one-page punch-list handout for your new-construction clients"
   ],
   "recentReplies": [
+    {
+      "email": "adam@katama.co",
+      "subject": "RE: A one-page punch-list handout for your new-construction clients",
+      "snippet": "> Subject: RE: A one-page punch-list handout for your new-construction clients Message-ID: <DS0PR06MB920547C2D4AEECB7E5D5141DC25D2@DS0PR06MB9205.namprd06.prod.outlook.com> )",
+      "detectedAt": "2026-12-17T18:28:19.406Z"
+    },
+    {
+      "email": "ltgates2012@gmail.com",
+      "subject": "Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT",
+      "snippet": "ID: <CAGhYXGNp_T+ATvCY_73ZCb0NhFMRh-tpDw07vfpLMwUeUn8O=A@mail.gmail.com> Subject: Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT HOME INSPECTIONS, LLC )",
+      "detectedAt": "2026-12-17T18:28:19.363Z"
+    },
+    {
+      "email": "support@homegauge.com",
+      "subject": "Post Repair Re-Inspection Report for 3286 Morris Hills Dr Viewed",
+      "snippet": "auge.com> Message-ID: <951766862.191811797481905432.JavaMail.appuser@classic-web-76647bd68-9jxcc> Subject: Post Repair Re-Inspection Report for 3286 Morris Hills Dr Viewed )",
+      "detectedAt": "2026-12-17T18:28:19.274Z"
+    },
     {
       "email": "rae.remer@lennar.com",
       "subject": "Re: Approved - Private Home Inspection - HP 282 - White",
@@ -345,24 +366,6 @@
       "subject": "Re: 11-month warranty inspection quote, 1074 Fleming St SE, Smyrna",
       "snippet": "eck@gmail.com> Message-ID: <CABF45j4kByeum97pAsT+NTbKxoOtFNMaifZt5eLcfcvKVxihnQ@mail.gmail.com> Subject: Re: 11-month warranty inspection quote, 1074 Fleming St SE, Smyrna )",
       "detectedAt": "2026-11-21T04:00:08.607Z"
-    },
-    {
-      "email": "fmann@tratonhomes.com",
-      "subject": "Re: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW, GA",
-      "snippet": "ect: Re: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW, GA 30144 Message-ID: <DM4PR18MB4269E449F402682ACDD023C9B17B2@DM4PR18MB4269.namprd18.prod.outlook.com> )",
-      "detectedAt": "2026-11-21T04:00:08.576Z"
-    },
-    {
-      "email": "radon@cutcliffradonservices.com",
-      "subject": "Re: radon test - Christopher Boykin - 1955 Deco Dr Kennesaw",
-      "snippet": "ices.com> Subject: Re: radon test - Christopher Boykin - 1955 Deco Dr Kennesaw Message-ID: <BYAPR14MB287220D021FCAE274B32D51CBF7B2@BYAPR14MB2872.namprd14.prod.outlook.com> )",
-      "detectedAt": "2026-11-21T04:00:08.437Z"
-    },
-    {
-      "email": "fmann@tratonhomes.com",
-      "subject": "RE: FW: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW,",
-      "snippet": "RE: FW: HOME INSPECTOR CREDENTIALS: 1955 DECO DR (LOT 27) KENNESAW, GA 30144 Message-ID: <DM4PR18MB426938AF50E79C49713CE314B17C2@DM4PR18MB4269.namprd18.prod.outlook.com> )",
-      "detectedAt": "2026-11-16T22:55:25.120Z"
     }
   ]
 }
