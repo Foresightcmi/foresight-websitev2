@@ -1182,5 +1182,45 @@
     "messageId": "<7b892b48-844b-28aa-d001-82d40abe19bc@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869229.html",
     "sentAt": "2026-12-17T18:57:33.708Z"
+  },
+  {
+    "recordId": "NC-7826751",
+    "address": "450 Thunder Road, Buford, GA 30518",
+    "recipient": "cindy@hillwoodrealty.com",
+    "messageId": "<a5c6f8c1-661b-c91e-938e-5c0678ff4767@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7826751.html",
+    "sentAt": "2026-12-17T20:39:13.212Z"
+  },
+  {
+    "recordId": "NC-7836720",
+    "address": "3127 Abelia Drive, Buford, GA 30519",
+    "recipient": "bashworth@slategrouprealty.com",
+    "messageId": "<d9c7a145-0bf9-cf4e-77a6-d3adf68eecef@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7836720.html",
+    "sentAt": "2026-12-17T20:39:33.475Z"
+  },
+  {
+    "recordId": "NC-7831794",
+    "address": "6222 Bridgewood Drive, Buford, GA 30518",
+    "recipient": "mcintron@kw.com",
+    "messageId": "<d7269f39-dfb0-852c-0c05-f1b065fa573a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7831794.html",
+    "sentAt": "2026-12-17T20:39:54.542Z"
+  },
+  {
+    "recordId": "NC-7837489",
+    "address": "3267 N Bogan Road, Buford, GA 30519",
+    "recipient": "bretmuetz@gmail.com",
+    "messageId": "<014eba41-d6c2-9739-7722-ae066242e046@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7837489.html",
+    "sentAt": "2026-12-17T20:40:14.793Z"
+  },
+  {
+    "recordId": "NC-7822481",
+    "address": "2722 Talley Lane, Buford, GA 30519",
+    "recipient": "cyrena@sunrealtyga.com",
+    "messageId": "<72056cb0-b357-bf52-edd8-2bbc5ab3b51f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7822481.html",
+    "sentAt": "2026-12-17T20:40:35.341Z"
   }
 ]
