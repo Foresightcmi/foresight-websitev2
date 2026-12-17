@@ -89,6 +89,9 @@ export async function POST(req) {
       mode: 'payment',
       customer_email: email || undefined,
       client_reference_id: `EVAL-${Date.now()}`,
+      payment_intent_data: {
+        statement_descriptor: 'FORESIGHT INSPECT',
+      },
       metadata: {
         client_name: String(name).slice(0, 450),
         client_email: String(email).slice(0, 450),
