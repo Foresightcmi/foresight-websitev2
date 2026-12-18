@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">8</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">3</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (8)</option>
+          <option value="ALL">📍 All Cities (3)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_8515bb34c0","role":"BUYER_AGENT","name":"Grant Spencer","first":"Grant","phone":"(770) 634-8967","clean_phone":"7706348967","brokerage":"Keller Williams Realty Atlanta Partners","city":"Bishop","quadrant":"EAST","mlsFeed":"FMLS","address":"5921 Bostwick Highway","price":"$550,000","raw_price":550000,"date":"2026-12-17"},{"id":"fmls_pending_7d08052abc","role":"BUYER_AGENT","name":"Shay Loprinzo","first":"Shay","phone":"(954) 560-3374","clean_phone":"9545603374","brokerage":"Keller Williams Lanier Partners","city":"Gainesville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"3769 Cresswind Parkway SW","price":"$529,900","raw_price":529900,"date":"2026-12-16"},{"id":"fmls_pending_fcf96d59ec","role":"LIST_AGENT","name":"Matthew Booth","first":"Matthew","phone":"(239) 989-2819","clean_phone":"2399892819","brokerage":"Coldwell Banker Realty","city":"Sandy Springs","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"6810 Sunny Brook Lane","price":"$575,000","raw_price":575000,"date":"2026-12-16"},{"id":"fmls_pending_99ffb83949","role":"LIST_AGENT","name":"Hsanni Henry","first":"Hsanni","phone":"(470) 222-6092","clean_phone":"4702226092","brokerage":"Coldwell Banker Realty","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"120 Ralph Mcgill Boulevard NE 903","price":"$159,000","raw_price":159000,"date":"2026-12-16"},{"id":"fmls_pending_f27acec9b7","role":"BUYER_AGENT","name":"JEFF MORABITO","first":"JEFF","phone":"(404) 606-3595","clean_phone":"4046063595","brokerage":"Keller Williams Buckhead","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"5498 Marbut Forest Court","price":"$199,000","raw_price":199000,"date":"2026-12-17"},{"id":"fmls_pending_769c6a2ba0","role":"LIST_AGENT","name":"Gene Bramblett","first":"Gene","phone":"(404) 939-2162","clean_phone":"4049392162","brokerage":"Keller Williams Realty Atl Perimeter","city":"Gainesville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"3769 Cresswind Parkway SW","price":"$529,900","raw_price":529900,"date":"2026-12-16"},{"id":"fmls_pending_5ff72acbd3","role":"BUYER_AGENT","name":"Tracy McGuire","first":"Tracy","phone":"(678) 410-1013","clean_phone":"6784101013","brokerage":"NorthGroup Real Estate","city":"Decatur","quadrant":"EAST","mlsFeed":"FMLS","address":"3447 Jackson Drive","price":"$184,900","raw_price":184900,"date":"2026-12-17"},{"id":"fmls_pending_d444c090ad","role":"LIST_AGENT","name":"Sam Elliott","first":"Sam","phone":"(943) 291-0265","clean_phone":"9432910265","brokerage":"Nationalrei, LLC","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"5498 Marbut Forest Court","price":"$199,000","raw_price":199000,"date":"2026-12-17"}];
+    const underContractFilers = [{"id":"fmls_pending_c9c620c56b","role":"BUYER_AGENT","name":"BERNARD WILSON","first":"BERNARD","phone":"(404) 957-1949","clean_phone":"4049571949","brokerage":"Fathom Realty GA, LLC.","city":"Stone Mountain","quadrant":"EAST","mlsFeed":"FMLS","address":"844 Chapman Circle","price":"$186,000","raw_price":186000,"date":"2026-12-17"},{"id":"fmls_pending_5ff72acbd3","role":"BUYER_AGENT","name":"Tracy McGuire","first":"Tracy","phone":"(678) 410-1013","clean_phone":"6784101013","brokerage":"NorthGroup Real Estate","city":"Decatur","quadrant":"EAST","mlsFeed":"FMLS","address":"3447 Jackson Drive","price":"$184,900","raw_price":184900,"date":"2026-12-17"},{"id":"fmls_pending_d444c090ad","role":"LIST_AGENT","name":"Sam Elliott","first":"Sam","phone":"(943) 291-0265","clean_phone":"9432910265","brokerage":"Nationalrei, LLC","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"5498 Marbut Forest Court","price":"$199,000","raw_price":199000,"date":"2026-12-17"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
