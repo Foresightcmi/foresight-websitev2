@@ -430,5 +430,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/commercial-property-inspection/cumming"
+  },
+  {
+    "postId": 19,
+    "title": "Lilburn, GA Home Inspections — Two-Inspector Due Diligence",
+    "publishedAt": "2026-12-18T20:44:36.891Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/lilburn"
   }
 ]
