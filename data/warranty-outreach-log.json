@@ -409,5 +409,55 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3088112.html",
     "type": "permit_homeowner",
     "timestamp": "2026-12-17T19:22:50.957Z"
+  },
+  {
+    "leadId": "ext_DKB-3097129",
+    "name": "DENNIS MCCONNELL",
+    "address": "2155 James ALY, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "dennis@healthyhouseofgeorgia.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3097129.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-18T19:20:15.014Z"
+  },
+  {
+    "leadId": "ext_DKB-3102162",
+    "name": "DEXTER MORTON",
+    "address": "6449 REBECCA LOU LN, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "DEX630@YMAIL.COM",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3102162.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-18T19:20:19.964Z"
+  },
+  {
+    "leadId": "ext_DKB-3114390",
+    "name": "ABRAHAM A NADOFF",
+    "address": "1360 HOLLY LN, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "abinadoff@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3114390.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-18T19:20:23.936Z"
+  },
+  {
+    "leadId": "ext_DKB-3115569",
+    "name": "Brandon Floyd",
+    "address": "2579 Wood Trail LN, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "brandoncfloyd@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3115569.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-18T19:20:27.912Z"
+  },
+  {
+    "leadId": "ext_DKB-3129364",
+    "name": "TINA HAYES",
+    "address": "502 S RAYS RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "tinahayesca@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3129364.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-18T19:20:32.163Z"
   }
 ]
