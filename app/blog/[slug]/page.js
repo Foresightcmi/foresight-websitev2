@@ -290,8 +290,13 @@ export default async function BlogPost({ params }) {
           </div>
 
           {/* Article excerpt for search engines & AI speakable grounding */}
-          <p id="aeo-direct-answer" className="article-excerpt" style={{ fontSize: '1.15rem', color: 'var(--color-gray-dark)', fontStyle: 'italic', marginBottom: '2rem', lineHeight: 1.7, borderLeft: '4px solid var(--color-red)', paddingLeft: '1.25rem', background: '#f8fafc', padding: '1rem 1.25rem', borderRadius: 'var(--radius-sm)' }}>
+          <p id="aeo-direct-answer" className="article-excerpt" style={{ fontSize: '1.15rem', color: 'var(--color-gray-dark)', fontStyle: 'italic', marginBottom: '1rem', lineHeight: 1.7, borderLeft: '4px solid var(--color-red)', paddingLeft: '1.25rem', background: '#f8fafc', padding: '1rem 1.25rem', borderRadius: 'var(--radius-sm)' }}>
             {summaryText}
+          </p>
+          <p style={{ marginBottom: '2rem', fontSize: '0.98rem', fontWeight: 700 }}>
+            <Link href="/quote" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>
+              Get an Instant Metro Atlanta Inspection Quote &rarr;
+            </Link>
           </p>
           
           {post.tldr && post.tldr.length > 0 && (

@@ -328,7 +328,7 @@ export default function ReviewClient() {
                       transition: 'all 0.15s'
                     }}
                   >
-                    Today's Inspection
+                    Today&apos;s Inspection
                   </button>
                 </div>
               </div>
@@ -551,8 +551,8 @@ export default function ReviewClient() {
         {/* Google Preferred Source Integration */}
         <div style={{ textAlign: 'left' }}>
           <GooglePreferredSource 
-            customTitle="Make Foresight a Preferred Source on Google AI"
-            customText="Already left a review? Set Foresight as a preferred source in Google so our seasonal maintenance reminders and Metro Atlanta repair guides show up first when you search."
+            customTitle="Add Foresight to Your Google Favorites"
+            customText="Already left a review? Add Foresight to your Google Favorites so our seasonal maintenance reminders and Metro Atlanta repair guides show up first when you search."
           />
         </div>
       </div>

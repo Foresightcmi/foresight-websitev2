@@ -154,10 +154,7 @@ export default function RepairCreditCalculatorPage() {
             Trying to price inspection defects before your Georgia due-diligence clock runs out? Foresight Home Inspections, LLC breaks down typical Metro Atlanta repair ranges ($1,250 to $14,200+ across roof, HVAC, plumbing, electrical, and structure) so you and your Realtor can negotiate fair closing credits.
           </p>
 
-          <GooglePreferredSource
-            heading="Why Georgia Homebuyers Choose Cash Closing Credits Over Seller Repairs"
-            summary="When sellers agree to fix items before closing, they often pick the lowest-cost handyman to protect their net proceeds. Asking for a closing credit instead lets you hire licensed local trades after closing, keep the warranties in your name, and skip last-minute repair disputes."
-          />
+          <GooglePreferredSource />
         </section>
 
         {/* The Core Interactive Calculator Engine */}

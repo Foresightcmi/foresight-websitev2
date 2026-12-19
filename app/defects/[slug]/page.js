@@ -229,8 +229,38 @@ export default async function DefectPage({ params }) {
           </p>
 
           {isNotOffered ? (
-            <div style={{ maxWidth: '720px', margin: '0 auto', background: 'rgba(251, 191, 36, 0.14)', border: '1px solid rgba(251, 191, 36, 0.5)', borderRadius: 'var(--radius-md)', padding: '1rem 1.25rem', color: '#FEF3C7', fontSize: '0.98rem', lineHeight: 1.6 }}>
-              <strong>Service Scope Notice:</strong> Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. This guide is for Georgia buyer education only. Hire a certified EIFS specialist for dedicated stucco moisture testing.
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', alignItems: 'center' }}>
+              <div style={{ maxWidth: '720px', margin: '0 auto', background: 'rgba(251, 191, 36, 0.14)', border: '1px solid rgba(251, 191, 36, 0.5)', borderRadius: 'var(--radius-md)', padding: '1rem 1.25rem', color: '#FEF3C7', fontSize: '0.98rem', lineHeight: 1.6 }}>
+                <strong>Service Scope Notice:</strong> Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. This guide is for Georgia buyer education only. Hire a certified EIFS specialist for dedicated stucco moisture testing.
+              </div>
+              <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+                <Link
+                  href="/quote"
+                  className="btn btn-primary"
+                  style={{
+                    padding: '0.875rem 2rem',
+                    fontSize: '1.05rem',
+                    fontWeight: 700,
+                    boxShadow: '0 4px 14px rgba(220, 38, 38, 0.4)'
+                  }}
+                >
+                  Get General Home Inspection Quote
+                </Link>
+                <a
+                  href="tel:6784802110"
+                  className="btn btn-outline"
+                  style={{
+                    padding: '0.875rem 2rem',
+                    fontSize: '1.05rem',
+                    fontWeight: 600,
+                    borderColor: 'rgba(255,255,255,0.4)',
+                    color: '#ffffff'
+                  }}
+                  data-call-source={`defect_${defect.slug}`}
+                >
+                  Call Inspector: (678) 480-2110
+                </a>
+              </div>
             </div>
           ) : (
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -248,6 +278,19 @@ export default async function DefectPage({ params }) {
               >
                 Schedule {defect.badge || 'Defect'} Inspection
               </a>
+              <Link
+                href="/quote"
+                className="btn btn-outline"
+                style={{
+                  padding: '0.875rem 2rem',
+                  fontSize: '1.05rem',
+                  fontWeight: 600,
+                  borderColor: 'rgba(255,255,255,0.4)',
+                  color: '#ffffff'
+                }}
+              >
+                Get Instant Quote
+              </Link>
               <a
                 href="tel:6784802110"
                 className="btn btn-outline"

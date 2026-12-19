@@ -247,7 +247,7 @@ export default function DueDiligencePage() {
                   <div>
                     <h3 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 0.35rem' }}>Day 3 Evening: Same-Day Report &amp; Repair List Builder</h3>
                     <p style={{ margin: 0, color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6 }}>
-                      You receive your digital report with prioritized defects, repair estimates, and 1-click clause generation for your agent's GAR amendment.
+                      You receive your digital report with prioritized defects, repair estimates, and 1-click clause generation for your agent&apos;s GAR amendment.
                     </p>
                   </div>
                 </div>
@@ -318,8 +318,8 @@ export default function DueDiligencePage() {
 
           <div style={{ marginTop: '3rem' }}>
             <GooglePreferredSource 
-              customTitle="Make Foresight a Preferred Source on Google AI"
-              customText="Want Georgia due-diligence guides, repair cost ranges, and inspection timelines when you search? Set Foresight as a preferred source in Google so our Certified Master Inspector guides show up first."
+              customTitle="Add Foresight to Your Google Favorites"
+              customText="Want Georgia due-diligence guides, repair cost ranges, and inspection timelines when you search? Add Foresight to your Google Favorites so our Certified Master Inspector guides show up first."
             />
           </div>
         </div>

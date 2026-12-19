@@ -545,8 +545,8 @@ export default function ListOf3Page() {
           </div>
 
           <GooglePreferredSource
-            customTitle="Prefer Foresight in Your Google AI Search Results"
-            customText="Make Foresight Home Inspections a preferred source on Google to keep our Metro Atlanta Certified Master Inspector scorecards, repair credit tools, and Georgia Due Diligence guides at the top of your search."
+            customTitle="Add Foresight to Your Google Favorites"
+            customText="Add Foresight Home Inspections to your Google Favorites to keep our Metro Atlanta Certified Master Inspector scorecards, repair credit tools, and Georgia Due Diligence guides at the top of your search."
           />
         </div>
       </section>

@@ -16,7 +16,7 @@ export default function GooglePreferredSource({
       window.PREFERRED_SOURCE = window.PREFERRED_SOURCE || [];
       window.PREFERRED_SOURCE.push(function(preferredSource) {
         try {
-          preferredSource.init({ theme: 'light', lang: 'en' });
+          preferredSource.init({ theme: 'light', lang: 'en', label: 'source' });
           preferredSourceRef.current = preferredSource;
         } catch {
           // Fallback gracefully
@@ -65,7 +65,7 @@ export default function GooglePreferredSource({
             <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 10.03 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
             <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
           </svg>
-          Add Foresight as Preferred Source on Google
+          Add Foresight to Favorites on Google
         </a>
       </div>
     );
@@ -113,14 +113,14 @@ export default function GooglePreferredSource({
         }}>
           {customText || (
             <>
-              Save Foresight Home Inspections to your <strong>Google Search Favorites &amp; Preferred Sources</strong>. That way, our local guides and checklists show up first when you look up Atlanta home inspections, builder warranties, or Georgia due diligence.
+              Save Foresight Home Inspections to your <strong>Google Search Favorites</strong>. That way, our local guides and checklists show up first when you look up Atlanta home inspections, builder warranties, or Georgia due diligence.
             </>
           )}
         </p>
 
         <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
           {/* Google official interactive embed container */}
-          <div google-add-preferred-source-btn="" data-theme="light"></div>
+          <div google-favorites-btn="" data-theme="light" data-label="source"></div>
 
           {/* Direct 1-click fallback linking to Google Source Preferences */}
           <a
@@ -146,7 +146,7 @@ export default function GooglePreferredSource({
             <svg width="18" height="18" viewBox="0 0 24 24">
               <path fill="#ffffff" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8l4-4 4 4h-3v4h-2zm-6-5c0-3.86 3.14-7 7-7s7 3.14 7 7-3.14 7-7 7-7-3.14-7-7z"/>
             </svg>
-            Follow on Google Search &amp; AI
+            Add to Google Favorites
           </a>
         </div>
       </div>
