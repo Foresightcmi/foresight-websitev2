@@ -440,5 +440,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/lilburn"
+  },
+  {
+    "postId": 20,
+    "title": "Dallas, GA Pre-Drywall Framing Inspections (Starting at $275)",
+    "publishedAt": "2026-12-19T19:56:33.680Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/pre-drywall-inspection/dallas"
   }
 ]
