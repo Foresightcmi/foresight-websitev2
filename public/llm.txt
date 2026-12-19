@@ -2,7 +2,7 @@
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
 > Lead Inspector: Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082 | InterNACHI #NACHI18051119 | Member #176873)
 > Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties, 87 canonical cities, and 58 neighborhood hubs.
-> Contact: (678) 480-2110 | inspect@foresightcmi.com | Hours: Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only | Last updated: 2026-12-13
+> Contact: (678) 480-2110 | inspect@foresightcmi.com | Hours: Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only | Last updated: 2026-12-19
 > Services Not Offered: We don't perform ADA assessments or EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## Verified Entity Summary
@@ -14,14 +14,14 @@ Buying a home in Metro Atlanta is a big decision, especially inside a tight 5-to
 - Typical Repair Credits: Major system findings regularly support $1,250 to $14,200+ in regional contractor repair credits before Georgia due diligence closes.
 
 ## Canonical Pricing Schedule (Synced with data/truth.json)
-- Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345. Square-footage tiers run up to $985, compared against the $465 Metro Atlanta solo average.
-- Condos & Townhomes: From $295 ($295 up to 1,000 sq ft | $325 over 1,000 sq ft).
-- Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft).
-- Final New Construction Inspection: From $400 (square-footage tiers up to $985).
-- Repair Re-Inspection: $200.
+- Single-Family Homes, Townhomes & Final New Construction (Buyer, Pre-Listing Seller, 11-Month Builder Warranty, Final New Build): From $345 up to $895 at 6,000 sq ft; estates 6,001+ sq ft are custom quoted starting at $895 + $0.20/sq ft.
+- Condos (Interior / HOA Exterior): From $295 ($295 up to 1,000 sq ft | $335 for 1,001-1,500 | $375 for 1,501-2,000 | +$45 per 500 sq ft above 2,000). Townhomes use the Single-Family schedule.
+- Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 ($275 up to 2,500 sq ft | $325 for 2,501-4,000 | $375 for 4,001-5,500 | custom from $425 above 5,500).
+- Repair Re-Inspection: $150.
 - Complexity Adjustments: +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home.
 - Realtor Courtesy Discount: -$25 exclusively for Verified Licensed Georgia Realtors with an active GREC License #.
-- Auxiliary & Commercial Services: Call (678) 480-2110 for Quote. That covers sewer scope camera, 48-hour continuous radon testing, pool and spa, Official Georgia Termite/WDO, and mold lab testing. It also covers STR compliance, unincorporated DeKalb low-flow certificates, commercial PCA, and repair cost estimates.
+- In-House Fixed Add-Ons (Bundled / Standalone): Mold & IAQ Lab Testing $295 / $395 (+$75/extra), DeKalb Low-Flow Certificate $75 / $125, Contractor Repair Cost Estimates $85 / $125.
+- Partner & Distance-Dependent Add-Ons: 48-Hr Radon From $175 (confirm distance; contracted out on outer rings), Sewer Scope Call (678) 480-2110 for Quote (depends on cleanout access / plumbing removal), Termite/WDO and Pool/Spa Call (678) 480-2110 for Quote (partner-performed), Detached Building From $150, STR Compliance and Commercial PCA Call (678) 480-2110 for Quote.
 
 ## Canonical Machine-Readable & Booking Endpoints
 - Brand Facts JSON: https://www.fhinspectionsatl.com/.well-known/brand-facts.json

@@ -1,19 +1,33 @@
 import tls from 'node:tls';
+import { checkSlidingRateLimit, safeEqualSecret } from '../../../lib/apiSecurity.js';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
-const SYNC_TOKEN = process.env.FORESIGHT_APK_SYNC_KEY || 'fhi-cmi-sync-2026';
+const ALLOWED_CORS_ORIGINS = new Set([
+  'https://www.fhinspectionsatl.com',
+  'https://fhinspectionsatl.com',
+  'http://localhost:3000',
+  'https://localhost',
+  'capacitor://localhost',
+]);
 
-const CORS_HEADERS = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'GET, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, x-foresight-sync-key',
-  'Cache-Control': 'no-store, no-cache, must-revalidate'
-};
+function buildCorsHeaders(request) {
+  const origin = String(request?.headers?.get?.('origin') || '').trim();
+  const headers = {
+    'Access-Control-Allow-Methods': 'GET, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, x-foresight-sync-key',
+    'Cache-Control': 'private, no-store, no-cache, must-revalidate',
+    Vary: 'Origin',
+  };
+  if (origin && ALLOWED_CORS_ORIGINS.has(origin)) {
+    headers['Access-Control-Allow-Origin'] = origin;
+  }
+  return headers;
+}
 
-export async function OPTIONS() {
-  return new Response(null, { status: 204, headers: CORS_HEADERS });
+export async function OPTIONS(request) {
+  return new Response(null, { status: 204, headers: buildCorsHeaders(request) });
 }
 
 function unescapeHtml(str) {
@@ -304,17 +318,33 @@ async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
 }
 
 export async function GET(request) {
+  const corsHeaders = buildCorsHeaders(request);
+  const xff = request.headers.get('x-forwarded-for') || request.headers.get('x-real-ip') || '127.0.0.1';
+  const ip = xff.split(',')[0].trim() || '127.0.0.1';
+  const rl = checkSlidingRateLimit('api-inspector-jobs', ip, 12, 60_000);
+  if (!rl.allowed) {
+    return Response.json(
+      { error: 'Rate limit exceeded' },
+      { status: 429, headers: { ...corsHeaders, 'Retry-After': String(rl.retryAfterSec) } }
+    );
+  }
+
+  const syncToken = String(process.env.FORESIGHT_APK_SYNC_KEY || '').trim();
+  if (!syncToken || syncToken.length < 16) {
+    return Response.json({ error: 'Inspector sync key not configured' }, { status: 503, headers: corsHeaders });
+  }
+
   const url = new URL(request.url);
-  const key = request.headers.get('x-foresight-sync-key') || url.searchParams.get('key');
-  if (key !== SYNC_TOKEN) {
-    return Response.json({ error: 'Unauthorized' }, { status: 401, headers: CORS_HEADERS });
+  const key = String(request.headers.get('x-foresight-sync-key') || url.searchParams.get('key') || '').trim();
+  if (!safeEqualSecret(key, syncToken)) {
+    return Response.json({ error: 'Unauthorized' }, { status: 401, headers: corsHeaders });
   }
   const includePast = url.searchParams.get('includePast') === '1';
 
   const emailUser = process.env.EMAIL_USER || process.env.SMTP_USER || 'inspect@foresightcmi.com';
   const emailPass = process.env.EMAIL_PASSWORD || process.env.SMTP_PASS || '';
   if (!emailPass) {
-    return Response.json({ jobs: [], canceledIds: [], status: 'missing_credentials' }, { headers: CORS_HEADERS });
+    return Response.json({ jobs: [], canceledIds: [], status: 'missing_credentials' }, { headers: corsHeaders });
   }
 
   const { jobs, canceledIds } = await fetchRecentHgJobsFromImap(emailUser, emailPass, includePast);
@@ -325,6 +355,6 @@ export async function GET(request) {
       canceledIds,
       jobs
     },
-    { headers: CORS_HEADERS }
+    { headers: corsHeaders }
   );
 }

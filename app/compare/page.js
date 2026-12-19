@@ -62,7 +62,7 @@ export default function CompareHubPage() {
           "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
           "telephone": "+1-678-480-2110",
           "url": SITE_URL,
-          "priceRange": "$295 - $985",
+          "priceRange": "$295 - $895+",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "1816 South Deshon Road",
@@ -205,7 +205,7 @@ export default function CompareHubPage() {
                     Up to $35,000 ($10K Elite Master Warranty + $25K Honor Guarantee)
                   </td>
                   <td style={{ padding: '1.15rem 1rem', color: '#0F172A', fontWeight: 600 }}>
-                    Homes from $345 • Condos from $295 • Pre-Drywall from $275 / New Construction from $400 • Auxiliary Services: Call (678) 480-2110 for Quote
+                    Homes from $345 • Condos from $295 • Pre-Drywall from $275 / New Construction from $345 • Auxiliary Services: Call (678) 480-2110 for Quote
                   </td>
                 </tr>
                 <tr style={{ background: '#FFFFFF', borderBottom: '1px solid #E2E8F0' }}>

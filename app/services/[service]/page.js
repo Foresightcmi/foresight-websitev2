@@ -136,11 +136,11 @@ const SERVICE_MAP = {
   },
   'new-construction-inspection': {
     name: 'New Construction & Phased Inspection',
-    price: 'From $400',
+    price: 'From $345',
     icon: '06',
     headline: 'Independent Phased & Final New Construction Inspections in Metro Atlanta',
-    metaTitle: 'New Construction Inspection Atlanta GA | From $400',
-    metaDescription: 'Independent new construction & pre-drywall inspections in Metro Atlanta. 2 certified inspectors, thermal scans & builder punch lists. From $400.',
+    metaTitle: 'New Construction Inspection Atlanta GA | From $345',
+    metaDescription: 'Independent new construction & pre-drywall inspections in Metro Atlanta. 2 certified inspectors, thermal scans & builder punch lists. From $345.',
     description: 'Rushed building schedules, subcontractor turnover, and supply chain substitutions mean even custom brand-new homes in Metro Atlanta frequently have major concealed defects. Municipal code inspectors only spend 15 minutes on site. Our independent two-inspector team evaluates every system before final closing.',
     included: [
       'Pre-drywall framing, rough plumbing, electrical and HVAC evaluation',
@@ -196,11 +196,11 @@ const SERVICE_MAP = {
   },
   'mold-testing': {
     name: 'Mold & Indoor Air Quality Testing',
-    price: 'Call for Quote',
+    price: 'From $295',
     icon: '09',
     headline: 'Certified Mold & Indoor Air Quality Lab Testing in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
-    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
+    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. $295 bundled / $395 standalone (+$75/extra sample) with lab report.',
     description: 'Georgia humidity, red clay soil, and vented crawlspaces create prime conditions for hidden mold (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin pairs infrared thermal moisture checks with air-pump spore samples analyzed by an accredited independent lab, with surface swabs or extra rooms available if needed.',
     included: [
       'Full moisture & infrared thermal wall and ceiling scan',
@@ -213,11 +213,11 @@ const SERVICE_MAP = {
   },
   'mold-inspection': {
     name: 'Mold & Indoor Air Quality Testing',
-    price: 'Call for Quote',
+    price: 'From $295',
     icon: '09',
     headline: 'Certified Mold & Indoor Air Quality Lab Testing in Metro Atlanta',
     metaTitle: 'Certified Mold Testing Atlanta GA | Indoor Air Quality Lab',
-    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. Spore trap cassettes, moisture mapping & lab report. Call (678) 480-2110.',
+    metaDescription: 'Certified mold testing & indoor air quality lab analysis in Metro Atlanta. $295 bundled / $395 standalone (+$75/extra sample) with lab report.',
     description: 'Georgia humidity, red clay soil, and vented crawlspaces create prime conditions for hidden mold (including Stachybotrys, Aspergillus, and Penicillium). Certified Master Inspector® Christopher Boykin pairs infrared thermal moisture checks with air-pump spore samples analyzed by an accredited independent lab, with surface swabs or extra rooms available if needed.',
     included: [
       'Full moisture & infrared thermal wall and ceiling scan',
@@ -612,23 +612,23 @@ export default async function ServiceHubPage({ params }) {
             </div>
             <p id="aeo-direct-answer" style={{ fontSize: '0.975rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.85rem 0' }}>
               {canonicalService === 'sewer-scope-inspection' ? (
-                <>Sewer scope pricing is by quote. Call <strong>(678) 480-2110</strong> and we will price it with your home inspection. A 200-foot self-leveling HD fiber-optic camera runs from the cleanout toward the street main, recording roots, cracks, bellies, and breaks with distance markers before closing.</>
+                <>Sewer scope pricing is by quote because it is contracted out and final cost depends on cleanout access and whether plumbing removal is needed. Call <strong>(678) 480-2110</strong> and we will price it with your home inspection. A 200-foot self-leveling HD fiber-optic camera runs from the cleanout toward the street main, recording roots, cracks, bellies, and breaks with distance markers before closing.</>
               ) : canonicalService === 'radon-testing' ? (
-                <>Radon testing is quoted by phone because it depends on the home. Call <strong>(678) 480-2110</strong> for a quote. We place a continuous monitor in the lowest livable level for 48 hours and give you an hourly report. The <a href="https://www.epa.gov/radon" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>EPA</a> and <a href="https://radon.uga.edu/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>UGA Radon Program</a> recommend fixing a home at 4.0 pCi/L or higher.</>
+                <>48-hour continuous radon testing starts <strong>From $175</strong> locally. Call <strong>(678) 480-2110</strong> to confirm distance, since outer-ring Metro Atlanta properties are contracted out. We place a continuous monitor in the lowest livable level for 48 hours and give you an hourly report. The <a href="https://www.epa.gov/radon" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>EPA</a> and <a href="https://radon.uga.edu/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-red)', textDecoration: 'underline' }}>UGA Radon Program</a> recommend fixing a home at 4.0 pCi/L or higher.</>
               ) : canonicalService === 'mold-testing' ? (
-                <>Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call <strong>(678) 480-2110</strong> for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air.</>
+                <>Mold and air quality testing is <strong>$295 bundled</strong> with a home inspection (<strong>$395 standalone</strong>; +$75 per extra sample). Testing includes 1 outdoor control baseline and 2 indoor air samples sent to an accredited lab, which lists the spore types and counts so you can see what is in the air.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
                 <>Commercial property inspections across Fulton, Gwinnett, DeKalb, and all 20 Metro Atlanta counties are quoted by phone at <strong>(678) 480-2110</strong>. Two inspectors review flat roofs by thermal aerial, rooftop HVAC units, 3-phase panels, plumbing, and exterior drainage (we do not perform ADA assessments), with capital reserve tables delivered in 24 to 48 hours.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
-                <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a townhome. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
+                <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house or townhome and <strong>From $295</strong> for a condo. Roof flashing leaks, plumbing drips, HVAC wear, and settling cracks tend to show up in year one, and our two inspectors give you a photo-backed punch list to submit before your one-year warranty expires.</>
               ) : canonicalService === 'pre-drywall-inspection' ? (
-                <>Pre-drywall inspections with Foresight start <strong>From $275</strong>. We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, <strong>From $400</strong>.</>
+                <>Pre-drywall inspections with Foresight start <strong>From $275</strong> (&le;2,500 sq ft: $275; 2,501–4,000: $325; 4,001–5,500: $375; &gt;5,500: custom from $425). We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, <strong>From $345</strong>.</>
               ) : canonicalService === 'new-construction-inspection' ? (
-                <>A final new construction inspection with Foresight starts <strong>From $400</strong>. County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list.</>
+                <>A final new construction inspection with Foresight starts <strong>From $345</strong>, unified with our Single-Family schedule (up to $895 at 6,000 sq ft; estates 6,001+ custom quoted). County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list.</>
               ) : canonicalService === 'pre-listing-inspection' ? (
-                <>A pre-listing inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a condo or townhome. You get the same interactive digital report a buyer&apos;s inspector would write, before your listing goes live. That lets you fix or disclose items on your terms instead of negotiating them under a deadline.</>
+                <>A pre-listing inspection with Foresight starts <strong>From $345</strong> for a house or townhome and <strong>From $295</strong> for a condo. You get the same interactive digital report a buyer&apos;s inspector would write, before your listing goes live. That lets you fix or disclose items on your terms instead of negotiating them under a deadline.</>
               ) : canonicalService === 'buyer-inspection' ? (
-                <>A home inspection with Foresight starts <strong>From $345</strong> for a house and <strong>From $295</strong> for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at <strong>(678) 480-2110</strong>.</>
+                <>A home inspection with Foresight starts <strong>From $345</strong> for a house or townhome and <strong>From $295</strong> for a condo. The price rises with square footage up to $895 at 6,000 sq ft (estates 6,001+ custom quoted). Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. In-house add-ons are Mold/IAQ ($295), DeKalb Low-Flow ($75), and Repair Estimates ($85); Radon (From $175), Sewer Scope, Termite/WDO, and Pool &amp; Spa are quoted by phone at <strong>(678) 480-2110</strong>.</>
               ) : (
                 <>Foresight quotes {serviceData.name.toLowerCase()} by phone at <strong>(678) 480-2110</strong> across 20 Metro Atlanta counties. Led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082), we schedule standalone or bundled alongside full home inspections (<strong>From $345</strong>) with interactive digital reports delivered within 24 hours.</>
               )}

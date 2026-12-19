@@ -1,10 +1,13 @@
 import { NextResponse } from 'next/server';
 import { resolveGeminiLiveModels, DEFAULT_LIVE_FALLBACK_MODELS } from '../../../../lib/gemini-model-resolver.mjs';
+import { enforceApiSecurity } from '../../../../lib/apiSecurity.js';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 export async function POST(req) {
+  const sec = enforceApiSecurity(req, { routeKey: 'api-voice-token', maxRequests: 20, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   const fallbackModel = `models/${DEFAULT_LIVE_FALLBACK_MODELS[0]}`;
   const secondaryModel = `models/${DEFAULT_LIVE_FALLBACK_MODELS[1] || 'gemini-3.8-live'}`;
   try {

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
-const BOOKING_URL = 'https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule';
+const BOOKING_URL = '/quote';
 
 export const metadata = {
   title: { absolute: 'New GA Realtor Inspection Survival Kit | Free Field Guide' },
@@ -49,7 +49,7 @@ const firstDealFaqSchema = {
       name: 'What does a regular inspection include and cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Single-Family homes start From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $400. Every full inspection includes two certified inspectors, calibrated infrared thermal camera scans, 4K aerial roof scans, and $35,000 in combined zero-deductible protection.',
+        text: 'Single-Family homes start From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345. Every full inspection includes two certified inspectors, calibrated infrared thermal camera scans, 4K aerial roof scans, and $35,000 in combined zero-deductible protection.',
       },
     },
     {
@@ -105,7 +105,7 @@ export default function FirstDealPage() {
             <Link href="/quote" className="btn btn-primary" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem', fontWeight: 700 }}>
               Book Online 24/7 (/quote)
             </Link>
-            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}>
+            <a href={BOOKING_URL} className="btn btn-outline" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}>
               Priority Schedule Now
             </a>
             <a href="tel:6784802110" className="btn" style={{ padding: '0.95rem 2rem', fontSize: '1.05rem', background: 'rgba(255,255,255,0.1)', color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.25)', fontWeight: 600 }}>
@@ -113,7 +113,7 @@ export default function FirstDealPage() {
             </a>
           </div>
           <p style={{ color: '#CBD5E1', fontSize: '0.92rem', marginTop: '1.5rem' }}>
-            Single-Family From $345 &bull; Condos &amp; Townhomes From $295 &bull; Phase 1 Pre-Drywall From $275 &bull; Final New Construction From $400 &bull; Auxiliary Tests: Call (678) 480-2110 for Quote &bull; Sunday By Appointment Only
+            Single-Family From $345 &bull; Condos &amp; Townhomes From $295 &bull; Phase 1 Pre-Drywall From $275 &bull; Final New Construction From $345 &bull; Auxiliary Tests: Call (678) 480-2110 for Quote &bull; Sunday By Appointment Only
           </p>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function FirstDealPage() {
               Quick Summary: First-Deal Georgia Inspection Essentials
             </h2>
             <p style={{ margin: 0, color: '#334155', fontSize: '0.96rem', lineHeight: 1.65 }}>
-              Every full inspection sends two certified inspectors with active SUPRA eKEY access, thermal and 4K aerial roof scans, and up to $35,000 in zero-deductible combined protection: Single-Family From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $400, and auxiliary tests Call (678) 480-2110 for Quote. Per O.C.G.A. &sect; 15-19-51, field findings and cost ranges remain educational only, with final Repair Amendment language drafted by your Managing Broker or closing attorney.
+              Every full inspection sends two certified inspectors with active SUPRA eKEY access, thermal and 4K aerial roof scans, and up to $35,000 in zero-deductible combined protection: Single-Family From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $345, and auxiliary tests Call (678) 480-2110 for Quote. Per O.C.G.A. &sect; 15-19-51, field findings and cost ranges remain educational only, with final Repair Amendment language drafted by your Managing Broker or closing attorney.
             </p>
           </div>
         </div>

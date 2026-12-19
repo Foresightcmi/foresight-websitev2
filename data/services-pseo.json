@@ -5,7 +5,7 @@
     "metaTitle": "4.8★ Radon Testing {city}, GA | 48-Hr EPA",
     "metaDescription": "4.8★ Residential & commercial 48-hour electronic radon testing and radon inspection in {city}, GA. Hourly EPA pCi/L graph & 24-hr report. Call 678-480-2110.",
     "price": "Call for Quote",
-    "priceDetails": "Continuous 48-hour electronic monitoring test. Call (678) 480-2110 for a quote",
+    "priceDetails": "From $175 locally (call (678) 480-2110 to confirm distance; outer-ring properties contracted out)",
     "icon": "☢️",
     "badge": "EPA Recommended",
     "heroSub": "Radon is an invisible, odorless radioactive gas and the #1 cause of lung cancer in non-smokers. Protect your family in {city} with continuous electronic monitoring.",
@@ -40,7 +40,7 @@
     "metaTitle": "4.8★ Termite & WDO Inspection {city}, GA",
     "metaDescription": "4.8★ Official Georgia WDO (Wood Destroying Organisms) termite letter & inspection in {city}, GA. Fast closing clearance. Call (678) 480-2110 for a quote.",
     "price": "Call for Quote",
-    "priceDetails": "Official Georgia WDO Clearance Report. Call (678) 480-2110 for a quote",
+    "priceDetails": "Official Georgia WDO Clearance Report (partner-performed). Call (678) 480-2110 for a quote",
     "icon": "🐜",
     "badge": "Official GA WDO Report",
     "heroSub": "Subterranean termites cause over $5 billion in property damage annually. Get an Official Georgia Wood Infestation Clearance Report in {city}.",
@@ -75,7 +75,7 @@
     "metaTitle": "4.8★ Sewer Scope & Video Inspection {city}, GA",
     "metaDescription": "4.8★ HD sewer camera, sewer video & plumbing line scope inspection in {city}, GA. 200-ft fiber-optic camera & same-day video. Call (678) 480-2110 for a quote.",
     "price": "Call for Quote",
-    "priceDetails": "Call (678) 480-2110 for a quote on HD fiber-optic sewer camera inspection with digital video report",
+    "priceDetails": "Contracted out — call (678) 480-2110 for a quote (final cost depends on cleanout access / plumbing removal)",
     "icon": "🚾",
     "badge": "HD Video Included",
     "heroSub": "Replacing a collapsed sewer line can cost $5,000 to $15,000+. Inspect the underground sewer pipe from house to street in {city} before you close.",
@@ -107,10 +107,10 @@
   {
     "slug": "new-construction-inspection",
     "name": "New Construction Inspection",
-    "metaTitle": "4.8★ New Construction Inspection {city} | From $400",
-    "metaDescription": "4.8★ Certified new construction & new home final inspections in {city}, GA from $400. 2 inspectors, free thermal & 4K aerial scans + $35,000 warranty.",
-    "price": "From $400",
-    "priceDetails": "New construction inspections From $400 based on square footage (Pre-Drywall From $275)",
+    "metaTitle": "4.8★ New Construction Inspection {city} | From $345",
+    "metaDescription": "4.8★ Certified new construction & new home final inspections in {city}, GA from $345. 2 inspectors, free thermal & 4K aerial scans + $35,000 warranty.",
+    "price": "From $345",
+    "priceDetails": "Final new construction unified with Single-Family schedule From $345 (Pre-Drywall From $275)",
     "icon": "🏗️",
     "badge": "Builder Punch-List Ready",
     "heroSub": "Don't assume a brand-new home has zero defects. Municipal inspectors often spend only 15 minutes on site, while our two-inspector team gives your {city} build a full evaluation.",
@@ -124,7 +124,7 @@
       },
       {
         "q": "When should a new construction inspection be scheduled in {city}?",
-        "a": "We recommend two phases: Phase 1 Pre-Drywall Framing (From $275) before sheetrock goes up, and Phase 2 Final New Construction (From $400) three to five days before your final builder walk."
+        "a": "We recommend two phases: Phase 1 Pre-Drywall Framing (From $275) before sheetrock goes up, and Phase 2 Final New Construction (From $345) three to five days before your final builder walk."
       },
       {
         "q": "Will the builder fix issues found on Foresight's report in {city}?",
@@ -132,7 +132,7 @@
       },
       {
         "q": "How much is a home inspection for new construction in {city}, GA?",
-        "a": "A final new construction inspection with Foresight starts From $400. County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list."
+        "a": "A final new construction inspection with Foresight starts From $345, matching our Single-Family schedule. County sign-off and a builder walk-through are not the same as a second set of eyes on your side. We check the roof, attic, crawlspace, electrical, plumbing and HVAC, then give you an interactive digital report to hand your builder as a punch list."
       }
     ],
     "riskContext": "Rapid development in {city} often results in unsealed roof penetration flashings, missing attic baffles, and improper grading that directs rainwater toward fresh foundations.",
@@ -145,7 +145,7 @@
     "metaTitle": "4.8★ Pool & Spa Inspection {city}, GA | CMI Team",
     "metaDescription": "4.8★ Certified swimming pool & spa inspection in {city}, GA. Pumps, heaters, pool chemical & GFCI electrical bonding check. Call (678) 480-2110 for a quote.",
     "price": "Call for Quote",
-    "priceDetails": "Call (678) 480-2110 for a quote on residential pools & attached spas",
+    "priceDetails": "Partner-performed residential pool & attached spa inspection. Call (678) 480-2110 for a quote",
     "icon": "🏊‍♂️",
     "badge": "Electrical & Safety Inspection",
     "heroSub": "Pool repairs can cost thousands in hidden pump, liner, or electrical failures. Protect your backyard oasis in {city} with a specialized pool evaluation.",
@@ -293,7 +293,7 @@
     "metaTitle": "4.8★ Pre-Drywall Inspection {city}, GA | From $275",
     "metaDescription": "4.8★ Independent CMI pre-drywall framing inspections in {city}, GA From $275. 2 certified inspectors check load paths, rough plumbing, electrical & HVAC.",
     "price": "From $275",
-    "priceDetails": "From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft",
+    "priceDetails": "From $275 <=2,500 sq ft | $325 (2,501-4,000) | $375 (4,001-5,500) | Custom from $425 (>5,500)",
     "icon": "📐",
     "badge": "Phase 2 Framing Evaluation",
     "heroSub": "Drywall permanently hides structural, electrical, and plumbing defects. Inspect the bare bones of your new {city} home before walls are closed.",
@@ -307,7 +307,7 @@
       },
       {
         "q": "How much does a pre-drywall inspection cost in {city}, GA?",
-        "a": "Pre-drywall inspections with Foresight start From $275. We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, From $400."
+        "a": "Pre-drywall inspections with Foresight start From $275. We visit after the framing, rough plumbing, electrical and HVAC are in, before insulation and drywall close the walls. Two inspectors walk the house together. The final walk-through of the finished home is a separate New Construction inspection, From $345."
       },
       {
         "q": "Will the builder allow an independent inspector for pre-drywall in {city}?",
@@ -327,7 +327,7 @@
       },
       {
         "q": "What happens if defects are found during a pre-drywall inspection in {city}?",
-        "a": "You get a photo-documented, builder-ready digital punch list within 24 hours so your site superintendent can fix items before insulation and sheetrock go up. If you want independent verification after repairs are made, you can add a $200 Repair Re-Inspection by calling (678) 480-2110."
+        "a": "You get a photo-documented, builder-ready digital punch list within 24 hours so your site superintendent can fix items before insulation and sheetrock go up. If you want independent verification after repairs are made, you can add a $150 Repair Re-Inspection by calling (678) 480-2110."
       }
     ],
     "riskContext": "Subcontractors sometimes notch or drill oversized holes in wood floor joists for pipes, weakening the framing in new {city} homes.",
@@ -374,8 +374,8 @@
     "name": "Mold & Air Quality Inspection",
     "metaTitle": "4.8★ Mold Inspection & Air Testing {city}, GA",
     "metaDescription": "Mold & indoor air quality testing in {city}, GA. Spore-trap air samples + accredited lab results in 24-48 hrs. Call (678) 480-2110 for a quote.",
-    "price": "Call for Quote",
-    "priceDetails": "Call (678) 480-2110 for a quote on calibrated spore-trap air samples (indoor living zones vs outdoor control baseline) + independent accredited lab report",
+    "price": "From $295",
+    "priceDetails": "$295 bundled with inspection / $395 standalone (1 outdoor + 2 indoor spore-trap air samples; +$75/extra) + accredited lab report",
     "icon": "🧫",
     "badge": "Certified Lab Analysis",
     "heroSub": "Hidden mold triggers severe respiratory allergies and indicates active water leaks. Protect your family's health in {city} with certified air quality testing.",
@@ -397,7 +397,7 @@
       },
       {
         "q": "How much does a mold inspection cost in {city}, GA?",
-        "a": "Mold and air quality testing is quoted by phone because the number of samples depends on the home. Call (678) 480-2110 for a quote. Testing includes indoor air samples plus an outdoor control sample, which go to an accredited lab. The lab report lists the spore types and counts so you can see what is in the air."
+        "a": "Mold and air quality testing is $295 bundled with a home inspection ($395 standalone) for 1 outdoor control and 2 indoor spore-trap air samples, with extra samples at $75 each. Samples go to an accredited lab, which lists the spore types and counts so you can see what is in the air."
       }
     ],
     "riskContext": "Over 60% of vented Georgia crawlspaces exceed the 19% wood moisture threshold required for active fungal growth and spore transmission into living areas.",

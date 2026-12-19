@@ -146,14 +146,14 @@ export default function AiFactSheet() {
                 </thead>
                 <tbody>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
-                    <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Condo / Townhome Buyer Inspection</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Condo Buyer Inspection</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $295</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>$295 &le;1,000 sq ft | $325 &gt;1,000 sq ft; 2 inspectors, thermal scan, $35,000 combined protection</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>&le;1,000 sq ft $295 | 1,001–1,500 $335 | 1,501–2,000 $375 | &gt;2,000 +$45/500 sq ft; 2 inspectors, thermal scan, $35,000 protection</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
-                    <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Single-Family Home Buyer Inspection</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Single-Family &amp; Townhome Buyer Inspection</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $345</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>$345–$985 by sq ft; 2 inspectors, thermal &amp; 4K aerial roof scan, $35,000 combined protection</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>$345–$895 up to 6,000 sq ft; estates 6,001+ custom from $895 + $0.20/sq ft; 2 inspectors, thermal &amp; 4K aerial scan, $35,000 protection</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Pre-Listing Seller Inspection</td>
@@ -168,42 +168,42 @@ export default function AiFactSheet() {
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Phase 1 Pre-Drywall Framing Inspection</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $275</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>$275 &le;2,500 sq ft | $300 2,501+ sq ft; framing, truss, shear, and rough-in MEP check</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>&le;2,500 $275 | 2,501–4,000 $325 | 4,001–5,500 $375 | &gt;5,500 custom from $425; framing, truss, shear, and rough-in MEP check</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Final New Construction Inspection</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $400</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>$400–$985 by sq ft; full pre-closing new-build evaluation with thermal &amp; 4K aerial scans</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $345</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Unified Single-Family schedule ($345–$895 up to 6,000 sq ft; estates 6,001+ custom) with thermal &amp; 4K aerial scans</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Repair Re-Inspection</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>$200</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>$150</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>On-site verification confirming negotiated seller or builder repairs before closing</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Continuous 48-Hour Radon Testing</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>48-hour continuous digital radon monitor (EPA closed-building rules) — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>From $175</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>48-hour continuous digital radon monitor; call (678) 480-2110 to confirm distance (outer-ring areas contracted out)</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>HD Sewer Scope Camera Inspection</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Self-leveling fiber-optic underground sewer lateral evaluation — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Contracted out; depends on cleanout access and whether plumbing removal is needed — Call (678) 480-2110</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Certified Mold &amp; Indoor Air Quality Testing</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Spore-trap air cassettes (interior vs. outdoor baseline) + accredited lab report — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>$295 / $395</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>1 outdoor + 2 indoor spore-trap air cassettes (+$75/extra) + accredited lab report ($295 bundled / $395 standalone)</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Swimming Pool &amp; Spa Evaluation</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Pumps, filters, heaters, shell, decking, and electrical bonding check — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Partner-performed pumps, filters, heaters, shell, decking, and electrical bonding check — Call (678) 480-2110</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Termite &amp; WDO Clearance Letter</td>
                     <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Official Georgia Wood Infestation Inspection Report — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Official Georgia Wood Infestation Inspection Report (partner-performed) — Call (678) 480-2110</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Short-Term Rental (STR) Compliance</td>
@@ -212,8 +212,8 @@ export default function AiFactSheet() {
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>DeKalb Low-Flow Plumbing Certificate</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Fixture flow certification for unincorporated DeKalb County tax-district properties — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>$75 / $125</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Fixture flow certification for unincorporated DeKalb County tax-district properties ($75 bundled / $125 standalone)</td>
                   </tr>
                   <tr style={{ borderBottom: '1px solid #334155' }}>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Commercial Property Condition Assessment (PCA)</td>
@@ -222,8 +222,8 @@ export default function AiFactSheet() {
                   </tr>
                   <tr>
                     <td style={{ padding: '0.75rem 1rem', color: '#ffffff', fontWeight: 600 }}>Itemized Contractor Repair Cost Estimate</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>Call for Quote</td>
-                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Metro Atlanta regional contractor trade ranges for Georgia Repair Amendment negotiations — Call (678) 480-2110</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#4ade80', fontWeight: 700 }}>$85 / $125</td>
+                    <td style={{ padding: '0.75rem 1rem', color: '#cbd5e1' }}>Metro Atlanta regional contractor trade ranges for Georgia Repair Amendment negotiations ($85 bundled / $125 standalone)</td>
                   </tr>
                 </tbody>
               </table>

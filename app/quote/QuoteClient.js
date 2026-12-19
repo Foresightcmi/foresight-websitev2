@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef } from 'react';
 import dynamic from 'next/dynamic';
 import { captureBrowserFirstTouch } from '../../lib/agentAttribution';
+import { calculateQuoteDetails, ADDON_PRICING } from '../../lib/pricing';
 
 const ValueComparison = dynamic(() => import('../components/ValueComparison'), { ssr: true });
 export default function QuoteClient({ showValueComparison = true }) {
@@ -108,72 +109,24 @@ export default function QuoteClient({ showValueComparison = true }) {
     }
   }, []);
 
-  // Calculations logic
-  const calculateTotal = () => {
-    let base;
-    const parsedSqft = Number(sqft) || 2000;
-
-    if (serviceType === 'str') {
-      return { total: 'Call (678) 480-2110 for Quote', isCustom: true };
-    } else if (serviceType === 'drywall') {
-      // PRE-DRYWALL/FRAMING INSPECTION $275.00 / $300.00
-      base = parsedSqft <= 2500 ? 275 : 300;
-    } else if (propertyType === 'condo') {
-      // CONDOMINIUM INSPECTION: <=1000 $295, >1000 $325
-      base = parsedSqft <= 1000 ? 295 : 325;
-    } else if (serviceType === 'new-construction') {
-      // FORESIGHT NEW CONSTRUCTION INSPECTION SERVICES
-      if (parsedSqft <= 1800) base = 400;
-      else if (parsedSqft <= 2500) base = 455;
-      else if (parsedSqft <= 3000) base = 485;
-      else if (parsedSqft <= 3500) base = 515;
-      else if (parsedSqft <= 4000) base = 545;
-      else if (parsedSqft <= 4500) base = 585;
-      else if (parsedSqft <= 5000) base = 625;
-      else if (parsedSqft <= 7000) base = 935;
-      else base = 985;
-    } else {
-      // STANDARD SINGLE-FAMILY HOME INSPECTION SCHEDULE (Buyer, Pre-Listing Seller, 11-Month Warranty)
-      if (parsedSqft <= 1000) base = 345;
-      else if (parsedSqft <= 1500) base = 375;
-      else if (parsedSqft <= 2000) base = 425;
-      else if (parsedSqft <= 2500) base = 475;
-      else if (parsedSqft <= 3000) base = 525;
-      else if (parsedSqft <= 3500) base = 575;
-      else if (parsedSqft <= 4000) base = 625;
-      else if (parsedSqft <= 4500) base = 675;
-      else if (parsedSqft <= 5000) base = 775;
-      else if (parsedSqft <= 5500) base = 875;
-      else base = 985;
-    }
-    
-    let extra = 0;
-
-    // Age Surcharge: HOMES OVER 50 YEARS OLD $75.00
-    if (serviceType !== 'str' && ageTier === 'over-50') {
-      extra += 75;
-    }
-
-    // Foundation Complexity Fees:
-    // Crawlspace = +$75, Unfinished Basement = +$75
-    if (propertyType === 'single-family' && serviceType !== 'str') {
-      if (foundation === 'crawlspace') {
-        extra += 75;
-      }
-      if (foundation === 'basement') {
-        extra += 75;
-      }
-    }
-
-    // Auxiliary / Specialty Add-ons are quoted directly by our office at (678) 480-2110
-
-    // Verified Licensed Georgia Realtor Partner Concession (Strict -$25.00 cap; active GREC license required)
-    if (discount === 'realtor') extra -= 25;
-
-    return { total: Math.max(0, base + extra), isCustom: false };
-  };
-
-  const { total, isCustom } = calculateTotal();
+  // Calculations logic — single source of truth from lib/pricing.js
+  const quoteDetails = calculateQuoteDetails({
+    propertyType,
+    serviceType,
+    sqft,
+    foundation,
+    ageTier,
+    addons,
+    discount
+  });
+  const total = quoteDetails.total;
+  const isCustom = quoteDetails.isCustomQuote;
+  const isEstateEstimate = quoteDetails.isEstateEstimate;
+  const estimatedStarting = quoteDetails.estimatedStarting;
+  const hasVariableAddons = quoteDetails.hasVariableAddons;
+  const fixedAddonsSelected = quoteDetails.addonBreakdown.filter((a) => a.isFixed);
+  const variableAddonsSelected = quoteDetails.addonBreakdown.filter((a) => !a.isFixed);
+  const basePrice = typeof quoteDetails.base === 'number' ? quoteDetails.base : null;
   const hasUserInteractedRef = useRef(false);
   const hasFiredQuoteEventRef = useRef(false);
   const [interactionTick, setInteractionTick] = useState(0);
@@ -436,15 +389,8 @@ export default function QuoteClient({ showValueComparison = true }) {
       const activeAddonNames = Object.keys(addons)
         .filter(k => addons[k])
         .map(k => {
-          if (k === 'radon') return '48-Hour Radon Gas Test (Call for Quote)';
-          if (k === 'pool') return 'Pool & Spa Inspection (Call for Quote)';
-          if (k === 'sewer') return 'Sewer Scope Camera Inspection (Call for Quote)';
-          if (k === 'termite') return foundation === 'crawlspace' ? 'Termite / WDO Crawlspace (Call for Quote)' : 'Termite / WDO Slab/Basement (Call for Quote)';
-          if (k === 'lowFlow') return 'DeKalb Low-Flow Compliance Certificate (Call for Quote)';
-          if (k === 'buildfax') return 'BuildFax Report (Call for Quote)';
-          if (k === 'airQuality') return 'Indoor Air Quality & Mold Lab Testing (Call for Quote)';
-          if (k === 'detachedBuilding') return 'Detached Building / Workshop Inspection (Call for Quote)';
-          if (k === 'repairEstimates') return 'Contractor Repair Cost & Pricing Estimates (Call for Quote)';
+          const def = ADDON_PRICING[k];
+          if (def) return `${def.shortName} (${def.priceLabel})`;
           return k;
         });
       if (discount === 'realtor') {
@@ -581,7 +527,8 @@ export default function QuoteClient({ showValueComparison = true }) {
             <h2 style={{ marginBottom: '1.5rem' }}>3. Finished / Heated Size</h2>
             <div className="form-group">
               <label htmlFor="quote-sqft" className="form-label">
-                Total Heated Square Footage {Number(sqft) > 5500 && serviceType !== 'str' && <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.85rem' }}>(Luxury Estate Sizing — Transparent Online Estimate &amp; Booking Available)</span>}
+                Total Heated Square Footage {propertyType === 'single-family' && serviceType !== 'str' && serviceType !== 'drywall' && Number(sqft) > 6000 && <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.85rem' }}>(Estate 6,000+ sq ft — Starting Estimate Shown; Final Scope Confirmed by Office)</span>}
+                {serviceType === 'drywall' && Number(sqft) > 5500 && <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.85rem' }}>(Large Build 5,500+ sq ft — Starting Estimate Shown; Final Scope Confirmed by Office)</span>}
               </label>
               <input 
                 id="quote-sqft"
@@ -684,7 +631,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 color: 'var(--color-gray-dark)',
                 lineHeight: 1.5
               }}>
-                <strong>Specialty Service Pricing:</strong> Add-ons like Pool &amp; Spa, Termite/WDO, Radon, Sewer Scope, Mold/Air Quality, and Detached Structures are scheduled alongside your main inspection. Check what you need below or call <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a> for custom add-on pricing.
+                <strong>In-House vs. Partner Add-Ons:</strong> Fixed in-house add-ons (Mold/IAQ <strong>+$295</strong>, DeKalb Low-Flow <strong>+$75</strong>, and Repair Cost Estimates <strong>+$85</strong>) are included directly in your estimate below. Subcontracted and distance-dependent services (Termite/WDO, Pool &amp; Spa, Sewer Scope, and outer-area Radon) are confirmed by our office at <a href="tel:678-480-2110" style={{ color: 'var(--color-red)', fontWeight: 700 }}>(678) 480-2110</a>.
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
@@ -701,10 +648,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                   />
                   <div>
                     <span style={{ fontWeight: 700, display: 'block', color: addons.repairEstimates ? '#854D0E' : 'var(--color-dark)' }}>
-                      Contractor Repair Cost &amp; Pricing Estimate (Call Us for Quote)
+                      Contractor Repair Cost &amp; Pricing Estimate (+$85 Bundled | $125 Standalone)
                     </span>
                     <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)', display: 'block', marginTop: '2px', lineHeight: 1.45 }}>
-                      <strong>Optional Due-Diligence Add-On:</strong> Local contractor labor and material cost ranges for reported defects, ready for your Georgia Repair Amendment. <em>(Standard inspections don&apos;t include repair pricing unless you add this service.)</em>
+                      <strong>Optional In-House Add-On:</strong> Local contractor labor and material cost ranges for reported defects, ready for your Georgia Repair Amendment. <em>(Standard inspections don&apos;t include repair pricing unless you add this service.)</em>
                     </span>
                   </div>
                 </label>
@@ -712,12 +659,24 @@ export default function QuoteClient({ showValueComparison = true }) {
                 <label className="checkbox-container">
                   <input 
                     type="checkbox" 
-                    checked={addons.sewer} 
-                    onChange={() => handleAddonToggle('sewer')} 
+                    checked={addons.airQuality} 
+                    onChange={() => handleAddonToggle('airQuality')} 
                   />
                   <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>Sewer Scope Inspection (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>High-definition video camera inspection of the main sewer lateral to city connection or septic tank.</span>
+                    <span style={{ fontWeight: 600, display: 'block' }}>Indoor Air Quality / Mold Lab Testing (+$295 Bundled | $395 Standalone)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>1 outdoor control + 2 indoor spore-trap air samples + certified lab report (+$75 per extra sample on site).</span>
+                  </div>
+                </label>
+
+                <label className="checkbox-container">
+                  <input 
+                    type="checkbox" 
+                    checked={addons.lowFlow} 
+                    onChange={() => handleAddonToggle('lowFlow')} 
+                  />
+                  <div>
+                    <span style={{ fontWeight: 600, display: 'block' }}>DeKalb Low-Flow Compliance Certification (+$75 Bundled | $125 Standalone)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Mandatory signed Certificate of Compliance for pre-1993 unincorporated DeKalb County property transfers (verified per County Tax District).</span>
                   </div>
                 </label>
 
@@ -728,8 +687,20 @@ export default function QuoteClient({ showValueComparison = true }) {
                     onChange={() => handleAddonToggle('radon')} 
                   />
                   <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>48-Hour Radon Gas Test (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Continuous 48-hour digital radon test following EPA guidelines.</span>
+                    <span style={{ fontWeight: 600, display: 'block' }}>48-Hour Radon Gas Test (From $175 — Call to Confirm Distance)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Continuous 48-hour digital radon test following EPA guidelines. Performed in-house locally; contracted out on outer-ring distances.</span>
+                  </div>
+                </label>
+
+                <label className="checkbox-container">
+                  <input 
+                    type="checkbox" 
+                    checked={addons.sewer} 
+                    onChange={() => handleAddonToggle('sewer')} 
+                  />
+                  <div>
+                    <span style={{ fontWeight: 600, display: 'block' }}>Sewer Scope Inspection (Call for Quote — depends on cleanout access / plumbing removal)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>High-definition video camera inspection of the main sewer lateral. Contracted out; pulling a toilet or plumbing trap changes final cost.</span>
                   </div>
                 </label>
 
@@ -740,8 +711,8 @@ export default function QuoteClient({ showValueComparison = true }) {
                     onChange={() => handleAddonToggle('pool')} 
                   />
                   <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>Pool &amp; Spa Inspection (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Full pump, filter, heater, bonding safety check, and shell review.</span>
+                    <span style={{ fontWeight: 600, display: 'block' }}>Pool &amp; Spa Inspection (Call for Quote — Partner-Performed)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Full pump, filter, heater, bonding safety check, and shell review by a specialist partner.</span>
                   </div>
                 </label>
 
@@ -753,21 +724,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   />
                   <div>
                     <span style={{ fontWeight: 600, display: 'block' }}>
-                      Termite / WDO Inspection (Call Us for Quote)
+                      Termite / WDO Inspection (Call for Quote — Partner-Performed)
                     </span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Official Georgia Wood Infestation Inspection Report (GAR compliant) performed by licensed partner.</span>
-                  </div>
-                </label>
-
-                <label className="checkbox-container">
-                  <input 
-                    type="checkbox" 
-                    checked={addons.airQuality} 
-                    onChange={() => handleAddonToggle('airQuality')} 
-                  />
-                  <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>Indoor Air Quality / Mold Lab Testing (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Baseline spore trap air samples + certified lab report (surface swabs or extra samples coordinated on site).</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Official Georgia Wood Infestation Inspection Report (GAR compliant) performed by licensed pest partner.</span>
                   </div>
                 </label>
 
@@ -778,20 +737,8 @@ export default function QuoteClient({ showValueComparison = true }) {
                     onChange={() => handleAddonToggle('detachedBuilding')} 
                   />
                   <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>Detached Building / Workshop Inspection (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Inspection of separate workshop, storage garage, or detached structure.</span>
-                  </div>
-                </label>
-
-                <label className="checkbox-container">
-                  <input 
-                    type="checkbox" 
-                    checked={addons.lowFlow} 
-                    onChange={() => handleAddonToggle('lowFlow')} 
-                  />
-                  <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>DeKalb Low-Flow Compliance Certification (Call Us for Quote)</span>
-                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Mandatory signed Certificate of Compliance for pre-1993 unincorporated DeKalb County property transfers (verified per County Tax District).</span>
+                    <span style={{ fontWeight: 600, display: 'block' }}>Detached Building / Workshop Inspection (From $150 — Call to Confirm Scope)</span>
+                    <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Inspection of separate workshop, storage garage, or detached structure (custom quoted if over 600 sq ft or has HVAC/kitchen).</span>
                   </div>
                 </label>
 
@@ -802,7 +749,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                     onChange={() => handleAddonToggle('buildfax')} 
                   />
                   <div>
-                    <span style={{ fontWeight: 600, display: 'block' }}>BuildFax Permit &amp; Improvement Report (Call Us for Quote)</span>
+                    <span style={{ fontWeight: 600, display: 'block' }}>BuildFax Permit &amp; Improvement Report (Call for Quote)</span>
                     <span style={{ fontSize: '0.825rem', color: 'var(--color-gray-dark)' }}>Detailed records of past building permits, additions, renovations, and aging systems.</span>
                   </div>
                 </label>
@@ -907,12 +854,27 @@ export default function QuoteClient({ showValueComparison = true }) {
           <div style={{ position: 'sticky', top: '120px' }}>
             <div className="card card-premium" style={{ background: 'var(--color-dark)', color: 'var(--color-white)', boxShadow: 'var(--shadow-xl)' }}>
               <h3 style={{ color: 'var(--color-white)', marginBottom: '1rem', borderBottom: '1px solid var(--color-gray-dark)', paddingBottom: '1rem' }}>
-                Guaranteed Base Price Summary
+                {isEstateEstimate ? 'Estimated Starting Total' : 'Guaranteed Price Summary'}
               </h3>
               
-              <div style={{ fontSize: isCustom ? '1.8rem' : '4rem', fontWeight: 800, color: '#F87171', marginBottom: '0.5rem', lineHeight: 1 }}>
-                {isCustom ? total : `$${total}`}
+              <div style={{ fontSize: isCustom && !isEstateEstimate ? '1.8rem' : isEstateEstimate ? '2.6rem' : '4rem', fontWeight: 800, color: '#F87171', marginBottom: '0.5rem', lineHeight: 1.05 }}>
+                {isEstateEstimate ? `Est. from $${estimatedStarting.toLocaleString('en-US')}` : isCustom ? total : `$${total}`}
               </div>
+
+              {isEstateEstimate && (
+                <div style={{
+                  background: 'rgba(212, 175, 55, 0.14)',
+                  border: '1px solid rgba(212, 175, 55, 0.45)',
+                  borderRadius: 'var(--radius-sm)',
+                  padding: '0.7rem 0.85rem',
+                  marginBottom: '1rem',
+                  fontSize: '0.8rem',
+                  color: '#fde68a',
+                  lineHeight: 1.4
+                }}>
+                  <strong>Custom Scope Required:</strong> {quoteDetails.customReason} Submit below or call (678) 480-2110 to lock in your final quote (no automated deposit charged yet).
+                </div>
+              )}
 
               {!isCustom && typeof total === 'number' && (
                 <div style={{
@@ -927,15 +889,21 @@ export default function QuoteClient({ showValueComparison = true }) {
                 }}>
                   <div style={{ flex: 1, borderRight: '1px solid rgba(255, 255, 255, 0.1)', paddingRight: '0.5rem' }}>
                     <span style={{ color: 'var(--color-gray-mid)', display: 'block', fontSize: '0.7rem', textTransform: 'uppercase', fontWeight: 600 }}>50% Deposit to Solidify:</span>
-                    <strong style={{ color: '#34d399', fontSize: '1.1rem' }}>${Math.round(total * 0.5)}</strong>
+                    <strong style={{ color: '#34d399', fontSize: '1.1rem' }}>${quoteDetails.deposit}</strong>
                     <span style={{ display: 'block', fontSize: '0.68rem', color: '#94a3b8', marginTop: '2px' }}>Due with signed agreement after office confirmation</span>
                   </div>
                   <div style={{ flex: 1 }}>
                     <span style={{ color: 'var(--color-gray-mid)', display: 'block', fontSize: '0.7rem', textTransform: 'uppercase', fontWeight: 600 }}>Final 50% (Upon Completion):</span>
-                    <strong style={{ color: '#f8fafc', fontSize: '1.1rem' }}>${total - Math.round(total * 0.5)}</strong>
+                    <strong style={{ color: '#f8fafc', fontSize: '1.1rem' }}>${quoteDetails.balanceDue}</strong>
                     <span style={{ display: 'block', fontSize: '0.68rem', color: 'var(--color-gray-mid)', marginTop: '2px' }}>Due prior to report release</span>
                   </div>
                 </div>
+              )}
+
+              {!isCustom && hasVariableAddons && (
+                <p style={{ color: '#fde047', fontSize: '0.78rem', margin: '-0.35rem 0 1rem', lineHeight: 1.4 }}>
+                  Note: Subcontracted or distance-dependent add-ons selected below are quoted separately and not included in the ${total} total above.
+                </p>
               )}
               
               <p style={{ color: '#CBD5E1', marginBottom: '2rem', fontSize: '0.825rem', lineHeight: 1.4 }}>
@@ -1023,69 +991,43 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 ) : null}
 
-                {Object.values(addons).some(Boolean) && (
+                {fixedAddonsSelected.length > 0 && (
                   <div style={{ marginTop: '1.25rem', borderTop: '1px dashed rgba(255,255,255,0.2)', paddingTop: '0.85rem' }}>
-                    <div style={{ fontSize: '0.75rem', color: 'var(--color-gold)', textTransform: 'uppercase', fontWeight: 700, letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
-                      Requested Auxiliary Add-Ons (Quoted by Office):
+                    <div style={{ fontSize: '0.75rem', color: '#34d399', textTransform: 'uppercase', fontWeight: 700, letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
+                      Included In-House Add-Ons (Added to Total):
                     </div>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
-                      {addons.repairEstimates && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#fde047', fontWeight: 600 }}>
-                          <span>Contractor Repair Cost Estimates</span>
-                          <span>Call for Quote</span>
+                      {basePrice !== null && (
+                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#cbd5e1' }}>
+                          <span>Base Inspection ({Number(sqft).toLocaleString()} sq ft)</span>
+                          <span>${basePrice.toLocaleString('en-US')}</span>
                         </div>
                       )}
-                      {addons.sewer && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>Sewer Scope Camera Inspection</span>
-                          <span>Call for Quote</span>
+                      {fixedAddonsSelected.map((item) => (
+                        <div key={item.key} style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: item.key === 'repairEstimates' ? '#fde047' : '#FFFFFF', fontWeight: 600 }}>
+                          <span>{ADDON_PRICING[item.key]?.shortName || item.name}</span>
+                          <span>+${item.amount}</span>
                         </div>
-                      )}
-                      {addons.radon && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>48-Hour Radon Gas Testing</span>
-                          <span>Call for Quote</span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {variableAddonsSelected.length > 0 && (
+                  <div style={{ marginTop: '1.25rem', borderTop: '1px dashed rgba(255,255,255,0.2)', paddingTop: '0.85rem' }}>
+                    <div style={{ fontSize: '0.75rem', color: 'var(--color-gold)', textTransform: 'uppercase', fontWeight: 700, letterSpacing: '0.05em', marginBottom: '0.5rem' }}>
+                      Partner / Variable Add-Ons (Confirmed by Office):
+                    </div>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+                      {variableAddonsSelected.map((item) => (
+                        <div key={item.key} style={{ display: 'flex', justifyContent: 'space-between', gap: '0.75rem', fontSize: '0.8rem', color: '#FFFFFF' }}>
+                          <span>{ADDON_PRICING[item.key]?.shortName || item.name}</span>
+                          <span style={{ color: '#fde68a', textAlign: 'right' }}>{item.price}</span>
                         </div>
-                      )}
-                      {addons.pool && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>Pool &amp; Spa Inspection</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
-                      {addons.termite && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>Termite / WDO Clearance Letter</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
-                      {addons.airQuality && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>Mold &amp; Air Quality Lab Testing</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
-                      {addons.detachedBuilding && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>Detached Building Inspection</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
-                      {addons.lowFlow && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>DeKalb Low-Flow Compliance Certificate</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
-                      {addons.buildfax && (
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.825rem', color: '#FFFFFF' }}>
-                          <span>BuildFax History Report</span>
-                          <span>Call for Quote</span>
-                        </div>
-                      )}
+                      ))}
                     </div>
                     <p style={{ fontSize: '0.73rem', color: '#cbd5e1', margin: '0.6rem 0 0 0', lineHeight: 1.4 }}>
-                      Our office will call you at <strong style={{ color: '#34d399' }}>(678) 480-2110</strong> to confirm pricing and scheduling for your selected auxiliary services.
+                      Our office will call you at <strong style={{ color: '#34d399' }}>(678) 480-2110</strong> to confirm pricing and scheduling for your selected partner or distance-dependent services.
                     </p>
                   </div>
                 )}
@@ -1285,10 +1227,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                                 </div>
                                 <button
                                   type="button"
-                                  onClick={() => handlePostSubmitUpsell('repairEstimates', 'Contractor Repair Cost & Pricing Estimates (Call for Quote)')}
+                                  onClick={() => handlePostSubmitUpsell('repairEstimates', 'Contractor Repair Cost & Pricing Estimates (+$85)')}
                                   style={{ background: 'var(--color-gold)', color: '#0f172a', border: 'none', borderRadius: '4px', padding: '0.45rem 0.75rem', fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer', flexShrink: 0 }}
                                 >
-                                  + Request Quote
+                                  + Add ($85)
                                 </button>
                               </div>
                             )}
@@ -1296,11 +1238,11 @@ export default function QuoteClient({ showValueComparison = true }) {
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', background: 'rgba(255,255,255,0.05)', padding: '0.6rem 0.75rem', borderRadius: '6px', border: '1px solid rgba(255,255,255,0.1)' }}>
                                 <div>
                                   <strong style={{ fontSize: '0.82rem', color: '#ffffff', display: 'block' }}>Fiber-Optic Sewer Scope Camera Inspection</strong>
-                                  <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Spots hidden tree roots, low pipe bellies, and crushed underground sewer lines.</span>
+                                  <span style={{ fontSize: '0.72rem', color: '#94a3b8' }}>Contracted out; cost depends on cleanout access or plumbing removal.</span>
                                 </div>
                                 <button
                                   type="button"
-                                  onClick={() => handlePostSubmitUpsell('sewer', 'Sewer Scope Camera Inspection (Call for Quote)')}
+                                  onClick={() => handlePostSubmitUpsell('sewer', 'Sewer Scope Camera Inspection (Call for Quote — depends on cleanout access / plumbing removal)')}
                                   style={{ background: 'rgba(255,255,255,0.15)', color: '#ffffff', border: '1px solid rgba(255,255,255,0.3)', borderRadius: '4px', padding: '0.45rem 0.75rem', fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer', flexShrink: 0 }}
                                 >
                                   + Request Quote
@@ -1315,10 +1257,10 @@ export default function QuoteClient({ showValueComparison = true }) {
                                 </div>
                                 <button
                                   type="button"
-                                  onClick={() => handlePostSubmitUpsell('lowFlow', 'DeKalb Low-Flow Compliance Certificate (Call for Quote)')}
+                                  onClick={() => handlePostSubmitUpsell('lowFlow', 'DeKalb Low-Flow Compliance Certificate (+$75)')}
                                   style={{ background: 'rgba(255,255,255,0.15)', color: '#ffffff', border: '1px solid rgba(255,255,255,0.3)', borderRadius: '4px', padding: '0.45rem 0.75rem', fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer', flexShrink: 0 }}
                                 >
-                                  + Request Quote
+                                  + Add ($75)
                                 </button>
                               </div>
                             )}
@@ -1636,9 +1578,9 @@ export default function QuoteClient({ showValueComparison = true }) {
     }}>
       <div>
         <span style={{ fontSize: '0.7rem', color: 'var(--color-gray-mid)', display: 'block', textTransform: 'uppercase', fontWeight: 600 }}>Est. Inspection Total</span>
-        <strong style={{ fontSize: '1.35rem', color: 'var(--color-red)', fontWeight: 800 }}>
-          {isCustom ? 'Call for Quote' : `$${total}`}
-        </strong>
+                        <strong style={{ fontSize: '1.35rem', color: 'var(--color-red)', fontWeight: 800 }}>
+                          {isEstateEstimate ? `Est. $${estimatedStarting.toLocaleString('en-US')}+` : isCustom ? 'Call for Quote' : `$${total}`}
+                        </strong>
       </div>
       <a 
         href="#quote-request-form" 

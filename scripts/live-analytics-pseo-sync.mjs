@@ -172,7 +172,7 @@ export function runLiveAnalyticsPseoSync() {
           ? 'https://www.facebook.com/fhinspectionsatl/'
           : u));
       ld.sameAs = [...new Set(mergedSameAs)];
-      ld.priceRange = '$295 - $985';
+      ld.priceRange = '$295 - $895+';
       c['JSON-LD Schema'] = JSON.stringify(ld);
     }
   }

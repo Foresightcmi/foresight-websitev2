@@ -61,7 +61,7 @@ test('2. app/first-deal/page.js exists with truth-locked pricing, links, JSON-LD
   assert.ok(fs.existsSync(pagePath), 'app/first-deal/page.js missing');
   const src = fs.readFileSync(pagePath, 'utf8');
   for (const req of [
-    'FAQPage', 'From $345', 'From $295', 'From $275', 'From $400',
+    'FAQPage', 'From $345', 'From $295', 'From $275',
     'Call (678) 480-2110 for Quote', '$35,000', 'Elite Master Warranty',
     'SUPRA eKEY', 'Pre-Inspection', '267', 'EIFS', 'O.C.G.A.', 'Managing Broker',
     '/samples', '/due-diligence', '/repair-credit-calculator', '/list-of-3',

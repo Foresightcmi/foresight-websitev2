@@ -70,7 +70,7 @@ const pressSchema = {
         image: `${SITE_URL}/images/Logopng.png`,
         url: SITE_URL,
         telephone: '+1-678-480-2110',
-        priceRange: '$295 - $985',
+        priceRange: '$295 - $895+',
         address: {
           '@type': 'PostalAddress',
           streetAddress: '1816 South Deshon Road',

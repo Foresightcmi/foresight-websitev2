@@ -39,7 +39,7 @@ const VIDEO_HUB_FAQS = [
   },
   {
     q: 'How much does a home inspection cost in Metro Atlanta?',
-    a: 'Single-family home, pre-listing, and 11-month builder warranty inspections start From $345, and condos or townhomes start From $295, scaling by square footage. Phase 1 Pre-Drywall framing inspections start From $275, and Final New Construction inspections start From $400. Call (678) 480-2110 for custom quotes on sewer scope, 48-hour radon testing, mold and air quality, pool and spa, termite/WDO, or short-term rental safety inspections.',
+    a: 'Single-family home, pre-listing, and 11-month builder warranty inspections start From $345, and condos or townhomes start From $295, scaling by square footage. Phase 1 Pre-Drywall framing inspections start From $275, and Final New Construction inspections start From $345. Call (678) 480-2110 for custom quotes on sewer scope, 48-hour radon testing, mold and air quality, pool and spa, termite/WDO, or short-term rental safety inspections.',
   },
   {
     q: 'Which specialty inspection videos should Atlanta buyers watch before closing?',
@@ -146,7 +146,7 @@ export default function VideosHub() {
             What do Foresight&apos;s Atlanta home inspection videos show?
           </h2>
           <p id="aeo-direct-answer" style={{ fontSize: '0.96rem', color: '#E2E8F0', lineHeight: 1.65, margin: 0 }}>
-            These 9 on-site Atlanta home inspection videos walk you through how Certified Master Inspector Christopher Boykin (CMI #MICB-1082) and our two-inspector team evaluate real Metro Atlanta homes. Watch full-system checks (roof, HVAC, 200A panels, crawlspaces, and infrared thermal scans) plus specialty inspections including Pre-Drywall (From $275), Final New Construction (From $400), 11-Month Builder Warranty (From $345), sewer scope cameras, 48-hour radon testing, mold lab sampling, pool and spa, termite/WDO, and short-term rental safety checks.
+            These 9 on-site Atlanta home inspection videos walk you through how Certified Master Inspector Christopher Boykin (CMI #MICB-1082) and our two-inspector team evaluate real Metro Atlanta homes. Watch full-system checks (roof, HVAC, 200A panels, crawlspaces, and infrared thermal scans) plus specialty inspections including Pre-Drywall (From $275), Final New Construction (From $345), 11-Month Builder Warranty (From $345), sewer scope cameras, 48-hour radon testing, mold lab sampling, pool and spa, termite/WDO, and short-term rental safety checks.
           </p>
         </section>
 

@@ -15,12 +15,6 @@ export default function LazyThermalSlider() {
     if (shouldRender) return;
 
     const trigger = () => setShouldRender(true);
-    const events = ['scroll', 'touchstart', 'mousemove', 'keydown'];
-    const onInteract = () => {
-      trigger();
-      events.forEach((ev) => window.removeEventListener(ev, onInteract));
-    };
-    events.forEach((ev) => window.addEventListener(ev, onInteract, { once: true, passive: true }));
 
     let observer;
     if ('IntersectionObserver' in window && placeholderRef.current) {
@@ -31,13 +25,14 @@ export default function LazyThermalSlider() {
             observer.disconnect();
           }
         },
-        { rootMargin: '300px' }
+        { rootMargin: '250px' }
       );
       observer.observe(placeholderRef.current);
+    } else {
+      trigger();
     }
 
     return () => {
-      events.forEach((ev) => window.removeEventListener(ev, onInteract));
       if (observer) observer.disconnect();
     };
   }, [shouldRender]);

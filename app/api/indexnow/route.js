@@ -1,10 +1,17 @@
 import { NextResponse } from 'next/server';
+import { enforceApiSecurity, isAuthorizedAdminRequest } from '../../../lib/apiSecurity.js';
 
 const INDEXNOW_KEY = 'foresighthomeinspections2026';
 const HOST = 'www.fhinspectionsatl.com';
 const KEY_LOCATION = `https://${HOST}/${INDEXNOW_KEY}.txt`;
 
 export async function POST(request) {
+  const url = new URL(request.url);
+  if (!isAuthorizedAdminRequest({ headers: request.headers, cookies: request.cookies, searchParams: url.searchParams })) {
+    return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401, headers: { 'Cache-Control': 'private, no-store' } });
+  }
+  const sec = enforceApiSecurity(request, { routeKey: 'api-indexnow', maxRequests: 10, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const body = await request.json().catch(() => ({}));
     const urlList = body.urls || [

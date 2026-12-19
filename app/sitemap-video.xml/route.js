@@ -17,7 +17,7 @@ export async function GET() {
     {
       loc: `${SITE_URL}/videos/new-construction-inspections`,
       title: 'New Construction Home Inspection Video in Atlanta (Pre-Drywall & Final)',
-      description: 'Independent third-party quality control collaborating with site superintendents across Phase 1 pre-drywall framing (from $275) and Phase 2 final move-in inspections (from $400) in Metro Atlanta.',
+      description: 'Independent third-party quality control collaborating with site superintendents across Phase 1 pre-drywall framing (from $275) and Phase 2 final move-in inspections (from $345) in Metro Atlanta.',
       thumbnail: `${SITE_URL}/images/services/new-construction-poster.webp`,
       content: `${SITE_URL}/videos/services/new-construction.mp4`,
       player: `${SITE_URL}/videos/new-construction-inspections`,

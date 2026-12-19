@@ -42,7 +42,7 @@ export default function FAQPage() {
     {
       category: 'Pricing & Booking',
       questions: [
-        { q: 'How much does a home inspection cost in Atlanta?', a: 'A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. Price scales with square footage. Pre-Drywall starts From $275 and Final New Construction starts From $400. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Call (678) 480-2110 for radon, sewer scope, mold, or termite quotes.' },
+        { q: 'How much does a home inspection cost in Atlanta?', a: 'A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. Price scales with square footage. Pre-Drywall starts From $275 and Final New Construction starts From $345. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Call (678) 480-2110 for radon, sewer scope, mold, or termite quotes.' },
         { q: 'How do I book an inspection?', a: 'You can get an instant quote and book online 24/7 at https://www.fhinspectionsatl.com/quote, or call us at (678) 480-2110.' },
         { q: 'Do you offer flat-rate pricing?', a: 'Yes. We publish clear flat-rate base pricing by square footage and home age, so you know your cost upfront in our /quote calculator.' },
         { q: 'Can I get an itemized contractor repair cost estimate for my inspection report?', a: 'Standard Georgia inspections follow InterNACHI Standards of Practice, so inspectors report defects rather than repair prices by default. If you want hard numbers for your Georgia Repair Amendment, we offer an optional Itemized Contractor Repair Cost Estimate built from regional contractor cost data. Call (678) 480-2110 for a quote.' },
@@ -100,7 +100,7 @@ export default function FAQPage() {
         <div className="container" style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h1 style={{ fontSize: '3rem', marginBottom: '1.5rem', fontFamily: 'var(--font-heading)' }}>Frequently Asked Questions</h1>
           <p id="aeo-direct-answer" style={{ fontSize: '1.15rem', color: 'var(--color-gray-light)', lineHeight: '1.6' }}>
-            Buying a home in Georgia moves fast during due diligence, so you deserve plain answers upfront. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). We send two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $400 New Construction), with calibrated infrared thermal scans and $35,000 in combined protection.
+            Buying a home in Georgia moves fast during due diligence, so you deserve plain answers upfront. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). We send two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $345 New Construction), with calibrated infrared thermal scans and $35,000 in combined protection.
           </p>
         </div>
       </section>

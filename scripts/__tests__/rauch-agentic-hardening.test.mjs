@@ -48,10 +48,10 @@ test('[Item 2] Deterministic Concierge Tools compute truth-locked quotes and wir
     ageTier: 'under-50',
     addons: { radon: true, sewer: true },
   });
-  assert.equal(quoteRes.quote.base, 475);
+  assert.equal(quoteRes.quote.base, 465);
   assert.equal(quoteRes.quote.extra, 75);
-  assert.equal(quoteRes.quote.total, 550);
-  assert.equal(quoteRes.quote.deposit, 275);
+  assert.equal(quoteRes.quote.total, 540);
+  assert.equal(quoteRes.quote.deposit, 270);
   assert.ok(quoteRes.legalNotice.includes('O.C.G.A.'));
   assert.ok(quoteRes.quote.addonBreakdown.every((a) => a.price.includes('Call')));
 

@@ -1,10 +1,13 @@
 import { NextResponse } from 'next/server';
 import { recordLead } from '../../../lib/leads';
+import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
 
 export async function POST(request) {
+  const sec = enforceApiSecurity(request, { routeKey: 'api-contact', maxRequests: 8, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const data = await request.json();
-    const { name, phone, email, address, preferredDate, message, honeypot, _hp } = data;
+    const { name, phone, email, address, preferredDate, message, honeypot, _hp } = data || {};
 
     if (!name || (!email && !phone)) {
       return NextResponse.json(
@@ -14,13 +17,13 @@ export async function POST(request) {
     }
 
     const result = await recordLead({
-      name,
-      phone: phone || '',
-      email: email || '',
-      address: address || '',
-      preferredDate: preferredDate || '',
-      message: message || '',
-      honeypot: honeypot || _hp || '',
+      name: String(name).slice(0, 120),
+      phone: String(phone || '').slice(0, 40),
+      email: String(email || '').slice(0, 160),
+      address: String(address || '').slice(0, 240),
+      preferredDate: String(preferredDate || '').slice(0, 60),
+      message: String(message || '').slice(0, 3000),
+      honeypot: String(honeypot || _hp || '').slice(0, 200),
       source: 'Contact Page Form'
     });
 

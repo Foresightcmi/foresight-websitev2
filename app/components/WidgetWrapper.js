@@ -19,7 +19,7 @@ export default function WidgetWrapper() {
 
     const trigger = () => setShouldLoadWidgets(true);
 
-    const interactionEvents = ['scroll', 'touchstart', 'mousemove', 'click'];
+    const interactionEvents = ['scroll', 'touchstart', 'click'];
     const handleFirstInteraction = () => {
       trigger();
       interactionEvents.forEach(e => window.removeEventListener(e, handleFirstInteraction));
@@ -31,10 +31,10 @@ export default function WidgetWrapper() {
     let timerId;
     if ('requestIdleCallback' in window) {
       idleId = window.requestIdleCallback(() => {
-        timerId = setTimeout(trigger, 8500);
+        timerId = setTimeout(trigger, 12000);
       });
     } else {
-      timerId = setTimeout(trigger, 9500);
+      timerId = setTimeout(trigger, 13000);
     }
 
     return () => {

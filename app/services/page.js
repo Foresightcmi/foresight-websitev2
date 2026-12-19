@@ -79,7 +79,7 @@ export default function Services() {
     {
       title: 'New Construction Inspections',
       price: 'From $275',
-      priceNote: 'Pre-Drywall From $275 | Final Move-In From $400',
+      priceNote: 'Pre-Drywall From $275 | Final Move-In From $345',
       description: 'Independent third-party quality checks for your new build. We work smoothly alongside site superintendents on pre-drywall framing checks and final move-in inspections.',
       details: ['InterNACHI® Certified New Construction Inspector', 'Pre-drywall framing & mechanical evaluation', 'Final phase move-in inspection', 'Objective builder punch list', 'Workmanship & code-reference review'],
       image: '/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp',
@@ -189,7 +189,8 @@ export default function Services() {
     },
     {
       title: 'Radon Gas Testing',
-      price: 'Call for Quote',
+      price: 'From $175',
+      priceNote: 'Call to Confirm Distance (outer-ring areas contracted out)',
       description: 'Radon is an invisible, odorless gas common in Georgia granite soil. We place 48-hour continuous electronic monitors following EPA testing rules so you get hourly readings.',
       details: ['Continuous electronic radon monitors', '48-hour active monitoring', 'Follows EPA testing rules'],
       image: '/images/christopher-boykin-radon-testing-atlanta-ga.webp',
@@ -211,8 +212,8 @@ export default function Services() {
     },
     {
       title: 'Mold & Indoor Air Quality Testing',
-      price: 'Call for Quote',
-      priceNote: 'Certified Independent Microbiology Lab Analysis',
+      price: '$295 / $395',
+      priceNote: '1 outdoor + 2 indoor samples (+$75/extra) | Accredited Lab Analysis',
       description: 'Georgia humidity and vented crawlspaces create prime conditions for hidden mold. We collect calibrated indoor spore-trap air samples alongside an outdoor control sample for accredited lab testing.',
       details: ['InterNACHI® Certified Moisture Intrusion Inspector', 'Calibrated spore trap air sampling', 'Outdoor control baseline comparison', 'Accredited microbiology lab report', 'Infrared moisture mapping included', 'Optional surface swabs & species ID (Stachybotrys, etc.)'],
       image: '/images/christopher-boykin-mold-air-quality-testing-atlanta-ga.webp',
@@ -256,8 +257,8 @@ export default function Services() {
     },
     {
       title: 'Contractor Repair Cost & Pricing Estimates',
-      price: 'Call for Quote',
-      priceNote: 'Optional Inspection Add-On or Standalone Outside Report Review',
+      price: '$85 / $125',
+      priceNote: 'Bundled Add-On ($85) or Standalone Outside Report Review ($125)',
       description: 'Standard inspections find problems but don\'t list repair prices under InterNACHI rules. When you need hard numbers for talks with the seller, we write up local repair estimates formatted for Georgia repair requests.',
       details: ['Local labor & material breakdowns', 'Sample Georgia repair request wording', 'Available as an add-on for Foresight clients', 'Available for outside inspection reports'],
       image: '/images/christopher-boykin-homebuyer-report-walkthrough-atlanta-ga.webp',
@@ -317,7 +318,7 @@ export default function Services() {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo & Townhome Inspection", "description": "Focused interior and mechanical inspection made for condos and townhomes." }, "price": "295.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "295.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Listing Seller Inspection", "description": "Spot repairs before listing so your closing goes smoothly and buyers stay confident." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection", "description": "Independent third-party structural framing, rough plumbing, electrical, and HVAC evaluation before drywall installation." }, "price": "275.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "275.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Inspection", "description": "Independent third-party quality assurance for your newly built home with complete builder punch list." }, "price": "400.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "400.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Inspection", "description": "Independent third-party quality assurance for your newly built home with complete builder punch list." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Warranty Inspection", "description": "Professional code-referenced punch list before your 1-year builder warranty expires." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Service", "name": "Pool & Spa Inspection", "url": "https://www.fhinspectionsatl.com/services/pool-inspection", "description": "Evaluation of pumps, filters, heaters, electrical, plumbing, shell integrity, and safety boundaries. Call (678) 480-2110 for Quote." },
         { "@type": "Service", "name": "Termite & WDO Inspection", "url": "https://www.fhinspectionsatl.com/services/termite-inspection", "description": "Official Georgia Wood Infestation Report by licensed pest control specialists. Call (678) 480-2110 for Quote." },
@@ -471,13 +472,18 @@ export default function Services() {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>New Construction Final Walkthrough</td>
-                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $400</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Thermal + 4K Aerial + Up to $35,000 Protection</td>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $345</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>Unified Single-Family Schedule &bull; 2 Certified Inspectors + Thermal + 4K Aerial + $35,000 Protection</td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>In-House Add-Ons: Mold/IAQ, DeKalb Low-Flow &amp; Repair Estimates</td>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>$295 / $75 / $85</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>Bundled with inspection (Standalone: $395 / $125 / $125)</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Specialty Add-Ons: Radon, Sewer Scope, Mold/IAQ, WDO, Pool &amp; Commercial</td>
-                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700 }}>Call (678) 480-2110 for Quote</td>
-                  <td style={{ padding: '0.55rem 0.9rem' }}>Property-specific testing &amp; accredited lab or camera reports</td>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Partner / Variable Add-Ons: Radon, Sewer Scope, WDO, Pool &amp; Commercial</td>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700 }}>Call (678) 480-2110</td>
+                  <td style={{ padding: '0.55rem 0.9rem' }}>Radon From $175 (confirm distance); Sewer Scope depends on access/plumbing removal; Termite &amp; Pool partner-performed</td>
                 </tr>
               </tbody>
             </table>
@@ -908,7 +914,7 @@ export default function Services() {
             <Link href="/services/buyer-inspection/acworth" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Acworth Buyer Home Inspection (From $345)</Link>
             <Link href="/services/buyer-inspection/fairburn" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Fairburn Buyer Home Inspection (From $345)</Link>
             <Link href="/services/termite-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Georgia Wood Destroying Organism (WDO) &amp; Termite Inspection</Link>
-            <Link href="/services/new-construction-inspection/palmetto" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Palmetto New Construction (From $400)</Link>
+            <Link href="/services/new-construction-inspection/palmetto" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Palmetto New Construction (From $345)</Link>
             <Link href="/services/pre-drywall-inspection/tyrone" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Tyrone Pre-Drywall (From $275)</Link>
             <Link href="/services/mold-testing/woodstock" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Woodstock Mold Testing</Link>
             <Link href="/services/sewer-scope-inspection/atlanta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Atlanta Sewer Scope</Link>

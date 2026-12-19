@@ -119,7 +119,7 @@ export function auditDataSources() {
       issues.push(`cities.json scar or $300 leak on ${c['City Name']}`);
     }
     const ld = typeof c['JSON-LD Schema'] === 'string' ? JSON.parse(c['JSON-LD Schema']) : c['JSON-LD Schema'];
-    if (ld?.priceRange !== '$295 - $985') issues.push(`cities.json priceRange drift on ${c['City Name']}`);
+    if (ld?.priceRange !== '$295 - $895+') issues.push(`cities.json priceRange drift on ${c['City Name']}`);
     if (c['Last Refreshed'] && (todayMs - Date.parse(c['Last Refreshed'])) / 86400000 > 30) staleCities++;
   }
   if (staleCities > 0) issues.push(`${staleCities} cities in cities.json have Last Refreshed > 30 days old`);

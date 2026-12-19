@@ -1,8 +1,14 @@
 import { NextResponse } from 'next/server';
+import { enforceApiSecurity, isAuthorizedAdminRequest } from '../../../lib/apiSecurity.js';
 
 export async function GET(request) {
   const { searchParams } = new URL(request.url);
-  const q = searchParams.get('q');
+  if (!isAuthorizedAdminRequest({ headers: request.headers, cookies: request.cookies, searchParams })) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401, headers: { 'Cache-Control': 'private, no-store' } });
+  }
+  const sec = enforceApiSecurity(request, { routeKey: 'api-keyword-check', maxRequests: 10, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
+  const q = String(searchParams.get('q') || '').trim().slice(0, 120);
 
   if (!q) {
     return NextResponse.json({ error: 'Missing query parameter q' }, { status: 400 });
@@ -42,7 +48,7 @@ export async function GET(request) {
         `${q} cost atlanta`
       ],
       fallback: true,
-      error: error.message
+      error: 'Keyword suggestion lookup unavailable'
     });
   }
 }

@@ -22,8 +22,19 @@ export async function GET(request) {
   const url = new URL(request.url);
   const isAdmin = isAuthorizedAdminRequest({
     headers: request.headers,
+    cookies: request.cookies,
     searchParams: url.searchParams,
   });
+  if (!isAdmin) {
+    return NextResponse.json(
+      {
+        ok: true,
+        authorized: false,
+        priorityOneHub: FORESIGHT_UNIFIED_PERSONA.priorityOneHub,
+      },
+      { headers: { 'Cache-Control': 'private, no-store' } }
+    );
+  }
   const truth = readDataJsonSafe('truth.json', {});
   const underContract = readDataJsonSafe('under-contract-realtors.json', []);
   const cloudQueue = readDataJsonSafe('cloud-realtor-nurture-queue.json', []);
@@ -57,10 +68,14 @@ export async function GET(request) {
     recentUnderContract: isAdmin ? underContract.slice(0, 12) : [],
     studioPackets: Array.isArray(studioPackets) ? studioPackets.slice(0, 12) : [],
     linkedInPosts: (Array.isArray(linkedInPosts) ? linkedInPosts : (linkedInPosts.posts || [])).slice(0, 8)
-  });
+  }, { headers: { 'Cache-Control': 'private, no-store' } });
 }
 
 export async function POST(request) {
+  const url = new URL(request.url);
+  if (!isAuthorizedAdminRequest({ headers: request.headers, cookies: request.cookies, searchParams: url.searchParams })) {
+    return NextResponse.json({ ok: false, error: 'Unauthorized' }, { status: 401, headers: { 'Cache-Control': 'private, no-store' } });
+  }
   const sec = enforceApiSecurity(request, { routeKey: 'api-studio', maxRequests: 15, windowMs: 60_000 });
   if (!sec.ok) return sec.response;
   try {
@@ -86,7 +101,7 @@ export async function POST(request) {
         singleFamily: `From ${p.singleFamily || '$345'}`,
         condoTownhome: `From ${p.condoTownhome || '$295'}`,
         preDrywall: `From ${p.preDrywall || '$275'}`,
-        newConstruction: `From ${p.newConstruction || '$400'}`,
+        newConstruction: `From ${p.newConstruction || '$345'}`,
         elevenMonthWarranty: `From ${p.elevenMonthWarranty || '$345'}`,
         dekalbLowFlow: dekalbPrice,
         combinedWarranty: truth.business?.warranties?.combinedProtection || '$35,000'
@@ -95,23 +110,23 @@ export async function POST(request) {
         avatarPrompt: `@plsinspectnow standing on-site in ${city}, Georgia wearing a crisp Foresight Home Inspections polo, warm natural daylight, 9:16 vertical 4K.`,
         hook0to3s: `Buying or building a home in ${city}? Here is what most people miss about ${topic} before closing—and how catching it early saves thousands in seller credits.`,
         body3to22s: `I'm Christopher Boykin, Certified Master Inspector with Foresight Home Inspections. Under InterNACHI Standards of Practice, we send two certified inspectors to every property—evaluating structural framing, roofing, electrical, plumbing, and HVAC with free calibrated infrared thermal imaging and free 4K aerial roof scans.${dekalbNote}`,
-        cta22to29s: `Single-family homes start from ${p.singleFamily || '$345'}, condos from ${p.condoTownhome || '$295'}, Phase 1 Pre-Drywall from ${p.preDrywall || '$275'}, and New Construction from ${p.newConstruction || '$400'}—all backed by up to $35,000 in warranty protection. Book in 30 seconds at fhinspectionsatl.com/quote or call (678) 480-2110.`
+        cta22to29s: `Single-family homes start from ${p.singleFamily || '$345'}, condos from ${p.condoTownhome || '$295'}, Phase 1 Pre-Drywall from ${p.preDrywall || '$275'}, and New Construction from ${p.newConstruction || '$345'}—all backed by up to $35,000 in warranty protection. Book in 30 seconds at fhinspectionsatl.com/quote or call (678) 480-2110.`
       },
       carouselSlides: [
         `Slide 1 (Hook): ${topic} in ${city}, GA — What Every Buyer & Realtor Needs to Check Before Closing`,
         `Slide 2 (The Hidden Risk & Seller Credits): Georgia doesn't require a state license for home inspectors. Catching hidden moisture, roof leaks, and wiring hazards before due diligence ends helps buyers ask for $1,500–$12,000+ in seller repair credits.`,
         `Slide 3 (Two Inspectors on Every Home): Foresight sends 2 Certified Inspectors together so nothing gets rushed, plus Free Thermal Camera Scans + Free 4K Aerial Roof Scans.`,
-        `Slide 4 (Transparent Starting Pricing): Homes from ${p.singleFamily || '$345'} • Condos from ${p.condoTownhome || '$295'} • Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$400'} • 11-Month Warranty from ${p.elevenMonthWarranty || '$345'}.`,
+        `Slide 4 (Transparent Starting Pricing): Homes from ${p.singleFamily || '$345'} • Condos from ${p.condoTownhome || '$295'} • Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$345'} • 11-Month Warranty from ${p.elevenMonthWarranty || '$345'}.`,
         `Slide 5 (Action): Backed by $35,000 in Combined Warranty & Guarantee Protection. Instant quote at fhinspectionsatl.com/quote | (678) 480-2110`
       ],
       socialPosts: {
-        gbp: `🏡 ${topic} in ${city}, GA\n\nAt Foresight Home Inspections, LLC, we send two certified inspectors to every job. We include free thermal camera scans, free aerial roof photos, and same-day digital reports to back up your buyer's repair requests.${dekalbNote}\n\n✅ Homes from ${p.singleFamily || '$345'} | Condos from ${p.condoTownhome || '$295'} | Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$400'}\n🛡️ Backed by $35,000 in Combined Warranty & Guarantee Protection\n👉 Instant Quote: https://www.fhinspectionsatl.com/quote | (678) 480-2110`,
-        linkedin: `Most buyers and agents in ${city} assume one inspector walking through alone catches everything on ${topic}.\n\nHere's what our two-inspector Certified Master Inspector (CMI) team sees every week across Metro Atlanta, and how clear photos help protect thousands in Georgia Repair Amendment credits:\n\n1. Two certified inspectors on every house so one covers the structure and roof while the other checks outlets, appliances, and plumbing.\n2. Free thermal camera scans and aerial roof photos on every full inspection.\n3. Clear starting rates: Single-Family Homes (From ${p.singleFamily || '$345'}), Condos/Townhomes (From ${p.condoTownhome || '$295'}), Phase 1 Pre-Drywall (From ${p.preDrywall || '$275'}), New Construction Final (From ${p.newConstruction || '$400'}), and 11-Month Builder Warranty (From ${p.elevenMonthWarranty || '$345'}).${dekalbNote}\n4. Up to $35,000 in combined warranty and guarantee protection ($0 deductible).\n\nNeed a 48-hour inspection slot in ${city}? Grab an instant quote at https://www.fhinspectionsatl.com/quote or text/call (678) 480-2110.`,
-        instagramReels: `${topic} in ${city}, GA 🔍🏡 Two Certified Inspectors on every home + Free Thermal Camera Scans + Free Aerial Roof Photos! Homes from ${p.singleFamily || '$345'}, Condos from ${p.condoTownhome || '$295'}, Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$400'}. Backed by $35,000 in protection. Link in bio or visit https://www.fhinspectionsatl.com/quote #AtlantaRealEstate #AtlantaRealtor #HomeInspection #${city.replace(/\s+/g, '')}GA`
+        gbp: `🏡 ${topic} in ${city}, GA\n\nAt Foresight Home Inspections, LLC, we send two certified inspectors to every job. We include free thermal camera scans, free aerial roof photos, and same-day digital reports to back up your buyer's repair requests.${dekalbNote}\n\n✅ Homes from ${p.singleFamily || '$345'} | Condos from ${p.condoTownhome || '$295'} | Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$345'}\n🛡️ Backed by $35,000 in Combined Warranty & Guarantee Protection\n👉 Instant Quote: https://www.fhinspectionsatl.com/quote | (678) 480-2110`,
+        linkedin: `Most buyers and agents in ${city} assume one inspector walking through alone catches everything on ${topic}.\n\nHere's what our two-inspector Certified Master Inspector (CMI) team sees every week across Metro Atlanta, and how clear photos help protect thousands in Georgia Repair Amendment credits:\n\n1. Two certified inspectors on every house so one covers the structure and roof while the other checks outlets, appliances, and plumbing.\n2. Free thermal camera scans and aerial roof photos on every full inspection.\n3. Clear starting rates: Single-Family Homes (From ${p.singleFamily || '$345'}), Condos/Townhomes (From ${p.condoTownhome || '$295'}), Phase 1 Pre-Drywall (From ${p.preDrywall || '$275'}), New Construction Final (From ${p.newConstruction || '$345'}), and 11-Month Builder Warranty (From ${p.elevenMonthWarranty || '$345'}).${dekalbNote}\n4. Up to $35,000 in combined warranty and guarantee protection ($0 deductible).\n\nNeed a 48-hour inspection slot in ${city}? Grab an instant quote at https://www.fhinspectionsatl.com/quote or text/call (678) 480-2110.`,
+        instagramReels: `${topic} in ${city}, GA 🔍🏡 Two Certified Inspectors on every home + Free Thermal Camera Scans + Free Aerial Roof Photos! Homes from ${p.singleFamily || '$345'}, Condos from ${p.condoTownhome || '$295'}, Pre-Drywall from ${p.preDrywall || '$275'} / New Construction from ${p.newConstruction || '$345'}. Backed by $35,000 in protection. Link in bio or visit https://www.fhinspectionsatl.com/quote #AtlantaRealEstate #AtlantaRealtor #HomeInspection #${city.replace(/\s+/g, '')}GA`
       },
       emailCampaignSnippet: {
         subject: `Quick note on ${topic} for your ${city} buyers (2-Inspector CMI Team)`,
-        body: `Hi {{FirstName}},\n\nI work closely with agents in ${city} on ${topic} and wanted to share our current 48-hour due diligence availability.\n\nMy partner and I inspect every home as a two-inspector Certified Master Inspector (CMI) team with active SUPRA eKEY access and same-day digital reports built to back up your buyer's repair requests:\n• Single-Family Homes (From ${p.singleFamily || '$345'}) & Condos/Townhomes (From ${p.condoTownhome || '$295'})\n• Phase 1 Pre-Drywall (From ${p.preDrywall || '$275'}), New Construction Final (From ${p.newConstruction || '$400'}) & 11-Month Warranty (From ${p.elevenMonthWarranty || '$345'})\n• Free Thermal Camera Scans, Free Aerial Roof Photos & $35,000 Combined Protection${dekalbNote ? '\n• ' + dekalbNote.trim() : ''}\n\nInstant Quote: https://www.fhinspectionsatl.com/quote\nDirect Priority Desk: (678) 480-2110\n\nBest regards,\nChristopher Boykin, CMI`
+        body: `Hi {{FirstName}},\n\nI work closely with agents in ${city} on ${topic} and wanted to share our current 48-hour due diligence availability.\n\nMy partner and I inspect every home as a two-inspector Certified Master Inspector (CMI) team with active SUPRA eKEY access and same-day digital reports built to back up your buyer's repair requests:\n• Single-Family Homes (From ${p.singleFamily || '$345'}) & Condos/Townhomes (From ${p.condoTownhome || '$295'})\n• Phase 1 Pre-Drywall (From ${p.preDrywall || '$275'}), New Construction Final (From ${p.newConstruction || '$345'}) & 11-Month Warranty (From ${p.elevenMonthWarranty || '$345'})\n• Free Thermal Camera Scans, Free Aerial Roof Photos & $35,000 Combined Protection${dekalbNote ? '\n• ' + dekalbNote.trim() : ''}\n\nInstant Quote: https://www.fhinspectionsatl.com/quote\nDirect Priority Desk: (678) 480-2110\n\nBest regards,\nChristopher Boykin, CMI`
       }
     };
 

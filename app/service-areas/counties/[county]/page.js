@@ -145,7 +145,7 @@ export default async function CountyPage({ params }) {
       "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
-      "priceRange": "$295 - $985",
+      "priceRange": "$295 - $895+",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1816 South Deshon Road",

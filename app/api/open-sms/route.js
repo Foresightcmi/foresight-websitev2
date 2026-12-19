@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import fs from 'node:fs';
 import path from 'node:path';
+import { enforceApiSecurity, isAuthorizedAdminRequest } from '../../../lib/apiSecurity.js';
 
 const CONFIG_PATH = path.join(process.cwd(), 'data', 'opensms-config.json');
 const LOG_PATH = path.join(process.cwd(), 'data', 'opensms-outreach-log.json');
@@ -33,7 +34,22 @@ function isAllowedGatewayUrl(rawUrl) {
   return /^http:\/\/(127\.0\.0\.1|192\.168\.\d{1,3}\.\d{1,3}|10\.\d{1,3}\.\d{1,3}\.\d{1,3}):9292(\/sms\/?)?$/i.test(trimmed);
 }
 
-export async function GET() {
+function checkAdmin(request) {
+  const url = new URL(request.url);
+  return isAuthorizedAdminRequest({
+    headers: request.headers,
+    cookies: request.cookies,
+    searchParams: url.searchParams,
+  });
+}
+
+export async function GET(request) {
+  if (!checkAdmin(request)) {
+    return NextResponse.json(
+      { error: 'Unauthorized' },
+      { status: 401, headers: { 'Cache-Control': 'private, no-store' } }
+    );
+  }
   const { apiKey, gatewayUrl } = getOpenSmsConfig();
   let totalDispatched = 0;
   try {
@@ -52,10 +68,18 @@ export async function GET() {
 }
 
 export async function POST(request) {
+  if (!checkAdmin(request)) {
+    return NextResponse.json(
+      { error: 'Unauthorized' },
+      { status: 401, headers: { 'Cache-Control': 'private, no-store' } }
+    );
+  }
+  const sec = enforceApiSecurity(request, { routeKey: 'api-open-sms', maxRequests: 20, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const body = await request.json();
     const { action, apiKey, gatewayUrl, to, message, leadId, targetName, address, role } = body || {};
-    const resolvedMessage = message || body?.body || body?.text;
+    const resolvedMessage = String(message || body?.body || body?.text || '').slice(0, 1600);
 
     if (action === 'save_key') {
       const cleanKey = String(apiKey || '').trim();

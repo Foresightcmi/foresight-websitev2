@@ -7,6 +7,7 @@ import {
   computeConcession,
 } from '../../../lib/repairEngine';
 import { resolveGeminiTextModels } from '../../../lib/gemini-model-resolver.mjs';
+import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
 
 export const maxDuration = 60;
 
@@ -115,6 +116,8 @@ async function analyzeWithGemini({ pdfBuffer, rawText, zipCode, regional }) {
 }
 
 export async function POST(req) {
+  const sec = enforceApiSecurity(req, { routeKey: 'api-analyze', maxRequests: 8, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const contentType = req.headers.get('content-type') || '';
     let rawText = '';
@@ -144,6 +147,9 @@ export async function POST(req) {
         const fileName = (file.name || '').toLowerCase();
 
         if (fileName.endsWith('.pdf')) {
+          if (buffer.length < 5 || buffer.subarray(0, 5).toString('ascii') !== '%PDF-') {
+            return NextResponse.json({ error: 'Invalid PDF file.' }, { status: 400 });
+          }
           pdfBuffer = buffer;
           rawText = extractTextFromPdfBuffer(buffer) || '';
         } else {
@@ -226,7 +232,7 @@ export async function POST(req) {
   } catch (error) {
     console.error('Inspection analysis error:', error);
     return NextResponse.json(
-      { error: error.message || 'Failed to process inspection report' },
+      { error: 'Failed to process inspection report' },
       { status: 500 }
     );
   }

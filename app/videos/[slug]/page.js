@@ -13,8 +13,8 @@ export const SERVICE_VIDEOS = [
     cardTitle: 'New Construction Home Inspection Video (Pre-Drywall & Final)',
     shortTitle: 'New Construction Multi-Phase Inspections',
     metaTitle: 'New Construction Inspection Video Atlanta | From $275',
-    metaDescription: 'Watch CMI Christopher Boykin explain Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) inspections across Metro Atlanta.',
-    description: 'Certified Master Inspector® Christopher Boykin explains how Foresight Home Inspections conducts independent Phase 1 Pre-Drywall (from $275) and Phase 2 Final Walkthrough (from $400) inspections across Metro Atlanta using a two-inspector team.',
+    metaDescription: 'Watch CMI Christopher Boykin explain Phase 1 Pre-Drywall (From $275) & Final New Construction (From $345) inspections across Metro Atlanta.',
+    description: 'Certified Master Inspector® Christopher Boykin explains how Foresight Home Inspections conducts independent Phase 1 Pre-Drywall (from $275) and Phase 2 Final Walkthrough (from $345) inspections across Metro Atlanta using a two-inspector team.',
     videoUrl: '/videos/services/new-construction.mp4',
     posterUrl: '/images/services/new-construction-poster.webp',
     durationIso: 'PT30S',
@@ -22,10 +22,10 @@ export const SERVICE_VIDEOS = [
     durationDisplay: '0:30',
     uploadDate: '2026-10-11T00:00:00Z',
     serviceHref: '/services/new-construction-inspection',
-    startingPrice: 'From $275 (Pre-Drywall) / From $400 (Final)',
+    startingPrice: 'From $275 (Pre-Drywall) / From $345 (Final)',
     takeaways: [
       'Phase 1 Pre-Drywall Rough-In Inspection (from $275) evaluates load-bearing framing, shear walls, PEX plumbing manifolds, HVAC ductwork, and rough electrical wiring before insulation and drywall conceal defects.',
-      'Phase 2 Final Walkthrough Inspection (from $400) sends two certified inspectors with infrared thermal cameras and 4K roof scans to check HVAC, plumbing, electrical, roof, and structure before closing.',
+      'Phase 2 Final Walkthrough Inspection (from $345) sends two certified inspectors with infrared thermal cameras and 4K roof scans to check HVAC, plumbing, electrical, roof, and structure before closing.',
       'Backed by our $10,000 Elite Master Inspection Warranty ($0 deductible) plus InterNACHI® $25,000 Honor Guarantee.'
     ]
   },
@@ -404,7 +404,7 @@ export default async function ServiceVideoWatchPage({ params }) {
             Georgia doesn&apos;t license home inspectors at the state level. That&apos;s why verified credentials and a clear process matter before your Georgia Purchase Agreement due diligence period ends. Every Foresight visit is led under Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), following InterNACHI Standards of Practice across 87 Metro Atlanta cities and 20 counties.
           </p>
           <p style={{ marginTop: 0, marginBottom: '1rem' }}>
-            Single-family inspections start From $345, condos and townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400. Call (678) 480-2110 for Quote on specialty and auxiliary services. We send two certified inspectors to every home so nothing gets rushed or missed from solo fatigue. Every full residential visit includes calibrated infrared thermal camera scans, 4K aerial roof photos where airspace and weather allow, and a same-day interactive digital report with our Digital Repair Request Builder. You also get $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee).
+            Single-family inspections start From $345, condos and townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345. Call (678) 480-2110 for Quote on specialty and auxiliary services. We send two certified inspectors to every home so nothing gets rushed or missed from solo fatigue. Every full residential visit includes calibrated infrared thermal camera scans, 4K aerial roof photos where airspace and weather allow, and a same-day interactive digital report with our Digital Repair Request Builder. You also get $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible plus InterNACHI&apos;s $25,000 Honor Guarantee).
           </p>
           <p style={{ margin: 0 }}>
             Catching roof, framing, electrical, plumbing, or environmental issues early saves real money. You get regional contractor cost data ($1,250 to $14,200+ in typical major-system repair costs) to back up your Georgia Repair Amendment before closing.

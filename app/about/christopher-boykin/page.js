@@ -68,7 +68,7 @@ const CREDENTIAL_TABLE = [
     issuer: 'InterNACHI Building Science Division',
     earned: '2024 — Active Standing',
     protectionImpact:
-      'Qualifies phased framing, shear wall, truss, rough-in MEP, and final closing evaluations (Pre-Drywall From $275; Final New Construction From $400).',
+      'Qualifies phased framing, shear wall, truss, rough-in MEP, and final closing evaluations (Pre-Drywall From $275; Final New Construction From $345).',
   },
   {
     credential: 'InterNACHI® Certified Moisture Intrusion Inspector',
@@ -222,11 +222,11 @@ const FAQS = [
   },
   {
     q: 'What does a two-inspector CMI evaluation cost, and what protection is included?',
-    a: 'Single-family inspections (Buyer, Pre-Listing, and 11-Month Warranty) start From $345, and condos or townhomes start From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Every primary inspection includes calibrated thermal scans, 4K aerial roof photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
+    a: 'Single-family homes, townhomes, and Final New Construction start From $345 (up to $895 at 6,000 sq ft; estates 6,001+ custom quoted). Condos start From $295 ($295 <=1,000; $335 <=1,500; $375 <=2,000; +$45/500 sq ft >2,000). Phase 1 Pre-Drywall starts From $275, and Repair Re-Inspections are $150. Every primary inspection includes calibrated thermal scans, 4K aerial roof photos, a same-day interactive digital report, and $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
   },
   {
     q: 'How do complexity adjustments, Realtor courtesy discounts, and auxiliary services work?',
-    a: 'Homes with an unfinished crawlspace, unfinished basement, or 50+ year age carry a +$75 complexity adjustment each. Verified Licensed Georgia Realtors with an active GREC License # receive a -$25 courtesy discount. Call (678) 480-2110 for quotes on Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificates, Commercial PCA, and Repair Cost Estimates.',
+    a: 'Homes with an unfinished crawlspace, unfinished basement, or 50+ year age carry a +$75 complexity adjustment each. Verified Licensed Georgia Realtors with an active GREC License # receive a -$25 courtesy discount. In-house fixed add-ons (bundled / standalone) are Mold/IAQ $295 / $395, DeKalb Low-Flow $75 / $125, and Repair Cost Estimates $85 / $125. Call (678) 480-2110 for Radon (From $175, confirm distance), Sewer Scope (depends on access / plumbing removal), Termite/WDO, Pool & Spa, STR Compliance, Detached Buildings (From $150), and Commercial PCA.',
   },
 ];
 
@@ -861,7 +861,7 @@ export default function ChristopherBoykinCvPage() {
               Transparent Pricing vs. $1,250–$14,200+ in Georgia Repair Credits
             </h3>
             <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-              One hidden crawlspace leak, unsafe electrical panel, or polybutylene supply line often runs $1,250 to $14,200+ in Metro Atlanta repair quotes and Georgia Repair Amendment credits. Compare that to our published rates: Single-Family Homes (Buyer, Pre-Listing, 11-Month Warranty) start From $345, and Condos &amp; Townhomes start From $295 (&lt;= 1,000 sq ft = $295; &gt; 1,000 sq ft = $325). Phase 1 Pre-Drywall starts From $275, Final New Construction starts From $400, and Repair Re-Inspections are $200. Unfinished crawlspaces, unfinished basements, and 50+ year homes add $75 each, and Verified Licensed Georgia Realtors (active GREC License # required) receive a -$25 courtesy discount. Call (678) 480-2110 for Quote on Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, DeKalb Low-Flow Certificates, Commercial PCA, and Repair Cost Estimates.
+              One hidden crawlspace leak, unsafe electrical panel, or polybutylene supply line often runs $1,250 to $14,200+ in Metro Atlanta repair quotes and Georgia Repair Amendment credits. Compare that to our published rates: Single-Family Homes, Townhomes, and Final New Construction start From $345 (up to $895 at 6,000 sq ft; estates 6,001+ custom quoted). Condos start From $295 (&le;1,000 = $295; 1,001–1,500 = $335; 1,501–2,000 = $375; &gt;2,000 = +$45/500 sq ft). Phase 1 Pre-Drywall starts From $275, and Repair Re-Inspections are $150. Unfinished crawlspaces, unfinished basements, and 50+ year homes add $75 each, and Verified Licensed Georgia Realtors (active GREC License # required) receive a -$25 courtesy discount. In-house add-ons (bundled / standalone): Mold/IAQ $295 / $395, DeKalb Low-Flow $75 / $125, Repair Estimates $85 / $125. Call (678) 480-2110 for Radon (From $175, confirm distance), Sewer Scope (depends on access / plumbing removal), Termite/WDO, Pool &amp; Spa, STR Compliance, and Commercial PCA.
             </p>
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <Link href="/repair-credit-calculator" className="btn btn-gold">

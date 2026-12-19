@@ -118,7 +118,7 @@ export default async function NeighborhoodPage({ params }) {
       name: 'Foresight Home Inspections, LLC',
       image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       telephone: '+1-678-480-2110',
-      priceRange: '$295 - $985',
+      priceRange: '$295 - $895+',
       address: {
         '@type': 'PostalAddress',
         streetAddress: '1816 South Deshon Road',
@@ -382,7 +382,7 @@ export default async function NeighborhoodPage({ params }) {
                 'radon-testing': '48-Hour Continuous Radon Test',
                 'termite-inspection': 'Official GA WDO Termite Letter',
                 'pool-inspection': 'Pool & Spa Inspection',
-                'new-construction-inspection': 'New Construction Inspection (From $400)',
+                'new-construction-inspection': 'New Construction Inspection (From $345)',
                 '11-month-warranty-inspection': '11-Month Builder Warranty (From $345)',
                 'pre-drywall-inspection': 'Pre-Drywall Framing Inspection (From $275)',
                 'pre-listing-inspection': 'Pre-Listing Seller Inspection (From $345)',

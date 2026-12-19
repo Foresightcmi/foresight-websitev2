@@ -84,7 +84,7 @@ export default function LifespanGraderClient() {
           </span>
         </p>
         <p style={{ fontSize: '0.9rem', color: '#cbd5e1', marginBottom: '14px' }}>
-          Compare that repair exposure to a two-inspector home inspection with free calibrated infrared thermal imaging. Single-Family homes start From $345, Condos From $295, Pre-Drywall From $275, and New Construction From $400 (Auxiliary Diagnostics: Call for Quote).
+          Compare that repair exposure to a two-inspector home inspection with free calibrated infrared thermal imaging. Single-Family homes start From $345, Condos From $295, Pre-Drywall From $275, and New Construction From $345 (Auxiliary Diagnostics: Call for Quote).
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
           <Link href="/quote" style={{ background: '#D4AF37', color: '#111827', fontWeight: 700, padding: '12px 18px', borderRadius: '8px', textDecoration: 'none' }}>

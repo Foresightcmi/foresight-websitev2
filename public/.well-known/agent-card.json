@@ -39,7 +39,7 @@
     {
       "id": "calculate_quote",
       "name": "Calculate Metro Atlanta Inspection Quote",
-      "description": "Calculate upfront square-footage pricing plus complexity fees. Homes start From $345, Condos From $295, Pre-Drywall From $275 (up to 2,500 sq ft; $300 for 2,501+ sq ft), and Final New Construction From $400.",
+      "description": "Calculate upfront square-footage pricing plus complexity fees. Homes start From $345, Condos From $295, Pre-Drywall From $275 (<=2,500 sq ft: $275; 2,501-4,000: $325; 4,001-5,500: $375; >5,500: custom from $425), and Final New Construction From $345.",
       "tags": ["pricing", "quote", "home-inspection", "metro-atlanta"],
       "examples": ["Calculate a buyer home inspection quote for a 2,400 sq ft crawlspace home in Decatur, GA."]
     },

@@ -39,7 +39,7 @@ test('1. sanitizeCityHtml is 100% idempotent and heals Gainesville ($300) pool &
     const raw = JSON.stringify(c);
     assert.equal(/\(\s*\$300\s*\)|is is custom-quoted|\(\(Call\b|Quote\+\)|Schedule certified Service|\bwithexactly\b/i.test(raw), false, `Scar or $300 leak in ${c['City Name']}`);
     const ld = JSON.parse(c['JSON-LD Schema']);
-    assert.equal(ld.priceRange, '$295 - $985');
+    assert.equal(ld.priceRange, '$295 - $895+');
     const fbUrls = (ld.sameAs || []).filter((u) => u.includes('facebook'));
     assert.deepEqual(fbUrls, ['https://www.facebook.com/fhinspectionsatl/']);
     if (!c['Manual Override']) {

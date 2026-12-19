@@ -8,7 +8,7 @@ import GeoTrustBanner from './components/GeoTrustBanner';
 import WidgetWrapper from './components/WidgetWrapper';
 import Breadcrumbs from './components/Breadcrumbs';
 import StickyCallBar from './components/StickyCallBar';
-import GooglePreferredSource from './components/GooglePreferredSource';
+import GooglePreferredSourceFooter from './components/GooglePreferredSourceFooter';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -132,7 +132,7 @@ export default function RootLayout({ children }) {
           "https://www.instagram.com/fhinspectionsatl/",
           "https://www.tiktok.com/@fhinspectionsatl"
         ],
-        "priceRange": "$295 - $985",
+        "priceRange": "$295 - $895+",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "1816 South Deshon Road",
@@ -180,316 +180,8 @@ export default function RootLayout({ children }) {
           {
             "@type": "State",
             "name": "Georgia"
-          },
-          {
-            "@type": "City",
-            "name": "Acworth"
-          },
-        {
-              "@type": "City",
-              "name": "Alpharetta"
-        },
-        {
-              "@type": "City",
-              "name": "Atlanta"
-        },
-        {
-              "@type": "City",
-              "name": "Austell"
-        },
-        {
-              "@type": "City",
-              "name": "Avondale Estates"
-        },
-        {
-              "@type": "City",
-              "name": "Berkeley Lake"
-        },
-        {
-              "@type": "City",
-              "name": "Between"
-        },
-        {
-              "@type": "City",
-              "name": "Brookhaven"
-        },
-        {
-              "@type": "City",
-              "name": "Brooks"
-        },
-        {
-              "@type": "City",
-              "name": "Buford"
-        },
-        {
-              "@type": "City",
-              "name": "Chamblee"
-        },
-        {
-              "@type": "City",
-              "name": "Chattahoochee Hills"
-        },
-        {
-              "@type": "City",
-              "name": "Clarkston"
-        },
-        {
-              "@type": "City",
-              "name": "College Park"
-        },
-        {
-              "@type": "City",
-              "name": "Conyers"
-        },
-        {
-              "@type": "City",
-              "name": "Covington"
-        },
-        {
-              "@type": "City",
-              "name": "Dacula"
-        },
-        {
-              "@type": "City",
-              "name": "Decatur"
-        },
-        {
-              "@type": "City",
-              "name": "Doraville"
-        },
-        {
-              "@type": "City",
-              "name": "Duluth"
-        },
-        {
-              "@type": "City",
-              "name": "Dunwoody"
-        },
-        {
-              "@type": "City",
-              "name": "East Point"
-        },
-        {
-              "@type": "City",
-              "name": "Fairburn"
-        },
-        {
-              "@type": "City",
-              "name": "Fayetteville"
-        },
-        {
-              "@type": "City",
-              "name": "Forest Park"
-        },
-        {
-              "@type": "City",
-              "name": "Good Hope"
-        },
-        {
-              "@type": "City",
-              "name": "Grantville"
-        },
-        {
-              "@type": "City",
-              "name": "Grayson"
-        },
-        {
-              "@type": "City",
-              "name": "Hampton"
-        },
-        {
-              "@type": "City",
-              "name": "Hapeville"
-        },
-        {
-              "@type": "City",
-              "name": "Haralson"
-        },
-        {
-              "@type": "City",
-              "name": "Jersey"
-        },
-        {
-              "@type": "City",
-              "name": "Johns Creek"
-        },
-        {
-              "@type": "City",
-              "name": "Jonesboro"
-        },
-        {
-              "@type": "City",
-              "name": "Kennesaw"
-        },
-        {
-              "@type": "City",
-              "name": "Lawrenceville"
-        },
-        {
-              "@type": "City",
-              "name": "Lilburn"
-        },
-        {
-              "@type": "City",
-              "name": "Lithonia"
-        },
-        {
-              "@type": "City",
-              "name": "Locust Grove"
-        },
-        {
-              "@type": "City",
-              "name": "Loganville"
-        },
-        {
-              "@type": "City",
-              "name": "Mansfield"
-        },
-        {
-              "@type": "City",
-              "name": "Marietta"
-        },
-        {
-              "@type": "City",
-              "name": "McDonough"
-        },
-        {
-              "@type": "City",
-              "name": "Milton"
-        },
-        {
-              "@type": "City",
-              "name": "Monroe"
-        },
-        {
-              "@type": "City",
-              "name": "Moreland"
-        },
-        {
-              "@type": "City",
-              "name": "Morrow"
-        },
-        {
-              "@type": "City",
-              "name": "Mountain Park"
-        },
-        {
-              "@type": "City",
-              "name": "Newborn"
-        },
-        {
-              "@type": "City",
-              "name": "Newnan"
-        },
-        {
-              "@type": "City",
-              "name": "Norcross"
-        },
-        {
-              "@type": "City",
-              "name": "Oxford"
-        },
-        {
-              "@type": "City",
-              "name": "Palmetto"
-        },
-        {
-              "@type": "City",
-              "name": "Peachtree City"
-        },
-        {
-              "@type": "City",
-              "name": "Peachtree Corners"
-        },
-        {
-              "@type": "City",
-              "name": "Pine Lake"
-        },
-        {
-              "@type": "City",
-              "name": "Porterdale"
-        },
-        {
-              "@type": "City",
-              "name": "Powder Springs"
-        },
-        {
-              "@type": "City",
-              "name": "Redan"
-        },
-        {
-              "@type": "City",
-              "name": "Roswell"
-        },
-        {
-              "@type": "City",
-              "name": "Sandy Springs"
-        },
-        {
-              "@type": "City",
-              "name": "Senoia"
-        },
-        {
-              "@type": "City",
-              "name": "Sharpsburg"
-        },
-        {
-              "@type": "City",
-              "name": "Smyrna"
-        },
-        {
-              "@type": "City",
-              "name": "Snellville"
-        },
-        {
-              "@type": "City",
-              "name": "South Fulton"
-        },
-        {
-              "@type": "City",
-              "name": "Stockbridge"
-        },
-        {
-              "@type": "City",
-              "name": "Stone Mountain"
-        },
-        {
-              "@type": "City",
-              "name": "Stonecrest"
-        },
-        {
-              "@type": "City",
-              "name": "Sugar Hill"
-        },
-        {
-              "@type": "City",
-              "name": "Suwanee"
-        },
-        {
-              "@type": "City",
-              "name": "Tucker"
-        },
-        {
-              "@type": "City",
-              "name": "Turin"
-        },
-        {
-              "@type": "City",
-              "name": "Tyrone"
-        },
-        {
-              "@type": "City",
-              "name": "Union City"
-        },
-        {
-              "@type": "City",
-              "name": "Walnut Grove"
-        },
-        {
-              "@type": "City",
-              "name": "Woolsey"
-        }
-  ],
+          }
+        ],
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -586,12 +278,12 @@ export default function RootLayout({ children }) {
       "name": "Home Inspection Services",
       "itemListElement": [
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Single-Family Home Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo and Townhome Inspection" }, "price": "295.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "295.00", "unitText": "starting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo Inspection" }, "price": "295.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "description": "Condo inspections start From $295. Townhomes use the unified Single-Family/Townhome schedule starting From $345.", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "295.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Listing Seller Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Builder Warranty Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection" }, "price": "275.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "275.00", "unitText": "starting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Final Inspection" }, "price": "400.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "400.00", "unitText": "starting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificate)" }, "description": "Call (678) 480-2110 for Quote", "url": "https://www.fhinspectionsatl.com/quote" }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Final Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Mold & Air Quality, DeKalb Low-Flow Certificate, Repair Cost Estimates, Radon, Sewer Scope, Termite/WDO, Pool & Spa, STR Compliance)" }, "description": "In-house fixed add-ons: Mold Testing $295, DeKalb Low-Flow Verification $75, Repair Cost Estimates $85. Radon Testing starts From $175 (call to confirm distance). Sewer Scope, Termite/WDO, and Pool inspections are partner-performed or access-dependent — call (678) 480-2110 for quote.", "url": "https://www.fhinspectionsatl.com/quote" }
       ]
     },
     "subjectOf": [
@@ -698,7 +390,7 @@ export default function RootLayout({ children }) {
         <StickyCallBar />
         <Script
           id="ga4-conversion-tracking"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               if (!window.__fhConversionTrackingBound) {
@@ -770,12 +462,12 @@ export default function RootLayout({ children }) {
                 <p style={{ fontStyle: 'italic', color: '#CBD5E1', marginBottom: '0.75rem', fontWeight: '600', fontSize: '1.05rem' }}>&quot;Hindsight is expensive... Choose Foresight!&quot;</p>
                 <p>Two certified inspectors walk every home together. One checks the roof and structure while the other tests plumbing, electrical, and HVAC.</p>
                 <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
-                    <Image src="/images/cmi_logo.webp" alt="Certified Master Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
-                    <Image src="/images/cpi_logo.webp" alt="Certified Professional Inspector Certification" width={104} height={104} sizes="104px" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
-                    <Image src="/images/internachi_new_construction_inspector.webp" alt="InterNACHI Certified New Construction Inspector" width={140} height={95} sizes="140px" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
-                    <Image src="/images/internachi_moisture_intrusion_inspector.webp" alt="InterNACHI Certified Moisture Intrusion Inspector" width={95} height={95} sizes="95px" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
-                    <Image src="/images/infrared-certified-white-text.webp" alt="InterNACHI Infrared Certified Inspector" width={95} height={95} sizes="95px" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
-                    <Image src="/images/11-month-warranty-logo.webp" alt="InterNACHI Certified 11th Month Warranty Inspector" width={95} height={95} sizes="95px" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
+                    <Image src="/images/cmi_logo.webp" alt="Certified Master Inspector Certification" width={104} height={104} sizes="104px" loading="lazy" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
+                    <Image src="/images/cpi_logo.webp" alt="Certified Professional Inspector Certification" width={104} height={104} sizes="104px" loading="lazy" style={{ height: '104px', width: '104px', objectFit: 'contain' }} />
+                    <Image src="/images/internachi_new_construction_inspector.webp" alt="InterNACHI Certified New Construction Inspector" width={140} height={95} sizes="140px" loading="lazy" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
+                    <Image src="/images/internachi_moisture_intrusion_inspector.webp" alt="InterNACHI Certified Moisture Intrusion Inspector" width={95} height={95} sizes="95px" loading="lazy" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
+                    <Image src="/images/infrared-certified-white-text.webp" alt="InterNACHI Infrared Certified Inspector" width={95} height={95} sizes="95px" loading="lazy" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
+                    <Image src="/images/11-month-warranty-logo.webp" alt="InterNACHI Certified 11th Month Warranty Inspector" width={95} height={95} sizes="95px" loading="lazy" style={{ height: '95px', width: 'auto', objectFit: 'contain' }} />
                 </div>
                 <div className="footer-socials">
                   <a href="https://www.youtube.com/@fhinspectionsatl" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="footer-social-link" title="YouTube">
@@ -809,7 +501,7 @@ export default function RootLayout({ children }) {
                     </svg>
                   </a>
                 </div>
-                <GooglePreferredSource variant="footer" />
+                <GooglePreferredSourceFooter />
               </div>
               <div>
                 <h3>Inspection Services</h3>

@@ -121,7 +121,7 @@ await check('8. Public v1 REST API & RFC 9457 JSON error responses (404/400/405)
   const okRes = await quoteMod.GET(new Request('https://www.fhinspectionsatl.com/api/v1/quote?sqft=2200&propertyType=single-family'));
   const okJson = await okRes.json();
   assert.equal(okRes.status, 200);
-  assert.equal(okJson.total, 475);
+  assert.equal(okJson.total, 465);
 
   const strRes = await quoteMod.GET(new Request('https://www.fhinspectionsatl.com/api/v1/quote?sqft=2200&serviceType=str'));
   const strJson = await strRes.json();

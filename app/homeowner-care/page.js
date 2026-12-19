@@ -98,7 +98,7 @@ const HOMEOWNER_FAQS = [
   },
   {
     q: 'How can past clients or Atlanta homeowners refer friends or schedule follow-up checks?',
-    a: 'Send friends shopping in Metro Atlanta our Homebuyer Red Flags & Warning Signs guide (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $200 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
+    a: 'Send friends shopping in Metro Atlanta our Homebuyer Red Flags & Warning Signs guide (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $150 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
   },
 ];
 
@@ -362,7 +362,7 @@ export default function HomeownerCarePage() {
                   New-Build Homeowners: Month-11 Builder Warranty Inspection (From $345)
                 </h2>
                 <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1rem' }}>
-                  Your first year of Georgia heat and rain brings out grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow issues. Don&apos;t let Day 365 turn $1,250–$14,200+ in builder defects into your own repair bill. Our two-inspector team gives you a photo-backed punch list (Single-Family From $345, Condos/Townhomes From $295, $200 Repair Re-Inspection).
+                  Your first year of Georgia heat and rain brings out grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow issues. Don&apos;t let Day 365 turn $1,250–$14,200+ in builder defects into your own repair bill. Our two-inspector team gives you a photo-backed punch list (Single-Family From $345, Condos/Townhomes From $295, $150 Repair Re-Inspection).
                 </p>
               </div>
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>

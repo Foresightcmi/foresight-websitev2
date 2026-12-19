@@ -134,17 +134,17 @@ const RED_FLAG_CARDS = [
     buildingScience:
       'County code inspectors only have a few minutes per stop to check bare-minimum life-safety code. They don\'t check builder quality, over-notched floor joists before drywall, missing hurricane ties, unsealed roof flashings, or crushed underground sewer lines.',
     twoInspectorProtocol:
-      'Christopher Boykin is an InterNACHI Certified New Construction Inspector and 11th Month Warranty Inspector. Our two-inspector team covers Phase 1 Pre-Drywall (From $275), Final New Construction (From $400), and Month-11 Builder Warranty (From $345), with free thermal and 4K aerial roof scans.',
+      'Christopher Boykin is an InterNACHI Certified New Construction Inspector and 11th Month Warranty Inspector. Our two-inspector team covers Phase 1 Pre-Drywall (From $275), Final New Construction (From $345), and Month-11 Builder Warranty (From $345), with free thermal and 4K aerial roof scans.',
     leverageRange: '$1,500 – $8,500+',
     leverageDetail:
-      'Catching framing mistakes before drywall (From $275) or documenting HVAC, roof, and grading issues before closing (From $400) can save $1,500–$8,500+ out of pocket. We also offer $200 Repair Re-Inspections to verify builder fixes.',
+      'Catching framing mistakes before drywall (From $275) or documenting HVAC, roof, and grading issues before closing (From $345) can save $1,500–$8,500+ out of pocket. We also offer $150 Repair Re-Inspections to verify builder fixes.',
     defectLinks: [
       { label: 'Why New Construction Needs Inspections', href: '/blog/why-new-construction-needs-inspections' },
       { label: 'Pre-Drywall Framing Checklist', href: '/blog/pre-drywall-framing-inspection-georgia-new-construction' },
     ],
     serviceLinks: [
       { label: 'Pre-Drywall Inspection (From $275)', href: '/services/pre-drywall-inspection' },
-      { label: 'Final New Construction (From $400)', href: '/services/new-construction-inspection' },
+      { label: 'Final New Construction (From $345)', href: '/services/new-construction-inspection' },
       { label: '11-Month Warranty (From $345)', href: '/services/11-month-warranty-inspection' },
     ],
   },
@@ -163,7 +163,7 @@ const RED_FLAG_CARDS = [
       'We send two certified inspectors together led by CMI Christopher Boykin, with active SUPRA lockbox access. You get free thermal and 4K aerial scans, a same-day interactive report with our Digital Repair Request Builder, and $35,000 combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee).',
     leverageRange: '$1,250 – $14,200+',
     leverageDetail:
-      'Same-day reports keep your due-diligence clock intact for $1,250–$14,200+ in seller closing credits (Single-Family From $345; Condos/Townhomes From $295 [<=1,000 sq ft = $295, >1,000 sq ft = $325]). For Radon, Termite/WDO, Sewer Scope, Pool & Spa, or Repair Cost Estimates, Call (678) 480-2110 for Quote.',
+      'Same-day reports keep your due-diligence clock intact for $1,250–$14,200+ in seller closing credits (Single-Family & Townhomes From $345; Condos From $295). In-house Repair Cost Estimates are $85 bundled ($125 standalone); call (678) 480-2110 for Radon (From $175), Sewer Scope (depends on access / plumbing removal), Termite/WDO, and Pool & Spa.',
     defectLinks: [
       { label: 'Georgia Repair Negotiation Guide', href: '/blog/how-to-negotiate-home-inspection-repairs-georgia-gar-contract' },
       { label: '3-Day Due Diligence Dual-Team Study', href: '/blog/atlanta-housing-market-due-diligence-contract-trends' },

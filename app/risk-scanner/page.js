@@ -75,7 +75,7 @@ const scannerFaqSchema = {
       name: 'How does Foresight evaluate newly constructed homes built in 2024 to 2026?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'County code officials only spend 10 to 15 minutes per visit, so notched framing, detached attic ducts, and unsealed roof flashings still slip through. Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $400), and 11-Month Warranty (From $345) inspections.'
+        text: 'County code officials only spend 10 to 15 minutes per visit, so notched framing, detached attic ducts, and unsealed roof flashings still slip through. Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $345), and 11-Month Warranty (From $345) inspections.'
       },
     },
   ],
@@ -111,7 +111,7 @@ const softwareAppSchema = {
     telephone: '+1-678-480-2110',
     email: 'inspect@foresightcmi.com',
     url: SITE_URL,
-    priceRange: '$295 - $985',
+    priceRange: '$295 - $895+',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '1816 South Deshon Road',
@@ -130,7 +130,7 @@ const BUILDING_ERA_MATRIX = [
   ['1978 – 1995 Suburban Boom', 'Polybutylene (Quest PB2110) supply pipes, FPE / Zinsco panels, aging sewer laterals', 'Polybutylene Risk / NJIT/IEEE', '$4,500 – $12,000+'],
   ['1985 – 2000 Exterior Flashing & Trim', 'Failed kick-out flashings, window-header leaks, and hidden sheathing rot (Note: Foresight does not inspect stucco/EIFS)', 'IRC R703 / Calibrated Infrared Thermal Camera', '$3,500 – $14,200+'],
   ['2001 – 2019 Modern Suburban', 'End-of-life HVAC systems, unsealed roof pipe boots, damaged crawlspace vapor barriers', 'NRCA Flashing Guidance / InterNACHI SOP', '$1,250 – $9,500+'],
-  ['2020 – 2026 New Construction', 'Notched framing, detached attic ducts, unsealed roof flashings, grading runoff', 'IRC / InterNACHI SOP (Pre-Drywall From $275; Final From $400)', 'Builder Punch List'],
+  ['2020 – 2026 New Construction', 'Notched framing, detached attic ducts, unsealed roof flashings, grading runoff', 'IRC / InterNACHI SOP (Pre-Drywall From $275; Final From $345)', 'Builder Punch List'],
 ];
 
 const RADON_ZONE_MATRIX = [
@@ -155,7 +155,7 @@ export default function RiskScannerPage() {
         style={{ background: '#0B1120', borderBottom: '1px solid rgba(212, 175, 55, 0.35)', padding: '0.9rem 1rem', color: '#E2E8F0', fontSize: '0.86rem', lineHeight: 1.55 }}
       >
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin link or street address below before due diligence ends. You&apos;ll see build-era risks ($1,250 to $14,200+ in typical repair credit items), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow rules. We send two certified inspectors to every home (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $400; Specialty Services Call 678-480-2110 for Quote) with same-day interactive reports and $35,000 combined protection.
+          <strong style={{ color: '#D4AF37' }}>Direct Answer for Metro Atlanta Homebuyers:</strong> Paste any Zillow or Redfin link or street address below before due diligence ends. You&apos;ll see build-era risks ($1,250 to $14,200+ in typical repair credit items), EPA Radon Zone 1 counties, and unincorporated DeKalb Low-Flow rules. We send two certified inspectors to every home (Homes From $345, Condos From $295, Pre-Drywall From $275, New Construction From $345; Specialty Services Call 678-480-2110 for Quote) with same-day interactive reports and $35,000 combined protection.
         </div>
       </aside>
       <RiskScannerClient />

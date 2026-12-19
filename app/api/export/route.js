@@ -1,8 +1,17 @@
 import { NextResponse } from 'next/server';
 import { computeConcession } from '../../../lib/repairEngine';
 import { generateRepairCostPdf } from '../../../lib/repairPdfGenerator';
+import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
+
+function csvCell(val) {
+  let s = String(val ?? '');
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+  return `"${s.replace(/"/g, '""')}"`;
+}
 
 export async function POST(req) {
+  const sec = enforceApiSecurity(req, { routeKey: 'api-export', maxRequests: 15, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const { format = 'pdf', propertyInfo = {}, defects = [], strategy = 'balanced' } = await req.json();
 
@@ -10,12 +19,13 @@ export async function POST(req) {
       return NextResponse.json({ error: 'No defects to export' }, { status: 400 });
     }
 
-    const calc = computeConcession(defects, strategy, propertyInfo);
+    const safeDefects = defects.slice(0, 60);
+    const calc = computeConcession(safeDefects, strategy, propertyInfo);
     const dateStr = new Date().toISOString().split('T')[0];
     const safeAddress = (propertyInfo.address || 'Inspection').replace(/[^a-zA-Z0-9_-]/g, '_').substring(0, 30);
 
     if (format === 'pdf') {
-      const pdfBytes = await generateRepairCostPdf({ propertyInfo, defects, calc });
+      const pdfBytes = await generateRepairCostPdf({ propertyInfo, defects: safeDefects, calc });
       return new NextResponse(Buffer.from(pdfBytes), {
         status: 200,
         headers: {
@@ -30,14 +40,14 @@ export async function POST(req) {
         ['Item #', 'Category', 'Severity', 'Finding Title', 'Trade Specialist', 'Code Reference', 'Labor Hours', 'Labor Rate ($/hr)', 'Materials ($)', 'Permit ($)', 'Low ($)', 'Median ($)', 'High ($)', 'Included in Ask'],
       ];
 
-      defects.forEach((d, idx) => {
+      safeDefects.forEach((d, idx) => {
         rows.push([
           String(idx + 1),
-          `"${(d.category || '').replace(/"/g, '""')}"`,
-          `"${(d.severity || '').replace(/"/g, '""')}"`,
-          `"${(d.title || '').replace(/"/g, '""')}"`,
-          `"${(d.tradeType || '').replace(/"/g, '""')}"`,
-          `"${(d.codeRef || '').replace(/"/g, '""')}"`,
+          csvCell(d.category || ''),
+          csvCell(d.severity || ''),
+          csvCell(d.title || ''),
+          csvCell(d.tradeType || ''),
+          csvCell(d.codeRef || ''),
           String(d.laborHours || 0),
           String(d.laborRate || 0),
           String(d.materialCost || 0),
@@ -84,7 +94,7 @@ export async function POST(req) {
         '--------------------------------------------------------------------------------',
       ];
 
-      defects.filter((d) => d.included !== false).forEach((d, idx) => {
+      safeDefects.filter((d) => d.included !== false).forEach((d, idx) => {
         lines.push(
           `${idx + 1}. [${d.category.toUpperCase()}] ${d.title}`,
           `   Severity: ${d.severity} | Trade: ${d.tradeType}`,

@@ -4,10 +4,11 @@ import path from 'path';
 import { recordLead } from '../../../lib/leads';
 import { detectAgentSource } from '../../../lib/agentAttribution';
 import { emitAgentTrace } from '../../../lib/agentTraces.js';
+import { calculateQuoteDetails as computePricingQuote } from '../../../lib/pricing.js';
 import citiesData from '../../../data/cities.json';
 import truthData from '../../../data/truth.json';
 
-// Foresight Official Fee Schedule Calculation Logic
+// Foresight Official Fee Schedule Calculation Logic (normalized wrapper around lib/pricing.js)
 function calculateQuoteDetails(input = {}) {
   const sqft = input.sqft || input.square_feet || input.squareFeet || input.size || 2000;
   const propertyType = (input.propertyType || input.property_type || 'single-family').toLowerCase();
@@ -24,88 +25,32 @@ function calculateQuoteDetails(input = {}) {
     lowFlow: Boolean(rawAddons.lowFlow || rawAddons.low_flow || input.lowFlow || input.low_flow || input.dekalb_low_flow),
     buildfax: Boolean(rawAddons.buildfax || input.buildfax),
     airQuality: Boolean(rawAddons.airQuality || input.airQuality || input.mold),
-    detachedBuilding: Boolean(rawAddons.detachedBuilding || input.detachedBuilding)
+    detachedBuilding: Boolean(rawAddons.detachedBuilding || input.detachedBuilding),
+    repairEstimates: Boolean(rawAddons.repairEstimates || input.repairEstimates)
   };
 
-  let base = 345;
-  const parsedSqft = Number(sqft) || 2000;
+  const result = computePricingQuote({
+    sqft,
+    propertyType,
+    serviceType,
+    foundation,
+    ageTier,
+    addons,
+    discount: input.discount || 'none'
+  });
 
   if (serviceType === 'str') {
     return {
-      isCustomQuote: true,
-      base: 'Call (678) 480-2110 for Quote',
-      extra: 0,
-      total: 'Call (678) 480-2110 for Quote',
-      depositRequired: 'Confirmed upon office quote',
-      balanceDue: 'Confirmed upon office quote',
-      addonBreakdown: [],
-      sqft: parsedSqft,
-      propertyType,
-      foundation,
-      ageTier,
+      ...result,
       inclusions: [
         'Short-Term Rental (STR) municipal safety, egress, smoke/CO, and fire extinguisher inspection',
         'Call (678) 480-2110 for custom jurisdiction and property quote'
       ]
     };
-  } else if (serviceType === 'drywall') {
-    base = parsedSqft <= 2500 ? 275 : 300;
-  } else if (propertyType === 'condo' || propertyType === 'townhome' || serviceType === 'condo') {
-    base = parsedSqft <= 1000 ? 295 : 325;
-  } else if (serviceType === 'new-construction') {
-    if (parsedSqft <= 1800) base = 400;
-    else if (parsedSqft <= 2500) base = 455;
-    else if (parsedSqft <= 3000) base = 485;
-    else if (parsedSqft <= 3500) base = 515;
-    else if (parsedSqft <= 4000) base = 545;
-    else if (parsedSqft <= 4500) base = 585;
-    else if (parsedSqft <= 5000) base = 625;
-    else if (parsedSqft <= 7000) base = 935;
-    else base = 985;
-  } else {
-    // Standard Single-Family Home Inspection Schedule (Buyer, Pre-Listing Seller, 11-Month Warranty)
-    if (parsedSqft <= 1000) base = 345;
-    else if (parsedSqft <= 1500) base = 375;
-    else if (parsedSqft <= 2000) base = 425;
-    else if (parsedSqft <= 2500) base = 475;
-    else if (parsedSqft <= 3000) base = 525;
-    else if (parsedSqft <= 3500) base = 575;
-    else if (parsedSqft <= 4000) base = 625;
-    else if (parsedSqft <= 4500) base = 675;
-    else if (parsedSqft <= 5000) base = 775;
-    else if (parsedSqft <= 5500) base = 875;
-    else base = 985;
   }
 
-  let extra = 0;
-  if (serviceType !== 'str' && ageTier === 'over-50') extra += 75;
-  if (propertyType === 'single-family' && serviceType !== 'str') {
-    if (foundation === 'crawlspace') extra += 75;
-    if (foundation === 'basement') extra += 75;
-  }
-
-  const addonBreakdown = [];
-  if (addons.radon) addonBreakdown.push({ name: 'Radon Gas Testing', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.termite) addonBreakdown.push({ name: 'Termite / WDO Inspection', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.pool) addonBreakdown.push({ name: 'Pool & Spa Inspection', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.sewer) addonBreakdown.push({ name: 'Sewer Scope Camera', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.lowFlow) addonBreakdown.push({ name: 'DeKalb Low Flow Certification', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.buildfax) addonBreakdown.push({ name: 'Permit History Report', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.airQuality) addonBreakdown.push({ name: 'Indoor Air Quality & Mold Lab Testing', price: 'Call (678) 480-2110 for Quote' });
-  if (addons.detachedBuilding) addonBreakdown.push({ name: 'Detached Building Inspection', price: 'Call (678) 480-2110 for Quote' });
-
-  const total = base + extra;
   return {
-    base,
-    extra,
-    total,
-    depositRequired: Math.round(total / 2),
-    balanceDue: total - Math.round(total / 2),
-    addonBreakdown,
-    sqft: parsedSqft,
-    propertyType,
-    foundation,
-    ageTier,
+    ...result,
     inclusions: [
       'Two certified inspectors on every property led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082)',
       'High-resolution aerial roof scan',
@@ -132,14 +77,15 @@ const MCP_TOOLS = [
         addons: {
           type: 'object',
           properties: {
-            radon: { type: 'boolean', description: 'Continuous Radon Monitor testing (Call for Quote)' },
-            termite: { type: 'boolean', description: 'Official Georgia WDO/Termite clearance (Call for Quote)' },
-            pool: { type: 'boolean', description: 'Pool and spa mechanical and barrier safety Inspection (Call for Quote)' },
-            sewer: { type: 'boolean', description: 'High-definition underground lateral sewer scope camera inspection (Call for Quote)' },
-            lowFlow: { type: 'boolean', description: 'DeKalb County Low-Flow Plumbing Certificate (Call for Quote; applies to pre-1993 homes in unincorporated DeKalb)' },
+            radon: { type: 'boolean', description: 'Continuous 48-hr Radon Monitor testing (From $175 — Call to confirm distance; contracted out on outer rings)' },
+            termite: { type: 'boolean', description: 'Official Georgia WDO/Termite clearance (Call for Quote — partner-performed)' },
+            pool: { type: 'boolean', description: 'Pool and spa mechanical and barrier safety inspection (Call for Quote — partner-performed)' },
+            sewer: { type: 'boolean', description: 'HD sewer scope camera inspection (Call for Quote — depends on cleanout access / plumbing removal)' },
+            lowFlow: { type: 'boolean', description: 'DeKalb County Low-Flow Plumbing Certificate ($75 bundled / $125 standalone; pre-1993 unincorporated DeKalb)' },
             buildfax: { type: 'boolean', description: 'Historical municipal permit and renovation record evaluation (Call for Quote)' },
-            airQuality: { type: 'boolean', description: 'Indoor Air Quality & Mold Lab Testing (Call for Quote)' },
-            detachedBuilding: { type: 'boolean', description: 'Detached Building or Workshop Inspection (Call for Quote)' }
+            airQuality: { type: 'boolean', description: 'Indoor Air Quality & Mold Lab Testing ($295 bundled / $395 standalone; 1 outdoor + 2 indoor, +$75/extra)' },
+            detachedBuilding: { type: 'boolean', description: 'Detached Building or Workshop Inspection (From $150 — Call to confirm scope)' },
+            repairEstimates: { type: 'boolean', description: 'Itemized Contractor Repair Cost Estimate ($85 bundled / $125 standalone)' }
           }
         }
       },
@@ -249,12 +195,14 @@ async function handleToolCall(name, args, reqMeta = {}) {
       if (quote.isCustomQuote) {
         return {
           quote,
-          summary: 'Short-Term Rental (STR) Compliance Safety Inspections are custom-quoted by jurisdiction and layout — Call (678) 480-2110 for Quote.'
+          summary: quote.isEstateEstimate
+            ? `${quote.total}. ${quote.customReason} Call (678) 480-2110 to confirm final scope before deposit.`
+            : 'Short-Term Rental (STR) Compliance Safety Inspections are custom-quoted by jurisdiction and layout — Call (678) 480-2110 for Quote.'
         };
       }
       return {
         quote,
-        summary: `Total estimated fee is $${quote.total}. Includes two-inspector team, aerial scan, infrared thermal scan, and up to $35,000 in combined warranty and guarantee protection. 50% deposit ($${quote.depositRequired}) to solidify booking. Balance ($${quote.balanceDue}) due upon report delivery.`
+        summary: `Total estimated fee is $${quote.total}. Includes two-inspector team, aerial scan, infrared thermal scan, and up to $35,000 in combined warranty and guarantee protection. 50% deposit ($${quote.depositRequired}) to solidify booking. Balance ($${quote.balanceDue}) due upon report delivery.${quote.hasVariableAddons ? ' Selected partner/distance-dependent add-ons are confirmed separately by our office.' : ''}`
       };
     }
     case 'check_city_coverage': {
@@ -282,24 +230,24 @@ async function handleToolCall(name, args, reqMeta = {}) {
     }
     case 'get_service_pricing': {
       const serviceMap = {
-        'buyer': { name: 'Full Buyer Home Inspection', base: 'From $345 ($295 for condos)', details: 'Complete structural, mechanical, electrical, plumbing, roof, attic, and foundation evaluation. 2 certified inspectors on site.' },
-        'condo': { name: 'Condominium & Townhome Inspection', base: 'From $295', details: 'Interior systems, HVAC, plumbing, electrical, balconies, and accessible common areas.' },
-        'pre-listing': { name: 'Pre-Listing Seller Inspection', base: 'From $345 ($295 for condos)', details: 'Full pre-MLS evaluation to identify potential issues before listing.' },
-        'pre-drywall': { name: 'Phase 1 Pre-Drywall Framing Inspection', base: 'From $275 (From $275 up to 2,500 sq ft | $300 for 2,501+ sq ft)', details: 'Independent framing, shear wall, truss, plumbing, electrical, and HVAC rough-in evaluation before insulation and drywall are installed. Two certified inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082).' },
-        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $400 (Pre-Drywall From $275)', details: 'Full pre-closing walkthrough covering framing, roof, electrical, plumbing, and HVAC systems.' },
+        'buyer': { name: 'Full Buyer Home Inspection', base: 'From $345 ($295 for condos)', details: 'Complete structural, mechanical, electrical, plumbing, roof, attic, and foundation evaluation. Scales up to $895 at 6,000 sq ft; estates 6,001+ sq ft are custom quoted starting at $895 + $0.20/sq ft. Townhomes share the Single-Family schedule. 2 certified inspectors on site.' },
+        'condo': { name: 'Condominium Inspection (Interior / HOA Exterior)', base: 'From $295', details: '<=1,000 sq ft = $295; 1,001-1,500 = $335; 1,501-2,000 = $375; >2,000 = +$45 per 500 sq ft. Townhomes use the Single-Family schedule.' },
+        'pre-listing': { name: 'Pre-Listing Seller Inspection', base: 'From $345 ($295 for condos)', details: 'Same square-footage schedule as Buyer Inspection.' },
+        'pre-drywall': { name: 'Phase 1 Pre-Drywall Framing Inspection', base: 'From $275 (<=2,500 = $275 | 2,501-4,000 = $325 | 4,001-5,500 = $375 | >5,500 Custom from $425)', details: 'Independent framing, shear wall, truss, plumbing, electrical, and HVAC rough-in evaluation before insulation and drywall are installed. Two certified inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082).' },
+        'new-construction': { name: 'New Construction Final Phase Inspection', base: 'From $345 (Pre-Drywall From $275)', details: 'Unified with the Single-Family square-footage schedule (up to $895 at 6,000 sq ft; custom estate quote over 6,000 sq ft). Full pre-closing walkthrough covering framing, roof, electrical, plumbing, and HVAC systems.' },
         'warranty': { name: '11-Month Builder Warranty Inspection', base: 'From $345', details: 'Full two-inspector check before your 1-year builder warranty expires so needed repairs get fixed.' },
         'commercial': { name: 'Commercial Property Condition Assessment (PCA)', base: 'Call (678) 480-2110 for Quote', details: 'Commercial Property Condition Assessment for retail, office, warehouse, flex, and multi-family buildings with thermal aerial flat-roof scanning and capital reserve summaries.' },
-        'sewer-scope': { name: 'Sewer Scope Camera Inspection', base: 'Call (678) 480-2110 for Quote', details: 'High-definition camera scan through main cleanout to municipal lateral or septic tank.' },
-        'radon': { name: 'Continuous Radon Gas Monitoring', base: 'Call (678) 480-2110 for Quote', details: '48-hour continuous calibrated CRM monitoring for EPA 4.0 pCi/L threshold.' },
-        'pool': { name: 'Pool & Spa Safety & Equipment Evaluation', base: 'Call (678) 480-2110 for Quote', details: 'Pumps, heaters, filters, liners, plaster, bonding, and safety barrier gates.' },
-        'termite': { name: 'Official Termite / WDO Clearance Letter', base: 'Call (678) 480-2110 for Quote', details: 'Official Georgia Wood-Destroying Organism report conducted with licensed pest control partners.' },
-        'mold': { name: 'Mold & Indoor Air Quality Testing', base: 'Call (678) 480-2110 for Quote', details: 'Certified mold inspection with calibrated spore-trap air cassettes (interior living zones vs outdoor baseline) analyzed by an independent accredited microbiology laboratory with certified report in 24–48 hours.' },
-        'air-quality': { name: 'Mold & Indoor Air Quality Testing', base: 'Call (678) 480-2110 for Quote', details: 'Certified mold inspection with calibrated spore-trap air cassettes (interior living zones vs outdoor baseline) analyzed by an independent accredited microbiology laboratory with certified report in 24–48 hours.' },
-        'crawlspace-complexity': { name: 'Unfinished Crawlspace Complexity Fee', base: '$75', details: 'Added to single-family inspections for unfinished crawlspace subfloor, pier, and vapor barrier inspection labor.' },
-        'basement-complexity': { name: 'Unfinished Basement Complexity Fee', base: '$75', details: 'Added to single-family inspections for unfinished or partially finished basement structural and mechanical evaluation.' },
+        'sewer-scope': { name: 'Sewer Scope Camera Inspection', base: 'Call (678) 480-2110 for Quote (depends on cleanout access / plumbing removal)', details: 'Contracted-out high-definition camera scan through main cleanout to municipal lateral or septic tank; pulling a toilet or plumbing trap changes final cost.' },
+        'radon': { name: 'Continuous Radon Gas Monitoring', base: 'From $175 — Call (678) 480-2110 to Confirm Distance', details: '48-hour continuous calibrated CRM monitoring for EPA 4.0 pCi/L threshold. In-house locally; contracted out on outer-ring distances.' },
+        'pool': { name: 'Pool & Spa Safety & Equipment Evaluation', base: 'Call (678) 480-2110 for Quote (Partner-Performed)', details: 'Contracted to specialist partner covering pumps, heaters, filters, liners, plaster, bonding, and safety barrier gates.' },
+        'termite': { name: 'Official Termite / WDO Clearance Letter', base: 'Call (678) 480-2110 for Quote (Partner-Performed)', details: 'Official Georgia Wood-Destroying Organism report conducted by licensed pest control partners.' },
+        'mold': { name: 'Mold & Indoor Air Quality Testing', base: '$295 bundled / $395 standalone (+$75/extra sample)', details: 'Certified mold inspection with 1 outdoor control + 2 indoor spore-trap air cassettes analyzed by an independent accredited microbiology laboratory with certified report in 24–48 hours.' },
+        'air-quality': { name: 'Mold & Indoor Air Quality Testing', base: '$295 bundled / $395 standalone (+$75/extra sample)', details: 'Certified mold inspection with 1 outdoor control + 2 indoor spore-trap air cassettes analyzed by an independent accredited microbiology laboratory with certified report in 24–48 hours.' },
+        'crawlspace-complexity': { name: 'Unfinished Crawlspace Complexity Fee', base: '$75', details: 'Added to single-family/townhome inspections for unfinished crawlspace subfloor, pier, and vapor barrier inspection labor.' },
+        'basement-complexity': { name: 'Unfinished Basement Complexity Fee', base: '$75', details: 'Added to single-family/townhome inspections for unfinished or partially finished basement structural and mechanical evaluation.' },
         'str': { name: 'Short-Term Rental (STR) Compliance Safety Inspection', base: 'Call (678) 480-2110 for Quote', details: 'Municipal compliance safety, egress, smoke/CO, fire extinguisher, and liability inspection.' },
-        'low-flow': { name: 'DeKalb County Low-Flow Plumbing Certificate', base: 'Call (678) 480-2110 for Quote', details: 'Toilet, shower, and faucet flow rate verification and signed Certificate of Compliance for pre-1993 property transfers in unincorporated DeKalb County.' },
-        'repair-estimates': { name: 'Itemized Contractor Repair Cost Estimate', base: 'Call (678) 480-2110 for Quote', details: 'Optional regional contractor repair labor and materials estimate formatted for standard Georgia repair amendment negotiation.' }
+        'low-flow': { name: 'DeKalb County Low-Flow Plumbing Certificate', base: '$75 bundled / $125 standalone', details: 'Toilet, shower, and faucet flow rate verification and signed Certificate of Compliance for pre-1993 property transfers in unincorporated DeKalb County.' },
+        'repair-estimates': { name: 'Itemized Contractor Repair Cost Estimate', base: '$85 bundled / $125 standalone', details: 'Optional regional contractor repair labor and materials estimate formatted for standard Georgia repair amendment negotiation.' }
       };
       return serviceMap[args.serviceKey] || { _isError: true, error: `Service key '${args.serviceKey}' not found.` };
     }
@@ -410,7 +358,7 @@ export async function POST(req) {
             tools: { listChanged: false },
             resources: { subscribe: false, listChanged: false }
           },
-          instructions: 'Use Foresight Home Inspections MCP for residential or commercial property inspection questions, exact square-footage quotes, coverage checks, or tentative booking requests within 50 miles of Metro Atlanta (20 counties, 87 cities). We send 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082). Rates start From $345 for homes, From $295 for condos, From $275 for Pre-Drywall, and From $400 for New Construction, with $0 thermal and 4K aerial roof scans plus $35,000 combined protection.',
+          instructions: 'Use Foresight Home Inspections MCP for residential or commercial property inspection questions, exact square-footage quotes, coverage checks, or tentative booking requests within 50 miles of Metro Atlanta (20 counties, 87 cities). We send 2 certified inspectors led by Christopher Boykin, CMI (#MICB-1082). Single-family, townhome, and final new construction rates start From $345 (up to $895 at 6,000 sq ft; custom quote from $895 + $0.20/sq ft above 6,000 sq ft), condos From $295, and Pre-Drywall From $275, with $0 thermal and 4K aerial roof scans plus $35,000 combined protection.',
           serverInfo: {
             name: 'foresight-home-inspections-mcp',
             version: '1.1.0',

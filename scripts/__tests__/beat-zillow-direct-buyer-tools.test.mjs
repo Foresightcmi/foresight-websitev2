@@ -39,6 +39,6 @@ test('RiskScannerClient integrates listing URL parser, DeKalb tax-district low-f
   assert.match(scannerSrc, /unincorporated DeKalb/i, 'RiskScannerClient must clarify unincorporated DeKalb tax-district rule');
   assert.match(scannerSrc, /From \$345/, 'RiskScannerClient must show From $345 starting price');
   assert.match(scannerSrc, /From \$275/, 'RiskScannerClient must show From $275 Pre-Drywall starting price');
-  assert.match(scannerSrc, /From \$400/, 'RiskScannerClient must show From $400 New Construction starting price');
+  assert.match(scannerSrc, /Final New Construction.*From \$345/, 'RiskScannerClient must show From $345 Final New Construction starting price');
   assert.ok(!/radiometric thermal infrared/i.test(scannerSrc), 'Duplicate thermal typo must be cleaned');
 });

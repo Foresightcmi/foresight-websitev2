@@ -263,7 +263,7 @@ export default function RiskScannerClient() {
         standard: 'Georgia State Minimum Standard One and Two Family Dwelling Code (IRC 2018)',
         description: 'Fast build schedules often leave notched framing, unglued drain lines, and loose attic ducts hidden once drywall goes up. County code officials usually spend under 15 minutes per visit.',
         exposure: '$3,000 – $10,000 (Post-Closing Repairs)',
-        foresightProtocol: 'Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $400), and 11-Month Warranty (From $345) inspections.'
+        foresightProtocol: 'Our two-inspector CMI team handles Pre-Drywall (From $275), Final New Construction (From $345), and 11-Month Warranty (From $345) inspections.'
       });
     }
 
@@ -606,7 +606,7 @@ export default function RiskScannerClient() {
                 </div>
               )}
               <div style={{ marginTop: '0.6rem', paddingTop: '0.55rem', borderTop: '1px solid #E2E8F0', fontSize: '0.73rem', color: '#475569', lineHeight: 1.45 }}>
-                <strong style={{ color: '#0F172A' }}>Transparent Starting Rates:</strong> Homes <strong>From $345</strong> • Condos <strong>From $295</strong> • Pre-Drywall <strong>From $275</strong> • New Construction <strong>From $400</strong> • Specialty Add-Ons: <strong>Call (678) 480-2110 for Quote</strong>
+                <strong style={{ color: '#0F172A' }}>Transparent Starting Rates:</strong> Homes <strong>From $345</strong> • Condos <strong>From $295</strong> • Pre-Drywall <strong>From $275</strong> • New Construction <strong>From $345</strong> • Specialty Add-Ons: <strong>Call (678) 480-2110 for Quote</strong>
               </div>
             </div>
 

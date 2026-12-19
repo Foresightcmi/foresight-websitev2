@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { recordLead } from '../../../lib/leads';
 import { isStripeKeyConfigured } from '../../../lib/stripeFulfillment';
+import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
 
 function resolveAllowedOrigin(rawOrigin) {
   if (!rawOrigin) return 'https://www.fhinspectionsatl.com';
@@ -12,7 +13,7 @@ function resolveAllowedOrigin(rawOrigin) {
       parsed.hostname === 'fhinspectionsatl.com' ||
       parsed.hostname === 'localhost' ||
       parsed.hostname === '127.0.0.1' ||
-      parsed.hostname.endsWith('.vercel.app')
+      /^foresight-website[a-z0-9-]*\.vercel\.app$/.test(parsed.hostname.toLowerCase())
     ) {
       return parsed.origin;
     }
@@ -23,6 +24,8 @@ function resolveAllowedOrigin(rawOrigin) {
 }
 
 export async function POST(req) {
+  const sec = enforceApiSecurity(req, { routeKey: 'api-checkout', maxRequests: 10, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const body = await req.json();
     const {
@@ -123,7 +126,7 @@ export async function POST(req) {
   } catch (error) {
     console.error('Stripe Checkout Error:', error);
     return NextResponse.json(
-      { error: error.message || 'Failed to initiate checkout session. Please call (678) 480-2110.' },
+      { error: 'Failed to initiate checkout session. Please call (678) 480-2110.' },
       { status: 500 }
     );
   }

@@ -27,101 +27,64 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="section bg-white" style={{ padding: '6rem 0', borderBottom: '1px solid var(--color-gray-mid)' }}>
+    <section className="section bg-white tst-sec">
       <div className="container">
-        <div className="section-title text-center" style={{ marginBottom: '4rem' }}>
-          <span className="badge" style={{ marginBottom: '1rem', background: 'var(--color-red-light)', color: 'var(--color-red)', fontWeight: 600, padding: '0.4rem 1rem', borderRadius: '50px', fontSize: '0.875rem' }}>
-            Real Client Success
-          </span>
-          <h2 style={{ fontSize: '2.5rem', fontWeight: 800, marginBottom: '1rem' }}>
-            How Choosing Foresight Saves <span style={{ color: '#B45309' }}>Thousands</span>
+        <div className="section-title text-center tst-header">
+          <span className="badge tst-badge">Real Client Success</span>
+          <h2 className="tst-h2">
+            How Choosing Foresight Saves <span className="tst-amber">Thousands</span>
           </h2>
-          <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: 1.65 }}>
+          <p className="tst-lead">
             When you&apos;re under contract in Georgia, finding a major problem early can save you thousands. Our two-inspector team and calibrated thermal scans document hidden system issues so your agent can negotiate real repair credits.
           </p>
         </div>
 
-        <div className="grid grid-3" style={{ gap: '2rem' }}>
+        <div className="grid grid-3 tst-grid">
           {reviews.map((r, i) => (
-            <div
-              key={i}
-              className="card card-premium testimonial-card-hover"
-              style={{
-                background: 'var(--color-gray-light)',
-                borderTop: '5px solid var(--color-red)',
-                borderRadius: 'var(--radius-lg)',
-                padding: '2.5rem 2rem',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between',
-              }}
-            >
+            <div key={i} className="card card-premium testimonial-card-hover tst-card">
               <div>
-                {/* Five Stars & Saving Badge */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
-                  <div style={{ color: '#fbbf24', fontSize: '1.25rem', letterSpacing: '0.1em' }}>
-                    {'★'.repeat(r.rating)}
-                  </div>
-                  <span
-                    style={{
-                      background: '#dcfce7',
-                      color: '#15803d',
-                      fontSize: '0.85rem',
-                      fontWeight: 700,
-                      padding: '0.35rem 0.85rem',
-                      borderRadius: 'var(--radius-sm)',
-                      letterSpacing: '0.02em',
-                      textTransform: 'uppercase',
-                      border: '1px solid #bbf7d0',
-                    }}
-                  >
-                    {r.saving}
-                  </span>
+                <div className="tst-top">
+                  <div className="tst-stars">{'★'.repeat(r.rating)}</div>
+                  <span className="tst-saving">{r.saving}</span>
                 </div>
-
-                {/* Review Text */}
-                <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.025rem', lineHeight: 1.65, fontStyle: 'italic', margin: '0 0 1.5rem 0' }}>
-                  {r.text}
-                </p>
+                <p className="tst-text">{r.text}</p>
               </div>
 
-              {/* Reviewer Details */}
-              <div style={{ borderTop: '1px solid var(--color-gray-mid)', paddingTop: '1.25rem', marginTop: 'auto' }}>
-                <strong style={{ display: 'block', color: 'var(--color-dark)', fontSize: '1.1rem', marginBottom: '0.25rem' }}>
-                  {r.name}
-                </strong>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', color: '#475569', fontSize: '0.9rem' }}>
+              <div className="tst-meta">
+                <strong className="tst-name">{r.name}</strong>
+                <div className="tst-loc-row">
                   <span>{r.location}</span>
-                  <span style={{ fontWeight: 700, color: 'var(--color-red)', fontSize: '0.85rem' }}>{r.tag}</span>
+                  <span className="tst-tag">{r.tag}</span>
                 </div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Small Trust Badge under reviews */}
-        <div style={{ textAlign: 'center', marginTop: '3.5rem', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.5rem', color: '#0F172A', fontSize: '1rem', fontWeight: 500 }}>
-          <span style={{ color: '#B45309', fontSize: '1.25rem' }}>★★★★★</span>
-          <span>Rated <strong style={{ color: '#0F172A' }}>4.8 out of 5 stars</strong> across 53+ verified Google Reviews. <a href="/review" style={{ color: '#854D0E', fontWeight: 700, textDecoration: 'underline' }}>Share your experience →</a></span>
+        <div className="tst-trust">
+          <span className="tst-trust-stars">★★★★★</span>
+          <span>
+            Rated <strong className="tst-trust-strong">4.8 out of 5 stars</strong> across 53+ verified Google Reviews.{' '}
+            <a href="/review" className="tst-trust-link">Share your experience →</a>
+          </span>
         </div>
 
-        {/* Review Velocity & Social Proof CTA */}
-        <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem', flexWrap: 'wrap', marginTop: '2rem', alignItems: 'center' }}>
-          <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
-            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>24/7</strong>
-            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Online Booking</span>
+        <div className="tst-stats">
+          <div className="tst-stat">
+            <strong className="tst-stat-num">24/7</strong>
+            <span className="tst-stat-lbl">Online Booking</span>
           </div>
-          <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
-            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>2</strong>
-            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Inspectors On-Site</span>
+          <div className="tst-stat">
+            <strong className="tst-stat-num">2</strong>
+            <span className="tst-stat-lbl">Inspectors On-Site</span>
           </div>
-          <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
-            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>$35K</strong>
-            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Combined Protection</span>
+          <div className="tst-stat">
+            <strong className="tst-stat-num">$35K</strong>
+            <span className="tst-stat-lbl">Combined Protection</span>
           </div>
-          <div style={{ background: '#F1F5F9', padding: '1rem 1.5rem', borderRadius: 'var(--radius-md)', border: '1px solid #CBD5E1', textAlign: 'center' }}>
-            <strong style={{ display: 'block', fontSize: '1.5rem', color: '#0F172A' }}>87+</strong>
-            <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: 600 }}>Cities Served</span>
+          <div className="tst-stat">
+            <strong className="tst-stat-num">87+</strong>
+            <span className="tst-stat-lbl">Cities Served</span>
           </div>
         </div>
       </div>

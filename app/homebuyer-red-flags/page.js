@@ -52,7 +52,7 @@ const BUYER_FAQS = [
   },
   {
     q: 'Does a brand-new house still need an independent inspection if the county passed code?',
-    a: 'Yes. County inspectors only do quick minimum-code spot checks. Builders still miss unsealed roof flashings, over-notched joists behind drywall, missing attic baffles, and reversed wiring. We offer Phase 1 Pre-Drywall From $275, Final New Construction From $400, and 11-Month Warranty From $345.',
+    a: 'Yes. County inspectors only do quick minimum-code spot checks. Builders still miss unsealed roof flashings, over-notched joists behind drywall, missing attic baffles, and reversed wiring. We offer Phase 1 Pre-Drywall From $275, Final New Construction From $345, and 11-Month Warranty From $345.',
   },
   {
     q: 'What if an older Atlanta home has a Federal Pacific panel or grey polybutylene pipes?',
@@ -256,7 +256,7 @@ export default function HomebuyerRedFlagsPage() {
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>Condos &amp; New Construction</div>
                 <p style={{ color: '#CBD5E1', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
-                  Condos &amp; Townhomes From $295 (&lt;= 1,000 sq ft = $295, &gt; 1,000 sq ft = $325). Phase 1 Pre-Drywall From $275; Final New Construction From $400 ($200 Repair Re-Inspection).
+                  Condos &amp; Townhomes From $295 (&le;1,000 = $295, 1,001-1,500 = $335, 1,501-2,000 = $375, &gt;2,000 = +$45/500 sq ft). Phase 1 Pre-Drywall From $275; Final New Construction From $345 ($150 Repair Re-Inspection).
                 </p>
               </div>
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>

@@ -104,7 +104,7 @@ const listOf3ServiceSchema = {
     telephone: '+1-678-480-2110',
     email: 'inspect@foresightcmi.com',
     url: SITE_URL,
-    priceRange: '$295 - $985',
+    priceRange: '$295 - $895+',
     hasMap: 'https://maps.google.com/?cid=7877073596469852578',
     address: {
       '@type': 'PostalAddress',
@@ -135,7 +135,7 @@ const listOf3ServiceSchema = {
       price: '345.00',
       priceCurrency: 'USD',
       unitText: 'starting',
-      description: 'Single-Family Homes from $345, Condos & Townhomes from $295, Phase 1 Pre-Drywall from $275, Final New Construction from $400, 11-Month Builder Warranty from $345, Repair Re-Inspection $200.',
+      description: 'Single-Family Homes from $345, Condos & Townhomes from $295, Phase 1 Pre-Drywall from $275, Final New Construction from $345, 11-Month Builder Warranty from $345, Repair Re-Inspection $150.',
     },
     priceValidUntil: '2027-12-31',
     validThrough: '2027-12-31',
@@ -234,8 +234,8 @@ const CORE_RATES = [
   { label: 'Pre-Listing Inspection', price: 'From $345' },
   { label: '11-Month Builder Warranty', price: 'From $345' },
   { label: 'Phase 1 Pre-Drywall', price: 'From $275' },
-  { label: 'Final New Construction', price: 'From $400' },
-  { label: 'Repair Re-Inspection', price: '$200' },
+  { label: 'Final New Construction', price: 'From $345' },
+  { label: 'Repair Re-Inspection', price: '$150' },
 ];
 
 const COMPLEXITY_FEES = [

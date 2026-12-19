@@ -18,14 +18,14 @@ Included at $0 extra charge on every full residential inspection:
 Transparent Starting Pricing:
 • Single-Family Homes (Buyer, Pre-Listing, 11-Month Warranty): From $345
 • Condos & Townhomes: From $295
-• Phase 1 Pre-Drywall Framing: From $275 | Final New Construction: From $400
+• Phase 1 Pre-Drywall Framing: From $275 | Final New Construction: From $345
 • Sewer Scope, Radon, Termite/WDO, Pool & Spa, Mold/Air Quality, Unincorporated DeKalb Low-Flow & Commercial PCA: Call (678) 480-2110 for Quote
 
 Match any showing warning sign free at https://www.fhinspectionsatl.com/homebuyer-red-flags or lock in your 60-second instant quote at https://www.fhinspectionsatl.com/quote`,
 
   gbpQaQuestion: `What free tools and protections are included with a Foresight Home Inspection in Metro Atlanta, and what does an inspection cost?`,
 
-  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $400 (with specialty Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Red-Flag & Warning Signs Guide (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
+  gbpQaAnswer: `Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345 (with specialty Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Red-Flag & Warning Signs Guide (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.`,
 
   carouselCaption: `Touring homes in Metro Atlanta this week? Save this before your Georgia due diligence clock starts ticking.
 
@@ -40,7 +40,7 @@ Included at $0 extra charge on full residential inspections:
 ✅ Same-Day Interactive Digital Report + Digital Repair Request Builder
 ✅ $35,000 Combined Warranty & Guarantee Protection ($0 deductible)
 
-Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $400 (Auxiliary Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote; -$25 client credit exclusively for Verified Licensed Georgia Realtors).
+Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $345 (Auxiliary Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote; -$25 client credit exclusively for Verified Licensed Georgia Realtors).
 
 Check any showing red flag free at https://www.fhinspectionsatl.com/homebuyer-red-flags or get an instant quote at https://www.fhinspectionsatl.com/quote`,
 
@@ -56,7 +56,7 @@ To help buyers and licensed Georgia Realtors move from uncertainty to clean Geor
 • Free Metro Atlanta Repair Credit Calculator: https://www.fhinspectionsatl.com/repair-credit-calculator
 • Free Post-Closing 4-Season Homeowner Care Hub: https://www.fhinspectionsatl.com/homeowner-care
 
-Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $400) sends Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K aerial roof scans, and $35,000 in combined protection, plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
+Every Foresight residential inspection (Homes From $345 | Condos From $295 | Pre-Drywall From $275 | Final New Construction From $345) sends Two Certified Inspectors led by CMI #MICB-1082 with active SUPRA eKEY access, free calibrated infrared thermal imaging, free 4K aerial roof scans, and $35,000 in combined protection, plus a -$25 client credit exclusively for Verified Licensed Georgia Realtors.
 
 Instant 24/7 scheduling: https://www.fhinspectionsatl.com/quote | Direct Desk: (678) 480-2110 (Sunday By Appointment Only)`,
 
@@ -66,7 +66,7 @@ Instant 24/7 scheduling: https://www.fhinspectionsatl.com/quote | Direct Desk: (
 
 Foresight Home Inspections sends Two Certified Inspectors led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082) to every residential property, including Free Calibrated Infrared Thermal Scans, Free 4K Aerial Roof Photography, Same-Day Interactive Reports, and $35,000 Combined Protection ($0 deductible).
 
-Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $400 (Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote).
+Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $345 (Sewer Scope, Radon, Termite/WDO, Pool & Mold Testing: Call 678-480-2110 for Quote).
 
 Check our free Homebuyer Red Flags Guide at https://www.fhinspectionsatl.com/homebuyer-red-flags or book 24/7 at https://www.fhinspectionsatl.com/quote #AtlantaRealEstate #AtlantaHomeBuyer #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
 
@@ -103,7 +103,7 @@ const SLIDES = [
 export default function UnifiedForesightStudioPage() {
   const [data, setData] = useState(null);
   const [activeTab, setActiveTab] = useState('omnichannel');
-  const [topic, setTopic] = useState('Phase 1 Pre-Drywall (From $275) & New Construction (From $400) Inspections');
+  const [topic, setTopic] = useState('Phase 1 Pre-Drywall (From $275) & New Construction (From $345) Inspections');
   const [city, setCity] = useState('Decatur');
   const [generatedPacket, setGeneratedPacket] = useState(null);
   const [loading, setLoading] = useState(false);
@@ -390,13 +390,13 @@ export default function UnifiedForesightStudioPage() {
               Synchronized Multi-Channel Generator (Video Script + 5-Slide Carousel + GBP/LinkedIn/Reels + Realtor Email)
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '0.88rem', marginBottom: '1.25rem' }}>
-              Enter any inspection topic and Metro Atlanta city below to generate a 100% harmonized campaign across Video, Social, GBP, and Email using your canonical pricing (From $345 Homes, From $295 Condos, From $275 Pre-Drywall / From $400 New Construction, Auxiliary Services: Call for Quote, $35,000 Protection).
+              Enter any inspection topic and Metro Atlanta city below to generate a 100% harmonized campaign across Video, Social, GBP, and Email using your canonical pricing (From $345 Homes, From $295 Condos, From $275 Pre-Drywall / From $345 New Construction, Auxiliary Services: Call for Quote, $35,000 Protection).
             </p>
             <form onSubmit={handleGenerate} style={{ display: 'grid', gridTemplateColumns: '2fr 1fr auto', gap: '0.75rem', marginBottom: '1.5rem' }}>
               <input
                 value={topic}
                 onChange={e => setTopic(e.target.value)}
-                placeholder="Topic (e.g., Phase 1 Pre-Drywall (From $275), New Construction (From $400), Polybutylene Pipe)"
+                placeholder="Topic (e.g., Phase 1 Pre-Drywall (From $275), New Construction (From $345), Polybutylene Pipe)"
                 style={{ background: '#090d16', color: '#fff', border: '1px solid #334155', borderRadius: '8px', padding: '0.75rem' }}
               />
               <input

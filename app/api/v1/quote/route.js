@@ -1,6 +1,7 @@
 import { API_DISCOVERY_HEADERS, apiJsonResponse, apiProblemResponse, methodNotAllowed } from '../../../../lib/apiProblem.js';
 import { emitAgentTrace } from '../../../../lib/agentTraces.js';
 import { detectAgentSource } from '../../../../lib/agentAttribution.js';
+import { calculateQuoteDetails } from '../../../../lib/pricing.js';
 
 const VALID_PROPERTY = ['single-family', 'condo', 'townhome'];
 const VALID_SERVICE = ['buyer', 'seller', 'new-construction', 'warranty', 'str', 'drywall'];
@@ -38,64 +39,60 @@ export async function GET(req) {
     });
   }
 
-  if (serviceType === 'str') {
-    return apiJsonResponse({
-      isCustomQuote: true,
-      currency: 'USD',
-      base: 'Call (678) 480-2110 for Quote',
-      extra: 0,
-      total: 'Call (678) 480-2110 for Quote',
-      sqft: Math.round(sqft),
-      propertyType,
-      serviceType,
-      foundation,
-      ageTier,
-      bookingUrl: 'https://www.fhinspectionsatl.com/quote',
-      phone: '+1-678-480-2110',
-    });
-  }
-
-  let base = 345;
-  if (serviceType === 'drywall') base = sqft <= 2500 ? 275 : 300;
-  else if (propertyType === 'condo' || propertyType === 'townhome') base = sqft <= 1000 ? 295 : 325;
-  else if (serviceType === 'new-construction') {
-    if (sqft <= 1800) base = 400; else if (sqft <= 2500) base = 455; else if (sqft <= 3000) base = 485;
-    else if (sqft <= 3500) base = 515; else if (sqft <= 4000) base = 545; else if (sqft <= 4500) base = 585;
-    else if (sqft <= 5000) base = 625; else if (sqft <= 7000) base = 935; else base = 985;
-  } else {
-    if (sqft <= 1000) base = 345; else if (sqft <= 1500) base = 375; else if (sqft <= 2000) base = 425;
-    else if (sqft <= 2500) base = 475; else if (sqft <= 3000) base = 525; else if (sqft <= 3500) base = 575;
-    else if (sqft <= 4000) base = 625; else if (sqft <= 4500) base = 675; else if (sqft <= 5000) base = 775;
-    else if (sqft <= 5500) base = 875; else base = 985;
-  }
-
-  let extra = 0;
-  if (ageTier === 'over-50') extra += 75;
-  if (propertyType === 'single-family' && (foundation === 'crawlspace' || foundation === 'basement')) extra += 75;
-  const total = base + extra;
+  const quote = calculateQuoteDetails({
+    propertyType,
+    serviceType,
+    sqft: Math.round(sqft),
+    foundation,
+    ageTier,
+  });
 
   emitAgentTrace({
     channel: 'rest-v1-quote',
     detectedAgent: detectAgentSource({ userAgent: req.headers.get('user-agent') || '', referrer: req.headers.get('referer') || '' }),
     toolCalled: 'calculateInspectionQuoteV1',
-    sqft: Math.round(sqft),
+    sqft: quote.sqft,
     serviceType,
   });
 
+  if (quote.isCustomQuote) {
+    return apiJsonResponse({
+      isCustomQuote: true,
+      isEstateEstimate: Boolean(quote.isEstateEstimate),
+      customReason: quote.customReason || undefined,
+      currency: 'USD',
+      base: quote.base,
+      extra: quote.extra,
+      total: quote.total,
+      estimatedStarting: quote.estimatedStarting ?? undefined,
+      depositRequired: quote.depositRequired,
+      balanceDue: quote.balanceDue,
+      sqft: quote.sqft,
+      propertyType: quote.propertyType,
+      serviceType: quote.serviceType,
+      foundation: quote.foundation,
+      ageTier: quote.ageTier,
+      auxiliaryServicesNote: 'In-house fixed add-ons: Mold/IAQ ($295 bundled / $395 standalone), DeKalb Low-Flow ($75 / $125), Repair Cost Estimates ($85 / $125). Partner or variable add-ons: Radon (From $175 — confirm distance), Sewer Scope (Call for Quote — depends on cleanout access / plumbing removal), Termite/WDO & Pool/Spa (Call for Quote — partner-performed), Detached Building (From $150).',
+      bookingUrl: 'https://www.fhinspectionsatl.com/quote',
+      phone: '+1-678-480-2110',
+    });
+  }
+
   return apiJsonResponse({
     isCustomQuote: false,
+    isEstateEstimate: false,
     currency: 'USD',
-    base,
-    extra,
-    total,
-    depositRequired: Math.round(total / 2),
-    balanceDue: total - Math.round(total / 2),
-    sqft: Math.round(sqft),
-    propertyType,
-    serviceType,
-    foundation,
-    ageTier,
-    auxiliaryServicesNote: 'All auxiliary services (Sewer Scope, Radon, Pool & Spa, Termite/WDO, Mold & Air Quality, STR Compliance, DeKalb Low-Flow Certificate): Call (678) 480-2110 for Quote.',
+    base: quote.base,
+    extra: quote.extra,
+    total: quote.total,
+    depositRequired: quote.depositRequired,
+    balanceDue: quote.balanceDue,
+    sqft: quote.sqft,
+    propertyType: quote.propertyType,
+    serviceType: quote.serviceType,
+    foundation: quote.foundation,
+    ageTier: quote.ageTier,
+    auxiliaryServicesNote: 'In-house fixed add-ons: Mold/IAQ ($295 bundled / $395 standalone), DeKalb Low-Flow ($75 / $125), Repair Cost Estimates ($85 / $125). Partner or variable add-ons: Radon (From $175 — confirm distance), Sewer Scope (Call for Quote — depends on cleanout access / plumbing removal), Termite/WDO & Pool/Spa (Call for Quote — partner-performed), Detached Building (From $150).',
     bookingUrl: 'https://www.fhinspectionsatl.com/quote',
   });
 }

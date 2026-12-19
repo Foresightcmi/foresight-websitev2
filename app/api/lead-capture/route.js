@@ -1,8 +1,11 @@
 import { NextResponse } from 'next/server';
 import { recordLead } from '../../../lib/leads';
 import { detectAgentSource } from '../../../lib/agentAttribution';
+import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
 
 export async function POST(request) {
+  const sec = enforceApiSecurity(request, { routeKey: 'api-lead-capture', maxRequests: 10, windowMs: 60_000 });
+  if (!sec.ok) return sec.response;
   try {
     const data = await request.json();
     const {
@@ -49,22 +52,22 @@ export async function POST(request) {
       : (howFound ? `${baseSource} [Reported: ${howFound}]` : baseSource);
 
     const result = await recordLead({
-      name,
-      phone,
-      email,
-      address,
-      realtorAgent: realtorAgent || '',
-      sqft,
-      propertyType,
-      serviceType,
-      foundation,
-      ageTier,
-      preferredDate,
+      name: String(name).slice(0, 120),
+      phone: String(phone || '').slice(0, 40),
+      email: String(email || '').slice(0, 160),
+      address: String(address || '').slice(0, 240),
+      realtorAgent: String(realtorAgent || '').slice(0, 120),
+      sqft: String(sqft || '').slice(0, 30),
+      propertyType: String(propertyType || '').slice(0, 60),
+      serviceType: String(serviceType || '').slice(0, 60),
+      foundation: String(foundation || '').slice(0, 60),
+      ageTier: String(ageTier || '').slice(0, 60),
+      preferredDate: String(preferredDate || '').slice(0, 60),
       addons,
-      estimatedTotal,
-      message: message || notes || '',
-      honeypot: honeypot || _hp || '',
-      source: enrichedSource,
+      estimatedTotal: String(estimatedTotal || '').slice(0, 60),
+      message: String(message || notes || '').slice(0, 3000),
+      honeypot: String(honeypot || _hp || '').slice(0, 200),
+      source: String(enrichedSource).slice(0, 240),
     });
 
     return NextResponse.json({

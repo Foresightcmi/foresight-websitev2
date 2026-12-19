@@ -2,7 +2,6 @@
 const nextConfig = {
   reactStrictMode: true,
   experimental: {
-    inlineCss: true,
     agentUpgrade: 'security',
   },
   // Normalize URLs to remove trailing slashes for duplicate content SEO safety
@@ -126,12 +125,17 @@ const nextConfig = {
           },
           {
             key: 'Content-Security-Policy-Report-Only',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://js.stripe.com https://www.youtube.com https://news.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://api.stripe.com https://ntfy.sh https://news.google.com; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://www.youtube.com https://www.youtube-nocookie.com https://maps.google.com https://www.google.com https://news.google.com; frame-ancestors 'self'",
+            value: "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://js.stripe.com https://www.youtube.com https://news.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://api.stripe.com https://ntfy.sh https://news.google.com; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://www.youtube.com https://www.youtube-nocookie.com https://maps.google.com https://www.google.com https://news.google.com; frame-ancestors 'self'; object-src 'none'; base-uri 'self'",
           },
           {
             key: 'Link',
             value: '</llms.txt>; rel="llms-txt", </rsl.xml>; rel="license"; type="application/rsl+xml", </.well-known/mcp.json>; rel="mcp-manifest", </.well-known/agent-card.json>; rel="agent-card"; type="application/json", </openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </developers>; rel="service-doc"; type="text/html", </developers#versioning-and-deprecation>; rel="deprecation"; type="text/html", </.well-known/api-catalog>; rel="api-catalog"',
           },
+        ],
+      },
+      {
+        source: '/((?!api/|dashboard|studio|dossiers/|checkout/|sample-report|images/|videos/|audio/|_next/static/).*)',
+        headers: [
           {
             key: 'CDN-Cache-Control',
             value: 'public, s-maxage=31536000',
@@ -139,6 +143,23 @@ const nextConfig = {
           {
             key: 'Vercel-CDN-Cache-Control',
             value: 'public, s-maxage=31536000',
+          },
+        ],
+      },
+      {
+        source: '/(dashboard|studio|checkout)(/.*)?',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'private, no-store, no-cache, must-revalidate',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'private, no-store',
+          },
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: 'private, no-store',
           },
         ],
       },
@@ -181,7 +202,15 @@ const nextConfig = {
         headers: [
           {
             key: 'Cache-Control',
-            value: 'no-store, no-cache, must-revalidate',
+            value: 'private, no-store, no-cache, must-revalidate',
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: 'private, no-store',
+          },
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: 'private, no-store',
           },
         ],
       },
