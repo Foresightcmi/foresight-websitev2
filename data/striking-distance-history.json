@@ -1,5 +1,22 @@
 [
   {
+    "timestamp": "2026-12-19T17:40:09.239Z",
+    "action": "Live GSC Query-by-Page Striking-Distance Sweep",
+    "totalInStrikingDistance": 643,
+    "topTargets": [
+      "efis stucco evaluations (Pos 4.4, 480 impr -> /defects/stucco-eifs-moisture-inspection)",
+      "eifs stucco evaluations (Pos 4.2, 475 impr -> /defects/stucco-eifs-moisture-inspection)",
+      "home inspector in acworth, ga (Pos 17, 274 impr -> /services/buyer-inspection/acworth)",
+      "home inspections in acworth, ga (Pos 18.7, 231 impr -> /services/buyer-inspection/acworth)",
+      "commercial real estate due diligence inspection services (Pos 17.6, 161 impr -> /services/commercial-property-inspection/alpharetta)",
+      "home inspection fayetteville ga (Pos 13.8, 149 impr -> /services/buyer-inspection/fayetteville)",
+      "new construction inspections in acworth, ga (Pos 19.6, 139 impr -> /services/buyer-inspection/acworth)",
+      "pre-listing home inspections in powder springs, ga (Pos 20.9, 132 impr -> /services/buyer-inspection/powder-springs)",
+      "home inspection kennesaw ga (Pos 15.1, 123 impr -> /services/11-month-warranty-inspection/kennesaw)",
+      "commercial inspections powder springs, ga (Pos 20.5, 120 impr -> /services/buyer-inspection/powder-springs)"
+    ]
+  },
+  {
     "timestamp": "2026-12-19T02:14:18.331Z",
     "action": "Live GSC Query-by-Page Striking-Distance Sweep",
     "totalInStrikingDistance": 643,
@@ -477,23 +494,6 @@
   },
   {
     "timestamp": "2026-12-08T04:31:20.315Z",
-    "action": "Live GSC Query-by-Page Striking-Distance Sweep",
-    "totalInStrikingDistance": 684,
-    "topTargets": [
-      "commercial real estate due diligence inspection services (Pos 19.2, 253 impr -> /services/commercial-property-inspection/decatur)",
-      "commercial real estate due diligence inspection services (Pos 24.7, 252 impr -> /services/commercial-property-inspection/marietta)",
-      "commercial real estate due diligence inspection services (Pos 23.6, 248 impr -> /services/commercial-property-inspection/between)",
-      "home inspection fairburn ga (Pos 7.9, 104 impr -> /service-areas/fairburn)",
-      "mold testing atlanta (Pos 21.1, 102 impr -> /services/mold-testing)",
-      "air quality testing atlanta (Pos 14.6, 98 impr -> /blog/mold-testing-atlanta-indoor-air-quality-inspection-guide)",
-      "sewer video inspection atlanta (Pos 10.7, 89 impr -> /services/sewer-scope-inspection/suwanee)",
-      "home inspection lilburn ga (Pos 5.5, 82 impr -> /services/buyer-inspection/lilburn)",
-      "home inspection acworth ga (Pos 13.9, 81 impr -> /services/buyer-inspection/acworth)",
-      "home inspections buford ga (Pos 22.1, 80 impr -> /)"
-    ]
-  },
-  {
-    "timestamp": "2026-12-08T03:00:11.826Z",
     "action": "Live GSC Query-by-Page Striking-Distance Sweep",
     "totalInStrikingDistance": 684,
     "topTargets": [
