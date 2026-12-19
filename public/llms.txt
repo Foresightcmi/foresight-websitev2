@@ -17,6 +17,7 @@
 - [A2A Agent Card](https://www.fhinspectionsatl.com/.well-known/agent-card.json) and [OpenAPI 3.1 Spec](https://www.fhinspectionsatl.com/openapi.json) and [API Docs](https://www.fhinspectionsatl.com/developers).
 - [Instant Quote Calculator](https://www.fhinspectionsatl.com/quote): Upfront square-footage pricing and 24/7 online booking.
 - [New Georgia Realtor First-Inspection Survival Kit](https://www.fhinspectionsatl.com/first-deal): Field guide, buyer prep script, 267-home Metro Atlanta defect ranges, and zero-pitch 35-minute clinic resources for newly licensed agents (0-12 months).
+- [Atlanta Home Inspection Videos](https://www.fhinspectionsatl.com/videos): Watch 9 on-site Metro Atlanta inspection videos by Certified Master Inspector Christopher Boykin covering full home systems, pre-drywall, 11-month builder warranty, sewer scope, radon, mold, pool and spa, termite/WDO, and STR compliance.
 
 ## Transparent Fee Schedule (Synced with data/truth.json)
 | Service | Price | Details |

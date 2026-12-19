@@ -865,6 +865,7 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/services/municipal-rehab-inspections">Municipal &amp; Rehab Inspections</Link></li>
                   <li><Link prefetch={false} href="/press">Press &amp; Media Kit</Link></li>
                   <li><Link prefetch={false} href="/blog">Inspection Knowledge Base</Link></li>
+                  <li><Link prefetch={false} href="/videos" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Atlanta Home Inspection Videos</Link></li>
                   <li><Link prefetch={false} href="/services">Inspection Services &amp; Pricing</Link></li>
                   <li><Link prefetch={false} href="/faq">FAQ</Link></li>
                   <li><Link prefetch={false} href="/developers">AI Agent &amp; API Docs</Link></li>

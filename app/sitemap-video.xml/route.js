@@ -6,7 +6,7 @@ export async function GET() {
   const videos = [
     {
       loc: `${SITE_URL}/videos/complete-home-systems-diagnostic`,
-      title: 'Complete Home Systems Inspection Walkthrough - Foresight Home Inspections',
+      title: 'Atlanta Complete Home Systems Inspection Video Walkthrough - Foresight',
       description: 'Lead Certified Master Inspector Christopher Boykin walks through our two-inspector home inspection across Metro Atlanta systems, covering HVAC, 200A electrical panels, crawlspaces, and infrared thermal imaging.',
       thumbnail: `${SITE_URL}/images/home-systems-poster.webp`,
       content: `${SITE_URL}/videos/foresight-home-systems.mp4`,
@@ -16,7 +16,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/new-construction-inspections`,
-      title: 'New Construction Inspection in Metro Atlanta - Foresight Inspection Video',
+      title: 'New Construction Home Inspection Video in Atlanta (Pre-Drywall & Final)',
       description: 'Independent third-party quality control collaborating with site superintendents across Phase 1 pre-drywall framing (from $275) and Phase 2 final move-in inspections (from $400) in Metro Atlanta.',
       thumbnail: `${SITE_URL}/images/services/new-construction-poster.webp`,
       content: `${SITE_URL}/videos/services/new-construction.mp4`,
@@ -26,7 +26,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/11-month-warranty-inspection`,
-      title: '11-Month Builder Warranty Inspection in Metro Atlanta - Foresight Inspection Video',
+      title: '11-Month Builder Warranty Inspection Video in Metro Atlanta',
       description: 'Protect your new construction investment before your 1-year builder warranty expires (starting at $345). Itemized builder punch list identifying structural settlement, truss uplift, and duct leakage.',
       thumbnail: `${SITE_URL}/images/services/11-month-warranty-poster.webp`,
       content: `${SITE_URL}/videos/services/11-month-warranty.mp4`,
@@ -36,7 +36,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/pool-and-spa-inspections`,
-      title: 'Swimming Pool & Spa Inspection in Metro Atlanta - Foresight Inspection Video',
+      title: 'Swimming Pool & Spa Inspection Video in Metro Atlanta',
       description: 'Full mechanical, plumbing, and electrical safety check of swimming pools and spas (call 678-480-2110 for custom quote). Multi-speed pumps, sand and DE filters, heaters, bonding, and barriers.',
       thumbnail: `${SITE_URL}/images/services/pool-and-spa-poster.webp`,
       content: `${SITE_URL}/videos/services/pool-and-spa.mp4`,
@@ -46,7 +46,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/sewer-scope-inspections`,
-      title: 'Sewer Scope Lateral Camera Inspection in Metro Atlanta - Foresight Inspection Video',
+      title: 'Sewer Scope Camera Inspection Video in Metro Atlanta',
       description: 'High-definition fiber-optic sewer lateral camera inspection from cleanout to city main (call 678-480-2110 for custom quote). Spot tree roots, sagging bellies, and cracked lines before closing.',
       thumbnail: `${SITE_URL}/images/services/sewer-scope-poster.webp`,
       content: `${SITE_URL}/videos/services/sewer-scope.mp4`,
@@ -56,7 +56,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/termite-and-wdo-inspections`,
-      title: 'Official Georgia Termite & WDO Inspection in Atlanta - Foresight Inspection Video',
+      title: 'Official Georgia Termite & WDO Inspection Video in Atlanta',
       description: 'Official Georgia Wood Infestation Inspection Report for real estate closing and mortgage underwriting (call 678-480-2110 for custom quote). Subterranean termites, wood-decay fungus, and beetles.',
       thumbnail: `${SITE_URL}/images/services/termite-inspection-poster.webp`,
       content: `${SITE_URL}/videos/services/termite-inspection.mp4`,
@@ -66,8 +66,8 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/radon-gas-testing`,
-      title: 'Continuous 48-Hour Electronic Radon Testing in Atlanta GA - Foresight Inspection Video',
-      description: 'EPA-certified 48-hour continuous electronic active radon monitor placement for Georgia granite bedrock (call 678-480-2110 for custom quote). Hourly pCi/L graph and official mitigation report.',
+      title: '48-Hour Continuous Radon Testing Video in Atlanta, GA',
+      description: 'EPA-certified 48-hour continuous electronic active radon monitor placement for Georgia granite bedrock (call 678-480-2110 for custom quote). 48-hour continuous electronic pCi/L readings and official mitigation report.',
       thumbnail: `${SITE_URL}/images/services/radon-testing-poster.webp`,
       content: `${SITE_URL}/videos/services/radon-testing.mp4`,
       player: `${SITE_URL}/videos/radon-gas-testing`,
@@ -76,7 +76,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/mold-indoor-air-quality-testing`,
-      title: 'Certified Spore Trap Mold & Indoor Air Quality Testing in Atlanta - Foresight Inspection Video',
+      title: 'Mold & Indoor Air Quality Testing Video in Metro Atlanta',
       description: 'Calibrated spore trap air sampling and surface tape lifts analyzed by an accredited microbiology laboratory (call 678-480-2110 for custom quote). Certified spore counts and toxigenic fungal identification.',
       thumbnail: `${SITE_URL}/images/services/mold-testing-poster.webp`,
       content: `${SITE_URL}/videos/services/mold-testing.mp4`,
@@ -86,7 +86,7 @@ export async function GET() {
     },
     {
       loc: `${SITE_URL}/videos/short-term-rental-str-compliance-inspection`,
-      title: 'Airbnb & STR Safety Compliance Inspection in Metro Atlanta - Foresight Inspection Video',
+      title: 'Atlanta Airbnb & Short-Term Rental (STR) Safety Inspection Video',
       description: 'Life-safety, mechanical load capacity, and municipal code compliance inspections for Metro Atlanta Airbnb and VRBO properties (call 678-480-2110 for custom quote). Egress, smoke/CO alarms, and electrical panels.',
       thumbnail: `${SITE_URL}/images/services/short-term-rental-poster.webp`,
       content: `${SITE_URL}/videos/services/short-term-rental.mp4`,

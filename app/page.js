@@ -141,6 +141,7 @@ export default function Home() {
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
         "about": { "@id": "https://www.fhinspectionsatl.com/#business" },
         "relatedLink": [
+          "https://www.fhinspectionsatl.com/videos",
           "https://www.fhinspectionsatl.com/videos/complete-home-systems-diagnostic",
           "https://www.fhinspectionsatl.com/due-diligence",
           "https://www.fhinspectionsatl.com/services/buyer-inspection"
@@ -225,7 +226,7 @@ export default function Home() {
             </a>
             <span className="hero-link-sep" aria-hidden="true">&bull;</span>
             <a href="#field-video" className="hero-text-link">
-              Watch 60-Sec Field Video
+              Watch Atlanta Inspection Video
             </a>
           </div>
 
@@ -400,6 +401,110 @@ export default function Home() {
             <div style={{ padding: '0.5rem' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#F87171' }}>87 Cities</div>
               <div style={{ fontSize: '0.82rem', color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '0.25rem' }}>Across 20 Metro Atlanta Counties</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* VIDEO SHOWCASE SECTION (Home Systems Commercial & Field Proof) */}
+      <section id="field-video" className="section bg-dark text-white" style={{ padding: '4.5rem 0', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
+        <div className="container">
+          <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
+            <span className="badge" style={{ background: 'rgba(211,47,47,0.2)', color: 'var(--color-red-light)', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
+              Atlanta Home Inspection Videos
+            </span>
+            <h2 style={{ color: 'var(--color-white)', fontSize: '2.4rem', fontWeight: 800 }}>
+              Atlanta Home Inspection Videos: Watch Our Two-Inspector Team
+            </h2>
+            <p style={{ color: 'var(--color-gray-mid)', maxWidth: '720px', margin: '0.5rem auto 0', fontSize: '1.05rem', lineHeight: 1.6 }}>
+              Wondering what really happens during a two-inspector visit? Watch Lead Certified Master Inspector® Christopher Boykin walk through a home&apos;s roof, panel, plumbing, and HVAC in the field.
+            </p>
+          </div>
+
+          <div style={{ maxWidth: '980px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', alignItems: 'center' }}>
+            {/* 9:16 Video Player Container */}
+            <HomeVideoPlayer />
+
+            {/* Video Feature & Direct-Response Summary */}
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+              <div style={{ background: '#0F172A', border: '1px solid rgba(212, 175, 55, 0.25)', borderRadius: 'var(--radius-md)', padding: '1.75rem' }}>
+                <span style={{ fontSize: '0.85rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                  What You Will See In This Field Inspection
+                </span>
+                <ul style={{ listStyle: 'none', padding: 0, margin: '1rem 0 0 0', display: 'flex', flexDirection: 'column', gap: '0.9rem', color: '#E2E8F0', fontSize: '0.95rem' }}>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
+                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
+                    <div><strong>Complete Home Systems Evaluation:</strong> Roof, framing, electrical panel, plumbing, and HVAC checked in depth.</div>
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
+                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
+                    <div><strong>Two Certified Inspectors:</strong> Lead CMI® on site with senior inspector for dedicated structural + mechanical coverage and zero solo fatigue.</div>
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
+                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
+                    <div><strong>Included Thermal &amp; Roof Tools:</strong> Free infrared thermal imaging and 4K aerial roof photos.</div>
+                  </li>
+                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
+                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
+                    <div><strong>Up to $35,000 Protection:</strong> $10,000 Master Warranty ($0 deductible) + InterNACHI® $25,000 Honor Guarantee.</div>
+                  </li>
+                </ul>
+              </div>
+
+              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+                <a
+                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-gold"
+                  style={{ padding: '0.9rem 2rem', fontSize: '1rem', flexGrow: 1, textAlign: 'center' }}
+                >
+                  Schedule Your Inspection
+                </a>
+                <Link
+                  prefetch={false}
+                  href="/quote"
+                  className="btn btn-outline-light"
+                  style={{ padding: '0.9rem 2rem', fontSize: '1rem', flexGrow: 1, textAlign: 'center' }}
+                >
+                  Instant Quote
+                </Link>
+              </div>
+
+              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.55rem', marginTop: '0.25rem' }}>
+                <Link
+                  prefetch={false}
+                  href="/videos"
+                  style={{
+                    color: 'var(--color-gold)',
+                    fontSize: '0.96rem',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.4rem',
+                    textDecoration: 'underline',
+                    textUnderlineOffset: '3px'
+                  }}
+                >
+                  Browse All 9 Atlanta Home Inspection Videos &rarr;
+                </Link>
+                <Link
+                  prefetch={false}
+                  href="/videos/complete-home-systems-diagnostic"
+                  style={{
+                    color: '#CBD5E1',
+                    fontSize: '0.88rem',
+                    fontWeight: 600,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.4rem',
+                    textDecoration: 'underline',
+                    textUnderlineOffset: '3px'
+                  }}
+                >
+                  Watch Full Systems Walkthrough &amp; Transcript &rarr;
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -686,94 +791,6 @@ export default function Home() {
               </div>
               <div style={{ marginTop: '1.25rem', fontSize: '0.85rem', color: '#475569', borderTop: '1px solid #E2E8F0', paddingTop: '0.85rem' }}>
                 Auxiliary diagnostics (Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold) are custom-quoted at (678) 480-2110. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* VIDEO SHOWCASE SECTION (Home Systems Commercial & Field Proof) */}
-      <section id="field-video" className="section bg-dark text-white" style={{ padding: '4.5rem 0', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
-        <div className="container">
-          <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
-            <span className="badge" style={{ background: 'rgba(211,47,47,0.2)', color: 'var(--color-red-light)', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
-              See Our Inspectors at Work
-            </span>
-            <h2 style={{ color: 'var(--color-white)', fontSize: '2.4rem', fontWeight: 800 }}>
-              Watch Our Two-Inspector Team Check an Atlanta Home
-            </h2>
-            <p style={{ color: 'var(--color-gray-mid)', maxWidth: '720px', margin: '0.5rem auto 0', fontSize: '1.05rem', lineHeight: 1.6 }}>
-              Wondering what really happens during a two-inspector visit? Watch Lead Certified Master Inspector® Christopher Boykin walk through a home&apos;s roof, panel, plumbing, and HVAC in the field.
-            </p>
-          </div>
-
-          <div style={{ maxWidth: '980px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', alignItems: 'center' }}>
-            {/* 9:16 Video Player Container */}
-            <HomeVideoPlayer />
-
-            {/* Video Feature & Direct-Response Summary */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-              <div style={{ background: '#0F172A', border: '1px solid rgba(212, 175, 55, 0.25)', borderRadius: 'var(--radius-md)', padding: '1.75rem' }}>
-                <span style={{ fontSize: '0.85rem', color: 'var(--color-gold)', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                  What You Will See In This Field Inspection
-                </span>
-                <ul style={{ listStyle: 'none', padding: 0, margin: '1rem 0 0 0', display: 'flex', flexDirection: 'column', gap: '0.9rem', color: '#E2E8F0', fontSize: '0.95rem' }}>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Complete Home Systems Evaluation:</strong> Roof, framing, electrical panel, plumbing, and HVAC checked in depth.</div>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Two Certified Inspectors:</strong> Lead CMI® on site with senior inspector for dedicated structural + mechanical coverage and zero solo fatigue.</div>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Included Thermal &amp; Roof Tools:</strong> Free infrared thermal imaging and 4K aerial roof photos.</div>
-                  </li>
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
-                    <span style={{ color: 'var(--color-gold)', fontSize: '1.1rem' }}>✓</span>
-                    <div><strong>Up to $35,000 Protection:</strong> $10,000 Master Warranty ($0 deductible) + InterNACHI® $25,000 Honor Guarantee.</div>
-                  </li>
-                </ul>
-              </div>
-
-              <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-                <a
-                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-gold"
-                  style={{ padding: '0.9rem 2rem', fontSize: '1rem', flexGrow: 1, textAlign: 'center' }}
-                >
-                  Schedule Your Inspection
-                </a>
-                <Link
-                  prefetch={false}
-                  href="/quote"
-                  className="btn btn-outline-light"
-                  style={{ padding: '0.9rem 2rem', fontSize: '1rem', flexGrow: 1, textAlign: 'center' }}
-                >
-                  Instant Quote
-                </Link>
-              </div>
-
-              <div style={{ textAlign: 'center', marginTop: '0.25rem' }}>
-                <Link
-                  prefetch={false}
-                  href="/videos/complete-home-systems-diagnostic"
-                  style={{
-                    color: 'var(--color-gold)',
-                    fontSize: '0.92rem',
-                    fontWeight: 600,
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '0.4rem',
-                    textDecoration: 'underline',
-                    textUnderlineOffset: '3px'
-                  }}
-                >
-                  Open Dedicated Watch Page &amp; Full Inspection Transcript →
-                </Link>
               </div>
             </div>
           </div>

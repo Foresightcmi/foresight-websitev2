@@ -5,7 +5,7 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/videos/complete-home-systems-diagnostic`;
 
 export const metadata = {
-  title: { absolute: 'Complete Home Systems Inspection Video | Foresight' },
+  title: { absolute: 'Atlanta Home Inspection Walkthrough Video | Foresight' },
   description: 'Watch Certified Master Inspector Christopher Boykin walk through a two-inspector Atlanta HVAC, electrical, crawlspace, and thermal check.',
   keywords: [
     'home inspection video Atlanta',
@@ -17,7 +17,7 @@ export const metadata = {
   ],
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'Complete Home Systems Inspection Video | Foresight',
+    title: 'Atlanta Home Inspection Walkthrough Video | Foresight',
     description: 'Lead Certified Master Inspector® Christopher Boykin shows how two inspectors check Atlanta HVAC, electrical, crawlspace, and thermal systems.',
     url: PAGE_URL,
     type: 'video.other',
@@ -40,7 +40,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Complete Home Systems Inspection Video | Foresight',
+    title: 'Atlanta Home Inspection Walkthrough Video | Foresight',
     description: 'Watch Certified Master Inspector Christopher Boykin walk through a two-inspector Atlanta HVAC, electrical, crawlspace, and thermal check.',
     images: [`${SITE_URL}/images/home-systems-poster.webp`],
   }
@@ -52,7 +52,7 @@ const watchPageSchema = {
     {
       '@type': 'VideoObject',
       '@id': `${PAGE_URL}#video`,
-      name: 'Foresight Home Inspections: Complete Home Systems Field Walkthrough',
+      name: 'Foresight Home Inspections: Atlanta Complete Home Systems Inspection Video Walkthrough',
       description: 'Lead Certified Master Inspector® Christopher Boykin walks through a two-inspector Metro Atlanta check covering HVAC, 200A breaker panels, crawlspaces, and thermal scans.',
       thumbnailUrl: [`${SITE_URL}/images/home-systems-poster.webp`],
       uploadDate: '2026-09-13T22:00:00Z',
@@ -105,10 +105,14 @@ const watchPageSchema = {
       '@type': 'WebPage',
       '@id': `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: 'Complete Home Systems Inspection Video | Foresight Home Inspections',
+      name: 'Atlanta Home Inspection Walkthrough Video | Foresight',
       description: 'Watch page for the Foresight Home Inspections complete home systems walkthrough video.',
       isPartOf: { '@id': `${SITE_URL}/#website` },
-      mainEntity: { '@id': `${PAGE_URL}#video` }
+      mainEntity: { '@id': `${PAGE_URL}#video` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '#aeo-direct-answer'],
+      },
     },
     {
       '@type': 'BreadcrumbList',
@@ -122,7 +126,7 @@ const watchPageSchema = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Videos',
+          name: 'Atlanta Home Inspection Videos',
           item: `${SITE_URL}/videos`
         },
         {
@@ -145,14 +149,14 @@ export default function WatchPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(watchPageSchema).replace(/</g, '\\u003c') }}
       />
 
-      <main style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3rem 0 5rem' }}>
+      <div style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3rem 0 5rem' }}>
         <div className="container" style={{ maxWidth: '980px', margin: '0 auto', padding: '0 1.25rem' }}>
           
           {/* Breadcrumb Navigation */}
           <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.85rem', color: '#94A3B8' }}>
             <Link href="/" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Home</Link>
             <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
-            <Link href="/videos" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Videos</Link>
+            <Link href="/videos" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Inspection Videos</Link>
             <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
             <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Home Systems Video</span>
           </nav>
@@ -163,9 +167,9 @@ export default function WatchPage() {
               Field Inspection Video
             </div>
             <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.75rem)', fontWeight: 800, lineHeight: 1.2, color: '#FFFFFF', margin: '0 0 0.75rem 0' }}>
-              Complete Home Systems Inspection Walkthrough
+              Atlanta Complete Home Systems Inspection Video Walkthrough
             </h1>
-            <p style={{ fontSize: '1.1rem', color: '#94A3B8', maxWidth: '820px', lineHeight: 1.6, margin: 0 }}>
+            <p id="aeo-direct-answer" style={{ fontSize: '1.1rem', color: '#94A3B8', maxWidth: '820px', lineHeight: 1.6, margin: 0 }}>
               Buying a house comes with big questions about what&apos;s behind the walls. Watch Lead Certified Master Inspector® <strong>Christopher Boykin</strong> walk through our two-inspector check on a real Metro Atlanta home, from HVAC and electrical panels to plumbing and crawlspaces.
             </p>
           </header>
@@ -330,7 +334,7 @@ export default function WatchPage() {
           </footer>
 
         </div>
-      </main>
+      </div>
     </>
   );
 }

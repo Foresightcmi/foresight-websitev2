@@ -9,9 +9,10 @@ export const dynamicParams = false;
 export const SERVICE_VIDEOS = [
   {
     slug: 'new-construction-inspections',
-    title: 'New Construction Inspection in Metro Atlanta — CMI® Inspection Video',
+    title: 'New Construction Home Inspection Video in Atlanta (Pre-Drywall & Final)',
+    cardTitle: 'New Construction Home Inspection Video (Pre-Drywall & Final)',
     shortTitle: 'New Construction Multi-Phase Inspections',
-    metaTitle: 'New Construction Inspection Video Atlanta | 4.8★ CMI',
+    metaTitle: 'New Construction Inspection Video Atlanta | From $275',
     metaDescription: 'Watch CMI Christopher Boykin explain Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) inspections across Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin explains how Foresight Home Inspections conducts independent Phase 1 Pre-Drywall (from $275) and Phase 2 Final Walkthrough (from $400) inspections across Metro Atlanta using a two-inspector team.',
     videoUrl: '/videos/services/new-construction.mp4',
@@ -30,7 +31,8 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: '11-month-warranty-inspection',
-    title: '11-Month Builder Warranty Inspection in Metro Atlanta — CMI® Inspection Video',
+    title: '11-Month Builder Warranty Inspection Video in Metro Atlanta',
+    cardTitle: '11-Month Builder Warranty Inspection Video',
     shortTitle: '11-Month Builder Warranty Inspection',
     metaTitle: '11-Month Builder Warranty Video Atlanta | From $345',
     metaDescription: 'See how Foresight documents structural, roof, HVAC, and moisture items in Month 11 (From $345) before your 1-year Georgia builder warranty expires.',
@@ -51,9 +53,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'pool-and-spa-inspections',
-    title: 'Swimming Pool & Spa Inspection in Metro Atlanta — CMI® Inspection Video',
+    title: 'Swimming Pool & Spa Inspection Video in Metro Atlanta',
+    cardTitle: 'Swimming Pool & Spa Inspection Video',
     shortTitle: 'Swimming Pool & Spa Inspection',
-    metaTitle: 'Pool & Spa Inspection Video Atlanta | 4.8★ CMI Guide',
+    metaTitle: 'Pool & Spa Inspection Video Atlanta | CMI Walkthrough',
     metaDescription: 'Watch CMI Christopher Boykin explain residential swimming pool & spa pump, heater, NEC bonding, and safety barrier checks in Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin outlines Foresight Home Inspections’ mechanical, hydraulic, electrical bonding, and barrier safety evaluation for residential swimming pools and heated spas across Metro Atlanta.',
     videoUrl: '/videos/services/pool-and-spa.mp4',
@@ -72,9 +75,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'sewer-scope-inspections',
-    title: 'Sewer Scope Lateral Camera Inspection in Metro Atlanta — CMI® Inspection Video',
+    title: 'Sewer Scope Camera Inspection Video in Metro Atlanta',
+    cardTitle: 'Sewer Scope Camera Inspection Video',
     shortTitle: 'Sewer Scope Lateral Camera Inspection',
-    metaTitle: 'Sewer Scope Camera Video Atlanta | HD Pipe Inspection',
+    metaTitle: 'Sewer Scope Camera Inspection Video | Atlanta CMI',
     metaDescription: 'See how Foresight runs HD fiber-optic lateral sewer camera scans from cleanout to street main across Metro Atlanta. Call (678) 480-2110 for quote.',
     description: 'See how Foresight Home Inspections conducts fiber-optic HD video camera inspections of underground main sewer laterals from the house cleanout to the municipal tap across Metro Atlanta (Call for Quote).',
     videoUrl: '/videos/services/sewer-scope.mp4',
@@ -93,9 +97,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'termite-and-wdo-inspections',
-    title: 'Official Georgia Termite & WDO Inspection in Atlanta — CMI® Inspection Video',
+    title: 'Official Georgia Termite & WDO Inspection Video in Atlanta',
+    cardTitle: 'Georgia Termite & WDO Inspection Video',
     shortTitle: 'Official Georgia Termite & WDO Inspection',
-    metaTitle: 'Georgia Termite & WDO Video | Closing Clearance Guide',
+    metaTitle: 'Georgia Termite & WDO Inspection Video | Atlanta',
     metaDescription: 'Watch CMI Christopher Boykin cover Official Georgia Wood Infestation (WDO) Reports for subterranean termites, beetles, and lender closings.',
     description: 'Certified Master Inspector® Christopher Boykin details Official Georgia Wood Infestation Inspection Reports for subterranean termites, powderpost beetles, carpenter ants, and wood-decay fungi across Metro Atlanta.',
     videoUrl: '/videos/services/termite-inspection.mp4',
@@ -114,9 +119,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'radon-gas-testing',
-    title: 'Continuous 48-Hour Electronic Radon Testing in Atlanta GA — CMI® Inspection Video',
+    title: '48-Hour Continuous Radon Testing Video in Atlanta, GA',
+    cardTitle: '48-Hour Radon Gas Testing Video (EPA Zone 1)',
     shortTitle: '48-Hour Continuous Electronic Radon Testing',
-    metaTitle: '48-Hr Electronic Radon Testing Video | Atlanta Zone 1',
+    metaTitle: '48-Hr Radon Gas Testing Video Atlanta | EPA Zone 1',
     metaDescription: 'Learn why North Georgia granite places metro counties in EPA Radon Zone 1 and how 48-hour continuous electronic monitoring works. Call for quote.',
     description: 'Learn why North Georgia’s granite bedrock places Fulton, DeKalb, Gwinnett, and Cobb counties in EPA Radon Zone 1, and how Foresight performs 48-hour continuous electronic radon monitoring (Call for Quote).',
     videoUrl: '/videos/services/radon-testing.mp4',
@@ -135,9 +141,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'mold-indoor-air-quality-testing',
-    title: 'Certified Spore Trap Mold & Indoor Air Quality Testing in Atlanta — CMI® Inspection Video',
+    title: 'Mold & Indoor Air Quality Testing Video in Metro Atlanta',
+    cardTitle: 'Mold & Indoor Air Quality Testing Video',
     shortTitle: 'Mold & Indoor Air Quality Testing',
-    metaTitle: 'Mold & Air Quality Lab Test Video | Atlanta CMI Guide',
+    metaTitle: 'Mold & Air Quality Testing Video Atlanta | Lab Guide',
     metaDescription: 'Watch CMI Christopher Boykin explain calibrated spore trap air sampling, moisture mapping, and accredited lab analysis across Metro Atlanta.',
     description: 'Certified Master Inspector® Christopher Boykin explains calibrated Zefon Bio-Pump spore trap air sampling, surface swab collection, and accredited laboratory microbiology analysis across Metro Atlanta (Call for Quote).',
     videoUrl: '/videos/services/mold-testing.mp4',
@@ -156,9 +163,10 @@ export const SERVICE_VIDEOS = [
   },
   {
     slug: 'short-term-rental-str-compliance-inspection',
-    title: 'Airbnb & Short-Term Rental (STR) Compliance Inspection in Atlanta — CMI® Inspection Video',
+    title: 'Atlanta Airbnb & Short-Term Rental (STR) Safety Inspection Video',
+    cardTitle: 'Atlanta Airbnb & Short-Term Rental (STR) Inspection Video',
     shortTitle: 'Short-Term Rental (STR) Safety & Code Compliance',
-    metaTitle: 'Atlanta Airbnb & STR Safety Video | CMI Compliance',
+    metaTitle: 'Atlanta Airbnb & STR Inspection Video | CMI Safety',
     metaDescription: 'See how Foresight conducts Atlanta & Metro municipal Short-Term Rental (STR) life-safety, egress, and electrical inspections. Call for quote.',
     description: 'See how Foresight Home Inspections checks municipal Short-Term Rental (STR) life-safety, fire escape windows, occupancy limits, and electrical wiring with a signed CMI® report (Call for Quote).',
     videoUrl: '/videos/services/short-term-rental.mp4',
@@ -252,10 +260,22 @@ export default async function ServiceVideoWatchPage({ params }) {
         },
       },
       {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: video.metaTitle,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: { '@id': `${pageUrl}#video` },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '#aeo-direct-answer'],
+        },
+      },
+      {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'Videos', item: `${SITE_URL}/videos` },
+          { '@type': 'ListItem', position: 2, name: 'Atlanta Home Inspection Videos', item: `${SITE_URL}/videos` },
           { '@type': 'ListItem', position: 3, name: video.shortTitle, item: pageUrl },
         ],
       },
@@ -263,7 +283,7 @@ export default async function ServiceVideoWatchPage({ params }) {
   };
 
   return (
-    <main style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3.5rem 0 5rem' }}>
+    <div style={{ background: '#090D16', color: '#F8FAFC', minHeight: '100vh', padding: '3.5rem 0 5rem' }}>
       <script
         id={`video-watch-schema-${video.slug}`}
         type="application/ld+json"
@@ -274,7 +294,7 @@ export default async function ServiceVideoWatchPage({ params }) {
         <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.85rem', color: '#94A3B8' }}>
           <Link href="/" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Home</Link>
           <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
-          <Link href="/videos" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Videos</Link>
+          <Link href="/videos" style={{ color: '#CBD5E1', textDecoration: 'none' }}>Inspection Videos</Link>
           <span style={{ margin: '0 0.5rem', color: '#64748B' }}>/</span>
           <span style={{ color: 'var(--color-gold)', fontWeight: 600 }}>{video.shortTitle}</span>
         </nav>
@@ -286,7 +306,7 @@ export default async function ServiceVideoWatchPage({ params }) {
           <h1 style={{ fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', fontWeight: 800, lineHeight: 1.2, color: '#FFFFFF', margin: '0 0 0.85rem 0' }}>
             {video.title}
           </h1>
-          <p style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.65, margin: '0 0 1rem 0' }}>
+          <p id="aeo-direct-answer" style={{ fontSize: '1.05rem', color: '#94A3B8', lineHeight: 1.65, margin: '0 0 1rem 0' }}>
             {video.description}
           </p>
           {video.serviceHref && (
@@ -461,6 +481,6 @@ export default async function ServiceVideoWatchPage({ params }) {
           </div>
         </section>
       </div>
-    </main>
+    </div>
   );
 }
