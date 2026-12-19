@@ -459,5 +459,55 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3129364.html",
     "type": "permit_homeowner",
     "timestamp": "2026-12-18T19:20:32.163Z"
+  },
+  {
+    "leadId": "ext_DKB-3107134",
+    "name": "DAVID BODZY",
+    "address": "1328 BRAMBLE RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "dbodzy@outlook.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3107134.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-19T18:51:00.904Z"
+  },
+  {
+    "leadId": "ext_DKB-3131740",
+    "name": "MR YOSEPH E JARSA*",
+    "address": "936 RAYS RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "natnaelderejewale@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3131740.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-19T18:51:04.817Z"
+  },
+  {
+    "leadId": "ext_DKB-3144971",
+    "name": "MARK   KLINE",
+    "address": "2775 MIRIAM LN, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "mdk8086@yahoo.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3144971.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-19T18:51:08.736Z"
+  },
+  {
+    "leadId": "ext_DKB-3133984",
+    "name": "ERAN M AYAL",
+    "address": "1909 JACOLYN PL, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "eranayal@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3133984.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-19T18:51:12.611Z"
+  },
+  {
+    "leadId": "ext_DKB-3131517",
+    "name": "DOUGLAS AXTELL",
+    "address": "2304 WHITES MILL RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "t9933@mac.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3131517.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-19T18:51:16.501Z"
   }
 ]
