@@ -54,8 +54,10 @@ REPORTS = [
             (r"\bMahlet\b", "[Confidential]"),
             (r"\b1949\b", ""),
         ],
+        "hd_cover_src": r"C:\Users\fores\Documents\HomeGauge\Reports\20251115-1949-Townsend-Ct\PhotoLocker\dji_fly_20251115_135006_280_1763232927165_photo_optimized-3931026.jpg",
+        "hd_cover_size": (1280, 720),
         "blur_boxes": {
-            "cover1.jpg": [(102, 189, 119, 216), (272, 208, 285, 234)],
+            "cover1.jpg": [(495, 380, 522, 428), (833, 408, 860, 456), (1239, 440, 1266, 488)],
             "i108.jpg": [(482, 618, 536, 752)],
             "i3.jpg": [(266, 0, 296, 60)],
         },
@@ -333,6 +335,13 @@ def process_report(cfg: dict, narratives: dict):
     banner_html = build_banner(cfg["banner_label"])
     html_out = re.sub(r"<body[^>]*>", lambda m: m.group(0) + "\n" + banner_html, html_out, count=1, flags=re.I)
 
+    # Guard all optional colorbox plugin calls so zero TypeError occurs when colorbox is not bundled
+    html_out = re.sub(
+        r'(\$\("\.regular-image"\)\.colorbox\([\s\S]*?\$\("#colorbox"\)\.click\(function\(\)\s*\{\s*\$\.colorbox\.close\(\);\s*\}\);)',
+        lambda m: "if ($.fn && $.fn.colorbox) {\n\t\t" + m.group(1) + "\n\t\t}",
+        html_out,
+    )
+
     dest_html = os.path.join(dest_dir, "index.html")
     with open(dest_html, "w", encoding="utf-8") as f:
         f.write(html_out)
@@ -377,6 +386,34 @@ def process_report(cfg: dict, narratives: dict):
             shutil.copy2(src_fp, dest_fp)
             total_bytes += sz
         copied += 1
+
+    # Override with HD cover photo if configured
+    if cfg.get("hd_cover_src") and os.path.isfile(cfg["hd_cover_src"]):
+        hd_im = Image.open(cfg["hd_cover_src"]).convert("RGB")
+        if cfg.get("hd_cover_size"):
+            hd_im = hd_im.resize(cfg["hd_cover_size"], Image.LANCZOS)
+        hd_im.save(os.path.join(dest_dir, "cover1.jpg"), quality=88, optimize=True)
+        print(f"  [HD] Upgraded cover1.jpg from PhotoLocker ({hd_im.size[0]}x{hd_im.size[1]})")
+
+    # Strip nonexistent watermark.jpg CSS rules so browsers never trigger a 404
+    dest_css = os.path.join(dest_dir, "report.css")
+    if os.path.isfile(dest_css):
+        css_clean = open(dest_css, "r", encoding="utf-8", errors="ignore").read()
+        css_clean = re.sub(
+            r'@media screen\s*\{\s*\.screen-page\s*\{\s*background:\s*url\("watermark\.jpg"\)\s*#fff center center no-repeat !important;\s*\}',
+            '@media screen { .screen-page { background: #fff !important; }',
+            css_clean,
+            flags=re.I,
+        )
+        css_clean = re.sub(
+            r'@page\s*\{\s*background:\s*url\("watermark\.jpg"\)[^}]*\}',
+            '@page { background: #fff !important; }',
+            css_clean,
+            flags=re.I,
+        )
+        css_clean = re.sub(r'hgImageInclude\("watermark\.jpg"\)', '', css_clean, flags=re.I)
+        with open(dest_css, "w", encoding="utf-8") as f:
+            f.write(css_clean)
 
     # Blur address plaques on destination copies only
     for img_name, boxes in cfg["blur_boxes"].items():

@@ -448,6 +448,7 @@ odors is not within the scope of this inspection.</p></div>
 	
 		$(".regular-image, .zoom-background").addClass("zoompointer");
 
+		if ($.fn && $.fn.colorbox) {
 		$(".regular-image").colorbox({href: function(){
 			var url = $(this).children(".comments-picture-regular").attr('src');
 			return url;
@@ -463,6 +464,7 @@ odors is not within the scope of this inspection.</p></div>
 		$("#colorbox").click(function() {
 			$.colorbox.close();
 		});
+		}
 	
 
 	});
@@ -4338,6 +4340,7 @@ comments in this inspection report.</div>
 	
 		$(".regular-image, .zoom-background").addClass("zoompointer");
 
+		if ($.fn && $.fn.colorbox) {
 		$(".regular-image").colorbox({href: function(){
 			var url = $(this).children(".comments-picture-regular").attr('src');
 			return url;
@@ -4353,6 +4356,7 @@ comments in this inspection report.</div>
 		$("#colorbox").click(function() {
 			$.colorbox.close();
 		});
+		}
 	
 
 	});

@@ -2724,8 +2724,8 @@ img {
 
 /* HG Watermark Ready */
 /*
-hgImageInclude("watermark.jpg")
+
 */
-@media screen { .screen-page { background: url("watermark.jpg") #fff center center no-repeat !important; } div[name^=sec-id-Cover] { background: #fff !important } }
-@page { background: url("watermark.jpg") center center no-repeat !important; }
+@media screen { .screen-page { background: #fff !important; } div[name^=sec-id-Cover] { background: #fff !important } }
+@page { background: #fff !important; }
 @page:first { background: none !important; }

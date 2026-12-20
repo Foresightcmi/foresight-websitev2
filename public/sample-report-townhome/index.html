@@ -352,6 +352,7 @@ Page <span class="page-num"> </span> of <span class="pages-num"> </span>
 	
 		$(".regular-image, .zoom-background").addClass("zoompointer");
 
+		if ($.fn && $.fn.colorbox) {
 		$(".regular-image").colorbox({href: function(){
 			var url = $(this).children(".comments-picture-regular").attr('src');
 			return url;
@@ -367,6 +368,7 @@ Page <span class="page-num"> </span> of <span class="pages-num"> </span>
 		$("#colorbox").click(function() {
 			$.colorbox.close();
 		});
+		}
 	
 
 	});
@@ -1410,6 +1412,7 @@ inspection.</p></div>
 	
 		$(".regular-image, .zoom-background").addClass("zoompointer");
 
+		if ($.fn && $.fn.colorbox) {
 		$(".regular-image").colorbox({href: function(){
 			var url = $(this).children(".comments-picture-regular").attr('src');
 			return url;
@@ -1425,6 +1428,7 @@ inspection.</p></div>
 		$("#colorbox").click(function() {
 			$.colorbox.close();
 		});
+		}
 	
 
 	});
