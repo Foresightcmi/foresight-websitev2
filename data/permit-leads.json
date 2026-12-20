@@ -3170,6 +3170,26 @@
     "harvestedAt": "2026-12-07T16:16:08.480Z"
   },
   {
+    "recordId": "JCK-BLDR-26-0368",
+    "jurisdiction": "City of Johns Creek (North Fulton)",
+    "permitName": "New Construction Home (2873 sq ft)",
+    "permitType": "Residential New Construction (Residential)",
+    "address": "316 Aria Avenue, Johns Creek, GA",
+    "jobValue": 531505,
+    "status": "Issued",
+    "statusDate": "2026-09-17",
+    "parcel": "11 107003980729",
+    "quadrant": "North Fulton",
+    "ownerName": "KERRI BRIANT PEEK",
+    "ownerEmail": "kpeek@empirehomes.com",
+    "ownerPhone": "(404) 314-4158",
+    "acaLink": "https://services1.arcgis.com/bqfNVPUK3HOnCFmA/arcgis/rest/services/Building_Permits_Issued/FeatureServer/0",
+    "streetView": "https://www.google.com/maps/search/?api=1&query=316%20Aria%20Avenue%2C%20Johns%20Creek%2C%20GA",
+    "inspectionOpportunity": "Luxury Pre-Drywall Framing Evaluation + 11-Month Warranty",
+    "estimatedInspectionFee": "From $275 - $895 Bundle",
+    "harvestedAt": "2026-12-07T16:41:56.331Z"
+  },
+  {
     "recordId": "COB-2026-008973",
     "jurisdiction": "Cobb County (Marietta / Smyrna / West Metro)",
     "permitName": "Cobb New Home Permit #2026-008973",
@@ -8408,26 +8428,6 @@
     "inspectionOpportunity": "Luxury Pre-Drywall Framing Evaluation + 11-Month Warranty",
     "estimatedInspectionFee": "From $275 - $895 Bundle",
     "harvestedAt": "2026-12-07T16:41:56.330Z"
-  },
-  {
-    "recordId": "JCK-BLDR-26-0368",
-    "jurisdiction": "City of Johns Creek (North Fulton)",
-    "permitName": "New Construction Home (2873 sq ft)",
-    "permitType": "Residential New Construction (Residential)",
-    "address": "316 Aria Avenue, Johns Creek, GA",
-    "jobValue": 531505,
-    "status": "Issued",
-    "statusDate": "2026-09-17",
-    "parcel": "11 107003980729",
-    "quadrant": "North Fulton",
-    "ownerName": "Johns Creek Property Owner",
-    "ownerEmail": null,
-    "ownerPhone": null,
-    "acaLink": "https://services1.arcgis.com/bqfNVPUK3HOnCFmA/arcgis/rest/services/Building_Permits_Issued/FeatureServer/0",
-    "streetView": "https://www.google.com/maps/search/?api=1&query=316%20Aria%20Avenue%2C%20Johns%20Creek%2C%20GA",
-    "inspectionOpportunity": "Luxury Pre-Drywall Framing Evaluation + 11-Month Warranty",
-    "estimatedInspectionFee": "From $275 - $895 Bundle",
-    "harvestedAt": "2026-12-07T16:41:56.331Z"
   },
   {
     "recordId": "JCK-BLDR-26-0371",
