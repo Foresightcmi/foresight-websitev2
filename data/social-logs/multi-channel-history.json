@@ -450,5 +450,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/pre-drywall-inspection/dallas"
+  },
+  {
+    "postId": 21,
+    "title": "Snellville, GA Home Inspections — 4.8★ CMI-Led 2-Inspector Team",
+    "publishedAt": "2026-12-20T20:14:33.282Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/snellville"
   }
 ]

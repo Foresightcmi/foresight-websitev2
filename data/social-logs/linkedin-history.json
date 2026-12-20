@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-20T20:14:33.322Z",
+    "post_id": 10,
+    "topic": "Luxury Home Inspection Buckhead & Alpharetta: Estate Master Due Diligence",
+    "type": "withdrawal",
+    "webhook": {
+      "status": "skipped",
+      "reason": "manual_or_local_mode"
+    }
+  },
+  {
     "timestamp": "2026-12-19T19:56:33.721Z",
     "post_id": 9,
     "topic": "Atlanta Sewer Scope Inspection (Call for Quote): Crushed Sewer Line Under Tree Roots",
