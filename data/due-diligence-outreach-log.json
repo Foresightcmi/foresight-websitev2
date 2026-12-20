@@ -42586,5 +42586,151 @@
     "city": "Villa Rica",
     "email": "scottanyonna@gmail.com",
     "timestamp": "2026-12-20T14:53:55.626Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_f756851c81_info@byronwilliamson.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "BYRON WILLIAMSON",
+    "brokerage": "Bolst",
+    "address": "5555 Glenn Ivey Drive",
+    "city": "Cumming",
+    "email": "info@byronwilliamson.com",
+    "phone": "4044568142",
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T22:41:23.387Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_25c10ef54d_erin.young@bhhsgeorgia.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "Erin Young",
+    "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+    "address": "5555 Glenn Ivey Drive",
+    "city": "Cumming",
+    "email": "erin.young@bhhsgeorgia.com",
+    "phone": "7708551259",
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T22:41:45.032Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7780197_tanya.pickens@opendoor.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Tanya Pickens",
+    "brokerage": "Opendoor Brokerage, LLC",
+    "address": "900 Treyburn Run",
+    "city": "Alpharetta",
+    "email": "tanya.pickens@opendoor.com",
+    "timestamp": "2026-12-20T22:42:12.768Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7789172_tdnreal@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "TUAN NGUYEN",
+    "brokerage": "Real Broker, LLC.",
+    "address": "1721 Bridle Road",
+    "city": "Lawrenceville",
+    "email": "tdnreal@gmail.com",
+    "timestamp": "2026-12-20T22:42:34.333Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7846449_offers@janiceoverbeck.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "JANICE OVERBECK",
+    "brokerage": "Keller Williams Realty Atl North",
+    "address": "1202 Pecan Grove Place",
+    "city": "Lawrenceville",
+    "email": "offers@janiceoverbeck.com",
+    "timestamp": "2026-12-20T22:42:55.908Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7825190_sanchezdariana977@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Felida Dariana Sanchez Usech",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "78 Regal way northwest Way",
+    "city": "Lawrenceville",
+    "email": "sanchezdariana977@gmail.com",
+    "timestamp": "2026-12-20T22:43:17.435Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7733419_gunjus@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "GUNJU OLAWOLE",
+    "brokerage": "HomeSmart",
+    "address": "804 Arbor Gate Lane",
+    "city": "Lawrenceville",
+    "email": "gunjus@gmail.com",
+    "timestamp": "2026-12-20T22:43:38.960Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7833239_dominic.ray@redfin.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Dominic Ray",
+    "brokerage": "Redfin Corporation",
+    "address": "4106 Vicksburg Drive",
+    "city": "Lawrenceville",
+    "email": "dominic.ray@redfin.com",
+    "timestamp": "2026-12-20T22:44:00.614Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10879611_lyssa.pietro@bhhsgeorgia.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "LYSSA PIETRO",
+    "brokerage": "BHHS Georgia Properties",
+    "address": "913 FORREST ST",
+    "city": "Roswell",
+    "email": "lyssa.pietro@bhhsgeorgia.com",
+    "timestamp": "2026-12-20T22:44:21.156Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_7879727_rickydiep@imperialestaterealty.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Ricky Diep",
+    "brokerage": "Imperial Estate Realty, LLC",
+    "address": "3102 Hamilton Road",
+    "city": "Lawrenceville",
+    "email": "rickydiep@imperialestaterealty.com",
+    "timestamp": "2026-12-20T22:44:42.739Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_7861922_kellyevensre@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Kelly Evens",
+    "brokerage": "Chapman Hall Professionals",
+    "address": "2980 Camelot Woods Drive",
+    "city": "Lawrenceville",
+    "email": "kellyevensre@gmail.com",
+    "timestamp": "2026-12-20T22:45:04.278Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7855881_yyuan7851@yahoo.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "ZE YUAN",
+    "brokerage": "AJ Summit Realty, LLC",
+    "address": "4220 Oxcliffe Grove",
+    "city": "Suwanee",
+    "email": "yyuan7851@yahoo.com",
+    "timestamp": "2026-12-20T22:45:25.980Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7851020_sammy@hadidrealtor.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Sam Hadid",
+    "brokerage": "Atlanta Communities",
+    "address": "147 Crystal Downs Way",
+    "city": "Suwanee",
+    "email": "sammy@hadidrealtor.com",
+    "timestamp": "2026-12-20T22:45:46.693Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_7783760_rodrigovillada@kw.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "RODRIGO VILLADA",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "135 Splinter Court",
+    "city": "Suwanee",
+    "email": "rodrigovillada@kw.com",
+    "timestamp": "2026-12-20T22:46:07.284Z"
   }
 ]
