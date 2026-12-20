@@ -65,9 +65,16 @@
     "support@homegauge.com|Post Repair Re-Inspection Report for 3286 Morris Hills Dr Viewed",
     "ltgates2012@gmail.com|Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT",
     "adam@katama.co|RE: A one-page punch-list handout for your new-construction clients",
-    "barrylanger@me.com|Re: Quote request: sewer camera inspection through lowest-level"
+    "barrylanger@me.com|Re: Quote request: sewer camera inspection through lowest-level",
+    "feliweeks@gmail.com|Re: Your Client's Inspection Has Been Scheduled"
   ],
   "recentReplies": [
+    {
+      "email": "feliweeks@gmail.com",
+      "subject": "Re: Your Client's Inspection Has Been Scheduled",
+      "snippet": "liweeks@gmail.com> Message-ID: <CAGYizd8+jTJgeWTMKUEfsTnbQWZrVuZFHWot-F8mvaprgXfkKw@mail.gmail.com> Subject: Re: Your Client's Inspection Has Been Scheduled ) A4 OK Success",
+      "detectedAt": "2026-12-20T17:48:00.672Z"
+    },
     {
       "email": "barrylanger@me.com",
       "subject": "Re: Quote request: sewer camera inspection through lowest-level",
@@ -361,12 +368,6 @@
       "subject": "Re: Keeping your Cumming deals together during due diligence",
       "snippet": "From: Jeff Kirves <jeff.kirves@yahoo.com> Message-ID: <112506110.288589.1795132484400@mail.yahoo.com> Subject: Re: Keeping your Cumming deals together during due diligence )",
       "detectedAt": "2026-11-21T04:00:08.626Z"
-    },
-    {
-      "email": "transactional@e.pnc.com",
-      "subject": "=?UTF-8?B?V2XigJlyZSB1cGRhdGluZyBvdXIgRGlnaXRhbCBTZXJ2aWNlcyBB?=",
-      "snippet": "ject: =?UTF-8?B?V2XigJlyZSB1cGRhdGluZyBvdXIgRGlnaXRhbCBTZXJ2aWNlcyBB?= =?UTF-8?B?Z3JlZW1lbnQ=?= Message-ID: <eb89ee55-cedc-4f48-8ec7-8de44a903329@las1s04mta0149.xt.local> )",
-      "detectedAt": "2026-11-21T04:00:08.616Z"
     }
   ]
 }
