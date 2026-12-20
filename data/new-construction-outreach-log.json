@@ -1342,5 +1342,45 @@
     "messageId": "<2d635511-3bfe-ddb0-9370-7371e3af479e@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7838937.html",
     "sentAt": "2026-12-20T14:29:42.296Z"
+  },
+  {
+    "recordId": "NC-7810613",
+    "address": "35 Fourwood Drive, Covington, GA 30016",
+    "recipient": "tanya.pickens@opendoor.com",
+    "messageId": "<dfbda542-4321-7f29-0cf1-bd50a025574a@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7810613.html",
+    "sentAt": "2026-12-20T22:14:31.805Z"
+  },
+  {
+    "recordId": "NC-7849691",
+    "address": "3575 Fern Hollow Path, Buford, GA 30519",
+    "recipient": "asmith@davidsonhomes.com",
+    "messageId": "<6025bd51-e582-ee05-1f4f-d70cef94b98e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7849691.html",
+    "sentAt": "2026-12-20T22:14:54.313Z"
+  },
+  {
+    "recordId": "NC-7870138",
+    "address": "3185 W Rock Quarry Road, Buford, GA 30519",
+    "recipient": "quiana@quianashonte.com",
+    "messageId": "<dbb0c825-f072-6e70-5a43-957db6074586@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870138.html",
+    "sentAt": "2026-12-20T22:15:14.368Z"
+  },
+  {
+    "recordId": "NC-7865628",
+    "address": "481 Autry Street, Norcross, GA 30071",
+    "recipient": "wally@urbandwellatl.com",
+    "messageId": "<6f9ab6f0-4364-8610-90c3-1425eb0f253c@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7865628.html",
+    "sentAt": "2026-12-20T22:15:34.447Z"
+  },
+  {
+    "recordId": "NC-7869390",
+    "address": "1092 Tillery Lane, Marietta, GA 30064",
+    "recipient": "bmaxwell@tratonhomes.com",
+    "messageId": "<3b8c0ae4-235a-4200-8e2b-da5450057d67@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869390.html",
+    "sentAt": "2026-12-20T22:15:56.902Z"
   }
 ]
