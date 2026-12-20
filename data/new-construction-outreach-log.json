@@ -1302,5 +1302,45 @@
     "messageId": "<d62ad6f2-36e7-aa6d-6118-57207606dc73@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7851440.html",
     "sentAt": "2026-12-19T18:14:35.091Z"
+  },
+  {
+    "recordId": "NC-7839362",
+    "address": "7053 Old Bridge Lane, Conyers, GA 30013",
+    "recipient": "amosesrealestate@gmail.com",
+    "messageId": "<e354cde4-0a23-5448-53b2-ed1b8dfaf630@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7839362.html",
+    "sentAt": "2026-12-20T14:28:19.403Z"
+  },
+  {
+    "recordId": "NC-7855123",
+    "address": "3885 Longstreet Way, Alpharetta, GA 30004",
+    "recipient": "rtplow@gmail.com",
+    "messageId": "<fc1ae89e-dcfc-7dee-52be-4c02d09c2901@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855123.html",
+    "sentAt": "2026-12-20T14:28:40.045Z"
+  },
+  {
+    "recordId": "NC-7822651",
+    "address": "1013 Haddie Way, Alpharetta, GA 30004",
+    "recipient": "lisa.letchworth@evatlanta.com",
+    "messageId": "<54a1ea86-6331-05a3-3527-3dcb69ac02d2@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7822651.html",
+    "sentAt": "2026-12-20T14:29:00.817Z"
+  },
+  {
+    "recordId": "NC-7865241",
+    "address": "1019 Lyndon Lane, Milton, GA 30004",
+    "recipient": "brad@atlantahomeproperty.com",
+    "messageId": "<9637aa3e-547b-0d13-594b-537948eabcd9@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7865241.html",
+    "sentAt": "2026-12-20T14:29:22.442Z"
+  },
+  {
+    "recordId": "NC-7838937",
+    "address": "1015 Creekside Lane, Cumming, GA 30040",
+    "recipient": "ward@breg.homes",
+    "messageId": "<2d635511-3bfe-ddb0-9370-7371e3af479e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7838937.html",
+    "sentAt": "2026-12-20T14:29:42.296Z"
   }
 ]
