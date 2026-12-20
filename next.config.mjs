@@ -1403,6 +1403,167 @@ const nextConfig = {
         destination: '/repair-credit-calculator',
         permanent: true,
       },
+      // OpenSEO Broken-Backlink & Live GA4 404 Authority Recovery (2026-12-20)
+      {
+        source: '/services/11-month-warranty',
+        destination: '/services/11-month-warranty-inspection',
+        permanent: true,
+      },
+      {
+        source: '/services/11-month-warranty/:city',
+        destination: '/services/11-month-warranty-inspection/:city',
+        permanent: true,
+      },
+      {
+        source: '/list-of-3.',
+        destination: '/list-of-3',
+        permanent: true,
+      },
+      {
+        source: '/list-of-3.if',
+        destination: '/list-of-3',
+        permanent: true,
+      },
+      {
+        source: '/services/new-construction-inspection.',
+        destination: '/services/new-construction-inspection',
+        permanent: true,
+      },
+      {
+        source: '/vcard',
+        destination: '/vcard/christopher-boykin.vcf',
+        permanent: true,
+      },
+      {
+        source: '/due-dil',
+        destination: '/due-diligence',
+        permanent: true,
+      },
+      {
+        source: '/free-utility-s',
+        destination: '/free-utility-setup',
+        permanent: true,
+      },
+      {
+        source: '/risk',
+        destination: '/risk-scanner',
+        permanent: true,
+      },
+      {
+        source: '/risk-sc',
+        destination: '/risk-scanner',
+        permanent: true,
+      },
+      {
+        source: '/risk-sca',
+        destination: '/risk-scanner',
+        permanent: true,
+      },
+      {
+        source: '/real',
+        destination: '/realtors',
+        permanent: true,
+      },
+      {
+        source: '/rep',
+        destination: '/repair-credit-calculator',
+        permanent: true,
+      },
+      {
+        source: '/home/service-areas/bartow-county/cartersville-ga',
+        destination: '/service-areas/cartersville',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/yxrsyw50ys',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/zgvrywxilw',
+        destination: '/service-areas/counties/dekalb-county',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/dunwoody-ga',
+        destination: '/service-areas/dunwoody',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/hampton-ga',
+        destination: '/service-areas/hampton',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/loganville-ga',
+        destination: '/service-areas/loganville',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/powder-springs-ga',
+        destination: '/service-areas/powder-springs',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/alpharetta-west-ga',
+        destination: '/service-areas/alpharetta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/riverdale-ga',
+        destination: '/service-areas/counties/clayton-county',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/brookhaven-heights-ga',
+        destination: '/neighborhoods/brookhaven-ashford-park-historic-club',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/ormewood-park-ga',
+        destination: '/neighborhoods/east-atlanta-ormewood-park',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/grant-park-north-ga',
+        destination: '/neighborhoods/grant-park',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/riverside-ga',
+        destination: '/neighborhoods/riverside-chastain-sandy-springs',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/mountain-park-ga',
+        destination: '/service-areas/roswell',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/downtown-atlanta-ga',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/edgewood-ga',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/lake-claire-ga',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/piedmont-heights-ga',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
+      {
+        source: '/service-areas/south-atlanta-ga',
+        destination: '/service-areas/atlanta',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {
