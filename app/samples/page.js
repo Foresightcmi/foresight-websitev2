@@ -3,23 +3,23 @@ import Image from 'next/image';
 import SampleReportPreview from './SampleReportPreview';
 
 export const metadata = {
-  title: { absolute: 'Digital Inspection Reports GA | Live 220-Photo Sample' },
-  description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
-  keywords: ['digital inspection reports georgia', 'sample home inspection report Atlanta', 'written inspection reports georgia', 'inspection checklist atlanta ga', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
+  title: { absolute: 'Digital Inspection Reports GA | 4 Real Sample Reports' },
+  description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles: renovated 2-story, brick townhome, farmhouse with detached garage, and traditional 2-story.',
+  keywords: ['digital inspection reports georgia', 'sample home inspection report Atlanta', 'written inspection reports georgia', 'townhome inspection sample atlanta', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/samples',
   },
   openGraph: {
-    title: 'Digital Inspection Reports GA | Live 220-Photo Sample',
-    description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
+    title: 'Digital Inspection Reports GA | 4 Real Sample Reports',
+    description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles, written in plain English with photos, videos, and thermal scans.',
     url: 'https://www.fhinspectionsatl.com/samples',
     type: 'website',
-    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Digital Home Inspection Reports Georgia Sample' }],
+    images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Digital Home Inspection Reports Georgia Samples' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Inspection Reports GA | Live 220-Photo Sample',
-    description: 'Explore a real 220-photo digital home inspection report from Atlanta with thermal scans, defect summaries, and the Georgia Repair Request Builder.',
+    title: 'Digital Inspection Reports GA | 4 Real Sample Reports',
+    description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles, written in plain English with photos, videos, and thermal scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -28,8 +28,8 @@ export default function SampleReports() {
   const sampleSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Digital Home Inspection Reports Georgia — Live Sample Report",
-    "description": "Interactive sample digital home inspection report preview for Foresight Home Inspections in Metro Atlanta.",
+    "name": "Digital Home Inspection Reports Georgia — 4 Real Sample Reports",
+    "description": "Interactive library of 4 real sample digital home inspection reports across Metro Atlanta home styles from Foresight Home Inspections.",
     "publisher": {
       "@id": "https://www.fhinspectionsatl.com/#business"
     }
@@ -59,13 +59,13 @@ export default function SampleReports() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1.5rem', marginBottom: '1.5rem' }}>
               <div>
                 <span className="badge" style={{ background: 'rgba(212, 175, 55, 0.2)', color: 'var(--color-gold)', border: '1px solid var(--color-gold)', marginBottom: '0.75rem', fontWeight: 700 }}>
-                  Real Client Report Example
+                  4 Real Client Report Examples
                 </span>
                 <h2 style={{ fontSize: '2rem', fontWeight: 800, margin: '0.25rem 0 0.5rem 0', color: '#0F172A' }}>
-                  Actual Full Foresight Home Inspection Report
+                  Browse Sample Reports by Home Style
                 </h2>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.05rem', maxWidth: '750px', lineHeight: 1.6 }}>
-                  Look through a real interactive digital report delivered to a Metro Atlanta buyer. It includes 220+ high-resolution photos, infrared thermal scans, crawlspace findings, and priority summaries. <em>(We&apos;ve removed the street address and client name to protect their privacy.)</em>
+                  Pick a home style below to look through a real interactive digital report delivered in Metro Atlanta. Every finding uses plain-English high-school reading level notes sorted into Observation, What This Could Mean, and Recommendation—paired with photos, videos, and infrared thermal scans. <em>(We&apos;ve removed street addresses, house numbers, and client names to protect privacy.)</em>
                 </p>
               </div>
 
@@ -94,16 +94,16 @@ export default function SampleReports() {
             {/* Feature Badges */}
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem', padding: '1rem', background: '#F8FAFC', borderRadius: '0.75rem', border: '1px solid #E2E8F0' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
-                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Two Certified Inspectors
+                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> 4 Different Home Styles
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
-                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> 220+ Inspection Photos
+                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> 165–220+ Photos Per Report
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
+                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Plain-English 3-Part Format
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Infrared Thermal Scan Included
-              </div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
-                <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> Prioritized Summary Action List
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.9rem', color: '#0F172A', fontWeight: 600 }}>
                 <span style={{ color: 'var(--color-gold)', fontWeight: 800 }}>✓</span> $35,000 Combined Protection

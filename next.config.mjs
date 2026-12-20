@@ -24,6 +24,9 @@ const nextConfig = {
       './public/audio/**',
       './public/dossiers/**',
       './public/sample-report/**',
+      './public/sample-report-townhome/**',
+      './public/sample-report-estate/**',
+      './public/sample-report-traditional/**',
       './public/vip-dispatch.html',
       './data/archive-under-contract-realtors.json',
       './data/eleven-month-deed-leads.json',
@@ -41,6 +44,57 @@ const nextConfig = {
       },
       {
         source: '/sample-report/(.*)',
+        headers: [
+          {
+            key: 'Access-Control-Allow-Origin',
+            value: '*',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: 'frame-ancestors *',
+          },
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow, noimageindex',
+          },
+        ],
+      },
+      {
+        source: '/sample-report-townhome/(.*)',
+        headers: [
+          {
+            key: 'Access-Control-Allow-Origin',
+            value: '*',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: 'frame-ancestors *',
+          },
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow, noimageindex',
+          },
+        ],
+      },
+      {
+        source: '/sample-report-estate/(.*)',
+        headers: [
+          {
+            key: 'Access-Control-Allow-Origin',
+            value: '*',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: 'frame-ancestors *',
+          },
+          {
+            key: 'X-Robots-Tag',
+            value: 'noindex, nofollow, noimageindex',
+          },
+        ],
+      },
+      {
+        source: '/sample-report-traditional/(.*)',
         headers: [
           {
             key: 'Access-Control-Allow-Origin',
@@ -93,7 +147,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/((?!sample-report|images/|videos/|audio/|_next/static/).*)',
+        source: '/((?!sample-report(?:-townhome|-estate|-traditional)?|images/|videos/|audio/|_next/static/).*)',
         headers: [
           {
             key: 'X-Frame-Options',
@@ -134,7 +188,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/((?!api/|dashboard|studio|dossiers/|checkout/|sample-report|images/|videos/|audio/|_next/static/).*)',
+        source: '/((?!api/|dashboard|studio|dossiers/|checkout/|sample-report(?:-townhome|-estate|-traditional)?|images/|videos/|audio/|_next/static/).*)',
         headers: [
           {
             key: 'CDN-Cache-Control',
