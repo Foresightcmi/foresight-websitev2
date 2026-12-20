@@ -509,5 +509,45 @@
     "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3131517.html",
     "type": "permit_homeowner",
     "timestamp": "2026-12-19T18:51:16.501Z"
+  },
+  {
+    "leadId": "ext_DKB-3120308",
+    "name": "ROEI BACHAR",
+    "address": "1502 RAINIER FALLS DR, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "roei.bachar@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3120308.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-20T18:48:57.509Z"
+  },
+  {
+    "leadId": "ext_DKB-839304",
+    "name": "LORRAINE ALEXANDER",
+    "address": "2891 CRAVEY TRL, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "2raine@gmail.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-839304.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-20T18:49:02.025Z"
+  },
+  {
+    "leadId": "ext_COB-2026-006865",
+    "name": "TAMRA WADE",
+    "address": "5591 MEADOWSTONE WALK, Cobb County, GA",
+    "city": "Cobb  (Marietta / Smyrna / West Metro)",
+    "email": "listings@tamrawaderealestate.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_COB-2026-006865.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-20T18:49:06.513Z"
+  },
+  {
+    "leadId": "ext_DKB-3192350",
+    "name": "JULIA STOVALL KNIGHT",
+    "address": "1236 OLDFIELD RD, DeKalb County, GA",
+    "city": "Decatur",
+    "email": "julia@juliaknight.com",
+    "dossierUrl": "https://fhinspectionsatl.com/dossiers/warranty-ext_DKB-3192350.html",
+    "type": "permit_homeowner",
+    "timestamp": "2026-12-20T18:49:10.249Z"
   }
 ]
