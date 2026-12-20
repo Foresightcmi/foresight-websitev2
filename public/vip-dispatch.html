@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">5</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (5)</option>
+          <option value="ALL">📍 All Cities (2)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_34fb97e4f3","role":"LIST_AGENT","name":"Michael McGee","first":"Michael","phone":"(678) 846-2807","clean_phone":"6788462807","brokerage":"Mainstay Brokerage LLC","city":"Decatur","quadrant":"EAST","mlsFeed":"FMLS","address":"3630 Occidental Court","price":"$234,900","raw_price":234900,"date":"2026-12-18"},{"id":"fmls_pending_9ac7b29510","role":"BUYER_AGENT","name":"Phoua Xiong","first":"Phoua","phone":"(770) 601-8567","clean_phone":"7706018567","brokerage":"Virtual Properties Realty.com","city":"Winder","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"341 Norwood Lane","price":"$385,000","raw_price":385000,"date":"2026-12-19"},{"id":"fmls_pending_b10e4f80c3","role":"BUYER_AGENT","name":"Mayra Sauceda","first":"Mayra","phone":"(678) 409-4010","clean_phone":"6784094010","brokerage":"La Rosa Realty Georgia","city":"Carrollton","quadrant":"WEST","mlsFeed":"FMLS","address":"180 Old Airport Road","price":"$260,000","raw_price":260000,"date":"2026-12-19"},{"id":"fmls_pending_95e8877cfa","role":"LIST_AGENT","name":"JAY W WILCOX","first":"JAY","phone":"(404) 808-8705","clean_phone":"4048088705","brokerage":"Harry Norman Realtors","city":"Smyrna","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"3440 Paces Ferry Circle SE","price":"$990,000","raw_price":990000,"date":"2026-12-18"},{"id":"fmls_pending_bd3ae1c0d3","role":"LIST_AGENT","name":"ChloeRay Iacob","first":"ChloeRay","phone":"(804) 351-6809","clean_phone":"8043516809","brokerage":"Heartland Real Estate, LLC","city":"Winder","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"341 Norwood Lane","price":"$385,000","raw_price":385000,"date":"2026-12-19"}];
+    const underContractFilers = [{"id":"fmls_pending_bd3ae1c0d3","role":"LIST_AGENT","name":"ChloeRay Iacob","first":"ChloeRay","phone":"(804) 351-6809","clean_phone":"8043516809","brokerage":"Heartland Real Estate, LLC","city":"Winder","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"341 Norwood Lane","price":"$385,000","raw_price":385000,"date":"2026-12-19"},{"id":"fmls_pending_caa77b9ad0","role":"LIST_AGENT","name":"LEVI MCDONALD","first":"LEVI","phone":"(404) 396-2946","clean_phone":"4043962946","brokerage":"EXP Realty, LLC.","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"109 Joy Drive","price":"$230,000","raw_price":230000,"date":"2026-12-19"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
