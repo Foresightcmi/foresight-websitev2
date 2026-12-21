@@ -1,66 +1,57 @@
 # Autonomous Digital PR & Media Pitch Dispatch Brief
 
-> **Generated**: Dec 18, 2026
+> **Generated**: Dec 21, 2026
 > **Lead Expert**: Christopher Boykin, Certified Master Inspector® (CMI)
-> **Status**: 13 Turnkey Pitches Ready for Immediate Media Placement
+> **Status**: 12 Turnkey Pitches Ready for Immediate Media Placement
 
 ---
 
-### 1. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: South Fulton homeowners say they’re stuck with defective homes after failed property inspections  – WSB-TV Channel 2 - Atlanta
+### 1. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: Douglasville woman bought a new home for her family. Now she says it could cost $534K to fix - WSB-TV
 
-- **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "South Fulton homeowners say they’re stuck with defective homes" — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
-- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 2. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Atlanta Investigative Desk (Justin Gray)
-- **Subject Line**: `Follow-up Data on "Sandy Springs homeowners face legal battle over moldy home - W" — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
-- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 3. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: ‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Atlanta Investigative Desk (Justin Gray)
-- **Subject Line**: `Follow-up Data on "‘$2.2 million teardown’: New home’s safety, structural issues " — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
-- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 4. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "South Fulton residents face numerous issues from ‘one-stop sho" — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
-- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 5. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: Douglasville woman bought a new home for her family. Now she says it could cost $534K to fix – WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Atlanta Investigative Desk (Ashli Lincoln)
+- **Channel**: Atlanta Investigative Desk (WSB-TV)
 - **Subject Line**: `Follow-up Data on "Douglasville woman bought a new home for her family. Now she s" — Certified Master Inspector Field Findings`
 - **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
 - **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 6. [Hyper-Local Substack Data Commentary] Reactive CMI Commentary on: ATL Real Estate Report | Substack
+### 2. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: These homeowners claim company sold them homes with ‘defective pipes’ - WDBJ7
 
-- **Channel**: Atlanta Substack (Deep Gap Journal)
-- **Subject Line**: `Follow-up Data on "ATL Real Estate Report | Substack" — Certified Master Inspector Field Findings`
-- **Core Soundbite**: "Across Metro Atlanta neighborhoods, our two-inspector teams regularly uncover $2,600 to $14,200+ in hidden crawlspace moisture, roof flashing omissions, and electrical panel hazards during Georgia's 5-to-7 day due diligence period (Homes From $345 / Condos From $295)."
+- **Channel**: Atlanta Investigative Desk (WDBJ7)
+- **Subject Line**: `Follow-up Data on "These homeowners claim company sold them homes with ‘defective" — Certified Master Inspector Field Findings`
+- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
 - **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 7. [Metro Atlanta Real Estate & Relocation Podcast Guest Pitch] Guest Segment: How Two-Inspector Field Diagnostics Save Georgia Homebuyers $3,500–$14,200+ in Negotiations
+### 3. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: Cities Building the Most New-Construction Homes (2026) - ConsumerAffairs
+
+- **Channel**: Atlanta Investigative Desk (ConsumerAffairs)
+- **Subject Line**: `Follow-up Data on "Cities Building the Most New-Construction Homes (2026) - Consu" — Certified Master Inspector Field Findings`
+- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
+- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
+
+### 4. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: 2 responses to “Fayette Builder Jay Knight Says Local Zoning Is Pricing Out the Next Generation” - TheCitizen.com
+
+- **Channel**: Atlanta Investigative Desk (TheCitizen.com)
+- **Subject Line**: `Follow-up Data on "2 responses to “Fayette Builder Jay Knight Says Local Zoning I" — Certified Master Inspector Field Findings`
+- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
+- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
+
+### 5. [Reactive Local Builder Defect Commentary] Reactive CMI Commentary on: D.R. Horton faces caims of defective pipes - MoneyWise.com
+
+- **Channel**: Atlanta Investigative Desk (MoneyWise.com)
+- **Subject Line**: `Follow-up Data on "D.R. Horton faces caims of defective pipes - MoneyWise.com" — Certified Master Inspector Field Findings`
+- **Core Soundbite**: "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing."
+- **Hard Data Metric**: Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
+
+### 6. [Metro Atlanta Real Estate & Relocation Podcast Guest Pitch] Guest Segment: How Two-Inspector Field Diagnostics Save Georgia Homebuyers $3,500–$14,200+ in Negotiations
 
 - **Channel**: Atlanta Real Estate Forum Radio Podcast (Carol Morgan)
 - **Subject Line**: `Podcast Guest Idea for Atlanta Real Estate Forum Radio Podcast: What Metro Atlanta Buyers Miss in 5-Day Due Diligence (Christopher Boykin, CMI)`
@@ -69,7 +60,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 8. [Metro Atlanta Real Estate & Relocation Podcast Guest Pitch] Guest Segment: How Two-Inspector Field Diagnostics Save Georgia Homebuyers $3,500–$14,200+ in Negotiations
+### 7. [Metro Atlanta Real Estate & Relocation Podcast Guest Pitch] Guest Segment: How Two-Inspector Field Diagnostics Save Georgia Homebuyers $3,500–$14,200+ in Negotiations
 
 - **Channel**: Where To Live Atlanta (YouTube Market Podcast) (Where To Live Atlanta)
 - **Subject Line**: `Podcast Guest Idea for Where To Live Atlanta (YouTube Market Podcast): What Metro Atlanta Buyers Miss in 5-Day Due Diligence (Christopher Boykin, CMI)`
@@ -78,7 +69,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 9. [National Real Estate & Personal Finance] Hidden Hazards in DIY Flipped Homes
+### 8. [National Real Estate & Personal Finance] Hidden Hazards in DIY Flipped Homes
 
 - **Channel**: Connectively / HARO Real Estate Queries
 - **Subject Line**: `Pitch: Why Flipped Home Makeovers Conceal Structural & Electrical Hazards (Christopher Boykin, CMI®)`
@@ -87,7 +78,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/blog/hidden-dangers-of-flipped-homes-atlanta-inspection-guide](https://www.fhinspectionsatl.com/blog/hidden-dangers-of-flipped-homes-atlanta-inspection-guide)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 10. [National Real Estate & Personal Finance] The ROI of Sewer Scope Inspections in Older Neighborhoods
+### 9. [National Real Estate & Personal Finance] The ROI of Sewer Scope Inspections in Older Neighborhoods
 
 - **Channel**: Connectively / HARO Real Estate Queries
 - **Subject Line**: `Pitch: Why a High-Resolution Sewer Scope Saves Atlanta Home Buyers $15,000+ (Christopher Boykin, CMI)`
@@ -96,7 +87,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/blog/sewer-scope-inspection-guide](https://www.fhinspectionsatl.com/blog/sewer-scope-inspection-guide)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 11. [Hyper-Local Southeastern Building Science] Georgia Red Clay Soil & Foundation Settlement Dynamics
+### 10. [Hyper-Local Southeastern Building Science] Georgia Red Clay Soil & Foundation Settlement Dynamics
 
 - **Channel**: Atlanta Regional Media (AJC, Atlanta Magazine, Rough Draft Atlanta)
 - **Subject Line**: `Story Idea: How Georgia Red Clay Drought-to-Storm Cycles Fracture Suburb Foundations`
@@ -105,7 +96,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/blog/atlanta-red-clay-soil-foundation-settlement](https://www.fhinspectionsatl.com/blog/atlanta-red-clay-soil-foundation-settlement)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 12. [Hyper-Local Southeastern Building Science] Radon Gas Penetration in North Georgia's Granite Belt
+### 11. [Hyper-Local Southeastern Building Science] Radon Gas Penetration in North Georgia's Granite Belt
 
 - **Channel**: Atlanta Regional Media (AJC, Atlanta Magazine, Rough Draft Atlanta)
 - **Subject Line**: `Expert Commentary: Why 1 in 3 North Metro Atlanta Homes Exceed EPA Radon Safety Limits`
@@ -114,7 +105,7 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/blog/hidden-dangers-of-radon-gas-georgia](https://www.fhinspectionsatl.com/blog/hidden-dangers-of-radon-gas-georgia)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 13. [Product-Led Real Estate Tools] Free Interactive Georgia Inspection Repair Addendum & Due Diligence Calculator
+### 12. [Product-Led Real Estate Tools] Free Interactive Georgia Inspection Repair Addendum & Due Diligence Calculator
 
 - **Channel**: Brokerage Intranet & Real Estate Association Resource Portals
 - **Subject Line**: `Free Brokerage Tool: 1-Click Georgia Inspection Repair Addendum & Due Diligence Deadline Calculator`
