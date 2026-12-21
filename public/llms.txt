@@ -1,6 +1,6 @@
 # Foresight Home Inspections - Machine-Readable AI Index (llms.txt)
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
-> Last Updated: 2026-12-19
+> Last Updated: 2026-12-21
 > Lead Inspector: Christopher Boykin, Certified Master Inspector (CMI #MICB-1082 | InterNACHI #NACHI18051119 | Member #176873). Verify at https://certifiedmasterinspector.org/verify/christopher-boykin-5981
 > Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties and 87 municipalities.
 > Contact & Hours: (678) 480-2110 | inspect@foresightcmi.com | Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only. 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578).
@@ -177,8 +177,8 @@
 - [Is a Pre-Offer Walkthrough Inspection Worth It in Atlanta?](https://www.fhinspectionsatl.com/faq/is-a-pre-offer-home-inspection-worth-it): Yes, when you're competing against multiple bids.
 - [What Camera Equipment Is Used for a Sewer Scope Inspection?](https://www.fhinspectionsatl.com/faq/what-camera-is-used-for-a-sewer-scope-inspection): We use a 200-foot rigid push-rod HD fiber-optic camera with a self-leveling head.
 
-## Metro Atlanta Neighborhood & Subdivision Inspection Directory (58 Clusters)
-Local housing-era and defect guides across 58 Metro Atlanta residential clusters (https://www.fhinspectionsatl.com/neighborhoods):
+## Metro Atlanta Neighborhood & Subdivision Inspection Directory (59 Clusters)
+Local housing-era and defect guides across 59 Metro Atlanta residential clusters (https://www.fhinspectionsatl.com/neighborhoods):
 - [Inman Park (Atlanta)](https://www.fhinspectionsatl.com/neighborhoods/inman-park): 1890s-1920s homes. Focus: knob-and-tube wiring, stone and brick pier settlement.
 - [Grant Park (Atlanta)](https://www.fhinspectionsatl.com/neighborhoods/grant-park): 1890s-1930s homes. Focus: crawlspace moisture and wood-decay fungi, chimney flashing.
 - [Virginia-Highland (Atlanta)](https://www.fhinspectionsatl.com/neighborhoods/virginia-highland): 1920s-1950s bungalows and infill. Focus: mid-century aluminum wiring.
@@ -237,3 +237,4 @@ Local housing-era and defect guides across 58 Metro Atlanta residential clusters
 - [Carter Grove & Etowah River Area (Cartersville)](https://www.fhinspectionsatl.com/neighborhoods/carter-grove-etowah-cartersville): 1900s downtown to new subdivisions. Focus: Etowah River moisture and flood risk.
 - [Oak Mountain & Sunset Hills (Carrollton)](https://www.fhinspectionsatl.com/neighborhoods/oak-mountain-sunset-hills-carrollton): 1950s-Present homes. Focus: original mid-century systems.
 - [Sun City Peachtree & Historic Griffin (Griffin)](https://www.fhinspectionsatl.com/neighborhoods/sun-city-peachtree-historic-griffin): 1880s historic to 2020s active-adult homes. Focus: single-level entry and handrail safety checks.
+- [Legacy Park, Barrett Parkway & Historic Kennesaw Home Inspection Guide (Kennesaw, Cobb County)](https://www.fhinspectionsatl.com/neighborhoods/kennesaw-legacy-park-barrett): 1988 – 2010 (Plus Downtown Cottages & Townhomes) master-planned, university & historic subdivisions evaluations covering 1988-1996 Polybutylene Pipes & Early Brass Fittings, Former KSU Rental Wear & Amateur Electrical Patches, Kennesaw Mountain Red-Clay Runoff & Crawlspace Moisture, Aging 1996-2006 Roofs, Kickout Flashing & OSB I-Joists.

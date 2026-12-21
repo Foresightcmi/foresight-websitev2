@@ -24,6 +24,15 @@ function loadNeighborhoods() {
   return JSON.parse(fs.readFileSync(filePath, 'utf8'));
 }
 
+function loadCountyCensus() {
+  try {
+    const filePath = path.join(process.cwd(), 'data', 'county-census-2024.json');
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch {
+    return [];
+  }
+}
+
 export async function generateStaticParams() {
   const neighborhoods = loadNeighborhoods();
   return neighborhoods.map(n => ({ slug: n.slug }));
@@ -83,6 +92,10 @@ export default async function NeighborhoodPage({ params }) {
   const citySlug = toSlug(hood.city);
   const countySlug = `${toSlug(hood.county)}-county`;
   const cityProfile = buildCityHousingProfile(citySlug);
+  const countyCensusList = loadCountyCensus();
+  const countyWikidataUri = countyCensusList.find(
+    c => c.slug === countySlug || String(c.county || '').toLowerCase() === String(hood.county || '').toLowerCase()
+  )?.wikidataUri || null;
 
   const otherNeighborhoods = neighborhoods.filter(n => n.slug !== hood.slug);
   const sameCounty = otherNeighborhoods.filter(n => n.county === hood.county);
@@ -116,9 +129,28 @@ export default async function NeighborhoodPage({ params }) {
       '@type': 'HomeAndConstructionBusiness',
       '@id': `${SITE_URL}/#business`,
       name: 'Foresight Home Inspections, LLC',
+      url: SITE_URL,
+      email: 'inspect@foresightcmi.com',
       image: `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
       telephone: '+1-678-480-2110',
       priceRange: '$295 - $895+',
+      hasMap: 'https://maps.google.com/?cid=7877073596469852578',
+      sameAs: [
+        'https://maps.google.com/?cid=7877073596469852578',
+        'https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873',
+        'https://certifiedmasterinspector.org/verify/christopher-boykin-5981',
+        'https://www.youtube.com/@fhinspectionsatl',
+        'https://www.facebook.com/fhinspectionsatl/',
+        'https://www.instagram.com/fhinspectionsatl/',
+        'https://www.linkedin.com/company/foresight-home-inspections-llc/',
+      ],
+      knowsAbout: [
+        ...hood.keyDefects.map((d) => d.title),
+        'Two-Inspector Residential Home Inspection',
+        'Infrared Thermal Moisture Diagnostics',
+        '4K Aerial Roof Scans',
+        'Georgia Due Diligence Repair Credit Documentation',
+      ],
       address: {
         '@type': 'PostalAddress',
         streetAddress: '1816 South Deshon Road',
@@ -132,11 +164,25 @@ export default async function NeighborhoodPage({ params }) {
       '@type': 'WebPage',
       '@id': `${canonicalUrl}#webpage`,
       url: canonicalUrl,
-      dateModified: '2026-12-05',
+      dateModified: '2026-12-21',
     },
     areaServed: {
-      '@type': 'AdministrativeArea',
+      '@type': 'Place',
       name: `${hood.name}, ${hood.city}, GA`,
+      containedInPlace: {
+        '@type': 'City',
+        name: hood.city,
+        url: `${SITE_URL}/service-areas/${citySlug}`,
+        ...(cityProfile?.zip ? { postalCode: cityProfile.zip } : {}),
+        ...(cityProfile?.wikidataUri ? { sameAs: cityProfile.wikidataUri } : {}),
+        containedInPlace: {
+          '@type': 'AdministrativeArea',
+          name: `${hood.county} County`,
+          url: `${SITE_URL}/service-areas/counties/${countySlug}`,
+          ...(countyWikidataUri ? { sameAs: countyWikidataUri } : {}),
+          containedInPlace: { '@type': 'State', name: 'Georgia' },
+        },
+      },
     },
     offers: {
       '@type': 'Offer',
@@ -150,6 +196,38 @@ export default async function NeighborhoodPage({ params }) {
         priceCurrency: 'USD',
         unitText: 'starting',
       },
+    },
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: `${hood.name}, ${hood.city} Inspection Services`,
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: { '@type': 'Service', name: `Single-Family & Townhome Inspection — ${hood.name}` },
+          price: '345.00',
+          priceCurrency: 'USD',
+          priceValidUntil: '2027-12-31',
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            price: '345.00',
+            priceCurrency: 'USD',
+            unitText: 'starting',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: { '@type': 'Service', name: `Condo Inspection — ${hood.name}` },
+          price: '295.00',
+          priceCurrency: 'USD',
+          priceValidUntil: '2027-12-31',
+          priceSpecification: {
+            '@type': 'UnitPriceSpecification',
+            price: '295.00',
+            priceCurrency: 'USD',
+            unitText: 'starting',
+          },
+        },
+      ],
     },
     description: hood.intro,
   };
@@ -227,9 +305,10 @@ export default async function NeighborhoodPage({ params }) {
               Schedule {hood.name} Inspection
             </Link>
             <a
-              href="tel:6784802110"
+              href="tel:678-480-2110"
+              data-call-source={`neighborhood_hero_${hood.slug}`}
               className="btn btn-outline"
-              style={{ padding: '0.9rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}
+              style={{ padding: '0.9rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}
             >
               Call (678) 480-2110
             </a>
@@ -254,8 +333,11 @@ export default async function NeighborhoodPage({ params }) {
               <h2 style={{ fontSize: '2.2rem', fontWeight: 800, marginBottom: '1.25rem' }}>
                 What should homebuyers inspect in {hood.name} ({hood.city}, GA) and what does an inspection cost?
               </h2>
-              <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} homes in {hood.city}, GA starting From $345 ($295 condos). We send <strong>two certified inspectors</strong> with free thermal imaging, 4K aerial scans, and <strong>$35,000 protection</strong>. {hood.intro}
+              <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
+                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} single-family homes and townhomes in {hood.city}, GA starting From $345 (condos From $295). Two certified inspectors check {hood.era} construction with free infrared thermal scans, 4K aerial roof views, same-day digital reports, and $35,000 zero-deductible protection.
+              </p>
+              <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
+                {hood.intro}
               </p>
               <div style={{ padding: '1.1rem 1.25rem', background: 'var(--color-gray-light)', borderRadius: '8px', borderLeft: '4px solid var(--color-red)' }}>
                 <strong style={{ color: 'var(--color-dark)', display: 'block', marginBottom: '0.5rem', fontSize: '0.92rem' }}>
@@ -266,6 +348,7 @@ export default async function NeighborhoodPage({ params }) {
                   <Link href={`/services/buyer-inspection/${citySlug}`} style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline' }}>{hood.city} Buyer Inspection ($345+)</Link>
                   <Link href={`/service-areas/${citySlug}`} style={{ color: 'var(--color-dark)', fontWeight: 600, textDecoration: 'underline' }}>{hood.city} Risk Guide</Link>
                   <Link href={`/service-areas/counties/${countySlug}`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>{hood.county} County Hub</Link>
+                  <Link href="/services/buyer-inspection" style={{ color: 'var(--color-dark)', fontWeight: 600, textDecoration: 'underline' }}>Main Buyer Service Hub</Link>
                 </div>
               </div>
             </div>
@@ -416,7 +499,7 @@ export default async function NeighborhoodPage({ params }) {
       </section>
 
       {/* Local FAQ Section */}
-      <section className="section bg-light">
+      <section className="section bg-light" aria-label={`${hood.name} frequently asked questions`}>
         <div className="container" style={{ maxWidth: '850px' }}>
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Local Questions</span>
@@ -517,11 +600,12 @@ export default async function NeighborhoodPage({ params }) {
               Get Your Quote & Book
             </Link>
             <a
-              href="tel:6784802110"
+              href="tel:678-480-2110"
+              data-call-source={`neighborhood_footer_${hood.slug}`}
               className="btn btn-outline"
-              style={{ padding: '0.9rem 2.25rem', fontSize: '1.1rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}
+              style={{ padding: '0.9rem 2.25rem', fontSize: '1.1rem', borderColor: 'var(--color-white)', color: 'var(--color-white)', minHeight: '44px' }}
             >
-              Call 678-480-2110
+              Call (678) 480-2110
             </a>
           </div>
         </div>

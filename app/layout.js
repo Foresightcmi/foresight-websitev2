@@ -574,6 +574,7 @@ export default function RootLayout({ children }) {
                 <Link prefetch={false} href="/services/buyer-inspection/lawrenceville">Lawrenceville</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/lithonia">Lithonia</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/stonecrest">Stonecrest</Link> &bull;{' '}
+                <Link prefetch={false} href="/service-areas/counties">20 Counties</Link> &bull;{' '}
                 <Link prefetch={false} href="/neighborhoods">Neighborhoods</Link> &bull;{' '}
                 <Link prefetch={false} href="/service-areas">All 87 Cities &rarr;</Link>
               </div>

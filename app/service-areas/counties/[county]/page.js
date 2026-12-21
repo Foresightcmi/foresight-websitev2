@@ -146,6 +146,28 @@ export default async function CountyPage({ params }) {
       "telephone": "+1-678-480-2110",
       "email": "inspect@foresightcmi.com",
       "priceRange": "$295 - $895+",
+      "hasMap": "https://maps.google.com/?cid=7877073596469852578",
+      "sameAs": [
+        "https://maps.google.com/?cid=7877073596469852578",
+        "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+        "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+        "https://www.youtube.com/@fhinspectionsatl",
+        "https://www.yelp.com/biz/foresight-home-inspections-lithonia-2",
+        "https://nextdoor.com/pages/foresight-home-inspections-llc-lithonia-ga/",
+        "https://www.linkedin.com/company/foresight-home-inspections-llc/",
+        "https://www.facebook.com/fhinspectionsatl/",
+        "https://www.instagram.com/fhinspectionsatl/",
+        "https://www.tiktok.com/@fhinspectionsatl"
+      ],
+      "knowsAbout": [
+        "Two-Inspector Residential Home Inspection",
+        "Certified Master Inspector Evaluations",
+        "Infrared Thermal Moisture Diagnostics",
+        "4K Aerial Roof Inspections",
+        "Pre-Drywall & New Construction Inspections",
+        "11-Month Builder Warranty Inspections",
+        ...county.keyRisks
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "1816 South Deshon Road",
@@ -338,11 +360,20 @@ export default async function CountyPage({ params }) {
                 fontSize: '1.05rem',
                 fontWeight: 600,
                 borderColor: 'rgba(255,255,255,0.4)',
-                color: '#ffffff'
+                color: '#ffffff',
+                minHeight: '44px'
               }}
             >
               Instant Flat-Rate Quote
             </Link>
+            <a
+              href="tel:678-480-2110"
+              data-call-source={`county_hero_${county.slug}`}
+              className="btn btn-outline"
+              style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', fontWeight: 700, borderColor: 'var(--color-gold)', color: 'var(--color-gold)', minHeight: '44px' }}
+            >
+              Call (678) 480-2110
+            </a>
           </div>
         </div>
       </section>
@@ -391,9 +422,9 @@ export default async function CountyPage({ params }) {
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.87rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th style={{ padding: '0.55rem 1rem' }}>Construction Era</th>
-                      <th style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
-                      <th style={{ padding: '0.55rem 1rem' }}>Share of {county.name}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Construction Era</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Share of {county.name}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -439,12 +470,12 @@ export default async function CountyPage({ params }) {
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>Municipality</th>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>ZIP</th>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>Med. Year</th>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>Med. Value</th>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>Pre-1980</th>
-                      <th style={{ padding: '0.55rem 0.75rem' }}>Direct Links</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>Municipality</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>ZIP</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>Med. Year</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>Med. Value</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>Pre-1980</th>
+                      <th scope="col" style={{ padding: '0.55rem 0.75rem' }}>Direct Links</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -543,11 +574,11 @@ export default async function CountyPage({ params }) {
               Schedule Your {county.name} Inspection
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '0.98rem', margin: '0 auto 1.35rem', maxWidth: '600px' }}>
-              Houses From $345, condos/townhomes From $295 — two certified inspectors led by Christopher Boykin, CMI.
+              Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.
             </p>
             <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <Link href="/quote" className="btn btn-primary" style={{ padding: '0.85rem 1.85rem', fontSize: '1rem', fontWeight: 700 }}>Calculate Instant Quote</Link>
-              <a href="tel:6784802110" className="btn btn-outline" style={{ padding: '0.85rem 1.85rem', fontSize: '1rem', borderColor: '#ffffff', color: '#ffffff' }}>Call (678) 480-2110</a>
+              <Link href="/quote" className="btn btn-primary" style={{ padding: '0.85rem 1.85rem', fontSize: '1rem', fontWeight: 700, minHeight: '44px' }}>Calculate Instant Quote</Link>
+              <a href="tel:678-480-2110" data-call-source={`county_footer_${county.slug}`} className="btn btn-outline" style={{ padding: '0.85rem 1.85rem', fontSize: '1rem', borderColor: '#ffffff', color: '#ffffff', minHeight: '44px' }}>Call (678) 480-2110</a>
             </div>
           </div>
 

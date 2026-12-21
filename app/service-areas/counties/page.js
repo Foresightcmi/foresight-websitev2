@@ -49,7 +49,7 @@ export default function CountiesHubPage() {
     "name": "Metro Atlanta County Inspection Coverage Directory",
     "description": "Full directory of home inspection services across 20 Metro Atlanta and North Georgia counties.",
     "url": `${SITE_URL}/service-areas/counties`,
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-21",
     "provider": {
       "@type": "HomeAndConstructionBusiness",
       "@id": `${SITE_URL}/#business`,
@@ -94,10 +94,13 @@ export default function CountiesHubPage() {
             We send two certified inspectors on every evaluation across 20 Metro Atlanta and North Georgia counties. Pick your county below to see local building codes, soil risks, and municipal rules.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem' }}>
+            <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.9rem 2rem', minHeight: '44px' }}>
               Schedule County Inspection
             </a>
-            <Link href="/service-areas" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem' }}>
+            <a href="tel:678-480-2110" data-call-source="counties_index_hero" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>
+              Call (678) 480-2110
+            </a>
+            <Link href="/service-areas" className="btn btn-outline-light" style={{ padding: '0.9rem 2rem', minHeight: '44px' }}>
               View 87 City Hubs
             </Link>
           </div>

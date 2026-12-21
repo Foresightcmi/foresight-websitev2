@@ -277,9 +277,9 @@ A room-by-room Atlanta checklist covering exterior, roof, foundation, plumbing, 
   - Authoritative Standard: National Polybutylene Plastic Water Distribution Specification (PB2110).
   - Remediation Cost: $4,500-$12,000+ for a full whole-home PEX-a repipe.
 
-## Metro Atlanta Neighborhood & Subdivision Inspection Hubs (58 Clusters)
+## Metro Atlanta Neighborhood & Subdivision Inspection Hubs (59 Clusters)
 URL: https://www.fhinspectionsatl.com/neighborhoods
-Local housing-era, soil, and defect guides across 58 Metro Atlanta residential clusters covering all 20 counties and 15+ intown Atlanta enclaves:
+Local housing-era, soil, and defect guides across 59 Metro Atlanta residential clusters covering all 20 counties and 15+ intown Atlanta enclaves:
 - Inman Park (Atlanta, Fulton County: 1890s-1920s Victorians, knob-and-tube wiring, stone piers, clay laterals): https://www.fhinspectionsatl.com/neighborhoods/inman-park
 - Grant Park (Atlanta, Fulton County: 1890s-1930s bungalows, crawlspace moisture, chimneys, termite risk): https://www.fhinspectionsatl.com/neighborhoods/grant-park
 - Virginia-Highland (Atlanta, Fulton County: 1920s-1950s bungalows and infill, aluminum wiring, roof decks): https://www.fhinspectionsatl.com/neighborhoods/virginia-highland
@@ -338,6 +338,7 @@ Local housing-era, soil, and defect guides across 58 Metro Atlanta residential c
 - Carter Grove & Etowah River Area (Cartersville, Bartow County: river moisture, historic wiring, rural septic): https://www.fhinspectionsatl.com/neighborhoods/carter-grove-etowah-cartersville
 - Oak Mountain & Sunset Hills (Carrollton, Carroll County: mid-century systems, crawlspace moisture, termites): https://www.fhinspectionsatl.com/neighborhoods/oak-mountain-sunset-hills-carrollton
 - Sun City Peachtree & Historic Griffin (Griffin, Spalding County: 55+ single-level homes, slabs, Victorian roofs): https://www.fhinspectionsatl.com/neighborhoods/sun-city-peachtree-historic-griffin
+- Legacy Park, Barrett Parkway & Historic Kennesaw (Kennesaw, Cobb County: 1988-2010 subdivisions, polybutylene, KSU rental wear, red-clay runoff, Zone 1 radon): https://www.fhinspectionsatl.com/neighborhoods/kennesaw-legacy-park-barrett
 
 ## Social Media and Online Presence
 

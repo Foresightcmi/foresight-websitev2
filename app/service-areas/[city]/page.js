@@ -182,7 +182,7 @@ export default async function CityPage({ params }) {
     "name": `${cityName}, GA Home Inspection Local Guide`,
     "url": `${SITE_URL}/service-areas/${slug}`,
     "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-21",
     "isPartOf": { "@id": `${SITE_URL}/#website` },
     "about": {
       "@type": "City",
@@ -416,9 +416,12 @@ export default async function CityPage({ params }) {
               <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700 }}>
                 Schedule Your Inspection
               </a>
-              <Link href="/quote" className="btn btn-outline" style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-white)', color: 'var(--color-white)' }}>
+              <Link href="/quote" className="btn btn-outline" style={{ padding: '0.875rem 2rem', fontSize: '1.05rem', borderColor: 'var(--color-white)', color: 'var(--color-white)', minHeight: '44px' }}>
                 Get Instant Quote
               </Link>
+              <a href="tel:678-480-2110" data-call-source={`city_guide_hero_${slug}`} className="btn btn-outline" style={{ padding: '0.875rem 1.85rem', fontSize: '1.05rem', borderColor: '#FFFFFF', color: '#FFFFFF', fontWeight: 700, minHeight: '44px' }}>
+                Call (678) 480-2110
+              </a>
             </div>
           </div>
         </div>
@@ -432,7 +435,7 @@ export default async function CityPage({ params }) {
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)', marginBottom: '1.75rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0 }}>
-                {cityName}, GA Housing Profile &amp; Inspection Summary
+                What local housing risks and inspection costs should buyers expect in {cityName}, GA?
               </h2>
               <Link href={`/service-areas/counties/${countySlug}`} style={{ fontSize: '0.85rem', color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>
                 {county} County Hub &rarr;
@@ -444,7 +447,7 @@ export default async function CityPage({ params }) {
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: '#fff7ed', border: '1px solid #fed7aa', borderRadius: 'var(--radius-sm)', padding: '0.7rem 1rem', marginBottom: '0.9rem' }}>
               <div style={{ fontSize: '0.88rem', color: '#0f172a' }}>
-                <strong>Buying in {cityName}?</strong> Houses From $345 • Condos/Townhomes From $295.
+                <strong>Buying in {cityName}?</strong> Single-family homes &amp; townhomes From $345 • Condos From $295.
               </div>
               <Link href={`/services/buyer-inspection/${slug}`} className="btn btn-primary" style={{ padding: '0.45rem 0.95rem', fontSize: '0.84rem', fontWeight: 700, whiteSpace: 'nowrap' }}>
                 {cityName} Buyer Inspection &rarr;
@@ -469,9 +472,9 @@ export default async function CityPage({ params }) {
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.87rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th style={{ padding: '0.55rem 1rem' }}>Construction Era ({cityName})</th>
-                      <th style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
-                      <th style={{ padding: '0.55rem 1rem' }}>Share of {cityName} Stock</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Construction Era ({cityName})</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Share of {cityName} Stock</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -626,7 +629,7 @@ export default async function CityPage({ params }) {
       {/* ═══════════════════════════════════════════════════════════════
           6. CITY-COHORT DIFFERENTIATED FAQs
       ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-white">
+      <section className="section bg-white" aria-label={`${cityName} frequently asked questions`}>
         <div className="container" style={{ maxWidth: '880px' }}>
           <div className="section-title text-center">
             <h2>{cityName}, GA Home Inspection FAQs</h2>
@@ -713,11 +716,11 @@ export default async function CityPage({ params }) {
         <div className="container" style={{ maxWidth: '760px' }}>
           <h2 style={{ marginBottom: '0.75rem' }}>Book Your {cityName}, GA Inspection</h2>
           <p style={{ color: 'var(--color-gray-dark)', marginBottom: '1.5rem', fontSize: '1rem' }}>
-            Homes From $345, condos/townhomes From $295 — two certified inspectors led by Christopher Boykin, CMI.
+            Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.
           </p>
           <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/quote" className="btn btn-primary" style={{ padding: '0.9rem 2rem', fontSize: '1rem' }}>Instant Quote &amp; Book</Link>
-            <a href="tel:6784802110" className="btn btn-outline" style={{ padding: '0.9rem 2rem', fontSize: '1rem' }}>Call (678) 480-2110</a>
+            <Link href="/quote" className="btn btn-primary" style={{ padding: '0.9rem 2rem', fontSize: '1rem', minHeight: '44px' }}>Instant Quote &amp; Book</Link>
+            <a href="tel:678-480-2110" data-call-source={`city_guide_footer_${slug}`} className="btn btn-outline" style={{ padding: '0.9rem 2rem', fontSize: '1rem', minHeight: '44px' }}>Call (678) 480-2110</a>
             <Link href="/contact" className="btn btn-outline" style={{ padding: '0.9rem 1.75rem', fontSize: '1rem' }}>Ask Christopher Boykin</Link>
           </div>
         </div>

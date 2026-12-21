@@ -2986,5 +2986,61 @@
         "answer": "Qualifying home inspections include $35,000 in combined protection: a $10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee."
       }
     ]
+  },
+  {
+    "slug": "kennesaw-legacy-park-barrett",
+    "name": "Legacy Park, Barrett Parkway & Historic Kennesaw",
+    "city": "Kennesaw",
+    "county": "Cobb",
+    "type": "Master-Planned, University & Historic Subdivisions",
+    "tagline": "1990s Master-Planned Homes, KSU Rental Corridors & Downtown Infill Inspections",
+    "era": "1988 – 2010 (Plus Downtown Cottages & Townhomes)",
+    "intro": "Buying near Kennesaw State University, Legacy Park, or Main Street means dealing with three very different building eras in one northwest Cobb city. 2020-2024 Census figures count 14,380 Kennesaw housing units with a 1998 median build year: 44.0% went up from 1980 to 1999, 31.5% arrived from 2000 to 2009, and 35.4% are renter-occupied. Legacy Park's 117-acre swim-and-tennis villages and two-story homes along Stilesboro Road and Kennesaw Due West age differently than high-turnover rentals on Chastain Road and Frey Road, pre-1960 downtown cottages, or newer Main Street townhomes. Our two certified inspectors check every house calmly before Georgia due diligence ends.",
+    "keyDefects": [
+      {
+        "title": "1988-1996 Polybutylene Pipes & Early Brass Fittings",
+        "description": "Some pre-1997 homes near Barrett Parkway and early Legacy Park phases still hold gray flexible polybutylene supply pipes and older brass or plastic fittings behind finished basement ceilings and water-heater closets. Because chlorine weakens those lines and insurers often ask questions, we inspect visible shutoffs and run calibrated infrared thermal cameras along wet walls."
+      },
+      {
+        "title": "Former KSU Rental Wear & Amateur Electrical Patches",
+        "description": "With 35.4% of Kennesaw homes renter-occupied, former student houses along Frey Road, Busbee Drive, and Chastain Road often show rushed turnover fixes. We commonly spot double-tapped breaker lugs, missing bathroom and garage GFCI outlets, dirty indoor evaporator coils, and unpermitted under-sink drain patches."
+      },
+      {
+        "title": "Kennesaw Mountain Red-Clay Runoff & Crawlspace Moisture",
+        "description": "Sloped northwest Cobb lots feeding Noonday Creek tributaries carry heavy red clay runoff straight toward retaining walls, walkout basements, and vented crawlspaces. Trapped humidity pushes wood-joist moisture above the 19% fungal decay threshold, while Cobb County's EPA Radon Zone 1 bedrock lets soil gas rise under slabs."
+      },
+      {
+        "title": "Aging 1996-2006 Roofs, Kickout Flashing & OSB I-Joists",
+        "description": "Two-story homes built from 1996 to 2006 in Legacy Park, Pinetree Country Club, and Due West are hitting 20-to-28-year shingle wear. We look for brittle architectural shingles, missing roof-to-wall kickout flashing over fiber-cement or hardboard siding, bath fans venting into soffits, and notched engineered OSB floor joists."
+      }
+    ],
+    "recommendedServices": [
+      "sewer-scope-inspection",
+      "radon-testing",
+      "termite-inspection",
+      "11-month-warranty-inspection"
+    ],
+    "faqs": [
+      {
+        "question": "How much does a home inspection cost in Legacy Park and Kennesaw, GA?",
+        "answer": "Single-family homes and townhomes in Kennesaw start From $345, condos start From $295, and Pre-Drywall checks start From $275, scaling by square footage. Unfinished crawlspaces, unfinished basements, and 50+ year homes add $75 each. Call (678) 480-2110 for quotes on radon, sewer camera, or termite letters."
+      },
+      {
+        "question": "What do inspectors look for on former student rentals near Kennesaw State University?",
+        "answer": "High-turnover rentals near Chastain Road and Frey Road often hide skipped HVAC servicing, double-tapped electrical breakers, missing GFCI outlets, slow under-sink leaks, and worn roof boots. Our two certified inspectors test every accessible outlet, plumbing fixture, heating cycle, and attic space so deferred upkeep doesn't become your post-closing bill."
+      },
+      {
+        "question": "Do 1990s subdivisions in Kennesaw still have polybutylene plumbing pipes?",
+        "answer": "Some Kennesaw homes built between 1988 and 1996 along Barrett Parkway and early master-planned phases still carry original gray polybutylene water lines at the main shutoff, water heater, or meter. Because insurers frequently flag polybutylene, we check visible supply piping and scan wall cavities with calibrated infrared thermal cameras."
+      },
+      {
+        "question": "Should Kennesaw homebuyers add 48-hour radon testing in Cobb County?",
+        "answer": "Yes. Cobb County sits in EPA Radon Zone 1, where Piedmont granite bedrock around Kennesaw Mountain can push indoor radon above the 4.0 pCi/L action threshold in both basements and slab homes. Call (678) 480-2110 for a quote to bundle a 48-hour continuous electronic radon test during due diligence."
+      },
+      {
+        "question": "How fast will I get my Kennesaw inspection report for Georgia Repair Amendment talks?",
+        "answer": "You receive your same-day interactive digital report within 24 hours, complete with clear photos, calibrated infrared thermal captures, 4K aerial roof views, and our Digital Repair Request Builder. Every qualifying full residential inspection also includes $35,000 in combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee)."
+      }
+    ]
   }
 ]

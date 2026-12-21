@@ -66,6 +66,14 @@ export default function ServiceAreasDirectory() {
           <p style={{ color: '#F1F5F9', maxWidth: '600px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             Two certified inspectors on every Georgia home inspection, led by a Certified Master Inspector. Pick your city or ZIP code below to see local pricing and risks.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ padding: '0.875rem 2rem', minHeight: '44px' }}>
+              Instant Quote &amp; Book Online
+            </Link>
+            <a href="tel:678-480-2110" data-call-source="service_areas_hero" className="btn btn-outline" style={{ padding: '0.875rem 2rem', borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>
+              Call (678) 480-2110
+            </a>
+          </div>
         </div>
       </section>
 

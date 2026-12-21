@@ -48,7 +48,7 @@ export default function NeighborhoodsIndexPage() {
     url: `${SITE_URL}/neighborhoods`,
     name: 'Metro Atlanta Neighborhood & Subdivision Home Inspection Guides',
     description: 'Hyper-local home inspection guides covering historic Intown Atlanta, East DeKalb Ring-1 corridors, and North & South Metro communities.',
-    dateModified: '2026-12-05',
+    dateModified: '2026-12-21',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     speakable: {
       '@type': 'SpeakableSpecification',
@@ -105,12 +105,15 @@ export default function NeighborhoodsIndexPage() {
             Each Atlanta neighborhood has its own home age, soil conditions, and common repair issues. Read our local buyer guides for historic districts and planned subdivisions.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/service-areas" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)' }}>
+            <Link href="/service-areas" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', minHeight: '44px' }}>
               View All 87 Service Cities
             </Link>
-            <Link href="/quote" className="btn btn-primary">
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>
               Calculate Instant Fee
             </Link>
+            <a href="tel:678-480-2110" data-call-source="neighborhoods_index_hero" className="btn btn-outline" style={{ borderColor: '#FFFFFF', color: '#FFFFFF', minHeight: '44px' }}>
+              Call (678) 480-2110
+            </a>
           </div>
         </div>
       </section>

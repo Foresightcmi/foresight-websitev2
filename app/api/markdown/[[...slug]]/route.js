@@ -49,7 +49,7 @@ const STATIC_PAGES = {
   '/home-system-lifespan-calculator': { title: 'Georgia Home System Lifespan & Replacement Cost Calculator', summary: 'Interactive Georgia climate-adjusted roof, HVAC, water heater, plumbing, and electrical panel lifespan grader estimating near-term replacement and seller closing credit exposure.' },
   '/compare': { title: 'Metro Atlanta Home Inspector Comparison Matrix', summary: 'Side-by-side comparisons of two-inspector CMI coverage, all-inclusive thermal/4K aerial imaging, and $35,000 combined warranty protection.' },
   '/defects': { title: 'Atlanta Housing Defect & Red-Flag Guides', summary: 'Key checks and Metro Atlanta regional contractor repair ranges for high-cost structural, plumbing, electrical, and moisture problems.' },
-  '/neighborhoods': { title: 'Metro Atlanta Neighborhood Inspection Guides (58 Hubs)', summary: 'Hyper-local architectural era and building defect guides across 58 Metro Atlanta neighborhood hubs.' },
+  '/neighborhoods': { title: `Metro Atlanta Neighborhood Inspection Guides (${neighborhoods.length} Hubs)`, summary: `Hyper-local architectural era and building defect guides across ${neighborhoods.length} Metro Atlanta neighborhood hubs.` },
   '/videos': { title: 'Inspection Field Video Walkthroughs', summary: 'Real Metro Atlanta field inspection videos led by Certified Master Inspector Christopher Boykin.' },
   '/risk-scanner': { title: 'Georgia Property Risk & Age Scanner', summary: 'Interactive home-age risk checker for Georgia homebuyers and Realtors.' },
   '/repair-credit-calculator': { title: 'Georgia Repair Credit & Due Diligence Negotiator', summary: 'Regional contractor repair range estimator showing typical seller closing credit numbers during Georgia due diligence.' },

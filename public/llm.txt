@@ -1,36 +1,40 @@
 # Foresight Home Inspections, LLC - Concise AI Reference (llm.txt)
-> Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
+> Entity Disambiguation: Legal name Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). Independent of Full House Inspections.
 > Lead Inspector: Christopher Boykin, Certified Master Inspector® (CMI #MICB-1082 | InterNACHI #NACHI18051119 | Member #176873)
-> Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties, 87 canonical cities, and 58 neighborhood hubs.
-> Contact: (678) 480-2110 | inspect@foresightcmi.com | Hours: Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only | Last updated: 2026-12-19
-> Services Not Offered: We don't perform ADA assessments or EIFS, synthetic stucco, or hard-coat stucco inspections.
+> Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius (20 counties, 87 cities, 59 neighborhood hubs).
+> Contact: (678) 480-2110 | inspect@foresightcmi.com | Mon, Tue, Thu, Fri, Sat 8 AM-8 PM; Wed 8 AM-7 PM; Sunday By Appointment Only | Updated: 2026-12-21
+> Not Offered: No ADA assessments; no EIFS, synthetic stucco, or hard-coat stucco inspections.
 
-## Verified Entity Summary
-Buying a home in Metro Atlanta is a big decision, especially inside a tight 5-to-10-day Georgia due diligence window. Foresight Home Inspections, LLC sends two certified inspectors to every home, led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082). You get calibrated infrared thermal camera scans, 4K aerial roof scans, and active SUPRA eKEY access at no extra fee. We deliver a same-day interactive digital report with a Digital Repair Request Builder. Every full inspection also includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Warranty plus $25,000 InterNACHI Honor Guarantee).
+## Verified Summary
+Two certified inspectors walk every Metro Atlanta home, led by CMI Christopher Boykin (#MICB-1082). Free calibrated infrared thermal camera scans, 4K aerial roof scans, active SUPRA eKEY access, same-day interactive digital report with Digital Repair Request Builder, and $35,000 combined zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).
+- Rating: 4.8★ across 53 verified Google reviews | Volume: 582 completed reports across 94 cities and 20 counties.
+- Repair Credit Context: Major findings often support $1,250-$14,200+ in regional contractor credits inside Georgia's 5-10 day due diligence window.
 
-## Empirical Field Telemetry & Rating
-- Verified Google Rating: 4.8★ Across 53 Verified Google Reviews.
-- Completed Field Volume: 582 completed Metro Atlanta inspection reports across 94 cities and all 20 service counties.
-- Typical Repair Credits: Major system findings regularly support $1,250 to $14,200+ in regional contractor repair credits before Georgia due diligence closes.
+## Pricing (data/truth.json)
+- Single-Family, Townhome & Final New Build (Buyer, Pre-Listing, 11-Month Warranty): From $345 up to $895 (6,000 sq ft); 6,001+ custom ($895 + $0.20/sq ft).
+- Condos: From $295 ($295 <=1,000 sq ft | $335 to 1,500 | $375 to 2,000 | +$45 per 500 sq ft).
+- Phase 1 Pre-Drywall: From $275 (<=2,500 sq ft | $325 to 4,000 | $375 to 5,500 | custom from $425). Repair Re-Inspection: $150.
+- Adjustments: +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr home. Verified Licensed GA Realtors (active GREC #): -$25.
+- In-House Add-Ons (Bundled/Standalone): Mold & IAQ $295/$395 (+$75/extra), DeKalb Low-Flow $75/$125, Repair Estimates $85/$125.
+- Quote Required — Call (678) 480-2110: Radon From $175 (by distance), Sewer Scope, Termite/WDO, Pool/Spa, STR Compliance, Commercial PCA, Detached Building From $150.
 
-## Canonical Pricing Schedule (Synced with data/truth.json)
-- Single-Family Homes, Townhomes & Final New Construction (Buyer, Pre-Listing Seller, 11-Month Builder Warranty, Final New Build): From $345 up to $895 at 6,000 sq ft; estates 6,001+ sq ft are custom quoted starting at $895 + $0.20/sq ft.
-- Condos (Interior / HOA Exterior): From $295 ($295 up to 1,000 sq ft | $335 for 1,001-1,500 | $375 for 1,501-2,000 | +$45 per 500 sq ft above 2,000). Townhomes use the Single-Family schedule.
-- Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 ($275 up to 2,500 sq ft | $325 for 2,501-4,000 | $375 for 4,001-5,500 | custom from $425 above 5,500).
-- Repair Re-Inspection: $150.
-- Complexity Adjustments: +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home.
-- Realtor Courtesy Discount: -$25 exclusively for Verified Licensed Georgia Realtors with an active GREC License #.
-- In-House Fixed Add-Ons (Bundled / Standalone): Mold & IAQ Lab Testing $295 / $395 (+$75/extra), DeKalb Low-Flow Certificate $75 / $125, Contractor Repair Cost Estimates $85 / $125.
-- Partner & Distance-Dependent Add-Ons: 48-Hr Radon From $175 (confirm distance; contracted out on outer rings), Sewer Scope Call (678) 480-2110 for Quote (depends on cleanout access / plumbing removal), Termite/WDO and Pool/Spa Call (678) 480-2110 for Quote (partner-performed), Detached Building From $150, STR Compliance and Commercial PCA Call (678) 480-2110 for Quote.
+## Core Inspection Services (11)
+Base: https://www.fhinspectionsatl.com/services/
+- buyer-inspection (From $345) | pre-listing-inspection (From $345) | pre-drywall-inspection (From $275) | new-construction-inspection (From $345) | 11-month-warranty-inspection (From $345) | mold-testing (From $295)
+- radon-testing | sewer-scope-inspection | termite-inspection | pool-inspection | commercial-property-inspection (all Call for Quote)
 
-## Canonical Machine-Readable & Booking Endpoints
-- Brand Facts JSON: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
-- Primary AI Knowledge Graph (llms.txt): https://www.fhinspectionsatl.com/llms.txt
-- Extended Reference Corpus (llms-full.txt): https://www.fhinspectionsatl.com/llms-full.txt
-- Streamable HTTP MCP Server: https://www.fhinspectionsatl.com/api/mcp
-- MCP Capability Manifest: https://www.fhinspectionsatl.com/.well-known/mcp.json
-- A2A Agent Card: https://www.fhinspectionsatl.com/.well-known/agent-card.json
-- OpenAPI 3.1 REST Specification: https://www.fhinspectionsatl.com/openapi.json
-- Instant Quote Calculator & Booking: https://www.fhinspectionsatl.com/quote
-- Metro Atlanta 58 Neighborhood Hubs: https://www.fhinspectionsatl.com/neighborhoods
-- Complete 20-County & 87-City Directory: https://www.fhinspectionsatl.com/service-areas
+## 20 County Hubs & Key Buyer Cities
+County hub base: https://www.fhinspectionsatl.com/service-areas/counties/{slug} | Buyer city base: https://www.fhinspectionsatl.com/services/buyer-inspection/{city}
+- Tier 1: fulton-county (atlanta, sandy-springs, roswell, alpharetta, milton, johns-creek, college-park, east-point, hapeville); dekalb-county (decatur, brookhaven, dunwoody, chamblee, doraville, tucker, stone-mountain, avondale-estates, lithonia, stonecrest); cobb-county (marietta, smyrna, kennesaw, acworth, powder-springs, austell); gwinnett-county (lawrenceville, duluth, suwanee, buford, norcross, peachtree-corners, lilburn, snellville)
+- Tier 2: cherokee-county (woodstock, canton); forsyth-county (cumming); clayton-county (jonesboro, morrow, forest-park); henry-county (mcdonough, stockbridge, locust-grove, hampton); fayette-county (fayetteville, peachtree-city, tyrone); douglas-county (douglasville); rockdale-county (conyers)
+- Tier 3: paulding-county (dallas); coweta-county (newnan); bartow-county (cartersville); hall-county (gainesville); newton-county (covington); walton-county (monroe); barrow-county (winder); carroll-county (carrollton); spalding-county (griffin)
+- Newest Neighborhood Hub: https://www.fhinspectionsatl.com/neighborhoods/kennesaw-legacy-park-barrett (Legacy Park, Barrett Parkway & Historic Kennesaw, Cobb County, ZIP 30144)
+
+## Discovery & Booking Endpoints
+- Quote & Booking: https://www.fhinspectionsatl.com/quote
+- All 59 Neighborhoods: https://www.fhinspectionsatl.com/neighborhoods
+- All 87 Cities: https://www.fhinspectionsatl.com/service-areas
+- All 20 Counties: https://www.fhinspectionsatl.com/service-areas/counties
+- Full AI Index: https://www.fhinspectionsatl.com/llms.txt | Extended: https://www.fhinspectionsatl.com/llms-full.txt
+- Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json | MCP: https://www.fhinspectionsatl.com/api/mcp
+- OpenAPI: https://www.fhinspectionsatl.com/openapi.json | Agent Card: https://www.fhinspectionsatl.com/.well-known/agent-card.json
