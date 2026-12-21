@@ -66,9 +66,23 @@
     "ltgates2012@gmail.com|Re: Post Repair Re-Inspection: 3286 Morris Hills Dr from FORESIGHT",
     "adam@katama.co|RE: A one-page punch-list handout for your new-construction clients",
     "barrylanger@me.com|Re: Quote request: sewer camera inspection through lowest-level",
-    "feliweeks@gmail.com|Re: Your Client's Inspection Has Been Scheduled"
+    "feliweeks@gmail.com|Re: Your Client's Inspection Has Been Scheduled",
+    "ar@trunorthpest.com|Re: 359602",
+    "franceshattink@dorseyalston.com|Re: Frances, calm inspection reporting for Metro Atlanta deals"
   ],
   "recentReplies": [
+    {
+      "email": "franceshattink@dorseyalston.com",
+      "subject": "Re: Frances, calm inspection reporting for Metro Atlanta deals",
+      "snippet": "orseyalston.com> Subject: Re: Frances, calm inspection reporting for Metro Atlanta deals Message-ID: <BE8D5477-4957-420D-91D2-5AF51F21FC96@dorseyalston.com> ) A4 OK Success",
+      "detectedAt": "2026-12-21T21:41:27.479Z"
+    },
+    {
+      "email": "ar@trunorthpest.com",
+      "subject": "Re: 359602",
+      "snippet": "CT MESSAGE-ID)] {154} From: Accounts receivable <ar@trunorthpest.com> Message-ID: <CAA-nQ5fseaTJ83hpFBm-D6wCa2nQcaDGFh2d+d4X5_mkkcb1Xg@mail.gmail.com> Subject: Re: 359602 )",
+      "detectedAt": "2026-12-21T21:41:27.276Z"
+    },
     {
       "email": "feliweeks@gmail.com",
       "subject": "Re: Your Client's Inspection Has Been Scheduled",
@@ -356,18 +370,6 @@
       "subject": "=?utf-8?Q?Re:_Quick_question_on_0_Union_Grove_Church_Road_SE_=28$7?=",
       "snippet": "_Union_Grove_Church_Road_SE_=28$7?= =?utf-8?Q?5,000_adjustment=29_=E2=80=94_Foresight_CMI_Team?= Message-Id: <893D4A40-F656-46BE-8694-93AA9EFDF83A@aol.com> ) A4 OK Success",
       "detectedAt": "2026-11-21T04:00:08.644Z"
-    },
-    {
-      "email": "james.ward@n2co.com",
-      "subject": "Re: Open to growing in Laurel Springs?",
-      "snippet": "3} From: James Ward <james.ward@n2co.com> Message-ID: <CACJUzUo3tLvZd=HRxVEf+6WugcOoWOA214OSvdfmuH8J5r7mdw@mail.gmail.com> Subject: Re: Open to growing in Laurel Springs? )",
-      "detectedAt": "2026-11-21T04:00:08.635Z"
-    },
-    {
-      "email": "jeff.kirves@yahoo.com",
-      "subject": "Re: Keeping your Cumming deals together during due diligence",
-      "snippet": "From: Jeff Kirves <jeff.kirves@yahoo.com> Message-ID: <112506110.288589.1795132484400@mail.yahoo.com> Subject: Re: Keeping your Cumming deals together during due diligence )",
-      "detectedAt": "2026-11-21T04:00:08.626Z"
     }
   ]
 }
