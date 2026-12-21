@@ -1382,5 +1382,45 @@
     "messageId": "<3b8c0ae4-235a-4200-8e2b-da5450057d67@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869390.html",
     "sentAt": "2026-12-20T22:15:56.902Z"
+  },
+  {
+    "recordId": "NC-7860344",
+    "address": "504 Boardwalk  Way, Alpharetta, GA 30022",
+    "recipient": "aduriez@empirecommunities.com",
+    "messageId": "<36910a27-5017-f9ef-3387-cb7d8891d686@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860344.html",
+    "sentAt": "2026-12-21T22:00:12.044Z"
+  },
+  {
+    "recordId": "NC-7871170",
+    "address": "113 Crimson Feather Drive, Jefferson, GA 30549",
+    "recipient": "listings@tamrawaderealestate.com",
+    "messageId": "<4b98c2be-9305-6853-a4eb-79bf123c3b3b@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7871170.html",
+    "sentAt": "2026-12-21T22:00:31.819Z"
+  },
+  {
+    "recordId": "NC-7865510",
+    "address": "279 Barracks Way, Hoschton, GA 30548",
+    "recipient": "hollymartin03@live.com",
+    "messageId": "<22cb40a6-fc4a-30dc-88d3-207adb177621@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7865510.html",
+    "sentAt": "2026-12-21T22:00:51.730Z"
+  },
+  {
+    "recordId": "NC-7862030",
+    "address": "768 Kaufman Lane, Mableton, GA 30126",
+    "recipient": "kallia@tratonhomes.com",
+    "messageId": "<6b634f2b-ed2e-a8dc-8f7c-6e2bf3d2b5ea@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7862030.html",
+    "sentAt": "2026-12-21T22:01:13.409Z"
+  },
+  {
+    "recordId": "NC-7855808",
+    "address": "2684 Jordan Lane, Lithia Springs, GA 30122",
+    "recipient": "mmason@kfhrealty.com",
+    "messageId": "<c9b83cb6-4fc7-8030-6e7e-0748fb047417@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7855808.html",
+    "sentAt": "2026-12-21T22:01:33.171Z"
   }
 ]
