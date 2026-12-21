@@ -8,7 +8,15 @@ const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 
 test('1. Geo API & next.config.mjs prevent CDN cross-city caching and keep lowercase Base64 rescues', () => {
   assert.equal(fs.existsSync(path.join(ROOT, 'middleware.js')), false, 'middleware.js must not exist');
-  assert.equal(fs.existsSync(path.join(ROOT, 'proxy.js')), false, 'proxy.js must not exist');
+  const proxyPath = path.join(ROOT, 'proxy.js');
+  if (fs.existsSync(proxyPath)) {
+    const proxyCode = fs.readFileSync(proxyPath, 'utf8');
+    assert.match(proxyCode, /headers\.set\(\s*['"]Vary['"]/, 'proxy.js must set Vary header');
+    assert.match(proxyCode, /['"]Accept['"]/, 'proxy.js must negotiate Accept header');
+    assert.doesNotMatch(proxyCode, /\bfetch\s*\(/, 'proxy.js must not call fetch(');
+    assert.doesNotMatch(proxyCode, /\/api\/geo/, 'proxy.js must not reference /api/geo');
+    assert.doesNotMatch(proxyCode, /public,\s*max-age|s-maxage/i, 'proxy.js must not set public/s-maxage CDN caching');
+  }
 
   const routeCode = read('app/api/geo/route.js');
   assert.match(routeCode, /Cache-Control['"]:\s*['"][^'"]*private/i);

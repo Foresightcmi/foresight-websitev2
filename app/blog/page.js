@@ -135,6 +135,10 @@ export default function Blog() {
           <p style={{ color: '#F1F5F9', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             After 1,000+ Metro Atlanta inspections, we share the plain-spoken tips that help buyers, sellers, and agents avoid costly surprises.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.75rem' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
+            <a href="tel:678-480-2110" data-call-source="blog_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+          </div>
         </div>
       </section>
 

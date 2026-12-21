@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../../components/GooglePreferredSource';
 import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
+import FieldVisualProofStrip from '../../../components/FieldVisualProofStrip';
 import { buildCountyGuideSynthesis } from '../../../../lib/pseoLocalSynthesis';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../../lib/pseoMetadata';
 
@@ -460,6 +461,14 @@ export default async function CountyPage({ params }) {
 
           <LocalDispatchTelemetryCard countyName={cleanCountyName} />
 
+          <div style={{ margin: '2rem 0', borderRadius: '12px', overflow: 'hidden' }}>
+            <FieldVisualProofStrip
+              locationLabel={county.name}
+              countyName={cleanCountyName}
+              canonicalUrl={canonicalUrl}
+            />
+          </div>
+
           {/* City-by-City 2024 Census Comparison Table */}
           {synthesis?.cityComparisonRows?.length > 0 && (
             <div style={{ marginTop: '2.25rem', marginBottom: '2.5rem', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
@@ -540,6 +549,7 @@ export default async function CountyPage({ params }) {
               <Link href="/service-areas/counties" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>All 20 Counties</Link>
               <Link href="/home-system-lifespan-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>System Lifespan Calculator</Link>
               <Link href="/repair-credit-calculator" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Repair Credit Calculator</Link>
+              <Link href="/samples" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Real Sample Reports</Link>
               <Link href="/defects" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Defect Guides</Link>
               <Link href="/compare" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Inspector Comparisons</Link>
             </div>

@@ -4,14 +4,14 @@ import SampleReportPreview from './SampleReportPreview';
 
 export const metadata = {
   title: { absolute: 'Digital Inspection Reports GA | 4 Real Sample Reports' },
-  description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles: renovated 2-story, brick townhome, farmhouse with detached garage, and traditional 2-story.',
+  description: 'Browse 4 real Georgia digital home inspection reports (2-story, townhome, farmhouse) with thermal & 4K aerial photos. Two inspectors From $345.',
   keywords: ['digital inspection reports georgia', 'sample home inspection report Atlanta', 'written inspection reports georgia', 'townhome inspection sample atlanta', 'interactive digital sample report', 'home inspection sample Georgia', 'dual inspector report format'],
   alternates: {
     canonical: 'https://www.fhinspectionsatl.com/samples',
   },
   openGraph: {
     title: 'Digital Inspection Reports GA | 4 Real Sample Reports',
-    description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles, written in plain English with photos, videos, and thermal scans.',
+    description: 'Browse 4 real Georgia digital home inspection reports (2-story, townhome, farmhouse) with thermal & 4K aerial photos. Two inspectors From $345.',
     url: 'https://www.fhinspectionsatl.com/samples',
     type: 'website',
     images: [{ url: 'https://www.fhinspectionsatl.com/opengraph-image', width: 1200, height: 630, alt: 'Digital Home Inspection Reports Georgia Samples' }],
@@ -19,7 +19,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Digital Inspection Reports GA | 4 Real Sample Reports',
-    description: 'Browse 4 real Metro Atlanta digital home inspection reports across different home styles, written in plain English with photos, videos, and thermal scans.',
+    description: 'Browse 4 real Georgia digital home inspection reports (2-story, townhome, farmhouse) with thermal & 4K aerial photos. Two inspectors From $345.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -30,6 +30,11 @@ export default function SampleReports() {
     "@type": "WebPage",
     "name": "Digital Home Inspection Reports Georgia — 4 Real Sample Reports",
     "description": "Interactive library of 4 real sample digital home inspection reports across Metro Atlanta home styles from Foresight Home Inspections.",
+    "dateModified": "2026-12-21",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#aeo-direct-answer", "h1"]
+    },
     "publisher": {
       "@id": "https://www.fhinspectionsatl.com/#business"
     }
@@ -49,6 +54,23 @@ export default function SampleReports() {
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.65, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             You shouldn&apos;t have to guess what your inspection report will look like until after you pay. See a real sample right here, delivered within 24 hours with clear photos, thermal scans, and plain-English repair priorities.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.75rem' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
+            <a href="tel:678-480-2110" data-call-source="samples_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-label="Sample report overview" style={{ background: '#F8FAFC', borderBottom: '1px solid #CBD5E1', padding: '1.75rem 0' }}>
+        <div className="container" style={{ maxWidth: '960px' }}>
+          <div style={{ background: '#FFFFFF', border: '1px solid #CBD5E1', borderLeft: '4px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.35rem 1.5rem' }}>
+            <h2 style={{ fontSize: '1.05rem', fontWeight: 700, color: '#0F172A', margin: '0 0 0.5rem 0' }}>
+              What is included in a Foresight digital home inspection report in Georgia?
+            </h2>
+            <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
+              Every Foresight Georgia home inspection includes same-day interactive digital report delivery with clear photos, calibrated infrared thermal scans, 4K aerial roof views, and our Digital Repair Request Builder. Each finding uses plain-English priorities so you know what matters before closing. Two inspectors start From $345, condos start From $295, and $35,000 zero-deductible protection comes included.
+            </p>
+          </div>
         </div>
       </section>
 

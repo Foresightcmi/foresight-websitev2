@@ -224,9 +224,9 @@ export default function ReviewClient() {
             }}
           >
             <div style={{ backgroundColor: '#ffffff', padding: '0.75rem 1rem', borderRadius: '0.5rem', border: '1px solid #E2E8F0' }}>
-              <strong style={{ color: '#0F172A', fontSize: '0.9rem' }}>1. Metro Atlanta City or Neighborhood:</strong>
+              <strong style={{ color: '#0F172A', fontSize: '0.9rem' }}>1. Metro Atlanta City, Neighborhood, or Optional Photo:</strong>
               <p style={{ margin: '0.25rem 0 0 0', fontSize: '0.85rem', color: '#64748B' }}>
-                Sharing the city or neighborhood where we inspected your property helps nearby buyers.
+                Sharing the city, neighborhood, or an optional inspection walkthrough photo helps nearby buyers.
               </p>
             </div>
             <div style={{ backgroundColor: '#ffffff', padding: '0.75rem 1rem', borderRadius: '0.5rem', border: '1px solid #E2E8F0' }}>

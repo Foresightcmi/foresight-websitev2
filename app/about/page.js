@@ -143,6 +143,10 @@ export default function About() {
           <p style={{ color: '#F1F5F9', maxWidth: '750px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             Buying a home in Georgia is a big step, especially when the state doesn&apos;t license home inspectors. Founded by Certified Master Inspector Christopher Boykin (CMI), we send two certified inspectors to every home with calibrated thermal cameras, 4K aerial scans, and up to $35,000 in warranty protection included free.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.75rem' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
+            <a href="tel:678-480-2110" data-call-source="about_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+          </div>
         </div>
       </section>
 

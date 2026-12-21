@@ -537,7 +537,7 @@ export default function Home() {
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center', marginTop: '1.5rem' }}>
             <Link prefetch={false} href="/services/buyer-inspection" className="btn btn-gold" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>Buyer Inspections From $345 →</Link>
             <Link prefetch={false} href="/service-areas" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>87 Metro Atlanta Cities →</Link>
-            <Link prefetch={false} href="/neighborhoods" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>59 Neighborhood Clusters →</Link>
+            <Link prefetch={false} href="/neighborhoods" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>77 Neighborhood Clusters →</Link>
           </div>
         </div>
       </section>

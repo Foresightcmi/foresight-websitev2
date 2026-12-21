@@ -231,7 +231,7 @@ export default async function DefectPage({ params }) {
           {isNotOffered ? (
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', alignItems: 'center' }}>
               <div style={{ maxWidth: '720px', margin: '0 auto', background: 'rgba(251, 191, 36, 0.14)', border: '1px solid rgba(251, 191, 36, 0.5)', borderRadius: 'var(--radius-md)', padding: '1rem 1.25rem', color: '#FEF3C7', fontSize: '0.98rem', lineHeight: 1.6 }}>
-                <strong>Service Scope Notice:</strong> Foresight Home Inspections does not perform EIFS, synthetic stucco, or hard-coat stucco inspections. This guide is for Georgia buyer education only. Hire a certified EIFS specialist for dedicated stucco moisture testing.
+                <strong>Service Scope Notice:</strong> Foresight Home Inspections does not inspect homes with EIFS, synthetic stucco, or hard-coat stucco exteriors. This guide is for Georgia buyer education only. Buying a brick, fiber-cement, wood, or vinyl home instead? Quote your two-inspector buyer evaluation below.
               </div>
               <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                 <Link
@@ -241,10 +241,25 @@ export default async function DefectPage({ params }) {
                     padding: '0.875rem 2rem',
                     fontSize: '1.05rem',
                     fontWeight: 700,
+                    minHeight: '44px',
                     boxShadow: '0 4px 14px rgba(220, 38, 38, 0.4)'
                   }}
                 >
-                  Get General Home Inspection Quote
+                  Quote a Brick or Siding Home (From $345)
+                </Link>
+                <Link
+                  href="/samples"
+                  className="btn btn-outline"
+                  style={{
+                    padding: '0.875rem 2rem',
+                    fontSize: '1.05rem',
+                    fontWeight: 600,
+                    minHeight: '44px',
+                    borderColor: 'var(--color-gold)',
+                    color: 'var(--color-gold)'
+                  }}
+                >
+                  See 4 Real Sample Reports
                 </Link>
                 <a
                   href="tel:6784802110"
@@ -253,6 +268,7 @@ export default async function DefectPage({ params }) {
                     padding: '0.875rem 2rem',
                     fontSize: '1.05rem',
                     fontWeight: 600,
+                    minHeight: '44px',
                     borderColor: 'rgba(255,255,255,0.4)',
                     color: '#ffffff'
                   }}

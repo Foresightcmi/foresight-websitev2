@@ -128,6 +128,10 @@ export default function VideosHub() {
           <p style={{ fontSize: '1.15rem', color: '#94A3B8', maxWidth: '780px', margin: '0 auto', lineHeight: 1.6 }}>
             Want to see what happens during a real inspection before you book? Watch Certified Master Inspector® Christopher Boykin walk through Metro Atlanta homes on site.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
+            <a href="tel:678-480-2110" data-call-source="videos_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+          </div>
         </header>
 
         {/* AEO Direct Answer BLUF Card */}

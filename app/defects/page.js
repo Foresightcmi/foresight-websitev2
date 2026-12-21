@@ -82,6 +82,10 @@ export default function DefectsHubPage() {
           <p style={{ fontSize: '1.15rem', color: '#E2E8F0', lineHeight: 1.7, maxWidth: '750px', margin: '0 auto 2rem' }}>
             See how our two-inspector team spots costly home defects before closing, protecting your family&apos;s safety, insurance, and budget.
           </p>
+          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
+            <a href="tel:678-480-2110" data-call-source="defects_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+          </div>
         </div>
       </section>
 

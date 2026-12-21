@@ -148,7 +148,7 @@ export function upsert(queue, entry, now = new Date(), canceledIndex = null) {
 export function getMemoryPromptChips(city = '') {
   const loc = city ? city : 'your Metro Atlanta neighborhood';
   return [
-    `City or Neighborhood: Mentioning ${loc} helps local homebuyers find us`,
+    `City, Neighborhood or Photo: Sharing ${loc} (or an optional walkthrough photo) helps nearby buyers`,
     `On-Site Team and Thermal Scan: Our two-inspector team and calibrated infrared thermal camera scan`,
     `Report Clarity: How the same-day interactive digital report helped with your repair priorities`
   ];

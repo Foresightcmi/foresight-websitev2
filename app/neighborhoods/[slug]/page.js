@@ -3,6 +3,8 @@ import path from 'path';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
+import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
+import NeighborhoodBuyerBriefShare from '../../components/NeighborhoodBuyerBriefShare';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
 import { buildCityHousingProfile } from '../../../lib/pseoLocalSynthesis';
 
@@ -405,6 +407,15 @@ export default async function NeighborhoodPage({ params }) {
               <Link href="/homebuyer-red-flags" className="btn btn-outline-light" style={{ padding: '0.55rem 0.95rem', fontSize: '0.86rem' }}>Red-Flag Guide</Link>
             </div>
           </div>
+
+          <NeighborhoodBuyerBriefShare
+            hoodName={hood.name}
+            city={hood.city}
+            county={hood.county}
+            era={hood.era}
+            slug={hood.slug}
+            topDefects={(hood.keyDefects || []).slice(0, 3).map((d) => d.title)}
+          />
         </div>
       </section>
 
@@ -497,6 +508,13 @@ export default async function NeighborhoodPage({ params }) {
           </div>
         </div>
       </section>
+
+      {/* Real Field Photos & Sample Reports Strip */}
+      <FieldVisualProofStrip
+        locationLabel={`${hood.name} (${hood.city}, GA)`}
+        countyName={hood.county}
+        canonicalUrl={canonicalUrl}
+      />
 
       {/* Local FAQ Section */}
       <section className="section bg-light" aria-label={`${hood.name} frequently asked questions`}>

@@ -1,13 +1,14 @@
 {
   "generatedYear": 2026,
-  "totalCompletedInspections": 582,
+  "totalCompletedInspections": 569,
+  "nacaPopulatedFolders": 0,
   "distinctCitiesInspected": 94,
   "countyCorridors": {
     "Fulton": {
       "highwayCorridors": "I-75 / I-85 / I-285 / GA-400",
       "primaryHousingEras": "1890s historic to modern infill",
       "topSystemFocus": "masonry piers, multi-zone HVAC, granite radon",
-      "inspectedCount": 101
+      "inspectedCount": 99
     },
     "DeKalb": {
       "highwayCorridors": "I-285 / I-20 / I-85 / US-78",
@@ -18,14 +19,14 @@
     "Gwinnett": {
       "highwayCorridors": "I-85 / I-985 / GA-316 / US-78",
       "primaryHousingEras": "1980s–2020s subdivisions",
-      "topSystemFocus": "polybutylene supply piping, EIFS moisture, new builds",
-      "inspectedCount": 69
+      "topSystemFocus": "polybutylene supply piping, attic HVAC ducts, new builds",
+      "inspectedCount": 67
     },
     "Cobb": {
       "highwayCorridors": "I-75 / I-285 / I-575 / East-West Connector",
       "primaryHousingEras": "1960s ranches to 2020s estates",
       "topSystemFocus": "red clay foundation deflection, basement seepage, radon",
-      "inspectedCount": 43
+      "inspectedCount": 40
     },
     "Cherokee": {
       "highwayCorridors": "I-575 / GA-20 / GA-92",
@@ -43,19 +44,19 @@
       "highwayCorridors": "I-75 / I-675 / US-23 / GA-155",
       "primaryHousingEras": "1990s–2020s master-planned builds",
       "topSystemFocus": "post-tension slabs, attic truss bracing, sewer compaction",
-      "inspectedCount": 53
+      "inspectedCount": 51
     },
     "Fayette": {
       "highwayCorridors": "GA-74 / GA-54 / GA-85",
       "primaryHousingEras": "1980s–2010s golf & acreage estates",
-      "topSystemFocus": "stucco cladding moisture, septic transitions, multi-HVAC",
-      "inspectedCount": 8
+      "topSystemFocus": "crawlspace drainage, septic transitions, multi-zone HVAC",
+      "inspectedCount": 7
     },
     "Clayton": {
       "highwayCorridors": "I-75 / I-285 / I-675 / US-19",
       "primaryHousingEras": "1950s–1990s ranches & split-levels",
       "topSystemFocus": "legacy electrical panels, galvanized supply pipes, clay drains",
-      "inspectedCount": 36
+      "inspectedCount": 35
     },
     "Douglas": {
       "highwayCorridors": "I-20 / GA-92 / Thornton Rd",
@@ -79,7 +80,7 @@
       "highwayCorridors": "I-20 / GA-138 / GA-20",
       "primaryHousingEras": "1970s–2020s granite-belt homes",
       "topSystemFocus": "granite bedrock radon, perched water tables, roof valleys",
-      "inspectedCount": 26
+      "inspectedCount": 25
     },
     "Newton": {
       "highwayCorridors": "I-20 / US-278 / GA-81",
@@ -97,7 +98,7 @@
       "highwayCorridors": "I-985 / US-129 / GA-53",
       "primaryHousingEras": "1970s–2020s Lake Lanier homes",
       "topSystemFocus": "lakefront moisture, deck ledger attachment, steep roofs",
-      "inspectedCount": 11
+      "inspectedCount": 10
     },
     "Barrow": {
       "highwayCorridors": "GA-316 / I-85 / US-29",
@@ -131,11 +132,11 @@
     "decatur": 24,
     "hampton": 15,
     "locust-grove": 10,
-    "fairburn": 18,
+    "fairburn": 16,
     "smyrna": 8,
     "stonecrest": 21,
     "loganville": 14,
-    "conyers": 26,
+    "conyers": 25,
     "covington": 22,
     "gainesville": 5,
     "winder": 11,
@@ -144,8 +145,8 @@
     "lawrenceville": 16,
     "marietta": 6,
     "snellville": 10,
-    "stockbridge": 8,
-    "mcdonough": 20,
+    "stockbridge": 7,
+    "mcdonough": 19,
     "jonesboro": 11,
     "stone-mountain": 20,
     "buford": 4,
@@ -156,8 +157,8 @@
     "east-point": 6,
     "douglasville": 19,
     "college-park": 4,
-    "kennesaw": 4,
-    "grayson": 12,
+    "kennesaw": 3,
+    "grayson": 10,
     "austell": 5,
     "morrow": 5,
     "fayetteville": 6,

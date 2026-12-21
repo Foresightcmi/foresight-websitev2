@@ -71,7 +71,7 @@ test('[4] Public write/compute/dossier routes enforce rate limits, path containm
 
 test('[5] next.config.mjs prevents CDN caching of private/dynamic routes and hardens CSP', () => {
   const cfg = read('next.config.mjs');
-  assert.ok(cfg.includes("source: '/((?!api/|dashboard|studio|dossiers/|checkout/|sample-report|images/|videos/|audio/|_next/static/).*)'"));
+  assert.ok(cfg.includes("source: '/((?!api/|dashboard|studio|dossiers/|checkout/|sample-report(?:-townhome|-estate|-traditional)?|images/|videos/|audio/|_next/static/).*)'"));
   assert.ok(cfg.includes("source: '/(dashboard|studio|checkout)(/.*)?'"));
   assert.ok(cfg.includes('Vercel-CDN-Cache-Control') && cfg.includes('private, no-store'));
   assert.ok(cfg.includes("object-src 'none'; base-uri 'self'"));

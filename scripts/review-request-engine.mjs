@@ -138,11 +138,19 @@ async function run(cfg, queue, dryRun = false, forceWindow = false) {
     ...auditExistingQueueCompletion(queue, hg.hr5ByAddress)
   ];
 
+  const cutoffMs = cfg.futureOnlyCutoffIso ? Date.parse(cfg.futureOnlyCutoffIso) : 0;
+  const isAfterCutoff = (rec) => {
+    if (!cutoffMs || isNaN(cutoffMs)) return true;
+    const ts = Date.parse(rec?.reportViewedAt || rec?.reportUploadedAt || rec?.completedAt || rec?.addedAt || '');
+    return !isNaN(ts) && ts >= cutoffMs;
+  };
+
   const added = [];
   for (const entry of intake.entries) {
     if (upsert(queue, entry, new Date(), canceledIndex)) added.push(entry.name);
   }
   for (const job of hg.jobs) {
+    if (!isAfterCutoff(job)) continue;
     if (upsert(queue, job, new Date(), canceledIndex)) added.push(`${job.name} (${job.address || job.city || 'Report Viewed'})`);
   }
 
@@ -203,7 +211,8 @@ async function run(cfg, queue, dryRun = false, forceWindow = false) {
   // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
   const transporter = emailOk && pass ? nodemailer.createTransport({ service: 'gmail', auth: { user, pass } }) : null;
   const sent = [];
-  for (const { entry, kind } of dueActions(queue, now, suppressed(), canceledIndex, ledger).slice(0, MAX_AUTO_BATCH)) {
+  const eligibleQueue = cutoffMs && !isNaN(cutoffMs) ? queue.filter(isAfterCutoff) : queue;
+  for (const { entry, kind } of dueActions(eligibleQueue, now, suppressed(), canceledIndex, ledger).slice(0, MAX_AUTO_BATCH)) {
     const gate = canContactClient(ledger, entry, kind, now, suppressed());
     if (!gate.allowed) continue;
     const emailField = kind === 'initial' ? 'emailSentAt' : 'reminderEmailSentAt';

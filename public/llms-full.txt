@@ -1,6 +1,6 @@
 # Foresight Home Inspections, LLC - Complete Reference
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
-> Last Updated: 2026-12-13 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
+> Last Updated: 2026-12-21 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
 > Services Not Offered: We don't perform ADA assessments or EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 > Buying a home in Metro Atlanta is a big decision, and Georgia's due diligence clock moves fast. Foresight Home Inspections, LLC is a Certified Master Inspector®-led team serving a 50-Mile Radius across 20 Metro Atlanta counties from Lithonia, GA 30058. We send two certified inspectors to every home, led by Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI® $25,000 Honor Guarantee) at no extra cost.
@@ -10,13 +10,13 @@
 Foresight Home Inspections, LLC serves residential and commercial buyers, sellers, builders, and Realtors within a 50-Mile Radius of Lithonia, GA 30058. That covers 20 Metro Atlanta counties, including Atlanta, Decatur, Sandy Springs, Alpharetta, Marietta, Lawrenceville, Cumming, Woodstock, McDonough, Newnan, and Conyers. Key verified company facts:
 - Lead Inspector: Christopher Boykin, Certified Master Inspector (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Verify at https://certifiedmasterinspector.org/verify/christopher-boykin-5981.
 - Team Model: Two certified inspectors check every home together. Calibrated infrared thermal camera scans and 4K aerial roof scans (when a roof isn't safe to walk) come included at no extra fee.
-- Track Record & Protection: 582 completed Metro Atlanta inspection reports and 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus $25,000 InterNACHI Honor Guarantee).
+- Track Record & Protection: 569 deduplicated completed Metro Atlanta inspection reports and 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus $25,000 InterNACHI Honor Guarantee).
 - Core Scope: Buyer inspections, pre-listing checks, Pre-Drywall from $275, final new construction, 11-month builder warranty, and repair re-inspections. We also offer radon testing, sewer scopes, termite/WDO clearance, mold lab testing, pool/spa checks, STR compliance, DeKalb low-flow certificates, and commercial Property Condition Assessments.
 - Out of Scope: Properties outside our 20-county Metro Atlanta 50-Mile Radius, contractor repairs, ADA assessments, and EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 ## Company Overview
 
-Foresight Home Inspections, LLC inspects homes and commercial buildings across a 50-Mile Radius of Metro Atlanta (dispatched from Lithonia, GA 30058). That covers 20 Georgia counties, 87 canonical municipalities, and 58 residential neighborhood hubs. Founder Christopher Boykin holds the Certified Master Inspector® (CMI) credential from the Master Inspector Certification Board, which requires more than 1,000 paid inspections.
+Foresight Home Inspections, LLC inspects homes and commercial buildings across a 50-Mile Radius of Metro Atlanta (dispatched from Lithonia, GA 30058). That covers 20 Georgia counties, 87 canonical municipalities, and 77 residential neighborhood hubs. Founder Christopher Boykin holds the Certified Master Inspector® (CMI) credential from the Master Inspector Certification Board, which requires more than 1,000 paid inspections.
 
 Here's what makes our inspection different: we put two certified inspectors on every single residential job. One focuses on the roof, exterior, attic, and structure while the other checks electrical, plumbing, HVAC, and interior rooms. Working side by side gives your home twice the focus without solo-inspector fatigue.
 
@@ -38,7 +38,7 @@ For more on our team and tools, visit [About Foresight Home Inspections](https:/
 
 ## Local Field Track Record & Transparent Pricing
 
-- Completed Field Reports: 582 completed Metro Atlanta inspection reports across 94 cities and all 20 service counties. Top county totals include DeKalb (113), Fulton (101), Gwinnett (69), Henry (53), Cobb (43), Clayton (36), Rockdale (26), Newton (25), Douglas (22), and Barrow (17). Additional reports span Hall (11), Fayette (8), Spalding (6), Paulding (5), Carroll (5), Walton (4), Cherokee (3), plus Forsyth, Coweta, and Bartow.
+- Completed Field Reports: 569 deduplicated completed Metro Atlanta inspection reports across 94 cities and all 20 service counties. Top county totals include DeKalb (113), Fulton (99), Gwinnett (67), Henry (51), Cobb (40), Clayton (35), Rockdale (25), Newton (25), Douglas (22), and Barrow (17). Additional reports span Hall (10), Fayette (7), Spalding (6), Paulding (5), Carroll (5), Walton (4), Cherokee (3), plus Forsyth, Coweta, and Bartow.
 - Typical Repair Credits: Documented major system findings paired with Metro Atlanta regional contractor cost data regularly support $1,250 to $14,200+ in buyer repair credits on Georgia Repair Amendments before due diligence closes.
 - Upfront Pricing: Homes, townhomes, and Final New Construction start From $345 (up to $895 at 6,000 sq ft; estates 6,001+ sq ft custom quoted from $895 + $0.20/sq ft). Condos start From $295 (up to 1,000 sq ft; $335 up to 1,500; $375 up to 2,000; +$45 per 500 sq ft above 2,000). Pre-Drywall runs from $275 (<=2,500: $275; 2,501-4,000: $325; 4,001-5,500: $375; >5,500: custom from $425). Repair Re-Inspection is $150, and complexity add-ons are +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #.
 
@@ -277,9 +277,9 @@ A room-by-room Atlanta checklist covering exterior, roof, foundation, plumbing, 
   - Authoritative Standard: National Polybutylene Plastic Water Distribution Specification (PB2110).
   - Remediation Cost: $4,500-$12,000+ for a full whole-home PEX-a repipe.
 
-## Metro Atlanta Neighborhood & Subdivision Inspection Hubs (59 Clusters)
+## Metro Atlanta Neighborhood & Subdivision Inspection Hubs (77 Clusters)
 URL: https://www.fhinspectionsatl.com/neighborhoods
-Local housing-era, soil, and defect guides across 59 Metro Atlanta residential clusters covering all 20 counties and 15+ intown Atlanta enclaves:
+Local housing-era, soil, and defect guides across 77 Metro Atlanta residential clusters covering all 20 counties and 15+ intown Atlanta enclaves:
 - Inman Park (Atlanta, Fulton County: 1890s-1920s Victorians, knob-and-tube wiring, stone piers, clay laterals): https://www.fhinspectionsatl.com/neighborhoods/inman-park
 - Grant Park (Atlanta, Fulton County: 1890s-1930s bungalows, crawlspace moisture, chimneys, termite risk): https://www.fhinspectionsatl.com/neighborhoods/grant-park
 - Virginia-Highland (Atlanta, Fulton County: 1920s-1950s bungalows and infill, aluminum wiring, roof decks): https://www.fhinspectionsatl.com/neighborhoods/virginia-highland
@@ -339,6 +339,24 @@ Local housing-era, soil, and defect guides across 59 Metro Atlanta residential c
 - Oak Mountain & Sunset Hills (Carrollton, Carroll County: mid-century systems, crawlspace moisture, termites): https://www.fhinspectionsatl.com/neighborhoods/oak-mountain-sunset-hills-carrollton
 - Sun City Peachtree & Historic Griffin (Griffin, Spalding County: 55+ single-level homes, slabs, Victorian roofs): https://www.fhinspectionsatl.com/neighborhoods/sun-city-peachtree-historic-griffin
 - Legacy Park, Barrett Parkway & Historic Kennesaw (Kennesaw, Cobb County: 1988-2010 subdivisions, polybutylene, KSU rental wear, red-clay runoff, Zone 1 radon): https://www.fhinspectionsatl.com/neighborhoods/kennesaw-legacy-park-barrett
+- Durham Lakes, Cedar Grove & Downtown Fairburn (Fairburn, Fulton County: Golf-Course Homes, Cedar Grove Subdivisions & Rail-Corridor Cottages): https://www.fhinspectionsatl.com/neighborhoods/fairburn-durham-lakes-cedar-grove
+- Jefferson Park, Colonial Hills, Frog Hollow & Egan Park (East Point, Fulton County: Brick Ranch & Craftsman Inspections Along East Point's Historic Streets): https://www.fhinspectionsatl.com/neighborhoods/east-point-jefferson-park-colonial-hills
+- Historic College Park, Golfview & Rugby-Princeton Corridor (College Park, Fulton County: Century-Old Bungalow, Acoustic Retrofit & Sewer Lateral Inspections): https://www.fhinspectionsatl.com/neighborhoods/college-park-historic-golfview-barrett
+- Virginia Park, Cofield Park & North Central Infill (Hapeville, Fulton County: Cottage, Brick Ranch & Modern Townhome Roof-Deck Inspections in Hapeville): https://www.fhinspectionsatl.com/neighborhoods/hapeville-virginia-park-cofield-infill
+- Chamblee: Huntley Hills, Keswick Village & Sexton Woods (Chamblee, DeKalb County: Clear Eyes on 1960s Ranches and New Rail-Trail Townhomes): https://www.fhinspectionsatl.com/neighborhoods/chamblee-huntley-hills-keswick-sexton
+- Doraville: Northwoods, Oakcliff & Tilly Mill (Doraville, DeKalb County: Practical Reviews for Flat Roofs, Slabs, and 1960s Wiring): https://www.fhinspectionsatl.com/neighborhoods/doraville-northwoods-oakcliff-tilly-mill
+- Avondale Estates: Tudor Village & Kensington (Avondale Estates, DeKalb County: Careful Walkthroughs for Tudor Revival Homes and Lake Lots): https://www.fhinspectionsatl.com/neighborhoods/avondale-estates-tudor-village-kensington
+- Austell: Sweetwater Creek & Brookside (Austell, Cobb County: Straight Talk on Floodplain Drainage, Clay Soil, and Crawlspaces): https://www.fhinspectionsatl.com/neighborhoods/austell-sweetwater-creek-brookside
+- Suwanee: Town Center, Laurel Springs & River Slopes (Suwanee, Gwinnett County: Detailed Checks for Modern Cladding, Multi-Zone HVAC, and Radon): https://www.fhinspectionsatl.com/neighborhoods/suwanee-town-center-laurel-springs-river
+- Buford: Lake Lanier Shoreline & Tannery Row (Buford, Gwinnett County: Practical Field Checks From Buford Dam Coves to Main Street): https://www.fhinspectionsatl.com/neighborhoods/buford-lanier-islands-tannery-row
+- Norcross: Historic Rail District, Medlock Bridge & Amberfield (Norcross, Gwinnett County: Clear Assessments From Thrasher Park Cottages to Medlock Corridors): https://www.fhinspectionsatl.com/neighborhoods/norcross-historic-rail-medlock-amberfield
+- BridgeMill, Soleil Laurel Canyon, River Green & Hickory Flat (Canton, Cherokee County: Walkout Basement, Slab & Foothill Radon Checks Across Canton, GA): https://www.fhinspectionsatl.com/neighborhoods/canton-bridgemill-soleil-river-green
+- Ash Street, Jonesboro Road & Fort Gillem Corridor (Forest Park, Clayton County: Mid-Century Panel, Pipe & Crawlspace Inspections in Forest Park, GA): https://www.fhinspectionsatl.com/neighborhoods/forest-park-fort-gillem-ash-street
+- Lake Harbin, Reynolds Nature Preserve & Clayton State (Morrow, Clayton County: Sewer Root, Lakeshore Humidity & Rental-Wear Checks in Morrow, GA): https://www.fhinspectionsatl.com/neighborhoods/morrow-lake-harbin-reynolds-corridor
+- Eagle's Brooke Corridor, Flippen Road & Panola Area (Stockbridge, Henry County: Slab Settling, Roof Aging & Granite Radon Checks in Stockbridge, GA): https://www.fhinspectionsatl.com/neighborhoods/stockbridge-eagles-brooke-flippen-panola
+- Indian Creek, Bill Gardner Parkway & Tanger Corridor (Locust Grove, Henry County: Pre-Drywall, Final Punch-List & 11-Month Checks in Locust Grove, GA): https://www.fhinspectionsatl.com/neighborhoods/locust-grove-indian-creek-tanger-corridor
+- Crystal Lake, Lower Woolsey & East Main Rail District (Hampton, Henry County: Crawlspace Drainage, HVAC Balance & Flashing Checks in Hampton, GA): https://www.fhinspectionsatl.com/neighborhoods/hampton-crystal-lake-historic-rail
+- Southampton, River Crest, Lake Kedron & Palmetto Road (Tyrone, Fayette County: Roofline, Chimney Cricket, Outbuilding & Septic-Lot Inspections in Tyrone, GA): https://www.fhinspectionsatl.com/neighborhoods/tyrone-southampton-lake-kedron-estates
 
 ## Social Media and Online Presence
 

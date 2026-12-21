@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import RelatedServiceAreas from '../../components/RelatedServiceAreas';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
+import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
 import { buildCityHousingProfile, buildCityGuideFaqs } from '../../../lib/pseoLocalSynthesis';
 import { buildSocialMeta } from '../../../lib/pseoMetadata';
 import { shouldIndexCityGuide } from '../../../lib/pseoIndexPolicy';
@@ -583,6 +584,14 @@ export default async function CityPage({ params }) {
                 priority
               />
             </div>
+          </div>
+
+          <div style={{ margin: '0 0 2.25rem', borderRadius: '12px', overflow: 'hidden' }}>
+            <FieldVisualProofStrip
+              locationLabel={`${cityName}, GA`}
+              countyName={county}
+              canonicalUrl={`${SITE_URL}/service-areas/${slug}`}
+            />
           </div>
 
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem', textAlign: 'center' }}>

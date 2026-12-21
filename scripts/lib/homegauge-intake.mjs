@@ -292,40 +292,48 @@ export async function pollReviewOptOutReplies(user, pass, queuedEmails = []) {
 /** Scan local HomeGauge Desktop Reports (`RIUploaded === "1"` + findings/photos) for ground-truth completion verification */
 export function scanLocalCompletedHr5Reports(hr5SinceIso = '2026-10-30T00:00:00.000Z', now = new Date()) {
   const byAddressKey = new Map(), completedJobs = [];
-  const reportsDir = path.join(os.homedir(), 'Documents', 'HomeGauge', 'Reports');
-  if (!fs.existsSync(reportsDir)) return { byAddressKey, completedJobs };
+  const reportRoots = [
+    path.join(os.homedir(), 'Documents', 'HomeGauge', 'Reports'),
+    path.join(os.homedir(), 'Documents', 'NACA-HomeGauge', 'Reports'),
+    path.join(os.homedir(), 'Documents', 'NACA-HomeGauge'),
+  ];
   const sinceMs = Date.parse(hr5SinceIso) || 0;
   const recentCutoffMs = now.getTime() - 45 * 86400000;
 
-  for (const folder of fs.readdirSync(reportsDir)) {
-    const fp = path.join(reportsDir, folder, 'report.hr5');
-    if (!fs.existsSync(fp)) continue;
-    let st;
-    try { st = fs.statSync(fp); } catch { continue; }
-    if (st.mtimeMs < recentCutoffMs) continue;
-    const xml = fs.readFileSync(fp, 'utf8');
-    const prop = (n) => (xml.match(new RegExp(`<prop\\s+name="${n}"[^>]*>([\\s\\S]*?)</prop>`, 'i'))?.[1] || '').trim();
-    const uploaded = prop('RIUploaded') === '1';
-    const hasContent = /<Pic|<Comment/i.test(xml);
-    const address = prop('RIAddress1');
-    const addrKey = normalizeAddressKey(address);
-    const name = `${prop('CFName1')} ${prop('CLName1')}`.trim();
-    const rawEmail = prop('CEmail').toLowerCase();
-    const email = (!IGNORED_EMAILS.has(rawEmail) && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(rawEmail)) ? rawEmail : '';
-    const phone = digits10(prop('CMobilePhone') || prop('CHomePhone'));
-    const city = prop('RICity');
-    const rawDate = prop('RIDate').replace(/\//g, '-');
-    const inspMs = rawDate && !isNaN(Date.parse(rawDate)) ? Date.parse(rawDate) : st.mtimeMs;
-    const svcRaw = (xml.match(/<SName>([\s\S]*?)<\/SName>/i)?.[1] || 'home inspection').trim().toLowerCase();
-    const isNewConstruction = /new construction|pre-drywall|predrywall|phase|11-month/i.test(svcRaw);
-    const rec = {
-      reportId: folder, name, email, phone, address, city, service: svcRaw, isNewConstruction,
-      uploaded, hasContent, completionVerified: uploaded && hasContent,
-      reportUploadedAt: st.mtime.toISOString(), completedAt: new Date(inspMs).toISOString(), source: 'homegauge_hr5'
-    };
-    if (addrKey) byAddressKey.set(addrKey, rec);
-    if (uploaded && hasContent && inspMs >= sinceMs && inspMs <= now.getTime() + 5 * 60000 && name && (email || phone)) {
-      completedJobs.push(rec);
+  for (const reportsDir of reportRoots) {
+    if (!fs.existsSync(reportsDir)) continue;
+    for (const folder of fs.readdirSync(reportsDir)) {
+      const fp = path.join(reportsDir, folder, 'report.hr5');
+      if (!fs.existsSync(fp)) continue;
+      let st;
+      try { st = fs.statSync(fp); } catch { continue; }
+      if (st.mtimeMs < recentCutoffMs) continue;
+      const xml = fs.readFileSync(fp, 'utf8');
+      const prop = (n) => (xml.match(new RegExp(`<prop\\s+name="${n}"[^>]*>([\\s\\S]*?)</prop>`, 'i'))?.[1] || '').trim();
+      const uploaded = prop('RIUploaded') === '1';
+      const hasContent = /<Pic|<Comment/i.test(xml);
+      const address = prop('RIAddress1');
+      const addrKey = normalizeAddressKey(address);
+      const name = `${prop('CFName1')} ${prop('CLName1')}`.trim();
+      const rawEmail = prop('CEmail').toLowerCase();
+      const email = (!IGNORED_EMAILS.has(rawEmail) && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(rawEmail)) ? rawEmail : '';
+      const phone = digits10(prop('CMobilePhone') || prop('CHomePhone'));
+      const city = prop('RICity');
+      const rawDate = prop('RIDate').replace(/\//g, '-');
+      const inspMs = rawDate && !isNaN(Date.parse(rawDate)) ? Date.parse(rawDate) : st.mtimeMs;
+      const svcRaw = (xml.match(/<SName>([\s\S]*?)<\/SName>/i)?.[1] || 'home inspection').trim().toLowerCase();
+      const isNewConstruction = /new construction|pre-drywall|predrywall|phase|11-month/i.test(svcRaw);
+      const rec = {
+        reportId: folder, name, email, phone, address, city, service: svcRaw, isNewConstruction,
+        uploaded, hasContent, completionVerified: uploaded && hasContent,
+        reportUploadedAt: st.mtime.toISOString(), completedAt: new Date(inspMs).toISOString(), source: reportsDir.includes('NACA') ? 'naca_homegauge_hr5' : 'homegauge_hr5'
+      };
+      if (addrKey && !byAddressKey.has(addrKey)) byAddressKey.set(addrKey, rec);
+      if (uploaded && hasContent && inspMs >= sinceMs && inspMs <= now.getTime() + 5 * 60000 && name && (email || phone)) {
+        if (!completedJobs.some((x) => (addrKey && normalizeAddressKey(x.address) === addrKey) || x.reportId === folder)) {
+          completedJobs.push(rec);
+        }
+      }
     }
   }
   return { byAddressKey, completedJobs };

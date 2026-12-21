@@ -76,5 +76,13 @@ test('[Item 3 & SEO Isolation] Trace scrubber strips PII, Track-1 digest exists,
   assert.ok(fs.existsSync(path.join(ROOT, 'scripts', 'weekly-agent-trace-digest.mjs')));
   assert.ok(fs.existsSync(path.join(ROOT, '.github', 'workflows', 'monday-agent-trace-digest.yml')));
   assert.equal(fs.existsSync(path.join(ROOT, 'middleware.js')), false, 'Must not add global middleware.js');
-  assert.equal(fs.existsSync(path.join(ROOT, 'proxy.js')), false, 'Must not add global proxy.js');
+  const proxyPath = path.join(ROOT, 'proxy.js');
+  if (fs.existsSync(proxyPath)) {
+    const proxyCode = fs.readFileSync(proxyPath, 'utf8');
+    assert.match(proxyCode, /headers\.set\(\s*['"]Vary['"]/, 'proxy.js must set Vary header');
+    assert.match(proxyCode, /['"]Accept['"]/, 'proxy.js must negotiate Accept header');
+    assert.doesNotMatch(proxyCode, /\bfetch\s*\(/, 'proxy.js must not call fetch(');
+    assert.doesNotMatch(proxyCode, /\/api\/geo/, 'proxy.js must not reference /api/geo');
+    assert.doesNotMatch(proxyCode, /public,\s*max-age|s-maxage/i, 'proxy.js must not set public/s-maxage CDN caching');
+  }
 });

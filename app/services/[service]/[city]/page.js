@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import RelatedServiceAreas from '../../../components/RelatedServiceAreas';
 import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
+import FieldVisualProofStrip from '../../../components/FieldVisualProofStrip';
 import { buildServiceCitySeoMeta, buildServiceCityOfferSchema, buildSocialMeta } from '../../../../lib/pseoMetadata';
 import { buildServiceCitySynthesis } from '../../../../lib/pseoLocalSynthesis';
 import { shouldIndexServiceCity } from '../../../../lib/pseoIndexPolicy';
@@ -1428,6 +1429,12 @@ export default async function ServiceCityPage({ params }) {
         </div>
       </section>
 
+      <FieldVisualProofStrip
+        locationLabel={`${cityName}, GA`}
+        countyName={county}
+        canonicalUrl={canonicalUrl}
+      />
+
       {/* ── SIBLING SERVICES, DIAGNOSTIC GUIDES & NEARBY COMMUNITIES ── */}
       <section className="section bg-gray-light" style={{ borderTop: '1px solid var(--color-gray-mid)' }}>
         <div className="container" style={{ maxWidth: '940px' }}>
@@ -1443,16 +1450,22 @@ export default async function ServiceCityPage({ params }) {
               ))}
             </div>
             <div style={{ display: 'flex', gap: '0.65rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              {normalizedService === 'termite-inspection' && (
+              {normalizedService === 'termite-inspection' ? (
                 <Link href="/services/termite-inspection" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
                   Georgia Wood Destroying Organism (WDO) &amp; Termite Inspection Hub &rarr;
                 </Link>
-              )}
-              {normalizedService === 'commercial-property-inspection' && (
+              ) : normalizedService === 'commercial-property-inspection' ? (
                 <Link href="/services/commercial-property-inspection" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
                   Georgia Commercial Property Inspection Hub &rarr;
                 </Link>
+              ) : (
+                <Link href={`/services/${normalizedService}`} className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
+                  Georgia {serviceName} Hub &amp; Pricing &rarr;
+                </Link>
               )}
+              <Link href="/samples" className="btn btn-outline" style={{ fontSize: '0.85rem', background: 'white', borderColor: 'var(--color-gold)', color: '#0f172a' }}>
+                4 Real Sample Reports &rarr;
+              </Link>
               <Link href={`/service-areas/${resolvedParams.city}`} className="btn btn-outline" style={{ fontSize: '0.85rem', background: 'white', borderColor: 'var(--color-red)', color: 'var(--color-red)' }}>
                 {cityName} Local Guide
               </Link>

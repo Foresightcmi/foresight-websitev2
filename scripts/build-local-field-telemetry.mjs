@@ -3,7 +3,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const REPORTS_DIR = 'C:\\Users\\fores\\Documents\\HomeGauge\\Reports';
+const REPORT_SOURCES = [
+  { dir: 'C:\\Users\\fores\\Documents\\HomeGauge\\Reports', kind: 'homegauge_desktop' },
+  { dir: 'C:\\Users\\fores\\Documents\\NACA-HomeGauge\\Reports', kind: 'naca_reports' },
+  { dir: 'C:\\Users\\fores\\Documents\\NACA-HomeGauge', kind: 'naca_root' },
+  { dir: 'C:\\Users\\fores\\Documents\\Reports', kind: 'legacy_reports' },
+  { dir: 'C:\\Users\\fores\\OneDrive\\Home Inspection Reports', kind: 'onedrive_archive' },
+];
 const CITIES_PATH = path.join(ROOT, 'data', 'cities.json');
 const COUNTIES_PATH = path.join(ROOT, 'data', 'counties-pseo.json');
 const OUT_PATH = path.join(ROOT, 'data', 'local-field-telemetry.json');
@@ -11,12 +17,12 @@ const OUT_PATH = path.join(ROOT, 'data', 'local-field-telemetry.json');
 const COUNTY_CORRIDORS = {
   Fulton: { highwayCorridors: 'I-75 / I-85 / I-285 / GA-400', primaryHousingEras: '1890s historic to modern infill', topSystemFocus: 'masonry piers, multi-zone HVAC, granite radon' },
   DeKalb: { highwayCorridors: 'I-285 / I-20 / I-85 / US-78', primaryHousingEras: '1920s bungalows to 1990s suburbs', topSystemFocus: 'clay sewer laterals, crawlspace moisture, granite radon' },
-  Gwinnett: { highwayCorridors: 'I-85 / I-985 / GA-316 / US-78', primaryHousingEras: '1980s–2020s subdivisions', topSystemFocus: 'polybutylene supply piping, EIFS moisture, new builds' },
+  Gwinnett: { highwayCorridors: 'I-85 / I-985 / GA-316 / US-78', primaryHousingEras: '1980s–2020s subdivisions', topSystemFocus: 'polybutylene supply piping, attic HVAC ducts, new builds' },
   Cobb: { highwayCorridors: 'I-75 / I-285 / I-575 / East-West Connector', primaryHousingEras: '1960s ranches to 2020s estates', topSystemFocus: 'red clay foundation deflection, basement seepage, radon' },
   Cherokee: { highwayCorridors: 'I-575 / GA-20 / GA-92', primaryHousingEras: '1990s–2020s foothill builds', topSystemFocus: 'steep-lot retaining drainage, crawlspace humidity, radon' },
   Forsyth: { highwayCorridors: 'GA-400 / GA-20 / Peachtree Pkwy', primaryHousingEras: '2000s–2020s custom & lake homes', topSystemFocus: 'multi-zone HVAC airflow, steep roof flashings, radon' },
   Henry: { highwayCorridors: 'I-75 / I-675 / US-23 / GA-155', primaryHousingEras: '1990s–2020s master-planned builds', topSystemFocus: 'post-tension slabs, attic truss bracing, sewer compaction' },
-  Fayette: { highwayCorridors: 'GA-74 / GA-54 / GA-85', primaryHousingEras: '1980s–2010s golf & acreage estates', topSystemFocus: 'stucco cladding moisture, septic transitions, multi-HVAC' },
+  Fayette: { highwayCorridors: 'GA-74 / GA-54 / GA-85', primaryHousingEras: '1980s–2010s golf & acreage estates', topSystemFocus: 'crawlspace drainage, septic transitions, multi-zone HVAC' },
   Clayton: { highwayCorridors: 'I-75 / I-285 / I-675 / US-19', primaryHousingEras: '1950s–1990s ranches & split-levels', topSystemFocus: 'legacy electrical panels, galvanized supply pipes, clay drains' },
   Douglas: { highwayCorridors: 'I-20 / GA-92 / Thornton Rd', primaryHousingEras: '1980s–2020s ridge subdivisions', topSystemFocus: 'hillside runoff, crawlspace vapor barriers, grounding' },
   Coweta: { highwayCorridors: 'I-85 / US-29 / GA-34', primaryHousingEras: '1900s historic to 2020s new builds', topSystemFocus: 'pier-and-beam movement, termite vectors, new framing' },
@@ -55,28 +61,77 @@ for (const c of cities) {
 
 const rawCityCounts = new Map();
 const rawCountyCounts = new Map();
-let totalCompleted = 0;
+const seenReports = new Set();
+let nacaPhotoSets = 0;
 
-if (fs.existsSync(REPORTS_DIR)) {
-  const dirs = fs.readdirSync(REPORTS_DIR, { withFileTypes: true }).filter((d) => d.isDirectory());
+const SKIP_DIRS = new Set(['templates', 'html5', 'spell', 'tmpthumbs', 'tmpthumbs2', 'attachments', 'autofill', 'copiedmedia', 'drawings', 'forms', 'hgclouddownloads', 'apk_scheduled_jobs']);
+
+for (const src of REPORT_SOURCES) {
+  if (!fs.existsSync(src.dir)) continue;
+  let dirs;
+  try {
+    dirs = fs.readdirSync(src.dir, { withFileTypes: true }).filter((d) => d.isDirectory());
+  } catch {
+    continue;
+  }
   for (const dir of dirs) {
-    const hr5 = path.join(REPORTS_DIR, dir.name, 'report.hr5');
-    if (!fs.existsSync(hr5)) continue;
-    const xml = fs.readFileSync(hr5, 'utf8');
-    const uploaded = /<prop\s+name=["']RIUploaded["'][^>]*>\s*1\s*<\/prop>/i.test(xml);
-    if (!uploaded) continue;
-    totalCompleted++;
-    const cityMatch = xml.match(/<prop\s+name=["']RICity["'][^>]*>\s*([^<]+?)\s*<\/prop>/i);
-    if (!cityMatch) continue;
-    const rawCity = cityMatch[1].replace(/\s+/g, ' ').replace(/,\s*GA$/i, '').trim().toLowerCase();
-    if (!rawCity) continue;
-    rawCityCounts.set(rawCity, (rawCityCounts.get(rawCity) || 0) + 1);
-    const parentCounty = cityToCounty.get(rawCity);
-    if (parentCounty) {
-      rawCountyCounts.set(parentCounty, (rawCountyCounts.get(parentCounty) || 0) + 1);
+    const lowName = dir.name.toLowerCase();
+    if (SKIP_DIRS.has(lowName) || lowName === 'reports' || lowName === '00000000' || lowName === '0') continue;
+    const subDir = path.join(src.dir, dir.name);
+    const hr5Path = path.join(subDir, 'report.hr5');
+    if (fs.existsSync(hr5Path)) {
+      let xml;
+      try {
+        // Avoid reading 0-byte placeholders; desktop/NACA/OneDrive hydrated files read cleanly.
+        const st = fs.statSync(hr5Path);
+        if (!st.isFile() || st.size < 2000) continue;
+        // Skip offline OneDrive cloud-only stubs (Windows DOS attribute check is handled safely via size/blocks fallback below).
+        if (src.kind === 'onedrive_archive' && st.blocks === 0 && st.size > 0) continue;
+        xml = fs.readFileSync(hr5Path, 'utf8');
+      } catch {
+        continue;
+      }
+      const uploaded = /<prop\s+name=["']RIUploaded["'][^>]*>\s*1\s*<\/prop>/i.test(xml);
+      const hasContent = /<Pic|<Comment|<InspectItem/i.test(xml);
+      const cityMatch = xml.match(/<prop\s+name=["']RICity["'][^>]*>\s*([^<]+?)\s*<\/prop>/i);
+      const addrMatch = xml.match(/<prop\s+name=["']RIAddress1["'][^>]*>\s*([^<]+?)\s*<\/prop>/i);
+      const rawCity = cityMatch ? cityMatch[1].replace(/\s+/g, ' ').replace(/,\s*GA$/i, '').trim().toLowerCase() : '';
+      const rawAddr = addrMatch ? addrMatch[1].toLowerCase().replace(/[^a-z0-9]+/g, '') : '';
+      const complete = uploaded || (src.kind !== 'homegauge_desktop' && hasContent && Boolean(rawCity));
+      if (!complete) continue;
+      const dedupKey = rawAddr && rawCity ? `addr:${rawAddr}:${rawCity}` : `dir:${dir.name.toLowerCase()}`;
+      if (seenReports.has(dedupKey)) continue;
+      seenReports.add(dedupKey);
+      if (!rawCity) continue;
+      rawCityCounts.set(rawCity, (rawCityCounts.get(rawCity) || 0) + 1);
+      const parentCounty = cityToCounty.get(rawCity);
+      if (parentCounty) {
+        rawCountyCounts.set(parentCounty, (rawCountyCounts.get(parentCounty) || 0) + 1);
+      }
+    } else if (src.kind === 'naca_root' || src.kind === 'naca_reports') {
+      // Count distinct populated NACA PhotoLocker/images directories (>= 5 local image files)
+      const candidates = [path.join(subDir, 'PhotoLocker'), path.join(subDir, 'images')];
+      for (const cp of candidates) {
+        if (!fs.existsSync(cp)) continue;
+        try {
+          const imgs = fs.readdirSync(cp).filter((fn) => /\.(jpe?g|png|webp)$/i.test(fn));
+          if (imgs.length >= 5) {
+            const key = `naca:${dir.name.toLowerCase()}`;
+            if (!seenReports.has(key)) {
+              seenReports.add(key);
+              nacaPhotoSets++;
+            }
+            break;
+          }
+        } catch {
+          continue;
+        }
+      }
     }
   }
 }
+
+const totalCompleted = seenReports.size;
 
 const cityCounts = {};
 for (const [rawCity, count] of rawCityCounts.entries()) {
@@ -101,10 +156,11 @@ for (const c of counties) {
 const payload = {
   generatedYear: 2026,
   totalCompletedInspections: totalCompleted,
+  nacaPopulatedFolders: nacaPhotoSets,
   distinctCitiesInspected: rawCityCounts.size,
   countyCorridors,
   cityCounts,
 };
 
 fs.writeFileSync(OUT_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
-console.log(`✅ Wrote local-field-telemetry.json: ${totalCompleted} uploaded reports across ${rawCityCounts.size} cities (${Object.keys(cityCounts).length} target cities >= 3).`);
+console.log(`✅ Wrote local-field-telemetry.json: ${totalCompleted} deduplicated completed reports (incl. ${nacaPhotoSets} NACA photo sets) across ${rawCityCounts.size} cities (${Object.keys(cityCounts).length} target cities >= 3).`);
