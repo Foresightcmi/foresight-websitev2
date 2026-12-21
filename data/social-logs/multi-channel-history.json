@@ -460,5 +460,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/snellville"
+  },
+  {
+    "postId": 22,
+    "title": "Acworth, GA Home Inspections — Two Certified Inspectors on Every Home",
+    "publishedAt": "2026-12-21T23:11:47.522Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/services/buyer-inspection/acworth"
   }
 ]
