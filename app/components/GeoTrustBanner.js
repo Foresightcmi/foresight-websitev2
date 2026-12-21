@@ -4,8 +4,8 @@ import GeoCityClientUpdater from './GeoCityClientUpdater';
 export default function GeoTrustBanner() {
   return (
     <div
-      role="banner"
-      aria-label="Executive Announcement and Direct Dispatch Bar"
+      role="region"
+      aria-label="Metro Atlanta Service Area Notice"
       className="geo-trust-banner"
       style={{
         background: '#0B1120',

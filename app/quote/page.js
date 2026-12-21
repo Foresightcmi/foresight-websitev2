@@ -110,6 +110,8 @@ export default function QuotePage() {
           </p>
         </div>
       </section>
+      <details className="quote-details-accordion">
+        <summary>View Full Square-Footage Fee Schedule &amp; Add-On Table</summary>
       <section style={{ background: '#0F172A', color: '#F8FAFC', padding: '3rem 1.5rem 3.5rem' }}>
         <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.25rem' }}>
@@ -161,6 +163,7 @@ export default function QuotePage() {
           </div>
         </div>
       </section>
+      </details>
     </>
   );
 }

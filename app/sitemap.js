@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { shouldIndexServiceCity, shouldIndexCityGuide } from '../lib/pseoIndexPolicy';
 
 export default async function sitemap() {
   const CITIES_FILE = path.join(process.cwd(), 'data', 'cities.json');
@@ -130,6 +131,7 @@ export default async function sitemap() {
       for (const city of cities) {
         const slug = city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
         const lastMod = normalizeIsoDate(city['Last Refreshed']) || cityCensusMod;
+        if (!shouldIndexCityGuide(slug)) continue;
           
         routes.push({
           url: `${baseUrl}/service-areas/${slug}`,
@@ -172,6 +174,7 @@ export default async function sitemap() {
       for (const service of services) {
         for (const city of cities) {
           const citySlug = city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          if (!shouldIndexServiceCity(service.slug, citySlug)) continue;
           const lastMod = [normalizeIsoDate(city['Last Refreshed']), cityCensusMod].filter(Boolean).sort().at(-1) || now;
           routes.push({
             url: `${baseUrl}/services/${service.slug}/${citySlug}`,

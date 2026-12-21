@@ -639,10 +639,12 @@ export default function QuoteClient({ showValueComparison = true }) {
                   background: addons.repairEstimates ? 'rgba(212, 175, 55, 0.14)' : '#F8FAFC',
                   border: addons.repairEstimates ? '1.5px solid #D4AF37' : '1px solid #CBD5E1',
                   borderRadius: '8px',
-                  padding: '12px'
+                  padding: '12px',
+                  minHeight: '48px',
+                  cursor: 'pointer'
                 }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.repairEstimates} 
                     onChange={() => handleAddonToggle('repairEstimates')} 
                   />
@@ -656,9 +658,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.airQuality} 
                     onChange={() => handleAddonToggle('airQuality')} 
                   />
@@ -668,9 +670,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.lowFlow} 
                     onChange={() => handleAddonToggle('lowFlow')} 
                   />
@@ -680,9 +682,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.radon} 
                     onChange={() => handleAddonToggle('radon')} 
                   />
@@ -692,9 +694,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.sewer} 
                     onChange={() => handleAddonToggle('sewer')} 
                   />
@@ -704,9 +706,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.pool} 
                     onChange={() => handleAddonToggle('pool')} 
                   />
@@ -716,9 +718,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.termite} 
                     onChange={() => handleAddonToggle('termite')} 
                   />
@@ -730,9 +732,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.detachedBuilding} 
                     onChange={() => handleAddonToggle('detachedBuilding')} 
                   />
@@ -742,9 +744,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </div>
                 </label>
 
-                <label className="checkbox-container">
+                <label className="checkbox-container" style={{ minHeight: '48px', alignItems: 'center', cursor: 'pointer' }}>
                   <input 
-                    type="checkbox" 
+                    type="checkbox" className="quote-checkbox-input" style={{ width: '22px', height: '22px', accentColor: 'var(--color-gold)', flexShrink: 0 }} 
                     checked={addons.buildfax} 
                     onChange={() => handleAddonToggle('buildfax')} 
                   />
@@ -1606,7 +1608,7 @@ export default function QuoteClient({ showValueComparison = true }) {
       }
     ` }} />
 
-    {showValueComparison && <ValueComparison />}
+    {showValueComparison && (<details className="quote-details-accordion"><summary>Compare Foresight vs. Solo Inspectors ($35,000 Protection Breakdown)</summary><ValueComparison /></details>)}
     </>
   );
 }

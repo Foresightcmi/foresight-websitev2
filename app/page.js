@@ -203,7 +203,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-description">
-            Buying a home in Metro Atlanta is a big decision, and Georgia&apos;s 5-to-10 day due diligence window moves fast. Led by Certified Master Inspector® Christopher Boykin, we send two certified inspectors to every home across 20 counties. Every visit includes calibrated infrared thermal scans, 4K aerial roof photos, and up to $35,000 in warranty protection.
+            Two certified inspectors on every home, led by Certified Master Inspector® Christopher Boykin. Thermal scans, 4K aerial roof photos, and up to $35,000 in protection come with every full inspection.
           </p>
 
           <div className="hero-cta-group">
@@ -478,164 +478,66 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── QUICK NAVIGATION FOR BUYERS & AGENTS ── */}
-      <section className="section bg-white hp-intent-sec">
+      {/* ── START HERE: INCLUDED BENEFITS + FREE TOOLS (merged) ── */}
+      <section className="section bg-white hp-intent-sec" style={{ padding: '3rem 0' }}>
         <div className="container">
           <div className="hp-intent-header">
             <span className="badge hp-intent-badge">Start Here</span>
-            <h2 className="hp-intent-h2">What Brings You Here Today?</h2>
-            <p className="hp-intent-lead">
-              Pick where you&apos;d like to start. Whether you spotted a red flag at a showing, want to check Christopher Boykin&apos;s credentials, or need to estimate repair costs, you&apos;ll find plain answers here.
-            </p>
-          </div>
-
-          <div className="hp-intent-grid-4">
-            <Link prefetch={false} href="/homebuyer-red-flags" className="card hp-intent-card hp-intent-card-red">
-              <div>
-                <span className="hp-intent-kicker hp-intent-kicker-red">Spotted a Warning Sign?</span>
-                <h3 className="hp-intent-h3">Homebuyer Red Flags &amp; Warning Signs</h3>
-                <p className="hp-intent-p">
-                  Smell musty air in a crawlspace, or spot brick cracks or an old breaker box? See what they mean in plain English.
-                </p>
-              </div>
-              <span className="hp-intent-cta hp-intent-cta-red">Check Common Red Flags →</span>
-            </Link>
-
-            <Link prefetch={false} href="/about/christopher-boykin" className="card hp-intent-card">
-              <div>
-                <span className="hp-intent-kicker hp-intent-kicker-amber">Meet Your Lead Inspector</span>
-                <h3 className="hp-intent-h3">Meet Christopher Boykin, CMI &amp; Our Two-Inspector Team</h3>
-                <p className="hp-intent-p">
-                  Check CMI #MICB-1082 &amp; InterNACHI #NACHI18051119 credentials and see how two certified inspectors cover every home.
-                </p>
-              </div>
-              <span className="hp-intent-cta">View CMI Profile &amp; CV →</span>
-            </Link>
-
-            <Link prefetch={false} href="/repair-credit-calculator" className="card hp-intent-card">
-              <div>
-                <span className="hp-intent-kicker hp-intent-kicker-amber">Due Diligence ROI</span>
-                <h3 className="hp-intent-h3">Estimate Seller Repair Credits</h3>
-                <p className="hp-intent-p">
-                  Compare $1,250–$14,200+ in typical Metro Atlanta repair costs on a Georgia Repair Amendment against a From $345 inspection.
-                </p>
-              </div>
-              <span className="hp-intent-cta">Open Credit Calculator →</span>
-            </Link>
-
-            <Link prefetch={false} href="/services/buyer-inspection" className="card bg-dark hp-intent-card hp-intent-card-dark">
-              <div>
-                <span className="hp-intent-kicker hp-intent-kicker-gold">Book Your Team</span>
-                <h3 className="hp-intent-h3 hp-intent-h3-white">Buyer Inspections From $345</h3>
-                <p className="hp-intent-p hp-intent-p-dark">
-                  Condos from $295, Pre-Drywall from $275, New Construction from $345. Free thermal, 4K aerial scans &amp; $35,000 protection.
-                </p>
-              </div>
-              <span className="hp-intent-cta hp-intent-cta-gold">Explore Buyer Inspections →</span>
-            </Link>
-          </div>
-
-          <div className="hp-intent-grid-3">
-            <Link prefetch={false} href="/homeowner-care" className="card hp-intent-card-sm">
-              <div>
-                <span className="hp-intent-kicker hp-intent-kicker-red">Already Closed?</span>
-                <h3 className="hp-intent-h3-sm">Post-Closing Homeowner Care &amp; 11-Month Warranty Hub</h3>
-                <p className="hp-intent-p-sm">
-                  4-season Atlanta maintenance checklists, $35,000 protection guide, free utility concierge &amp; 11-Month checks (From $345).
-                </p>
-              </div>
-              <span className="hp-intent-cta hp-intent-cta-sm hp-intent-cta-red">Open Homeowner Care Hub →</span>
-            </Link>
-
-            <Link prefetch={false} href="/service-areas" className="card hp-intent-card-sm">
-              <div>
-                <span className="hp-intent-kicker">Regional Coverage</span>
-                <h3 className="hp-intent-h3-sm">87 Metro Atlanta Cities</h3>
-                <p className="hp-intent-p-sm">
-                  Local soil, EPA Zone 1 granite radon, and municipal compliance guides across 20 Metro Atlanta counties.
-                </p>
-              </div>
-              <span className="hp-intent-cta hp-intent-cta-sm">Browse All 87 Cities →</span>
-            </Link>
-
-            <Link prefetch={false} href="/neighborhoods" className="card hp-intent-card-sm">
-              <div>
-                <span className="hp-intent-kicker">Hyper-Local Subdivisions</span>
-                <h3 className="hp-intent-h3-sm">22 Neighborhood Clusters</h3>
-                <p className="hp-intent-p-sm">
-                  Construction-era guides from Intown Victorians and Arabia Mountain to Snellville, Sandy Springs &amp; Johns Creek.
-                </p>
-              </div>
-              <span className="hp-intent-cta hp-intent-cta-sm">Explore 22 Neighborhoods →</span>
-            </Link>
+            <h2 className="hp-intent-h2">What&apos;s Included, and What&apos;s Free</h2>
           </div>
 
           <div className="hp-spot-grid">
             <div className="hp-spot-dark">
               <div>
-                <span className="badge hp-spot-badge-dark">
-                  $0 Extra Charge &bull; Included on Every Full Inspection
-                </span>
-                <h3 className="hp-spot-h3 hp-spot-h3-white">6 Free Included Inspection Benefits</h3>
+                <span className="badge hp-spot-badge-dark">$0 Extra Charge &bull; On Every Full Inspection</span>
+                <h3 className="hp-spot-h3 hp-spot-h3-white">6 Included Inspection Benefits &mdash; $0 Extra</h3>
                 <p className="hp-spot-p-dark">
-                  Single-family &amp; townhome inspections start From $345 (Condos From $295, Pre-Drywall From $275, Final New Construction From $345). You won&apos;t see surprise upcharges for core tools:
+                  Single-family and townhome inspections start From $345 (Condos From $295, Pre-Drywall From $275). No upcharge for the core tools:
                 </p>
                 <ul className="hp-spot-list">
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
-                    <div><strong>2nd Certified Inspector ($0 Extra):</strong> Parallel structural and mechanical coverage on every home with zero solo-inspector fatigue.</div>
+                    <div><strong>2nd Certified Inspector:</strong> Parallel structural and mechanical coverage on every home.</div>
                   </li>
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
-                    <div><strong>Free Calibrated Infrared Thermal Scan:</strong> Non-invasive moisture, insulation void, and electrical breaker hot-spot detection.</div>
+                    <div><strong>Calibrated Infrared Thermal Scan:</strong> Finds moisture, insulation voids, and breaker hot spots.</div>
                   </li>
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
-                    <div><strong>Free 4K Aerial Roof Scan:</strong> High-definition shingle, chimney, flashing, and valley inspection on steep or high roofs.</div>
+                    <div><strong>4K Aerial Roof Scan:</strong> Shingles, chimney, flashing, and valleys on steep or high roofs.</div>
                   </li>
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
-                    <div><strong>Free $35,000 Combined Protection ($0 Deductible):</strong> $10,000 Elite Master Warranty plus InterNACHI&apos;s $25,000 Honor Guarantee.</div>
+                    <div><strong>$35,000 Combined Protection ($0 Deductible):</strong> $10,000 Elite Master Warranty plus InterNACHI&apos;s $25,000 Honor Guarantee.</div>
                   </li>
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
                     <div>
-                      <strong>Free $150-Value Utilities Plus Concierge:</strong> Fast power, gas, water, fiber internet &amp; security setup via{' '}
-                      <Link prefetch={false} href="/free-utility-setup" className="hp-spot-link-gold">
-                        Utilities Plus Setup →
-                      </Link>
+                      <strong>$150-Value Utilities Plus Concierge:</strong> Power, gas, water, internet, and security setup.{' '}
+                      <Link prefetch={false} href="/free-utility-setup" className="hp-spot-link-gold">Utilities Plus Setup →</Link>
                     </div>
                   </li>
                   <li className="hp-spot-li">
                     <span className="hp-spot-check">✓</span>
-                    <div><strong>Free Digital Repair Request List Builder:</strong> Same-day interactive digital report with 1-click Georgia Repair List exporting.</div>
+                    <div><strong>Digital Repair Request List Builder:</strong> Same-day report with one-click Georgia repair list export.</div>
                   </li>
                 </ul>
               </div>
               <div className="hp-spot-actions">
-                <Link prefetch={false} href="/quote" className="btn btn-gold hp-spot-btn">
-                  Calculate Instant Price →
-                </Link>
-                <Link prefetch={false} href="/free-utility-setup" className="btn btn-outline-light hp-spot-btn">
-                  Free Utility Setup →
-                </Link>
+                <Link prefetch={false} href="/quote" className="btn btn-gold hp-spot-btn">Calculate Instant Price →</Link>
               </div>
             </div>
 
             <div className="hp-spot-light">
               <div>
-                <span className="badge hp-intent-badge">
-                  100% Free Self-Serve Buyer &amp; Realtor Tools
-                </span>
-                <h3 className="hp-spot-h3">5 Free Metro Atlanta Self-Serve Tools</h3>
-                <p className="hp-spot-p-light">
-                  Use our Metro Atlanta calculators and comparison guides anytime, with no signup or fee required:
-                </p>
+                <span className="badge hp-intent-badge">100% Free, No Signup</span>
+                <h3 className="hp-spot-h3">5 Free Metro Atlanta Buyer &amp; Agent Tools</h3>
                 <div className="hp-tools-stack">
                   <Link prefetch={false} href="/homebuyer-red-flags" className="hp-tool-row">
                     <div>
                       <strong className="hp-tool-title">1. Homebuyer Red Flags &amp; Warning Signs</strong>
-                      <span className="hp-tool-sub">See what musty odors, cracks, and old panels actually mean</span>
+                      <span className="hp-tool-sub">What musty odors, cracks, and old panels actually mean</span>
                     </div>
                     <span className="hp-tool-open">Open →</span>
                   </Link>
@@ -649,21 +551,21 @@ export default function Home() {
                   <Link prefetch={false} href="/risk-scanner" className="hp-tool-row">
                     <div>
                       <strong className="hp-tool-title">3. Georgia Property Risk &amp; Age Scanner</strong>
-                      <span className="hp-tool-sub">Check polybutylene, aluminum wiring, EPA Zone 1 radon &amp; clay risk</span>
+                      <span className="hp-tool-sub">Polybutylene, aluminum wiring, radon, and clay risk</span>
                     </div>
                     <span className="hp-tool-open">Open →</span>
                   </Link>
                   <Link prefetch={false} href="/list-of-3" className="hp-tool-row">
                     <div>
                       <strong className="hp-tool-title">4. Realtor List-of-3 Inspector Comparator</strong>
-                      <span className="hp-tool-sub">Compare 3 Atlanta inspectors in 60 seconds side by side</span>
+                      <span className="hp-tool-sub">Compare 3 Atlanta inspectors side by side in 60 seconds</span>
                     </div>
                     <span className="hp-tool-open">Open →</span>
                   </Link>
                   <Link prefetch={false} href="/homeowner-care" className="hp-tool-row">
                     <div>
-                      <strong className="hp-tool-title">5. Post-Closing Homeowner Care &amp; Warranty Hub</strong>
-                      <span className="hp-tool-sub">4-season checklists, warranty activation &amp; 11-Month checks (From $345)</span>
+                      <strong className="hp-tool-title">5. Post-Closing Homeowner Care</strong>
+                      <span className="hp-tool-sub">4-season checklists, warranty activation, 11-Month checks (From $345)</span>
                     </div>
                     <span className="hp-tool-open">Open →</span>
                   </Link>
@@ -673,6 +575,12 @@ export default function Home() {
                 In-house add-ons: Mold ($295), DeKalb Low-Flow ($75), Repair Estimates ($85). Radon starts From $175 by distance; Sewer Scope, Pool, and Termite/WDO are quoted at (678) 480-2110. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #.
               </div>
             </div>
+          </div>
+
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'center', marginTop: '1.5rem' }}>
+            <Link prefetch={false} href="/services/buyer-inspection" className="btn btn-gold" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>Buyer Inspections From $345 →</Link>
+            <Link prefetch={false} href="/service-areas" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>87 Metro Atlanta Cities →</Link>
+            <Link prefetch={false} href="/neighborhoods" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>58 Neighborhood Clusters →</Link>
           </div>
         </div>
       </section>
@@ -743,25 +651,25 @@ export default function Home() {
           <div className="hp-tier-est">
             <div className="hp-tier-est-body">
               <div className="hp-tier-est-pill">
-                <span>Optional Due Diligence Service &bull; Call (678) 480-2110 for Quote</span>
+                <span>Optional Due Diligence Service &bull; $85 bundled / $125 standalone</span>
               </div>
               <h3 className="hp-tier-est-h3">
-                Itemized Contractor Repair Cost Estimates &amp; Amendment Exhibits (Call (678) 480-2110 for Quote)
+                Itemized Contractor Repair Cost Estimates &amp; Amendment Exhibits ($85 bundled / $125 standalone)
               </h3>
               <p className="hp-tier-est-p">
-                Standard Georgia home inspections follow InterNACHI Standards of Practice, so inspectors report defects rather than repair prices by default. If you want real numbers for your Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong>. It&apos;s calibrated with regional contractor cost data ($95–$165/hr local trade labor and materials).
+                Standard Georgia home inspections follow InterNACHI Standards of Practice, so inspectors report defects rather than repair prices by default. If you want real numbers for your Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate ($85 bundled / $125 standalone)</strong>. It&apos;s calibrated with regional contractor cost data ($95–$165/hr local trade labor and materials).
               </p>
               <div className="hp-tier-est-meta">
                 <span className="hp-tier-est-item"><span className="tvc-gold">✓</span> Ready-to-paste Georgia repair amendment language</span>
-                <span className="hp-tier-est-item"><span className="tvc-gold">✓</span> Optional add-on to any Foresight inspection (Call (678) 480-2110 for Quote)</span>
-                <span className="hp-tier-est-item"><span className="tvc-gold">✓</span> Available as a standalone evaluation for outside reports (Call (678) 480-2110 for Quote)</span>
+                <span className="hp-tier-est-item"><span className="tvc-gold">✓</span> Optional add-on to any Foresight inspection ($85 with any Foresight inspection)</span>
+                <span className="hp-tier-est-item"><span className="tvc-gold">✓</span> Available as a standalone evaluation for outside reports ($125 standalone)</span>
               </div>
             </div>
 
             <div className="hp-tier-est-cta">
-              <a href="tel:678-480-2110" className="btn btn-gold hp-tier-est-tel">
-                Call (678) 480-2110 for Quote →
-              </a>
+              <Link prefetch={false} href="/quote?estimates=true" className="btn btn-gold hp-tier-est-tel">
+                Add to Instant Quote ($85) →
+              </Link>
               <Link prefetch={false} href="/repair-credit-calculator" className="btn btn-outline-light hp-tier-est-calc">
                 Try Repair Credit Tool →
               </Link>
@@ -967,7 +875,7 @@ export default function Home() {
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0' }}>We go beyond the basic checklist so you get the full picture before you buy.</p>
           </div>
 
-          <figure style={{ margin: '0 auto 2.5rem', maxWidth: '920px', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-lg)', padding: '0.85rem', boxShadow: 'var(--shadow-md)' }}>
+          <figure style={{ margin: '0 auto', maxWidth: '920px', background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-lg)', padding: '0.85rem', boxShadow: 'var(--shadow-md)' }}>
             <Image
               src="/images/foresight-two-inspector-team-atlanta-ga.webp"
               alt="Lead Certified Master Inspector Christopher Boykin and Foresight Home Inspections diverse two-inspector team in Metro Atlanta, GA"
@@ -981,21 +889,6 @@ export default function Home() {
               <strong>Meet the Foresight Team:</strong> Led by Christopher Boykin (CMI #MICB-1082), we send two certified inspectors on 100% of Metro Atlanta home inspections.
             </figcaption>
           </figure>
-          
-          <div className="grid grid-3">
-            <div className="card card-premium">
-              <h3 style={{ marginBottom: '1rem', color: 'var(--color-red)' }}>Two-Inspector Team</h3>
-              <p>In Atlanta&apos;s fast market, your 5-to-10 day due diligence window disappears quickly. Our two-inspector team splits structural and mechanical checks so neither inspector gets tired. You&apos;ll get your digital report within 24 hours with clear proof for repair talks.</p>
-            </div>
-            <div className="card">
-              <h3 style={{ marginBottom: '1rem' }}>Thermal &amp; Aerial Included</h3>
-              <p>We include thermal cameras, 4K aerial roof photos, and digital moisture meters on every full inspection to catch hidden issues.</p>
-            </div>
-            <div className="card">
-              <h3 style={{ marginBottom: '1rem' }}>Clear, Easy-to-Read Reports</h3>
-              <p>Get a clear digital report with photos and video within 24 hours of your inspection.</p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -1003,9 +896,9 @@ export default function Home() {
       {/* ═══════════════════════════════════════════════════════════════
           EXCLUSIVE PERKS: SUPRA & UTILITIES CONCIERGE
       ═══════════════════════════════════════════════════════════════ */}
-      <section className="section bg-white" style={{ borderBottom: '1px solid var(--color-gray-mid)' }}>
+      <section className="section bg-white" style={{ padding: '3rem 0', borderBottom: '1px solid var(--color-gray-mid)' }}>
         <div className="container">
-          <div className="section-title text-center" style={{ marginBottom: '3.5rem' }}>
+          <div className="section-title text-center" style={{ marginBottom: '2rem' }}>
             <span className="badge" style={{ marginBottom: '1rem' }}>Foresight Partnerships & Perks</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>Exclusive Benefits for Buyers & Realtors</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
@@ -1013,8 +906,8 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-2" style={{ gap: '2.5rem' }}>
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start', borderTop: '4px solid var(--color-red)', padding: '2.5rem' }}>
+          <div className="grid grid-2" style={{ gap: '1.5rem' }}>
+            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start', borderTop: '4px solid var(--color-red)', padding: '1.5rem' }}>
               <div style={{ width: '64px', height: '64px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(211, 47, 47, 0.08)', border: '1px solid rgba(211, 47, 47, 0.2)', borderRadius: '12px', flexShrink: 0, color: 'var(--color-red)' }}>
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
               </div>
@@ -1026,7 +919,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start', borderTop: '4px solid var(--color-red)', padding: '2.5rem' }}>
+            <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start', borderTop: '4px solid var(--color-red)', padding: '1.5rem' }}>
               <div style={{ width: '64px', height: '64px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(211, 47, 47, 0.08)', border: '1px solid rgba(211, 47, 47, 0.2)', borderRadius: '12px', flexShrink: 0, color: 'var(--color-red)' }}>
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               </div>
@@ -1097,8 +990,8 @@ export default function Home() {
             <div className="hp-war-p2-c">
               <Image src="/images/internachi_honor_guarantee_badge.webp" alt="InterNACHI $25,000 Honor Guarantee" width={360} height={199} sizes="(max-width: 640px) 280px, 360px" loading="lazy" className="hp-war-p2-img" />
               <div className="hp-war-p2-btn-wrap">
-                <a href="https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873" target="_blank" rel="noopener noreferrer" className="btn btn-gold hp-war-p2-btn">
-                  Find Certified Master Inspectors Near You
+                <a href="https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-gold)', textDecoration: 'underline', fontWeight: 600, minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>
+                  Verify Christopher Boykin (CMI #MICB-1082) on InterNACHI &rarr;
                 </a>
               </div>
             </div>

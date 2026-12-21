@@ -431,6 +431,12 @@ const nextConfig = {
       { source: '/realtors.', destination: '/realtors', permanent: true },
       { source: '/contact.', destination: '/contact', permanent: true },
       { source: '/blog.', destination: '/blog', permanent: true },
+      { source: '/services/:slug.', destination: '/services/:slug', permanent: true },
+      { source: '/service-areas/:slug.', destination: '/service-areas/:slug', permanent: true },
+      { source: '/about.', destination: '/about', permanent: true },
+      { source: '/faq.', destination: '/faq', permanent: true },
+      { source: '/homebuyer-red-flags.', destination: '/homebuyer-red-flags', permanent: true },
+      { source: '/risk-scanner.', destination: '/risk-scanner', permanent: true },
       // Base64-encoded / truncated service slug 301 rescue (GA4 caught 20 views / 16 users 404ing on /services/bmV3LWNvbn)
       { source: '/services/bmV3LWNvbn(.*)', destination: '/services/new-construction-inspection', permanent: true },
       { source: '/services/YnV5ZXItaW5z(.*)', destination: '/services/buyer-inspection', permanent: true },

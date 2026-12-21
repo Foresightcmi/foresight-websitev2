@@ -126,7 +126,7 @@ export default function Breadcrumbs({ items }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <nav aria-label="Breadcrumb" className="container" style={{ paddingTop: '1.25rem', paddingBottom: '0.75rem', fontSize: '0.9rem', color: 'var(--color-gray-dark)' }}>
+      <nav aria-label="Breadcrumb" className="container" style={{ paddingTop: '0.5rem', paddingBottom: '0.25rem', fontSize: '0.9rem', color: 'var(--color-gray-dark)' }}>
         <ol style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
           {breadcrumbItems.map((item, index) => {
             const isLast = index === breadcrumbItems.length - 1;
@@ -136,7 +136,7 @@ export default function Breadcrumbs({ items }) {
                 {isLast ? (
                   <span style={{ color: 'var(--color-dark)', fontWeight: 600 }}>{item.label}</span>
                 ) : (
-                  <Link prefetch={false} href={item.href} style={{ color: 'var(--color-red)', textDecoration: 'none' }}>
+                  <Link prefetch={false} href={item.href} style={{ color: 'var(--color-red)', textDecoration: 'none', minHeight: '44px', minWidth: '44px', display: 'inline-flex', alignItems: 'center' }}>
                     {item.label}
                   </Link>
                 )}

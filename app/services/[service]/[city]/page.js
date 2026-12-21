@@ -7,6 +7,7 @@ import RelatedServiceAreas from '../../../components/RelatedServiceAreas';
 import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
 import { buildServiceCitySeoMeta, buildServiceCityOfferSchema, buildSocialMeta } from '../../../../lib/pseoMetadata';
 import { buildServiceCitySynthesis } from '../../../../lib/pseoLocalSynthesis';
+import { shouldIndexServiceCity } from '../../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -784,6 +785,7 @@ export async function generateMetadata({ params }) {
   const isBuyerHub = normalizedService === 'buyer-inspection';
 
   const socialImage = resolveVerifiedServiceImage(normalizedService, resolvedParams.service);
+  const indexable = shouldIndexServiceCity(normalizedService, resolvedParams.city);
 
   return {
     title: {
@@ -809,6 +811,7 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: canonicalUrl,
     },
+    robots: indexable ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 

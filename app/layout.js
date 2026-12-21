@@ -12,14 +12,14 @@ import GooglePreferredSourceFooter from './components/GooglePreferredSourceFoote
 
 const inter = Inter({
   subsets: ['latin'],
-  display: 'optional',
+  display: 'swap',
   variable: '--font-inter',
 });
 
 const outfit = Outfit({
   subsets: ['latin'],
-  display: 'optional',
-  preload: false,
+  display: 'swap',
+  preload: true,
   variable: '--font-outfit',
 });
 
@@ -56,9 +56,9 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/Logopng.png',
-        width: 800,
-        height: 600,
+        url: 'https://www.fhinspectionsatl.com/opengraph-image',
+        width: 1200,
+        height: 630,
         alt: 'Foresight Home Inspections Logo',
       },
     ],
@@ -67,7 +67,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Atlanta Home Inspections | Certified Master Inspector® | Foresight',
     description: 'Two certified inspectors on every home with up to $35,000 in warranty and InterNACHI® guarantee protection across 87+ Metro Atlanta cities.',
-    images: ['/images/Logopng.png'],
+    images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
   icons: {
     icon: [
@@ -544,24 +544,14 @@ export default function RootLayout({ children }) {
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                   <li><Link prefetch={false} href="/quote" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Instant Quote Calculator</Link></li>
                   <li><Link prefetch={false} href="/risk-scanner" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Property Risk Scanner</Link></li>
-
-                  <li><Link prefetch={false} href="/about/christopher-boykin">Christopher Boykin, CMI Bio</Link></li>
-                  <li><Link prefetch={false} href="/compare/two-inspector-team-vs-single-inspector">Why Two Inspectors?</Link></li>
-                  <li><Link prefetch={false} href="/homebuyer-red-flags" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Homebuyer Red-Flag Guide</Link></li>
-                  <li><Link prefetch={false} href="/homeowner-care">Post-Closing Homeowner Care</Link></li>
-                  <li><Link prefetch={false} href="/due-diligence">Due Diligence Guarantee</Link></li>
-                  <li><Link prefetch={false} href="/repair-credit-calculator" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Repair Credit Calculator</Link></li>
+                  <li><Link prefetch={false} href="/repair-credit-calculator">Repair Credit Calculator</Link></li>
                   <li><Link prefetch={false} href="/samples">Sample Inspection Reports</Link></li>
-                  <li><Link prefetch={false} href="/defects">Red-Flag Defect Guides</Link></li>
-                  <li><Link prefetch={false} href="/realtors">Realtors VIP Program</Link></li>
-                  <li><Link prefetch={false} href="/services/municipal-rehab-inspections">Municipal &amp; Rehab Inspections</Link></li>
-                  <li><Link prefetch={false} href="/press">Press &amp; Media Kit</Link></li>
-                  <li><Link prefetch={false} href="/blog">Inspection Knowledge Base</Link></li>
-                  <li><Link prefetch={false} href="/videos" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Atlanta Home Inspection Videos</Link></li>
-                  <li><Link prefetch={false} href="/services">Inspection Services &amp; Pricing</Link></li>
+                  <li><Link prefetch={false} href="/homebuyer-red-flags">Homebuyer Red Flags</Link></li>
+                  <li><Link prefetch={false} href="/about/christopher-boykin">Christopher Boykin, CMI</Link></li>
+                  <li><Link prefetch={false} href="/compare/two-inspector-team-vs-single-inspector">Why Two Inspectors</Link></li>
+                  <li><Link prefetch={false} href="/realtors">Realtors</Link></li>
+                  <li><Link prefetch={false} href="/blog">Blog</Link></li>
                   <li><Link prefetch={false} href="/faq">FAQ</Link></li>
-                  <li><Link prefetch={false} href="/developers">AI Agent &amp; API Docs</Link></li>
-                  <li><Link prefetch={false} href="/mcp">MCP Server</Link></li>
                   <li style={{ marginTop: '0.75rem' }}><a href="tel:678-480-2110" aria-label="Call Foresight Home Inspections at (678) 480-2110" style={{ fontWeight: 700, color: 'var(--color-white)' }}>(678) 480-2110</a></li>
                   <li><a href="mailto:inspect@foresightcmi.com">inspect@foresightcmi.com</a></li>
                   <li style={{ marginTop: '0.25rem', lineHeight: '1.4' }}>
@@ -571,47 +561,17 @@ export default function RootLayout({ children }) {
               </div>
             </div>
             <div className="footer-hub-links">
-              <div style={{ marginBottom: '0.65rem' }}>
-                <strong style={{ color: '#CBD5E1' }}>Buyer Inspection City Hubs (From $345):</strong>{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/atlanta">Atlanta Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/alpharetta">Alpharetta Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/marietta">Marietta Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/sandy-springs">Sandy Springs Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/decatur">Decatur Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/lithonia">Lithonia Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/stonecrest">Stonecrest Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/roswell">Roswell Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/johns-creek">Johns Creek Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/services/buyer-inspection/lawrenceville">Lawrenceville Home Inspection</Link> &bull;{' '}
-                <Link prefetch={false} href="/neighborhoods">Metro Atlanta Neighborhoods</Link>
-              </div>
               <div>
-                <strong style={{ color: '#CBD5E1' }}>Extended Metro Atlanta Service Hubs:</strong>{' '}
-              <Link prefetch={false} href="/service-areas/lithonia">Lithonia</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/stonecrest">Stonecrest</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/dunwoody">Dunwoody</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/doraville">Doraville</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/clarkston">Clarkston</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/lilburn">Lilburn</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/norcross">Norcross</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/conyers">Conyers</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/covington">Covington</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/oxford">Oxford</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/mansfield">Mansfield</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/fayetteville">Fayetteville</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/tyrone">Tyrone</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/brooks">Brooks</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/woolsey">Woolsey</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/newnan">Newnan</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/college-park">College Park</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/hapeville">Hapeville</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/douglasville">Douglasville</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/dallas">Dallas</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/acworth">Acworth</Link> &bull;{' '}
-              <Link prefetch={false} href="/service-areas/canton">Canton</Link> &bull;{' '}
-              <Link prefetch={false} href="/services/sewer-scope-inspection/stone-mountain">Stone Mountain Sewer Scope</Link> &bull;{' '}
-              <Link prefetch={false} href="/services/pool-inspection/brooks">Brooks Pool Inspection</Link> &bull;{' '}
-              <Link prefetch={false} href="/services/termite-inspection">Termite &amp; WDO Inspection</Link>
+                <strong style={{ color: '#CBD5E1' }}>Buyer Inspection City Hubs:</strong>{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/atlanta">Atlanta</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/alpharetta">Alpharetta</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/marietta">Marietta</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/sandy-springs">Sandy Springs</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/decatur">Decatur</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/roswell">Roswell</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/johns-creek">Johns Creek</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/lawrenceville">Lawrenceville</Link> &bull;{' '}
+                <Link prefetch={false} href="/service-areas">All 87 Cities &rarr;</Link>
               </div>
             </div>
             <div className="footer-bottom" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', paddingBottom: '3.5rem' }}>

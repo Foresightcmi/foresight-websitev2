@@ -8,6 +8,7 @@ import GooglePreferredSource from '../../components/GooglePreferredSource';
 import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryCard';
 import { buildCityHousingProfile, buildCityGuideFaqs } from '../../../lib/pseoLocalSynthesis';
 import { buildSocialMeta } from '../../../lib/pseoMetadata';
+import { shouldIndexCityGuide } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -123,6 +124,7 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: `${SITE_URL}/service-areas/${slug}`,
     },
+    robots: shouldIndexCityGuide(slug) ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
