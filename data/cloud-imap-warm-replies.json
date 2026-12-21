@@ -68,9 +68,16 @@
     "barrylanger@me.com|Re: Quote request: sewer camera inspection through lowest-level",
     "feliweeks@gmail.com|Re: Your Client's Inspection Has Been Scheduled",
     "ar@trunorthpest.com|Re: 359602",
-    "franceshattink@dorseyalston.com|Re: Frances, calm inspection reporting for Metro Atlanta deals"
+    "franceshattink@dorseyalston.com|Re: Frances, calm inspection reporting for Metro Atlanta deals",
+    "friends@facebookmail.com|You're now friends with Emily Molette! See her photos, posts and"
   ],
   "recentReplies": [
+    {
+      "email": "friends@facebookmail.com",
+      "subject": "You're now friends with Emily Molette! See her photos, posts and",
+      "snippet": "! See her photos, posts and more. From: \"Emily on Facebook\" <friends@facebookmail.com> Message-ID: <5af2a450-dbae-42f9-8874-045fb9d1c0e3@facebookmail.com> ) A4 OK Success",
+      "detectedAt": "2026-12-21T22:40:56.599Z"
+    },
     {
       "email": "franceshattink@dorseyalston.com",
       "subject": "Re: Frances, calm inspection reporting for Metro Atlanta deals",
@@ -364,12 +371,6 @@
       "subject": "Stream re:Invent free: labs, advanced sessions, and keynotes",
       "snippet": "n.com> Message-ID: <010001a209786f31-b2d3a579-f047-4b75-9a37-f2cd376393c2-000000@email.amazonses.com> Subject: Stream re:Invent free: labs, advanced sessions, and keynotes )",
       "detectedAt": "2026-11-24T00:54:21.645Z"
-    },
-    {
-      "email": "dfloyd01@aol.com",
-      "subject": "=?utf-8?Q?Re:_Quick_question_on_0_Union_Grove_Church_Road_SE_=28$7?=",
-      "snippet": "_Union_Grove_Church_Road_SE_=28$7?= =?utf-8?Q?5,000_adjustment=29_=E2=80=94_Foresight_CMI_Team?= Message-Id: <893D4A40-F656-46BE-8694-93AA9EFDF83A@aol.com> ) A4 OK Success",
-      "detectedAt": "2026-11-21T04:00:08.644Z"
     }
   ]
 }
