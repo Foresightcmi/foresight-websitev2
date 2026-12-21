@@ -225,8 +225,9 @@ export default function Home() {
               Schedule Online 24/7 &rarr;
             </a>
             <span className="hero-link-sep" aria-hidden="true">&bull;</span>
-            <a href="#field-video" className="hero-text-link">
-              Watch Atlanta Inspection Video
+            <a href="#field-video" className="hero-watch-pill">
+              <span className="hero-watch-dot" aria-hidden="true">▶</span>
+              <span>Prefer to Watch? 9 Short Field Videos (30–79 sec)</span>
             </a>
           </div>
 
@@ -363,6 +364,34 @@ export default function Home() {
         </div>
       </section>
 
+      {/* INTERACTIVE 9-VIDEO FIELD THEATER (Promoted Directly Below Hero) */}
+      <section id="field-video" className="section bg-dark text-white hp-vid-sec">
+        <div className="container">
+          <div className="section-title text-center hp-vid-hdr">
+            <span className="badge hp-vid-badge">
+              Prefer to Watch Instead of Read? &bull; 9 Short Field Videos
+            </span>
+            <h2 className="hp-vid-h2">
+              Watch Our Two-Inspector Team in the Field
+            </h2>
+            <p className="hp-vid-lead">
+              Skip the long read. Pick any 30-to-79-second clip below to see how Certified Master Inspector® Christopher Boykin and our team inspect Atlanta homes.
+            </p>
+          </div>
+
+          <HomeVideoPlayer />
+
+          <div className="hp-vid-links hp-vid-footer-row">
+            <Link prefetch={false} href="/videos" className="hp-vid-link-gold">
+              Browse All 9 Atlanta Home Inspection Videos &rarr;
+            </Link>
+            <Link prefetch={false} href="/videos/complete-home-systems-diagnostic" className="hp-vid-link-sub">
+              Watch Full Systems Walkthrough &amp; Transcript &rarr;
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* ── AEO / GEO QUANTITATIVE EVIDENCE STRIP (First 30% LLM Scrape Anchor) ── */}
       <section className="hp-aeo-sec">
         <div className="container hp-aeo-wrap">
@@ -401,78 +430,6 @@ export default function Home() {
             <div className="hp-aeo-item">
               <div className="hp-aeo-num hp-aeo-num-red">87 Cities</div>
               <div className="hp-aeo-lbl">Across 20 Metro Atlanta Counties</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* VIDEO SHOWCASE SECTION (Home Systems Commercial & Field Proof) */}
-      <section id="field-video" className="section bg-dark text-white hp-vid-sec">
-        <div className="container">
-          <div className="section-title text-center hp-vid-hdr">
-            <span className="badge hp-vid-badge">
-              Atlanta Home Inspection Videos
-            </span>
-            <h2 className="hp-vid-h2">
-              Atlanta Home Inspection Videos: Watch Our Two-Inspector Team
-            </h2>
-            <p className="hp-vid-lead">
-              Wondering what really happens during a two-inspector visit? Watch Lead Certified Master Inspector® Christopher Boykin walk through a home&apos;s roof, panel, plumbing, and HVAC in the field.
-            </p>
-          </div>
-
-          <div className="hp-vid-grid">
-            {/* 9:16 Video Player Container */}
-            <HomeVideoPlayer />
-
-            {/* Video Feature & Direct-Response Summary */}
-            <div className="hp-vid-col">
-              <div className="hp-vid-box">
-                <span className="hp-vid-kicker">
-                  What You Will See In This Field Inspection
-                </span>
-                <ul className="hp-vid-list">
-                  <li className="hp-vid-li">
-                    <span className="hp-vid-chk">✓</span>
-                    <div><strong>Complete Home Systems Evaluation:</strong> Roof, framing, electrical panel, plumbing, and HVAC checked in depth.</div>
-                  </li>
-                  <li className="hp-vid-li">
-                    <span className="hp-vid-chk">✓</span>
-                    <div><strong>Two Certified Inspectors:</strong> Lead CMI® on site with senior inspector for dedicated structural + mechanical coverage and zero solo fatigue.</div>
-                  </li>
-                  <li className="hp-vid-li">
-                    <span className="hp-vid-chk">✓</span>
-                    <div><strong>Included Thermal &amp; Roof Tools:</strong> Free infrared thermal imaging and 4K aerial roof photos.</div>
-                  </li>
-                  <li className="hp-vid-li">
-                    <span className="hp-vid-chk">✓</span>
-                    <div><strong>Up to $35,000 Protection:</strong> $10,000 Master Warranty ($0 deductible) + InterNACHI® $25,000 Honor Guarantee.</div>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="hp-vid-btns">
-                <a
-                  href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-gold hp-vid-btn"
-                >
-                  Schedule Your Inspection
-                </a>
-                <Link prefetch={false} href="/quote" className="btn btn-outline-light hp-vid-btn">
-                  Instant Quote
-                </Link>
-              </div>
-
-              <div className="hp-vid-links">
-                <Link prefetch={false} href="/videos" className="hp-vid-link-gold">
-                  Browse All 9 Atlanta Home Inspection Videos &rarr;
-                </Link>
-                <Link prefetch={false} href="/videos/complete-home-systems-diagnostic" className="hp-vid-link-sub">
-                  Watch Full Systems Walkthrough &amp; Transcript &rarr;
-                </Link>
-              </div>
             </div>
           </div>
         </div>
