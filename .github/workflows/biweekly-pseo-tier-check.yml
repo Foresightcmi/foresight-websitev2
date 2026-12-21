@@ -1,0 +1,88 @@
+name: Bi-Weekly GSC Consolidation & Tiered pSEO Governor
+
+on:
+  schedule:
+    # 1st and 15th of each month at 14:00 UTC (9:00 AM EST / 10:00 AM EDT)
+    - cron: '0 14 1,15 * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Evaluate without modifying lib/pseoIndexPolicy.js'
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: foresight-main-branch-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pseo-tier-check:
+    name: Evaluate GSC Consolidation & Promote Next pSEO Tier
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh GSC/GA4 telemetry & Core Update gate
+        env:
+          GCP_SA_JSON: ${{ secrets.GCP_ANALYTICS_SA_JSON }}
+        run: |
+          if [ -n "$GCP_SA_JSON" ]; then
+            python3 -m pip install --quiet --break-system-packages google-auth httpx || pip install --quiet google-auth httpx
+            printf '%s' "$GCP_SA_JSON" > .analytics/service-account.json
+            python3 .agents/skills/traffic-intelligence/scripts/autonomous_seo_governor.py --workspace . govern
+            rm -f .analytics/service-account.json
+          else
+            echo "GCP_ANALYTICS_SA_JSON not set; using existing local snapshot."
+          fi
+
+      - name: Run Bi-Weekly pSEO Tier Governor
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || 'fores-antigravity-alerts-77' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python3 scripts/pseo_tier_governor.py --workspace . --dry-run --ntfy-topic "$NTFY_TOPIC"
+          else
+            python3 scripts/pseo_tier_governor.py --workspace . --apply --ntfy-topic "$NTFY_TOPIC"
+          fi
+
+      - name: Run All 4 Site & CI Guards
+        run: |
+          npm run perf:check
+          node scripts/audit-youtube-growth-system.mjs
+          python3 scripts/page1-guard.py
+          node scripts/firstindex-truth-guard.mjs
+
+      - name: Commit & Push Updated Policy or Check Report
+        run: |
+          git config user.name "Foresight SEO Bot"
+          git config user.email "bot@fhinspectionsatl.com"
+          git add lib/pseoIndexPolicy.js data/pseo-tier-check-latest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          if git diff --cached --name-only | grep -q '^lib/pseoIndexPolicy.js$'; then
+            git commit -m "feat(seo): promote next pSEO tier from bi-weekly GSC check"
+          else
+            git commit -m "chore(seo): bi-weekly GSC check & tiered pSEO governor [skip ci]"
+          fi
+          git pull --rebase -X theirs origin main
+          git push origin main
