@@ -490,7 +490,7 @@ export default function Home() {
             <div className="hp-spot-dark">
               <div>
                 <span className="badge hp-spot-badge-dark">$0 Extra Charge &bull; On Every Full Inspection</span>
-                <h3 className="hp-spot-h3 hp-spot-h3-white">6 Included Inspection Benefits &mdash; $0 Extra</h3>
+                <h3 className="hp-spot-h3 hp-spot-h3-white">6 Free Included Inspection Benefits</h3>
                 <p className="hp-spot-p-dark">
                   Single-family and townhome inspections start From $345 (Condos From $295, Pre-Drywall From $275). No upcharge for the core tools:
                 </p>
@@ -532,7 +532,7 @@ export default function Home() {
             <div className="hp-spot-light">
               <div>
                 <span className="badge hp-intent-badge">100% Free, No Signup</span>
-                <h3 className="hp-spot-h3">5 Free Metro Atlanta Buyer &amp; Agent Tools</h3>
+                <h3 className="hp-spot-h3">5 Free Metro Atlanta Self-Serve Tools</h3>
                 <div className="hp-tools-stack">
                   <Link prefetch={false} href="/homebuyer-red-flags" className="hp-tool-row">
                     <div>
@@ -729,6 +729,11 @@ export default function Home() {
                   Get Instant Quote
                 </Link>
               </div>
+              <p style={{ marginTop: '1rem', marginBottom: 0 }}>
+                <Link prefetch={false} href="/about/christopher-boykin" style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px', minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>
+                  View Christopher Boykin&apos;s CMI credentials &amp; CV →
+                </Link>
+              </p>
             </div>
           </div>
         </div>

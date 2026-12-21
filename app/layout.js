@@ -547,6 +547,7 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/repair-credit-calculator">Repair Credit Calculator</Link></li>
                   <li><Link prefetch={false} href="/samples">Sample Inspection Reports</Link></li>
                   <li><Link prefetch={false} href="/homebuyer-red-flags">Homebuyer Red Flags</Link></li>
+                  <li><Link prefetch={false} href="/homeowner-care">Homeowner Care</Link></li>
                   <li><Link prefetch={false} href="/about/christopher-boykin">Christopher Boykin, CMI</Link></li>
                   <li><Link prefetch={false} href="/compare/two-inspector-team-vs-single-inspector">Why Two Inspectors</Link></li>
                   <li><Link prefetch={false} href="/realtors">Realtors</Link></li>
@@ -571,6 +572,9 @@ export default function RootLayout({ children }) {
                 <Link prefetch={false} href="/services/buyer-inspection/roswell">Roswell</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/johns-creek">Johns Creek</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/lawrenceville">Lawrenceville</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/lithonia">Lithonia</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/stonecrest">Stonecrest</Link> &bull;{' '}
+                <Link prefetch={false} href="/neighborhoods">Neighborhoods</Link> &bull;{' '}
                 <Link prefetch={false} href="/service-areas">All 87 Cities &rarr;</Link>
               </div>
             </div>

@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { href: '/services', label: 'Services' },
   { href: '/quote', label: 'Pricing' },
   { href: '/service-areas', label: 'Service Areas' },
+  { href: '/homebuyer-red-flags', label: 'Red Flags' },
   { href: '/realtors', label: 'Realtors' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
