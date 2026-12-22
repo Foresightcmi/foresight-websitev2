@@ -1534,5 +1534,45 @@
     "messageId": "<2bf9b4eb-9b02-7861-ca48-1a2b6028d8a9@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7863501.html",
     "sentAt": "2026-12-22T14:30:22.074Z"
+  },
+  {
+    "recordId": "NC-7870769",
+    "address": "5211 Union Hill Road, Alpharetta, GA 30004",
+    "recipient": "laurenroberson@atlantafinehomes.com",
+    "messageId": "<263b2156-2857-8712-7c26-9bb450a0dbb7@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870769.html",
+    "sentAt": "2026-12-22T20:19:33.525Z"
+  },
+  {
+    "recordId": "NC-7852730",
+    "address": "6530 Brooks Pond Trl, Cumming, GA 30028",
+    "recipient": "corytoole@kw.com",
+    "messageId": "<c7938ae6-0d70-820b-e02e-58bbf316b1e4@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852730.html",
+    "sentAt": "2026-12-22T20:19:53.804Z"
+  },
+  {
+    "recordId": "NC-7864988",
+    "address": "3610 Fleming Drive, Cumming, GA 30041",
+    "recipient": "theegsnest@yahoo.com",
+    "messageId": "<b12a9ce1-7b1d-6b17-3a1e-2201546c712f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7864988.html",
+    "sentAt": "2026-12-22T20:20:13.916Z"
+  },
+  {
+    "recordId": "NC-7840059",
+    "address": "4260 Hosch Reserve Drive, Buford, GA 30519",
+    "recipient": "jgraybill@psponline.com",
+    "messageId": "<e8e11d94-bca3-2e73-5147-6722c297eec3@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7840059.html",
+    "sentAt": "2026-12-22T20:20:34.094Z"
+  },
+  {
+    "recordId": "NC-7741191",
+    "address": "3440 Ronnie Lane, Suwanee, GA 30024",
+    "recipient": "moellersen@kw.com",
+    "messageId": "<a6a1036d-edf8-4eda-82df-dc027ce06f82@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7741191.html",
+    "sentAt": "2026-12-22T20:20:54.278Z"
   }
 ]
