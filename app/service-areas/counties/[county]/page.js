@@ -544,6 +544,7 @@ export default async function CountyPage({ params }) {
           <div style={{ background: '#ffffff', padding: '1.25rem 1.5rem', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', marginBottom: '2.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.65rem', alignItems: 'center', justifyContent: 'space-between' }}>
             <strong style={{ fontSize: '0.95rem', color: '#0f172a' }}>{county.name} Buyer Tools &amp; Hubs:</strong>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.55rem' }}>
+              <Link href="/services/11-month-warranty-inspection" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>11-Month Builder Warranty Inspection</Link>
               <Link href="/services/termite-inspection" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Georgia WDO &amp; Termite Inspection</Link>
               <Link href="/services/commercial-property-inspection" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>Commercial Property Inspection</Link>
               <Link href="/service-areas/counties" className="btn btn-outline" style={{ fontSize: '0.84rem', padding: '0.45rem 0.85rem' }}>All 20 Counties</Link>

@@ -694,7 +694,10 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '240px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified 11th Month Warranty Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Built for 1-year builder warranties. We check settling, attic trusses, and exterior seals to give you a clear photo list you can upload straight to your builder&apos;s warranty portal before month 12.
+                    Built for 1-year builder warranties across Metro Atlanta, including Marietta, East Cobb, Kennesaw, and Cherokee County new-build subdivisions. We check settling, attic trusses, and exterior seals to give you a clear photo list you can upload straight to your builder&apos;s warranty portal before month 12. See{' '}
+                    <Link href="/service-areas/counties/cobb-county" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Cobb County home inspections</Link>{' '}
+                    or get pricing in the{' '}
+                    <Link href="/quote" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Atlanta Home Inspection Cost &amp; Quote Calculator</Link>.
                   </p>
                 </div>
               </div>

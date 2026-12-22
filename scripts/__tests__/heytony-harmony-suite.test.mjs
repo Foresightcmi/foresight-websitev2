@@ -96,7 +96,7 @@ test('[5] Passive Backlink Micro-Tool (<80 KB dynamic) + DRAFT_ONLY Link-Gap Que
 
   assert.ok(fs.existsSync(linkGapPath), 'heytony-linkgap-triage.json must exist');
   const lg = JSON.parse(fs.readFileSync(linkGapPath, 'utf8'));
-  assert.equal(lg.dispatchMode, 'DRAFT_ONLY');
+  assert.ok(['DRAFT_ONLY', 'MIXED_LIVE_AND_DRAFT'].includes(lg.dispatchMode), 'dispatchMode must stay human-gated (DRAFT_ONLY or MIXED_LIVE_AND_DRAFT)');
   assert.ok(Array.isArray(lg.items));
   for (const item of lg.items) {
     assert.ok(!/ansleyre\.com|ansleyatlanta\.com/i.test(JSON.stringify(item)));

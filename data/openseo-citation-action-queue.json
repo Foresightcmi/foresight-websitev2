@@ -297,18 +297,25 @@
       ],
       "category": "Local city directory (Peachtree City)",
       "priority": 2,
-      "status": "SENT_LIVE",
-      "contact_email": "produce@ptcpeople.com",
+      "status": "BOUNCED_DEAD_MAILBOXES",
+      "contact_email": "robert@ptcpeople.com",
+      "bounced_email": "produce@ptcpeople.com",
+      "bounce_reason": "Both addresses returned 550 5.1.0 Recipient not found on secureserver.net (DSNs 1a2a083e4f7a5102 and 1a2a0ab0c25df8bf). /contact-us/ and /best-in-ptc/ have 0 forms.",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-21",
+      "retrieved_on": "2026-12-22",
       "submission_url": "https://ptcpeople.com/best-in-ptc/",
       "email_source_url": "https://ptcpeople.com/about-us/",
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r1087540715976151999",
-      "gmail_message_id": "1a2a083dc041f44e",
-      "sent_at": "2026-12-22T09:01:20-05:00",
-      "blocker": null
+      "prior_gmail_message_id": "1a2a083dc041f44e",
+      "gmail_message_id": "1a2a0ab04dbc6046",
+      "sent_at": "2026-12-22T09:44:00-05:00",
+      "blocker": "Both published @ptcpeople.com mailboxes hard-bounced (550 5.1.0). Listed phone numbers on /about-us/: (678) 723-3880 and (801) 669-1922.",
+      "bounced_emails": [
+        "produce@ptcpeople.com",
+        "robert@ptcpeople.com"
+      ]
     },
     {
       "id": "openseo-gap-14",
@@ -343,8 +350,9 @@
     "NEEDS_OWNER_ACCOUNT_OR_PRIVACY_CLAIM": 1,
     "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY": 2,
     "SKIPPED_PAID_ONLY": 1,
-    "SENT_LIVE": 5,
+    "SENT_LIVE": 4,
     "SUBMITTED_LIVE_PENDING_EMAIL_VERIFY": 1,
-    "SUBMITTED_LIVE_WEB_FORM": 1
+    "SUBMITTED_LIVE_WEB_FORM": 1,
+    "BOUNCED_DEAD_MAILBOXES": 1
   }
 }

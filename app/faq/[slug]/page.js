@@ -268,7 +268,7 @@ export default async function ColonyQuestionPage({ params }) {
                 href="/quote"
                 style={{ backgroundColor: 'transparent', color: '#38bdf8', padding: '0.85rem 1.25rem', borderRadius: '8px', fontWeight: 700, fontSize: '0.95rem', textDecoration: 'none', border: '1px solid #38bdf8' }}
               >
-                View Transparent Pricing
+                Atlanta Home Inspection Cost &amp; Quote Calculator
               </Link>
             </div>
           </div>

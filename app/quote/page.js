@@ -2,13 +2,13 @@ import QuoteClient from './QuoteClient';
 
 export const metadata = {
   title: {
-    absolute: 'Atlanta Home Inspection Quote Calculator | From $345',
+    absolute: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
   },
   description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
   keywords: ['home inspection cost calculator', 'home inspection cost calculator Atlanta', 'home inspection price quote Georgia', 'Atlanta home inspector cost', 'instant home inspection quote'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
-    title: 'Atlanta Home Inspection Quote Calculator | From $345',
+    title: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
     description: 'See your exact home inspection cost in 30 seconds. Two certified inspectors on every home from $345.',
     url: 'https://www.fhinspectionsatl.com/quote',
     type: 'website',
@@ -16,7 +16,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Atlanta Home Inspection Quote Calculator | From $345',
+    title: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
     description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
@@ -29,9 +29,9 @@ const webAppSchema = {
       "@type": "WebPage",
       "@id": "https://www.fhinspectionsatl.com/quote#webpage",
       "url": "https://www.fhinspectionsatl.com/quote",
-      "name": "Atlanta Home Inspection Quote Calculator | From $345",
+      "name": "Atlanta Home Inspection Cost & Quote Calculator | From $345",
       "description": "Official Metro Atlanta home inspection square-footage fee schedule and instant pricing calculator.",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-22",
       "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
       "about": { "@id": "https://www.fhinspectionsatl.com/#business" }
     },
