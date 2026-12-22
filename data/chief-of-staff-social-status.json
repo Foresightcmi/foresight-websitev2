@@ -1,11 +1,85 @@
 {
-  "lastRunAt": "2026-12-17T08:56:25.606960+00:00",
-  "topic": "Clear Interactive Reports That End Stress Fast",
-  "commercial": null,
+  "lastRunAt": "2026-12-22T11:30:00.808547+00:00",
+  "topic": "Why Repair Credits Beat Rushed Seller Repairs",
+  "commercial": "FINAL_Script_15_Why_Repair_Credits_Beat_Rushed_Seller_.mp4",
   "jobsCreated": 1,
-  "firstJobId": "job-comm-20261217-085327-7ce7",
+  "firstJobId": "job-comm-20261222-105433-1be2",
   "livePublish": true,
-  "publishedPlatforms": [],
+  "publishedPlatforms": [
+    "tiktok",
+    "youtube",
+    "threads",
+    "pinterest"
+  ],
   "authChallenges": [],
-  "dispatch": {}
+  "dispatch": {
+    "linkedin": {
+      "ok": false,
+      "platform": "linkedin",
+      "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Start a post\\\"), [aria-label*=\\\"Start a post\\\"]\").first\n",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\linkedin_error.png"
+    },
+    "tiktok": {
+      "ok": true,
+      "platform": "tiktok",
+      "published": true,
+      "confirmed_redirect": true,
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\tiktok_after_post.png",
+      "url": "https://www.tiktok.com/tiktokstudio/content"
+    },
+    "facebook_reels": {
+      "ok": false,
+      "platform": "meta_reels_fb_ig",
+      "published": false,
+      "error": "Meta Reels Add Video input not rendered",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\meta_reels_error.png",
+      "url": "https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2Flatest%2Freels_composer%3Fnav_ref%3Dbiz_unified_f3_login_page_to_mbs&login_options%5B0%5D=FB&login_options%5B1%5D=IG&login_options%5B2%5D=SSO&config_ref=biz_login_tool_flavor_mbs"
+    },
+    "instagram_reels": {
+      "ok": false,
+      "platform": "meta_reels_fb_ig",
+      "published": false,
+      "error": "Meta Reels Add Video input not rendered",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\meta_reels_error.png",
+      "url": "https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2Flatest%2Freels_composer%3Fnav_ref%3Dbiz_unified_f3_login_page_to_mbs&login_options%5B0%5D=FB&login_options%5B1%5D=IG&login_options%5B2%5D=SSO&config_ref=biz_login_tool_flavor_mbs"
+    },
+    "youtube": {
+      "ok": true,
+      "platform": "youtube",
+      "published": true,
+      "clicked_done": true,
+      "video_url": "https://youtube.com/shorts/qunRUaDO2o4",
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\youtube_after_done.png",
+      "url": "https://studio.youtube.com/channel/UC1XFbPYDJ5uJYhjY4w3D1iw/videos/upload?d=ud&filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D"
+    },
+    "threads": {
+      "ok": true,
+      "platform": "threads",
+      "published": true,
+      "uploaded_media": true,
+      "text_verified": true,
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\threads_after_post.png",
+      "url": "https://www.threads.com/"
+    },
+    "pinterest": {
+      "ok": true,
+      "platform": "pinterest",
+      "published": true,
+      "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\pinterest_after_publish.png",
+      "url": "https://www.pinterest.com/pin-creation-tool/"
+    },
+    "google_business_profile_real_hg_companion": {
+      "story_file": "FINAL_HG_Inspection_Day_107_Saved_3700_12800.mp4",
+      "gbp_result": {
+        "ok": true,
+        "platform": "google_business_profile",
+        "published": true,
+        "uploaded_media": true,
+        "media_type": "video",
+        "cta_url_attached": false,
+        "screenshot": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\omni-video-publisher\\data\\commercial_screenshots\\job-comm-20261222-105433-1be2\\gbp_after_upload.png",
+        "url": "https://business.google.com/local/business/13295917577711269956/promote/updates?hl=en&dcs=0&ih=gmbweb&origin=https%3A%2F%2Fbusiness.google.com"
+      }
+    }
+  }
 }
