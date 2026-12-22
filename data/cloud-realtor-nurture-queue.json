@@ -1,5 +1,79 @@
 [
   {
+    "email": "giovannakarpinski@gmail.com",
+    "first_name": "Giovanna",
+    "full_name": "Giovanna Karpinski",
+    "brokerage": "Atlanta Communities",
+    "city": "Dallas",
+    "listing_address": "204 Hampton Terrace",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-21"
+  },
+  {
+    "email": "brendaprealty@gmail.com",
+    "first_name": "Brenda",
+    "full_name": "Brenda Price",
+    "brokerage": "Norluxe Realty Midtown LLC",
+    "city": "Grayson",
+    "listing_address": "1015 Ramon Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-22"
+  },
+  {
+    "email": "chantrell@thecofieldgroup.com",
+    "first_name": "Chantrell",
+    "full_name": "Chantrell Cofield",
+    "brokerage": "EXP Realty, LLC.",
+    "city": "Decatur",
+    "listing_address": "2543 Midway Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-22"
+  },
+  {
+    "email": "naruna.rangel@gmail.com",
+    "first_name": "Naruna",
+    "full_name": "Naruna Rangel",
+    "brokerage": "Keller Williams Realty Metro Atlanta",
+    "city": "Decatur",
+    "listing_address": "2543 Midway Road",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-22"
+  },
+  {
+    "email": "dlewisrealestate@gmail.com",
+    "first_name": "Danah",
+    "full_name": "Danah Lewis",
+    "brokerage": "HomeSmart",
+    "city": "South Fulton",
+    "listing_address": "7180 Bocholt Drive",
+    "source_url": "https://www.fmls.com",
+    "retrieved_on": "2026-12-22"
+  },
+  {
+    "email": "joy.bowman@compass.com",
+    "first_name": "Joy",
+    "full_name": "Joy Bowman",
+    "brokerage": "Compass",
+    "city": "Woodstock",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.compass.com/agents/joy-bowman/",
+    "retrieved_on": "2026-12-22"
+  },
+  {
+    "email": "patty.webb@compass.com",
+    "first_name": "PATTY",
+    "full_name": "PATTY WEBB",
+    "brokerage": "Compass",
+    "city": "Atlanta",
+    "listing_address": "",
+    "is_new_construction": false,
+    "outreach_segment": "buyer_team_specialist",
+    "source_url": "https://www.compass.com/agents/patty-webb/",
+    "retrieved_on": "2026-12-22"
+  },
+  {
     "email": "davidjuliao@msn.com",
     "first_name": "DAVID",
     "full_name": "DAVID JULIAO",
@@ -785,7 +859,7 @@
     "full_name": "Michael Cook",
     "brokerage": "Peggy Slappey Properties Inc.",
     "city": "Flowery Branch",
-    "listing_address": "5553 Keswick Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -795,7 +869,7 @@
     "full_name": "Michael McGee",
     "brokerage": "Mainstay Brokerage LLC",
     "city": "Decatur",
-    "listing_address": "3630 Occidental Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -805,7 +879,7 @@
     "full_name": "Jennifer Sudderth",
     "brokerage": "12 Point Realty Advisors and Investments, LLC.",
     "city": "Flowery Branch",
-    "listing_address": "5573 Keswick Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -815,7 +889,7 @@
     "full_name": "Sarah Pickell",
     "brokerage": "EXP Realty, LLC.",
     "city": "Flowery Branch",
-    "listing_address": "5553 Keswick Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -825,7 +899,7 @@
     "full_name": "Elizabeth Kay Pinder",
     "brokerage": "Harry Norman Realtors",
     "city": "Atlanta",
-    "listing_address": "1147 Hillcrest Drive SE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -835,7 +909,7 @@
     "full_name": "James Allison",
     "brokerage": "Leading Edge Estate",
     "city": "Ball Ground",
-    "listing_address": "755 Old Hornage Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -845,7 +919,7 @@
     "full_name": "Leesa Pate",
     "brokerage": "ERA Sunrise Realty",
     "city": "Johns Creek",
-    "listing_address": "10995 Indian Village Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -875,7 +949,7 @@
     "full_name": "W F Todd Wyatt",
     "brokerage": "Sanders RE, LLC",
     "city": "Alpharetta",
-    "listing_address": "3345 Hopewell Chase Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -965,7 +1039,7 @@
     "full_name": "JAY W WILCOX",
     "brokerage": "Harry Norman Realtors",
     "city": "Smyrna",
-    "listing_address": "3440 Paces Ferry Circle SE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -985,7 +1059,7 @@
     "full_name": "Crystal Johnson",
     "brokerage": "Keller Williams North Atlanta",
     "city": "Jonesboro",
-    "listing_address": "1930 Spivey Village Lane",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -995,7 +1069,7 @@
     "full_name": "RAQUEL OBUMBA",
     "brokerage": "Millennial Properties Realty, LLC.",
     "city": "Atlanta",
-    "listing_address": "3475 Meadowlane Place SW",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1005,7 +1079,7 @@
     "full_name": "Kiara Roberts",
     "brokerage": "Watch Realty Co.",
     "city": "Atlanta",
-    "listing_address": "3020 Landrum Drive SW",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1015,7 +1089,7 @@
     "full_name": "Tony Treto",
     "brokerage": "Atlanta Communities",
     "city": "Smyrna",
-    "listing_address": "3440 Paces Ferry Circle SE",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1109,7 +1183,7 @@
     "full_name": "Kendra Rufino",
     "brokerage": "Keller Williams Realty West Atlanta",
     "city": "Braselton",
-    "listing_address": "199 Yaupon Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1139,7 +1213,7 @@
     "full_name": "MIRANDA PENFIELD",
     "brokerage": "Atlanta Fine Homes Sotheby's International",
     "city": "Sharpsburg",
-    "listing_address": "4691 Lower Fayetteville Road",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1159,7 +1233,7 @@
     "full_name": "Aurelia Martinez",
     "brokerage": "Virtual Properties Realty.Net, LLC.",
     "city": "College Park",
-    "listing_address": "6420 Buckhurst Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1169,7 +1243,7 @@
     "full_name": "German Marrufo",
     "brokerage": "Virtual Properties Realty.com",
     "city": "Braselton",
-    "listing_address": "199 Yaupon Trail",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1179,7 +1253,7 @@
     "full_name": "David McGuire",
     "brokerage": "Unlock Realty Group",
     "city": "Riverdale",
-    "listing_address": "341 Roxbury Drive",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1199,7 +1273,7 @@
     "full_name": "Mangesh Sapatnekar",
     "brokerage": "NorthGroup Real Estate",
     "city": "Cumming",
-    "listing_address": "3552 Village Enclave Lane",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1209,7 +1283,7 @@
     "full_name": "DENISE WILLIAMS",
     "brokerage": "The Atlanta Home Experts, LLC",
     "city": "Union City",
-    "listing_address": "9586 Lakeview Circle",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1219,7 +1293,7 @@
     "full_name": "LUDIS ARIAS ARISTIZABAL",
     "brokerage": "CMC Realty ERA Powered",
     "city": "Stone Mountain",
-    "listing_address": "4740 Manly Court",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1239,7 +1313,7 @@
     "full_name": "Bhoomaiah Patha",
     "brokerage": "Satyas Realty, LLC",
     "city": "Fairburn",
-    "listing_address": "7834 Marie Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1249,7 +1323,7 @@
     "full_name": "Val Lemoine",
     "brokerage": "Keller Williams Realty Signature Partners",
     "city": "Canton",
-    "listing_address": "205 Nacoochee Way",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1259,7 +1333,7 @@
     "full_name": "Julia Gladish",
     "brokerage": "EXP Realty, LLC.",
     "city": "Cumming",
-    "listing_address": "1504 Westend Way 330",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1269,7 +1343,7 @@
     "full_name": "BRANDI LINDSEY",
     "brokerage": "Integrity First Real Estate",
     "city": "Monroe",
-    "listing_address": "3632 Stock Road SW",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1479,7 +1553,7 @@
     "full_name": "ChaoYang You",
     "brokerage": "Virtual Properties Realty. Biz",
     "city": "Duluth",
-    "listing_address": "3514 Palisade Cove",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -1499,7 +1573,7 @@
     "full_name": "Gloria Cooper",
     "brokerage": "EXP Realty, LLC.",
     "city": "Social Circle",
-    "listing_address": "20 Stagg Trace",
+    "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-12-18"
   },
@@ -7212,16 +7286,6 @@
     "first_name": "TODD",
     "full_name": "TODD KIECKER",
     "brokerage": "Vibe Realty, LLC",
-    "city": "Atlanta",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-28"
-  },
-  {
-    "email": "joshua@keenplus.com",
-    "first_name": "Joshua",
-    "full_name": "Joshua Keen",
-    "brokerage": "Realsource Brokers, Inc",
     "city": "Atlanta",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
@@ -14973,66 +15037,6 @@
     "full_name": "Angelina Williams",
     "brokerage": "Engel & Volkers Atlanta",
     "city": "Gainesville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "jbvasquez@rockhavenga.com",
-    "first_name": "JUANETTA",
-    "full_name": "JUANETTA BROWN",
-    "brokerage": "Rockhaven Realty, LLC",
-    "city": "Jonesboro",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "brockrealtyatlanta@gmail.com",
-    "first_name": "BROCKTRICK",
-    "full_name": "BROCKTRICK D LEVISTER",
-    "brokerage": "Wynd Realty, LLC",
-    "city": "Hapeville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-10"
-  },
-  {
-    "email": "oviesamples@gmail.com",
-    "first_name": "Ovie",
-    "full_name": "Ovie Samples",
-    "brokerage": "Mission Realty Group, LLC",
-    "city": "Rockmart",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "barry@silvercitygroup.net",
-    "first_name": "BARRY",
-    "full_name": "BARRY SLATON",
-    "brokerage": "Keller Williams Realty Community Partners",
-    "city": "Gainesville",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "mehbsomar@bellsouth.net",
-    "first_name": "MEHBS",
-    "full_name": "MEHBS OMAR",
-    "brokerage": "Drake Realty of Greater  Atlanta",
-    "city": "Mcdonough",
-    "listing_address": "",
-    "source_url": "https://www.fmls.com",
-    "retrieved_on": "2026-11-11"
-  },
-  {
-    "email": "robyn@robynsellsinatl.com",
-    "first_name": "Robyn",
-    "full_name": "Robyn Amos",
-    "brokerage": "EXP Realty, LLC.",
-    "city": "Snellville",
     "listing_address": "",
     "source_url": "https://www.fmls.com",
     "retrieved_on": "2026-11-11"

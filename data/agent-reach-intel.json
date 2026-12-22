@@ -1,194 +1,82 @@
 {
-  "generatedAt": "2026-12-22T23:57:29.000Z",
+  "generatedAt": "2026-12-23T01:42:42.000Z",
   "retrieved_on": "2026-12-22",
   "cadence": "twice_daily_0730_1230_ET",
   "counts": {
-    "youtubeRealtors": 10,
-    "verifiedYoutubeEmails": 9,
-    "buyerTeamSpecialists": 0,
+    "youtubeRealtors": 0,
+    "verifiedYoutubeEmails": 0,
+    "buyerTeamSpecialists": 4,
     "instagramNewBuildTours": 4,
-    "buyerIntentThreads": 8,
+    "buyerIntentThreads": 4,
     "unseenBuyerThreads": 0,
     "investigativeNewsAndSubstacks": 9,
     "warrantySubdivisionCohorts": 6,
     "socialMarketHooks": 3,
-    "realtorSocialSignals": 7
+    "realtorSocialSignals": 6
   },
-  "youtubeRealtors": [
+  "youtubeRealtors": [],
+  "buyerTeamSpecialists": [
     {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "New Homes In Georgia by Shonnie Alridge",
-      "video_title": "Living In Hoschton, GA | Modern New Construction | 2 Primary Suites | Home Tour | Atlanta New Homes",
-      "source_url": "https://www.youtube.com/watch?v=1ecfj1hXARE",
-      "retrieved_on": "2026-12-22",
-      "view_count": 93948,
-      "transcript_excerpt": "BASE: $1799900 as of the publishing of this video. Home price is subject to change. Exclusively Listed by: Debora Refec, Wynd ...",
-      "verified_contact": {
-        "name": "Shonnie Alridge",
-        "first": "Shonnie",
-        "brokerage": "EXP Realty, LLC.",
-        "city": "Loganville",
-        "email": "shonnie.alridge@exprealty.com",
-        "phone": "6784728808",
-        "profile_source_url": "https://www.youtube.com/watch?v=1ecfj1hXARE"
-      }
+      "medium": "buyer_team_specialist",
+      "name": "Stephanie Houchin",
+      "first": "Stephanie",
+      "brokerage": "Compass",
+      "city": "Lavonia",
+      "email": "stephanie.houchin@compass.com",
+      "phone": "4044270631",
+      "mxOk": true,
+      "spfOk": true,
+      "dmarcOk": true,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/stephanie-houchin/",
+      "retrieved_on": "2026-12-22"
     },
     {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "New Homes In Georgia by Shonnie Alridge",
-      "video_title": "Living In Palmetto, GA | Dream Finders | Model Home Tour | Hemingway Plan | Atlanta New Homes",
-      "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
-      "retrieved_on": "2026-12-22",
-      "view_count": 3432,
-      "transcript_excerpt": "BASE: $442990 as of the publishing of this video. Home price is subject to change. The stylish, classic design of the Hemingway ...",
-      "verified_contact": {
-        "name": "Shonnie Alridge",
-        "first": "Shonnie",
-        "brokerage": "EXP Realty, LLC.",
-        "city": "Loganville",
-        "email": "shonnie.alridge@exprealty.com",
-        "phone": "6784728808",
-        "profile_source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw"
-      }
+      "medium": "buyer_team_specialist",
+      "name": "PATTY WEBB",
+      "first": "PATTY",
+      "brokerage": "Compass",
+      "city": "Atlanta",
+      "email": "patty.webb@compass.com",
+      "phone": "4044147644",
+      "mxOk": true,
+      "spfOk": true,
+      "dmarcOk": true,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/patty-webb/",
+      "retrieved_on": "2026-12-22"
     },
     {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "New Homes In Georgia by Shonnie Alridge",
-      "video_title": "Living In Dacula, GA | Custom Built Luxury Marvel | Home Tour | Gated Home | Atlanta New Homes",
-      "source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU",
-      "retrieved_on": "2026-12-22",
-      "view_count": 128078,
-      "transcript_excerpt": "BASE: $2100000 as of the publishing of this video. Home price is subject to change. Exclusively Listed by Daniel Peret,EXP ...",
-      "verified_contact": {
-        "name": "Shonnie Alridge",
-        "first": "Shonnie",
-        "brokerage": "EXP Realty, LLC.",
-        "city": "Loganville",
-        "email": "shonnie.alridge@exprealty.com",
-        "phone": "6784728808",
-        "profile_source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU"
-      }
+      "medium": "buyer_team_specialist",
+      "name": "Joy Bowman",
+      "first": "Joy",
+      "brokerage": "Compass",
+      "city": "Woodstock",
+      "email": "joy.bowman@compass.com",
+      "phone": "7708451850",
+      "mxOk": true,
+      "spfOk": true,
+      "dmarcOk": true,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/joy-bowman/",
+      "retrieved_on": "2026-12-22"
     },
     {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Atlanta Real Estate Channel",
-      "video_title": "Tour This INSANE LUXURY New Construction Home Near Atlanta GA!",
-      "source_url": "https://www.youtube.com/watch?v=Mfa6e949mY0",
-      "retrieved_on": "2026-12-22",
-      "view_count": 19253,
-      "transcript_excerpt": "Looking at homes near Atlanta GA? This Hoschton GA home tour takes you through a luxury new construction property in a ...",
-      "verified_contact": null
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Erin Coker - Atlanta Real Estate ",
-      "video_title": "Sellers REFUSE To Sell In Atlanta (Market Update November 2026)",
-      "source_url": "https://www.youtube.com/watch?v=0vZQnqkW-Tc",
-      "retrieved_on": "2026-12-22",
-      "view_count": 4284,
-      "transcript_excerpt": "Book a call with Erin: https://calendly.com/erincoker Track your property value in real time: ...",
-      "verified_contact": {
-        "name": "Erin Coker",
-        "first": "Erin",
-        "brokerage": "Compass",
-        "city": "Atlanta",
-        "email": "erin.coker@compass.com",
-        "phone": "404-956-0956",
-        "profile_source_url": "https://www.compass.com/agents/erin-coker/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Erin Coker - Atlanta Real Estate ",
-      "video_title": "Atlanta Condo NIGHTMARE! Can't Sell. Can't Rent. Can't Keep It!",
-      "source_url": "https://www.youtube.com/watch?v=cD8JpGOc3H0",
-      "retrieved_on": "2026-12-22",
-      "view_count": 286601,
-      "transcript_excerpt": "Making a Move? Let's Connect! Call or Text Erin Directly: 404-956-0956 Book a Call: https://calendly.com/erincoker Not in ...",
-      "verified_contact": {
-        "name": "Erin Coker",
-        "first": "Erin",
-        "brokerage": "Compass",
-        "city": "Atlanta",
-        "email": "erin.coker@compass.com",
-        "phone": "404-956-0956",
-        "profile_source_url": "https://www.compass.com/agents/erin-coker/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Tim Trevathan - Atlanta Georgia Living",
-      "video_title": "The Future of Atlanta Real Estate Will SHOCK You. My 2027 Market Prediction.",
-      "source_url": "https://www.youtube.com/watch?v=wA4D9Hl8UiM",
-      "retrieved_on": "2026-12-22",
-      "view_count": 8547,
-      "transcript_excerpt": "✅🏘️Take My FREE Neighborhood Quiz & Find Your Perfect Area!📍✅ https://tim-trevathan.gyrec.app/the-future-of-atlanta-re-349c0f ...",
-      "verified_contact": {
-        "name": "Tim Trevathan",
-        "first": "Tim",
-        "brokerage": "Virtual Properties Realty (Tim Trevathan Homes)",
-        "city": "Duluth",
-        "email": "realtortimt@gmail.com",
-        "phone": "770-906-0748",
-        "profile_source_url": "https://timtrevathanhomes.com/contact/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Tim Trevathan - Atlanta Georgia Living",
-      "video_title": "BEST UPGRADES on New Construction Homes in Atlanta, GA!",
-      "source_url": "https://www.youtube.com/watch?v=aQsTLU3eyNw",
-      "retrieved_on": "2026-12-22",
-      "view_count": 453,
-      "transcript_excerpt": "BEST UPGRADES on New Construction Homes in Atlanta, GA! ✓ How to Buy a New Construction Home in Georgia Step-by-Step ...",
-      "verified_contact": {
-        "name": "Tim Trevathan",
-        "first": "Tim",
-        "brokerage": "Virtual Properties Realty (Tim Trevathan Homes)",
-        "city": "Duluth",
-        "email": "realtortimt@gmail.com",
-        "phone": "770-906-0748",
-        "profile_source_url": "https://timtrevathanhomes.com/contact/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Living in Atlanta GA - Angelo Mirville",
-      "video_title": "NEW Construction Home Tour in Atlanta GA | Addison Floor Plan at Eastside Parc",
-      "source_url": "https://www.youtube.com/watch?v=EAvaYzpw6G8",
-      "retrieved_on": "2026-12-22",
-      "view_count": 137,
-      "transcript_excerpt": "Cell: 678-673-3303 ✉️ Email: info@angelomirville.com 🗓️ Free Real Estate Consultation: ...",
-      "verified_contact": {
-        "name": "Angelo Mirville",
-        "first": "Angelo",
-        "brokerage": "Real Broker, LLC",
-        "city": "McDonough",
-        "email": "info@angelomirville.com",
-        "phone": "678-673-3303",
-        "profile_source_url": "https://angelomirville.com/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Living in Atlanta GA - Angelo Mirville",
-      "video_title": "New Construction Homes by Rockhaven In Atlanta, Ga | Whisper Creek Subdivision Clifton (floorplan)",
-      "source_url": "https://www.youtube.com/watch?v=oeQKk0-KK6s",
-      "retrieved_on": "2026-12-22",
-      "view_count": 557,
-      "transcript_excerpt": "New Construction Homes by Rockhaven In Atlanta, Ga | Whisper Creek Subdivision Clifton (floorplan) Lets take a look into this ...",
-      "verified_contact": {
-        "name": "Angelo Mirville",
-        "first": "Angelo",
-        "brokerage": "Real Broker, LLC",
-        "city": "McDonough",
-        "email": "info@angelomirville.com",
-        "phone": "678-673-3303",
-        "profile_source_url": "https://angelomirville.com/"
-      }
+      "medium": "buyer_team_specialist",
+      "name": "DIONNE SANFORD",
+      "first": "DIONNE",
+      "brokerage": "EXP Realty, LLC.",
+      "city": "Locust Grove",
+      "email": "dionne.sanford@gmail.com",
+      "phone": "4045329825",
+      "mxOk": true,
+      "spfOk": true,
+      "dmarcOk": true,
+      "verified": true,
+      "source_url": "https://dionnesanford.exprealty.com/agents/42243/Dionne+Sanford",
+      "retrieved_on": "2026-12-22"
     }
   ],
-  "buyerTeamSpecialists": [],
   "instagramNewBuildTours": [
     {
       "medium": "instagram_new_build_tour",
@@ -222,7 +110,7 @@
       "source_url": "https://www.biggerpockets.com/forums/647/topics/848554-home-inspection-companies-in-atlanta",
       "retrieved_on": "2026-12-22",
       "published_at": "2020-10-11T18:08:25.000Z",
-      "age_hours": 54318,
+      "age_hours": 54320,
       "is_fresh_72h": false,
       "mentions_foresight": false,
       "excerpt": "Home inspection Companies in Atlanta # Home inspection Companies in Atlanta Following Atlanta, Georgia # Home inspection Companies in Atlanta William Hines Pittsburgh, PA · Member since 2012 · 10 posts · 9 votes I am looking for suggestions on good Home Inspectors in Atlanta. ## 7 Replies - close modal Ashish Acharya Business Member CPA,",
@@ -234,7 +122,7 @@
       "source_url": "https://www.biggerpockets.com/forums/52/topics/887739-seeking-a-reliable-home-inspector-in-atl",
       "retrieved_on": "2026-12-22",
       "published_at": "2020-10-31T03:11:28.000Z",
-      "age_hours": 53853,
+      "age_hours": 53855,
       "is_fresh_72h": false,
       "mentions_foresight": false,
       "excerpt": "Following # Seeking a reliable Home Inspector in ATL Sakib J. Investor · Los Angeles, CA · Member since 2020 · 154 posts · 32 votes Can someone recommend a solid, reliable Home Inspector or Home Inspection Company in Atlanta? ## 3 Replies - close modal Michael J. Abel Rental Property Investor · Atlanta, GA · Member since 2020 · 40 posts ·",
@@ -246,7 +134,7 @@
       "source_url": "https://www.biggerpockets.com/forums/311/topics/820183-home-inspection-in-atlanta-georgia",
       "retrieved_on": "2026-12-22",
       "published_at": "2022-08-09T04:14:01.000Z",
-      "age_hours": 38324,
+      "age_hours": 38325,
       "is_fresh_72h": false,
       "mentions_foresight": false,
       "excerpt": "# Home inspection in Atlanta Georgia Following # Home inspection in Atlanta Georgia Jessica Luan Member since 2020 · 4 posts · 1 vote Can anyone recommend a good home inspection company servicing atlanta Georgia metro area. ## 11 Replies - close modal Mitch Messer Lender · Playa del Carmen, México · Member since 2014 · 2k+ posts · 1k+ vot",
@@ -258,114 +146,57 @@
       "source_url": "https://www.biggerpockets.com/forums/647/topics/642205-home-inspector-in-kennesaw-ga",
       "retrieved_on": "2026-12-22",
       "published_at": "2018-12-18T12:28:44.000Z",
-      "age_hours": 70235,
+      "age_hours": 70237,
       "is_fresh_72h": false,
       "mentions_foresight": false,
       "excerpt": "Home inspector in Kennesaw GA? # Home inspector in Kennesaw GA? Following Atlanta, Georgia Evan O'Brien Investor · Kennesaw, GA · Member since 2016 · 37 posts · 14 votes Hi everyone! Any recommendations for a professional home inspector in/near Kennesaw, GA? Thanks! ## 3 Replies - close modal Julie Kern Investor · Taylorsville, GA · Membe",
       "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Seeking Reliable Home Inspector Recommendations in Marietta, GA",
-      "source_url": "https://nextdoor.com/p/G6CnRPt3yjTM/",
-      "retrieved_on": "2026-12-22",
-      "published_at": "2026-04-17T21:08:37.000Z",
-      "age_hours": 5979,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "Seeking Reliable Home Inspector Recommendations in Marietta, GA # Marietta, Georgia M. I. 17 Apr Snellville, GA Hello neighbors, I am looking for recommendations for a house inspector. Any suggestions for a reliable home inspector or anyone who is a home inspector? Feel free to DM me. Thanks! P. G. Marietta, GA· 17 Apr I am a home inspect",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA",
-      "source_url": "https://nextdoor.com/p/TDFM4T4qr74g/",
-      "retrieved_on": "2026-12-22",
-      "published_at": "2025-11-13T15:06:25.000Z",
-      "age_hours": 9705,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA # Atlanta, Georgia S S. G. 13 Nov 25 Atlanta, GA Need certified home inspector to see some properties for the market serious only thanks. Pm me Thanks!! S. R. Alpharetta, GA· 13 Nov 25 Are you looking for a home inspector? S. G. Atlanta, GA· 13 Nov 25 Steven yes correc",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Looking for certified electrician for home inspection - Buford, GA",
-      "source_url": "https://nextdoor.com/p/S4ybWR3yCdwD/",
-      "retrieved_on": "2026-12-22",
-      "published_at": "2025-09-26T22:13:08.000Z",
-      "age_hours": 10850,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "# Buford, Georgia G. A. 26 Sep 25 Buford, GA Am looking for a certified Electrician to do an inspection on the electrical in my home/office. He needs to be able to do a verifiable report and also help to fix a few exits sign. I don’t have very much to pay. Pls if anyone has any good suggestions l would appreciate it. Thank you. ... H. Flo",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Seeking reputable home inspectors in Birmingham, AL",
-      "source_url": "https://nextdoor.com/p/k-cTkHtQ9NdP/",
-      "retrieved_on": "2026-12-22",
-      "published_at": "2026-09-16T18:05:01.000Z",
-      "age_hours": 2334,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "# Birmingham, Alabama T. W. 16 Sep Birmingham, AL Does anyone know about Good Cents Inspectors or Griffith Home Analysis as being quality and reputable home inspectors??? ... K. ... I have used ... He is reasonably priced and very thorough.",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
     }
   ],
   "realtorSocialSignals": [
     {
       "platform": "tiktok",
-      "author": "",
+      "author": "N/A",
       "title": "TikTok - Make Your Day",
-      "excerpt": "TikTok - Make Your Day © 2026 TikTok # PeachPro Home Inspection ## peachpro.home.ins 110 Following 704 Followers 38.1K Likes ## Helping ATL homeowners buy with confidence. SERTIFIED and experienced 20+ years. ---",
+      "excerpt": "Highlights: TikTok - Make Your Day © 2026 TikTok # PeachPro Home Inspection ## peachpro.home.ins 110 Following 704 Followers 38.1K Likes ## Helping ATL homeowners buy with confidence. SERTIFIED and experienced 20+ years. The Weeknd ladygaga rauwalejandro JE ---",
       "source_url": "https://www.tiktok.com/@peachpro.home.ins",
-      "published_at": null,
+      "published_at": "N/A",
       "retrieved_on": "2026-12-22"
     },
     {
       "platform": "tiktok",
-      "author": "",
-      "title": "What Homebuyers Need to Know About Polybutylene Piping | TikTok",
-      "excerpt": "What Homebuyers Need to Know About Polybutylene Piping | TikTok ... Most people don’t even think to check this when buying a house… …and it can cost you thousands. Polybutylene piping. If the home was built in the late 80s to mid 90s, there’s a real chance it’s hiding behind the walls. And here’s the scary part… It doesn’t usually leak sl",
-      "source_url": "https://www.tiktok.com/@codydodgere/video/7626232577950633230",
-      "published_at": null,
-      "retrieved_on": "2026-12-22"
-    },
-    {
-      "platform": "tiktok",
-      "author": "",
+      "author": "N/A",
       "title": "TikTok - Make Your Day",
-      "excerpt": "# J.R. Crego North-ATL Realtor 758 Following 10.4K Followers 213.8K Likes ## 🏡 North Metro Atlanta Realtor with over 100 homes/land sold 🏗️ Real estate🏚️ • history👨‍🏫 678-576-7130 | jr@homefrontga.com | homefrontga.com - more info! Homefrontga.com ---",
-      "source_url": "https://www.tiktok.com/@jrcrego",
-      "published_at": null,
-      "retrieved_on": "2026-12-22"
-    },
-    {
-      "platform": "tiktok",
-      "author": "",
-      "title": "TikTok - Make Your Day",
-      "excerpt": "# Dr. Willie M Carpenter,CMI❌ ## apahomeinspections 2892 Following 3119 Followers 9346 Likes ## Minister, Certified Master Home Inspector, Author and Realtor. Serving people with faith, facts, and integrity—helping families protect their homes and peace. ---",
+      "excerpt": "Highlights: # Dr. Willie M Carpenter,CMI❌ ## apahomeinspections 2892 Following 3119 Followers 9346 Likes ## Minister, Certified Master Home Inspector, Author and Realtor. Serving people with faith, facts, and integrity—helping families protect their homes and peace. ---",
       "source_url": "https://www.tiktok.com/@apahomeinspections",
-      "published_at": null,
+      "published_at": "N/A",
       "retrieved_on": "2026-12-22"
     },
     {
       "platform": "tiktok",
-      "author": "",
-      "title": "A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises after closing.    #HomeInspection    #RealEstateTips    #TikTokRealtor    #FYP    #homebuyer      #TheCutlerRealEstate",
-      "excerpt": "dena.thecutlerrealestateDena Cutler · 2-4 Follow more # A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises afte",
-      "source_url": "https://www.tiktok.com/@dena.thecutlerrealestate/video/7467392368942206254",
-      "published_at": null,
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "excerpt": "Highlights: TikTok - Make Your Day # J.R. Crego North-ATL Realtor ## jrcrego 758 Following 10.4K Followers 213.8K Likes ## 🏡 North Metro Atlanta Realtor with over 100 homes/land sold 🏗️ Real estate🏚️ • history👨‍🏫 678-576-7130 | jr@homefrontga.com | homefrontga.com - more info! ---",
+      "source_url": "https://www.tiktok.com/@jrcrego",
+      "published_at": "N/A",
       "retrieved_on": "2026-12-22"
     },
     {
-      "platform": "instagram",
-      "author": "",
-      "title": "What Is the Due Diligence Period When Buying a House in Houston County, GA?",
-      "excerpt": "# What Is the Due Diligence Period When Buying a House in Houston County, GA? William Walton-Dean | September 25, 2026 ... It is a negotiated window, counted from the Binding Agreement Date, during which a buyer may inspect the property, investigate anything that matters to them, and terminate the contract for any reason with the earnest",
-      "source_url": "https://waltondeanrealty.com/blog/what-is-the-due-diligence-period-when-buying-a-house-in-houston-county-ga",
-      "published_at": null,
+      "platform": "tiktok",
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "excerpt": "Highlights: TikTok - Make Your Day # Jamiil ## realitourshow 763 Following 1809 Followers 26.8K Likes ## Atlanta Realtor focused on your success: First homes, new builds, and strong partnerships—your trusted guide to winning in real estate! Www.jamiilw.kw.com ---",
+      "source_url": "https://www.tiktok.com/@realitourshow",
+      "published_at": "N/A",
+      "retrieved_on": "2026-12-22"
+    },
+    {
+      "platform": "tiktok",
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "excerpt": "Highlights: TikTok - Make Your Day © 2026 TikTok # Colin Peebles Atlanta Realtor ## peebles.colin 118 Following 266 Followers 628 Likes ## 📍 ATL www.colinpeeblesrealtor.com Suggested accounts LISA 30.2M followers Doja Cat The Rock 80.4M ... Pinned 305",
+      "source_url": "https://www.tiktok.com/@peebles.colin",
+      "published_at": "N/A",
       "retrieved_on": "2026-12-22"
     },
     {
@@ -381,21 +212,21 @@
   "investigativeNewsAndSubstacks": [
     {
       "kind": "investigative_tv_print",
-      "title": "South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta",
-      "author": "Ashli Lincoln",
-      "published_at": "2025-09-15T23:12:26.000Z",
-      "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-homeowners-say-theyre-stuck-with-defective-homes-after-failed-property-inspections/QXPIIWMWTNBC3DSI2ALJNJR6H4/",
-      "retrieved_on": "2026-12-22",
-      "excerpt": "SOUTH FULTON, Ga. — Homeowners in South Fulton are facing costly repairs after discovering their homes failed inspection before purchase. Channel 2 investigative reporter Ashli Lincoln reports that these homes have major defects, leaving residents scared to live in them. The homes, located on Rock Rose Lane, require ex"
-    },
-    {
-      "kind": "investigative_tv_print",
       "title": "Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta",
       "author": "Justin Gray",
       "published_at": "2026-11-19T23:27:41.000Z",
       "source_url": "https://www.wsbtv.com/news/local/atlanta/water-mold-rotting-wood-owners-builder-battle-over-damage-multimillion-dollar-metro-home/RNTOX5UORRDCJLYOVEBNRK3A54/",
       "retrieved_on": "2026-12-22",
       "excerpt": "SANDY SPRINGS, Ga. — What began with peeling wallpaper inside a multimillion-dollar Sandy Springs home has turned into a legal battle over water, mold, rotting wood, and who should pay to fix it. The home is less than five years old, but owners Johnny and Tracy Miguel say the damage has forced their family out of the h"
+    },
+    {
+      "kind": "investigative_tv_print",
+      "title": "South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta",
+      "author": "Ashli Lincoln",
+      "published_at": "2025-09-15T23:12:26.000Z",
+      "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-homeowners-say-theyre-stuck-with-defective-homes-after-failed-property-inspections/QXPIIWMWTNBC3DSI2ALJNJR6H4/",
+      "retrieved_on": "2026-12-22",
+      "excerpt": "SOUTH FULTON, Ga. — Homeowners in South Fulton are facing costly repairs after discovering their homes failed inspection before purchase. Channel 2 investigative reporter Ashli Lincoln reports that these homes have major defects, leaving residents scared to live in them. The homes, located on Rock Rose Lane, require ex"
     },
     {
       "kind": "investigative_tv_print",
@@ -480,19 +311,19 @@
     },
     {
       "medium": "11_month_warranty_subdivision_cohort",
-      "title": "David Weekley Homes announces grand opening of Old Mill Preserve - Atlanta Agent Magazine",
-      "published_at": "2025-06-12T20:31:48.000Z",
-      "source_url": "https://atlantaagentmagazine.com/2025/06/12/old-mill-preserve-grand-opening/",
-      "retrieved_on": "2026-12-22",
-      "excerpt": "## David Weekley Homes announces grand opening of Old Mill Preserve by Elizabeth Kanzeg Rowland June 12, 2025 Image courtesy of David Weekley Homes Old Mill Preserve, a new age-restricted community from David Weekley Homes, will celebrate a grand opening on June 28. The Dallas ne"
-    },
-    {
-      "medium": "11_month_warranty_subdivision_cohort",
       "title": "Toll Brothers Announces New Luxury Home Community Now Open in Atlanta, Georgia | Urbanize Atlanta",
       "published_at": "2025-02-28T13:00:41.000Z",
       "source_url": "https://atlanta.urbanize.city/sponsored/toll-brothers-nolyn-pointe-atlanta-2025",
       "retrieved_on": "2026-12-22",
       "excerpt": "# Toll Brothers Announces New Luxury Home Community Now Open in Atlanta, Georgia ## Nolyn Pointe by Toll Brothers offers single-family homes in the Chosewood Park neighborhood of Atlanta with direct access to the Beltline Southside Trail February 28, 2025, 6:00AM Sponsored by Tol"
+    },
+    {
+      "medium": "11_month_warranty_subdivision_cohort",
+      "title": "David Weekley Homes announces grand opening of Old Mill Preserve - Atlanta Agent Magazine",
+      "published_at": "2025-06-12T20:31:48.000Z",
+      "source_url": "https://atlantaagentmagazine.com/2025/06/12/old-mill-preserve-grand-opening/",
+      "retrieved_on": "2026-12-22",
+      "excerpt": "## David Weekley Homes announces grand opening of Old Mill Preserve by Elizabeth Kanzeg Rowland June 12, 2025 Image courtesy of David Weekley Homes Old Mill Preserve, a new age-restricted community from David Weekley Homes, will celebrate a grand opening on June 28. The Dallas ne"
     },
     {
       "medium": "11_month_warranty_subdivision_cohort",
@@ -516,10 +347,10 @@
       "id": "hook_new_build_defects_atl",
       "defect_category": "structural_framing_and_ductwork",
       "theme_title": "Metro Atlanta New Construction Defect Alert: What Municipal Code Checks Miss",
-      "hook_headline": "Local Housing Alert: \"South Fulton homeowners say they’re stuck with defective homes after failed property ins\" — Why Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) Inspections Pay for Themselves",
+      "hook_headline": "Local Housing Alert: \"Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta\" — Why Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) Inspections Pay for Themselves",
       "negotiation_leverage": "$2,400–$9,800+ in pre-closing builder punch-list repairs (disconnected attic exhausts, missing kick-out flashing, unsealed penetrations)",
       "pricing_anchor": "Pre-Drywall From $275 | Final New Construction From $400",
-      "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-homeowners-say-theyre-stuck-with-defective-homes-after-failed-property-inspections/QXPIIWMWTNBC3DSI2ALJNJR6H4/",
+      "source_url": "https://www.wsbtv.com/news/local/atlanta/water-mold-rotting-wood-owners-builder-battle-over-damage-multimillion-dollar-metro-home/RNTOX5UORRDCJLYOVEBNRK3A54/",
       "retrieved_on": "2026-12-22"
     },
     {
