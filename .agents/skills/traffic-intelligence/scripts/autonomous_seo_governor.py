@@ -99,7 +99,8 @@ def run_governor_cycle(
     """Execute one complete 92%-autonomous closed-loop SEO cycle for an isolated venture."""
     ws, db_path, cfg = resolve_venture_paths(workspace)
     venture_slug = cfg.get("venture_slug", ws.name)
-    core = fetch_core_updates_live()
+    cooldown_days = int(cfg.get("core_update_cooldown_days", 7))
+    core = fetch_core_updates_live(cooldown_days=cooldown_days)
     sync_info = run_sync(ws, days=sync_days)
 
     store = AnalyticsStore(db_path)

@@ -2,6 +2,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
 
+export function loadAnalyticsConfig(rootDir) {
+  const cfgPath = path.join(rootDir, '.analytics', 'config.json');
+  if (!fs.existsSync(cfgPath)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
 export function loadGovernorBrief(rootDir) {
   const briefPath = path.join(rootDir, '.analytics', 'governor_brief.json');
   if (!fs.existsSync(briefPath)) return null;
@@ -25,8 +35,14 @@ function getLatestIncidentText(inc) {
   return String(inc?.external_desc || '').trim();
 }
 
-export async function evaluateLiveCoreUpdateGate(rootDir, cooldownDays = 7) {
+export async function evaluateLiveCoreUpdateGate(rootDir, cooldownDays) {
   const brief = loadGovernorBrief(rootDir);
+  const cfg = loadAnalyticsConfig(rootDir);
+  const resolvedCooldownDays = Number.isFinite(Number(cooldownDays))
+    ? Number(cooldownDays)
+    : Number.isFinite(Number(cfg.core_update_cooldown_days))
+      ? Number(cfg.core_update_cooldown_days)
+      : 7;
   try {
     const res = await fetch('https://status.search.google.com/incidents.json', {
       signal: AbortSignal.timeout(8000),
@@ -34,7 +50,7 @@ export async function evaluateLiveCoreUpdateGate(rootDir, cooldownDays = 7) {
     if (res.ok) {
       const incidents = await res.json();
       const nowMs = Date.now();
-      const cooldownMs = cooldownDays * 86400 * 1000;
+      const cooldownMs = resolvedCooldownDays * 86400 * 1000;
       const preannounced = [];
       const blocking = incidents.filter((inc) => {
         if (String(inc.service_name || '').toLowerCase() !== 'ranking') return false;

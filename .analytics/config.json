@@ -1,5 +1,6 @@
 {
   "venture_slug": "foresight-home-inspections",
+  "core_update_cooldown_days": 0,
   "public_base_url": "https://www.fhinspectionsatl.com",
   "gsc_site_url": "auto",
   "ga4_property_id": "342062426",
