@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">0</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (2)</option>
+          <option value="ALL">📍 All Cities (0)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_bd40e43e21","role":"LIST_AGENT","name":"SUMMER BRADY","first":"SUMMER","phone":"(678) 928-5792","clean_phone":"6789285792","brokerage":"Mainstay Brokerage LLC","city":"Decatur","quadrant":"EAST","mlsFeed":"FMLS","address":"3412 Warbler Drive","price":"$145,000","raw_price":145000,"date":"2026-12-21"},{"id":"fmls_pending_26eae32936","role":"LIST_AGENT","name":"Catherine Ledford","first":"Catherine","phone":"(678) 540-8650","clean_phone":"6785408650","brokerage":"Heritage Home Rentals, LLC","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"5000 Beth Street","price":"$180,000","raw_price":180000,"date":"2026-12-21"}];
+    const underContractFilers = [];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';

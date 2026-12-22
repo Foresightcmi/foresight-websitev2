@@ -1494,5 +1494,45 @@
     "messageId": "<92fc6b19-9aec-69a7-3e98-da3ad10ec119@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870911.html",
     "sentAt": "2026-12-21T18:57:41.683Z"
+  },
+  {
+    "recordId": "NC-7823557",
+    "address": "4320 Whisper Lane, Cumming, GA 30041",
+    "recipient": "jlowry@youneedresults.com",
+    "messageId": "<c344586d-f008-f1f4-7fe9-29288d0bf6b8@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7823557.html",
+    "sentAt": "2026-12-22T14:29:02.246Z"
+  },
+  {
+    "recordId": "NC-7840904",
+    "address": "6445 Pinin Place 641, Cumming, GA 30041",
+    "recipient": "kamicboz@gmail.com",
+    "messageId": "<0e0883e8-25b9-be00-4253-32d63052ca3c@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7840904.html",
+    "sentAt": "2026-12-22T14:29:22.219Z"
+  },
+  {
+    "recordId": "NC-7852450",
+    "address": "3410 Tate Lane, Cumming, GA 30041",
+    "recipient": "skim@pbgbuilt.com",
+    "messageId": "<3d175a66-436b-6346-55d4-6395e722536c@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7852450.html",
+    "sentAt": "2026-12-22T14:29:42.274Z"
+  },
+  {
+    "recordId": "NC-7848843",
+    "address": "1560 Ewing Chapel Road, Dacula, GA 30019",
+    "recipient": "ikefabphp@gmail.com",
+    "messageId": "<d722f8d2-e1ea-a908-1938-a77535218e58@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7848843.html",
+    "sentAt": "2026-12-22T14:30:02.202Z"
+  },
+  {
+    "recordId": "NC-7863501",
+    "address": "1563 Whitley Road, Dacula, GA 30019",
+    "recipient": "info@georgia-estate.com",
+    "messageId": "<2bf9b4eb-9b02-7861-ca48-1a2b6028d8a9@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7863501.html",
+    "sentAt": "2026-12-22T14:30:22.074Z"
   }
 ]
