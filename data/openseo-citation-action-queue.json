@@ -37,7 +37,7 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "BLOCKED_BY_CLOUDFLARE",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
@@ -46,7 +46,7 @@
       "http_status": 0,
       "http_note": "adsolutions.yp.com DNS lookup failed from Python host; browser remote debugging unavailable.",
       "mx_ok": null,
-      "blocker": "Requires YP/Thryv account login + automated phone/SMS verification to (678) 480-2110. Shares network with Superpages & DexKnows."
+      "blocker": "Verified in real Chrome 2026-12-21: Cloudflare block page (\"Sorry, you have been blocked \u2014 You are unable to access www.yellowpages.com\"). Also requires YP/Thryv account + phone/SMS verification to (678) 480-2110."
     },
     {
       "id": "openseo-gap-2",
@@ -59,14 +59,14 @@
       ],
       "category": "Review aggregator widget/profile",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "BLOCKED_BY_LOGIN_OR_SIGNUP",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://admin.trustindex.io/login",
       "http_status": 200,
       "mx_ok": null,
-      "blocker": "Free-forever Review Summary Page requires owner account signup (decline paid widget/trial upsells)."
+      "blocker": "Verified in real Chrome 2026-12-21: not signed in; admin.trustindex.io/login prompts for Email + Password or \"Create a free account\" (decline paid widget/trial upsells)."
     },
     {
       "id": "openseo-gap-3",
@@ -80,14 +80,14 @@
       ],
       "category": "Business directory",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "NEEDS_OWNER_ACCOUNT_OR_PRIVACY_CLAIM",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
-      "submission_url": "https://www.zoominfo.com/about-zoominfo/privacy-center",
+      "submission_url": "https://www.zoominfo.com/trust-center/your-privacy/",
       "http_status": 200,
       "mx_ok": null,
-      "blocker": "Requires ZoomInfo account/verification to claim or submit a company update."
+      "blocker": "Verified in real Chrome 2026-12-21: /about-zoominfo/privacy-center redirects to /trust-center (no self-serve free listing form without account or privacy update request)."
     },
     {
       "id": "openseo-gap-4",
@@ -100,14 +100,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://www.superpages.com/",
       "http_status": 403,
       "mx_ok": null,
-      "blocker": "HTTP 403 bot shield; uses YP/Thryv claim flow with phone/email verification."
+      "blocker": "HTTP 403 bot shield; shares YP/Thryv claim network blocked at Cloudflare on yellowpages.com/claim-your-listing (2026-12-21)."
     },
     {
       "id": "openseo-gap-5",
@@ -120,14 +120,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://www.dexknows.com/",
       "http_status": 403,
       "mx_ok": null,
-      "blocker": "HTTP 403 bot shield; Claim Your Listings flow requires reCAPTCHA + account + phone/SMS verification."
+      "blocker": "HTTP 403 bot shield; shares YP/Thryv claim network blocked at Cloudflare on yellowpages.com/claim-your-listing (2026-12-21)."
     },
     {
       "id": "openseo-gap-6",
@@ -140,14 +140,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
+      "status": "BLOCKED_BY_CLOUDFLARE",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://www.manta.com/",
       "http_status": 403,
       "mx_ok": null,
-      "blocker": "HTTP 403 bot shield; free Add Business flow requires email account creation (skip paid upsells)."
+      "blocker": "Verified in real Chrome 2026-12-21: Cloudflare Turnstile challenge (\"Just a moment... Verifying...\"). Do not bypass."
     },
     {
       "id": "openseo-gap-7",
@@ -202,14 +202,16 @@
       ],
       "category": "Editorial pitch (flipped-house guide)",
       "priority": 3,
-      "status": "NEEDS_OWNER_WEB_FORM",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "contact@housesmarketplace.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://housesmarketplace.com/contact/",
       "http_status": 200,
       "mx_ok": true,
-      "blocker": "No verbatim email printed on live /contact/ page; web form only (Chrome remote debugging unavailable)."
+      "blocker": "Web form includes reCAPTCHA (grecaptcha-badge); staged humanized Gmail draft to verbatim top-bar email contact@housesmarketplace.com (MX 5 mta-gw.infomaniak.ch.) in plsinspectnow@gmail.com for 9 AM ET dispatch.",
+      "email_source_url": "https://housesmarketplace.com/contact/",
+      "gmail_draft_id": "r7365250674269935723"
     },
     {
       "id": "openseo-gap-10",
@@ -222,14 +224,14 @@
       ],
       "category": "Local/editorial radon guide",
       "priority": 3,
-      "status": "UNREACHABLE_SSL_TIMEOUT",
+      "status": "UNREACHABLE_BROWSER_ERROR",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://businessfig.com/contact-us/",
       "http_status": 0,
       "mx_ok": true,
-      "blocker": "SSL handshake timeout / unexpected EOF across /, /contact-us/, and /write-for-us/ on 2026-12-21."
+      "blocker": "Verified in real Chrome 2026-12-21: ERR_CONNECTION_CLOSED (\"businessfig.com unexpectedly closed the connection\"). Previously SSL timeout from Python."
     },
     {
       "id": "openseo-gap-11",
@@ -242,14 +244,16 @@
       ],
       "category": "Local city directory",
       "priority": 2,
-      "status": "NEEDS_OWNER_WEB_FORM",
+      "status": "SUBMITTED_LIVE_PENDING_EMAIL_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://alpharettatoprated.com/claim",
       "http_status": 200,
       "mx_ok": true,
-      "blocker": "Live free /claim page confirmed HTTP 200; Chrome remote debugging unavailable to complete interactive submission."
+      "blocker": "Submitted live 2026-12-21 (free listing, SAB street address omitted, zero CAPTCHA). Owner just needs to open status URL and request/click magic sign-in link sent to inspect@foresightcmi.com.",
+      "confirmation_url": "https://alpharettatoprated.com/claim/verify?claim=c333905328",
+      "confirmation_message": "Your claim was saved. Check its status to see what is pending."
     },
     {
       "id": "openseo-gap-12",
@@ -262,7 +266,7 @@
       ],
       "category": "Regional guide (Gwinnett)",
       "priority": 3,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SUBMITTED_LIVE_WEB_FORM",
       "contact_email": "info@northatlantastar.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
@@ -271,7 +275,8 @@
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r6262697524719565979",
-      "blocker": null
+      "blocker": "Submitted live 2026-12-21 via /submit-business-story/ (free editorial, input_10 public street address left blank, zero CAPTCHA). Gmail draft r6262697524719565979 kept unsent to avoid double-pitching.",
+      "confirmation_message": "Thanks for contacting us! We will get in touch with you shortly."
     },
     {
       "id": "openseo-gap-13",
@@ -321,10 +326,14 @@
   ],
   "last_executed_on": "2026-12-21",
   "execution_counts": {
-    "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY": 6,
+    "BLOCKED_BY_CLOUDFLARE": 2,
+    "BLOCKED_BY_LOGIN_OR_SIGNUP": 1,
+    "NEEDS_OWNER_ACCOUNT_OR_PRIVACY_CLAIM": 1,
+    "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY": 2,
     "SKIPPED_PAID_ONLY": 1,
     "GMAIL_DRAFT_STAGED": 4,
-    "NEEDS_OWNER_WEB_FORM": 2,
-    "UNREACHABLE_SSL_TIMEOUT": 1
+    "UNREACHABLE_BROWSER_ERROR": 1,
+    "SUBMITTED_LIVE_PENDING_EMAIL_VERIFY": 1,
+    "SUBMITTED_LIVE_WEB_FORM": 1
   }
 }

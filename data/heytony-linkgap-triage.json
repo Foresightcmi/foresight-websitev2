@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-21T21:40:00-05:00",
   "retrieved_on": "2026-12-21",
   "dispatchMode": "DRAFT_ONLY",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "linkgap-1",
@@ -85,8 +85,9 @@
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
-      "respaCompliant": true
+      "status": "SUPERSEDED_BY_LIVE_WEB_FORM",
+      "respaCompliant": true,
+      "note": "Submitted live via https://northatlantastar.com/submit-business-story/ on 2026-12-21; keep Gmail draft unsent to avoid double-pitching."
     },
     {
       "id": "openseo-draft-georgiacostguide",
@@ -97,6 +98,21 @@
       "gmail_draft_id": "r5866348227013358841",
       "source_url": "https://georgiacostguide.com/about",
       "subject": "Current Metro Atlanta home inspection rates for Georgia Cost Guide",
+      "retrieved_on": "2026-12-21",
+      "dnsMxVerified": true,
+      "httpStatus": 200,
+      "status": "GMAIL_DRAFT_STAGED",
+      "respaCompliant": true
+    },
+    {
+      "id": "openseo-draft-housesmarketplace",
+      "strategy": "OpenSEO Follow Editorial Source Pitch (Flipped Homes)",
+      "organization": "Houses Marketplace \u2014 Editorial Desk",
+      "domain": "housesmarketplace.com",
+      "contact_email": "contact@housesmarketplace.com",
+      "gmail_draft_id": "r7365250674269935723",
+      "source_url": "https://housesmarketplace.com/contact/",
+      "subject": "Southeast flipped-home inspection notes & free GA buyer tools",
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
