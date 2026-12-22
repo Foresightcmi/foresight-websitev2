@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T21:40:00-05:00",
-  "retrieved_on": "2026-12-21",
+  "generatedAt": "2026-12-22T08:10:00-05:00",
+  "retrieved_on": "2026-12-22",
   "dispatchMode": "DRAFT_ONLY",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "linkgap-1",
@@ -114,6 +114,21 @@
       "source_url": "https://housesmarketplace.com/contact/",
       "subject": "Southeast flipped-home inspection notes & free GA buyer tools",
       "retrieved_on": "2026-12-21",
+      "dnsMxVerified": true,
+      "httpStatus": 200,
+      "status": "GMAIL_DRAFT_STAGED",
+      "respaCompliant": true
+    },
+    {
+      "id": "openseo-draft-businessfig",
+      "strategy": "OpenSEO Follow Guest Article Pitch (Georgia Radon & Due Diligence)",
+      "organization": "Businessfig \u2014 Editorial Desk",
+      "domain": "businessfig.com",
+      "contact_email": "info@businessfig.com",
+      "gmail_draft_id": "r2657943322593454403",
+      "source_url": "https://businessfig.com/contact-us/",
+      "subject": "Guest article pitch: Georgia radon testing during due diligence",
+      "retrieved_on": "2026-12-22",
       "dnsMxVerified": true,
       "httpStatus": 200,
       "status": "GMAIL_DRAFT_STAGED",

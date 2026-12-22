@@ -224,14 +224,16 @@
       ],
       "category": "Local/editorial radon guide",
       "priority": 3,
-      "status": "UNREACHABLE_BROWSER_ERROR",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "info@businessfig.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-21",
+      "retrieved_on": "2026-12-22",
       "submission_url": "https://businessfig.com/contact-us/",
-      "http_status": 0,
+      "email_source_url": "https://businessfig.com/contact-us/",
+      "http_status": 200,
       "mx_ok": true,
-      "blocker": "Verified in real Chrome 2026-12-21: ERR_CONNECTION_CLOSED (\"businessfig.com unexpectedly closed the connection\"). Previously SSL timeout from Python."
+      "gmail_draft_id": "r2657943322593454403",
+      "blocker": "Recovered 2026-12-22 (live HTML, zero CAPTCHA, MX 0 businessfig.com.). Staged humanized guest-article pitch draft r2657943322593454403 in plsinspectnow@gmail.com for owner review before sending."
     },
     {
       "id": "openseo-gap-11",
@@ -251,7 +253,7 @@
       "submission_url": "https://alpharettatoprated.com/claim",
       "http_status": 200,
       "mx_ok": true,
-      "blocker": "Submitted live 2026-12-21 (free listing, SAB street address omitted, zero CAPTCHA). Owner just needs to open status URL and request/click magic sign-in link sent to inspect@foresightcmi.com.",
+      "blocker": "Submitted live 2026-12-21 (free listing, SAB street address omitted, zero CAPTCHA). Checked 2026-12-22: no magic link sent yet; #step-signin stays hidden until clicked and links expire in 15 min. inspect@foresightcmi.com is verified published on fhinspectionsatl.com homepage. Gmail cloud token timed out 2026-12-22, so owner should click the page button and complete the 15-min sign-in link while checking inspect@foresightcmi.com.",
       "confirmation_url": "https://alpharettatoprated.com/claim/verify?claim=c333905328",
       "confirmation_message": "Your claim was saved. Check its status to see what is pending."
     },
@@ -324,15 +326,14 @@
       "blocker": null
     }
   ],
-  "last_executed_on": "2026-12-21",
+  "last_executed_on": "2026-12-22",
   "execution_counts": {
     "BLOCKED_BY_CLOUDFLARE": 2,
     "BLOCKED_BY_LOGIN_OR_SIGNUP": 1,
     "NEEDS_OWNER_ACCOUNT_OR_PRIVACY_CLAIM": 1,
     "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY": 2,
     "SKIPPED_PAID_ONLY": 1,
-    "GMAIL_DRAFT_STAGED": 4,
-    "UNREACHABLE_BROWSER_ERROR": 1,
+    "GMAIL_DRAFT_STAGED": 5,
     "SUBMITTED_LIVE_PENDING_EMAIL_VERIFY": 1,
     "SUBMITTED_LIVE_WEB_FORM": 1
   }
