@@ -180,7 +180,7 @@
       ],
       "category": "Editorial pitch (flipped-house guide)",
       "priority": 3,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "contact_email": "hello@fancypantshomes.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
@@ -189,6 +189,8 @@
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r5716925015990437905",
+      "gmail_message_id": "1a2a083ea4e7107e",
+      "sent_at": "2026-12-22T09:01:23-05:00",
       "blocker": null
     },
     {
@@ -202,16 +204,18 @@
       ],
       "category": "Editorial pitch (flipped-house guide)",
       "priority": 3,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "contact_email": "contact@housesmarketplace.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
       "submission_url": "https://housesmarketplace.com/contact/",
       "http_status": 200,
       "mx_ok": true,
-      "blocker": "Web form includes reCAPTCHA (grecaptcha-badge); staged humanized Gmail draft to verbatim top-bar email contact@housesmarketplace.com (MX 5 mta-gw.infomaniak.ch.) in plsinspectnow@gmail.com for 9 AM ET dispatch.",
+      "blocker": "Web form includes reCAPTCHA (grecaptcha-badge); sent humanized email to verbatim top-bar email contact@housesmarketplace.com (MX 5 mta-gw.infomaniak.ch.) from plsinspectnow@gmail.com.",
       "email_source_url": "https://housesmarketplace.com/contact/",
-      "gmail_draft_id": "r7365250674269935723"
+      "gmail_draft_id": "r7365250674269935723",
+      "gmail_message_id": "1a2a083cfe480d60",
+      "sent_at": "2026-12-22T09:01:17-05:00"
     },
     {
       "id": "openseo-gap-10",
@@ -224,7 +228,7 @@
       ],
       "category": "Local/editorial radon guide",
       "priority": 3,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "contact_email": "info@businessfig.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-22",
@@ -233,7 +237,9 @@
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r2657943322593454403",
-      "blocker": "Recovered 2026-12-22 (live HTML, zero CAPTCHA, MX 0 businessfig.com.). Staged humanized guest-article pitch draft r2657943322593454403 in plsinspectnow@gmail.com for owner review before sending."
+      "gmail_message_id": "1a2a0840a87ae676",
+      "sent_at": "2026-12-22T09:01:30-05:00",
+      "blocker": null
     },
     {
       "id": "openseo-gap-11",
@@ -291,7 +297,7 @@
       ],
       "category": "Local city directory (Peachtree City)",
       "priority": 2,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "contact_email": "produce@ptcpeople.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
@@ -300,6 +306,8 @@
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r1087540715976151999",
+      "gmail_message_id": "1a2a083dc041f44e",
+      "sent_at": "2026-12-22T09:01:20-05:00",
       "blocker": null
     },
     {
@@ -314,7 +322,7 @@
       ],
       "category": "Georgia pricing guide (also check intakez.com DA 15)",
       "priority": 2,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "contact_email": "eric@georgiaseocompany.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
       "retrieved_on": "2026-12-21",
@@ -323,6 +331,8 @@
       "http_status": 200,
       "mx_ok": true,
       "gmail_draft_id": "r5866348227013358841",
+      "gmail_message_id": "1a2a083f6f981eb1",
+      "sent_at": "2026-12-22T09:01:27-05:00",
       "blocker": null
     }
   ],
@@ -333,7 +343,7 @@
     "NEEDS_OWNER_ACCOUNT_OR_PRIVACY_CLAIM": 1,
     "BLOCKED_BY_CLOUDFLARE_OR_THRYV_VERIFY": 2,
     "SKIPPED_PAID_ONLY": 1,
-    "GMAIL_DRAFT_STAGED": 5,
+    "SENT_LIVE": 5,
     "SUBMITTED_LIVE_PENDING_EMAIL_VERIFY": 1,
     "SUBMITTED_LIVE_WEB_FORM": 1
   }

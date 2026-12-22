@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T08:10:00-05:00",
+  "generatedAt": "2026-12-22T09:01:30-05:00",
   "retrieved_on": "2026-12-22",
-  "dispatchMode": "DRAFT_ONLY",
+  "dispatchMode": "MIXED_LIVE_AND_DRAFT",
   "count": 9,
   "items": [
     {
@@ -50,12 +50,14 @@
       "domain": "ptcpeople.com",
       "contact_email": "produce@ptcpeople.com",
       "gmail_draft_id": "r1087540715976151999",
+      "gmail_message_id": "1a2a083dc041f44e",
+      "sentAt": "2026-12-22T09:01:20-05:00",
       "source_url": "https://ptcpeople.com/about-us/",
       "subject": "Adding Foresight Home Inspections to Best in PTC",
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "respaCompliant": true
     },
     {
@@ -65,12 +67,14 @@
       "domain": "fancypantshomes.com",
       "contact_email": "hello@fancypantshomes.com",
       "gmail_draft_id": "r5716925015990437905",
+      "gmail_message_id": "1a2a083ea4e7107e",
+      "sentAt": "2026-12-22T09:01:23-05:00",
       "source_url": "https://www.fancypantshomes.com/contact-us/",
       "subject": "Southeast home-flip inspection data & free buyer tools",
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "respaCompliant": true
     },
     {
@@ -96,12 +100,14 @@
       "domain": "georgiacostguide.com",
       "contact_email": "eric@georgiaseocompany.com",
       "gmail_draft_id": "r5866348227013358841",
+      "gmail_message_id": "1a2a083f6f981eb1",
+      "sentAt": "2026-12-22T09:01:27-05:00",
       "source_url": "https://georgiacostguide.com/about",
       "subject": "Current Metro Atlanta home inspection rates for Georgia Cost Guide",
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "respaCompliant": true
     },
     {
@@ -111,12 +117,14 @@
       "domain": "housesmarketplace.com",
       "contact_email": "contact@housesmarketplace.com",
       "gmail_draft_id": "r7365250674269935723",
+      "gmail_message_id": "1a2a083cfe480d60",
+      "sentAt": "2026-12-22T09:01:17-05:00",
       "source_url": "https://housesmarketplace.com/contact/",
       "subject": "Southeast flipped-home inspection notes & free GA buyer tools",
       "retrieved_on": "2026-12-21",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "respaCompliant": true
     },
     {
@@ -126,12 +134,14 @@
       "domain": "businessfig.com",
       "contact_email": "info@businessfig.com",
       "gmail_draft_id": "r2657943322593454403",
+      "gmail_message_id": "1a2a0840a87ae676",
+      "sentAt": "2026-12-22T09:01:30-05:00",
       "source_url": "https://businessfig.com/contact-us/",
       "subject": "Guest article pitch: Georgia radon testing during due diligence",
       "retrieved_on": "2026-12-22",
       "dnsMxVerified": true,
       "httpStatus": 200,
-      "status": "GMAIL_DRAFT_STAGED",
+      "status": "SENT_LIVE",
       "respaCompliant": true
     }
   ]
