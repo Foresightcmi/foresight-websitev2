@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ProofOverVolumeSection from './ProofOverVolumeSection';
 
 export default function TrueValueComparison() {
   return (
@@ -131,6 +132,8 @@ export default function TrueValueComparison() {
             </Link>
           </div>
         </div>
+
+        <ProofOverVolumeSection compact />
       </div>
     </section>
   );

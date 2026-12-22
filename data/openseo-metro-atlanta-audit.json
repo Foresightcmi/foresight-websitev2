@@ -1,0 +1,207 @@
+{
+  "audit_meta": {
+    "target_domain": "fhinspectionsatl.com",
+    "target_business": "Foresight Home Inspections, LLC",
+    "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2",
+    "project_id": "13a02b43-6ebe-4787-9db4-7cc31ef688d2",
+    "retrieved_on": "2026-12-20",
+    "data_provider": "OpenSEO (DataForSEO backend, Free Plan trial)",
+    "cost_summary": {
+      "starting_balance_usd": 0.50,
+      "total_spent_usd": 0.38,
+      "ending_balance_usd": 0.12,
+      "by_feature_displayed_usd": {
+        "backlinks": 0.34,
+        "local_seo": 0.04
+      },
+      "rounding_note": "Initial run spent $0.35 ($0.15 left); Top pages broken-link verification added $0.02 ($0.38 total spent, $0.12 left)."
+    }
+  },
+  "gbp_profile": {
+    "title": "Foresight Home Inspections, LLC",
+    "primary_category": "Home inspector",
+    "rating": 4.8,
+    "review_count": 53,
+    "public_address": null,
+    "sab_note": "No public address on GBP; Google places centroid in Tucker / Stone Mountain area (East DeKalb).",
+    "grid_center": {
+      "lat": 33.782618,
+      "lng": -84.2131585
+    },
+    "cid": "7877073596469852578",
+    "place_id": "ChIJycv6lQ6v9YgRorkxk7P8UG0",
+    "claimed_status": null,
+    "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/local-seo/50e77775-3afd-4a74-86c2-036292ac4a41",
+    "retrieved_on": "2026-12-20"
+  },
+  "local_rank_grid_3x3": {
+    "config": {
+      "label": "Town",
+      "grid_size": 3,
+      "spacing_km": 2,
+      "width_miles": 2.5,
+      "points": 9,
+      "cost_estimate_per_keyword_usd": 0.027
+    },
+    "caveat": "All 9 points lie within 2.5 miles of the SAB centroid (Tucker/Stone Mountain/Decatur). Google Maps strongly favors listings with visible street addresses right at the pin over hidden-address Service-Area Businesses, and OpenSEO does not return competitor categories, websites, or claimed status.",
+    "keywords": {
+      "home inspection": {
+        "captured_at_utc": "2026-12-21T04:18:54.187Z",
+        "avg_rank": null,
+        "in_top_3_pct": 0,
+        "found_points": 0,
+        "total_points": 9,
+        "points": [
+          { "point": "R1C1", "lat": 33.8007054, "lng": -84.2347745, "foresight_rank": null, "results_count": 17, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" } ] },
+          { "point": "R1C2", "lat": 33.8007054, "lng": -84.2131585, "foresight_rank": null, "results_count": 18, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Win Home Inspections of Ga", "rating": null, "reviews": null, "address": "1412 Idlewood Rd, Tucker, GA 30084" } ] },
+          { "point": "R1C3", "lat": 33.8007054, "lng": -84.1915425, "foresight_rank": null, "results_count": 18, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "BUILD WORTH INSPECTIONS", "rating": null, "reviews": null, "address": "739 Main St #8, Stone Mountain, GA 30083" }, { "rank": 3, "title": "Welcome Home Property Inspctn", "rating": 5.0, "reviews": 1, "address": "Stone Mountain, GA 30083" } ] },
+          { "point": "R2C1", "lat": 33.782618, "lng": -84.2347745, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" }, { "rank": 3, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" } ] },
+          { "point": "R2C2", "lat": 33.782618, "lng": -84.2131585, "foresight_rank": null, "results_count": 15, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" } ] },
+          { "point": "R2C3", "lat": 33.782618, "lng": -84.1915425, "foresight_rank": null, "results_count": 16, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "BUILD WORTH INSPECTIONS", "rating": null, "reviews": null, "address": "739 Main St #8, Stone Mountain, GA 30083" }, { "rank": 3, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" } ] },
+          { "point": "R3C1", "lat": 33.7645306, "lng": -84.2347745, "foresight_rank": null, "results_count": 19, "top_3": [ { "rank": 1, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Livsey Home Inspection", "rating": 5.0, "reviews": 1, "address": "2828 Toney Dr, Decatur, GA 30032" } ] },
+          { "point": "R3C2", "lat": 33.7645306, "lng": -84.2131585, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Williams Home Inspection Services", "rating": 5.0, "reviews": 4, "address": "1984 Wedgewood Dr, Stone Mountain, GA 30088" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "R J's Home Inspection Services", "rating": null, "reviews": null, "address": "2344 Deer Pass Way, Decatur, GA 30035" } ] },
+          { "point": "R3C3", "lat": 33.7645306, "lng": -84.1915425, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Williams Home Inspection Services", "rating": 5.0, "reviews": 4, "address": "1984 Wedgewood Dr, Stone Mountain, GA 30088" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "BUILD WORTH INSPECTIONS", "rating": null, "reviews": null, "address": "739 Main St #8, Stone Mountain, GA 30083" } ] }
+        ]
+      },
+      "home inspector near me": {
+        "captured_at_utc": "2026-12-21T04:20:29.376Z",
+        "avg_rank": null,
+        "in_top_3_pct": 0,
+        "found_points": 0,
+        "total_points": 9,
+        "points": [
+          { "point": "R1C1", "lat": 33.8007054, "lng": -84.2347745, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" } ] },
+          { "point": "R1C2", "lat": 33.8007054, "lng": -84.2131585, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Win Home Inspections of Ga", "rating": null, "reviews": null, "address": "1412 Idlewood Rd, Tucker, GA 30084" } ] },
+          { "point": "R1C3", "lat": 33.8007054, "lng": -84.1915425, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "BUILD WORTH INSPECTIONS", "rating": null, "reviews": null, "address": "739 Main St #8, Stone Mountain, GA 30083" }, { "rank": 3, "title": "Welcome Home Property Inspctn", "rating": 5.0, "reviews": 1, "address": "Stone Mountain, GA 30083" } ] },
+          { "point": "R2C1", "lat": 33.782618, "lng": -84.2347745, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" }, { "rank": 2, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 3, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" } ] },
+          { "point": "R2C2", "lat": 33.782618, "lng": -84.2131585, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" } ] },
+          { "point": "R2C3", "lat": 33.782618, "lng": -84.1915425, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "First Look Home Inspections LLC", "rating": 5.0, "reviews": 9, "address": "1760 Oak Crest Ct, Tucker, GA 30084" }, { "rank": 2, "title": "BUILD WORTH INSPECTIONS", "rating": null, "reviews": null, "address": "739 Main St #8, Stone Mountain, GA 30083" }, { "rank": 3, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" } ] },
+          { "point": "R3C1", "lat": 33.7645306, "lng": -84.2347745, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Atlanta Mold", "rating": 4.9, "reviews": 94, "address": "3539 Dial Dr, Stone Mountain, GA 30083" }, { "rank": 2, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" }, { "rank": 3, "title": "O'Neal Home Inspections", "rating": 1.0, "reviews": 1, "address": "1822 Broadway St, Decatur, GA 30035" } ] },
+          { "point": "R3C2", "lat": 33.7645306, "lng": -84.2131585, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Williams Home Inspection Services", "rating": 5.0, "reviews": 4, "address": "1984 Wedgewood Dr, Stone Mountain, GA 30088" }, { "rank": 2, "title": "O'Neal Home Inspections", "rating": 1.0, "reviews": 1, "address": "1822 Broadway St, Decatur, GA 30035" }, { "rank": 3, "title": "The Romulus Group of Georgia Home Inspections", "rating": 5.0, "reviews": 96, "address": "1376 Idlewood Parc Xing, Tucker, GA 30084" } ] },
+          { "point": "R3C3", "lat": 33.7645306, "lng": -84.1915425, "foresight_rank": null, "results_count": 20, "top_3": [ { "rank": 1, "title": "Phillip & Associates", "rating": null, "reviews": null, "address": "835 Heritage Oaks Dr, Stone Mountain, GA 30088" }, { "rank": 2, "title": "Williams Home Inspection Services", "rating": 5.0, "reviews": 4, "address": "1984 Wedgewood Dr, Stone Mountain, GA 30088" }, { "rank": 3, "title": "O'Neal Home Inspections", "rating": 1.0, "reviews": 1, "address": "1822 Broadway St, Decatur, GA 30035" } ] }
+        ]
+      }
+    }
+  },
+  "backlinks_summary": {
+    "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+    "scope": "Subdomains",
+    "retrieved_on": "2026-12-20",
+    "domains": {
+      "fhinspectionsatl.com": {
+        "referring_domains": 110,
+        "backlinks": 125,
+        "domain_authority": 15,
+        "link_spam_score": 51,
+        "linking_pages": 119,
+        "broken_links": 0,
+        "broken_pages": 27,
+        "site_spam_score": 0,
+        "clean_linking_domains_one_per_domain": 12,
+        "nov_2026_won_lost": { "won": 36, "lost": 2 },
+        "rd_monthly_2026": [30, 33, 37, 37, 29, 27, 28, 38, 239, 70, 92, 110]
+      },
+      "allypropertyinspections.com": {
+        "referring_domains": 328,
+        "backlinks": 618,
+        "domain_authority": 32,
+        "link_spam_score": 26,
+        "linking_pages": 499,
+        "broken_links": 2,
+        "broken_pages": 7,
+        "site_spam_score": 0,
+        "clean_linking_domains_one_per_domain": 166,
+        "nov_2026_won_lost": { "won": 58, "lost": 19 },
+        "rd_monthly_2026": [288, 276, 271, 264, 230, 221, 212, 221, 407, 275, 296, 328]
+      },
+      "champia.com": {
+        "referring_domains": 352,
+        "backlinks": 2385,
+        "domain_authority": 30,
+        "link_spam_score": 27,
+        "linking_pages": 1008,
+        "broken_links": 942,
+        "broken_pages": 68,
+        "site_spam_score": 0,
+        "clean_linking_domains_one_per_domain": 194,
+        "nov_2026_won_lost": { "won": 52, "lost": 233 },
+        "rd_monthly_2026": [270, 273, 281, 287, 281, 273, 260, 264, 450, 309, 324, 352]
+      },
+      "conleyhomeinspections.com": {
+        "referring_domains": 468,
+        "backlinks": 504,
+        "domain_authority": 17,
+        "link_spam_score": 59,
+        "linking_pages": 491,
+        "broken_links": 0,
+        "broken_pages": 1,
+        "site_spam_score": 0,
+        "clean_linking_domains_one_per_domain": 46,
+        "nov_2026_won_lost": { "won": 76, "lost": 5 },
+        "rd_monthly_2026": [58, 61, 65, 66, 60, 57, 53, 63, 253, 379, 441, 468]
+      }
+    }
+  },
+  "foresight_clean_referring_domains": [
+    { "url": "https://homedolphin.com/services/home-construction/fhinspectionsatl.com", "anchor": "Visit company website", "target": "/", "rel": "follow", "da": 0, "la": 18, "spam": 0, "first_seen": "Dec 9" },
+    { "url": "https://wesleyharper.com/blog/what-to-check-behind-the-walls-of-a-1990s-windward-home-in-alpharetta", "anchor": "Foresight Home Inspections", "target": "/neighborhoods/windward-alpharetta", "rel": "follow", "da": 9, "la": 0, "spam": 0, "first_seen": "Dec 8" },
+    { "url": "https://www.supportblackowned.com/home-inspectors", "anchor": "No anchor text", "target": "/", "rel": "follow", "da": 48, "la": 0, "spam": 0, "first_seen": "Nov 29" },
+    { "url": "https://www.gloopla.com/US/Atlanta/1988493077836707/Foresight-Home-Inspections%2C-LLC", "anchor": "Website", "target": "/", "rel": "ugc", "da": 32, "la": 0, "spam": 0, "first_seen": "Nov 19" },
+    { "url": "https://www.swiftreporter.com/inspectors/foresight-home-inspections-llc", "anchor": "fhinspectionsatl.com", "target": "/?utm_source=swiftreporter&utm_medium=directory&utm_campaign=inspector-directory&utm_content=profile", "rel": "follow", "da": 39, "la": 12, "spam": 0, "first_seen": "Nov 7" },
+    { "url": "https://atlantaemergencyplumberpros.com/pricing/", "anchor": "Foresight Inspections, Atlanta, posted scope price, read 2026-08-23", "target": "/services/sewer-scope-inspection/atlanta", "rel": "nofollow", "da": 0, "la": 0, "spam": 0, "first_seen": "Sep 29" },
+    { "url": "https://dealmate.ai/directory/ga/douglasville/home-inspection", "anchor": "fhinspectionsatl.com", "target": "/", "rel": "nofollow", "da": 34, "la": 0, "spam": 0, "first_seen": "Sep 20" },
+    { "url": "https://www.five.co.in/domains/9823/6be34a65e25160afec96e9440b5ea56d/", "anchor": "fhinspectionsatl.com", "target": "/", "rel": "follow", "da": 19, "la": 0, "spam": 30, "first_seen": "Sep 18" },
+    { "url": "https://dlmpropertygroup.com/directory/ga/douglasville/home-inspection", "anchor": "fhinspectionsatl.com", "target": "/", "rel": "nofollow", "da": 27, "la": 0, "spam": 0, "first_seen": "Sep 17" },
+    { "url": "https://atlantatoprated.com/home-inspection/", "anchor": "Website", "target": "/?utm_source=topratedcities&utm_medium=referral", "rel": "nofollow", "da": 38, "la": 0, "spam": 0, "first_seen": "Sep 10" },
+    { "url": "https://voyageatl.com/interview/community-highlights-meet-christopher-boykin-of-foresight-home-inspections-llc/", "anchor": "https://www.fhinspectionsatl.com/", "target": "/", "rel": "follow", "da": 58, "la": 4, "spam": 15, "first_seen": "Feb 5" },
+    { "url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981", "anchor": "http://www.fhinspectionsatl.com", "target": "/", "rel": "follow", "da": 59, "la": 19, "spam": 0, "first_seen": "Jan 20" }
+  ],
+  "competitor_link_gap_targets": [
+    { "domain": "yellowpages.com", "da_seen": "84-85", "rel": "nofollow", "linked_competitors": ["champia.com", "conleyhomeinspections.com"], "category": "Major local citation" },
+    { "domain": "trustindex.io", "da_seen": "85", "rel": "follow", "linked_competitors": ["conleyhomeinspections.com"], "category": "Review aggregator widget/profile" },
+    { "domain": "zoominfo.com", "da_seen": "80-82", "rel": "nofollow", "linked_competitors": ["champia.com", "conleyhomeinspections.com"], "category": "Business directory" },
+    { "domain": "superpages.com", "da_seen": "72", "rel": "nofollow", "linked_competitors": ["conleyhomeinspections.com"], "category": "Major local citation" },
+    { "domain": "dexknows.com", "da_seen": "72", "rel": "nofollow", "linked_competitors": ["champia.com"], "category": "Major local citation" },
+    { "domain": "manta.com", "da_seen": "70", "rel": "nofollow", "linked_competitors": ["allypropertyinspections.com"], "category": "Major local citation" },
+    { "domain": "mylocalservices.com", "da_seen": "55", "rel": "nofollow", "linked_competitors": ["champia.com"], "category": "Local citation" },
+    { "domain": "fancypantshomes.com", "da_seen": "49", "rel": "follow", "linked_competitors": ["allypropertyinspections.com"], "category": "Editorial pitch (flipped-house guide)" },
+    { "domain": "housesmarketplace.com", "da_seen": "47", "rel": "follow", "linked_competitors": ["allypropertyinspections.com"], "category": "Editorial pitch (flipped-house guide)" },
+    { "domain": "businessfig.com", "da_seen": "47", "rel": "follow", "linked_competitors": ["champia.com"], "category": "Local/editorial radon guide" },
+    { "domain": "alpharettatoprated.com", "da_seen": "38", "rel": "nofollow", "linked_competitors": ["conleyhomeinspections.com"], "category": "Local city directory" },
+    { "domain": "northatlantastar.com", "da_seen": "24", "rel": "follow", "linked_competitors": ["conleyhomeinspections.com"], "category": "Regional guide (Gwinnett)" },
+    { "domain": "ptcpeople.com", "da_seen": "15", "rel": "nofollow", "linked_competitors": ["allypropertyinspections.com"], "category": "Local city directory (Peachtree City)" },
+    { "domain": "georgiacostguide.com", "da_seen": "9-12", "rel": "nofollow", "linked_competitors": ["allypropertyinspections.com", "conleyhomeinspections.com"], "category": "Georgia pricing guide (also check intakez.com DA 15)" }
+  ],
+  "broken_pages_audit": {
+    "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+    "retrieved_on": "2026-12-20",
+    "summary_broken_backlinks": 0,
+    "summary_broken_pages": 27,
+    "explanation": "All 9 pages in OpenSEO Top Pages (summing to all 125 inbound backlinks) report brokenBacklinks=0, and OpenSEO Backlinks does not expose the 27 zero-backlink historical/crawled 404 paths counted in DataForSEO summary.brokenPages.",
+    "top_pages_with_backlinks": [
+      { "url": "https://fhinspectionsatl.com/", "backlinks": 102, "referring_domains": 99, "page_authority": 0, "broken_links": 0 },
+      { "url": "http://www.fhinspectionsatl.com/", "backlinks": 11, "referring_domains": 3, "page_authority": 10, "broken_links": 0 },
+      { "url": "https://www.fhinspectionsatl.com/?utm_source=swiftreporter&utm_medium=directory&utm_campaign=inspector-directory&utm_content=listing", "backlinks": 3, "referring_domains": 1, "page_authority": 0, "broken_links": 0 },
+      { "url": "http://fhinspectionsatl.com/", "backlinks": 3, "referring_domains": 3, "page_authority": 0, "broken_links": 0 },
+      { "url": "https://www.fhinspectionsatl.com/", "backlinks": 2, "referring_domains": 2, "page_authority": 9, "broken_links": 0 },
+      { "url": "https://www.fhinspectionsatl.com/neighborhoods/windward-alpharetta", "backlinks": 1, "referring_domains": 1, "page_authority": 0, "broken_links": 0 },
+      { "url": "https://www.fhinspectionsatl.com/?utm_source=swiftreporter&utm_medium=directory&utm_campaign=inspector-directory&utm_content=profile", "backlinks": 1, "referring_domains": 1, "page_authority": 4, "broken_links": 0 },
+      { "url": "https://www.fhinspectionsatl.com/services/sewer-scope-inspection/atlanta", "backlinks": 1, "referring_domains": 1, "page_authority": 0, "broken_links": 0 },
+      { "url": "http://fhinspectionsatl.com/?utm_source=topratedcities&utm_medium=referral", "backlinks": 1, "referring_domains": 1, "page_authority": 0, "broken_links": 0 }
+    ],
+    "live_canonical_redirect_finding": {
+      "http_apex": "308 -> https://fhinspectionsatl.com/ (2-hop chain)",
+      "https_apex": "307 Temporary Redirect -> https://www.fhinspectionsatl.com/ (102 backlinks hitting temporary 307 at Vercel edge)",
+      "http_www": "308 -> https://www.fhinspectionsatl.com/",
+      "https_www": "200 OK",
+      "action_needed": "Update apex domain redirect in Vercel Domains settings to permanent 308 (overrides next.config.mjs)."
+    },
+    "ga4_live_404s_fixed_in_next_config": {
+      "total_live_404s_found": 47,
+      "redirects_added_count": 32,
+      "live_404s_covered": 44,
+      "skipped_ambiguous_short_paths": ["/f", "/r", "/re"],
+      "status": "Added locally in next.config.mjs; pending deploy/push."
+    }
+  }
+}

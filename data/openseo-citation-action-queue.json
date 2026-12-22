@@ -1,0 +1,256 @@
+{
+  "generated_on": "2026-12-21",
+  "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+  "retrieved_on": "2026-12-20",
+  "baseline_gap": {
+    "foresight_clean_referring_domains": 12,
+    "foresight_da": 15,
+    "ally_clean_referring_domains": 166,
+    "champia_clean_referring_domains": 194
+  },
+  "standardized_nap": {
+    "legalName": "Foresight Home Inspections, LLC",
+    "brandName": "Foresight Home Inspections",
+    "phone": "678-480-2110",
+    "email": "inspect@foresightcmi.com",
+    "website": "https://www.fhinspectionsatl.com",
+    "primaryGbpCategory": "Home inspector",
+    "serviceArea": "87 cities across 20 Metro Atlanta counties (50-mile radius)",
+    "sabNote": "Service-Area Business: hide street address publicly on directories where supported."
+  },
+  "counts": {
+    "high_da_local_citation": 7,
+    "local_georgia_directory": 3,
+    "editorial_pitch_follow": 4,
+    "total": 14
+  },
+  "targets": [
+    {
+      "id": "openseo-gap-1",
+      "group": "high_da_local_citation",
+      "domain": "yellowpages.com",
+      "da_seen": "84-85",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "champia.com",
+        "conleyhomeinspections.com"
+      ],
+      "category": "Major local citation",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-2",
+      "group": "high_da_local_citation",
+      "domain": "trustindex.io",
+      "da_seen": "85",
+      "rel": "follow",
+      "linked_competitors": [
+        "conleyhomeinspections.com"
+      ],
+      "category": "Review aggregator widget/profile",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-3",
+      "group": "high_da_local_citation",
+      "domain": "zoominfo.com",
+      "da_seen": "80-82",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "champia.com",
+        "conleyhomeinspections.com"
+      ],
+      "category": "Business directory",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-4",
+      "group": "high_da_local_citation",
+      "domain": "superpages.com",
+      "da_seen": "72",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "conleyhomeinspections.com"
+      ],
+      "category": "Major local citation",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-5",
+      "group": "high_da_local_citation",
+      "domain": "dexknows.com",
+      "da_seen": "72",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "champia.com"
+      ],
+      "category": "Major local citation",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-6",
+      "group": "high_da_local_citation",
+      "domain": "manta.com",
+      "da_seen": "70",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "allypropertyinspections.com"
+      ],
+      "category": "Major local citation",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-7",
+      "group": "high_da_local_citation",
+      "domain": "mylocalservices.com",
+      "da_seen": "55",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "champia.com"
+      ],
+      "category": "Local citation",
+      "priority": 1,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-8",
+      "group": "editorial_pitch_follow",
+      "domain": "fancypantshomes.com",
+      "da_seen": "49",
+      "rel": "follow",
+      "linked_competitors": [
+        "allypropertyinspections.com"
+      ],
+      "category": "Editorial pitch (flipped-house guide)",
+      "priority": 3,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-9",
+      "group": "editorial_pitch_follow",
+      "domain": "housesmarketplace.com",
+      "da_seen": "47",
+      "rel": "follow",
+      "linked_competitors": [
+        "allypropertyinspections.com"
+      ],
+      "category": "Editorial pitch (flipped-house guide)",
+      "priority": 3,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-10",
+      "group": "editorial_pitch_follow",
+      "domain": "businessfig.com",
+      "da_seen": "47",
+      "rel": "follow",
+      "linked_competitors": [
+        "champia.com"
+      ],
+      "category": "Local/editorial radon guide",
+      "priority": 3,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-11",
+      "group": "local_georgia_directory",
+      "domain": "alpharettatoprated.com",
+      "da_seen": "38",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "conleyhomeinspections.com"
+      ],
+      "category": "Local city directory",
+      "priority": 2,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-12",
+      "group": "editorial_pitch_follow",
+      "domain": "northatlantastar.com",
+      "da_seen": "24",
+      "rel": "follow",
+      "linked_competitors": [
+        "conleyhomeinspections.com"
+      ],
+      "category": "Regional guide (Gwinnett)",
+      "priority": 3,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-13",
+      "group": "local_georgia_directory",
+      "domain": "ptcpeople.com",
+      "da_seen": "15",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "allypropertyinspections.com"
+      ],
+      "category": "Local city directory (Peachtree City)",
+      "priority": 2,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    },
+    {
+      "id": "openseo-gap-14",
+      "group": "local_georgia_directory",
+      "domain": "georgiacostguide.com",
+      "da_seen": "9-12",
+      "rel": "nofollow",
+      "linked_competitors": [
+        "allypropertyinspections.com",
+        "conleyhomeinspections.com"
+      ],
+      "category": "Georgia pricing guide (also check intakez.com DA 15)",
+      "priority": 2,
+      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "contact_email": null,
+      "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
+      "retrieved_on": "2026-12-20"
+    }
+  ]
+}

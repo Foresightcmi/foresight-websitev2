@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
 import GooglePreferredSource from '../components/GooglePreferredSource';
+import ProofOverVolumeSection from '../components/ProofOverVolumeSection';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -293,6 +294,8 @@ export default function CompareHubPage() {
               Every full inspection includes calibrated infrared thermal scans, 4K aerial roof photos, our <strong>$10,000 Elite Master Inspection Warranty ($0 deductible)</strong>, and the <strong>$25,000 InterNACHI Honor Guarantee</strong>. Need specialty add-ons alongside your visit? We coordinate <strong>Sewer Scope</strong>, <strong>48-Hour Radon Testing</strong>, <strong>Pool &amp; Spa</strong>, <strong>Georgia Termite / WDO</strong>, <strong>Mold &amp; Air Quality Testing</strong>, and <strong>DeKalb County Low-Flow Certificates</strong>. Call <strong>(678) 480-2110</strong> for custom quotes on any auxiliary service.
             </p>
           </div>
+
+          <ProofOverVolumeSection />
         </div>
       </section>
 

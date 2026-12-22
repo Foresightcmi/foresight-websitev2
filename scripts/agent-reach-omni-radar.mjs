@@ -357,14 +357,32 @@ async function main() {
   const buyerTeamSpecialists = await buyerTeamPromise;
 
   const socialMarketHooks = buildSocialMarketHooks(multiPack.mediaItems, buyerIntentThreads, multiPack.warrantyCohorts);
-  const prevSeen = fs.existsSync(SEEN_LEDGER) ? JSON.parse(fs.readFileSync(SEEN_LEDGER, 'utf8')) : { seenUrls: [] };
+  let prevSeen = { seenUrls: [] };
+  if (fs.existsSync(SEEN_LEDGER)) {
+    const rawSeen = fs.readFileSync(SEEN_LEDGER, 'utf8');
+    if (/^(?:<{7}|={7}|>{7})/m.test(rawSeen)) {
+      const salvaged = [...new Set(rawSeen.match(/https?:\/\/[^\s"'<>\\]+/g) || [])];
+      console.warn(`⚠️ [Agent-Reach] Merge-conflict markers detected in ${SEEN_LEDGER}; salvaging ${salvaged.length} URLs.`);
+      prevSeen = { seenUrls: salvaged };
+    } else {
+      try {
+        prevSeen = JSON.parse(rawSeen) || { seenUrls: [] };
+      } catch (parseErr) {
+        const salvaged = [...new Set(rawSeen.match(/https?:\/\/[^\s"'<>\\]+/g) || [])];
+        console.warn(`⚠️ [Agent-Reach] Malformed JSON in ${SEEN_LEDGER} (${parseErr.message}); salvaging ${salvaged.length} URLs.`);
+        prevSeen = { seenUrls: salvaged };
+      }
+    }
+  }
   const seenSet = new Set(prevSeen.seenUrls || []);
   const unseenThreads = buyerIntentThreads.filter((t) => !seenSet.has(t.source_url));
   const unseenMedia = multiPack.mediaItems.filter((m) => !seenSet.has(m.source_url));
 
   for (const t of buyerIntentThreads) seenSet.add(t.source_url);
   for (const m of multiPack.mediaItems) seenSet.add(m.source_url);
-  fs.writeFileSync(SEEN_LEDGER, JSON.stringify({ updatedAt: AUTH_ISO_NOW, seenUrls: [...seenSet].slice(-600) }, null, 2));
+  const seenTmp = `${SEEN_LEDGER}.${process.pid}.tmp`;
+  fs.writeFileSync(seenTmp, JSON.stringify({ updatedAt: AUTH_ISO_NOW, seenUrls: [...seenSet].slice(-600) }, null, 2));
+  fs.renameSync(seenTmp, SEEN_LEDGER);
 
   const payload = {
     generatedAt: AUTH_ISO_NOW,
