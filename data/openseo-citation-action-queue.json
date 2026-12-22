@@ -37,10 +37,16 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.yellowpages.com/claim-your-listing",
+      "alternate_submission_url": "https://adsolutions.yp.com/listings/basic",
+      "http_status": 0,
+      "http_note": "adsolutions.yp.com DNS lookup failed from Python host; browser remote debugging unavailable.",
+      "mx_ok": null,
+      "blocker": "Requires YP/Thryv account login + automated phone/SMS verification to (678) 480-2110. Shares network with Superpages & DexKnows."
     },
     {
       "id": "openseo-gap-2",
@@ -53,10 +59,14 @@
       ],
       "category": "Review aggregator widget/profile",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://admin.trustindex.io/login",
+      "http_status": 200,
+      "mx_ok": null,
+      "blocker": "Free-forever Review Summary Page requires owner account signup (decline paid widget/trial upsells)."
     },
     {
       "id": "openseo-gap-3",
@@ -70,10 +80,14 @@
       ],
       "category": "Business directory",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.zoominfo.com/about-zoominfo/privacy-center",
+      "http_status": 200,
+      "mx_ok": null,
+      "blocker": "Requires ZoomInfo account/verification to claim or submit a company update."
     },
     {
       "id": "openseo-gap-4",
@@ -86,10 +100,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.superpages.com/",
+      "http_status": 403,
+      "mx_ok": null,
+      "blocker": "HTTP 403 bot shield; uses YP/Thryv claim flow with phone/email verification."
     },
     {
       "id": "openseo-gap-5",
@@ -102,10 +120,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.dexknows.com/",
+      "http_status": 403,
+      "mx_ok": null,
+      "blocker": "HTTP 403 bot shield; Claim Your Listings flow requires reCAPTCHA + account + phone/SMS verification."
     },
     {
       "id": "openseo-gap-6",
@@ -118,10 +140,14 @@
       ],
       "category": "Major local citation",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.manta.com/",
+      "http_status": 403,
+      "mx_ok": null,
+      "blocker": "HTTP 403 bot shield; free Add Business flow requires email account creation (skip paid upsells)."
     },
     {
       "id": "openseo-gap-7",
@@ -134,10 +160,14 @@
       ],
       "category": "Local citation",
       "priority": 1,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "SKIPPED_PAID_ONLY",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.mylocalservices.com/list-your-business.php",
+      "http_status": 404,
+      "mx_ok": null,
+      "blocker": "Submission URL returned HTTP 404 and directory charges a mandatory ~$1-$2 anti-spam fee (skipped under $0 spend rule)."
     },
     {
       "id": "openseo-gap-8",
@@ -150,10 +180,16 @@
       ],
       "category": "Editorial pitch (flipped-house guide)",
       "priority": 3,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "hello@fancypantshomes.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://www.fancypantshomes.com/contact-us/",
+      "email_source_url": "https://www.fancypantshomes.com/contact-us/",
+      "http_status": 200,
+      "mx_ok": true,
+      "gmail_draft_id": "r5716925015990437905",
+      "blocker": null
     },
     {
       "id": "openseo-gap-9",
@@ -166,10 +202,14 @@
       ],
       "category": "Editorial pitch (flipped-house guide)",
       "priority": 3,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_WEB_FORM",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://housesmarketplace.com/contact/",
+      "http_status": 200,
+      "mx_ok": true,
+      "blocker": "No verbatim email printed on live /contact/ page; web form only (Chrome remote debugging unavailable)."
     },
     {
       "id": "openseo-gap-10",
@@ -182,10 +222,14 @@
       ],
       "category": "Local/editorial radon guide",
       "priority": 3,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "UNREACHABLE_SSL_TIMEOUT",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://businessfig.com/contact-us/",
+      "http_status": 0,
+      "mx_ok": true,
+      "blocker": "SSL handshake timeout / unexpected EOF across /, /contact-us/, and /write-for-us/ on 2026-12-21."
     },
     {
       "id": "openseo-gap-11",
@@ -198,10 +242,14 @@
       ],
       "category": "Local city directory",
       "priority": 2,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
+      "status": "NEEDS_OWNER_WEB_FORM",
       "contact_email": null,
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://alpharettatoprated.com/claim",
+      "http_status": 200,
+      "mx_ok": true,
+      "blocker": "Live free /claim page confirmed HTTP 200; Chrome remote debugging unavailable to complete interactive submission."
     },
     {
       "id": "openseo-gap-12",
@@ -214,10 +262,16 @@
       ],
       "category": "Regional guide (Gwinnett)",
       "priority": 3,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "info@northatlantastar.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://northatlantastar.com/submit-business-story/",
+      "email_source_url": "https://northatlantastar.com/submit-business-story/",
+      "http_status": 200,
+      "mx_ok": true,
+      "gmail_draft_id": "r6262697524719565979",
+      "blocker": null
     },
     {
       "id": "openseo-gap-13",
@@ -230,10 +284,16 @@
       ],
       "category": "Local city directory (Peachtree City)",
       "priority": 2,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "produce@ptcpeople.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://ptcpeople.com/best-in-ptc/",
+      "email_source_url": "https://ptcpeople.com/about-us/",
+      "http_status": 200,
+      "mx_ok": true,
+      "gmail_draft_id": "r1087540715976151999",
+      "blocker": null
     },
     {
       "id": "openseo-gap-14",
@@ -247,10 +307,24 @@
       ],
       "category": "Georgia pricing guide (also check intakez.com DA 15)",
       "priority": 2,
-      "status": "QUEUED_OWNER_CLAIM_OR_OUTREACH",
-      "contact_email": null,
+      "status": "GMAIL_DRAFT_STAGED",
+      "contact_email": "eric@georgiaseocompany.com",
       "source_url": "https://app.openseo.so/p/13a02b43-6ebe-4787-9db4-7cc31ef688d2/backlinks",
-      "retrieved_on": "2026-12-20"
+      "retrieved_on": "2026-12-21",
+      "submission_url": "https://georgiacostguide.com/about",
+      "email_source_url": "https://georgiacostguide.com/about",
+      "http_status": 200,
+      "mx_ok": true,
+      "gmail_draft_id": "r5866348227013358841",
+      "blocker": null
     }
-  ]
+  ],
+  "last_executed_on": "2026-12-21",
+  "execution_counts": {
+    "NEEDS_OWNER_CAPTCHA_OR_PHONE_VERIFY": 6,
+    "SKIPPED_PAID_ONLY": 1,
+    "GMAIL_DRAFT_STAGED": 4,
+    "NEEDS_OWNER_WEB_FORM": 2,
+    "UNREACHABLE_SSL_TIMEOUT": 1
+  }
 }
