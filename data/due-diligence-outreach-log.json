@@ -45508,5 +45508,125 @@
     "city": "Dacula",
     "email": "ginahan.kr@gmail.com",
     "timestamp": "2026-12-22T14:55:07.367Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7855623_aduriez@empirecommunities.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Austin Duriez",
+    "brokerage": "EAH Brokerage, LP",
+    "address": "510 Boardwalk  Way",
+    "city": "Alpharetta",
+    "email": "aduriez@empirecommunities.com",
+    "timestamp": "2026-12-22T20:30:38.111Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7828570_contracts@sellsmooreteam.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Jason C Moore",
+    "brokerage": "REMAX Around Atlanta",
+    "address": "750 Arkwith Way",
+    "city": "Alpharetta",
+    "email": "contracts@sellsmooreteam.com",
+    "timestamp": "2026-12-22T20:30:57.793Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7874555_irina.a@kw.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Irina Averyanov",
+    "brokerage": "Keller Williams North Atlanta",
+    "address": "2640 Milford Lane",
+    "city": "Alpharetta",
+    "email": "irina.a@kw.com",
+    "timestamp": "2026-12-22T20:31:17.150Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7838603_dquinlan@youneedresults.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Denise Quinlan",
+    "brokerage": "Century 21 Results",
+    "address": "1490 Jami Hollow Way",
+    "city": "Lawrenceville",
+    "email": "dquinlan@youneedresults.com",
+    "timestamp": "2026-12-22T20:31:37.494Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7796581_tosqp1@bellsouth.net",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "PAMELA SAUNDERS",
+    "brokerage": "ERA Towne Square Realty, Inc.",
+    "address": "1180 Trident Maple Chase",
+    "city": "Lawrenceville",
+    "email": "tosqp1@bellsouth.net",
+    "timestamp": "2026-12-22T20:31:56.889Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7831268_lisamurellrealtor@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Lisa Murell",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "1039 Mount Water Lane",
+    "city": "Lawrenceville",
+    "email": "lisamurellrealtor@gmail.com",
+    "timestamp": "2026-12-22T20:32:16.367Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10892690_angelalaughridge@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Angela Laughridge",
+    "brokerage": "SDC Realty",
+    "address": "12 Hart DR",
+    "city": "Rome",
+    "email": "angelalaughridge@gmail.com",
+    "timestamp": "2026-12-22T20:32:35.729Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10820468_dremikie@rockhavenga.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Damara Patricia Remikie",
+    "brokerage": "Rockhaven Realty",
+    "address": "1290 Harmony Ridge CT",
+    "city": "Jonesboro",
+    "email": "dremikie@rockhavenga.com",
+    "timestamp": "2026-12-22T20:32:55.219Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10900736_lalon.haygood@bhhsgeorgia.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Lalon Haygood",
+    "brokerage": "BHHS Georgia Properties",
+    "address": "8430 Parker PL",
+    "city": "Roswell",
+    "email": "lalon.haygood@bhhsgeorgia.com",
+    "timestamp": "2026-12-22T20:33:15.498Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_tenant_or_multifamily_7879310_chandler@emerald-homes.net",
+    "type": "FMLS_TENANT_OR_MULTIFAMILY",
+    "targetName": "Chandler Alverson",
+    "brokerage": "Emerald Homes",
+    "address": "539 Telfair Court",
+    "city": "Suwanee",
+    "email": "chandler@emerald-homes.net",
+    "timestamp": "2026-12-22T20:33:35.723Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_7865528_xiaofeixia716@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Summer Guan",
+    "brokerage": "Atlanta Realty Global, LLC.",
+    "address": "482 John Stewart Place",
+    "city": "Suwanee",
+    "email": "xiaofeixia716@gmail.com",
+    "timestamp": "2026-12-22T20:33:55.845Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_back_on_market_7875012_jessica@relativerealtygroup.com",
+    "type": "FMLS_BACK_ON_MARKET",
+    "targetName": "Jessica Morrison",
+    "brokerage": "Atlanta Communities",
+    "address": "801 Old Peachtree Road NW 17",
+    "city": "Suwanee",
+    "email": "jessica@relativerealtygroup.com",
+    "timestamp": "2026-12-22T20:34:15.294Z"
   }
 ]
