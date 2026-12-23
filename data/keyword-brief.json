@@ -1,26 +1,21 @@
 {
-  "targetKeyword": "home construction inspections acworth, ga",
+  "targetKeyword": "rental property inspection company in cobb county, ga",
   "relatedKeywords": [
     "rental condition check inspections in canton, ga",
-    "termite inspection cost near me",
-    "hvac inspection cost near me",
-    "property inspections johns creek, ga",
-    "termite inspection near me"
+    "property inspections peachtree corners, ga",
+    "commercial inspections douglasville, ga",
+    "termite inspection near me",
+    "hvac inspection near me"
   ],
-  "score": 52,
+  "score": 42,
   "priorityInternalLinkTargets": [
     {
       "url": "/quote",
-      "conversionRatePct": 100,
+      "conversionRatePct": 50,
       "gscClicks": 0
     },
     {
       "url": "/services",
-      "conversionRatePct": 100,
-      "gscClicks": 0
-    },
-    {
-      "url": "/services/sewer-scope-inspection/atlanta",
       "conversionRatePct": 100,
       "gscClicks": 0
     },
@@ -31,42 +26,35 @@
     },
     {
       "url": "/services/mold-testing",
-      "conversionRatePct": 33.33,
+      "conversionRatePct": 40,
       "gscClicks": 1
+    },
+    {
+      "url": "/service-areas/dekalb-county-compliance",
+      "conversionRatePct": 33.33,
+      "gscClicks": 0
     }
   ],
   "allOpportunities": [
     {
-      "keyword": "home construction inspections acworth, ga",
-      "score": 52
+      "keyword": "rental property inspection company in cobb county, ga",
+      "score": 42
     },
     {
       "keyword": "rental condition check inspections in canton, ga",
       "score": 42
     },
     {
-      "keyword": "termite inspection cost near me",
-      "score": 42
+      "keyword": "property inspections peachtree corners, ga",
+      "score": 40
     },
     {
-      "keyword": "hvac inspection cost near me",
-      "score": 41
-    },
-    {
-      "keyword": "property inspections johns creek, ga",
+      "keyword": "commercial inspections douglasville, ga",
       "score": 40
     },
     {
       "keyword": "termite inspection near me",
       "score": 34
-    },
-    {
-      "keyword": "termite inspection companies near me",
-      "score": 34
-    },
-    {
-      "keyword": "commercial inspections gwinnett county",
-      "score": 33
     },
     {
       "keyword": "hvac inspection near me",
@@ -77,46 +65,58 @@
       "score": 33
     },
     {
+      "keyword": "when to do home inspection on new construction",
+      "score": 33
+    },
+    {
       "keyword": "what do home inspections cost",
       "score": 33
     },
     {
-      "keyword": "efis stucco evaluations",
-      "score": 30
+      "keyword": "commercial inspections gwinnett county",
+      "score": 32
+    },
+    {
+      "keyword": "pool inspection near me",
+      "score": 32
+    },
+    {
+      "keyword": "pool inspection companies near me",
+      "score": 32
+    },
+    {
+      "keyword": "when does a home.inspection need.to be done",
+      "score": 32
     },
     {
       "keyword": "eifs stucco evaluations",
       "score": 30
     },
     {
-      "keyword": "sewer scope inspection near me",
-      "score": 28
+      "keyword": "efis stucco evaluations",
+      "score": 30
     },
     {
-      "keyword": "pre listing inspection near me",
-      "score": 28
+      "keyword": "pool inspections for home buyers",
+      "score": 27
     },
     {
       "keyword": "what if home inspection reveals problems",
       "score": 27
     },
     {
-      "keyword": "how to pas nachi home inspection test",
+      "keyword": "when should home inspection be done",
       "score": 27
     },
     {
-      "keyword": "why do home inspections take so long",
+      "keyword": "when should you waive a home inspection",
       "score": 27
     },
     {
-      "keyword": "what do home inspections check for",
-      "score": 27
-    },
-    {
-      "keyword": "what do home inspections consist of",
+      "keyword": "when should i schedule a home inspection",
       "score": 27
     }
   ],
-  "discoveredAt": "2026-12-16T21:58:29.243Z",
+  "discoveredAt": "2026-12-23T19:44:45.324Z",
   "source": "seo-governor+google-suggest"
 }
