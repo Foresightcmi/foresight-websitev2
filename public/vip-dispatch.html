@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">6</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">0</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (6)</option>
+          <option value="ALL">📍 All Cities (0)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_c5a3777b09","role":"LIST_AGENT","name":"DEBI SLABAUGH","first":"DEBI","phone":"(678) 618-2786","clean_phone":"6786182786","brokerage":"Century 21 Results","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"60 Rogers Street NE","price":"$549,900","raw_price":549900,"date":"2026-12-21"},{"id":"fmls_pending_67502d2872","role":"LIST_AGENT","name":"William Maltbie","first":"William","phone":"(470) 994-8999","clean_phone":"4709948999","brokerage":"Homebuilder Brokerage Service","city":"Hoschton","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"558 Geneva Way","price":"$538,780","raw_price":538780,"date":"2026-12-21"},{"id":"fmls_pending_46999bec29","role":"LIST_AGENT","name":"DAVID JULIAO","first":"DAVID","phone":"(678) 362-0747","clean_phone":"6783620747","brokerage":"Realty Associates of Atlanta, LLC.","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"3044 Briarcliff Road NE 6","price":"$294,999","raw_price":294999,"date":"2026-12-21"},{"id":"fmls_pending_23db05fd5e","role":"LIST_AGENT","name":"Tabb BOWEN","first":"Tabb","phone":"(770) 561-1831","clean_phone":"7705611831","brokerage":"Chestatee Brokers, Inc.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"5201 Mulberry Street","price":"$444,900","raw_price":444900,"date":"2026-12-21"},{"id":"fmls_pending_9dad759d63","role":"LIST_AGENT","name":"Theresa Hoyle","first":"Theresa","phone":"(770) 605-6543","clean_phone":"7706056543","brokerage":"Virtual Properties Realty.com","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"5944 Williamsport Drive","price":"$399,900","raw_price":399900,"date":"2026-12-21"},{"id":"fmls_pending_095dee5a19","role":"LIST_AGENT","name":"Ariel J Baverman","first":"Ariel","phone":"(404) 429-3385","clean_phone":"4044293385","brokerage":"Coldwell Banker Realty","city":"Sugar Hill","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"5825 Amberside Lane","price":"$390,000","raw_price":390000,"date":"2026-12-21"}];
+    const underContractFilers = [];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';

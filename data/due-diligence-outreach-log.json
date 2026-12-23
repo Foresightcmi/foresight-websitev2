@@ -46918,5 +46918,357 @@
     "city": "Locust Grove",
     "email": "cnixon@joinsanders.com",
     "timestamp": "2026-12-22T22:44:08.577Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_07d45cc17a_swilliams@youneedresults.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Shantel Williams",
+    "brokerage": "Century 21 Results",
+    "address": "106 Southwind Circle",
+    "city": "Newnan",
+    "email": "swilliams@youneedresults.com",
+    "phone": "9415800822",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-23T14:13:34.719Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_40a13236e2_subani.sk@gmail.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Subhani Shaik",
+    "brokerage": "AllTrust Realty, Inc.",
+    "address": "800 Crystal Lake Parkway",
+    "city": "Hoschton",
+    "email": "subani.sk@gmail.com",
+    "phone": "5182537713",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-23T14:13:54.432Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_8417dab986_kentamuragcg@gmail.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Ken Tamura",
+    "brokerage": "Keller Williams Realty Chattahoochee North, LLC",
+    "address": "728 Hillmont Drive",
+    "city": "Loganville",
+    "email": "kentamuragcg@gmail.com",
+    "phone": "7704039242",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-23T14:14:13.896Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_70540f1c5b_lauren.ellis@kw.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "LIST_AGENT",
+    "targetName": "Lauren Ellis",
+    "brokerage": "Keller Williams Realty Atl Partners",
+    "address": "116 Northwoods Court",
+    "city": "Mcdonough",
+    "email": "lauren.ellis@kw.com",
+    "phone": "6783626080",
+    "date": "2026-12-22",
+    "timestamp": "2026-12-23T14:14:33.388Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7839447_admin@theradtketeam.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "The Radtke Team",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "185 Chimney Ridge Lane",
+    "city": "Covington",
+    "email": "admin@theradtketeam.com",
+    "timestamp": "2026-12-23T14:14:52.963Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7857705_homeswithmacey@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Macey Gore",
+    "brokerage": "Your Home Sold Guaranteed Realty Heritage Oaks",
+    "address": "0 Bell Road",
+    "city": "Bremen",
+    "email": "homeswithmacey@gmail.com",
+    "timestamp": "2026-12-23T14:15:12.374Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7848170_monique.williams@compass.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "MONIQUE WILLIAMS",
+    "brokerage": "Compass",
+    "address": "560 Hawthorne Drive",
+    "city": "Fayetteville",
+    "email": "monique.williams@compass.com",
+    "timestamp": "2026-12-23T14:15:31.798Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7869692_melarahector@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Hector A Melara",
+    "brokerage": "Epique Realty",
+    "address": "2597 Lee Road",
+    "city": "Lithia Springs",
+    "email": "melarahector@gmail.com",
+    "timestamp": "2026-12-23T14:15:51.205Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7823557_jlowry@youneedresults.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Jack Lowry",
+    "brokerage": "Century 21 Results",
+    "address": "4320 Whisper Lane",
+    "city": "Cumming",
+    "email": "jlowry@youneedresults.com",
+    "timestamp": "2026-12-23T14:16:10.623Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7834846_shontinasanders@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Shontina Sanders",
+    "brokerage": "Atlanta Communities Real Estate Brokerage",
+    "address": "964 Sugar Valley Road SW",
+    "city": "Cartersville",
+    "email": "shontinasanders@gmail.com",
+    "timestamp": "2026-12-23T14:16:30.286Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10906578_homesbyhorace@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Horace Ridley",
+    "brokerage": "Keller Williams Atlanta Classic",
+    "address": "411 Waterboy RD",
+    "city": "Fairburn",
+    "email": "homesbyhorace@gmail.com",
+    "timestamp": "2026-12-23T14:16:49.675Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10882623_april30317@gmail.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Use Showing Time",
+    "brokerage": "eXp Realty",
+    "address": "3416 Rainbow DR",
+    "city": "Decatur",
+    "email": "april30317@gmail.com",
+    "timestamp": "2026-12-23T14:17:09.182Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10907415_brynn@c21connectrealty.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Brynn Draughon",
+    "brokerage": "Century 21 Connect Realty",
+    "address": "486 Sybil LN SE",
+    "city": "Marietta",
+    "email": "brynn@c21connectrealty.com",
+    "timestamp": "2026-12-23T14:17:28.649Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10871223_doddm@bellsouth.net",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Michelle Dodd",
+    "brokerage": "REMAX Around Atlanta",
+    "address": "2460 Due West CIR NW",
+    "city": "Kennesaw",
+    "email": "doddm@bellsouth.net",
+    "timestamp": "2026-12-23T14:17:48.042Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10898064_hannah@iredhome.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Hannah Nguyen",
+    "brokerage": "International Real Estate Dream",
+    "address": "1154 Olivet DR",
+    "city": "Buford",
+    "email": "hannah@iredhome.com",
+    "timestamp": "2026-12-23T14:18:07.657Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10907468_liz.cohen@therezerve.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Liz Cohen",
+    "brokerage": "The Rezerve",
+    "address": "2105 Marann DR NE",
+    "city": "Atlanta",
+    "email": "liz.cohen@therezerve.com",
+    "timestamp": "2026-12-23T14:18:27.133Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7675826_info@ashleylarae.co",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Ashley Dobson",
+    "brokerage": "Atlanta Communities",
+    "address": "352 Navigator Lane",
+    "city": "Mcdonough",
+    "email": "info@ashleylarae.co",
+    "timestamp": "2026-12-23T14:18:46.716Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7691553_ben@benjaminbrownrealtygroup.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Benjamin Brown",
+    "brokerage": "1 Look Real Estate",
+    "address": "1010 Cable Road",
+    "city": "Waleska",
+    "email": "ben@benjaminbrownrealtygroup.com",
+    "timestamp": "2026-12-23T14:19:06.272Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7698694_zportesrealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Zaida Portes",
+    "brokerage": "Atlanta Communities",
+    "address": "1027 Rainier Drive",
+    "city": "Euharlee",
+    "email": "zportesrealtor@gmail.com",
+    "timestamp": "2026-12-23T14:19:25.714Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7680553_jigishatherealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Jigisha Shah",
+    "brokerage": "Maximum One Greater Atlanta Realtors",
+    "address": "1676 Gunnin Trace NW",
+    "city": "Atlanta",
+    "email": "jigishatherealtor@gmail.com",
+    "timestamp": "2026-12-23T14:19:45.167Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7701713_luzpinedorealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Luz Pinedo",
+    "brokerage": "Epique Realty",
+    "address": "130 Old Mill Road",
+    "city": "Hiram",
+    "email": "luzpinedorealtor@gmail.com",
+    "timestamp": "2026-12-23T14:20:04.840Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7701343_hong@thepetersteam.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Hong Nguyen",
+    "brokerage": "Real Broker, LLC.",
+    "address": "5707 Urban Village Way 30",
+    "city": "Tucker",
+    "email": "hong@thepetersteam.com",
+    "timestamp": "2026-12-23T14:20:24.493Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7693082_kimhicks84@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Kim Hicks",
+    "brokerage": "Southern Classic Realtors",
+    "address": "82 Jones Ridge Drive",
+    "city": "Dallas",
+    "email": "kimhicks84@yahoo.com",
+    "timestamp": "2026-12-23T14:20:43.928Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7672970_mstryker1@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Marilee Somerville",
+    "brokerage": "HomeSmart",
+    "address": "103 Rivington Drive",
+    "city": "Winder",
+    "email": "mstryker1@yahoo.com",
+    "timestamp": "2026-12-23T14:21:03.345Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7652358_linapatel@kw.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Lina Patel",
+    "brokerage": "Keller Williams North Atlanta",
+    "address": "1026 Reeder Circle NE",
+    "city": "Atlanta",
+    "email": "linapatel@kw.com",
+    "timestamp": "2026-12-23T14:21:22.755Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7697932_lauriecooper59@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Laurie Cooper",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "4947 Old Orr Road",
+    "city": "Flowery Branch",
+    "email": "lauriecooper59@gmail.com",
+    "timestamp": "2026-12-23T14:21:42.502Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7626178_relaurencehughes@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Laurence Hughes",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "2918 Champions Way",
+    "city": "Loganville",
+    "email": "relaurencehughes@gmail.com",
+    "timestamp": "2026-12-23T14:22:02.868Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7582627_brett.ray@cbrealty.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Brett Ray",
+    "brokerage": "Coldwell Banker Realty",
+    "address": "4324 SOUTHSIDE Drive",
+    "city": "Acworth",
+    "email": "brett.ray@cbrealty.com",
+    "timestamp": "2026-12-23T14:22:22.270Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7630323_robyn@yourfamilyagent.net",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "ROBYN SHAW",
+    "brokerage": "U1 Realty, LLC",
+    "address": "417 Shamrock Drive",
+    "city": "Monroe",
+    "email": "robyn@yourfamilyagent.net",
+    "timestamp": "2026-12-23T14:22:41.784Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7678771_kendra.rufino@compass.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Kendra Rufino",
+    "brokerage": "Compass",
+    "address": "276 Arwen Drive",
+    "city": "Mcdonough",
+    "email": "kendra.rufino@compass.com",
+    "timestamp": "2026-12-23T14:23:02.048Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7677650_nia@niareeves.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Nia Reeves",
+    "brokerage": "EXP Realty, LLC.",
+    "address": "189 Delilah Street",
+    "city": "Mcdonough",
+    "email": "nia@niareeves.com",
+    "timestamp": "2026-12-23T14:23:21.474Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7691053_kristincarpenter@dorseyalston.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Kristin Carpenter",
+    "brokerage": "Dorsey Alston Realtors",
+    "address": "946 Hughley Circle 98",
+    "city": "Atlanta",
+    "email": "kristincarpenter@dorseyalston.com",
+    "timestamp": "2026-12-23T14:23:40.925Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7690376_joyknowsrealestate@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Joy Quash",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "1647 Tide Mill Rd. - Lot 77",
+    "city": "Cumming",
+    "email": "joyknowsrealestate@gmail.com",
+    "timestamp": "2026-12-23T14:24:00.331Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7689187_housedivided10@yahoo.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Chris Foy",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "222 Lynn Road",
+    "city": "Bethlehem",
+    "email": "housedivided10@yahoo.com",
+    "timestamp": "2026-12-23T14:24:19.788Z"
   }
 ]
