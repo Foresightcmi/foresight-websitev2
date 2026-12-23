@@ -1,7 +1,7 @@
-# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-vc8h
+# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-6gob
 **Title:** undefined  
-**Topic:** 2-Inspector Speed & Due Diligence Advantage  
-**Generated At:** 2026-12-22T21:38:02.078Z  
+**Topic:** DeKalb County Low-Flow Plumbing Certificate (Call for Quote)  
+**Generated At:** 2026-12-23T21:27:27.633Z  
 **Target Booking Link:** [undefined](undefined)  
 **High-Res Image Asset:** [undefined](undefined)  
 **Webhook Status:** `skipped`
@@ -38,4 +38,4 @@ undefined
 ```
 
 ---
-*Next post in rotation:* **Post #cli-1792902140239-6gob: "undefined"**
+*Next post in rotation:* **Post #cli-1792902140239-bzr5: "undefined"**

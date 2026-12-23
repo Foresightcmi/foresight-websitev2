@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-23T21:27:27.672Z",
+    "post_id": 2,
+    "topic": "Two-Inspector Home Inspection Atlanta: The 45-Minute Solo Inspector Trap",
+    "type": "deposit",
+    "webhook": {
+      "status": "skipped",
+      "reason": "manual_or_local_mode"
+    }
+  },
+  {
     "timestamp": "2026-12-22T21:38:02.108Z",
     "post_id": 1,
     "topic": "Atlanta Home Inspection: The Flipped House Fire Hazard",
@@ -483,16 +493,6 @@
     "timestamp": "2026-10-01T19:17:13.883Z",
     "post_id": 3,
     "topic": "Severed Trusses in New Construction",
-    "type": "deposit",
-    "webhook": {
-      "status": "skipped",
-      "reason": "manual_or_local_mode"
-    }
-  },
-  {
-    "timestamp": "2026-10-01T10:19:58.214Z",
-    "post_id": 2,
-    "topic": "The 45-Minute Solo Inspector Trap",
     "type": "deposit",
     "webhook": {
       "status": "skipped",
