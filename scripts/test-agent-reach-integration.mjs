@@ -71,8 +71,14 @@ for (const t of intel.buyerIntentThreads) {
 
 // 4. Cross-Repo Quota, Template & PR/Social Hook Checks
 const watchdogSrc = fs.readFileSync(path.join(EMAIL_ROOT, 'catchup_nurture_watchdog.js'), 'utf8');
+const govBridgeSrc = fs.readFileSync(path.join(EMAIL_ROOT, 'governor_bridge.js'), 'utf8');
 const eodSrc = fs.readFileSync(path.join(EMAIL_ROOT, 'generate_eod_report.js'), 'utf8');
-assert.ok(watchdogSrc.includes('agent-reach-outreach-log.json'), 'Watchdog must count agent-reach-outreach-log.json in 1,200 cap');
+assert.ok(
+  watchdogSrc.includes("require('./governor_bridge')") &&
+  watchdogSrc.includes('countCrossEngineSends24h') &&
+  (watchdogSrc.includes('agent-reach-outreach-log.json') || govBridgeSrc.includes('agent-reach-outreach-log.json')),
+  'Watchdog + governor_bridge must count agent-reach-outreach-log.json in rolling 24h cap'
+);
 assert.ok(eodSrc.includes('agent-reach-intel.json'), 'EOD report must include Agent-Reach Omni-Radar metrics');
 
 const { buildConversationalRealtorEmail } = await import(`file:///${path.join(EMAIL_ROOT, 'lightweight_realtor_templates.js').replace(/\\/g, '/')}`);
@@ -119,6 +125,16 @@ assert.ok(b2bPartners.length >= 60, 'b2b-referral-partners.json must contain >=6
 for (const reqCat of ['public_adjuster_gapia', 'qi_1031_exchange', 'attorney_elder_law_fiduciary', 'realtor_youtube_relocation', 'hoa_remodeler_architect']) {
   assert.ok(cats.has(reqCat), `b2b-referral-partners.json must include Wave-2 category ${reqCat}`);
 }
-assert.ok(watchdogSrc.includes('MAX_24H_GLOBAL_LIMIT = 1200') && watchdogSrc.includes('HIGH_INTENT_ENDEAVORS_RESERVE = 150'), 'Watchdog must enforce 1,200 daily cap with 150 High-Intent Endeavors reserve');
+assert.ok(
+  watchdogSrc.includes('getEffectiveCapConfig') &&
+  watchdogSrc.includes('MAX_24H_GLOBAL_LIMIT') &&
+  watchdogSrc.includes('HIGH_INTENT_ENDEAVORS_RESERVE'),
+  'Watchdog must wire getEffectiveCapConfig into MAX_24H_GLOBAL_LIMIT and HIGH_INTENT_ENDEAVORS_RESERVE'
+);
+const { getEffectiveCapConfig, HARD_CAP_CEILING } = await import(`file:///${path.join(EMAIL_ROOT, 'governor_bridge.js').replace(/\\/g, '/')}`);
+const govCap = getEffectiveCapConfig({ config: { dailyHardCeiling: 1200, highIntentReserve24h: 150 }, plan: {} });
+assert.equal(govCap.effective24hCeiling, 1200, 'governor_bridge must honor 1,200 dailyHardCeiling');
+assert.equal(govCap.highIntentReserve, 150, 'governor_bridge must enforce 150 High-Intent Endeavors reserve');
+assert.ok(HARD_CAP_CEILING <= 1700 && govCap.workspaceCeiling <= 2000, 'governor_bridge must enforce <= 1,700 / 2,000 workspace hard ceiling');
 
 console.log('✅ ALL FORESIGHT AGENT-REACH & MULTI-CHANNEL BOOST TDD GATES PASSED (100%)!');

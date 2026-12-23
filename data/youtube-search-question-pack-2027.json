@@ -437,5 +437,30 @@
       ],
       "pinned_comment": "Touring a 1970s-1990s Lilburn home? Check Gwinnett County risk flags free at https://www.fhinspectionsatl.com/risk-scanner before you offer, or review our Lilburn scope at https://www.fhinspectionsatl.com/services/buyer-inspection/lilburn."
     }
-  ]
+  ],
+  "omni_production_plan": {
+    "status": "QUEUED_FOR_OMNI_CREDIT_RENEWAL",
+    "target_start_date": "2026-12-25",
+    "credit_spend_before_start_date": 0,
+    "primary_engine": "core/gemini_web_avatar_bridge.py (Google AI Ultra / Flow @plsinspectnow)",
+    "api_fallback": "core/gemini_omni_studio.py (gemini-omni-1.2-flash, allow_metered=False until explicit owner go-ahead)",
+    "wardrobe_lock": "Heather-grey collared polo with black double-gable roof outline, small black FORESIGHT, bold red HOME (magnifying glass O), black INSPECTIONS, 678-480-2110",
+    "mandatory_qa_gates": [
+      "2.6x_left_chest_logo_zoom",
+      "full_stitched_spoken_body_wav_stutter_audit",
+      "owner_video_preview_and_explicit_approval_before_publish"
+    ],
+    "priority_batch_order": [
+      "commercial-due-diligence-atlanta",
+      "eifs-stucco-georgia-buyer-guide",
+      "acworth-ga-home-and-new-build-inspection",
+      "fairburn-ga-home-inspection-guide",
+      "lilburn-ga-home-inspection-guide",
+      "mold-and-air-quality-testing-atlanta",
+      "fayetteville-ga-home-inspection-guide",
+      "kennesaw-ga-home-inspection-guide",
+      "georgia-written-inspection-reports",
+      "powder-springs-pre-listing-inspection"
+    ]
+  }
 }
