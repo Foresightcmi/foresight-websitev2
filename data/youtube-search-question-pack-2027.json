@@ -438,12 +438,13 @@
       "pinned_comment": "Touring a 1970s-1990s Lilburn home? Check Gwinnett County risk flags free at https://www.fhinspectionsatl.com/risk-scanner before you offer, or review our Lilburn scope at https://www.fhinspectionsatl.com/services/buyer-inspection/lilburn."
     }
   ],
-  "omni_production_plan": {
-    "status": "QUEUED_FOR_OMNI_CREDIT_RENEWAL",
+  "flow_production_plan": {
+    "status": "QUEUED_FOR_GOOGLE_FLOW_CREDIT_RENEWAL",
     "target_start_date": "2026-12-25",
+    "credits_pool": "Google AI Ultra 10,000 monthly Google Flow credits (renews Dec 25, $0 metered API spend)",
     "credit_spend_before_start_date": 0,
-    "primary_engine": "core/gemini_web_avatar_bridge.py (Google AI Ultra / Flow @plsinspectnow)",
-    "api_fallback": "core/gemini_omni_studio.py (gemini-omni-1.2-flash, allow_metered=False until explicit owner go-ahead)",
+    "primary_engine": "Google Flow (labs.google/fx/tools/flow) via core/gemini_web_avatar_bridge.py (@plsinspectnow / @Me avatar)",
+    "metered_api_fallback": "DISABLED ($0 Google AI Ultra Flow credits only; never call paid/metered APIs)",
     "wardrobe_lock": "Heather-grey collared polo with black double-gable roof outline, small black FORESIGHT, bold red HOME (magnifying glass O), black INSPECTIONS, 678-480-2110",
     "mandatory_qa_gates": [
       "2.6x_left_chest_logo_zoom",
