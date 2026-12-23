@@ -69,9 +69,23 @@
     "feliweeks@gmail.com|Re: Your Client's Inspection Has Been Scheduled",
     "ar@trunorthpest.com|Re: 359602",
     "franceshattink@dorseyalston.com|Re: Frances, calm inspection reporting for Metro Atlanta deals",
-    "friends@facebookmail.com|You're now friends with Emily Molette! See her photos, posts and"
+    "friends@facebookmail.com|You're now friends with Emily Molette! See her photos, posts and",
+    "jason@topratedcities.com|Re: About your Foresight Home Inspections, LLC claim - a mix-up on",
+    "feliweeks@gmail.com|Re: Please Forward Inspection 8852 Churchill Pl"
   ],
   "recentReplies": [
+    {
+      "email": "feliweeks@gmail.com",
+      "subject": "Re: Please Forward Inspection 8852 Churchill Pl",
+      "snippet": "liweeks@gmail.com> Message-ID: <CAGYizd8hORMG40AMjus9XWLF61magXQ9RLY_+=CNthSit5tJ4g@mail.gmail.com> Subject: Re: Please Forward Inspection 8852 Churchill Pl ) A4 OK Success",
+      "detectedAt": "2026-12-23T19:37:06.185Z"
+    },
+    {
+      "email": "jason@topratedcities.com",
+      "subject": "Re: About your Foresight Home Inspections, LLC claim - a mix-up on",
+      "snippet": "com> Message-ID: <CADWEXAQgxqwDAZFpjrbRoJSHBRMeuToYi2CUokQ9E+eHF=VBhQ@mail.gmail.com> Subject: Re: About your Foresight Home Inspections, LLC claim - a mix-up on our end )",
+      "detectedAt": "2026-12-23T19:37:05.968Z"
+    },
     {
       "email": "friends@facebookmail.com",
       "subject": "You're now friends with Emily Molette! See her photos, posts and",
@@ -359,18 +373,6 @@
       "subject": "=?UTF-8?Q?Re=3A_Homeowner_Rehabilitation_Program_=E2=80=93_Inspection_?=",
       "snippet": "JMRZ1U9fp=K8V7HpbV_QTT_MRmH4URgJNKH=-MZyPSJpgPdQ@mail.gmail.com> Subject: =?UTF-8?Q?Re=3A_Homeowner_Rehabilitation_Program_=E2=80=93_Inspection_?= =?UTF-8?Q?Opportunity?= )",
       "detectedAt": "2026-11-24T23:02:38.790Z"
-    },
-    {
-      "email": "no-reply@updates.email.nextdoor.com",
-      "subject": "If you're disabled and no family support...",
-      "snippet": "tdoor <no-reply@updates.email.nextdoor.com> Message-ID: <yf7iNZUcQKyFCFVdA5DpeQ@geopod-ismtpd-canary-0> Subject: If you're disabled and no family support... ) A4 OK Success",
-      "detectedAt": "2026-11-24T00:54:21.911Z"
-    },
-    {
-      "email": "aws-marketing-email-replies@amazon.com",
-      "subject": "Stream re:Invent free: labs, advanced sessions, and keynotes",
-      "snippet": "n.com> Message-ID: <010001a209786f31-b2d3a579-f047-4b75-9a37-f2cd376393c2-000000@email.amazonses.com> Subject: Stream re:Invent free: labs, advanced sessions, and keynotes )",
-      "detectedAt": "2026-11-24T00:54:21.645Z"
     }
   ]
 }
