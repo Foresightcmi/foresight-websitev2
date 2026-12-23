@@ -287,7 +287,7 @@ export default function AtlantaSTRCompliancePage() {
           >
             <span>Certified Master Inspector® (CMI)</span>
             <span>24-Hour Portal Affidavit Delivery</span>
-            <span>★ 4.8-Star Rated Across 53 Reviews</span>
+            <span>★ 4.8-Star Google Rating</span>
           </div>
         </div>
       </section>

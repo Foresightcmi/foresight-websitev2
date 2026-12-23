@@ -121,13 +121,6 @@ export default async function CountyPage({ params }) {
     "brand": {
       "@type": "Brand",
       "name": "Foresight Home Inspections"
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "53",
-      "bestRating": "5",
-      "worstRating": "1"
     }
   };
 

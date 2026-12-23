@@ -72,22 +72,22 @@ const FALLBACK_WEEKLY_PACK = (topic = 'Metro Atlanta Due Diligence & Buyer Prote
     copy: `When your Georgia due diligence window is only 5 to 7 days, waiting around for a slow solo inspection costs you negotiating time. My partner and I inspect every property together as a two-inspector Certified Master Inspector team starting at $345 ($295 for condos). One of us evaluates the roof, exterior, attic, and crawlspace while the other checks the electrical panel, plumbing, and HVAC. We finish in about two hours, walk your buyers through what really matters in plain English, and deliver the interactive digital report the same evening. Check open times at https://www.fhinspectionsatl.com/quote or text (678) 480-2110.`
   },
   {
-    angle: 'DeKalb County $100 Low-Flow Plumbing Certificate',
+    angle: 'DeKalb County Low-Flow Plumbing Certificate ($75 Bundled / $125 Standalone)',
     platform: 'Google Business Profile / Instagram / Realtors',
     url: 'https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance',
-    copy: `Closing on a home built before 1993 in unincorporated DeKalb County? DeKalb Watershed Management requires a signed Low-Flow Plumbing Fixture Certificate of Compliance before they will turn water service on in the buyer's name. We verify all four fixture classes (1.6 GPF toilets, 2.5 GPM showerheads, 2.0 GPM bathroom faucets, and 2.2 GPM kitchen faucets) and sign your official certificate on the spot for a $100 flat fee, either bundled with your home inspection or standalone. Not sure if your address is unincorporated DeKalb? Text the address to (678) 480-2110 or visit https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance.`
+    copy: `Closing on a home in unincorporated DeKalb County? DeKalb Watershed Management requires a signed Low-Flow Plumbing Fixture Certificate of Compliance before transferring water service into the buyer's name. We verify fixture flow rates and sign your official certificate for $75 bundled with a home inspection or $125 standalone. Not sure if your address is unincorporated DeKalb? Text the address to (678) 480-2110 or visit https://www.fhinspectionsatl.com/service-areas/dekalb-county-compliance.`
   },
   {
-    angle: 'Phase 1 Pre-Drywall New Construction ($275+)',
+    angle: 'Phase 1 Pre-Drywall New Construction (From $275)',
     platform: 'Facebook / Instagram / Realtor Partners',
     url: 'https://www.fhinspectionsatl.com/services/pre-drywall-inspection',
-    copy: `Once the builder hangs drywall, 80% of a new home's framing, load-bearing studs, PEX plumbing manifolds, and ductwork is hidden for good. Our two-inspector Pre-Drywall Rough-In Inspection starts at $275 (up to 1,500 sq ft; $300 for 1,501-2,500 sq ft) and catches notched joists, missing nail plates, and loose roof flashing while the builder's crew can still fix them easily. Book your pre-drywall or final walkthrough at https://www.fhinspectionsatl.com/services/pre-drywall-inspection.`
+    copy: `Once the builder hangs drywall, framing, load-bearing studs, plumbing lines, and ductwork are sealed behind the walls. Our two-inspector Phase 1 Pre-Drywall Inspection starts From $275 (up to 2,500 sq ft; $325 for 2,501-4,000 sq ft) and checks framing, nail plates, and roof flashing while the builder can still correct issues easily. Book your pre-drywall or final walkthrough at https://www.fhinspectionsatl.com/services/pre-drywall-inspection.`
   },
   {
-    angle: '11-Month Builder Warranty Inspection ($335+)',
+    angle: '11-Month Builder Warranty Inspection (From $345)',
     platform: 'Google Business Profile / Nextdoor / Past Clients',
     url: 'https://www.fhinspectionsatl.com/services/11-month-warranty-inspection',
-    copy: `If you moved into a brand-new home in Metro Atlanta 10 or 11 months ago, your builder's 1-year workmanship warranty is about to expire. Before that window closes, our two-inspector team evaluates your roof via 4K drone, scans walls and ceilings with calibrated infrared thermal cameras, and checks the foundation, attic, and HVAC (starting at $335). You get a clean, photo-documented punch list to hand straight to your builder so they cover the repairs instead of your wallet. Schedule at https://www.fhinspectionsatl.com/services/11-month-warranty-inspection.`
+    copy: `If you moved into a brand-new home in Metro Atlanta 10 or 11 months ago, your builder's 1-year workmanship warranty is about to expire. Before that window closes, our two-inspector team inspects your roof with aerial scans, checks walls and ceilings with calibrated infrared thermal cameras, and evaluates the foundation, attic, and HVAC (From $345). You get a clear photo-documented list to share with your builder before the warranty expires. Schedule at https://www.fhinspectionsatl.com/services/11-month-warranty-inspection.`
   },
   {
     angle: 'Pre-Listing Seller Inspection ($365+)',

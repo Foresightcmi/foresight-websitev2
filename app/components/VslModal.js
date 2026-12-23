@@ -172,7 +172,7 @@ export default function VslModal({ isOpen, onClose }) {
               &ldquo;Because hindsight is expensive... <span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Choose Foresight!</span>&rdquo;
             </p>
             <span style={{ fontSize: '0.78rem', color: '#94A3B8', marginTop: '0.25rem', display: 'block' }}>
-              Google &ldquo;Foresight Home Inspections&rdquo; to see our 4.8-star rating across 53 verified client reviews.
+              Google &ldquo;Foresight Home Inspections&rdquo; to see our 4.8-star Google rating.
             </span>
           </div>
 

@@ -146,7 +146,7 @@ export default function ReviewClient() {
               marginBottom: '0.85rem',
             }}
           >
-            <span>4.8/5 Rating &bull; 53 Verified Google Reviews</span>
+            <span>4.8-Star Google Rating</span>
           </div>
           <p
             style={{

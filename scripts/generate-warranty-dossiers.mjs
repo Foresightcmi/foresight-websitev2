@@ -738,7 +738,7 @@ function generateWarrantyDossierHtml(client) {
     <!-- Trust Footer -->
     <div class="footer-trust">
       <div class="trust-badges">
-        <span>⭐ 4.8 Google Verified (53 Reviews)</span>
+        <span>⭐ 4.8-Star Google Rating</span>
         <span>🛡️ InterNACHI Certified Master Inspector®</span>
         <span>🚁 4K Aerial Drone Roof Scans</span>
         <span>🔍 2-Inspector Team Protocol</span>

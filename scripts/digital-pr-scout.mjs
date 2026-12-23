@@ -28,17 +28,17 @@ const MEDIA_TARGETS = [
     idealPitches: [
       {
         topic: "Hidden Hazards in DIY Flipped Homes",
-        subject: "Pitch: Why Flipped Home Makeovers Conceal Structural & Electrical Hazards (Christopher Boykin, CMI®)",
-        soundbite: "Cosmetic flippers excel at quartz countertops and luxury vinyl plank flooring, but our dual-inspector teams routinely find unpermitted electrical double-taps inside breaker panels, non-vented plumbing drains hidden behind shiplap, and fresh coats of drylock paint sealing active structural foundation shears.",
+        subject: "Pitch: Why Flipped Home Makeovers Conceal Structural & Electrical Hazards (Christopher Boykin, CMI)",
+        soundbite: "Cosmetic flippers focus on quartz countertops and luxury vinyl plank flooring, but our two-inspector teams routinely find unpermitted electrical double-taps inside breaker panels, non-vented plumbing drains hidden behind shiplap, and fresh coats of waterproofing paint covering active foundation cracks.",
         citationUrl: "https://www.fhinspectionsatl.com/blog/hidden-dangers-of-flipped-homes-atlanta-inspection-guide",
-        keyStat: "Over 65% of fast-flipped homes exhibit at least one major unpermitted electrical or plumbing compromise."
+        keyStat: "Independent two-inspector evaluations check breaker panels, framing, drainage, and moisture behind recent cosmetic renovations."
       },
       {
-        topic: "The ROI of Sewer Scope Inspections in Older Neighborhoods",
-        subject: "Pitch: Why a High-Resolution Sewer Scope Saves Atlanta Home Buyers $15,000+ (Christopher Boykin, CMI)",
-        soundbite: "Standard visual home inspections stop where plumbing lines enter the concrete slab or ground. In established 1950s–1980s neighborhoods, tree root intrusion and heavy clay soil shifting crush aging clay and cast iron laterals. A high-resolution sewer camera is the single highest-ROI diagnostic a buyer can order.",
+        topic: "The Value of Sewer Scope Inspections in Older Neighborhoods",
+        subject: "Pitch: Why a Sewer Scope Matters Before Buying an Older Atlanta Home (Christopher Boykin, CMI)",
+        soundbite: "Standard visual home inspections stop where plumbing lines enter the concrete slab or ground. In established neighborhoods, tree roots and shifting red clay soil can crack aging clay and cast-iron laterals. A camera scope shows the line condition before closing.",
         citationUrl: "https://www.fhinspectionsatl.com/blog/sewer-scope-inspection-guide",
-        keyStat: "Underground sewer line excavation and replacement in Metro Atlanta routinely costs between $5,000 and $15,000."
+        keyStat: "Main sewer line repairs and replacements in Metro Atlanta often run into the thousands depending on depth, length, and access."
       }
     ]
   },
@@ -49,17 +49,17 @@ const MEDIA_TARGETS = [
     idealPitches: [
       {
         topic: "Georgia Red Clay Soil & Foundation Settlement Dynamics",
-        subject: "Story Idea: How Georgia Red Clay Drought-to-Storm Cycles Fracture Suburb Foundations",
-        soundbite: "Georgia's expansive kaolinite and illite red clays act like hydraulic sponges. During prolonged summer heat, the soil shrinks away from foundation stem walls. When torrential autumn storms hit, the rapid re-expansion exerts uneven lateral shear force, creating the telltale stair-step brick cracks and binding doors we see across Gwinnett, Fulton, and DeKalb counties.",
+        subject: "Story Idea: How Georgia Red Clay Wet-to-Dry Cycles Stress Metro Atlanta Foundations",
+        soundbite: "Georgia's clay soils expand when saturated and shrink during dry spells. When downspouts discharge right next to a foundation wall, repeated moisture swings add lateral pressure against masonry and basement walls, contributing to stair-step brick cracks and sticking doors.",
         citationUrl: "https://www.fhinspectionsatl.com/blog/atlanta-red-clay-soil-foundation-settlement",
-        keyStat: "A minimum 6-foot downspout extension away from the foundation reduces soil hydrostatic pressure by over 70%."
+        keyStat: "Extending downspouts well past the foundation footprint helps direct roof runoff away from clay backfill."
       },
       {
-        topic: "Radon Gas Penetration in North Georgia's Granite Belt",
-        subject: "Expert Commentary: Why 1 in 3 North Metro Atlanta Homes Exceed EPA Radon Safety Limits",
-        soundbite: "Because the North Metro area sits directly over the Stone Mountain and Piedmont granite geological formations, decaying uranium in the bedrock continually vents odorless radon gas upward into basements, crawlspaces, and concrete slabs. Continuous 48-hour electronic testing is critical before closing.",
+        topic: "Radon Gas Testing in North Georgia's Granite Belt",
+        subject: "Expert Commentary: Why Continuous 48-Hour Radon Testing Matters in Metro Atlanta",
+        soundbite: "Parts of Metro Atlanta sit over granite bedrock that releases odorless radon gas into basements, crawlspaces, and slabs. Because levels vary from home to home, even on the same street, a 48-hour continuous electronic test is the only reliable way to know a specific house's reading before closing.",
         citationUrl: "https://www.fhinspectionsatl.com/blog/hidden-dangers-of-radon-gas-georgia",
-        keyStat: "The EPA action threshold is 4.0 pCi/L, yet homes across Fulton, Cobb, and Gwinnett regularly test at 6.0 to 14.0 pCi/L."
+        keyStat: "The EPA action level for radon is 4.0 pCi/L; Foresight offers 48-hour continuous radon testing From $175 (call to confirm distance)."
       }
     ]
   },
@@ -91,16 +91,20 @@ function runDigitalPRScout() {
       const intel = JSON.parse(fs.readFileSync(intelPath, 'utf8'));
       for (const item of (intel.investigativeNewsAndSubstacks || []).slice(0, 6)) {
         const isSubstack = item.kind === 'atlanta_substack';
+        const isLocalGa = /\b(atlanta|georgia|dekalb|fulton|gwinnett|cobb|decatur|douglasville|fayette|wsb|11alive|fox\s*5|ajc|roughdraft|decaturish|thecitizen|patch\.com\/georgia)\b/i.test(`${item.author || ''} ${item.source_url || ''} ${item.title || ''}`);
+        const deskLabel = isSubstack
+          ? `${isLocalGa ? 'Atlanta' : 'Regional'} Substack (${item.author || 'Housing Desk'})`
+          : `${isLocalGa ? 'Georgia / Atlanta' : 'Regional / National'} Housing Desk (${item.author || 'Broadcast/Print'})`;
         dispatches.push({
-          channel: isSubstack ? `Atlanta Substack (${item.author || 'Local Housing Desk'})` : `Atlanta Investigative Desk (${item.author || 'Broadcast/Print'})`,
-          category: isSubstack ? 'Hyper-Local Substack Data Commentary' : 'Reactive Local Builder Defect Commentary',
-          topic: `Reactive CMI Commentary on: ${item.title}`,
-          subject: `Follow-up Data on "${item.title.slice(0, 62)}" — Certified Master Inspector Field Findings`,
-          expertBio: "Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC (Metro Atlanta). Dual-inspector structural + mechanical teams.",
+          channel: deskLabel,
+          category: isSubstack ? 'Substack Housing Data Commentary' : 'Reactive Builder Defect Commentary',
+          topic: `CMI Commentary on: ${item.title}`,
+          subject: `Follow-up Data on "${item.title.slice(0, 62)}" — Certified Master Inspector Field Notes`,
+          expertBio: "Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC (Metro Atlanta). Dual-inspector structural and mechanical teams.",
           soundbite: isSubstack
-            ? "Across Metro Atlanta neighborhoods, our two-inspector teams regularly uncover $2,600 to $14,200+ in hidden crawlspace moisture, roof flashing omissions, and electrical panel hazards during Georgia's 5-to-7 day due diligence period (Homes From $345 / Condos From $295)."
-            : "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document defects before closing.",
-          keyStat: "Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.",
+            ? "Across Metro Atlanta neighborhoods, our two-inspector teams check crawlspace moisture, roof flashing, and electrical panels during Georgia's short due diligence period (Homes From $345 / Condos From $295)."
+            : "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing.",
+          keyStat: "Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).",
           citationUrl: "https://www.fhinspectionsatl.com/services/new-construction-inspection",
           liveSourceUrl: item.source_url,
           retrieved_on: item.retrieved_on,

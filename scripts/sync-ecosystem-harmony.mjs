@@ -117,9 +117,9 @@ export function auditAndSyncEcosystemHarmony() {
         topic: sp.topic,
         link,
         imageUrl: sp.imageUrl,
-        gbp: `Buying or building in ${sp.city}, GA? Foresight Home Inspections sends Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city} (${sp.priceHook}).\n\n• Led by Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews).\n• Free thermal camera scans and 4K aerial roof photos included on full inspections.\n• Up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).\n${turnaroundBullet}\n\nCall (678) 480-2110 or book online 24/7: ${link}`,
-        facebook: `Buying or building in ${sp.city}, GA? 🏡🔍\n\nDon't rely on one solo inspector rushing through your due diligence window. Foresight Home Inspections puts Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city}, GA (${sp.priceHook})!\n\n✅ 4.8★ Across 53 Verified Google Reviews\n✅ Led by Certified Master Inspector® Christopher Boykin\n✅ Free Thermal Camera & 4K Aerial Roof Scans\n✅ Up to $35,000 in Combined Warranty & Guarantee Protection\n\n👉 Check instant pricing and book online 24/7:\n${link}\n📞 Direct CMI Hotline: (678) 480-2110\n\n#${sp.city}GA #AtlantaRealEstate #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
-        linkedin: `${sp.city}, GA ${sp.serviceName}: Why ${sp.city} homebuyers, commercial investors, and realtors trust Foresight Home Inspections (${sp.priceHook}).\n\nLed by board-certified Certified Master Inspector® Christopher Boykin (4.8★ across 53 verified Google reviews), our Two-Inspector team completes cross-checked evaluations with free infrared thermal imaging, 4K aerial roof scans, and up to $35,000 in combined warranty and guarantee protection.\n\nSchedule your ${sp.city}, GA inspection online 24/7:\n${link}\n\n#${sp.city}RealEstate #AtlantaRealtors #DueDiligence #CertifiedMasterInspector #ForesightHomeInspections`
+        gbp: `Buying or building in ${sp.city}, GA? Foresight Home Inspections sends Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city} (${sp.priceHook}).\n\n• Led by Certified Master Inspector® Christopher Boykin (4.8★ Google Rating).\n• Free thermal camera scans and 4K aerial roof photos included on full inspections.\n• Up to $35,000 in combined warranty and guarantee protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).\n${turnaroundBullet}\n\nCall (678) 480-2110 or book online 24/7: ${link}`,
+        facebook: `Buying or building in ${sp.city}, GA? 🏡🔍\n\nDon't rely on one solo inspector rushing through your due diligence window. Foresight Home Inspections puts Two Certified Inspectors on every ${sp.serviceName.toLowerCase()} in ${sp.city}, GA (${sp.priceHook})!\n\n✅ 4.8★ Google Rating\n✅ Led by Certified Master Inspector® Christopher Boykin\n✅ Free Thermal Camera & 4K Aerial Roof Scans\n✅ Up to $35,000 in Combined Warranty & Guarantee Protection\n\n👉 Check instant pricing and book online 24/7:\n${link}\n📞 Direct CMI Hotline: (678) 480-2110\n\n#${sp.city}GA #AtlantaRealEstate #HomeInspection #CertifiedMasterInspector #ForesightHomeInspections`,
+        linkedin: `${sp.city}, GA ${sp.serviceName}: Why ${sp.city} homebuyers, commercial investors, and realtors trust Foresight Home Inspections (${sp.priceHook}).\n\nLed by board-certified Certified Master Inspector® Christopher Boykin (4.8★ Google Rating), our Two-Inspector team completes cross-checked evaluations with free infrared thermal imaging, 4K aerial roof scans, and up to $35,000 in combined warranty and guarantee protection.\n\nSchedule your ${sp.city}, GA inspection online 24/7:\n${link}\n\n#${sp.city}RealEstate #AtlantaRealtors #DueDiligence #CertifiedMasterInspector #ForesightHomeInspections`
       };
       const existingIdx = parsedQueue.findIndex(item => item.link === link);
       if (existingIdx === -1) {
@@ -161,8 +161,8 @@ export function auditAndSyncEcosystemHarmony() {
     if ((t.file.endsWith('foresight_knowledge.py') || t.file.endsWith('social-queue.json') || t.file.endsWith('chris-brain-prompt.js') || t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && !content.includes('$275')) {
       fileIssues.push('Missing $275 Pre-Drywall starting price');
     }
-    if ((t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && (!content.includes('4.8★ Across 53 Verified Google Reviews') || !content.includes('Pre-Drywall from $275'))) {
-      fileIssues.push('Missing 4.8★ Across 53 Verified Google Reviews or Pre-Drywall from $275 summary');
+    if ((t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && (!content.includes('4.8★ Google Rating') || !content.includes('Pre-Drywall from $275'))) {
+      fileIssues.push('Missing 4.8★ Google Rating or Pre-Drywall from $275 summary');
     }
     if (t.file.endsWith('social-queue.json') && /(\(From \)|With ,000|\( Flat Rate\)|psychrometric moisture loads|parallel return paths on grounding conductors)/i.test(content)) {
       fileIssues.push('Corrupted $ regex token or banned academic jargon detected in social-queue.json');
@@ -171,8 +171,8 @@ export function auditAndSyncEcosystemHarmony() {
       fileIssues.push('Due diligence ceiling out of sync with 48-hour (2-day) standard');
     }
     if (t.file.endsWith('DashboardClient.js')) {
-      if (!content.includes('Rating: 4.8') || !content.includes('53 reviews')) {
-        fileIssues.push('DashboardClient.js drifted from 4.8 rating / 53 reviews');
+      if (!content.includes('Rating: 4.8')) {
+        fileIssues.push('DashboardClient.js drifted from 4.8 rating');
       }
       if (!content.includes('https://g.page/r/CaK5MZOz_FBtEBM/review') || content.includes('CbGjW894Yg5pEAI')) {
         fileIssues.push('DashboardClient.js drifted from canonical Google review link CaK5MZOz_FBtEBM');

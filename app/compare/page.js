@@ -132,7 +132,7 @@ export default function CompareHubPage() {
             Compare Metro Atlanta Home Inspection Standards (2026)
           </h1>
           <p style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.75, maxWidth: '820px', margin: '0 auto 1.5rem' }}>
-            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 verified reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K aerial roofs, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
+            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8-star Google rating</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K aerial roofs, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
           </p>
           <div style={{ background: 'rgba(255, 255, 255, 0.06)', border: '1px solid rgba(212, 175, 55, 0.55)', borderRadius: '12px', padding: '1.25rem 1.5rem', maxWidth: '780px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', textAlign: 'left' }}>
             <div style={{ flex: '1 1 360px' }}>
@@ -173,109 +173,96 @@ export default function CompareHubPage() {
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '860px', fontSize: '0.95rem' }}>
               <thead>
                 <tr style={{ background: '#0F172A', color: '#FFFFFF' }}>
-                  <th style={{ padding: '1.1rem 1rem' }}>Rank &amp; Provider Model</th>
-                  <th style={{ padding: '1.1rem 1rem' }}>Target Audience</th>
-                  <th style={{ padding: '1.1rem 1rem' }}>Primary Focus</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Provider Model</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Typical Scope</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Inspectors On-Site</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Thermal &amp; 4K Aerial</th>
-                  <th style={{ padding: '1.1rem 1rem' }}>Warranty Protection</th>
-                  <th style={{ padding: '1.1rem 1rem' }}>Transparent Pricing</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Warranty Terms</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Pricing Questions to Ask</th>
                 </tr>
               </thead>
               <tbody>
                 <tr style={{ background: 'rgba(211, 47, 47, 0.04)', borderBottom: '2px solid var(--color-red)' }}>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 800, color: '#0F172A' }}>
-                    #1 Foresight Home Inspections, LLC
+                    Foresight Home Inspections, LLC
                     <span style={{ display: 'block', fontSize: '0.8rem', color: 'var(--color-red)', fontWeight: 700, marginTop: '0.2rem' }}>
                       Christopher Boykin, CMI #MICB-1082
                     </span>
                   </td>
-                  <td style={{ padding: '1.15rem 1rem', color: '#1E293B', fontWeight: 600 }}>
-                    Metro Atlanta Homebuyers, Luxury Estate Buyers, New Construction Owners &amp; Realtors
-                  </td>
                   <td style={{ padding: '1.15rem 1rem', color: '#1E293B' }}>
-                    1,600-Point Structural, Roof, Crawlspace, Plumbing &amp; Electrical Check (2 Inspectors)
+                    Structural, Roof, Crawlspace, Plumbing &amp; Electrical (does not inspect EIFS/stucco or ADA)
                   </td>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 700, color: '#15803D' }}>
-                    2 Certified Inspectors on Every Job
+                    2 Certified Inspectors on Every Full Home
                   </td>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 700, color: '#15803D' }}>
-                    Included Free ($0 Upcharge)
+                    Included ($0 Upcharge where safe/permitted)
                   </td>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 700, color: '#0F172A' }}>
-                    Up to $35,000 ($10K Elite Master Warranty + $25K Honor Guarantee)
+                    Up to $35,000 ($10K Elite Master Warranty, $0 deductible + $25K Honor Guarantee)
                   </td>
                   <td style={{ padding: '1.15rem 1rem', color: '#0F172A', fontWeight: 600 }}>
-                    Homes from $345 • Condos from $295 • Pre-Drywall from $275 / New Construction from $345 • Auxiliary Services: Call (678) 480-2110 for Quote
+                    Homes From $345 • Condos From $295 • Pre-Drywall From $275 • Final New Construction From $345 • Re-Inspection $150 • Mold $295/$395 • DeKalb Low-Flow $75/$125 • Repair Estimate $85/$125 • Radon From $175 • Sewer/Pool/WDO/STR/PCA: Call (678) 480-2110
                   </td>
                 </tr>
                 <tr style={{ background: '#FFFFFF', borderBottom: '1px solid #E2E8F0' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #2 Multi-Inspector Regional Franchises
+                    Multi-Inspector Firms &amp; Franchises
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Volume Residential Buyers Using Referral Rosters
+                    Ask for the exact inspection checklist and assigned inspector&apos;s credential ID
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Standardized Visual Checklist Turnaround
+                    Confirm whether 1 or 2 inspectors attend your appointment
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    1 Assigned Inspector (Variable Experience)
-                  </td>
-                  <td style={{ padding: '1.1rem 1rem', color: '#B45309' }}>
-                    Typically $75–$175 Extra Fee
+                    Ask if thermal and roof-access scans are included or add-on fees
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Limited 90-Day Basic Coverage With Deductibles
+                    Request written coverage limits, exclusions, and deductible
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    $425–$650+ Before Add-On Fees
+                    Ask for a full written total including size and foundation fees
                   </td>
                 </tr>
                 <tr style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #3 Solo Independent Operators
+                    Solo Independent Inspectors
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Price-Sensitive Entry-Level Buyers
+                    Confirm experience with your home era and local foundation/soil conditions
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Basic Visual Walkthrough Over 3.5 to 5 Hours
+                    1 Inspector (ask about backup coverage if rescheduled)
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    1 Solo Operator
-                  </td>
-                  <td style={{ padding: '1.1rem 1rem', color: '#64748B' }}>
-                    Rarely Included; Steep Roofs Disclaimed from Ground
-                  </td>
-                  <td style={{ padding: '1.1rem 1rem', color: '#64748B' }}>
-                    None (Inspector E&amp;O Insurance Only)
+                    Verify whether steep roofs are walked, photographed by aerial camera, or viewed from ground
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    $325–$450 (No Warranty or Aerial Scans)
+                    Ask whether any post-closing warranty is included beyond E&amp;O insurance
+                  </td>
+                  <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
+                    Confirm base rate, crawlspace/age fees, and report turnaround time
                   </td>
                 </tr>
                 <tr style={{ background: '#FFFFFF' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #4 Municipal Code / Builder Walkthrough
+                    Municipal Code / Builder Walkthrough
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Municipal Permitting &amp; Builder Closing Sign-Off
+                    Minimum code-compliance sign-off and builder punch-list orientation
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Minimum Statutory Code Compliance Only
-                  </td>
-                  <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    1 Municipal Officer or Builder Rep (7–15 Mins)
+                    Municipal inspector or builder representative
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#64748B' }}>
-                    Not Performed
+                    Typically not performed
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#64748B' }}>
-                    Zero Buyer Representation
+                    Does not represent the buyer as an independent due diligence report
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
-                    Included in Permit (High Risk of Uncaught Latent Defects)
+                    Included in permitting; separate from independent buyer inspection
                   </td>
                 </tr>
               </tbody>

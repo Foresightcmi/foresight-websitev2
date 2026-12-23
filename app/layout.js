@@ -265,14 +265,6 @@ export default function RootLayout({ children }) {
       ],
       "award": "Certified Master Inspector® (CMI) Designation - September 2024"
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "bestRating": "5",
-      "worstRating": "1",
-      "ratingCount": "53",
-      "reviewCount": "53"
-    },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Home Inspection Services",

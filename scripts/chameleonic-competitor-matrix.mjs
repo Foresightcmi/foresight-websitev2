@@ -147,7 +147,7 @@ const scorecard = {
     name: 'Foresight Home Inspections, LLC',
     domain: 'fhinspectionsatl.com',
     leadInspector: 'Christopher Boykin, CMI (#MICB-1082 | InterNACHI #NACHI18051119)',
-    googleRating: `${truth.business?.ratingValue || '4.8'} (${truth.business?.reviewCount || 53} verified Google reviews)`,
+    googleRating: `${truth.business?.rating?.ratingValue || truth.business?.ratingValue || '4.8'} Google Rating`,
     transparentPricing: 'Homes From $345 | Condos From $295 | Pre-Drywall From $275 | New Construction From $345 | Auxiliary/PCA Call (678) 480-2110 for Quote',
     twoInspectorStandard: true,
     freeThermalIncluded: true,

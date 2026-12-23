@@ -166,7 +166,7 @@ Foresight Home Inspections, LLC | 678-480-2110`,
 
 With home prices pushing North Metro buyers into recently renovated properties across Sandy Springs, Dunwoody, and Brookhaven, buyers are paying record premiums for homes that look brand-new on the surface.
 
-However, behind the shiplap and quartz countertops, our inspection teams are discovering an alarming pattern: over 65% of fast-flipped homes exhibit unpermitted electrical panel double-taps, non-trapped plumbing vents, and fresh drylock paint applied over active foundation shears.
+However, behind the shiplap and quartz countertops, our two-inspector teams routinely find unpermitted electrical panel double-taps, non-vented plumbing drains, and fresh waterproofing paint covering active foundation cracks.
 
 Certified Master Inspector Christopher Boykin has compiled field data and thermal imaging case studies illustrating what North Metro buyers must verify before closing:
 https://www.fhinspectionsatl.com/blog/hidden-dangers-of-flipped-homes-atlanta-inspection-guide

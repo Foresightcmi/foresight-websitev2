@@ -472,7 +472,7 @@ export default function ChristopherBoykinCvPage() {
             </h1>
 
             <p style={{ color: '#E2E8F0', fontSize: '1.15rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
-              Founder and Lead Certified Master Inspector at Foresight Home Inspections, rated 4.8★ across 53 Verified Google Reviews. We send two certified inspectors to every Metro Atlanta home with active SUPRA eKEY access and $35,000 in combined protection.
+              Founder and Lead Certified Master Inspector at Foresight Home Inspections, holding a 4.8-star Google rating. We send two certified inspectors to every Metro Atlanta home with active SUPRA eKEY access and $35,000 in combined protection.
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -631,7 +631,7 @@ export default function ChristopherBoykinCvPage() {
                 }}
               >
                 <div style={{ background: '#0F172A', color: '#FFFFFF', padding: '1rem', borderRadius: 'var(--radius-md)' }}>
-                  <div style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--color-gold)' }}>4.8★ / 53 Reviews</div>
+                  <div style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--color-gold)' }}>4.8★ Google Rating</div>
                   <div style={{ fontSize: '0.82rem', color: '#CBD5E1' }}>Verified Google Reviews</div>
                 </div>
                 <div style={{ background: '#0F172A', color: '#FFFFFF', padding: '1rem', borderRadius: 'var(--radius-md)' }}>

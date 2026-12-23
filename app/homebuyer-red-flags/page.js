@@ -268,7 +268,7 @@ export default function HomebuyerRedFlagsPage() {
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>4.8★ Reviews • $35,000 Backing</div>
                 <p style={{ color: '#CBD5E1', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
-                  53 Verified Google Reviews, active SUPRA eKEY, Sunday hours By Appointment Only, $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.
+                  4.8-star Google rating, active SUPRA eKEY, Sunday hours By Appointment Only, $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.
                 </p>
               </div>
             </div>

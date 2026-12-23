@@ -98,7 +98,7 @@ const HOMEOWNER_FAQS = [
   },
   {
     q: 'How can past clients or Atlanta homeowners refer friends or schedule follow-up checks?',
-    a: 'Send friends shopping in Metro Atlanta our Homebuyer Red Flags & Warning Signs guide (/homebuyer-red-flags), or leave a Google review (4.8★ across 53 Verified Google Reviews). Need a $150 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
+    a: 'Send friends shopping in Metro Atlanta our Homebuyer Red Flags & Warning Signs guide (/homebuyer-red-flags), or leave a Google review (4.8★ Google Rating). Need a $150 Repair Re-Inspection or quotes on Radon, Sewer Scope, Mold, Pool & Spa, or Termite/WDO? Call (678) 480-2110. Sunday is By Appointment Only.',
   },
 ];
 
@@ -413,7 +413,7 @@ export default function HomeownerCarePage() {
                 Share Your Experience or Help a Friend Buying in Metro Atlanta
               </h2>
               <p style={{ color: '#334155', fontSize: '1rem', margin: 0 }}>
-                Foresight holds 4.8★ across 53 Verified Google Reviews across 87 Metro Atlanta cities. Leave a review for our two-inspector team or pass along our free 3:00 AM red-flag guide to buyers in your circle. (Verified Licensed Georgia Realtors with active GREC License # receive a -$25 courtesy discount.)
+                Foresight holds a 4.8-star Google rating across 87 Metro Atlanta cities. Leave a review for our two-inspector team or pass along our free 3:00 AM red-flag guide to buyers in your circle. (Verified Licensed Georgia Realtors with active GREC License # receive a -$25 courtesy discount.)
               </p>
             </div>
 
@@ -425,7 +425,7 @@ export default function HomeownerCarePage() {
                 className="btn btn-gold"
                 style={{ padding: '0.95rem 1.85rem' }}
               >
-                Leave a Verified Google Review (4.8★ / 53 Reviews) &rarr;
+                Leave a Verified Google Review (4.8★ Google Rating) &rarr;
               </a>
               <Link href="/homebuyer-red-flags" className="btn btn-outline" style={{ padding: '0.95rem 1.5rem' }}>
                 Share /homebuyer-red-flags With Friends Buying in Atlanta &rarr;

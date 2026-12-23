@@ -192,7 +192,7 @@ async function harvestNewsSubstacksAndShortForm() {
     .map((x) => ({
       kind: x.kind,
       title: sanitizeForTruth(x.title || 'Atlanta Housing Story', truth),
-      author: x.author || (x.kind === 'atlanta_substack' ? 'Atlanta Substack Writer' : 'Atlanta Investigative Desk'),
+      author: x.author || (x.kind === 'atlanta_substack' ? 'Housing Substack Writer' : 'Regional / National Housing Desk'),
       published_at: x.published_at || null,
       source_url: x.url,
       retrieved_on: TODAY,

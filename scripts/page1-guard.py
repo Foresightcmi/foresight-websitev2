@@ -109,10 +109,10 @@ def check_service_city_template():
 
     issues = 0
     if '"@type": "Product"' not in content:
-        print("  [FAIL] Service-city template missing Product schema for review stars.")
+        print("  [FAIL] Service-city template missing Product schema.")
         issues += 1
-    if '"reviewCount": "53"' not in content:
-        print("  [FAIL] Service-city template missing reviewCount 53.")
+    if 'aggregateRating' in content:
+        print("  [FAIL] Service-city template contains self-serving aggregateRating markup.")
         issues += 1
     if 'AEO / GEO DIRECT ANSWER SUMMARY BOX' not in content:
         print("  [FAIL] Service-city template missing AEO definition summary box.")
@@ -129,7 +129,7 @@ def check_service_city_template():
             issues += 1
 
     if issues == 0:
-        print(f"  [PASS] All {len(services) * 87} service-city routes have verified Product review schemas, 4+ FAQs, Call for Quote auxiliary pricing & AEO boxes.")
+        print(f"  [PASS] All {len(services) * 87} service-city routes have clean Product schemas (no self-serving aggregateRating), 4+ FAQs, Call for Quote auxiliary pricing & AEO boxes.")
     return issues == 0
 
 def check_structured_data_compliance():

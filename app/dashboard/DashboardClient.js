@@ -1013,7 +1013,7 @@ export default function DashboardClient({
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', color: '#70757a', marginBottom: '0.4rem' }}>
                         <span style={{ color: '#e37400' }}>★★★★★</span>
                         <span style={{ fontWeight: 600, color: '#3c4043' }}>Rating: 4.8</span>
-                        <span>· 53 reviews</span>
+                        <span>· Google Verified</span>
                         <span>· From $295 Condos / $345 Homes</span>
                       </div>
 

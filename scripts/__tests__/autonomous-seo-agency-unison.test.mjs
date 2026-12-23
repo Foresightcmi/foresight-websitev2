@@ -85,7 +85,7 @@ test('[4] FTC 16 CFR 465.2 & GSC Merchant Listings compliance: zero synthetic re
     const block = blockMatch[1];
     assert.ok(block.includes('"@type": "Product"'), `${name} Product block missing @type Product`);
     assert.ok(block.includes('"image":'), `${name} Product block missing image`);
-    assert.ok(block.includes('"reviewCount": "53"'), `${name} Product block missing reviewCount 53`);
+    assert.ok(!block.includes('aggregateRating'), `${name} Product block must not include self-serving aggregateRating markup`);
     assert.ok(!/"offers"\s*:|productOffer/.test(block), `${name} Product block must omit offers to prevent GSC Merchant Listings shipping/return warnings`);
   }
 

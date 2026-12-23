@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-23T08:12:00Z",
+  "retrieved_on": "2026-12-23",
+  "business": "Foresight Home Inspections, LLC",
+  "domain": "https://www.fhinspectionsatl.com",
+  "live_gbp_check": {
+    "verified": false,
+    "status": "BLOCKED_REMOTE_DEBUGGING_DIALOG_TIMEOUT",
+    "note": "Chrome DevTools MCP list_pages timed out waiting for Chrome 'Allow remote debugging?' dialog. No Google Maps page was accessed; live GBP rating and exact review count remain unverified this session. Existing site/truth.json claim: 4.8 rating, 53 reviews (site_claimed).",
+    "review_shortlink_http_check": {
+      "source_url": "https://g.page/r/CaK5MZOz_FBtEBM/review",
+      "http_status": 200,
+      "resolved_url": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x88f5af0e95facbc9:0x6d50fcb39331b9a2!12e1?source=g.page.m.ia._&laa=nmx-review-solicitation-ia2",
+      "retrieved_on": "2026-12-23"
+    }
+  },
+  "verified_entity_urls": [
+    {
+      "label": "YouTube canonical handle",
+      "source_url": "https://www.youtube.com/@fhinspectionsatl",
+      "http_status": 200,
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "label": "YouTube legacy handle (BROKEN - replaced everywhere)",
+      "source_url": "https://www.youtube.com/@ForesightHomeInspections-t6r",
+      "http_status": 404,
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "label": "InterNACHI CMI profile",
+      "source_url": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
+      "http_status": 200,
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "label": "MICB CMI verification",
+      "source_url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981",
+      "http_status": 200,
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "ai_search_prompts": [
+    {
+      "query": "best home inspector Atlanta",
+      "foresight_appears": true,
+      "position_in_summary": 1,
+      "foresight_cited_domains": ["fhinspectionsatl.com"],
+      "third_party_corroboration": false,
+      "competitor_cited_domains": ["noble-pi.com", "mycityhomeinspector.com", "residentialinspector.com", "nachi.org"],
+      "source_url": "search_web:best home inspector Atlanta",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "who is a certified master inspector in Atlanta",
+      "foresight_appears": true,
+      "position_in_summary": 1,
+      "foresight_cited_domains": ["fhinspectionsatl.com"],
+      "third_party_corroboration": false,
+      "competitor_cited_domains": ["nachi.org", "certifiedmasterinspector.org"],
+      "source_url": "search_web:who is a certified master inspector in Atlanta",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "best new construction inspector Atlanta",
+      "foresight_appears": true,
+      "position_in_summary": 1,
+      "foresight_cited_domains": ["fhinspectionsatl.com"],
+      "third_party_corroboration": false,
+      "competitor_cited_domains": ["residentialinspector.com", "noble-pi.com", "mycityhomeinspector.com", "npiweb.com", "choosesuperiorinspection.com"],
+      "source_url": "search_web:best new construction inspector Atlanta",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "pre-drywall inspection Atlanta",
+      "foresight_appears": false,
+      "foresight_cited_domains": ["fhinspectionsatl.com"],
+      "note": "Site cited for scope/cost info, but company is not named in the summary.",
+      "third_party_corroboration": false,
+      "competitor_cited_domains": ["comprehensivehi.com", "angi.com", "conleyhomeinspections.com"],
+      "source_url": "search_web:pre-drywall inspection Atlanta",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "home inspector DeKalb County GA",
+      "foresight_appears": false,
+      "foresight_cited_domains": [],
+      "third_party_corroboration": false,
+      "competitor_cited_domains": ["kobaltinspections.com", "anchorpointinspectionsga.com", "conleyhomeinspections.com", "nachi.org", "choosesuperiorinspection.com", "reddit.com"],
+      "source_url": "search_web:home inspector DeKalb County GA",
+      "retrieved_on": "2026-12-23"
+    }
+  ],
+  "local_review_search_fallback": [
+    {
+      "query": "\"home inspector\" atlanta ga google reviews",
+      "verified_map_pack": false,
+      "foresight_appears": false,
+      "companies_named": ["Residential Inspector of America (RIA)", "All Atlanta Inspection Services / Home-Probe", "Anchor-Safe Home Inspections", "Superior Home Inspections of Georgia"],
+      "cited_domains": ["trustpilot.com", "home-probe.com", "trustindex.io", "reddit.com"],
+      "source_url": "search_web:\"home inspector\" atlanta ga google reviews",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "\"home inspection\" decatur ga google reviews",
+      "verified_map_pack": false,
+      "foresight_appears": false,
+      "companies_named": ["LunsPro Home Inspection Group", "Home-Probe", "Dream Home Inspections"],
+      "cited_domains": ["darrellharold.com", "nachi.org", "lunspro.com", "listen360.com", "dreamhomeinspection.org"],
+      "source_url": "search_web:\"home inspection\" decatur ga google reviews",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "\"home inspection\" lithonia ga google reviews",
+      "verified_map_pack": false,
+      "foresight_appears": true,
+      "companies_named": ["Foresight Home Inspections", "Property Masters Home Inspections", "Home-Probe, Inc.", "LunsPro Home Inspections"],
+      "cited_domains": ["fhinspectionsatl.com", "nachi.org", "propertymastersinspections.com", "home-probe.com", "3rdeyehomeinspection.com", "angi.com"],
+      "note": "Foresight cited only via fhinspectionsatl.com.",
+      "source_url": "search_web:\"home inspection\" lithonia ga google reviews",
+      "retrieved_on": "2026-12-23"
+    },
+    {
+      "query": "\"home inspector\" stone mountain ga google reviews",
+      "verified_map_pack": false,
+      "foresight_appears": false,
+      "companies_named": ["Pro-Spec Home Inspection Services", "Tolliver Property Inspections LLC", "Friendly Home Inspections LLC", "LunsPro Home Inspections", "Pillar To Post Home Inspections"],
+      "cited_domains": ["atlantapremierhomeinspections.com", "friendly-home-inspections.com", "spectora.com", "tolliverinspections.com", "nachi.org", "pillartopost.com"],
+      "source_url": "search_web:\"home inspector\" stone mountain ga google reviews",
+      "retrieved_on": "2026-12-23"
+    }
+  ]
+}

@@ -135,7 +135,7 @@ function buildGbpCardHtml() {
       </div>
       <div class="body-grid">
         <div>
-          <span class="pill">4.8 Stars • 53 Verified Google Reviews • 20 Metro Counties</span>
+          <span class="pill">4.8-Star Google Rating • 20 Metro Counties</span>
           <h1>2 Certified Inspectors on Every Home + <span class="gold">$0 Free Thermal &amp; 4K Drone</span></h1>
           <ul class="checks">
             <li><span class="dot"></span>Dedicated Structural + Mechanical Parallel Focus (Zero Solo Fatigue)</li>
@@ -317,7 +317,7 @@ function buildCarouselSlideHtml(slideIdx) {
           <div>
             <div style="font-size: 26px; font-weight: 900; color: #FFFFFF;">Christopher Boykin, CMI</div>
             <div style="font-size: 19px; color: #FACC15; font-weight: 700; margin: 4px 0 10px;">CMI #MICB-1082 • InterNACHI #NACHI18051119</div>
-            <div style="font-size: 19px; color: #E2E8F0; line-height: 1.4;">4.8 Stars Across 53 Verified Google Reviews • Active SUPRA eKEY • -$25 Partner Credit for Verified Licensed GA Realtors</div>
+            <div style="font-size: 19px; color: #E2E8F0; line-height: 1.4;">4.8-Star Google Rating • Active SUPRA eKEY • -$25 Partner Credit for Verified Licensed GA Realtors</div>
           </div>
         </div>
         <div class="price-grid">
@@ -433,7 +433,7 @@ function buildVerticalReelFrameHtml(idx) {
           <div class="mcap">${f.cap}</div>
         </div>
         <div class="cta-box">
-          <div style="font-size: 23px; font-weight: 800; color: #34D399; text-transform: uppercase;">4.8 Stars • 53 Verified Google Reviews</div>
+          <div style="font-size: 23px; font-weight: 800; color: #34D399; text-transform: uppercase;">4.8-Star Google Rating</div>
           <div style="font-size: 34px; font-weight: 900; color: #FFFFFF; margin-top: 8px;">fhinspectionsatl.com/quote</div>
           <div style="font-size: 28px; font-weight: 800; color: #FACC15; margin-top: 6px;">Direct Priority Desk: (678) 480-2110</div>
         </div>
