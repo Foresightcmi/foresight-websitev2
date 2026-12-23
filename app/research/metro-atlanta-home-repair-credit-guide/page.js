@@ -53,7 +53,7 @@ export default function RepairCreditGuidePage() {
   };
 
   return (
-    <main style={{ background: '#FFFFFF', color: '#0F172A' }}>
+    <main style={{ background: '#FFFFFF', color: '#0F172A', overflowX: 'clip' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '3.5rem 0 3rem' }}>

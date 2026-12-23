@@ -85,7 +85,7 @@ export default function AtlantaFieldFindingsStudyPage() {
   };
 
   return (
-    <main style={{ background: '#FFFFFF', color: '#0F172A' }}>
+    <main style={{ background: '#FFFFFF', color: '#0F172A', overflowX: 'clip' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd).replace(/</g, '\\u003c') }} />
 
@@ -304,7 +304,7 @@ export default function AtlantaFieldFindingsStudyPage() {
 
         <section style={{ background: '#FFFFFF', border: '2px dashed #CBD5E1', borderRadius: '14px', padding: '1.5rem', marginBottom: '1rem' }}>
           <h2 style={{ fontSize: '1.2rem', fontWeight: 800, margin: '0 0 0.6rem' }}>Cite This Research &amp; Press Contact</h2>
-          <p style={{ margin: '0 0 0.75rem', color: '#334155', fontSize: '0.95rem', lineHeight: 1.6, background: '#F8FAFC', padding: '0.85rem', borderRadius: '8px', fontFamily: 'monospace' }}>
+          <p style={{ margin: '0 0 0.75rem', color: '#334155', fontSize: '0.95rem', lineHeight: 1.6, background: '#F8FAFC', padding: '0.85rem', borderRadius: '8px', fontFamily: 'monospace', overflowWrap: 'anywhere', wordBreak: 'break-word' }}>
             Boykin, C. (2026). Metro Atlanta Home Inspection Field Findings Study (2022–2026, n=567). Foresight Home Inspections, LLC. {PAGE_URL}
           </p>
           <p style={{ margin: 0, color: '#334155', fontSize: '0.95rem' }}>

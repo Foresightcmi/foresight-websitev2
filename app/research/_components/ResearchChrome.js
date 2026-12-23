@@ -14,6 +14,8 @@ export function TriLogoBar({ subtitle = 'Original Metro Atlanta Field Research' 
         borderRadius: '12px',
         padding: '0.85rem 1.25rem',
         marginBottom: '1.75rem',
+        maxWidth: '100%',
+        boxSizing: 'border-box',
       }}
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.9rem', flexWrap: 'wrap' }}>
