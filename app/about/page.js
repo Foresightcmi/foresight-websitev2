@@ -160,7 +160,7 @@ export default function About() {
               <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Last updated: December 2026</span>
             </div>
             <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
-              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star Google rating. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $345 Final New Construction). Calibrated infrared thermal scans, 4K aerial roofs, and $35,000 in $0-deductible protection come included.
+              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $345 Final New Construction). Calibrated infrared thermal scans, 4K aerial roofs, and $35,000 in $0-deductible protection come included.
             </p>
           </div>
         </div>

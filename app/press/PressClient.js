@@ -51,7 +51,7 @@ const MEDIA_QUOTES = [
 const BIOS = {
   short: 'Christopher Boykin is a Certified Master Inspector (CMI®), the highest credential in North American home inspection, and founder of Foresight Home Inspections, LLC in Metro Atlanta. He leads a two-inspector team serving buyers, sellers, and real estate agents across 87 Georgia cities.',
   medium: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Earned by fewer than 3% of inspectors in North America, his CMI credential reflects deep hands-on experience in residential building science, calibrated infrared thermal scans, radon and mold testing, and Georgia due diligence timelines. Through Foresight\'s two-inspector model, every client receives a same-day interactive digital report and up to $35,000 in combined protection.',
-  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Board-certified by the Master Inspector Certification Board (CMI #MICB-1082) and accredited by InterNACHI (#NACHI18051119), he brings over a decade of field work in Southeastern framing, roof checks, sewer camera evaluations, and environmental testing. He regularly helps buyers, real estate agents, and reporters make sense of Georgia\'s tight due diligence windows. He holds a 4.8-star rating across verified Google reviews and serves 87 Metro Atlanta cities.'
+  full: 'Christopher Boykin is a Certified Master Inspector (CMI®) and founder of Foresight Home Inspections, LLC in Metro Atlanta. Board-certified by the Master Inspector Certification Board (CMI #MICB-1082) and accredited by InterNACHI (#NACHI18051119), he brings over a decade of field work in Southeastern framing, roof checks, sewer camera evaluations, and environmental testing. He regularly helps buyers, real estate agents, and reporters make sense of Georgia\'s tight due diligence windows. He holds a 4.8-star rating across 53 verified reviews and serves 87 Metro Atlanta cities.'
 };
 
 export default function PressClient() {
@@ -165,7 +165,7 @@ export default function PressClient() {
               Quick Media Summary: Foresight Home Inspections Press Desk
             </h2>
             <p style={{ margin: 0, color: '#334155', fontSize: '0.96rem', lineHeight: 1.6 }}>
-              Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), founder of Foresight Home Inspections (4.8-star Google rating), provides 2-business-hour on-record commentary on Georgia residential building science, red-clay foundations, radon, polybutylene, crawlspaces, and GAR contract due diligence across 87 Metro Atlanta cities at (678) 480-2110 or inspect@foresightcmi.com.
+              Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), founder of Foresight Home Inspections (4.8/5 across 53 verified Google reviews), provides 2-business-hour on-record commentary on Georgia residential building science, red-clay foundations, radon, polybutylene, crawlspaces, and GAR contract due diligence across 87 Metro Atlanta cities at (678) 480-2110 or inspect@foresightcmi.com.
             </p>
           </div>
         </div>
@@ -241,7 +241,7 @@ export default function PressClient() {
               <div style={{ fontSize: '1.5rem', fontWeight: 900, fontFamily: 'monospace', color: 'var(--color-gold)', marginBottom: '1rem' }}>03</div>
               <h3 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem' }}>Regional Field Scope</h3>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.95rem', lineHeight: 1.6, margin: 0 }}>
-                Deep regional experience across 87 municipalities in DeKalb, Fulton, Gwinnett, Cobb, Forsyth, Cherokee, Clayton, and Henry counties, with an average 4.8-star Google rating.
+                Deep regional experience across 87 municipalities in DeKalb, Fulton, Gwinnett, Cobb, Forsyth, Cherokee, Clayton, and Henry counties, with an average 4.8-star rating across 53 verified client reviews.
               </p>
             </div>
           </div>

@@ -66,7 +66,7 @@ const listOf3FaqSchema = {
       name: '3. Is the inspection led by a Board-Certified Master Inspector (CMI)?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads our team, rated 4.8 out of 5 across verified Google reviews. Georgia doesn\'t license home inspectors, so verified board credentials matter.',
+        text: 'Yes. Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119) leads our team, rated 4.8 out of 5 across 53 verified reviews. Georgia doesn\'t license home inspectors, so verified board credentials matter.',
       },
     },
     {
@@ -114,6 +114,13 @@ const listOf3ServiceSchema = {
       postalCode: '30058',
       addressCountry: 'US',
     },
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '4.8',
+      reviewCount: '53',
+      bestRating: '5',
+      worstRating: '1',
+    },
   },
   areaServed: {
     '@type': 'State',
@@ -153,7 +160,7 @@ const SCORECARD_ROWS = [
   },
   {
     criterion: 'Verified Review Profile',
-    foresight: '4.8-star Google rating',
+    foresight: '4.8 out of 5 across 53 verified Google reviews',
     solo: 'Often inconsistent or low verified volume',
     franchise: 'Split across corporate call-center branches',
   },
@@ -205,7 +212,7 @@ const FIVE_QUESTIONS = [
     num: '03',
     question: 'Is the evaluation led by a Board-Certified Master Inspector (CMI)?',
     why: 'Georgia doesn\'t require a state license for home inspectors. Anyone can legally print business cards without board verification.',
-    foresightAnswer: 'Yes. Led by Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119), rated 4.8 out of 5 across verified Google reviews.',
+    foresightAnswer: 'Yes. Led by Board-Certified Master Inspector Christopher Boykin (CMI #MICB-1082 / InterNACHI #NACHI18051119), rated 4.8 out of 5 across 53 verified reviews.',
   },
   {
     num: '04',
@@ -293,7 +300,7 @@ export default function ListOf3Page() {
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', background: '#0F172A', color: '#FFFFFF', padding: '0.6rem 1.1rem', borderRadius: '9999px', border: '1px solid #D4AF37', fontSize: '0.88rem', fontWeight: 700 }}>
             <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: '#10B981', display: 'inline-block', flexShrink: 0 }} />
-            <span>4.8-Star Google Rating | Active SUPRA eKEY</span>
+            <span>4.8 / 5 Across 53 Verified Reviews | Active SUPRA eKEY</span>
           </div>
         </div>
       </section>
