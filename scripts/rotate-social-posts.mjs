@@ -96,7 +96,7 @@ https://www.fhinspectionsatl.com/blog/crawlspace-moisture-the-silent-threat-to-g
     title: 'Realtor VIP Partner Spotlight',
     message: `Dear Metro Atlanta Realtors: Does this sound familiar? 🤦‍♂️
 
-You get an inspection report back that reads like an alarmist horror novel—filled with confusing red text, vague warnings, and dramatic statements that needlessly terrify your first-time buyers and derail your contract.
+You get an inspection report back that reads like a horror novel—filled with confusing red text, vague warnings, and dramatic statements that needlessly terrify your first-time buyers and derail your contract.
 
 At Foresight Home Inspections, we partner with top-producing agents across Metro Atlanta with a modern, professional philosophy:
 

@@ -8,9 +8,15 @@ const WEBSITE_ROOT = path.resolve(__dirname, '..');
 const SCRATCH_ROOT = path.resolve(WEBSITE_ROOT, '..');
 
 const TRUTH_FILE = path.join(WEBSITE_ROOT, 'data', 'truth.json');
+const PROFILE_DIR = path.join(SCRATCH_ROOT, 'Foresightcmi-profile');
 const EMAIL_ENGINE_DIR = path.join(SCRATCH_ROOT, 'email-campaign-engine');
 const VIDEO_STUDIO_DIR = path.join(SCRATCH_ROOT, 'omni-video-publisher');
-const GBP_ENGINE_DIR = path.join(SCRATCH_ROOT, 'foresight-gbp-automation');
+const AGENCY_DIR = path.join(SCRATCH_ROOT, 'foresight-promotion-agency');
+const CINEMA_DIR = path.join(SCRATCH_ROOT, 'flow-cinema-studio');
+const VOICE_DIR = path.join(SCRATCH_ROOT, 'ai-voice-receptionist');
+const GROKBOT_DIR = path.join(SCRATCH_ROOT, 'open-grokbot');
+const INSPECTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-inspector-apk');
+const REALTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-realtor-copilot-apk');
 
 const TARGET_FILES = [
   { project: 'foresight-website (AI Concierge Brain)', file: path.join(WEBSITE_ROOT, 'lib', 'chris-brain-prompt.js') },
@@ -20,10 +26,31 @@ const TARGET_FILES = [
   { project: 'foresight-website (AI Knowledge Graph)', file: path.join(WEBSITE_ROOT, 'public', 'llms.txt') },
   { project: 'foresight-website (Comparisons Matrix)', file: path.join(WEBSITE_ROOT, 'data', 'comparisons-pseo.json') },
   { project: 'foresight-website (Social Queue)', file: path.join(WEBSITE_ROOT, 'data', 'social-queue.json') },
-  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'lightweight_realtor_templates.js') },
-  { project: 'omni-video-publisher (Foresight)', file: path.join(VIDEO_STUDIO_DIR, 'core', 'foresight_knowledge.py') },
+  { project: 'foresight-website (GEMINI.md)', file: path.join(WEBSITE_ROOT, 'GEMINI.md') },
   { project: 'foresight-website (Social/LinkedIn)', file: path.join(WEBSITE_ROOT, 'scripts', 'linkedin-content-engine.mjs') },
-  { project: 'foresight-website (Multi-Channel)', file: path.join(WEBSITE_ROOT, 'scripts', 'multi-channel-publisher.mjs') }
+  { project: 'foresight-website (Multi-Channel)', file: path.join(WEBSITE_ROOT, 'scripts', 'multi-channel-publisher.mjs') },
+  { project: 'Foresightcmi-profile', file: path.join(PROFILE_DIR, 'README.md') },
+  { project: 'Foresightcmi-profile', file: path.join(PROFILE_DIR, 'ATLANTA_HOME_INSPECTION_COMPARISON_2026.md') },
+  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'lightweight_realtor_templates.js') },
+  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'governor_bridge.js') },
+  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'campaign_active_filer_vip_template.html') },
+  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'campaign_slow_season_deal_preserver.html') },
+  { project: 'email-campaign-engine', file: path.join(EMAIL_ENGINE_DIR, 'send_social_executive_preview.js') },
+  { project: 'omni-video-publisher (Foresight)', file: path.join(VIDEO_STUDIO_DIR, 'core', 'foresight_knowledge.py') },
+  { project: 'omni-video-publisher (Foresight)', file: path.join(VIDEO_STUDIO_DIR, 'core', 'social_post_generator.py') },
+  { project: 'foresight-promotion-agency', file: path.join(AGENCY_DIR, 'data', 'agency-staff-config.json') },
+  { project: 'foresight-promotion-agency', file: path.join(AGENCY_DIR, 'GEMINI.md') },
+  { project: 'foresight-promotion-agency', file: path.join(AGENCY_DIR, 'src', 'system-health-monitor.mjs') },
+  { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'ventures', 'foresight-home-inspections', 'venture_profile.json') },
+  { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'venture_registry.py') },
+  { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'cinema_v3_cards.py') },
+  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'system_instructions.py') },
+  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'tools', 'quote_calculator.py') },
+  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'live_voice_agent.py') },
+  { project: 'open-grokbot (Foresight)', file: path.join(GROKBOT_DIR, 'workspaces', 'foresight-home-inspections', 'workspace.json') },
+  { project: 'open-grokbot (Foresight)', file: path.join(GROKBOT_DIR, 'workspaces', 'foresight-home-inspections', 'brand-brain', 'offers.md') },
+  { project: 'foresight-inspector-apk', file: path.join(INSPECTOR_APK_DIR, 'src', 'services', 'gemini.ts') },
+  { project: 'foresight-realtor-copilot-apk', file: path.join(REALTOR_APK_DIR, 'AGENTS.md') }
 ];
 
 const STRIKING_SOCIAL_POSTS = [
@@ -61,7 +88,7 @@ const STRIKING_SOCIAL_POSTS = [
     imageUrl: 'https://www.fhinspectionsatl.com/images/roof-1.webp',
     city: 'Dallas',
     serviceName: 'Pre-Drywall Framing Inspection',
-    priceHook: 'starting at $275 up to 1,500 sq ft, $300 for 1,501–2,500 sq ft, $350 for 2,501–3,500 sq ft, and $400 for 3,501+ sq ft'
+    priceHook: 'starting at $275 (<=2,500 sq ft), $325 (2,501–4,000 sq ft), $375 (4,001–5,500 sq ft), and custom from $425 above'
   },
   {
     targetPage: '/services/buyer-inspection/snellville',
@@ -152,8 +179,57 @@ export function auditAndSyncEcosystemHarmony() {
     if (/foresighthomeinspections\.com/i.test(content)) {
       fileIssues.push('Legacy domain foresighthomeinspections.com detected (must be fhinspectionsatl.com)');
     }
-    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(content)) {
+    const isCredentialNormalizer = t.file.endsWith('social_post_generator.py') && content.includes('replace("#NACHI20061502", "#NACHI18051119")');
+    if (/NACHI20061502/.test(content) && !isCredentialNormalizer) {
+      fileIssues.push('Legacy InterNACHI ID NACHI20061502 detected (must be NACHI18051119)');
+    }
+    if (/CbGjW894Yg5pEAI/.test(content)) {
+      fileIssues.push('Legacy Google review link CbGjW894Yg5pEAI detected (must be CaK5MZOz_FBtEBM)');
+    }
+    if (/ForesightHomeInspections-t6r/i.test(content)) {
+      fileIssues.push('Legacy YouTube handle @ForesightHomeInspections-t6r detected (must be @fhinspectionsatl)');
+    }
+    if (/4\.9.{0,20}(48|49)\s*(verified|Google|client)?\s*reviews|48 verified/i.test(content)) {
+      fileIssues.push('Stale 4.9 / 48 review count detected (must be 4.8 / 53 verified Google reviews)');
+    }
+    if (/New Construction[^0-9\n]{0,30}\$400|\$400[^a-zA-Z0-9\n]{0,20}New Construction/i.test(content)) {
+      fileIssues.push('Stale $400 New Construction price detected (must be unified From $345)');
+    }
+    if (/Re-?Inspection[^0-9\n]{0,30}\$200|\$200[^a-zA-Z0-9\n]{0,20}Re-?Inspection/i.test(content)) {
+      fileIssues.push('Stale $200 Re-Inspection price detected (must be $150)');
+    }
+    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(content) && !t.file.endsWith('GEMINI.md') && !t.file.endsWith('AGENTS.md') && !(t.file.endsWith('workspace.json') && t.project.includes('open-grokbot'))) {
       fileIssues.push('Banned legal/trademark term detected (F404/F201/RSMeans/HomeGauge)');
+    }
+    if (t.file.endsWith('lightweight_realtor_templates.js') && content.includes('cpi_logo.png') && !content.includes('height="78" width="78" style="display:inline-block;height:78px;width:78px;border:0;vertical-align:middle;"')) {
+      fileIssues.push('lightweight_realtor_templates.js CPI seal drifted from 78px 1:1 parity with CMI');
+    }
+    if (t.file.endsWith('governor_bridge.js') && !/HARD_CAP_CEILING\s*=\s*1700\b/.test(content)) {
+      fileIssues.push('governor_bridge.js HARD_CAP_CEILING must be 1700');
+    }
+    if (t.file.endsWith('agency-staff-config.json')) {
+      const cfg = JSON.parse(content);
+      if (cfg.quotas?.foresightMaxEmails24h !== 1700 || cfg.governor?.dailyHardCeiling !== 1700 || cfg.quotas?.otherVenturesReserve24h !== 300 || cfg.governor?.otherVenturesReserve24h !== 300) {
+        fileIssues.push('agency-staff-config.json quotas/governor must both be 1700 ceiling / 300 reserve');
+      }
+    }
+    if (t.file.endsWith('venture_profile.json') && content.includes('"optical_cmi_gt_cpi": true')) {
+      fileIssues.push('flow-cinema-studio venture_profile.json must set optical_cmi_gt_cpi: false (1:1 CMI==CPI parity)');
+    }
+    if (t.file.endsWith('cinema_v3_cards.py') && (content.includes('crop_and_fit_height(cmi, 154)') || content.includes('crop_and_fit_height(cmi, 148)'))) {
+      fileIssues.push('cinema_v3_cards.py CMI/CPI seal heights are unequal');
+    }
+    if (t.file.endsWith('live_voice_agent.py') && /"first-time"|"repeat"/.test(content)) {
+      fileIssues.push('live_voice_agent.py exposes disallowed non-Realtor discount enum');
+    }
+    if (t.file.endsWith('workspace.json') && t.project.includes('open-grokbot')) {
+      const ws = JSON.parse(content);
+      if (ws.maxEmails24h !== 1700 || (ws.realtorCopilot?.tieredPrices || []).includes(400)) {
+        fileIssues.push('open-grokbot workspace.json must use maxEmails24h=1700 and no stale 400 tier');
+      }
+    }
+    if (t.project === 'foresight-inspector-apk' && /Mold \/ Air Quality Inspection:\s*\$450|Radon Test:\s*\$275|Sewer Scope Camera:\s*\$450|Pool & Spa Inspection:\s*\$300|DeKalb Low-Flow Certificate:\s*\$100/.test(content)) {
+      fileIssues.push('foresight-inspector-apk gemini.ts contains stale ancillary flat prices');
     }
     if (/\/services\/(dekalb-low-flow-water-certificate|mold-air-quality-testing|str-compliance-inspection)\b/.test(content)) {
       fileIssues.push('Non-canonical service URL slug detected (must use /service-areas/dekalb-county-compliance, /services/mold-testing, or /blog/metro-atlanta-short-term-rental-str-compliance-guide)');
@@ -204,8 +280,8 @@ export function auditAndSyncEcosystemHarmony() {
     }
   }
 
-  // Export canonical truth snapshot into email-campaign-engine & omni-video-publisher if present locally
-  for (const destDir of [EMAIL_ENGINE_DIR, path.join(VIDEO_STUDIO_DIR, 'data')]) {
+  // Export canonical truth snapshot into email-campaign-engine, omni-video-publisher & foresight-promotion-agency if present locally
+  for (const destDir of [EMAIL_ENGINE_DIR, path.join(VIDEO_STUDIO_DIR, 'data'), path.join(AGENCY_DIR, 'data')]) {
     if (fs.existsSync(destDir)) {
       fs.writeFileSync(path.join(destDir, 'foresight_canonical_truth.json'), JSON.stringify(truth, null, 2), 'utf8');
     }
@@ -265,13 +341,25 @@ export function auditAndSyncEcosystemHarmony() {
   if (fs.existsSync(watchdogPath) && fs.existsSync(loopPath)) {
     const wRaw = fs.readFileSync(watchdogPath, 'utf8');
     const lRaw = fs.readFileSync(loopPath, 'utf8');
-    const validWatchdogCap = /MAX_24H_GLOBAL_LIMIT = 1[27]00\b/.test(wRaw) || wRaw.includes('capCfg.effective24hCeiling');
-    const validLoopCap = /MAX_24H_GLOBAL_LIMIT = 1[27]00\b/.test(lRaw) || lRaw.includes('capCfg.effective24hCeiling');
+    const validWatchdogCap = /MAX_24H_GLOBAL_LIMIT = 1700\b/.test(wRaw) || wRaw.includes('capCfg.effective24hCeiling');
+    const validLoopCap = /MAX_24H_GLOBAL_LIMIT = 1700\b/.test(lRaw) || lRaw.includes('capCfg.effective24hCeiling');
     if (!validWatchdogCap || !validLoopCap) {
       issues += 1;
-      console.error('  ❌ [DRIFT] email-campaign-engine MAX_24H_GLOBAL_LIMIT drifted above the 1,700/day Foresight ceiling!');
+      console.error('  ❌ [DRIFT] email-campaign-engine MAX_24H_GLOBAL_LIMIT drifted from the 1,700/day Foresight ceiling!');
     } else {
       console.log('  ✅ [HARMONIZED] Shared Google Workspace Quota Guard (1,700/day Foresight ceiling + 300/day cross-venture reserve, owner-confirmed 2026-11-30)');
+    }
+  }
+  const websiteAgentsPath = path.join(WEBSITE_ROOT, 'AGENTS.md');
+  const websiteGeminiPath = path.join(WEBSITE_ROOT, 'GEMINI.md');
+  if (fs.existsSync(websiteAgentsPath) && fs.existsSync(websiteGeminiPath)) {
+    const gBuf = fs.readFileSync(websiteGeminiPath);
+    const aBuf = fs.readFileSync(websiteAgentsPath);
+    if (!gBuf.equals(aBuf)) {
+      issues += 1;
+      console.error('  ❌ [DRIFT] foresight-website GEMINI.md and AGENTS.md are not byte-for-byte identical!');
+    } else {
+      console.log('  ✅ [HARMONIZED] foresight-website GEMINI.md == AGENTS.md parity');
     }
   }
   const hgIntakePath = path.join(WEBSITE_ROOT, 'scripts', 'lib', 'homegauge-intake.mjs');

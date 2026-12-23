@@ -1614,5 +1614,45 @@
     "messageId": "<29eb2dc9-10c3-ed56-10e4-3582c461931f@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870200.html",
     "sentAt": "2026-12-23T14:26:50.583Z"
+  },
+  {
+    "recordId": "NC-7867753",
+    "address": "1218 Avondale Avenue SE, Atlanta, GA 30312",
+    "recipient": "tarapesta.atl@gmail.com",
+    "messageId": "<a17b9d76-7c08-53a0-ab75-10efd045920e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7867753.html",
+    "sentAt": "2026-12-23T16:26:16.342Z"
+  },
+  {
+    "recordId": "NC-7860137",
+    "address": "3125 Spain Road, Snellville, GA 30039",
+    "recipient": "sarahcarolineolson@gmail.com",
+    "messageId": "<b92432f4-f68c-93f3-ec6e-6288f74ea470@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860137.html",
+    "sentAt": "2026-12-23T16:26:36.205Z"
+  },
+  {
+    "recordId": "NC-7860729",
+    "address": "274 Dahlia Drive, Woodstock, GA 30188",
+    "recipient": "taylor.e.davis@crye-leike.com",
+    "messageId": "<edd64780-aa87-c3ec-113e-33cf3115a7d1@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860729.html",
+    "sentAt": "2026-12-23T16:26:56.057Z"
+  },
+  {
+    "recordId": "NC-7848560",
+    "address": "907 Bessie Court, Loganville, GA 30052",
+    "recipient": "doug12m@yahoo.com",
+    "messageId": "<1d47a7d3-06ff-fbc5-f704-2bf81e694c08@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7848560.html",
+    "sentAt": "2026-12-23T16:27:15.849Z"
+  },
+  {
+    "recordId": "NC-7854251",
+    "address": "1350 A J Land Road, Canton, GA 30115",
+    "recipient": "info@leveluprealestateteam.com",
+    "messageId": "<54d69c49-9f47-e91c-01bf-695259731ace@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7854251.html",
+    "sentAt": "2026-12-23T16:27:35.775Z"
   }
 ]

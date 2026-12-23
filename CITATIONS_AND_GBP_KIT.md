@@ -30,10 +30,10 @@ When directories ask for your business description, select the one that fits the
 > Two certified inspectors on every job, led by a CMI. Up to $35,000 warranty & guarantee protection!
 
 ### Medium Description (250 Characters Max)
-> Metro Atlanta home inspections led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082). Two certified inspectors on every job from $345 ($295 condos), free infrared thermal & 4K drone scans, plus $35,000 combined protection.
+> Metro Atlanta home inspections led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082). Two certified inspectors on every job from $345 ($295 condos), free infrared thermal & 4K aerial roof scans, plus $35,000 combined protection.
 
 ### Long Description (750 Characters Max - Perfect for Google Business Profile & Yelp)
-> Foresight Home Inspections, LLC provides thorough residential and commercial inspection services across 20 Metro Atlanta counties. We send two certified inspectors on every job for dedicated structural and mechanical coverage with zero solo-inspector fatigue. Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), every full home inspection includes calibrated infrared thermal imaging, 4K drone roof scans, same-day interactive digital reports, and up to $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee). Homes from $345, Condos from $295, Pre-Drywall from $275, New Construction from $400; specialty add-ons call (678) 480-2110.
+> Foresight Home Inspections, LLC provides thorough residential and commercial inspection services across 20 Metro Atlanta counties. We send two certified inspectors on every job for dedicated structural and mechanical coverage with zero solo-inspector fatigue. Led by Certified Master Inspector® Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), every full home inspection includes calibrated infrared thermal imaging, 4K aerial roof scans, same-day interactive digital reports, and up to $35,000 in combined protection ($10,000 Elite Master Warranty with $0 deductible + $25,000 InterNACHI Honor Guarantee). Homes, Pre-Listing, 11-Month Warranty & Final New Construction from $345, Condos from $295, Pre-Drywall from $275; specialty add-ons call (678) 480-2110.
 
 ---
 
@@ -63,7 +63,7 @@ Post these once a week directly to your Google Business Profile dashboard to sig
 > 
 > Christopher Boykin holds the Certified Master Inspector® designation (CMI #MICB-1082, InterNACHI #NACHI18051119). Every full residential inspection includes our $10,000 Elite Master Inspection Warranty ($0 deductible covering structure, HVAC, plumbing, electrical, roof leaks, and mold remediation) plus InterNACHI's $25,000 Honor Guarantee at no extra cost.
 > 
-> Homes from $345 | Condos from $295 | Pre-Drywall from $275 | New Construction from $400.
+> Homes, Pre-Listing, 11-Month Warranty & Final New Construction from $345 | Condos from $295 | Pre-Drywall from $275.
 > 
 > 👉 Schedule your Metro Atlanta inspection online: https://www.fhinspectionsatl.com/quote
 

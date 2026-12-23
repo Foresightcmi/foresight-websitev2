@@ -36,7 +36,7 @@
 * **Deterministic Validator & Auto-Healer**: Run `npm run firstindex:guard` (`node scripts/firstindex-truth-guard.mjs --fix`) and `python scripts/page1-guard.py` before deploying.
 * **Bidirectional Website $\leftrightarrow$ Email Campaign Bridge (`scripts/sync-email-campaign-bridge.mjs`)**:
   * Mirrors `unsubscribed_contacts.json` bidirectionally and feeds newly harvested FMLS Under-Contract Realtors (`data/under-contract-realtors.json`) into `../email-campaign-engine/recovered_active_filers.json`.
-  * Highlights the DeKalb County Low-Flow Plumbing Certificate (`Call for Quote`) as applying to **unincorporated DeKalb only** (verified per county Tax District field, never claimed mandatory by mailing city name).
+  * Highlights the DeKalb County Low-Flow Plumbing Certificate (`$75` bundled / `$125` standalone) as applying to **unincorporated DeKalb only** (verified per county Tax District field, never claimed mandatory by mailing city name).
 * **Daily Social Video & Editorial Carousel Sync (`../omni-video-publisher`)**:
   * `Foresight_ChiefOfStaff_Social_Team` dispatches **Daily at `10:30 AM` ET** (Video Commercials) and `Foresight_Afternoon_Editorial_Carousel` dispatches **Daily at `2:30 PM` ET** (5-Slide `v4` Website & Email Brand-Matched Editorial Carousels + `30s` Reels scored with `public/audio/foresight-anthem-30s-hook.mp3`) across IG (`@fhinspectionsatl`), FB, TikTok, YouTube Shorts, LinkedIn Personal + Company Page, and GBP (`Store 264545`), funneling traffic to `/quote` and `(678) 480-2110`.
 
@@ -55,7 +55,7 @@
 
 ## 7. Real-Report Costly Defect Mining & Negotiation Savings Power Doctrine (`/learn`)
 * Proactively mine real, privacy-scrubbed defect findings from local inspection reports (`C:\Users\fores\Documents\HomeGauge\Reports` -> `../omni-video-publisher/data/costly_defect_negotiation_vault.json`, zero client names or street addresses) and pair them with verified Metro Atlanta regional contractor trade repair ranges from [`lib/repairEngine.js`](file:///C:/Users/fores/.gemini/antigravity/scratch/foresight-website/lib/repairEngine.js) and [`app/components/DueDiligenceCalculator.js`](file:///C:/Users/fores/.gemini/antigravity/scratch/foresight-website/app/components/DueDiligenceCalculator.js).
-* Across carousels, social captions, realtor decks, outbound emails, and website guides, explicitly highlight the **thousands of dollars in Typical Metro Atlanta Repair / Georgia Repair Amendment Seller Credit Power** (`$1,250–$14,200+` per major system defect vs. a `From $345` home inspection / `From $275` Pre-Drywall / `From $400` New Construction inspection) that Foresight saves homebuyers and Realtors before Georgia's due diligence window closes, funneling readers to `/repair-credit-calculator` and `/quote`.
+* Across carousels, social captions, realtor decks, outbound emails, and website guides, explicitly highlight the **thousands of dollars in Typical Metro Atlanta Repair / Georgia Repair Amendment Seller Credit Power** (`$1,250–$14,200+` per major system defect vs. a `From $345` home inspection / `From $275` Pre-Drywall / `From $345` Final New Construction inspection) that Foresight saves homebuyers and Realtors before Georgia's due diligence window closes, funneling readers to `/repair-credit-calculator` and `/quote`.
 
 
 ## 8. Agent-Reach Twice-Daily 10-Medium Demand & B2B Referral Radar (`07:30 AM` & `12:30 PM` ET)

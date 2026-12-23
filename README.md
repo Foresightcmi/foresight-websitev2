@@ -15,7 +15,7 @@
 Foresight Home Inspections, LLC is Georgia's premier Certified Master Inspector-led home inspection company operating on a strict **Two-Inspector Standard**:
 * **Two Certified Inspectors on Every Job:** Eliminates solo-inspector fatigue through dedicated parallel structural and mechanical coverage while providing double the verification on roofs, crawlspaces, electrical panels, and HVAC systems.
 * **$10,000 Elite Master Inspection Warranty ($0 Deductible):** Included free on every standard inspection, covering appliances, mechanicals, structure, mold remediation ($2,250), and roof leaks ($1,000).
-* **Advanced Diagnostics Included Free:** High-resolution infrared thermal imaging, aerial camera roof drones, and electronic moisture scanners.
+* **Advanced Diagnostics Included Free:** High-resolution infrared thermal imaging, 4K aerial roof scans, and electronic moisture scanners.
 * **Under 24-Hour Digital Report Delivery:** Comprehensive HTML/PDF reports with embedded high-definition photos, video clips, and prioritized repair action items.
 
 ---
@@ -24,16 +24,18 @@ Foresight Home Inspections, LLC is Georgia's premier Certified Master Inspector-
 
 | Service Category | Starting Price | Key Inclusions |
 | :--- | :--- | :--- |
-| **Condo / Townhome Buyer Inspection** | **$295** | 2 Inspectors, infrared thermal scan, interior systems, $10k warranty |
-| **Single-Family Home Buyer Inspection** | **$345** | 2 Inspectors, roof, foundation, attic, HVAC, electrical, $10k warranty |
-| **Pre-Listing Seller Inspection** | **$365** | Full pre-MLS audit to prevent negotiation surprises & speed closing |
-| **11-Month Builder Warranty Audit** | **$335** | Comprehensive punch list before 1-year builder coverage expires |
-| **New Construction (Pre-Drywall & Final)** | **$275 / $400** | Pre-drywall framing audit ($275) / Final closing audit ($400) |
-| **Continuous 48-Hour Radon Testing** | **$250** | Professional electronic continuous monitor (EPA compliant) |
-| **HD Sewer Scope Camera Inspection** | **$450** | Fiber-optic underground lateral pipe line inspection |
-| **Swimming Pool & Spa Evaluation** | **$300** | Pumps, filters, heaters, hydraulic pressure, electrical bonding |
-| **Termite & WDO Clearance Letter** | **$125** | Official Georgia Wood Infestation Report ($165 crawlspace) |
-| **Short-Term Rental (STR) Compliance** | **$395** | Airbnb/Vrbo municipal safety checklist & egress verification |
+| **Condo / Townhome Buyer Inspection** | **From $295** | 2 Inspectors, infrared thermal scan, interior systems, $35K combined protection |
+| **Single-Family Home Buyer Inspection** | **From $345** | 2 Inspectors, roof, foundation, attic, HVAC, electrical, $35K combined protection |
+| **Pre-Listing Seller Inspection** | **From $345** | Full pre-MLS evaluation to prevent negotiation surprises & speed closing |
+| **11-Month Builder Warranty Inspection** | **From $345** | Comprehensive punch list before 1-year builder coverage expires |
+| **New Construction (Pre-Drywall & Final)** | **From $275 / From $345** | Pre-drywall framing evaluation (From $275) / Final closing inspection (From $345) |
+| **Repair Verification Re-Inspection** | **$150** | Verification walkthrough of completed seller/builder repairs |
+| **Mold & Air Quality Lab Testing** | **$295** ($395 standalone) | 1 outdoor + 2 indoor spore-trap samples (+$75/extra sample) with accredited lab report |
+| **DeKalb Low-Flow Certificate** | **$75** ($125 standalone) | Pre-1993 unincorporated DeKalb County water transfer compliance |
+| **Itemized Contractor Repair Cost Estimate** | **$85** ($125 standalone) | Regional contractor cost ranges for Georgia Repair Amendment negotiations |
+| **Continuous 48-Hour Radon Testing** | **From $175** | Call (678) 480-2110 to confirm distance |
+| **Detached Building / Workshop** | **From $150** | Call (678) 480-2110 to confirm scope |
+| **HD Sewer Scope / Pool & Spa / Termite (WDO) / STR / Commercial PCA** | **Call for Quote** | Custom or partner-performed — Call (678) 480-2110 for Quote |
 
 ---
 
