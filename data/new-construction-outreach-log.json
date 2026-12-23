@@ -1574,5 +1574,45 @@
     "messageId": "<a6a1036d-edf8-4eda-82df-dc027ce06f82@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7741191.html",
     "sentAt": "2026-12-22T20:20:54.278Z"
+  },
+  {
+    "recordId": "NC-7825587",
+    "address": "282 Harvest Trail, Hiram, GA 30141",
+    "recipient": "asipsy@windsonglife.com",
+    "messageId": "<f9833370-a600-ec91-ffb2-3c3d3f5f52dd@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7825587.html",
+    "sentAt": "2026-12-23T14:25:31.083Z"
+  },
+  {
+    "recordId": "NC-7828687",
+    "address": "5101 Gwendolyn Court, Acworth, GA 30101",
+    "recipient": "sydneyhaberer@gmail.com",
+    "messageId": "<313b6798-7616-943d-5e88-d9420d4bd647@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7828687.html",
+    "sentAt": "2026-12-23T14:25:50.888Z"
+  },
+  {
+    "recordId": "NC-7871495",
+    "address": "102 E Cherry Street, Griffin, GA 30223",
+    "recipient": "sandrarbdproperty@gmail.com",
+    "messageId": "<69d145d9-b845-621d-2472-fe0b06e66fcc@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7871495.html",
+    "sentAt": "2026-12-23T14:26:10.643Z"
+  },
+  {
+    "recordId": "NC-7870092",
+    "address": "919 Lost Creek Parkway, Dallas, GA 30132",
+    "recipient": "casebier.lauren@gmail.com",
+    "messageId": "<d15cd439-4708-6319-fb90-1b69614c269f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870092.html",
+    "sentAt": "2026-12-23T14:26:30.497Z"
+  },
+  {
+    "recordId": "NC-7870200",
+    "address": "3940 Chapel Heights Drive, Marietta, GA 30062",
+    "recipient": "yalchalabi@realavrio.com",
+    "messageId": "<29eb2dc9-10c3-ed56-10e4-3582c461931f@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7870200.html",
+    "sentAt": "2026-12-23T14:26:50.583Z"
   }
 ]

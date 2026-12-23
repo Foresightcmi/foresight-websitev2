@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">0</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">3</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (0)</option>
+          <option value="ALL">📍 All Cities (3)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [];
+    const underContractFilers = [{"id":"fmls_pending_3ed97fe246","role":"LIST_AGENT","name":"JEFF MEADOR","first":"JEFF","phone":"(770) 633-8827","clean_phone":"7706338827","brokerage":"Century 21 Connect Realty","city":"Loganville","quadrant":"EAST","mlsFeed":"FMLS","address":"651 Shady Willow Lane","price":"$357,000","raw_price":357000,"date":"2026-12-22"},{"id":"fmls_pending_8732177603","role":"BUYER_AGENT","name":"CATHY A MEDER","first":"CATHY","phone":"(770) 778-4500","clean_phone":"7707784500","brokerage":"RE/MAX Pure","city":"Dawsonville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"25 Village Drive","price":"$319,990","raw_price":319990,"date":"2026-12-22"},{"id":"fmls_pending_a8a6f64a0b","role":"BUYER_AGENT","name":"Donald Forrester","first":"Donald","phone":"(404) 784-7925","clean_phone":"4047847925","brokerage":"First Preference Realty, Inc.","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"2460 Peachtree Road NE 605","price":"$389,900","raw_price":389900,"date":"2026-12-23"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
@@ -948,7 +948,7 @@
         const buyerBody = 'Hi ' + f.first + ', here is our 1-click due diligence quote link and $35,000 warranty info for your buyers at ' + f.address + ': https://www.fhinspectionsatl.com/quote?prop=' + encodeURIComponent(f.address) + ' . Includes our 2-inspector team, same-day report' + (isDeKalb ? ', official DeKalb Low-Flow Certificate (Call (678) 480-2110 for Quote),' : '') + ' and free utility setup concierge. Feel free to pass this along to your buyers so they can lock in their inspection date.';
         const buyerLink = 'sms:+1' + f.clean_phone + '?&body=' + encodeURIComponent(buyerBody);
 
-        const preDrywallBody = 'Hi ' + f.first + ', Chris Boykin with Foresight Home Inspections here. Quick heads-up for your new-build buyers in ' + f.city + ': our 2-Inspector Pre-Drywall Framing Inspection starts at $275 ($275 up to 2,499 sq ft, $300 for 2,500+ sq ft), plus Final New Construction (From $400) and 11-Month Warranty (From $345). Info & scheduling: https://www.fhinspectionsatl.com/services/pre-drywall-inspection or (678) 480-2110.';
+        const preDrywallBody = 'Hi ' + f.first + ', Chris Boykin with Foresight Home Inspections here. Quick heads-up for your new-build buyers in ' + f.city + ': our 2-Inspector Pre-Drywall Framing Inspection starts at $275 ($275 up to 2,499 sq ft, $300 for 2,500+ sq ft), plus Final New Construction (From $345) and 11-Month Warranty (From $345). Info & scheduling: https://www.fhinspectionsatl.com/services/pre-drywall-inspection or (678) 480-2110.';
         const preDrywallLink = 'sms:+1' + f.clean_phone + '?&body=' + encodeURIComponent(preDrywallBody);
 
         const roleBadge = isBuyerAgent
