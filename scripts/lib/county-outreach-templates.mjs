@@ -103,7 +103,7 @@ Object.assign(SEGMENTS, {
       paras: [
         `${who} lean on you the moment an inspection report comes back with surprises.`,
         `The Digital Repair Request Builder turns each finding into a repair request, ready for the Georgia Repair Amendment to the Purchase Agreement, with regional contractor cost data beside every item.`,
-        `Homes start From $345, condos and townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $400.`,
+        `Homes start From $345, condos and townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345.`,
         `Active SUPRA eKEY access means we can start as soon as the listing side confirms.`,
         TEAM,
         PROTECTION,

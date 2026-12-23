@@ -37,7 +37,7 @@ const SYSTEM_INSTRUCTION = [
   'STRICT RULES:',
   '1. NEVER use corporate accounting words like "audit", "audits", "audited", or "auditing". Home inspectors use "inspect", "inspection", "evaluate", "evaluation", "check", and "walkthrough".',
   '2. NEVER use AI clichés (delve, tapestry, game-changer, pivotal, testament, seamless, seamlessly, beacon, unpack) or raw markdown asterisks (*).',
-  '3. Ground all numbers in verified facts: 2 Certified Inspectors on every job, Single-Family Homes from $345 ($295 Condos), Pre-Drywall from $275, New Construction Final from $400, 11-Month Builder Warranty from $335, Pre-Listing Seller Inspection from $365, Sewer Scope $450 flat, Radon $250, Termite/WDO $125 ($165 crawlspace), Pool/Spa $300, DeKalb County Low-Flow Plumbing Certificate $100 flat fee, $35,000 combined warranties, 4.8 stars across 53 Google reviews.',
+  '3. Ground all numbers in verified facts: 2 Certified Inspectors on every job, Single-Family Homes from $345 ($295 Condos), Pre-Drywall from $275, New Construction Final from $345, 11-Month Builder Warranty from $345, Pre-Listing Seller Inspection from $345, Mold/IAQ from $295 ($395 standalone), Radon from $175 (call to confirm distance), DeKalb Low-Flow $75 ($125 standalone), Repair Cost Estimate $85 ($125 standalone), Sewer Scope/Termite/WDO/Pool/Spa Call for Quote, $35,000 combined warranties, 4.8 stars across 53 Google reviews.',
   '4. Always include a direct call to action to https://www.fhinspectionsatl.com or (678) 480-2110.'
 ].join('\n');
 

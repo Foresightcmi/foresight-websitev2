@@ -1,15 +1,15 @@
 {
-  "checked_on": "2026-12-21",
-  "generated_at": "2026-12-21T11:32:39.952779+00:00",
+  "checked_on": "2026-12-23",
+  "generated_at": "2026-12-23T03:05:43.773837+00:00",
   "mode": "dry-run",
   "decision": "HOLD_SOAK_WINDOW",
-  "reason": "Soak window active until 2027-01-04 (14 days remaining).",
+  "reason": "Soak window active until 2027-01-04 (12 days remaining).",
   "proof_met": false,
   "baseline": {
     "deployed_on": "2026-12-21",
-    "commit_sha": "ddf0563a",
+    "commit_sha": "dde366ea",
     "min_promote_date": "2027-01-04",
-    "baseline_sitemap_urls": 338,
+    "baseline_sitemap_urls": 297,
     "previous_sitemap_urls": 1291,
     "baseline_28d_clicks": 20,
     "baseline_28d_impressions": 55171,
@@ -21,7 +21,8 @@
   "policy_counts": {
     "core_metro_cities": 34,
     "protected_service_city_paths": 24,
-    "valid_cities_total": 87
+    "valid_cities_total": 87,
+    "field_telemetry_cities": 39
   },
   "core_update_gate": {
     "edit_mode": "NORMAL",
@@ -34,26 +35,26 @@
     "url_intent_mismatches": 15
   },
   "metrics_28d": {
-    "window_start": "2026-11-21",
-    "window_end": "2026-12-18",
+    "window_start": "2026-11-23",
+    "window_end": "2026-12-20",
     "clicks_28d": 20,
-    "impressions_28d": 55171,
-    "ctr_pct": 0.036,
-    "urls_with_impressions": 483,
-    "zero_click_urls": 473,
+    "impressions_28d": 50930,
+    "ctr_pct": 0.039,
+    "urls_with_impressions": 485,
+    "zero_click_urls": 475,
     "services_clicks": 6,
-    "services_impressions": 36171,
-    "services_avg_pos": 28.37,
+    "services_impressions": 33574,
+    "services_avg_pos": 27.23,
     "buyer_clicks": 4,
-    "buyer_impressions": 10018,
-    "buyer_avg_pos": 21.49,
-    "buyer_top10_count": 20
+    "buyer_impressions": 9908,
+    "buyer_avg_pos": 21.78,
+    "buyer_top10_count": 18
   },
   "deltas_vs_baseline": {
     "clicks_28d_delta": 0,
-    "impressions_28d_delta": 0,
+    "impressions_28d_delta": -4241,
     "services_clicks_delta": 0,
-    "services_avg_pos_delta": -0.03
+    "services_avg_pos_delta": -1.17
   },
   "candidates": [],
   "promoted": []

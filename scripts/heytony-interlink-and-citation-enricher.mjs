@@ -67,7 +67,7 @@ const TOPIC_ROUTING = [
     anchor: 'final new construction inspection',
     govUrl: 'https://dca.ga.gov/local-government-assistance/construction-codes-industrialized-buildings/construction-codes',
     govAnchor: 'Georgia residential construction code schedules',
-    sentence: 'Even newly permitted builds under <a href="{GOV}" target="_blank" rel="noopener noreferrer">{GOV_ANCHOR}</a> benefit from a two-inspector <a href="{SVC}">{ANCHOR}</a> (From $400) prior to final walkthrough.'
+    sentence: 'Even newly permitted builds under <a href="{GOV}" target="_blank" rel="noopener noreferrer">{GOV_ANCHOR}</a> benefit from a two-inspector <a href="{SVC}">{ANCHOR}</a> (From $345) prior to final walkthrough.'
   }
 ];
 

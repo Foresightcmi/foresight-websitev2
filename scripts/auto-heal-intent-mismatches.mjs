@@ -40,7 +40,7 @@ function buildTruthLockedSentence(targetUrl, cityName) {
     return `<p>Evaluating crawlspace humidity or indoor air quality? Book <a href="${targetUrl}">${cityName} mold and air quality testing</a> — Call (678) 480-2110 for Quote.</p>`;
   }
   if (targetUrl.startsWith('/services/new-construction-inspection/')) {
-    return `<p>Closing on a newly built home? Schedule a two-inspector <a href="${targetUrl}">${cityName} new construction inspection</a> (From $400) prior to your final walkthrough.</p>`;
+    return `<p>Closing on a newly built home? Schedule a two-inspector <a href="${targetUrl}">${cityName} new construction inspection</a> (From $345) prior to your final walkthrough.</p>`;
   }
   if (targetUrl.startsWith('/services/pre-drywall-inspection/')) {
     return `<p>Building from the ground up? Book a Phase 1 <a href="${targetUrl}">${cityName} pre-drywall framing inspection</a> (From $275) before drywall conceals framing and rough-ins.</p>`;

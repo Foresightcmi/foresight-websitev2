@@ -113,7 +113,7 @@ How our Two Certified Master Inspectors work on site:
 
 Straightforward starting prices:
 - Pre-Drywall From $275 (framing, load paths, rough plumbing, electrical runs, and ductwork)
-- Final New Construction From $400 (full systems, roof, attic, thermal scan, and closing walkthrough)
+- Final New Construction From $345 (full systems, roof, attic, thermal scan, and closing walkthrough)
 - 11-Month Builder Warranty From $345 (full punch list before your one-year builder warranty expires)
 - Single-Family Homes From $345 (complete resale or pre-listing home inspection)
 - DeKalb Low-Flow Certificate: Call (678) 480-2110 for Quote
@@ -148,7 +148,7 @@ ${disclosureText(agencyName)}`;
     <p style="margin:0 0 6px;"><strong>Straightforward starting prices:</strong></p>
     <ul style="margin:0 0 14px;padding-left:20px;">
       <li><strong>Pre-Drywall From $275</strong> (framing, load paths, rough plumbing, electrical runs, and ductwork)</li>
-      <li><strong>Final New Construction From $400</strong> (full systems, roof, attic, thermal scan, and closing walkthrough)</li>
+      <li><strong>Final New Construction From $345</strong> (full systems, roof, attic, thermal scan, and closing walkthrough)</li>
       <li><strong>11-Month Builder Warranty From $345</strong> (full punch list before your one-year builder warranty expires)</li>
       <li><strong>Single-Family Homes From $345</strong> (complete resale or pre-listing home inspection)</li>
       <li><strong>DeKalb Low-Flow Certificate:</strong> Call (678) 480-2110 for Quote</li>

@@ -99,7 +99,7 @@ function runDigitalPRScout() {
           expertBio: "Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC (Metro Atlanta). Dual-inspector structural + mechanical teams.",
           soundbite: isSubstack
             ? "Across Metro Atlanta neighborhoods, our two-inspector teams regularly uncover $2,600 to $14,200+ in hidden crawlspace moisture, roof flashing omissions, and electrical panel hazards during Georgia's 5-to-7 day due diligence period (Homes From $345 / Condos From $295)."
-            : "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $400) inspections document defects before closing.",
+            : "Municipal building code inspectors spend only minutes on-site and frequently miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document defects before closing.",
           keyStat: "Independent 2-inspector evaluations routinely document $2,400–$14,200+ in repair credits before closing.",
           citationUrl: "https://www.fhinspectionsatl.com/services/new-construction-inspection",
           liveSourceUrl: item.source_url,
@@ -123,7 +123,7 @@ function runDigitalPRScout() {
           subject: `Podcast Guest Idea for ${pod.company}: What Metro Atlanta Buyers Miss in 5-Day Due Diligence (Christopher Boykin, CMI)`,
           expertBio: "Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC (Metro Atlanta).",
           soundbite: "We share real Metro Atlanta field stories—from brand-new builds with disconnected HVAC plenums to red-clay crawlspace floods—showing buyers and agents how calm, objective diagnostics keep deals together while protecting thousands at the closing table.",
-          keyStat: "Two Certified Inspectors on every property (Homes From $345, Pre-Drywall From $275, New Construction From $400) backed by $35,000 in combined protection.",
+          keyStat: "Two Certified Inspectors on every property (Homes From $345, Pre-Drywall From $275, New Construction From $345) backed by $35,000 in combined protection.",
           citationUrl: "https://www.fhinspectionsatl.com/press",
           liveSourceUrl: pod.source_url,
           retrieved_on: pod.retrieved_on,

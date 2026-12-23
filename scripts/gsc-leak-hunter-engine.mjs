@@ -52,7 +52,7 @@ function buildTitleRecommendation(query, pageUrl) {
     return `4.8★ Pre-Drywall Inspection ${cityMatch}, GA | From $275`;
   }
   if (qLower.includes('new construction') || qLower.includes('new build')) {
-    return `4.8★ New Construction Inspection ${cityMatch} | From $400`;
+    return `4.8★ New Construction Inspection ${cityMatch} | From $345`;
   }
   if (qLower.includes('eleven') || qLower.includes('11')) {
     return `4.8★ 11-Month Warranty Inspection ${cityMatch} | From $345`;

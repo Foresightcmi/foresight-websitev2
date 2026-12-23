@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import {
   shouldIndexComparison,
@@ -86,4 +87,30 @@ test('[7] PractitionerProofCard and interactive ServiceVideoEmbed facade wired o
   assert.match(svcCity, /PractitionerProofCard/);
   assert.match(embed, /useState\(false\)/);
   assert.match(embed, /isPlaying\s*\?\s*\(\s*<video/);
+});
+
+test('[8] Post-soak Tier-2 governor prioritizes field-proven completed-report cities', () => {
+  const py = [
+    'import importlib.util, json, pathlib',
+    'root = pathlib.Path(r"' + ROOT.replace(/\\/g, '\\\\') + '")',
+    'spec = importlib.util.spec_from_file_location("gov", root / "scripts" / "pseo_tier_governor.py")',
+    'gov = importlib.util.module_from_spec(spec)',
+    'spec.loader.exec_module(gov)',
+    'policy_txt = (root / "lib" / "pseoIndexPolicy.js").read_text(encoding="utf-8")',
+    'core, _ = gov.parse_js_set(policy_txt, "CORE_METRO_CITIES")',
+    'prot, _ = gov.parse_js_set(policy_txt, "PROTECTED_SERVICE_CITY_PATHS")',
+    'valid = gov.load_valid_cities(root / "data" / "cities.json")',
+    'counts = gov.load_field_telemetry(root / "data" / "local-field-telemetry.json")',
+    'cands = gov.select_candidates({}, set(core), set(prot), valid, set(), set(), 5, field_city_counts=counts)',
+    'print(json.dumps({"baseline": gov.BASELINE, "cands": cands}))',
+  ].join('\n');
+  const out = JSON.parse(execFileSync('python', ['-'], { input: py, encoding: 'utf8' }));
+  assert.equal(out.baseline.min_promote_date, '2027-01-04');
+  assert.equal(out.baseline.baseline_sitemap_urls, 297);
+  assert.equal(out.baseline.commit_sha, 'dde366ea');
+  assert.deepEqual(
+    out.cands.map((c) => c.value),
+    ['conyers', 'covington', 'stone-mountain', 'fairburn', 'hampton']
+  );
+  assert.ok(out.cands.every((c) => c.tier === 'A2_FIELD_PROVEN_CITY' && c.completed_reports >= 10));
 });

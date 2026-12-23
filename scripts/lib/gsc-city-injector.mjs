@@ -18,7 +18,7 @@ export const INTENTS = [
   { id: 'pool', re: /pool|spa/, label: 'pool and spa inspection', price: '(Call (678) 480-2110 for Quote)', path: '/services/pool-inspection' },
   { id: 'warranty', re: /11 month|11-month|warranty/, label: '11-month builder warranty inspection', price: 'from $345', path: '/services/11-month-warranty-inspection' },
   { id: 'predrywall', re: /pre[\s-]?drywall|framing/, label: 'pre-drywall inspection', price: 'from $275', path: '/services/pre-drywall-inspection' },
-  { id: 'newbuild', re: /new construction|new build/, label: 'new construction inspection', price: 'from $400', path: '/services/new-construction-inspection' },
+  { id: 'newbuild', re: /new construction|new build/, label: 'new construction inspection', price: 'from $345', path: '/services/new-construction-inspection' },
   { id: 'prelisting', re: /pre[\s-]?listing|seller/, label: 'pre-listing inspection', price: 'from $345 ($295 condos)', path: '/services/pre-listing-inspection' },
   { id: 'commercial', re: /commercial/, label: 'commercial property inspection', price: '(Call (678) 480-2110 for Quote)', path: '/services/commercial-property-inspection' },
   { id: 'home', re: /.*/, label: 'home inspection', price: 'from $345 ($295 condos)', path: '/quote' }

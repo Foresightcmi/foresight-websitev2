@@ -73,11 +73,11 @@ const LEGACY_FAQ_TOPUPS = {
   ],
   'peachtree-city-golf-cart-villages': [
     ['Do older Peachtree City homes still have polybutylene pipe?', 'Some 1970s through mid-1990s homes do. Gray polybutylene supply pipe can fail at fittings without warning, and some insurers ask about it. We identify the visible pipe type and note it plainly.'],
-    ['How much is an inspection in Peachtree City?', 'Single-family homes start From $345, scaled by square footage. Condos and townhomes start From $295. Pre-Drywall inspections start From $275 and New Construction finals From $400.'],
+    ['How much is an inspection in Peachtree City?', 'Single-family homes start From $345, scaled by square footage. Condos and townhomes start From $295. Pre-Drywall inspections start From $275 and New Construction finals From $345.'],
   ],
   'eagles-landing-lake-dow-henry': [
     ['Do you check stucco and stone veneer on Eagles Landing homes?', 'Yes. We look at weep screeds, window and roof flashing, and cracks, and scan walls with our infrared camera for hidden moisture. If readings point to trapped water, we recommend invasive stucco testing by a specialist.'],
-    ['How much is a home inspection in McDonough?', 'Single-family homes start From $345. Pre-Drywall inspections start From $275, New Construction finals start From $400, and 11-Month Builder Warranty inspections start From $345.'],
+    ['How much is a home inspection in McDonough?', 'Single-family homes start From $345. Pre-Drywall inspections start From $275, New Construction finals start From $345, and 11-Month Builder Warranty inspections start From $345.'],
   ],
   'summergrove-serenbe-trilith-south': [
     ['How do you inspect a conditioned crawlspace?', 'We check the sealed liner, dehumidifier operation, supply air or drain setup, and moisture readings on framing. A conditioned crawlspace only helps when it stays dry, so we confirm it is working.'],
@@ -85,7 +85,7 @@ const LEGACY_FAQ_TOPUPS = {
   ],
   'hamilton-mill-chateau-elan-northeast': [
     ['Should I test for radon in a Hamilton Mill terrace level?', 'Yes. Granite runs under much of Gwinnett, and finished terrace levels sit right against the soil. A 48-hour continuous test is the only way to know your level. Call (678) 480-2110 for Quote.'],
-    ['How much is a home inspection in Dacula?', 'Single-family homes start From $345, scaled by square footage. An unfinished basement adds $75. New Construction finals start From $400.'],
+    ['How much is a home inspection in Dacula?', 'Single-family homes start From $345, scaled by square footage. An unfinished basement adds $75. New Construction finals start From $345.'],
   ],
 };
 

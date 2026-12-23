@@ -79,7 +79,7 @@ function buildCmiEducationalReply(item) {
   const blob = `${item.title || ''} ${item.text || ''}`.toLowerCase();
   let focusTip = 'On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway.';
   if (/new\s*(build|construction)|pre-?drywall|builder/i.test(blob)) {
-    focusTip = 'Even on brand-new Georgia homes, municipal code officials spend only minutes on-site and routinely miss disconnected attic exhaust ducts, missing kick-out flashing, and crushed sewer laterals. Independent Phase 1 Pre-Drywall inspections (starting From $275) and Final New Construction inspections (From $400) give you documented repair leverage before closing.';
+    focusTip = 'Even on brand-new Georgia homes, municipal code officials spend only minutes on-site and routinely miss disconnected attic exhaust ducts, missing kick-out flashing, and crushed sewer laterals. Independent Phase 1 Pre-Drywall inspections (starting From $275) and Final New Construction inspections (From $345) give you documented repair leverage before closing.';
   } else if (/crawl\s*space|water|drainage|foundation|marietta|decatur/i.test(blob)) {
     focusTip = 'In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning.';
   }
@@ -229,9 +229,9 @@ function buildSocialMarketHooks(mediaItems, threads, warrantyCohorts) {
       id: 'hook_new_build_defects_atl',
       defect_category: 'structural_framing_and_ductwork',
       theme_title: 'Metro Atlanta New Construction Defect Alert: What Municipal Code Checks Miss',
-      hook_headline: sanitizeForTruth(`Local Housing Alert: "${(topNews.title || 'Georgia New-Build Defect Investigations').slice(0, 88)}" — Why Phase 1 Pre-Drywall (From $275) & Final New Construction (From $400) Inspections Pay for Themselves`, truth),
+      hook_headline: sanitizeForTruth(`Local Housing Alert: "${(topNews.title || 'Georgia New-Build Defect Investigations').slice(0, 88)}" — Why Phase 1 Pre-Drywall (From $275) & Final New Construction (From $345) Inspections Pay for Themselves`, truth),
       negotiation_leverage: '$2,400–$9,800+ in pre-closing builder punch-list repairs (disconnected attic exhausts, missing kick-out flashing, unsealed penetrations)',
-      pricing_anchor: 'Pre-Drywall From $275 | Final New Construction From $400',
+      pricing_anchor: 'Pre-Drywall From $275 | Final New Construction From $345',
       source_url: topNews.source_url || 'https://fhinspectionsatl.com/services/new-construction-inspection',
       retrieved_on: TODAY
     },

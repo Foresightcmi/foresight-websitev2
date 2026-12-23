@@ -157,7 +157,7 @@ export default [
     ],
     services: ['buyer-inspection', 'pre-drywall-inspection', 'new-construction-inspection', 'pool-inspection'],
     faqs: [
-      ['Should I inspect a brand-new custom home near Chastain Park?', 'Yes. New homes pass city code inspections, but those checks are quick and limited. Our New Construction inspection starts From $400 and looks at everything we can reach, from the roof to the crawlspace.'],
+      ['Should I inspect a brand-new custom home near Chastain Park?', 'Yes. New homes pass city code inspections, but those checks are quick and limited. Our New Construction inspection starts From $345 and looks at everything we can reach, from the roof to the crawlspace.'],
       ['Can you inspect during construction, before drywall?', 'We can. Pre-Drywall inspections start From $275 and catch framing, plumbing, and wiring problems while they are still easy and cheap to fix.'],
       ['Do you inspect pools at Chastain-area homes?', 'Yes. We look at the pump, filter, heater, electrical bonding, and safety barriers on pools and spas. Call (678) 480-2110 for Quote.'],
       ['Is an older Chastain ranch worth keeping or a teardown?', "That's your call, but the inspection gives you the facts to make it. We tell you the age and condition of the roof, HVAC, sewer, electrical, and foundation so you can compare repair cost to rebuild cost."],
@@ -273,7 +273,7 @@ export default [
     services: ['buyer-inspection', '11-month-warranty-inspection', 'radon-testing', 'termite-inspection'],
     faqs: [
       ["How much is a home inspection in Fayetteville's Starr's Mill area?", 'Single-family homes start From $345, scaled by square footage. An unfinished basement or crawlspace adds $75. Our quote tool gives you the exact fee in about a minute.'],
-      ['Do you inspect new construction in south Fayette?', 'Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $400. If you already moved in, an 11-Month Builder Warranty inspection starts From $345.'],
+      ['Do you inspect new construction in south Fayette?', 'Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $345. If you already moved in, an 11-Month Builder Warranty inspection starts From $345.'],
       ['Do you inspect septic systems?', 'We look for visible warning signs during the home inspection, but a full septic evaluation needs a licensed septic contractor to pump and open the tank. We tell you when that step makes sense.'],
       ["Will someone explain the report to me?", 'Yes. We walk you through the findings and stay available for questions afterward. The report is written in plain language with photos, so you can share it with family and your agent.'],
     ],
@@ -319,7 +319,7 @@ export default [
     services: ['buyer-inspection', 'new-construction-inspection', '11-month-warranty-inspection', 'termite-inspection'],
     faqs: [
       ['Do you inspect homes on both the Walton and Gwinnett sides of Loganville?', 'Yes. We cover all of Loganville, and the fee is the same either side of the county line.'],
-      ['How much is a Loganville home inspection?', 'Single-family homes start From $345. New construction finals start From $400, Pre-Drywall from $275, and 11-Month Builder Warranty inspections start From $345.'],
+      ['How much is a Loganville home inspection?', 'Single-family homes start From $345. New construction finals start From $345, Pre-Drywall from $275, and 11-Month Builder Warranty inspections start From $345.'],
       ['My new Loganville home looks perfect. Why inspect?', "Because some problems take months to show, and others are hidden from the start. We find missed items like loose railings, unsealed ducts, and missing insulation while the builder still has to fix them."],
       ['Can you look for termites?', 'Yes. We check for signs of termites and moisture damage on every inspection and coordinate Official Georgia WDO letters when your lender or contract calls for one. Call (678) 480-2110 for Quote.'],
     ],
@@ -364,7 +364,7 @@ export default [
     ],
     services: ['buyer-inspection', 'pre-drywall-inspection', 'new-construction-inspection', 'radon-testing'],
     faqs: [
-      ['Do you inspect new construction in Grayson?', 'Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $400. Both catch problems while the builder is still responsible.'],
+      ['Do you inspect new construction in Grayson?', 'Yes. Pre-Drywall inspections start From $275 and Final New Construction inspections start From $345. Both catch problems while the builder is still responsible.'],
       ['How much does a Grayson home inspection cost?', 'Single-family homes start From $345, scaled by square footage. An unfinished basement or crawlspace adds $75.'],
       ['Do you test for radon in Grayson?', 'We offer 48-hour continuous radon testing anywhere in Gwinnett. Homes with basements especially benefit. Call (678) 480-2110 for Quote.'],
       ['What protection comes with the inspection?', "Qualifying inspections include $35,000 in combined protection: a $10,000 Elite Master Warranty with a $0 deductible plus InterNACHI's $25,000 Honor Guarantee."],

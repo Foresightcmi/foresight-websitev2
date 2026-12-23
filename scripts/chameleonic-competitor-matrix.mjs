@@ -148,7 +148,7 @@ const scorecard = {
     domain: 'fhinspectionsatl.com',
     leadInspector: 'Christopher Boykin, CMI (#MICB-1082 | InterNACHI #NACHI18051119)',
     googleRating: `${truth.business?.ratingValue || '4.8'} (${truth.business?.reviewCount || 53} verified Google reviews)`,
-    transparentPricing: 'Homes From $345 | Condos From $295 | Pre-Drywall From $275 | New Construction From $400 | Auxiliary/PCA Call (678) 480-2110 for Quote',
+    transparentPricing: 'Homes From $345 | Condos From $295 | Pre-Drywall From $275 | New Construction From $345 | Auxiliary/PCA Call (678) 480-2110 for Quote',
     twoInspectorStandard: true,
     freeThermalIncluded: true,
     free4kDroneIncluded: true,
@@ -183,7 +183,7 @@ const jsonOut = path.join(ROOT, 'data', 'chameleonic-map-pack-scorecard.json');
 fs.writeFileSync(jsonOut, JSON.stringify(scorecard, null, 2) + '\n', 'utf8');
 
 const mdRows = [
-  `| **Foresight Home Inspections, LLC** | \`fhinspectionsatl.com\` | **100 / 100** | Yes (From $345 / $295 / $275 / $400) | **Yes (Every Home)** | **Free Thermal + 4K Drone** | **$35,000 ($0 Ded.)** | **Product + FAQ + Person + MCP** |`,
+  `| **Foresight Home Inspections, LLC** | \`fhinspectionsatl.com\` | **100 / 100** | Yes (From $345 / $295 / $275 / $345) | **Yes (Every Home)** | **Free Thermal + 4K Drone** | **$35,000 ($0 Ded.)** | **Product + FAQ + Person + MCP** |`,
   ...normalizedCompetitors.map(
     (c) =>
       `| ${c.name} | \`${c.domain}\` | ${c.chameleonicScore100} / 100 | ${c.transparentPricing ? `Yes (${c.detectedPrices.slice(0, 2).join(', ')})` : 'No (Opaque)'} | ${c.twoInspectorStandard ? 'Mentioned' : 'No (Solo)'} | ${c.freeThermalIncluded && c.free4kDroneIncluded ? 'Both Mentioned' : c.freeThermalIncluded ? 'Thermal Only' : c.free4kDroneIncluded ? 'Drone Only' : 'Not Standard'} | ${c.warrantyCeiling} | ${[c.hasProductSchema ? 'Product' : null, c.hasFaqSchema ? 'FAQ' : null].filter(Boolean).join(' + ') || 'Basic / None'} |`
@@ -202,7 +202,7 @@ Framework: **Todd Anderson 7-Step Chameleonic Benchmarking** + **Be-Picked 5-Pil
 | Metric | Foresight Home Inspections | Metro Atlanta Competitor Field | Strategic Advantage |
 | :--- | :--- | :--- | :--- |
 | **Chameleonic Composite Score** | **100 / 100** | **${avgCompetitorScore} / 100 avg** | **+${100 - avgCompetitorScore} pt Structural Lead** |
-| **Upfront Starting Price Transparency** | **Yes** (Homes From \`$345\`, Condos From \`$295\`, Pre-Drywall From \`$275\`, New Construction From \`$400\`) | **${transparentCount} / ${normalizedCompetitors.length}** show any prices | Eliminates 3:00 AM buyer friction |
+| **Upfront Starting Price Transparency** | **Yes** (Homes From \`$345\`, Condos From \`$295\`, Pre-Drywall From \`$275\`, New Construction From \`$345\`) | **${transparentCount} / ${normalizedCompetitors.length}** show any prices | Eliminates 3:00 AM buyer friction |
 | **2 Certified Inspectors on Every Home** | **100% Standard** (Led by CMI \`#MICB-1082\`) | **${twoInspectorCount} / ${normalizedCompetitors.length}** | Double verification, zero solo fatigue |
 | **Free Thermal + Free 4K Drone Roof** | **Included at \`$0\` Extra Charge** | Upsold or excluded at most rivals | Immediate \`$250–$350\` client value gap |
 | **Warranty & Guarantee Protection** | **\`$35,000\` Combined (\`$0\` Deductible)** | \`$0\` (disclaimed) to \`$10,000\` cap | **3.5x** corporate franchise protection |

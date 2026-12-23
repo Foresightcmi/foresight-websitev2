@@ -68,7 +68,7 @@ export function buildPastAgentDealEmail(match = {}, { fromEmail = 'inspect@fores
   const body = [
     `Hi ${first},`,
     `Thank you again for working with our team on ${historyNote}. ${intro}`,
-    'Our Two Certified Master Inspectors cover Metro Atlanta with active SUPRA eKEY access, so no agent trip is needed to unlock the home. Single-Family Homes start From $345 (Condos From $295, 11-Month Warranty From $345, Pre-Drywall From $275, Final New Construction From $400) with same-day digital reports and $35,000 in combined protection.',
+    'Our Two Certified Master Inspectors cover Metro Atlanta with active SUPRA eKEY access, so no agent trip is needed to unlock the home. Single-Family Homes start From $345 (Condos From $295, 11-Month Warranty From $345, Pre-Drywall From $275, Final New Construction From $345) with same-day digital reports and $35,000 in combined protection.',
     `Book online in 60 seconds with the property address pre-loaded: ${quoteUrl}`,
     'No phone call needed. Reply here or text my desk at (678) 480-2110 anytime.',
     'Warm regards,',

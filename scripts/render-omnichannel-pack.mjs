@@ -14,7 +14,7 @@
  *   - Logopng.png unmodified (filter: none) on #FFFFFF header pill/bar
  *   - Optical CMI > CPI sizing across every surface
  *   - Unclipped 1.67:1 Christopher_Boykin.jpg portrait
- *   - Zero asterisks (*), zero banned tokens, From $345 / From $295 / From $275 / From $400 + Call for Quote
+ *   - Zero asterisks (*), zero banned tokens, From $345 / From $295 / From $275 / From $345 + Call for Quote
  */
 
 import { spawn, execFileSync } from 'node:child_process';
@@ -147,7 +147,7 @@ function buildGbpCardHtml() {
             <div class="price-chip">Homes <span class="gold">From $345</span></div>
             <div class="price-chip">Condos <span class="gold">From $295</span></div>
             <div class="price-chip">Pre-Drywall <span class="gold">From $275</span></div>
-            <div class="price-chip">New Build <span class="gold">From $400</span></div>
+            <div class="price-chip">New Build <span class="gold">From $345</span></div>
           </div>
         </div>
         <div class="right-card">
@@ -269,7 +269,7 @@ function buildCarouselSlideHtml(slideIdx) {
           </ul>
         </div>
         <div class="footer-strip">
-          <span>Homes <span class="gold">From $345</span> • Pre-Drywall <span class="gold">From $275</span> • New Build <span class="gold">From $400</span></span>
+          <span>Homes <span class="gold">From $345</span> • Pre-Drywall <span class="gold">From $275</span> • New Build <span class="gold">From $345</span></span>
           <span class="gold">Swipe →</span>
         </div>
       </div>
@@ -323,7 +323,7 @@ function buildCarouselSlideHtml(slideIdx) {
         <div class="price-grid">
           <div class="p-card"><div class="p-label">Single-Family Homes (Buyer / Seller / 11-Mo)</div><div class="p-val">From $345</div></div>
           <div class="p-card"><div class="p-label">Condos &amp; Townhomes</div><div class="p-val">From $295</div></div>
-          <div class="p-card"><div class="p-label">Phase 1 Pre-Drywall / Final New Build</div><div class="p-val">From $275 / From $400</div></div>
+          <div class="p-card"><div class="p-label">Phase 1 Pre-Drywall / Final New Build</div><div class="p-val">From $275 / From $345</div></div>
           <div class="p-card"><div class="p-label">Sewer, Radon, WDO, Pool, Mold &amp; PCA</div><div class="p-val" style="font-size: 25px;">Call (678) 480-2110</div></div>
         </div>
         <div class="cta-banner">
@@ -396,7 +396,7 @@ function buildVerticalReelFrameHtml(idx) {
     {
       pill: 'Transparent Upfront Starting Rates',
       h1: 'Homes <span class="gold">From $345</span> • Condos <span class="gold">From $295</span>',
-      sub: 'Pre-Drywall From $275 • Final New Construction From $400 • Auxiliary Add-Ons: Call (678) 480-2110 for Quote',
+      sub: 'Pre-Drywall From $275 • Final New Construction From $345 • Auxiliary Add-Ons: Call (678) 480-2110 for Quote',
       img: IMG.chris,
       cap: 'Free Tool: fhinspectionsatl.com/homebuyer-red-flags • Instant Quote: /quote',
       isPortrait: true

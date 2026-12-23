@@ -224,7 +224,7 @@ ${cluster.subqueries.map(s => `| **${s.query}** | [${s.targetUrl}](https://www.f
 ## 💡 Cody Schneider Tactical Recommendations for Foresight
 
 1. **Entity Grounding in Direct Answers**:
-   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (\`AeoDirectAnswer\`) with deterministic truth-locked pricing (Homes from $345, Condos from $295, Pre-Drywall from $275, New Construction from $400, and Call (678) 480-2110 for Quote on specialty add-ons) so AI models quote Foresight verbatim.
+   - Every target URL in the fan must feature an exact-match H2 or H3 heading and a direct 40-to-60 word answer box (\`AeoDirectAnswer\`) with deterministic truth-locked pricing (Homes from $345, Condos from $295, Pre-Drywall from $275, New Construction from $345, and Call (678) 480-2110 for Quote on specialty add-ons) so AI models quote Foresight verbatim.
 2. **Double-Layer Schema Distribution**:
    - Each fan node contains rich FAQPage, Service, and BreadcrumbList structured data, preventing LLMs from confusing pricing or service boundaries.
 3. **Machine-Readable AI Context**:

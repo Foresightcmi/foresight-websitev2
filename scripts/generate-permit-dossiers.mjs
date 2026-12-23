@@ -571,7 +571,7 @@ function generateBrandDossierHtml(lead) {
             <div class="card-badge">Phase 2: Final Walkthrough</div>
             <div class="card-title">Pre-Closing Final Inspection</div>
             <div class="card-dates">Typical window (estimate): <strong>${finalStart} – ${finalEnd}</strong></div>
-            <div class="card-price">From $400 Base</div>
+            <div class="card-price">From $345 Base</div>
             <p style="font-size: 0.85rem; color: var(--color-gray); margin-top: 0.5rem;">
               Comprehensive operational test of HVAC, appliances, electrical panels, plumbing fixtures, roof, and crawlspace/basement before signing final closing documents.
             </p>
@@ -648,7 +648,7 @@ function generateBrandDossierHtml(lead) {
       <div>
         <h3>Inspection Services</h3>
         <ul>
-          <li><a href="https://www.fhinspectionsatl.com/services/new-construction-inspection">New Construction Final (From $400)</a></li>
+          <li><a href="https://www.fhinspectionsatl.com/services/new-construction-inspection">New Construction Final (From $345)</a></li>
           <li><a href="https://www.fhinspectionsatl.com/services/new-construction-inspection">Pre-Drywall Rough-In (From $275)</a></li>
           <li><a href="https://www.fhinspectionsatl.com/services/11-month-warranty-inspection">11-Month Warranty (From $345)</a></li>
           <li><a href="https://www.fhinspectionsatl.com/services/buyer-inspection">Buyer Home Inspection (From $345)</a></li>

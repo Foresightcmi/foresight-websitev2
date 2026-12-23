@@ -155,7 +155,7 @@ async function fetchDeKalbPermits() {
         acaLink: `https://aca-prod.accela.com/DEKALB/Cap/GlobalSearchResults.aspx?QueryText=${a.applicationNumber || a.id}`,
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.locationLine1 || 'DeKalb County, GA')}`,
         inspectionOpportunity: 'Pre-Drywall Inspection + 11-Month Builder Warranty + DeKalb Low-Flow Certificate',
-        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345 | Low-Flow: Call (678) 480-2110 for Quote',
+        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $345 | 11-Month From $345 | Low-Flow: Call (678) 480-2110 for Quote',
         harvestedAt: getNowIso()
       };
     });
@@ -466,7 +466,7 @@ async function fetchCobbPermits() {
         acaLink: `https://cobbca.cobbcounty.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=${encodeURIComponent(a.PermitNo)}`,
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}`,
         inspectionOpportunity: 'Pre-Drywall Framing Evaluation + Final + 11-Month Builder Warranty',
-        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345',
+        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $345 | 11-Month From $345',
         harvestedAt: getNowIso()
       };
     });
@@ -593,7 +593,7 @@ async function fetchSandySpringsPermits() {
         acaLink: 'https://build.sandyspringsga.gov/',
         streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddr)}`,
         inspectionOpportunity: 'Luxury Pre-Drywall Framing Evaluation + Final + 11-Month Warranty',
-        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $400 | 11-Month From $345',
+        estimatedInspectionFee: 'Pre-Drywall From $275 | Final From $345 | 11-Month From $345',
         harvestedAt: getNowIso()
       });
     }

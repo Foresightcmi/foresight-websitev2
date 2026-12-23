@@ -21,9 +21,9 @@ from pathlib import Path
 
 BASELINE = {
     "deployed_on": "2026-12-21",
-    "commit_sha": "ddf0563a",
+    "commit_sha": "dde366ea",
     "min_promote_date": "2027-01-04",
-    "baseline_sitemap_urls": 338,
+    "baseline_sitemap_urls": 297,
     "previous_sitemap_urls": 1291,
     "baseline_28d_clicks": 20,
     "baseline_28d_impressions": 55171,
@@ -116,6 +116,22 @@ def load_valid_cities(cities_path: Path) -> set[str]:
         if name:
             slugs.add(to_slug(name))
     return slugs
+
+
+def load_field_telemetry(telemetry_path: Path) -> dict[str, int]:
+    if not telemetry_path.exists():
+        return {}
+    data = json.loads(telemetry_path.read_text(encoding="utf-8"))
+    raw_counts = data.get("cityCounts") or {}
+    counts: dict[str, int] = {}
+    for city, val in raw_counts.items():
+        if val is None:
+            continue
+        try:
+            counts[to_slug(str(city))] = int(val)
+        except (TypeError, ValueError):
+            continue
+    return counts
 
 
 def load_governor_brief(brief_path: Path) -> dict:
@@ -269,7 +285,9 @@ def select_candidates(
     blocked_paths: set[str],
     blocked_cities: set[str],
     max_promote: int,
+    field_city_counts: dict[str, int] | None = None,
 ) -> list[dict]:
+    counts = field_city_counts or {}
     priority_a: list[dict] = []
     for path, st in per_url.items():
         m = SERVICE_CITY_RE.match(path)
@@ -293,11 +311,14 @@ def select_candidates(
                     "url": path,
                     "clicks": int(round(st["clicks"])),
                     "impressions": int(round(st["imps"])),
+                    "completed_reports": int(counts.get(city_slug, 0)),
                     "avg_pos": round(st["avg_pos"], 2),
                 }
             )
 
-    priority_a.sort(key=lambda r: (-r["clicks"], -r["impressions"], r["avg_pos"], r["url"]))
+    priority_a.sort(
+        key=lambda r: (-r["clicks"], -r["impressions"], -r["completed_reports"], r["avg_pos"], r["url"])
+    )
 
     selected: list[dict] = []
     chosen_cities: set[str] = set()
@@ -317,6 +338,38 @@ def select_candidates(
         selected.append(cand)
 
     if len(selected) < max_promote:
+        priority_a2: list[dict] = []
+        for city_slug in sorted(valid_cities):
+            if city_slug in core_cities or city_slug in chosen_cities or city_slug in blocked_cities:
+                continue
+            completed = int(counts.get(city_slug, 0))
+            if completed < 10:
+                continue
+            buyer_st = per_url.get(f"/services/buyer-inspection/{city_slug}", {"clicks": 0.0, "imps": 0.0, "avg_pos": 999.0})
+            guide_st = per_url.get(f"/service-areas/{city_slug}", {"clicks": 0.0, "imps": 0.0, "avg_pos": 999.0})
+            combined_imps = buyer_st["imps"] + guide_st["imps"]
+            priority_a2.append(
+                {
+                    "tier": "A2_FIELD_PROVEN_CITY",
+                    "target": "CORE_METRO_CITIES",
+                    "value": city_slug,
+                    "url": f"/services/buyer-inspection/{city_slug}",
+                    "clicks": int(round(buyer_st["clicks"] + guide_st["clicks"])),
+                    "impressions": int(round(combined_imps)),
+                    "completed_reports": completed,
+                    "avg_pos": round(buyer_st["avg_pos"] if buyer_st["imps"] > 0 else guide_st["avg_pos"], 2),
+                }
+            )
+        priority_a2.sort(
+            key=lambda r: (-r["completed_reports"], -r["clicks"], -r["impressions"], r["avg_pos"], r["value"])
+        )
+        for cand in priority_a2:
+            if len(selected) >= max_promote:
+                break
+            chosen_cities.add(cand["value"])
+            selected.append(cand)
+
+    if len(selected) < max_promote:
         priority_b: list[dict] = []
         for city_slug in sorted(valid_cities):
             if city_slug in core_cities or city_slug in chosen_cities or city_slug in blocked_cities:
@@ -334,10 +387,13 @@ def select_candidates(
                     "url": f"/services/buyer-inspection/{city_slug}",
                     "clicks": int(round(buyer_st["clicks"] + guide_st["clicks"])),
                     "impressions": int(round(combined_imps)),
+                    "completed_reports": int(counts.get(city_slug, 0)),
                     "avg_pos": round(buyer_st["avg_pos"] if buyer_st["imps"] > 0 else guide_st["avg_pos"], 2),
                 }
             )
-        priority_b.sort(key=lambda r: (-r["clicks"], -r["impressions"], r["avg_pos"], r["value"]))
+        priority_b.sort(
+            key=lambda r: (-r["completed_reports"], -r["clicks"], -r["impressions"], r["avg_pos"], r["value"])
+        )
         for cand in priority_b:
             if len(selected) >= max_promote:
                 break
@@ -384,6 +440,7 @@ def main() -> int:
     db_path = root / ".analytics" / "traffic_intel.sqlite"
     brief_path = root / ".analytics" / "governor_brief.json"
     cities_path = root / "data" / "cities.json"
+    telemetry_path = root / "data" / "local-field-telemetry.json"
     report_path = root / "data" / "pseo-tier-check-latest.json"
 
     policy_text = policy_path.read_text(encoding="utf-8")
@@ -393,6 +450,7 @@ def main() -> int:
     protected_paths_set = set(protected_paths_list)
 
     valid_cities = load_valid_cities(cities_path)
+    field_city_counts = load_field_telemetry(telemetry_path)
     brief = load_governor_brief(brief_path)
     core_update_gate = brief.get("core_update_gate") or {}
     blocked_paths, blocked_cities, cannibal_count, mismatch_count = collect_blocked_paths_and_cities(brief)
@@ -452,6 +510,7 @@ def main() -> int:
                 blocked_paths=blocked_paths,
                 blocked_cities=blocked_cities,
                 max_promote=BASELINE["max_promotions_per_run"],
+                field_city_counts=field_city_counts,
             )
             if not candidates:
                 decision = "HOLD_NO_CANDIDATES"
@@ -491,6 +550,7 @@ def main() -> int:
             "core_metro_cities": len(core_cities_set),
             "protected_service_city_paths": len(protected_paths_set),
             "valid_cities_total": len(valid_cities),
+            "field_telemetry_cities": len(field_city_counts),
         },
         "core_update_gate": {
             "edit_mode": core_update_gate.get("edit_mode"),

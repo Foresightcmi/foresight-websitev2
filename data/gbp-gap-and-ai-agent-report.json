@@ -1,7 +1,7 @@
 {
-  "analyzedAt": "2026-11-21T10:35:27.658Z",
+  "analyzedAt": "2026-12-23T03:05:42.421Z",
   "source_url": "https://www.fhinspectionsatl.com",
-  "retrieved_on": "2026-11-21",
+  "retrieved_on": "2026-12-23",
   "storeCode": "264545",
   "primaryCategoryLocked": "Home inspector",
   "recommendedSecondaryCategories": [
@@ -19,8 +19,8 @@
     {
       "slug": "radon-testing",
       "serviceName": "Radon Gas Testing",
-      "priceDisplay": "Call for Quote",
-      "gbpPasteReadyDescription": "Radon Gas Testing across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (Call for Quote). Calibrated infrared thermal imaging and same-day interactive digital report included.",
+      "priceDisplay": "From $175 (Call to Confirm Distance)",
+      "gbpPasteReadyDescription": "Radon Gas Testing across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (From $175 (Call to Confirm Distance)). Calibrated infrared thermal imaging and same-day interactive digital report included.",
       "landingUrl": "https://www.fhinspectionsatl.com/services/radon-testing"
     },
     {
@@ -40,8 +40,8 @@
     {
       "slug": "new-construction-inspection",
       "serviceName": "New Construction Inspection",
-      "priceDisplay": "From $400",
-      "gbpPasteReadyDescription": "New Construction Inspection across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (From $400). Calibrated infrared thermal imaging and same-day interactive digital report included.",
+      "priceDisplay": "From $345",
+      "gbpPasteReadyDescription": "New Construction Inspection across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (From $345). Calibrated infrared thermal imaging and same-day interactive digital report included.",
       "landingUrl": "https://www.fhinspectionsatl.com/services/new-construction-inspection"
     },
     {
@@ -89,8 +89,8 @@
     {
       "slug": "mold-testing",
       "serviceName": "Mold & Air Quality Inspection",
-      "priceDisplay": "Call for Quote",
-      "gbpPasteReadyDescription": "Mold & Air Quality Inspection across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (Call for Quote). Calibrated infrared thermal imaging and same-day interactive digital report included.",
+      "priceDisplay": "From $295 ($395 standalone)",
+      "gbpPasteReadyDescription": "Mold & Air Quality Inspection across Metro Atlanta by two certified inspectors led by Christopher Boykin, CMI (From $295 ($395 standalone)). Calibrated infrared thermal imaging and same-day interactive digital report included.",
       "landingUrl": "https://www.fhinspectionsatl.com/services/mold-testing"
     }
   ],

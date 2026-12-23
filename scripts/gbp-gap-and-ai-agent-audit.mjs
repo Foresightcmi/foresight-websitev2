@@ -29,7 +29,9 @@ export function runGbpGapAndAiAgentAudit() {
     'pre-listing-inspection': `From ${truth.pricing.preListing}`,
     '11-month-warranty-inspection': `From ${truth.pricing.elevenMonthWarranty}`,
     'pre-drywall-inspection': `From ${truth.pricing.preDrywall}`,
-    'new-construction-inspection': `From ${truth.pricing.newConstruction}`
+    'new-construction-inspection': `From ${truth.pricing.newConstruction}`,
+    'mold-testing': 'From $295 ($395 standalone)',
+    'radon-testing': truth.pricing.radon
   };
 
   const gbpServiceCards = services.map((s) => {

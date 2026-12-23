@@ -89,7 +89,7 @@ export default [
     faqs: [
       ['Do you inspect boat docks on Lake Lanier?', 'Our home inspection covers the house and its systems. Docks on Lanier fall under U.S. Army Corps of Engineers permits, so ask the seller for the dock permit and consider a marine contractor review.'],
       ['How much is a Cumming home inspection?', 'Single-family homes start From $345, scaled by size. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75.'],
-      ['Do you inspect new Forsyth County construction?', 'Yes. Pre-Drywall from $275 and New Construction from $400. Forsyth keeps building, and these inspections catch problems while the builder is still on the hook.'],
+      ['Do you inspect new Forsyth County construction?', 'Yes. Pre-Drywall from $275 and New Construction from $345. Forsyth keeps building, and these inspections catch problems while the builder is still on the hook.'],
       ['Should I test for radon in a Forsyth basement?', 'Yes, testing is the only way to know. Our 48-hour continuous monitors give hourly readings. Call (678) 480-2110 for Quote.'],
     ],
   },
@@ -133,7 +133,7 @@ export default [
     ],
     services: ['buyer-inspection', 'new-construction-inspection', '11-month-warranty-inspection', 'termite-inspection'],
     faqs: [
-      ['Do you inspect new homes in Tributary?', 'Yes. Pre-Drywall inspections start From $275, and New Construction finals start From $400. If you closed recently, an 11-Month Builder Warranty inspection starts From $345.'],
+      ['Do you inspect new homes in Tributary?', 'Yes. Pre-Drywall inspections start From $275, and New Construction finals start From $345. If you closed recently, an 11-Month Builder Warranty inspection starts From $345.'],
       ['How much is an inspection in Chapel Hills?', 'Single-family homes start From $345 and scale with square footage. An unfinished basement adds $75.'],
       ['What should I expect on a 25-year-old Douglasville home?', 'Most original systems are near replacement age by now: roof, HVAC, water heater, and windows. The inspection shows which ones are original and which have been updated.'],
       ['Do you coordinate termite letters?', 'Yes. We check for signs of termites on every inspection and coordinate Official Georgia WDO letters. Call (678) 480-2110 for Quote.'],
@@ -249,7 +249,7 @@ export default [
     services: ['buyer-inspection', 'new-construction-inspection', 'pre-drywall-inspection', 'pool-inspection'],
     faqs: [
       ['Do you inspect homes in Chateau Elan?', 'Yes. We inspect homes throughout Chateau Elan and the rest of Barrow County, including Winder, Statham, and Auburn.'],
-      ['Do you inspect new construction in Barrow County?', 'Yes. Pre-Drywall from $275 and New Construction from $400. Both help you catch builder mistakes while they are still easy to fix.'],
+      ['Do you inspect new construction in Barrow County?', 'Yes. Pre-Drywall from $275 and New Construction from $345. Both help you catch builder mistakes while they are still easy to fix.'],
       ['How much is a Winder home inspection?', 'Single-family homes start From $345. An unfinished basement or crawlspace adds $75.'],
       ['Can you inspect my pool?', 'Yes. We check pumps, filters, heaters, bonding, and barriers. Call (678) 480-2110 for Quote.'],
     ],

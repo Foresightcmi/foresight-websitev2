@@ -1058,7 +1058,7 @@ const htmlContent = `<!DOCTYPE html>
         const buyerBody = 'Hi ' + f.first + ', here is our 1-click due diligence quote link and $35,000 warranty info for your buyers at ' + f.address + ': https://www.fhinspectionsatl.com/quote?prop=' + encodeURIComponent(f.address) + ' . Includes our 2-inspector team, same-day report' + (isDeKalb ? ', official DeKalb Low-Flow Certificate (Call (678) 480-2110 for Quote),' : '') + ' and free utility setup concierge. Feel free to pass this along to your buyers so they can lock in their inspection date.';
         const buyerLink = 'sms:+1' + f.clean_phone + '?&body=' + encodeURIComponent(buyerBody);
 
-        const preDrywallBody = 'Hi ' + f.first + ', Chris Boykin with Foresight Home Inspections here. Quick heads-up for your new-build buyers in ' + f.city + ': our 2-Inspector Pre-Drywall Framing Inspection starts at $275 ($275 up to 2,499 sq ft, $300 for 2,500+ sq ft), plus Final New Construction (From $400) and 11-Month Warranty (From $345). Info & scheduling: https://www.fhinspectionsatl.com/services/pre-drywall-inspection or (678) 480-2110.';
+        const preDrywallBody = 'Hi ' + f.first + ', Chris Boykin with Foresight Home Inspections here. Quick heads-up for your new-build buyers in ' + f.city + ': our 2-Inspector Pre-Drywall Framing Inspection starts at $275 ($275 up to 2,499 sq ft, $300 for 2,500+ sq ft), plus Final New Construction (From $345) and 11-Month Warranty (From $345). Info & scheduling: https://www.fhinspectionsatl.com/services/pre-drywall-inspection or (678) 480-2110.';
         const preDrywallLink = 'sms:+1' + f.clean_phone + '?&body=' + encodeURIComponent(preDrywallBody);
 
         const roleBadge = isBuyerAgent

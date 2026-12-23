@@ -81,7 +81,7 @@ const sampleMail = buildConversationalRealtorEmail({
   is_new_construction: true, video_title: 'NEVER Buy a New Construction Home in Georgia'
 });
 assert.ok(sampleMail.text.includes('NEVER Buy a New Construction Home in Georgia'), 'Video Realtor template must reference video_title');
-assert.ok(/from \$275/i.test(sampleMail.html) && /from \$400/i.test(sampleMail.html), 'Template must display From $275 / From $400');
+assert.ok(/from \$275/i.test(sampleMail.html) && /from \$345/i.test(sampleMail.html), 'Template must display From $275 / From $345');
 assert.ok(sampleMail.html.includes('height="78"') && sampleMail.html.includes('height="70"'), 'Template must enforce CMI 78px > CPI 70px');
 
 const prData = JSON.parse(fs.readFileSync(path.join(WEB_ROOT, 'data', 'pr-pitches-ready.json'), 'utf8'));
