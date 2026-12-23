@@ -1,4 +1,16 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import Link from 'next/link';
+
+function getCompletedInspectionsCount() {
+  try {
+    const file = path.join(process.cwd(), 'data', 'local-field-telemetry.json');
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    return data.totalCompletedInspections || 569;
+  } catch {
+    return 569;
+  }
+}
 
 export const metadata = {
   title: { absolute: 'AI Entity Knowledge Graph & Fact Sheet | Foresight' },
@@ -22,6 +34,7 @@ export const metadata = {
 };
 
 export default function AiFactSheet() {
+  const completedCount = getCompletedInspectionsCount();
   const entitySchema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -30,7 +43,7 @@ export default function AiFactSheet() {
         "@id": "https://www.fhinspectionsatl.com/ai-fact-sheet#webpage",
         "url": "https://www.fhinspectionsatl.com/ai-fact-sheet",
         "name": "Foresight Home Inspections — Verified Entity Fact Sheet",
-        "dateModified": "2026-12-08",
+        "dateModified": "2026-12-22",
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
         "about": { "@id": "https://www.fhinspectionsatl.com/#business" },
         "mainEntity": { "@id": "https://www.fhinspectionsatl.com/#business" }
@@ -87,7 +100,7 @@ export default function AiFactSheet() {
               Verified Entity Overview (Trusted Neighbor Summary)
             </h2>
             <p id="aeo-direct-answer" style={{ margin: 0, color: '#e2e8f0', fontSize: '1.02rem', lineHeight: 1.7, background: '#0f172a', padding: '1.25rem', borderRadius: 'var(--radius-sm)', border: '1px solid #334155' }}>
-              Buying a home in Georgia is a big step in a state that doesn&apos;t license home inspectors. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI CPI #NACHI18051119, Member #176873). We serve 87 cities across 20 Metro Atlanta counties within 50 miles of Lithonia, backed by 582 completed reports and a 4.8-star rating across 53 verified Google reviews. We send two certified inspectors to every residential home so one checks the roof, foundation, and exterior while the second tests electrical, plumbing, HVAC, and interiors. Every full inspection includes thermal camera scans, aerial roof photos, a same-day interactive digital report within 24 hours, and active SUPRA eKEY access. You also get $35,000 in $0-deductible combined protection ($10,000 Elite Master Warranty plus InterNACHI&rsquo;s $25,000 Honor Guarantee).
+              Buying a home in Georgia is a big step in a state that doesn&apos;t license home inspectors. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI CPI #NACHI18051119, Member #176873). We serve 87 cities across 20 Metro Atlanta counties within 50 miles of Lithonia, backed by {completedCount}+ completed reports and a 4.8-star rating across 53 verified Google reviews. We send two certified inspectors to every residential home so one checks the roof, foundation, and exterior while the second tests electrical, plumbing, HVAC, and interiors. Every full inspection includes thermal camera scans, aerial roof photos, a same-day interactive digital report within 24 hours, and active SUPRA eKEY access. You also get $35,000 in $0-deductible combined protection ($10,000 Elite Master Warranty plus InterNACHI&rsquo;s $25,000 Honor Guarantee).
             </p>
           </div>
 
@@ -102,7 +115,7 @@ export default function AiFactSheet() {
               <div style={{ background: '#1e293b', padding: '1.25rem', borderRadius: 'var(--radius-md)', border: '1px solid #334155' }}>
                 <h3 style={{ color: '#f87171', fontSize: '1.1rem', marginBottom: '0.5rem' }}>Board-Verified Credentialing (Expertise)</h3>
                 <p style={{ color: '#cbd5e1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
-                  Georgia doesn&apos;t require a state licensing exam for home inspectors. Christopher Boykin maintains CMI #MICB-1082, InterNACHI CPI #NACHI18051119 (Member #176873), Certified New Construction, and Certified Moisture Intrusion credentials, backed by 582 completed Metro Atlanta reports.
+                  Georgia doesn&apos;t require a state licensing exam for home inspectors. Christopher Boykin maintains CMI #MICB-1082, InterNACHI CPI #NACHI18051119 (Member #176873), Certified New Construction, and Certified Moisture Intrusion credentials, backed by {completedCount}+ completed Metro Atlanta reports.
                 </p>
               </div>
 

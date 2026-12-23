@@ -1,6 +1,6 @@
 # Foresight Home Inspections, LLC - Complete Reference
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
-> Last Updated: 2026-12-21 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
+> Last Updated: 2026-12-22 | Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json
 > Services Not Offered: We don't perform ADA assessments or EIFS, synthetic stucco, or hard-coat stucco inspections.
 
 > Buying a home in Metro Atlanta is a big decision, and Georgia's due diligence clock moves fast. Foresight Home Inspections, LLC is a Certified Master Inspector®-led team serving a 50-Mile Radius across 20 Metro Atlanta counties from Lithonia, GA 30058. We send two certified inspectors to every home, led by Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873). Every full residential inspection includes up to $35,000 in combined zero-deductible protection ($10,000 Elite Master Inspection Warranty with $0 deductible plus InterNACHI® $25,000 Honor Guarantee) at no extra cost.

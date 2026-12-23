@@ -7,6 +7,7 @@ import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
 import NeighborhoodBuyerBriefShare from '../../components/NeighborhoodBuyerBriefShare';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
 import { buildCityHousingProfile } from '../../../lib/pseoLocalSynthesis';
+import { shouldIndexNeighborhood } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -78,6 +79,9 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: canonicalUrl,
     },
+    robots: shouldIndexNeighborhood(hood.slug)
+      ? { index: true, follow: true }
+      : { index: false, follow: true },
   };
 }
 
@@ -99,7 +103,10 @@ export default async function NeighborhoodPage({ params }) {
     c => c.slug === countySlug || String(c.county || '').toLowerCase() === String(hood.county || '').toLowerCase()
   )?.wikidataUri || null;
 
-  const otherNeighborhoods = neighborhoods.filter(n => n.slug !== hood.slug);
+  const isCurrentIndexable = shouldIndexNeighborhood(hood.slug);
+  const otherNeighborhoods = neighborhoods.filter(n =>
+    n.slug !== hood.slug && (!isCurrentIndexable || shouldIndexNeighborhood(n.slug))
+  );
   const sameCounty = otherNeighborhoods.filter(n => n.county === hood.county);
   const otherCounties = otherNeighborhoods.filter(n => n.county !== hood.county);
   const currentIdx = neighborhoods.findIndex(n => n.slug === hood.slug);
@@ -295,7 +302,7 @@ export default async function NeighborhoodPage({ params }) {
           </h1>
 
           <p style={{ color: '#F1F5F9', maxWidth: '780px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, aerials, and $35K combined warranty protection. From $345 ($295 condos).
+            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, 4K aerial roof photos, and $35K combined warranty protection. From $345 ($295 condos).
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>

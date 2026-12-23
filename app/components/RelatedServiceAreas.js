@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
+import { shouldIndexServiceCity, shouldIndexCityGuide } from '../../lib/pseoIndexPolicy';
 
 // GSC Leak Hunter Priority Strike-Zone Cities (Positions 3.5–18.2 with Highest Impressions)
 const LEAK_HUNTER_PRIORITY_SLUGS = [
@@ -53,7 +54,10 @@ export default function RelatedServiceAreas({ currentCitySlug, serviceSlug }) {
     return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
   };
 
-  const filteredCities = cities.filter((c) => toSlug(c['City Name']) !== currentCitySlug);
+  const filteredCities = cities.filter((c) => {
+    const s = toSlug(c['City Name']);
+    return s !== currentCitySlug && shouldIndexCityGuide(s);
+  });
 
   // 1. Deterministic Geographic + County Nearest-Neighbor Mesh (10 closest neighbors so all 87 cities receive inbound equity)
   const nearestNeighbors = [...filteredCities]
@@ -107,7 +111,11 @@ export default function RelatedServiceAreas({ currentCitySlug, serviceSlug }) {
         }}>
           {selectedCities.map((city) => {
             const slug = toSlug(city['City Name']);
-            const href = serviceSlug ? `/services/${serviceSlug}/${slug}` : `/service-areas/${slug}`;
+            const href = serviceSlug && shouldIndexServiceCity(serviceSlug, slug)
+              ? `/services/${serviceSlug}/${slug}`
+              : serviceSlug && shouldIndexServiceCity('buyer-inspection', slug)
+                ? `/services/buyer-inspection/${slug}`
+                : `/service-areas/${slug}`;
             return (
               <Link
                 key={slug}

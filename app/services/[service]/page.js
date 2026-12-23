@@ -5,6 +5,9 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import StrComplianceChecklist from '../components/StrComplianceChecklist';
+import PractitionerProofCard from '../../components/PractitionerProofCard';
+import ServiceVideoEmbed from '../../components/ServiceVideoEmbed';
+import { getVideoForServiceSlug } from '../../../lib/serviceVideos';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -376,6 +379,91 @@ export default async function ServiceHubPage({ params }) {
         a: `Call (678) 480-2110 or book online to bundle ${serviceData.name.toLowerCase()} (${serviceData.price === 'Call for Quote' ? 'Call for Quote' : serviceData.price}) with a sewer camera scope, 48-hour radon test, mold air sampling, or WDO termite check. We coordinate it in one visit and send your interactive digital report within 24 hours.`
       };
 
+  const SCENARIO_FAQS_BY_SERVICE = {
+    'buyer-inspection': [
+      {
+        q: 'I have a 5-day Georgia due diligence window on a 1985 Metro Atlanta home with a crawlspace. What will it cost and what big defects should we watch for?',
+        a: 'A single-family home inspection starts From $345 (scaling by square footage up to $895 at 6,000 sq ft) plus $75 for an unfinished crawlspace; add $75 if the home is 50+ years old. For mid-1980s homes, we look closely at gray polybutylene water lines, damp crawlspace joists, aging HVAC units, and roof flashing. Those items often drive $1,250 to $14,200+ in Georgia Repair Amendment credits when caught before your deadline. Calculate your exact fee at /quote or preview trade ranges in our Repair Credit Calculator.'
+      },
+      {
+        q: 'Should I add sewer scope, radon, or mold testing during my initial buyer inspection visit?',
+        a: 'Yes, if your due diligence period is short. Bundling keeps everything on one schedule before day five closes. Mold and indoor air testing is $295 bundled ($395 standalone; +$75 per extra sample). Continuous 48-hour radon starts From $175 locally (call to confirm distance). Call (678) 480-2110 to quote sewer scope, Official Georgia Termite/WDO, or pool and spa checks at the same time.'
+      },
+    ],
+    'new-construction-inspection': [
+      {
+        q: 'If my new build already passed county code checks, why pay for both Pre-Drywall and Final inspections before closing?',
+        a: 'County inspectors usually spend 10 to 15 minutes checking minimum safety codes, not attic insulation voids, crooked framing, missing kickout flashing, or unbalanced HVAC airflow. Phase 1 Pre-Drywall starts From $275 while walls are open, and Final New Construction starts From $345 on our Single-Family schedule. Catching a reversed duct, loose roof flashing, or drainage defect early gives your builder time to fix it on their dime before you sign.'
+      },
+      {
+        q: 'When do I book Final New Construction vs. an 11-Month Builder Warranty inspection?',
+        a: 'Schedule Final New Construction (From $345) three to five days before your builder walkthrough so you carry a photo-backed punch list into closing. Then book an 11-Month Warranty inspection (From $345) about 30 days before your first closing anniversary to catch year-one lumber shrinkage, nail pops, settlement cracks, and roof wear before the builder warranty ends.'
+      },
+    ],
+    'pre-drywall-inspection': [
+      {
+        q: 'How far ahead should I book a Phase 1 Pre-Drywall inspection in Metro Atlanta, and what happens if drywall goes up early?',
+        a: 'Book as soon as your builder sets rough framing, electrical, plumbing, and HVAC dates, ideally 48 to 72 hours before insulation starts. Pre-Drywall runs $275 up to 2,500 sq ft, $325 for 2,501 to 4,000 sq ft, $375 for 4,001 to 5,500 sq ft, and custom from $425 above. You get your open-wall punch list the same day so trades can fix notched studs, missing nail plates, or plumbing slope before sheetrock seals them.'
+      },
+      {
+        q: 'Can Foresight inspect window flashing and exterior house-wrap during the Pre-Drywall phase?',
+        a: 'Yes, before siding or brick hides the wall system. We check visible house-wrap seam tape, window sill pans, ledger board flashing, hurricane ties, and chase fireblocking alongside rough electrical and plumbing runs.'
+      },
+    ],
+    '11-month-warranty-inspection': [
+      {
+        q: 'My builder wants to send their own representative for a year-one walkthrough. How does an independent 11-month inspection differ?',
+        a: 'A builder walkthrough usually covers quick cosmetic caulk and drywall touch-ups inside the living space. Our independent two-inspector visit (From $345 for homes, From $295 for condos) climbs into the attic, scans the roof with 4K aerial views, checks crawlspaces or slabs for moisture, and runs calibrated thermal imaging. That catches roof, HVAC, and insulation defects before Day 365 cuts off your coverage.'
+      },
+      {
+        q: 'What if the builder pushes back on submitting a long repair list?',
+        a: 'Our interactive digital report formats every finding by trade with clear photos, thermal frames, and plain explanations so you can submit items directly into national or custom builder warranty portals with timestamped documentation.'
+      },
+    ],
+    'sewer-scope-inspection': [
+      {
+        q: 'I am buying a 1970s Decatur or East Metro home with big trees in the yard. Why does a sewer camera matter before closing?',
+        a: 'Homes built before 1990 often use clay tile or cast-iron main lines that crack, rust, or collect tree roots over decades. Repairing a collapsed line under a driveway or mature yard often runs $5,000 to $15,000+, and standard home insurance rarely covers it. Calling (678) 480-2110 to run a 200-foot HD fiber-optic camera before due diligence closes lets you negotiate repairs or credits before you own the pipe.'
+      },
+      {
+        q: 'What affects the quote for a sewer scope inspection in Georgia?',
+        a: 'Sewer scope pricing is quoted by phone because it is partner-performed and depends on cleanout access. Homes with an accessible exterior 4-inch cleanout are fastest; houses without one may require pulling a toilet or plumbing trap, which changes the final fee.'
+      },
+    ],
+    'radon-testing': [
+      {
+        q: 'My house in Cobb, DeKalb, Fulton, or Gwinnett sits on a slab with no basement. Can it still test high for radon?',
+        a: 'Yes. North Georgia granite soil sits across EPA Zone 1 and Zone 2 pockets, and radon enters through slab expansion joints, plumbing penetrations, and vented crawlspaces too. Continuous 48-hour electronic monitoring starts From $175 locally (call (678) 480-2110 to confirm distance; outer-ring properties are contracted out). If results hit 4.0 pCi/L or higher, active mitigation usually costs $1,200 to $1,800, which buyers regularly request as a seller credit.'
+      },
+      {
+        q: 'Do doors and windows need to stay closed during the 48-hour radon test?',
+        a: 'Yes. EPA rules call for closed-house conditions for 12 hours before setup and throughout the 48-hour recording window, with normal entry and exit allowed. Our monitor logs hourly pCi/L, humidity, pressure, and movement so you have reliable readings before your contingency deadline.'
+      },
+    ],
+    'mold-testing': [
+      {
+        q: 'Should I test for mold if a home only smells slightly musty in the crawlspace or basement?',
+        a: 'A musty smell usually points to high moisture, wood rot, or hidden leaks rather than something an air freshener fixes. Bundling mold and indoor air testing with a full home inspection is $295 ($395 standalone; +$75 per extra sample). We collect 1 outdoor control and 2 indoor spore-trap cassettes, pair them with thermal moisture scanning to locate the leak source, and return independent accredited lab counts in 24 to 48 hours.'
+      },
+      {
+        q: 'What happens if lab spore counts come back elevated during Georgia due diligence?',
+        a: 'You receive a written spore comparison showing indoor versus outdoor levels along with the moisture source we found. That gives your agent factual lab results to request targeted remediation and moisture correction before closing. Qualifying full residential inspections also include up to $2,250 in mold remediation coverage under our $10,000 Elite Master Warranty.'
+      },
+    ],
+    'commercial-property-inspection': [
+      {
+        q: 'How do buyers use a Commercial Property Condition Assessment for SBA or bank financing in Metro Atlanta?',
+        a: 'Our two-inspector team checks low-slope TPO, EPDM, and modified-bitumen roofs by thermal aerial, 3-phase electrical distribution gear, rooftop HVAC units, plumbing risers, parking drainage, and masonry exteriors. You receive immediate safety items plus 1-to-5-year capital reserve cost tables within 24 to 48 hours to support underwriting and lease negotiations. Note that we don’t perform ADA assessments; call (678) 480-2110 for a property-specific quote.'
+      },
+      {
+        q: 'Which commercial building types do you inspect across the 20 Metro Atlanta counties?',
+        a: 'We inspect retail plazas, medical offices, flex warehouses, small multi-family buildings, and light industrial sites across Fulton, DeKalb, Gwinnett, Cobb, and surrounding counties. Call (678) 480-2110 with the square footage, roof type, and tenant count for an accurate quote.'
+      },
+    ],
+  };
+
+  const scenarioFaqs = SCENARIO_FAQS_BY_SERVICE[canonicalService] || [];
+
   const activeFaqs = [
     ...((pseoMatch?.faqs && pseoMatch.faqs.length > 0)
       ? pseoMatch.faqs.map(f => ({
@@ -383,8 +471,11 @@ export default async function ServiceHubPage({ params }) {
           a: f.a.replace(/{city}/g, 'Metro Atlanta')
         }))
       : defaultFaqs),
-    complexFanOutFaq
+    complexFanOutFaq,
+    ...scenarioFaqs,
   ];
+
+  const matchedVideo = getVideoForServiceSlug(canonicalService);
 
   const serviceImages = {
     'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.webp`,
@@ -439,7 +530,7 @@ export default async function ServiceHubPage({ params }) {
       "@type": "WebPage",
       "@id": `${SITE_URL}/services/${canonicalService}#webpage`,
       "url": `${SITE_URL}/services/${canonicalService}`,
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-22",
       "reviewedBy": {
         "@type": "Person",
         "@id": `${SITE_URL}/#person-christopher-boykin`,
@@ -522,6 +613,21 @@ export default async function ServiceHubPage({ params }) {
     ? `/services/${canonicalService}/${citySlug}`
     : `/service-areas/${citySlug}`;
 
+  const videoJsonLd = matchedVideo ? {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${SITE_URL}/services/${canonicalService}#video`,
+    "name": matchedVideo.title,
+    "description": matchedVideo.description,
+    "thumbnailUrl": [`${SITE_URL}${matchedVideo.posterUrl}`],
+    "uploadDate": matchedVideo.uploadDate,
+    "duration": matchedVideo.durationIso,
+    "contentUrl": `${SITE_URL}${matchedVideo.videoUrl}`,
+    "inLanguage": "en-US",
+    "author": { "@id": `${SITE_URL}/#person-christopher-boykin` },
+    "publisher": { "@id": `${SITE_URL}/#business` }
+  } : null;
+
   return (
     <>
       <script
@@ -536,6 +642,12 @@ export default async function ServiceHubPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\\u003c') }}
       />
+      {videoJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd).replace(/</g, '\\u003c') }}
+        />
+      )}
 
       <section className="service-hero">
         <div className="container" style={{ maxWidth: '880px' }}>
@@ -838,6 +950,20 @@ export default async function ServiceHubPage({ params }) {
           </div>
         </div>
       </section>
+
+      <PractitionerProofCard />
+
+      {matchedVideo && (
+        <ServiceVideoEmbed
+          title={matchedVideo.title}
+          description={matchedVideo.description}
+          videoUrl={matchedVideo.videoUrl}
+          posterUrl={matchedVideo.posterUrl}
+          durationDisplay={matchedVideo.durationDisplay}
+          videoPageHref={`/videos/${matchedVideo.slug}`}
+          takeaways={matchedVideo.takeaways}
+        />
+      )}
 
       {/* ── VISIBLE BUYER FAQ ACCORDION (Steve Chou Category Page Doctrine) ── */}
       <section className="section bg-white" style={{ padding: '3.5rem 0', borderTop: '1px solid #E2E8F0' }}>

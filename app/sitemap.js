@@ -1,6 +1,11 @@
 import fs from 'fs';
 import path from 'path';
-import { shouldIndexServiceCity, shouldIndexCityGuide } from '../lib/pseoIndexPolicy';
+import {
+  shouldIndexServiceCity,
+  shouldIndexCityGuide,
+  shouldIndexComparison,
+  shouldIndexNeighborhood,
+} from '../lib/pseoIndexPolicy';
 
 export default async function sitemap() {
   const CITIES_FILE = path.join(process.cwd(), 'data', 'cities.json');
@@ -103,17 +108,19 @@ export default async function sitemap() {
     return fallbackIso;
   };
 
-  const receiptMod = getDeterministicJsonDate('live-unison-sync-receipt.json', '2026-12-06');
-  const truthMod = getDeterministicJsonDate('truth.json', receiptMod);
-  const cityCensusMod = getDeterministicJsonDate('city-census-2024.json', receiptMod);
-  const countyCensusMod = getDeterministicJsonDate('county-census-2024.json', receiptMod);
-  const now = [receiptMod, truthMod, cityCensusMod].sort().at(-1);
-  const staticMod = now;
-  const defectsMod = getDeterministicJsonDate('defects-pseo.json', now);
-  const comparisonsMod = getDeterministicJsonDate('comparisons-pseo.json', now);
-  const neighborhoodsMod = getDeterministicJsonDate('neighborhoods-pseo.json', now);
+  // Use genuine content-source dates rather than daily automated sync receipts
+  // so unchanged static URLs never emit synthetic freshness bumps.
+  const truthMod = getDeterministicJsonDate('truth.json', '2026-12-19');
+  const cityCensusMod = getDeterministicJsonDate('city-census-2024.json', '2026-12-06');
+  const countyCensusMod = getDeterministicJsonDate('county-census-2024.json', '2026-12-06');
+  const contentUpgradeMod = '2026-12-22';
+  const now = truthMod;
+  const staticMod = truthMod;
+  const defectsMod = getDeterministicJsonDate('defects-pseo.json', '2026-12-05');
+  const comparisonsMod = contentUpgradeMod;
+  const neighborhoodsMod = contentUpgradeMod;
   const countiesMod = countyCensusMod;
-  const colonyMod = getDeterministicJsonDate('seo-colony-matrix.json', now);
+  const colonyMod = getDeterministicJsonDate('seo-colony-matrix.json', contentUpgradeMod);
   
   for (const page of staticPages) {
     routes.push({
@@ -213,6 +220,7 @@ export default async function sitemap() {
     try {
       const comparisons = JSON.parse(fs.readFileSync(COMPARISONS_FILE, 'utf8'));
       for (const c of comparisons) {
+        if (!shouldIndexComparison(c.slug)) continue;
         routes.push({
           url: `${baseUrl}/compare/${c.slug}`,
           lastModified: comparisonsMod,
@@ -231,6 +239,7 @@ export default async function sitemap() {
     try {
       const neighborhoods = JSON.parse(fs.readFileSync(NEIGHBORHOODS_FILE, 'utf8'));
       for (const n of neighborhoods) {
+        if (!shouldIndexNeighborhood(n.slug)) continue;
         routes.push({
           url: `${baseUrl}/neighborhoods/${n.slug}`,
           lastModified: neighborhoodsMod,

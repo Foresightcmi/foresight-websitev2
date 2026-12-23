@@ -88,7 +88,7 @@ test('Item 2: Warm past-client mining enforces 4-key cross-stage dedup, Pre-Dryw
   assert.match(email11m.html, /height="78" width="78"/);
 
   const emailFinal = buildWarrantyCheckinEmail(cohortFinal[0], 'final_walkthrough');
-  assert.match(emailFinal.text, /From \$400/);
+  assert.match(emailFinal.text, /From \$345/);
   assert.match(emailFinal.html, /height="78" width="78"/);
 });
 

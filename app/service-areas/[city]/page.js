@@ -9,7 +9,7 @@ import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryC
 import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
 import { buildCityHousingProfile, buildCityGuideFaqs } from '../../../lib/pseoLocalSynthesis';
 import { buildSocialMeta } from '../../../lib/pseoMetadata';
-import { shouldIndexCityGuide } from '../../../lib/pseoIndexPolicy';
+import { shouldIndexCityGuide, shouldIndexServiceCity } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -599,22 +599,27 @@ export default async function CityPage({ params }) {
           </h2>
           <div className="grid grid-3" style={{ gap: '0.75rem', marginBottom: '2.25rem' }}>
             {[
-              { href: `/services/buyer-inspection/${slug}`, label: `Buyer Inspection — ${cityName} ($345+)` },
-              { href: `/services/pre-listing-inspection/${slug}`, label: `Pre-Listing — ${cityName} ($345+)` },
-              { href: `/services/11-month-warranty-inspection/${slug}`, label: `11-Month Warranty — ${cityName}` },
-              { href: `/services/pre-drywall-inspection/${slug}`, label: `Pre-Drywall — ${cityName} ($275+)` },
-              { href: `/services/new-construction-inspection/${slug}`, label: `New Construction — ${cityName} ($400+)` },
-              { href: `/services/radon-testing/${slug}`, label: `Radon Testing — ${cityName}` },
-              { href: `/services/sewer-scope-inspection/${slug}`, label: `Sewer Scope — ${cityName}` },
-              { href: `/services/termite-inspection/${slug}`, label: `Termite & WDO — ${cityName}` },
-              { href: `/services/mold-testing/${slug}`, label: `Mold & Air Quality — ${cityName}` },
-              { href: `/services/pool-inspection/${slug}`, label: `Pool & Spa — ${cityName}` },
-              { href: `/services/commercial-property-inspection/${slug}`, label: `Commercial PCA — ${cityName}` },
-            ].map((svc) => (
-              <Link key={svc.href} href={svc.href} className="card" style={{ textDecoration: 'none', color: 'var(--color-dark)', padding: '0.85rem 1rem', background: '#ffffff', borderTop: '3px solid var(--color-red)', fontWeight: 700, fontSize: '0.9rem' }}>
-                {svc.label} &rarr;
-              </Link>
-            ))}
+              { serviceSlug: 'buyer-inspection', label: `Buyer Inspection — ${cityName} ($345+)` },
+              { serviceSlug: 'pre-listing-inspection', label: `Pre-Listing — ${cityName} ($345+)` },
+              { serviceSlug: '11-month-warranty-inspection', label: `11-Month Warranty — ${cityName}` },
+              { serviceSlug: 'pre-drywall-inspection', label: `Pre-Drywall — ${cityName} ($275+)` },
+              { serviceSlug: 'new-construction-inspection', label: `New Construction — ${cityName} (From $345)` },
+              { serviceSlug: 'radon-testing', label: `Radon Testing — ${cityName}` },
+              { serviceSlug: 'sewer-scope-inspection', label: `Sewer Scope — ${cityName}` },
+              { serviceSlug: 'termite-inspection', label: `Termite & WDO — ${cityName}` },
+              { serviceSlug: 'mold-testing', label: `Mold & Air Quality — ${cityName}` },
+              { serviceSlug: 'pool-inspection', label: `Pool & Spa — ${cityName}` },
+              { serviceSlug: 'commercial-property-inspection', label: `Commercial PCA — ${cityName}` },
+            ].map((svc) => {
+              const href = shouldIndexServiceCity(svc.serviceSlug, slug)
+                ? `/services/${svc.serviceSlug}/${slug}`
+                : `/services/${svc.serviceSlug}`;
+              return (
+                <Link key={svc.serviceSlug} href={href} className="card" style={{ textDecoration: 'none', color: 'var(--color-dark)', padding: '0.85rem 1rem', background: '#ffffff', borderTop: '3px solid var(--color-red)', fontWeight: 700, fontSize: '0.9rem' }}>
+                  {svc.label} &rarr;
+                </Link>
+              );
+            })}
           </div>
 
           <h3 style={{ marginBottom: '0.85rem', fontSize: '1.35rem', color: 'var(--color-dark)', textAlign: 'center' }}>

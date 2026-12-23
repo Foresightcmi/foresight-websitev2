@@ -116,7 +116,7 @@
     "heroSub": "Don't assume a brand-new home has zero defects. Municipal inspectors often spend only 15 minutes on site, while our two-inspector team gives your {city} build a full evaluation.",
     "overview": "Rushed building schedules, subcontractor turnover, and supply chain substitutions mean even custom brand-new homes in {city} frequently have major concealed defects. From missing attic insulation and improperly wired subpanels to unsealed roof flashings and reversed HVAC ducting, our independent two-inspector team evaluates every system in your new {city} build before final closing.",
     "standards": "Full multi-system evaluation covering structural framing, roof coverings, electrical subpanels, plumbing roughs, HVAC airflow balance, insulation depth, and exterior drainage against IRC and Georgia Residential Energy Code guidelines.",
-    "equipment": "Calibrated infrared cameras, aerial inspection aerial scans, circuit load testers, laser levels, and digital moisture meters.",
+    "equipment": "Calibrated infrared cameras, 4K aerial roof scans, circuit load testers, laser levels, and digital moisture meters.",
     "faqs": [
       {
         "q": "Doesn't the city inspector in {city} inspect my new home?",
@@ -186,7 +186,7 @@
     "heroSub": "Avoid last-minute surprises during buyer due diligence. Inspect your {city} home before listing so you can fix or disclose issues on your own terms.",
     "overview": "When a buyer's inspector finds unexpected major defects in {city}, negotiations stall, price concessions skyrocket, or buyers walk away entirely. A Pre-Listing Seller Inspection by Foresight Home Inspections gives you complete transparency into your property's condition before hitting the MLS. You can make targeted repairs on your timeline or reflect known conditions accurately in your seller disclosures.",
     "standards": "Full InterNACHI standard evaluation covering all structural, mechanical, electrical, plumbing, roof, and HVAC systems with thermal imaging included.",
-    "equipment": "Calibrated infrared cameras, aerials, moisture detectors, and digital circuit analyzers.",
+    "equipment": "Calibrated infrared thermal cameras, 4K aerial roof cameras, moisture detectors, and digital circuit analyzers.",
     "faqs": [
       {
         "q": "Why should I get a pre-listing inspection in {city}, GA?",
@@ -221,11 +221,11 @@
     "heroSub": "Don't buy a home in {city} with blind spots. Our two-inspector team evaluates every system from roof to foundation with same-day digital reporting.",
     "overview": "Buying a home in {city}, GA is a big step, and a rushed solo walkthrough can miss costly hidden problems. We send two certified home inspectors led by Certified Master Inspector Christopher Boykin to check your home together. One focuses on the roof, structure, and exterior while the other checks electrical, plumbing, and HVAC systems so nothing gets skipped from fatigue.",
     "standards": "Conducted strictly to InterNACHI Standards of Practice with complimentary infrared thermal scans, 4K aerial roof evaluations, and up to $35,000 in warranty protection.",
-    "equipment": "Calibrated infrared cameras, aerial inspection aerial scans, digital moisture meters, circuit load testers, and combustible gas sniffers.",
+    "equipment": "Calibrated infrared cameras, 4K aerial roof scans, digital moisture meters, circuit load testers, and combustible gas sniffers.",
     "faqs": [
       {
         "q": "How much does a home inspection cost in {city}, GA?",
-        "a": "A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110."
+        "a": "A home inspection with Foresight starts From $345 for a house or townhome and From $295 for a condo (up to $895 at 6,000 sq ft; estates 6,001+ custom quoted). Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. In-house add-ons are Mold/IAQ $295 bundled ($395 standalone), DeKalb Low-Flow $75 ($125 standalone), and Repair Cost Estimates $85 ($125 standalone). Radon (From $175 locally to confirm distance), Sewer Scope, Termite/WDO, and Pool and Spa are quoted at (678) 480-2110."
       },
       {
         "q": "Why do you send two certified home inspectors to every home inspection in {city}?",

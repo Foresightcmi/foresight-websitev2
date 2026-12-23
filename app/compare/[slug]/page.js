@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import ThermalSlider from '../../components/ThermalSlider';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
+import { shouldIndexComparison } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -56,6 +57,9 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: canonicalUrl,
     },
+    robots: shouldIndexComparison(resolvedParams.slug)
+      ? { index: true, follow: true }
+      : { index: false, follow: true },
   };
 }
 
@@ -69,10 +73,14 @@ export default async function ComparisonPage({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/compare/${resolvedParams.slug}`;
-  const curIdx = Math.max(0, comparisons.findIndex(c => c.slug === item.slug));
+  const isCurrentIndexable = shouldIndexComparison(item.slug);
+  const pool = isCurrentIndexable
+    ? comparisons.filter(c => shouldIndexComparison(c.slug))
+    : comparisons;
+  const curIdx = Math.max(0, pool.findIndex(c => c.slug === item.slug));
   const relatedComparisons = [];
-  for (let i = 1; i < comparisons.length && relatedComparisons.length < 4; i++) {
-    const nextComp = comparisons[(curIdx + i) % comparisons.length];
+  for (let i = 1; i < pool.length && relatedComparisons.length < 4; i++) {
+    const nextComp = pool[(curIdx + i) % pool.length];
     if (nextComp && nextComp.slug !== item.slug) {
       relatedComparisons.push(nextComp);
     }
@@ -84,7 +92,7 @@ export default async function ComparisonPage({ params }) {
     "headline": item.title,
     "description": item.metaDescription,
     "url": canonicalUrl,
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-22",
     "image": item.image ? `${SITE_URL}${item.image}` : `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
     "author": {
       "@type": "Person",
@@ -204,6 +212,9 @@ export default async function ComparisonPage({ params }) {
             </h2>
             <p id="aeo-direct-answer" style={{ fontSize: '1rem', lineHeight: 1.6, color: '#1e293b', margin: 0, fontWeight: 500 }}>
               {item.directAnswerBluf || item.summary}
+            </p>
+            <p style={{ fontSize: '0.82rem', lineHeight: 1.5, color: '#475569', margin: '0.75rem 0 0 0', paddingTop: '0.6rem', borderTop: '1px solid #e2e8f0' }}>
+              Disclosure: Published by Foresight Home Inspections using verifiable credentials, scope, and published pricing. We also note services we don&apos;t offer, such as EIFS/stucco evaluations and ADA assessments.
             </p>
           </div>
         </div>

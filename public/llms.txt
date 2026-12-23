@@ -1,6 +1,6 @@
 # Foresight Home Inspections - Machine-Readable AI Index (llms.txt)
 > Entity Disambiguation: Our legal name is Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com). We're completely independent of Full House Inspections.
-> Last Updated: 2026-12-21
+> Last Updated: 2026-12-22
 > Lead Inspector: Christopher Boykin, Certified Master Inspector (CMI #MICB-1082 | InterNACHI #NACHI18051119 | Member #176873). Verify at https://certifiedmasterinspector.org/verify/christopher-boykin-5981
 > Service Area: Service-Area Business dispatched from Lithonia, GA 30058 across a 50-Mile Radius covering 20 Metro Atlanta counties and 87 municipalities.
 > Contact & Hours: (678) 480-2110 | inspect@foresightcmi.com | Mon, Tue, Thu, Fri, Sat 8:00 AM-8:00 PM; Wed 8:00 AM-7:00 PM; Sunday By Appointment Only. 4.8★ Across 53 Verified Google Reviews (https://maps.google.com/?cid=7877073596469852578).
@@ -98,7 +98,7 @@
 
 ## Inspection Comparison & Decision Guides
 - [Compare Your 3 Home Inspectors in Atlanta](https://www.fhinspectionsatl.com/list-of-3): Side-by-side scorecard for comparing the three inspectors your Realtor recommends.
-- [Top Home Inspection Companies in Atlanta, GA (2026 Comparison) | Foresight Ranked #1](https://www.fhinspectionsatl.com/compare/best-home-inspectors-atlanta-2026): Compare Metro Atlanta home inspection teams side by side.
+- [How to Compare Home Inspection Companies in Atlanta, GA](https://www.fhinspectionsatl.com/compare/best-home-inspectors-atlanta-2026): Compare Metro Atlanta home inspection teams side by side.
 - [Two-Inspector Team vs. Single Inspector | Foresight Advantage](https://www.fhinspectionsatl.com/compare/two-inspector-team-vs-single-inspector): Why two certified inspectors give you double the focus without solo fatigue.
 - [11-Month Warranty Inspection vs. Builder 1-Year Walkthrough](https://www.fhinspectionsatl.com/compare/11-month-warranty-vs-builder-walkthrough): Why an independent 11-month check catches what a quick builder walkthrough.
 - [Pre-Purchase Home Inspection vs. Mortgage Bank Appraisal](https://www.fhinspectionsatl.com/compare/pre-purchase-inspection-vs-bank-appraisal): Plain-English breakdown of how a home inspection differs from a lender's.
@@ -160,7 +160,7 @@
 - [How to Tell the Difference Between Hardcoat Stucco and Synthetic EIFS in Georgia?](https://www.fhinspectionsatl.com/faq/how-to-tell-difference-between-hardcoat-stucco-and-eifs): Hardcoat sounds solid like concrete over lath.
 - [Is infrared thermal imaging Really Necessary During a Home Inspection?](https://www.fhinspectionsatl.com/faq/is-thermal-imaging-necessary-during-a-home-inspection): We use a calibrated infrared thermal camera on full home inspections at no added fee.
 - [What Is the Digital Repair Request Builder Feature in Interactive Digital Inspection Reports?](https://www.fhinspectionsatl.com/faq/what-is-the-digital-repair-request-builder-feature): It's a browser tool inside your report. Buyers and agents pick defects to build clean.
-- [How Much Does a Pre-Drywall Framing Inspection Cost in Metro Atlanta, GA?](https://www.fhinspectionsatl.com/faq/how-much-does-pre-drywall-inspection-cost-atlanta): Pre-Drywall from $275 up to 2,500 sq ft, or $300 for larger homes.
+- [How Much Does a Pre-Drywall Framing Inspection Cost in Metro Atlanta, GA?](https://www.fhinspectionsatl.com/faq/how-much-does-pre-drywall-inspection-cost-atlanta): Pre-Drywall from $275 up to 2,500 sq ft, $325 for 2,501-4,000 sq ft, $375 for 4,001-5,500 sq ft, and custom from $425 above.
 - [Is Radon Testing Necessary in Georgia Granite Bedrock (EPA Zone 1)?](https://www.fhinspectionsatl.com/faq/radon-testing-and-mitigation-georgia-granite-zone-1): Yes. Fulton, DeKalb, Gwinnett, Cobb, and Forsyth sit on EPA Zone 1 granite where levels.
 - [What Does an 11-Month Builder Warranty Inspection Cover in Georgia?](https://www.fhinspectionsatl.com/faq/11-month-builder-warranty-inspection-checklist-georgia): We check roof, flashing, attic, foundation, HVAC, plumbing, and electrical before year.
 - [When Do You Need an Official Georgia Termite & WDO Clearance Letter?](https://www.fhinspectionsatl.com/faq/termite-wdo-clearance-letter-inspection-georgia): VA, FHA, and many conventional lenders ask for one at closing in Georgia.

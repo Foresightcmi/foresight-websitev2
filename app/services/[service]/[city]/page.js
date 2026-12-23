@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import RelatedServiceAreas from '../../../components/RelatedServiceAreas';
 import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
 import FieldVisualProofStrip from '../../../components/FieldVisualProofStrip';
+import PractitionerProofCard from '../../../components/PractitionerProofCard';
 import { buildServiceCitySeoMeta, buildServiceCityOfferSchema, buildSocialMeta } from '../../../../lib/pseoMetadata';
 import { buildServiceCitySynthesis } from '../../../../lib/pseoLocalSynthesis';
 import { shouldIndexServiceCity } from '../../../../lib/pseoIndexPolicy';
@@ -1433,6 +1434,12 @@ export default async function ServiceCityPage({ params }) {
         locationLabel={`${cityName}, GA`}
         countyName={county}
         canonicalUrl={canonicalUrl}
+      />
+
+      <PractitionerProofCard
+        cityName={cityName}
+        citySlug={resolvedParams.city}
+        countyName={county}
       />
 
       {/* ── SIBLING SERVICES, DIAGNOSTIC GUIDES & NEARBY COMMUNITIES ── */}

@@ -527,15 +527,15 @@ export default function RootLayout({ children }) {
                 <h3>Top Service Areas</h3>
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                   <li><Link prefetch={false} href="/service-areas/atlanta">Atlanta, GA Inspection Guide</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/sandy-springs">Sandy Springs, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/alpharetta">Alpharetta, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/marietta">Marietta, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/decatur">Decatur, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/johns-creek">Johns Creek, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/roswell">Roswell, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/lawrenceville">Lawrenceville, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/smyrna">Smyrna, GA</Link></li>
-                  <li><Link prefetch={false} href="/service-areas/cumming">Cumming, GA</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/sandy-springs">Sandy Springs, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/alpharetta">Alpharetta, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/marietta">Marietta, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/decatur">Decatur, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/johns-creek">Johns Creek, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/roswell">Roswell, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/lawrenceville">Lawrenceville, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/smyrna">Smyrna, GA Inspection Guide</Link></li>
+                  <li><Link prefetch={false} href="/service-areas/cumming">Cumming, GA Inspection Guide</Link></li>
                   <li><Link prefetch={false} href="/service-areas" style={{ color: 'var(--color-gold)', fontWeight: 600 }}>Explore All 87 Cities &rarr;</Link></li>
                 </ul>
               </div>
@@ -572,6 +572,14 @@ export default function RootLayout({ children }) {
                 <Link prefetch={false} href="/services/buyer-inspection/roswell">Roswell</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/johns-creek">Johns Creek</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/lawrenceville">Lawrenceville</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/acworth">Acworth</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/woodstock">Woodstock</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/kennesaw">Kennesaw</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/smyrna">Smyrna</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/fayetteville">Fayetteville</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/mcdonough">McDonough</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/douglasville">Douglasville</Link> &bull;{' '}
+                <Link prefetch={false} href="/services/buyer-inspection/powder-springs">Powder Springs</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/lithonia">Lithonia</Link> &bull;{' '}
                 <Link prefetch={false} href="/services/buyer-inspection/stonecrest">Stonecrest</Link> &bull;{' '}
                 <Link prefetch={false} href="/service-areas/counties">20 Counties</Link> &bull;{' '}
