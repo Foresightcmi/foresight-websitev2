@@ -1,8 +1,8 @@
 {
   "version": "2026.12.22",
   "dispatchMode": "DRAFT_ONLY",
-  "gmail_account": "plsinspectnow@gmail.com",
-  "gmail_account_note": "Staged in plsinspectnow@gmail.com because inspect@foresightcmi.com cloud OAuth token returned context deadline exceeded on 2026-12-22.",
+  "gmail_account": "inspect@foresightcmi.com",
+  "gmail_account_note": "All 9 drafts are staged directly in Workspace inspect@foresightcmi.com ([Gmail]/Drafts via IMAP). Earlier copies in plsinspectnow@gmail.com are retained as backup_draft_id records and left untouched.",
   "retrieved_on": "2026-12-22",
   "respa_section_8_compliant": true,
   "suppression_checked": true,
@@ -24,13 +24,18 @@
       "verified_email": "terence@terencerichardson.com",
       "email_source_url": "https://terencerichardson.com/contact",
       "mx_ok": true,
-      "mx_records": ["1 smtp.google.com."],
+      "mx_records": [
+        "1 smtp.google.com."
+      ],
       "recent_topic_hook": "The Richardson Report and data-driven Atlanta buyer/new-build guidance",
       "pitch_subject": "Quick joint buyer video idea for The Richardson Report",
       "draft_id": "r3388353448749863403",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://terencerichardson.com/contact",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r3388353448749863403",
+      "workspace_draft_uid": "787",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 2,
@@ -46,13 +51,19 @@
       "verified_email": "realtortimt@gmail.com",
       "email_source_url": "https://timtrevathanhomes.com",
       "mx_ok": true,
-      "mx_records": ["5 gmail-smtp-in.l.google.com.", "20 alt2.gmail-smtp-in.l.google.com."],
+      "mx_records": [
+        "5 gmail-smtp-in.l.google.com.",
+        "20 alt2.gmail-smtp-in.l.google.com."
+      ],
       "recent_topic_hook": "Northeast Atlanta, Gwinnett, Forsyth, and Cobb suburb tours",
       "pitch_subject": "Joint Gwinnett and Cobb home inspection walkthrough video",
       "draft_id": "r830037213544462512",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://timtrevathanhomes.com",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r830037213544462512",
+      "workspace_draft_uid": "788",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 3,
@@ -68,13 +79,18 @@
       "verified_email": "glennda@glennda.net",
       "email_source_url": "https://glennda.net",
       "mx_ok": true,
-      "mx_records": ["10 mx.siteprotect.com."],
+      "mx_records": [
+        "10 mx.siteprotect.com."
+      ],
       "recent_topic_hook": "Straight-talk Marietta/Atlanta buyer and seller negotiation videos",
       "pitch_subject": "Quick 5-minute pre-listing myth-buster video idea",
       "draft_id": "r-7456033732911671062",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://glennda.net",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r-7456033732911671062",
+      "workspace_draft_uid": "789",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 4,
@@ -90,13 +106,19 @@
       "verified_email": "info@livinginatlantateam.com",
       "email_source_url": "https://livinginatlantateam.com",
       "mx_ok": true,
-      "mx_records": ["1 aspmx.l.google.com.", "10 alt4.aspmx.l.google.com."],
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "10 alt4.aspmx.l.google.com."
+      ],
       "recent_topic_hook": "Is Atlanta Actually Affordable? and If I Were Moving to Atlanta Again videos",
       "pitch_subject": "Joint relocation Q and A on hidden Georgia home costs",
       "draft_id": "r57998181905200795",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://livinginatlantateam.com",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r57998181905200795",
+      "workspace_draft_uid": "790",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 5,
@@ -112,13 +134,18 @@
       "verified_email": "alyson.foy@edgehomefinance.com",
       "email_source_url": "https://loanswithalyson.com",
       "mx_ok": true,
-      "mx_records": ["1 smtp.google.com."],
+      "mx_records": [
+        "1 smtp.google.com."
+      ],
       "recent_topic_hook": "Free First-Time Home Buyer Webinar for Metro Atlanta (FHA vs. Conventional, Georgia closing costs)",
       "pitch_subject": "Guest segment idea for your Atlanta first-time buyer webinar",
       "draft_id": "r1148774329265542381",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://loanswithalyson.com",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r1148774329265542381",
+      "workspace_draft_uid": "791",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 6,
@@ -134,13 +161,19 @@
       "verified_email": "hello@keypointhomesgroup.com",
       "email_source_url": "https://www.youtube.com/c/MovingtoGeorgia",
       "mx_ok": true,
-      "mx_records": ["1 aspmx.l.google.com.", "5 alt2.aspmx.l.google.com."],
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "5 alt2.aspmx.l.google.com."
+      ],
       "recent_topic_hook": "What Georgia Builders Don't Tell You Up Front and Buying a House in Georgia: 9 Things Nobody Tells You",
       "pitch_subject": "Joint new-construction field video for Moving to Georgia",
       "draft_id": "r7942956153042642846",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://www.youtube.com/c/MovingtoGeorgia",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r7942956153042642846",
+      "workspace_draft_uid": "792",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 7,
@@ -156,13 +189,19 @@
       "verified_email": "ryanteam@fairwaymc.com",
       "email_source_url": "https://www.youtube.com/@theryanmortgageteam",
       "mx_ok": true,
-      "mx_records": ["10 us-smtp-inbound-1.mimecast.com.", "20 us-smtp-inbound-2.mimecast.com."],
+      "mx_records": [
+        "10 us-smtp-inbound-1.mimecast.com.",
+        "20 us-smtp-inbound-2.mimecast.com."
+      ],
       "recent_topic_hook": "Tip from Tara series on FHA/VA peeling paint, roof escrow holdbacks, and saved Atlanta deals",
       "pitch_subject": "Tip from Tara guest idea on due diligence inspection flags",
       "draft_id": "r993220789363483830",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://www.youtube.com/@theryanmortgageteam",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r993220789363483830",
+      "workspace_draft_uid": "793",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 8,
@@ -178,13 +217,19 @@
       "verified_email": "raymond@magneticrealtors.com",
       "email_source_url": "https://www.youtube.com/@raymondrileyjr",
       "mx_ok": true,
-      "mx_records": ["1 aspmx.l.google.com.", "5 alt1.aspmx.l.google.com."],
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "5 alt1.aspmx.l.google.com."
+      ],
       "recent_topic_hook": "Atlanta Georgia Living relocation and buyer walkthrough videos",
       "pitch_subject": "Joint thermal imaging walkthrough idea for Atlanta Georgia Living",
       "draft_id": "r-5330847276594500671",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://www.youtube.com/@raymondrileyjr",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r-5330847276594500671",
+      "workspace_draft_uid": "794",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     },
     {
       "rank": 9,
@@ -200,13 +245,19 @@
       "verified_email": "valerie@vcgrealty.com",
       "email_source_url": "https://www.youtube.com/@LivinginAtlantaVG",
       "mx_ok": true,
-      "mx_records": ["1 aspmx.l.google.com.", "5 alt1.aspmx.l.google.com."],
+      "mx_records": [
+        "1 aspmx.l.google.com.",
+        "5 alt1.aspmx.l.google.com."
+      ],
       "recent_topic_hook": "Intown Atlanta and Decatur neighborhood guides and Your Real Atlanta newsletter",
       "pitch_subject": "Intown Atlanta and Decatur bungalow inspection Q and A idea",
       "draft_id": "r4506151402927828412",
       "draft_status": "CREATED_PENDING_OWNER_REVIEW",
       "source_url": "https://www.youtube.com/@LivinginAtlantaVG",
-      "retrieved_on": "2026-12-22"
+      "retrieved_on": "2026-12-22",
+      "backup_draft_id": "r4506151402927828412",
+      "workspace_draft_uid": "795",
+      "workspace_draft_status": "STAGED_IN_WORKSPACE_DRAFTS"
     }
   ],
   "excluded_log": [
@@ -220,5 +271,8 @@
       "website_url": "https://www.mikebelfor.com",
       "reason": "Out of market: primary branch hub is Laguna Niguel, CA rather than Metro Atlanta"
     }
-  ]
+  ],
+  "backup_gmail_account": "plsinspectnow@gmail.com",
+  "workspace_drafts_before_count": 9,
+  "workspace_drafts_after_count": 18
 }
