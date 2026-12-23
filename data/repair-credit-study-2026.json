@@ -1,0 +1,87 @@
+{
+  "title": "Metro Atlanta Defect & Repair Credit Reference (Anonymized)",
+  "retrieved_on": "2026-10-29",
+  "pricingIndexSource": "Metro Atlanta 1.04x-1.08x Regional Contractor Index (lib/repairEngine.js)",
+  "privacyStatus": "100% Anonymized — zero client names, street addresses, report dates, or report IDs",
+  "reportsWithNarratives": 267,
+  "reportsWithCostlyLeverage": 34,
+  "indexedItemsScanned": 5557,
+  "uniqueCostlyDefectNarratives": 48,
+  "avgPerReportNegotiationRange": "$2,632–$8,399",
+  "avgPerReportLow": 2632,
+  "avgPerReportHigh": 8399,
+  "categoryCounts": {
+    "Roofing": 1,
+    "Structural & Framing": 8,
+    "HVAC": 5,
+    "Crawlspace & Moisture": 13,
+    "Roof & Envelope": 5,
+    "Electrical": 7,
+    "Plumbing": 9
+  },
+  "samples": [
+    {
+      "category": "Roofing",
+      "section": "Roof Coverings",
+      "repairRange": "$4,800–$14,200",
+      "estLow": 4800,
+      "estHigh": 14200,
+      "tradeSpecialist": "Licensed Roofing Contractor",
+      "plainSummary": "Your roof shingles work like a raincoat for the house, overlapping so rainwater slides harmlessly down into the gutters. When wind tears shingle tabs away, it exposes the nail heads and black underlayment paper directly to rain and sunlight"
+    },
+    {
+      "category": "Structural & Framing",
+      "section": "Decks, Balconies, Stoops, Steps, Areaways, Porches, Patio/Cover and Applicable Railings",
+      "repairRange": "$2,800–$9,800",
+      "estLow": 2800,
+      "estHigh": 9800,
+      "tradeSpecialist": "Licensed Structural Specialist",
+      "plainSummary": "Standing water on a flat membrane surface can accelerate the deterioration of the roofing material, soften the seams, and increase the risk of water leaking into the living spaces below or damaging the wall framing behind the siding."
+    },
+    {
+      "category": "HVAC",
+      "section": "Distribution Systems",
+      "repairRange": "$1,850–$7,400",
+      "estLow": 1850,
+      "estHigh": 7400,
+      "tradeSpecialist": "Licensed HVAC Contractor",
+      "plainSummary": "Severe corrosion inside an air handler cabinet can weaken internal metal supports and indicates unaddressed moisture or condensate overflow issues. Water dripping near the blower motor and electrical wiring could lead to electrical shorts, "
+    },
+    {
+      "category": "Crawlspace & Moisture",
+      "section": "Ceilings",
+      "repairRange": "$2,200–$6,800",
+      "estLow": 2200,
+      "estHigh": 6800,
+      "tradeSpecialist": "Licensed Waterproofing Specialist",
+      "plainSummary": "When water finds its way into a basement ceiling cavity—frequently from a main-floor bathroom fixture above, such as that loose primary bathroom toilet we flagged earlier, or an old supply line spill—it travels along the bottom of the wood "
+    },
+    {
+      "category": "Roof & Envelope",
+      "section": "Wall Cladding Flashing and Trim",
+      "repairRange": "$1,400–$4,600",
+      "estLow": 1400,
+      "estHigh": 4600,
+      "tradeSpecialist": "Licensed Roofing / Envelope Contractor",
+      "plainSummary": "When fiber-cement planks have an open gap at a butt joint without a visible flashing slip sheet behind it, wind-driven rain washing down from the window above could push straight into the seam and wet the housewrap and wood sheathing undern"
+    },
+    {
+      "category": "Electrical",
+      "section": "Connected Devices and Fixtures",
+      "repairRange": "$1,250–$3,850",
+      "estLow": 1250,
+      "estHigh": 3850,
+      "tradeSpecialist": "Licensed Master Electrician",
+      "plainSummary": "Open electrical junction boxes with hanging, exposed wire splices could create a shock or electrocution hazard if touched. If wire connections become loose or short out, the lack of an enclosed cover may allow sparks to ignite nearby expose"
+    },
+    {
+      "category": "Plumbing",
+      "section": "Hot Water Systems, Controls, Chimneys, Flues and Vents",
+      "repairRange": "$1,350–$3,200",
+      "estLow": 1350,
+      "estHigh": 3200,
+      "tradeSpecialist": "Licensed Master Plumber",
+      "plainSummary": "Getting 25 years out of a standard tank-style gas water heater is an impressive run, considering most units have an expected design life of just 8 to 12 years. However, once a steel tank gets this far past its normal lifespan, the internal "
+    }
+  ]
+}

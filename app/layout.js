@@ -543,6 +543,10 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/about/christopher-boykin">Christopher Boykin, CMI</Link></li>
                   <li><Link prefetch={false} href="/compare/two-inspector-team-vs-single-inspector">Why Two Inspectors</Link></li>
                   <li><Link prefetch={false} href="/realtors">Realtors</Link></li>
+                  <li><Link prefetch={false} href="/research/atlanta-home-inspection-findings-2026" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>2026 Field Findings Study</Link></li>
+                  <li><Link prefetch={false} href="/research/dekalb-county-home-inspection-findings">DeKalb County Findings</Link></li>
+                  <li><Link prefetch={false} href="/research/atlanta-new-construction-pre-drywall-findings">New Construction Findings</Link></li>
+                  <li><Link prefetch={false} href="/research/metro-atlanta-home-repair-credit-guide">Repair Credit Guide</Link></li>
                   <li><Link prefetch={false} href="/blog">Blog</Link></li>
                   <li><Link prefetch={false} href="/faq">FAQ</Link></li>
                   <li style={{ marginTop: '0.75rem' }}><a href="tel:678-480-2110" aria-label="Call Foresight Home Inspections at (678) 480-2110" style={{ fontWeight: 700, color: 'var(--color-white)' }}>(678) 480-2110</a></li>

@@ -32,103 +32,120 @@
       "name": "Google Business Profile",
       "url": "https://business.google.com",
       "priority": "critical",
-      "status": "claimed"
+      "status": "claimed",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "InterNACHI Directory",
       "url": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873",
       "priority": "critical",
-      "status": "active"
+      "status": "active",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Yelp",
       "url": "https://biz.yelp.com",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Facebook Business",
       "url": "https://facebook.com/fhinspectionsatl",
       "priority": "high",
-      "status": "active"
+      "status": "active",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "LinkedIn Company",
       "url": "https://www.linkedin.com/company/foresight-home-inspections-llc/",
       "priority": "high",
-      "status": "active"
+      "status": "active",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Better Business Bureau",
       "url": "https://www.bbb.org",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Angi (Angie's List)",
       "url": "https://www.angi.com",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "HomeAdvisor",
       "url": "https://www.homeadvisor.com",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Thumbtack",
       "url": "https://www.thumbtack.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Nextdoor Business",
       "url": "https://business.nextdoor.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Apple Maps",
       "url": "https://mapsconnect.apple.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Bing Places",
       "url": "https://www.bingplaces.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Zillow Professional",
       "url": "https://www.zillow.com/professionals",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Realtor.com",
       "url": "https://www.realtor.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Porch",
       "url": "https://porch.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Manta",
       "url": "https://www.manta.com",
       "priority": "low",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Chamber of Commerce (local)",
       "url": "https://www.metroatlantachamber.com",
       "priority": "high",
-      "status": "check"
+      "status": "needs_claim_paid_decision",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "ASHI (if applicable)",
@@ -140,7 +157,8 @@
       "name": "InspectorPages",
       "url": "https://www.inspectorpages.com",
       "priority": "medium",
-      "status": "check"
+      "status": "needs_claim",
+      "lastChecked": "2026-12-23"
     },
     {
       "name": "Home Inspector Pro Directory",

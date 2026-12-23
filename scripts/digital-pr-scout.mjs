@@ -102,10 +102,10 @@ function runDigitalPRScout() {
           subject: `Follow-up Data on "${item.title.slice(0, 62)}" — Certified Master Inspector Field Notes`,
           expertBio: "Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC (Metro Atlanta). Dual-inspector structural and mechanical teams.",
           soundbite: isSubstack
-            ? "Across Metro Atlanta neighborhoods, our two-inspector teams check crawlspace moisture, roof flashing, and electrical panels during Georgia's short due diligence period (Homes From $345 / Condos From $295)."
-            : "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing.",
-          keyStat: "Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).",
-          citationUrl: "https://www.fhinspectionsatl.com/services/new-construction-inspection",
+            ? "Across 567 completed Metro Atlanta inspections (2022–2026), our team logged a median of 13 summary-flagged items per home, led by interiors/doors/windows (94.5%), plumbing (91.9%), exterior/drainage (88.9%), and electrical (82.9%). In DeKalb County (n=113), the median climbed to 15 items per home."
+            : "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list.",
+          keyStat: "Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.",
+          citationUrl: "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026",
           liveSourceUrl: item.source_url,
           retrieved_on: item.retrieved_on,
           pressRoomUrl: "https://www.fhinspectionsatl.com/press",

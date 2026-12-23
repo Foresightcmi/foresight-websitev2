@@ -10,54 +10,54 @@
 
 - **Channel**: Georgia / Atlanta Housing Desk (Justin Gray)
 - **Subject Line**: `Follow-up Data on "Sandy Springs homeowners face legal battle over moldy home - W" — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
 ### 2. [Reactive Builder Defect Commentary] CMI Commentary on: South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta
 
 - **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
 - **Subject Line**: `Follow-up Data on "South Fulton homeowners say they’re stuck with defective homes" — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 3. [Reactive Builder Defect Commentary] CMI Commentary on: ‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta
-
-- **Channel**: Georgia / Atlanta Housing Desk (Justin Gray)
-- **Subject Line**: `Follow-up Data on "‘$2.2 million teardown’: New home’s safety, structural issues " — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
-- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
-
-### 4. [Reactive Builder Defect Commentary] CMI Commentary on: South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta
+### 3. [Reactive Builder Defect Commentary] CMI Commentary on: South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta
 
 - **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
 - **Subject Line**: `Follow-up Data on "South Fulton residents face numerous issues from ‘one-stop sho" — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 5. [Reactive Builder Defect Commentary] CMI Commentary on: ‘Bamboozled:’ Owner says developer sold her a defective metro Atlanta home – WSB-TV Channel 2 - Atlanta
+### 4. [Reactive Builder Defect Commentary] CMI Commentary on: ‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta
 
-- **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "‘Bamboozled:’ Owner says developer sold her a defective metro " — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Municipal building code inspectors spend limited time on-site and can miss disconnected attic exhaust ducts, missing kick-out flashing, and unsealed roof penetrations. Independent Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345) inspections document items before closing."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Channel**: Georgia / Atlanta Housing Desk (Justin Gray)
+- **Subject Line**: `Follow-up Data on "‘$2.2 million teardown’: New home’s safety, structural issues " — Certified Master Inspector Field Notes`
+- **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 6. [Substack Housing Data Commentary] CMI Commentary on: ATL Real Estate Report | Substack
+### 5. [Reactive Builder Defect Commentary] CMI Commentary on: Georgia homeowners claim D.R. Horton sold homes with ‘defective pipes’
 
-- **Channel**: Regional Substack (Deep Gap Journal)
-- **Subject Line**: `Follow-up Data on "ATL Real Estate Report | Substack" — Certified Master Inspector Field Notes`
-- **Core Soundbite**: "Across Metro Atlanta neighborhoods, our two-inspector teams check crawlspace moisture, roof flashing, and electrical panels during Georgia's short due diligence period (Homes From $345 / Condos From $295)."
-- **Hard Data Metric**: Independent two-inspector evaluations give buyers photo-documented findings before due diligence closes (Homes From $345, Pre-Drywall From $275, Final New Construction From $345).
-- **Target Backlink URL**: [https://www.fhinspectionsatl.com/services/new-construction-inspection](https://www.fhinspectionsatl.com/services/new-construction-inspection)
+- **Channel**: Georgia / Atlanta Housing Desk (Andy Pierrotti, InvestigateTV Staff)
+- **Subject Line**: `Follow-up Data on "Georgia homeowners claim D.R. Horton sold homes with ‘defectiv" — Certified Master Inspector Field Notes`
+- **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
+- **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
+
+### 6. [Substack Housing Data Commentary] CMI Commentary on: The Housing Correction Visualized in the Two Atlantas
+
+- **Channel**: Regional Substack (Conor Sen)
+- **Subject Line**: `Follow-up Data on "The Housing Correction Visualized in the Two Atlantas" — Certified Master Inspector Field Notes`
+- **Core Soundbite**: "Across 567 completed Metro Atlanta inspections (2022–2026), our team logged a median of 13 summary-flagged items per home, led by interiors/doors/windows (94.5%), plumbing (91.9%), exterior/drainage (88.9%), and electrical (82.9%). In DeKalb County (n=113), the median climbed to 15 items per home."
+- **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
+- **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
 ### 7. [Metro Atlanta Real Estate & Relocation Podcast Guest Pitch] Guest Segment: How Two-Inspector Field Diagnostics Save Georgia Homebuyers $3,500–$14,200+ in Negotiations

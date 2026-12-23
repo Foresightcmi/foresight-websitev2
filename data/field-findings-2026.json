@@ -1,0 +1,727 @@
+{
+  "title": "Metro Atlanta Home Inspection Field Findings Study (2022–2026)",
+  "organization": "Foresight Home Inspections, LLC",
+  "leadAuthor": "Christopher Boykin, CMI #MICB-1082, InterNACHI #NACHI18051119",
+  "sourceUrl": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026",
+  "generatedOn": "2026-12-23",
+  "methodology": {
+    "source": "Completed, uploaded residential inspection reports archived internally by Foresight Home Inspections, LLC (RIUploaded=1).",
+    "deduplication": "Deduplicated by normalized street address and city; legacy/corrupted pre-2015 test entries excluded.",
+    "suppressionRule": "All subgroups and category cells with fewer than 10 inspections (n < 10) are suppressed.",
+    "privacyRule": "Aggregate counts and percentages only. Zero client names, agent names, street addresses, emails, phone numbers, ZIP codes, or report identifiers are exported.",
+    "definitionFlaggedItem": "A report item marked for inclusion in the report General Summary (SecAISum).",
+    "definitionSafetyFlag": "Flagged summary items whose inspector narrative matches specific safety/defect terms (e.g., safety/fire/shock hazard, GFCI/AFCI, double-tap, ungrounded, gas/CO/flue, missing handrail, anti-tip, TPR valve, polybutylene). Note: this measures homes where inspectors flagged those keywords, not official code violations.",
+    "limitations": "Convenience sample from one Metro Atlanta inspection firm operating primarily within 50 miles of Lithonia, GA. Not a randomized survey of all Georgia homes. County breakdowns cover only counties with n >= 10. Safety-keyword mentions rose in 2025–2026 (75.5%–77.5% vs. 34.1%–34.8% in 2023–2024) while total summary items per home stayed steady (12.2–13.8). That shift reflects standardized safety phrasing in report narratives rather than a sudden change in housing quality.",
+    "totalDistinctUploaded": 569,
+    "excludedPre2015OrUndated": 2,
+    "studyN": 567,
+    "dateRange": {
+      "from": "2022-01-18",
+      "to": "2026-11-02"
+    }
+  },
+  "overall": {
+    "n": 567,
+    "pctWithSummaryItem": 99.8,
+    "pctWith5PlusItems": 93.3,
+    "pctWith10PlusItems": 70.7,
+    "pctWithSafetyKeywordFlag": 54.1,
+    "meanSummaryItemsPerHome": 13.3,
+    "medianSummaryItemsPerHome": 13,
+    "topCategories": [
+      {
+        "category": "Interiors, Doors & Windows",
+        "homesFlagged": 536,
+        "pctHomesFlagged": 94.5
+      },
+      {
+        "category": "Plumbing System",
+        "homesFlagged": 521,
+        "pctHomesFlagged": 91.9
+      },
+      {
+        "category": "Exterior & Drainage",
+        "homesFlagged": 504,
+        "pctHomesFlagged": 88.9
+      },
+      {
+        "category": "Electrical System",
+        "homesFlagged": 470,
+        "pctHomesFlagged": 82.9
+      },
+      {
+        "category": "HVAC (Heating & Cooling)",
+        "homesFlagged": 416,
+        "pctHomesFlagged": 73.4
+      },
+      {
+        "category": "Roofing",
+        "homesFlagged": 402,
+        "pctHomesFlagged": 70.9
+      },
+      {
+        "category": "Attic, Insulation & Ventilation",
+        "homesFlagged": 242,
+        "pctHomesFlagged": 42.7
+      },
+      {
+        "category": "Built-In Kitchen Appliances",
+        "homesFlagged": 228,
+        "pctHomesFlagged": 40.2
+      },
+      {
+        "category": "Garage",
+        "homesFlagged": 225,
+        "pctHomesFlagged": 39.7
+      },
+      {
+        "category": "Structure & Foundation",
+        "homesFlagged": 161,
+        "pctHomesFlagged": 28.4
+      }
+    ]
+  },
+  "safetySignalBreakdown": [
+    {
+      "signal": "GFCI / AFCI protection",
+      "homes": 149,
+      "pctOfHomes": 26.3
+    },
+    {
+      "signal": "General fire / shock / safety hazard note",
+      "homes": 126,
+      "pctOfHomes": 22.2
+    },
+    {
+      "signal": "Missing smoke / CO detector safety",
+      "homes": 106,
+      "pctOfHomes": 18.7
+    },
+    {
+      "signal": "Electrical double-tap / grounding / wiring",
+      "homes": 55,
+      "pctOfHomes": 9.7
+    },
+    {
+      "signal": "Stair handrail / baluster / trip hazard",
+      "homes": 55,
+      "pctOfHomes": 9.7
+    },
+    {
+      "signal": "TPR valve / gas / flue safety",
+      "homes": 11,
+      "pctOfHomes": 1.9
+    }
+  ],
+  "byBuildStatus": {
+    "newConstruction": {
+      "n": 104,
+      "pctWithSummaryItem": 100,
+      "pctWith5PlusItems": 83.7,
+      "pctWith10PlusItems": 22.1,
+      "pctWithSafetyKeywordFlag": 25,
+      "meanSummaryItemsPerHome": 7.6,
+      "medianSummaryItemsPerHome": 7,
+      "topCategories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 93,
+          "pctHomesFlagged": 89.4
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 82,
+          "pctHomesFlagged": 78.8
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 78,
+          "pctHomesFlagged": 75
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 54,
+          "pctHomesFlagged": 51.9
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 44,
+          "pctHomesFlagged": 42.3
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 40,
+          "pctHomesFlagged": 38.5
+        },
+        {
+          "category": "Built-In Kitchen Appliances",
+          "homesFlagged": 40,
+          "pctHomesFlagged": 38.5
+        },
+        {
+          "category": "Garage",
+          "homesFlagged": 31,
+          "pctHomesFlagged": 29.8
+        },
+        {
+          "category": "Structure & Foundation",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 23.1
+        },
+        {
+          "category": "Attic, Insulation & Ventilation",
+          "homesFlagged": 19,
+          "pctHomesFlagged": 18.3
+        }
+      ]
+    },
+    "resale": {
+      "n": 457,
+      "pctWithSummaryItem": 99.8,
+      "pctWith5PlusItems": 96.5,
+      "pctWith10PlusItems": 82.7,
+      "pctWithSafetyKeywordFlag": 61.5,
+      "meanSummaryItemsPerHome": 14.7,
+      "medianSummaryItemsPerHome": 14,
+      "topCategories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 442,
+          "pctHomesFlagged": 96.7
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 441,
+          "pctHomesFlagged": 96.5
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 420,
+          "pctHomesFlagged": 91.9
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 414,
+          "pctHomesFlagged": 90.6
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 376,
+          "pctHomesFlagged": 82.3
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 357,
+          "pctHomesFlagged": 78.1
+        },
+        {
+          "category": "Attic, Insulation & Ventilation",
+          "homesFlagged": 222,
+          "pctHomesFlagged": 48.6
+        },
+        {
+          "category": "Garage",
+          "homesFlagged": 193,
+          "pctHomesFlagged": 42.2
+        },
+        {
+          "category": "Built-In Kitchen Appliances",
+          "homesFlagged": 188,
+          "pctHomesFlagged": 41.1
+        },
+        {
+          "category": "Structure & Foundation",
+          "homesFlagged": 133,
+          "pctHomesFlagged": 29.1
+        }
+      ]
+    },
+    "preDrywallNote": "Fewer than 10 standalone Pre-Drywall reports in the archive (suppressed for statistical reliability)."
+  },
+  "byYear": [
+    {
+      "year": "2022",
+      "n": 140,
+      "pctWithSafetyKeywordFlag": 47.9,
+      "meanSummaryItemsPerHome": 13.8,
+      "medianSummaryItemsPerHome": 13
+    },
+    {
+      "year": "2023",
+      "n": 91,
+      "pctWithSafetyKeywordFlag": 34.1,
+      "meanSummaryItemsPerHome": 13,
+      "medianSummaryItemsPerHome": 13
+    },
+    {
+      "year": "2024",
+      "n": 115,
+      "pctWithSafetyKeywordFlag": 34.8,
+      "meanSummaryItemsPerHome": 12.2,
+      "medianSummaryItemsPerHome": 13
+    },
+    {
+      "year": "2025",
+      "n": 110,
+      "pctWithSafetyKeywordFlag": 75.5,
+      "meanSummaryItemsPerHome": 13.5,
+      "medianSummaryItemsPerHome": 13
+    },
+    {
+      "year": "2026",
+      "n": 111,
+      "pctWithSafetyKeywordFlag": 77.5,
+      "meanSummaryItemsPerHome": 13.7,
+      "medianSummaryItemsPerHome": 13
+    }
+  ],
+  "byAgeBucket": [
+    {
+      "ageBucket": "New Construction",
+      "n": 109,
+      "pctWithSafetyKeywordFlag": 22.9,
+      "pctWith10PlusItems": 20.2,
+      "meanSummaryItemsPerHome": 7.3,
+      "medianSummaryItemsPerHome": 7
+    },
+    {
+      "ageBucket": "Under 5 Years",
+      "n": 23,
+      "pctWithSafetyKeywordFlag": 34.8,
+      "pctWith10PlusItems": 56.5,
+      "meanSummaryItemsPerHome": 9.3,
+      "medianSummaryItemsPerHome": 10
+    },
+    {
+      "ageBucket": "5–10 Years",
+      "n": 27,
+      "pctWithSafetyKeywordFlag": 66.7,
+      "pctWith10PlusItems": 48.1,
+      "meanSummaryItemsPerHome": 10,
+      "medianSummaryItemsPerHome": 9
+    },
+    {
+      "ageBucket": "11–25 Years",
+      "n": 249,
+      "pctWithSafetyKeywordFlag": 61.4,
+      "pctWith10PlusItems": 85.9,
+      "meanSummaryItemsPerHome": 14.8,
+      "medianSummaryItemsPerHome": 15
+    },
+    {
+      "ageBucket": "26–50 Years",
+      "n": 138,
+      "pctWithSafetyKeywordFlag": 66.7,
+      "pctWith10PlusItems": 89.1,
+      "meanSummaryItemsPerHome": 16.5,
+      "medianSummaryItemsPerHome": 16
+    },
+    {
+      "ageBucket": "Over 50 Years",
+      "n": 15,
+      "pctWithSafetyKeywordFlag": 73.3,
+      "pctWith10PlusItems": 86.7,
+      "meanSummaryItemsPerHome": 16.3,
+      "medianSummaryItemsPerHome": 17
+    }
+  ],
+  "byPropertyType": [
+    {
+      "propertyType": "Single Family (2-Story)",
+      "n": 342,
+      "pctWithSafetyKeywordFlag": 55.6,
+      "meanSummaryItemsPerHome": 14.2,
+      "medianSummaryItemsPerHome": 14
+    },
+    {
+      "propertyType": "Single Family (1-Story)",
+      "n": 113,
+      "pctWithSafetyKeywordFlag": 53.1,
+      "meanSummaryItemsPerHome": 12.9,
+      "medianSummaryItemsPerHome": 13
+    },
+    {
+      "propertyType": "Townhome",
+      "n": 66,
+      "pctWithSafetyKeywordFlag": 53,
+      "meanSummaryItemsPerHome": 10.9,
+      "medianSummaryItemsPerHome": 11
+    },
+    {
+      "propertyType": "Condominium",
+      "n": 27,
+      "pctWithSafetyKeywordFlag": 63,
+      "meanSummaryItemsPerHome": 9.7,
+      "medianSummaryItemsPerHome": 11
+    },
+    {
+      "propertyType": "Other / Mixed",
+      "n": 15,
+      "pctWithSafetyKeywordFlag": 20,
+      "meanSummaryItemsPerHome": 11.4,
+      "medianSummaryItemsPerHome": 13
+    }
+  ],
+  "byCounty": [
+    {
+      "county": "DeKalb",
+      "n": 113,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 59.3,
+      "meanSummaryItemsPerHome": 14.7,
+      "medianSummaryItemsPerHome": 15,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 109,
+          "pctHomesFlagged": 96.5
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 109,
+          "pctHomesFlagged": 96.5
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 102,
+          "pctHomesFlagged": 90.3
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 97,
+          "pctHomesFlagged": 85.8
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 93,
+          "pctHomesFlagged": 82.3
+        }
+      ]
+    },
+    {
+      "county": "Fulton",
+      "n": 99,
+      "pctWithSummaryItem": 99,
+      "pctWithSafetyKeywordFlag": 57.6,
+      "meanSummaryItemsPerHome": 12.9,
+      "medianSummaryItemsPerHome": 13,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 94,
+          "pctHomesFlagged": 94.9
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 90,
+          "pctHomesFlagged": 90.9
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 86,
+          "pctHomesFlagged": 86.9
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 82,
+          "pctHomesFlagged": 82.8
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 69,
+          "pctHomesFlagged": 69.7
+        }
+      ]
+    },
+    {
+      "county": "Gwinnett",
+      "n": 67,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 55.2,
+      "meanSummaryItemsPerHome": 14.3,
+      "medianSummaryItemsPerHome": 13,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 63,
+          "pctHomesFlagged": 94
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 61,
+          "pctHomesFlagged": 91
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 60,
+          "pctHomesFlagged": 89.6
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 58,
+          "pctHomesFlagged": 86.6
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 57,
+          "pctHomesFlagged": 85.1
+        }
+      ]
+    },
+    {
+      "county": "Henry",
+      "n": 51,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 45.1,
+      "meanSummaryItemsPerHome": 12.1,
+      "medianSummaryItemsPerHome": 10,
+      "top5Categories": [
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 47,
+          "pctHomesFlagged": 92.2
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 43,
+          "pctHomesFlagged": 84.3
+        },
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 43,
+          "pctHomesFlagged": 84.3
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 40,
+          "pctHomesFlagged": 78.4
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 36,
+          "pctHomesFlagged": 70.6
+        }
+      ]
+    },
+    {
+      "county": "Cobb",
+      "n": 40,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 57.5,
+      "meanSummaryItemsPerHome": 11.9,
+      "medianSummaryItemsPerHome": 11.5,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 38,
+          "pctHomesFlagged": 95
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 37,
+          "pctHomesFlagged": 92.5
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 33,
+          "pctHomesFlagged": 82.5
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 30,
+          "pctHomesFlagged": 75
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 25,
+          "pctHomesFlagged": 62.5
+        }
+      ]
+    },
+    {
+      "county": "Clayton",
+      "n": 35,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 54.3,
+      "meanSummaryItemsPerHome": 15.1,
+      "medianSummaryItemsPerHome": 14,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 35,
+          "pctHomesFlagged": 100
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 35,
+          "pctHomesFlagged": 100
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 33,
+          "pctHomesFlagged": 94.3
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 33,
+          "pctHomesFlagged": 94.3
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 28,
+          "pctHomesFlagged": 80
+        }
+      ]
+    },
+    {
+      "county": "Rockdale",
+      "n": 25,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 84,
+      "meanSummaryItemsPerHome": 15.6,
+      "medianSummaryItemsPerHome": 15,
+      "top5Categories": [
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 96
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 96
+        },
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 96
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 22,
+          "pctHomesFlagged": 88
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 20,
+          "pctHomesFlagged": 80
+        }
+      ]
+    },
+    {
+      "county": "Newton",
+      "n": 25,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 48,
+      "meanSummaryItemsPerHome": 13.3,
+      "medianSummaryItemsPerHome": 13,
+      "top5Categories": [
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 96
+        },
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 24,
+          "pctHomesFlagged": 96
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 23,
+          "pctHomesFlagged": 92
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 19,
+          "pctHomesFlagged": 76
+        },
+        {
+          "category": "HVAC (Heating & Cooling)",
+          "homesFlagged": 19,
+          "pctHomesFlagged": 76
+        }
+      ]
+    },
+    {
+      "county": "Douglas",
+      "n": 22,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 59.1,
+      "meanSummaryItemsPerHome": 14.5,
+      "medianSummaryItemsPerHome": 15,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 22,
+          "pctHomesFlagged": 100
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 22,
+          "pctHomesFlagged": 100
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 21,
+          "pctHomesFlagged": 95.5
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 19,
+          "pctHomesFlagged": 86.4
+        },
+        {
+          "category": "Electrical System",
+          "homesFlagged": 19,
+          "pctHomesFlagged": 86.4
+        }
+      ]
+    },
+    {
+      "county": "Barrow",
+      "n": 17,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 29.4,
+      "meanSummaryItemsPerHome": 7.8,
+      "medianSummaryItemsPerHome": 7,
+      "top5Categories": [
+        {
+          "category": "Interiors, Doors & Windows",
+          "homesFlagged": 17,
+          "pctHomesFlagged": 100
+        },
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 15,
+          "pctHomesFlagged": 88.2
+        },
+        {
+          "category": "Roofing",
+          "homesFlagged": 12,
+          "pctHomesFlagged": 70.6
+        },
+        {
+          "category": "Plumbing System",
+          "homesFlagged": 12,
+          "pctHomesFlagged": 70.6
+        }
+      ]
+    },
+    {
+      "county": "Hall",
+      "n": 10,
+      "pctWithSummaryItem": 100,
+      "pctWithSafetyKeywordFlag": 10,
+      "meanSummaryItemsPerHome": 9.5,
+      "medianSummaryItemsPerHome": 8,
+      "top5Categories": [
+        {
+          "category": "Exterior & Drainage",
+          "homesFlagged": 10,
+          "pctHomesFlagged": 100
+        }
+      ]
+    }
+  ]
+}

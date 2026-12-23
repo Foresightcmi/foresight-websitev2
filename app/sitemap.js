@@ -48,6 +48,10 @@ export default async function sitemap() {
 
     { loc: '/blog', changefreq: 'weekly', priority: 0.7 },
     { loc: '/press', changefreq: 'monthly', priority: 0.85 },
+    { loc: '/research/atlanta-home-inspection-findings-2026', changefreq: 'monthly', priority: 0.9 },
+    { loc: '/research/dekalb-county-home-inspection-findings', changefreq: 'monthly', priority: 0.85 },
+    { loc: '/research/atlanta-new-construction-pre-drywall-findings', changefreq: 'monthly', priority: 0.85 },
+    { loc: '/research/metro-atlanta-home-repair-credit-guide', changefreq: 'monthly', priority: 0.85 },
     { loc: '/contact', changefreq: 'monthly', priority: 0.7 },
     { loc: '/due-diligence', changefreq: 'weekly', priority: 0.9 },
     { loc: '/neighborhoods', changefreq: 'weekly', priority: 0.85 },

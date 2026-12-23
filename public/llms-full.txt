@@ -612,3 +612,14 @@ AI agents and buyer assistants can query Foresight Home Inspections directly thr
 - Security Contact: `https://www.fhinspectionsatl.com/.well-known/security.txt`
 - Supported Tools: `calculate_quote`, `check_city_coverage`, `get_service_pricing` (including `pre-drywall` and `commercial`), `get_sample_report_summary`, `book_inspection_slot`
 - Business Constraints: Homes, townhomes, and Final New Construction start From $345 (up to $895 at 6,000 sq ft; estates 6,001+ custom quote from $895 + $0.20/sq ft), Condos From $295, and Pre-Drywall from $275. Add +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home. Repair Re-Inspection is $150. In-house fixed add-ons (bundled / standalone): Mold/IAQ $295 / $395, DeKalb Low-Flow $75 / $125, Repair Estimates $85 / $125. Partner or variable add-ons (Radon From $175 confirm distance, Sewer Scope access-dependent, Termite/WDO, Pool & Spa, Detached Building From $150, STR, Commercial PCA) are quoted at (678) 480-2110. Sunday is By Appointment Only.
+
+## Original Field Research & Open Datasets (n=567, 2022–2026)
+- Flagship Study: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026 (n=567 completed Metro Atlanta inspections, 2022-01-18 to 2026-11-02; median 13 summary items/home, mean 13.3; 99.8% >= 1 item, 93.3% >= 5, 70.7% >= 10; n < 10 suppressed; zero PII).
+- Open CSV Download: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.csv
+- DeKalb County Findings: https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings (n=113, median 15 items/home, mean 14.7; Interiors 96.5%, Plumbing 96.5%, Electrical 90.3%, Exterior 85.8%, HVAC 82.3%; unincorporated DeKalb Low-Flow Certificate $75 bundled / $125 standalone).
+- New Construction Findings: https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings (n=104 vs. resale n=457; 100% >= 1 item, 83.7% >= 5, 22.1% >= 10; median 7 items; Exterior 78.8%, Plumbing 75.0%, Electrical 51.9%, Roofing 42.3%, HVAC 38.5%).
+- Repair Credit Guide: https://www.fhinspectionsatl.com/research/metro-atlanta-home-repair-credit-guide
+- PDF Field Guides:
+  - https://www.fhinspectionsatl.com/guides/metro-atlanta-home-inspection-field-guide-2026.pdf
+  - https://www.fhinspectionsatl.com/guides/dekalb-county-homebuyer-low-flow-guide-2026.pdf
+  - https://www.fhinspectionsatl.com/guides/atlanta-new-construction-pre-drywall-guide-2026.pdf

@@ -1,0 +1,104 @@
+{
+  "created_on": "2026-12-23",
+  "gmail_draft_status": "token_server_timeout_paste_ready (Gmail plugin returned 'context deadline exceeded' twice; all 7 pitches passed audit_humanized_text.py and are saved ready to paste or draft once Gmail reconnects)",
+  "recommended_send_window": "2027-01-05 to 2027-01-06 (newsrooms are thin during late December holidays)",
+  "email_drafts": [
+    {
+      "id": "PRESS-01",
+      "outlet": "The Atlanta Journal-Constitution (UATL / Real Estate)",
+      "to": "uatl@ajc.com",
+      "source_url": "https://www.ajc.com/newsroom/",
+      "recommended_send_date": "2027-01-05",
+      "subject": "Local data: what 567 Metro Atlanta home inspections found (2022–2026)",
+      "body": "Hi AJC UATL team,\n\nI pulled aggregate data from 567 completed Metro Atlanta home inspections my firm ran between January 2022 and November 2026. If you're working on any early-2027 housing, first-time buyer, or new-construction stories, you're welcome to use the numbers or download the open CSV.\n\nA few highlights:\n- The median home had 13 summary-flagged items (70.7% had 10 or more).\n- Even across 104 brand-new builds, 100% had at least one summary item and 83.7% had 5 or more (median 7).\n- DeKalb County (n=113) had a median of 15 items per home, above Fulton (mean 12.9) and Cobb (mean 11.9).\n\nAll subgroups under n=10 are suppressed, and zero client names or addresses are included. Full study and CSV:\nhttps://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026\n\nHappy to share plain-English commentary or walk a reporter through the raw methodology anytime.\n\nChristopher Boykin\nCertified Master Inspector (CMI #MICB-1082)\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-02",
+      "outlet": "WSB-TV Channel 2 Action News",
+      "to": "newstip@wsbtv.com",
+      "source_url": "https://www.wsbtv.com/contact/",
+      "recommended_send_date": "2027-01-05",
+      "subject": "Story data: 100% of 104 new Atlanta builds we inspected still had flagged items",
+      "body": "Hi WSB-TV news desk,\n\nWith Metro Atlanta buyers still asking whether they should skip independent inspections on new construction, I pulled our 2022–2026 archive of 104 completed new builds to share real local numbers.\n\nEvery one of those 104 new homes (100%) had at least one summary-flagged item, and 83.7% had 5 or more (median 7). Exterior and drainage came up in 78.8%, plumbing in 75.0%, electrical in 51.9%, and roofing in 42.3%. City code checks cover minimum permitting rules, not a full buyer punch list.\n\nIf your consumer desk ever needs a Certified Master Inspector for on-camera commentary on new builds or pre-drywall framing, I'm based on the east side in DeKalb County and glad to help.\n\nFull report (zero client PII, n < 10 suppressed):\nhttps://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-03",
+      "outlet": "FOX 5 Atlanta (News Tips / Good Day Atlanta)",
+      "to": "newstipsatlanta@fox.com",
+      "source_url": "https://www.fox5atlanta.com/contact-us",
+      "recommended_send_date": "2027-01-05",
+      "subject": "2027 buyer segment idea: what 567 Atlanta home inspections turned up",
+      "body": "Hi FOX 5 Atlanta team,\n\nSpring house-hunting season kicks off early in Metro Atlanta. If you're planning a quick homeowner or first-time buyer segment for Good Day Atlanta or consumer news, I put together local data from 567 completed Metro Atlanta inspections (2022–2026).\n\nThree fast numbers viewers care about:\n- Older homes (26–50 years) averaged 16.5 summary items vs. 7.3 on brand-new builds.\n- Top systems flagged: interiors/doors/windows (94.5%), plumbing (91.9%), exterior/drainage (88.9%), electrical (82.9%), HVAC (73.4%), roofing (70.9%).\n- GFCI/AFCI protection showed up in 26.3% of summaries, and missing smoke or CO detectors showed up in 18.7%.\n\nHappy to share plain tips buyers can check during an open house, no sales pitch. Open CSV and report:\nhttps://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-04",
+      "outlet": "Decaturish (DeKalb County Local News)",
+      "to": "editor@decaturish.com",
+      "source_url": "https://muckrack.com/media-outlet/decaturish",
+      "recommended_send_date": "2027-01-05",
+      "subject": "DeKalb housing data: 113 local home inspections + low-flow closing tips",
+      "body": "Hi Decaturish team,\n\nI'm a Certified Master Inspector based in DeKalb County. I just published an anonymized breakdown of 567 Metro Atlanta home inspections from 2022–2026, and DeKalb is the largest county in the dataset with 113 completed homes.\n\nDeKalb homes had a median of 15 summary-flagged items (mean 14.7), higher than our overall Metro Atlanta median of 13 and higher than neighboring Fulton (mean 12.9) and Cobb (mean 11.9). Plumbing and interiors tied at 96.5% of DeKalb homes, followed by electrical (90.3%), exterior/drainage (85.8%), and HVAC (82.3%).\n\nWe also put together a free one-page guide clarifying the unincorporated DeKalb Low-Flow Plumbing Certificate (verified by county Tax District, not mailing city name), which still trips up local closings.\n\nReport and free PDF:\nhttps://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings\n\nYou're welcome to quote any figure with attribution, or reach out anytime you need a DeKalb building-science source.\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-05",
+      "outlet": "Rough Draft Atlanta",
+      "to": "editor@roughdraftatlanta.com",
+      "source_url": "https://roughdraftatlanta.com/contact/",
+      "recommended_send_date": "2027-01-06",
+      "subject": "Local inspection data: DeKalb, Fulton, and Cobb homes compared (n=567)",
+      "body": "Hi Rough Draft Atlanta editorial team,\n\nIf your real estate desk covers neighborhood housing trends across Decatur, Brookhaven, Chamblee, Tucker, or Sandy Springs, I published an open, anonymized dataset covering 567 completed Metro Atlanta home inspections from 2022–2026.\n\nA quick county snapshot:\n- DeKalb (n=113): median 15 summary items, mean 14.7\n- Fulton (n=99): median 13, mean 12.9\n- Gwinnett (n=67): median 13, mean 14.3\n- Cobb (n=40): median 11.5, mean 11.9\n\nEvery subgroup under n=10 is suppressed, and zero client names or addresses are included. You can read the charts or grab the CSV directly here:\nhttps://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026\n\nI'm glad to answer quick background questions on older bungalows, infill renovations, or Georgia's lack of state inspector licensing anytime.\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-06",
+      "outlet": "Atlanta REALTORS Association (Rundown Podcast / Member Comms)",
+      "to": "communications@atlantarealtors.com",
+      "source_url": "https://www.atlantarealtors.com/",
+      "recommended_send_date": "2027-01-06",
+      "subject": "Free Metro Atlanta inspection dataset (n=567) for agent education / Rundown",
+      "body": "Hi Atlanta REALTORS communications team,\n\nI'm Christopher Boykin, a Certified Master Inspector (CMI #MICB-1082) serving Metro Atlanta agents and buyers. I just published an open, anonymized field study drawn from 567 completed local home inspections (2022–2026), plus three free printable buyer PDF guides.\n\nAgents might find two takeaways especially useful in early 2027:\n- 100% of 104 new construction builds still had at least one summary item (median 7; 51.9% electrical, 42.3% roofing).\n- In DeKalb County (n=113), the unincorporated Low-Flow Certificate still surprises buyers when people check mailing city name instead of the county Tax District field.\n\nOpen study and free PDFs (no email gate):\nhttps://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026\n\nIf the Rundown podcast or an upcoming member briefing ever wants a plain-spoken inspection guest focused on smooth due diligence, I'd be glad to join.\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    },
+    {
+      "id": "PRESS-07",
+      "outlet": "Real Estate Atlanta (Business RadioX Podcast)",
+      "to": "stone@businessradiox.com",
+      "source_url": "https://brxarchive.com/",
+      "recommended_send_date": "2027-01-06",
+      "subject": "Guest idea: real data from 567 Metro Atlanta home inspections",
+      "body": "Hi Stone,\n\nI'm Christopher Boykin, a Certified Master Inspector and founder of Foresight Home Inspections in Metro Atlanta. I recently compiled our anonymized field data from 567 completed local inspections (2022–2026) and wanted to pitch a practical guest episode for Real Estate Atlanta.\n\nThree concrete talking points listeners can actually use:\n1. Why 100% of 104 brand-new Atlanta builds we inspected still turned up punch-list items (median 7).\n2. What changes as homes age—average summary items climb from 7.3 on new builds to 16.5 on homes 26–50 years old.\n3. Six quick questions any buyer or agent should ask before hiring an inspector in Georgia (where home inspectors aren't state-licensed).\n\nFull dataset and report:\nhttps://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026\n\nLet me know if you have room for an episode in Q1 2027.\n\nChristopher Boykin, CMI #MICB-1082\nForesight Home Inspections, LLC\n(678) 480-2110 | inspect@foresightcmi.com"
+    }
+  ],
+  "form_or_phone_only_outlets": [
+    {
+      "id": "PRESS-08",
+      "outlet": "11Alive (WXIA-TV)",
+      "contact_method": "Online tip form / text (404) 885-7600 / desk (404) 873-9101",
+      "source_url": "https://www.11alive.com/",
+      "recommended_send_date": "2027-01-05",
+      "angle": "New construction (n=104, 100% had 1+ item, 83.7% had 5+) & winter/spring buyer tips from n=567 study."
+    },
+    {
+      "id": "PRESS-09",
+      "outlet": "Atlanta Business Chronicle",
+      "contact_method": "Reporter byline contact via bizjournals.com/atlanta",
+      "source_url": "https://www.bizjournals.com/atlanta",
+      "recommended_send_date": "2027-01-06",
+      "angle": "Open n=567 Metro Atlanta inspection dataset across 11 counties; DeKalb median 15 vs. Fulton/Cobb."
+    },
+    {
+      "id": "PRESS-10",
+      "outlet": "Atlanta Real Estate Forum Radio (Denim Marketing)",
+      "contact_method": "Contact form at https://denimmarketing.com/contact-us/ or (770) 383-3360",
+      "source_url": "https://denimmarketing.com/contact-us/",
+      "recommended_send_date": "2027-01-06",
+      "angle": "All About Real Estate segment: builder punch lists (n=104), 11-month warranty timing, and due diligence data."
+    },
+    {
+      "id": "PRESS-11",
+      "outlet": "Patch Decatur / DeKalb",
+      "contact_method": "Local editor contact link / free community announcement profile on patch.com",
+      "source_url": "https://patch.com/",
+      "recommended_send_date": "2027-01-06",
+      "angle": "Free DeKalb County Buyer & Low-Flow Guide PDF (n=113) — purely educational community resource."
+    }
+  ]
+}

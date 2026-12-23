@@ -1,0 +1,132 @@
+group_type,group_value,metric,group_n,value,unit
+overall,Metro Atlanta,distinct_completed_inspections,567,567,count
+overall,Metro Atlanta,homes_with_summary_item_pct,567,99.8,percent
+overall,Metro Atlanta,homes_with_5plus_summary_items_pct,567,93.3,percent
+overall,Metro Atlanta,homes_with_10plus_summary_items_pct,567,70.7,percent
+overall,Metro Atlanta,homes_with_safety_keyword_flag_pct,567,54.1,percent
+overall,Metro Atlanta,mean_summary_items_per_home,567,13.3,items
+overall,Metro Atlanta,median_summary_items_per_home,567,13,items
+category_summary_flagged,"Interiors, Doors & Windows",homes_flagged,567,536,count
+category_summary_flagged,"Interiors, Doors & Windows",pct_homes_flagged,567,94.5,percent
+category_summary_flagged,Plumbing System,homes_flagged,567,521,count
+category_summary_flagged,Plumbing System,pct_homes_flagged,567,91.9,percent
+category_summary_flagged,Exterior & Drainage,homes_flagged,567,504,count
+category_summary_flagged,Exterior & Drainage,pct_homes_flagged,567,88.9,percent
+category_summary_flagged,Electrical System,homes_flagged,567,470,count
+category_summary_flagged,Electrical System,pct_homes_flagged,567,82.9,percent
+category_summary_flagged,HVAC (Heating & Cooling),homes_flagged,567,416,count
+category_summary_flagged,HVAC (Heating & Cooling),pct_homes_flagged,567,73.4,percent
+category_summary_flagged,Roofing,homes_flagged,567,402,count
+category_summary_flagged,Roofing,pct_homes_flagged,567,70.9,percent
+category_summary_flagged,"Attic, Insulation & Ventilation",homes_flagged,567,242,count
+category_summary_flagged,"Attic, Insulation & Ventilation",pct_homes_flagged,567,42.7,percent
+category_summary_flagged,Built-In Kitchen Appliances,homes_flagged,567,228,count
+category_summary_flagged,Built-In Kitchen Appliances,pct_homes_flagged,567,40.2,percent
+category_summary_flagged,Garage,homes_flagged,567,225,count
+category_summary_flagged,Garage,pct_homes_flagged,567,39.7,percent
+category_summary_flagged,Structure & Foundation,homes_flagged,567,161,count
+category_summary_flagged,Structure & Foundation,pct_homes_flagged,567,28.4,percent
+safety_signal,GFCI / AFCI protection,pct_of_homes,567,26.3,percent
+safety_signal,General fire / shock / safety hazard note,pct_of_homes,567,22.2,percent
+safety_signal,Missing smoke / CO detector safety,pct_of_homes,567,18.7,percent
+safety_signal,Electrical double-tap / grounding / wiring,pct_of_homes,567,9.7,percent
+safety_signal,Stair handrail / baluster / trip hazard,pct_of_homes,567,9.7,percent
+safety_signal,TPR valve / gas / flue safety,pct_of_homes,567,1.9,percent
+build_status,New Construction,mean_summary_items_per_home,104,7.6,items
+build_status,New Construction,pct_with_safety_keyword_flag,104,25,percent
+build_status,Resale,mean_summary_items_per_home,457,14.7,items
+build_status,Resale,pct_with_safety_keyword_flag,457,61.5,percent
+home_age,New Construction,mean_summary_items_per_home,109,7.3,items
+home_age,New Construction,pct_with_safety_keyword_flag,109,22.9,percent
+home_age,Under 5 Years,mean_summary_items_per_home,23,9.3,items
+home_age,Under 5 Years,pct_with_safety_keyword_flag,23,34.8,percent
+home_age,5–10 Years,mean_summary_items_per_home,27,10,items
+home_age,5–10 Years,pct_with_safety_keyword_flag,27,66.7,percent
+home_age,11–25 Years,mean_summary_items_per_home,249,14.8,items
+home_age,11–25 Years,pct_with_safety_keyword_flag,249,61.4,percent
+home_age,26–50 Years,mean_summary_items_per_home,138,16.5,items
+home_age,26–50 Years,pct_with_safety_keyword_flag,138,66.7,percent
+home_age,Over 50 Years,mean_summary_items_per_home,15,16.3,items
+home_age,Over 50 Years,pct_with_safety_keyword_flag,15,73.3,percent
+property_type,Single Family (2-Story),mean_summary_items_per_home,342,14.2,items
+property_type,Single Family (2-Story),pct_with_safety_keyword_flag,342,55.6,percent
+property_type,Single Family (1-Story),mean_summary_items_per_home,113,12.9,items
+property_type,Single Family (1-Story),pct_with_safety_keyword_flag,113,53.1,percent
+property_type,Townhome,mean_summary_items_per_home,66,10.9,items
+property_type,Townhome,pct_with_safety_keyword_flag,66,53,percent
+property_type,Condominium,mean_summary_items_per_home,27,9.7,items
+property_type,Condominium,pct_with_safety_keyword_flag,27,63,percent
+property_type,Other / Mixed,mean_summary_items_per_home,15,11.4,items
+property_type,Other / Mixed,pct_with_safety_keyword_flag,15,20,percent
+county,DeKalb County,mean_summary_items_per_home,113,14.7,items
+county,DeKalb County,pct_with_safety_keyword_flag,113,59.3,percent
+county_category:DeKalb,"Interiors, Doors & Windows",pct_homes_flagged,113,96.5,percent
+county_category:DeKalb,Plumbing System,pct_homes_flagged,113,96.5,percent
+county_category:DeKalb,Electrical System,pct_homes_flagged,113,90.3,percent
+county_category:DeKalb,Exterior & Drainage,pct_homes_flagged,113,85.8,percent
+county_category:DeKalb,HVAC (Heating & Cooling),pct_homes_flagged,113,82.3,percent
+county,Fulton County,mean_summary_items_per_home,99,12.9,items
+county,Fulton County,pct_with_safety_keyword_flag,99,57.6,percent
+county_category:Fulton,"Interiors, Doors & Windows",pct_homes_flagged,99,94.9,percent
+county_category:Fulton,Plumbing System,pct_homes_flagged,99,90.9,percent
+county_category:Fulton,Electrical System,pct_homes_flagged,99,86.9,percent
+county_category:Fulton,Exterior & Drainage,pct_homes_flagged,99,82.8,percent
+county_category:Fulton,HVAC (Heating & Cooling),pct_homes_flagged,99,69.7,percent
+county,Gwinnett County,mean_summary_items_per_home,67,14.3,items
+county,Gwinnett County,pct_with_safety_keyword_flag,67,55.2,percent
+county_category:Gwinnett,"Interiors, Doors & Windows",pct_homes_flagged,67,94,percent
+county_category:Gwinnett,Exterior & Drainage,pct_homes_flagged,67,91,percent
+county_category:Gwinnett,Plumbing System,pct_homes_flagged,67,89.6,percent
+county_category:Gwinnett,HVAC (Heating & Cooling),pct_homes_flagged,67,86.6,percent
+county_category:Gwinnett,Electrical System,pct_homes_flagged,67,85.1,percent
+county,Henry County,mean_summary_items_per_home,51,12.1,items
+county,Henry County,pct_with_safety_keyword_flag,51,45.1,percent
+county_category:Henry,Plumbing System,pct_homes_flagged,51,92.2,percent
+county_category:Henry,Exterior & Drainage,pct_homes_flagged,51,84.3,percent
+county_category:Henry,"Interiors, Doors & Windows",pct_homes_flagged,51,84.3,percent
+county_category:Henry,Electrical System,pct_homes_flagged,51,78.4,percent
+county_category:Henry,HVAC (Heating & Cooling),pct_homes_flagged,51,70.6,percent
+county,Cobb County,mean_summary_items_per_home,40,11.9,items
+county,Cobb County,pct_with_safety_keyword_flag,40,57.5,percent
+county_category:Cobb,"Interiors, Doors & Windows",pct_homes_flagged,40,95,percent
+county_category:Cobb,Exterior & Drainage,pct_homes_flagged,40,92.5,percent
+county_category:Cobb,Plumbing System,pct_homes_flagged,40,82.5,percent
+county_category:Cobb,Electrical System,pct_homes_flagged,40,75,percent
+county_category:Cobb,Roofing,pct_homes_flagged,40,62.5,percent
+county,Clayton County,mean_summary_items_per_home,35,15.1,items
+county,Clayton County,pct_with_safety_keyword_flag,35,54.3,percent
+county_category:Clayton,"Interiors, Doors & Windows",pct_homes_flagged,35,100,percent
+county_category:Clayton,Plumbing System,pct_homes_flagged,35,100,percent
+county_category:Clayton,Exterior & Drainage,pct_homes_flagged,35,94.3,percent
+county_category:Clayton,Electrical System,pct_homes_flagged,35,94.3,percent
+county_category:Clayton,HVAC (Heating & Cooling),pct_homes_flagged,35,80,percent
+county,Rockdale County,mean_summary_items_per_home,25,15.6,items
+county,Rockdale County,pct_with_safety_keyword_flag,25,84,percent
+county_category:Rockdale,Plumbing System,pct_homes_flagged,25,96,percent
+county_category:Rockdale,Exterior & Drainage,pct_homes_flagged,25,96,percent
+county_category:Rockdale,"Interiors, Doors & Windows",pct_homes_flagged,25,96,percent
+county_category:Rockdale,Electrical System,pct_homes_flagged,25,88,percent
+county_category:Rockdale,Roofing,pct_homes_flagged,25,80,percent
+county,Newton County,mean_summary_items_per_home,25,13.3,items
+county,Newton County,pct_with_safety_keyword_flag,25,48,percent
+county_category:Newton,Exterior & Drainage,pct_homes_flagged,25,96,percent
+county_category:Newton,"Interiors, Doors & Windows",pct_homes_flagged,25,96,percent
+county_category:Newton,Plumbing System,pct_homes_flagged,25,92,percent
+county_category:Newton,Electrical System,pct_homes_flagged,25,76,percent
+county_category:Newton,HVAC (Heating & Cooling),pct_homes_flagged,25,76,percent
+county,Douglas County,mean_summary_items_per_home,22,14.5,items
+county,Douglas County,pct_with_safety_keyword_flag,22,59.1,percent
+county_category:Douglas,"Interiors, Doors & Windows",pct_homes_flagged,22,100,percent
+county_category:Douglas,Plumbing System,pct_homes_flagged,22,100,percent
+county_category:Douglas,Exterior & Drainage,pct_homes_flagged,22,95.5,percent
+county_category:Douglas,Roofing,pct_homes_flagged,22,86.4,percent
+county_category:Douglas,Electrical System,pct_homes_flagged,22,86.4,percent
+county,Barrow County,mean_summary_items_per_home,17,7.8,items
+county,Barrow County,pct_with_safety_keyword_flag,17,29.4,percent
+county_category:Barrow,"Interiors, Doors & Windows",pct_homes_flagged,17,100,percent
+county_category:Barrow,Exterior & Drainage,pct_homes_flagged,17,88.2,percent
+county_category:Barrow,Roofing,pct_homes_flagged,17,70.6,percent
+county_category:Barrow,Plumbing System,pct_homes_flagged,17,70.6,percent
+county,Hall County,mean_summary_items_per_home,10,9.5,items
+county,Hall County,pct_with_safety_keyword_flag,10,10,percent
+county_category:Hall,Exterior & Drainage,pct_homes_flagged,10,100,percent

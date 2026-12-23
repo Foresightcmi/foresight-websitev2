@@ -1,0 +1,41 @@
+{
+  "audited_on": "2026-12-23",
+  "retrieved_on": "2026-12-23",
+  "paste_ready_nap_block": {
+    "legal_name": "Foresight Home Inspections, LLC",
+    "lead_inspector": "Christopher Boykin, CMI (#MICB-1082 | InterNACHI #NACHI18051119 | Member #176873)",
+    "phone": "(678) 480-2110",
+    "email": "inspect@foresightcmi.com",
+    "website": "https://www.fhinspectionsatl.com",
+    "service_area_note": "Metro Atlanta (50-mile radius, 20 counties, 87 municipalities). Hide street address in visible copy where SAB toggle is supported.",
+    "address_for_verification_only": "1816 South Deshon Road, Lithonia, GA 30058",
+    "primary_category": "Home inspector",
+    "hours": "Mon-Sat 8:00 AM - 8:00 PM | Sun: By Appointment Only",
+    "description_short": "Certified Master Inspector-led Metro Atlanta home inspection company. Two certified inspectors on every full residential home From $345 (condos From $295, Pre-Drywall From $275). Includes infrared thermal imaging, 4K aerial roof scans where safe, same-day digital reports, and up to $35,000 in combined protection.",
+    "description_long": "Foresight Home Inspections, LLC is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). We send two certified inspectors to every full residential property across 87 Metro Atlanta cities in 20 Georgia counties. Single-family homes, pre-listing, 11-month builder warranty, and final new construction start From $345; condos From $295; Phase 1 Pre-Drywall From $275; repair re-inspections $150. Add-ons: Mold & Air Quality $295 bundled / $395 standalone; unincorporated DeKalb Low-Flow Certificate $75 bundled / $125 standalone; Repair Cost Estimate $85 bundled / $125 standalone; Radon From $175 (call to confirm distance); Detached Building From $150. Sewer scope, pool, termite/WDO, STR compliance, and commercial PCA: call (678) 480-2110 for quote. Not offered: EIFS/stucco or ADA assessments.",
+    "social_links": {
+      "youtube": "https://www.youtube.com/@fhinspectionsatl",
+      "facebook": "https://facebook.com/fhinspectionsatl",
+      "instagram": "https://www.instagram.com/fhinspectionsatl/",
+      "tiktok": "https://www.tiktok.com/@fhinspectionsatl",
+      "linkedin": "https://www.linkedin.com/company/foresight-home-inspections-llc/"
+    }
+  },
+  "directories": [
+    { "name": "InterNACHI Certified Inspector Directory", "exists": true, "nap_match": "verified_active", "source_url": "https://www.nachi.org/certified-inspectors/christopher-boykin-cmi-176873", "http_status": 200, "retrieved_on": "2026-12-23", "action_needed": "None (live HTTP 200). Keep bio & link to fhinspectionsatl.com current." },
+    { "name": "MICB Certified Master Inspector Registry", "exists": true, "nap_match": "verified_active", "source_url": "https://certifiedmasterinspector.org/verify/christopher-boykin-5981", "http_status": 200, "retrieved_on": "2026-12-23", "action_needed": "None (live HTTP 200)." },
+    { "name": "Google Business Profile", "exists": true, "nap_match": "unverified_count_needs_gbp_check", "source_url": "https://g.page/r/CaK5MZOz_FBtEBM/review", "http_status": 200, "retrieved_on": "2026-12-23", "action_needed": "Confirm exact live review count & secondary categories (Commercial real estate inspector) inside GBP dashboard." },
+    { "name": "Bing Places for Business", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.bingplaces.com/", "retrieved_on": "2026-12-23", "action_needed": "Import directly from verified Google Business Profile (powers ChatGPT Search & Copilot)." },
+    { "name": "Apple Business Connect", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://businessconnect.apple.com/", "retrieved_on": "2026-12-23", "action_needed": "Claim free place card (powers Apple Maps, Siri & Apple Intelligence)." },
+    { "name": "Yelp Business Profile", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://biz.yelp.com/", "retrieved_on": "2026-12-23", "action_needed": "Claim/create free SAB profile with paste-ready NAP block (avoid paid Yelp Ads)." },
+    { "name": "Better Business Bureau (Atlanta & NE GA)", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.bbb.org/us/ga/atlanta", "retrieved_on": "2026-12-23", "action_needed": "Request free BBB business profile listing (accreditation is paid — optional)." },
+    { "name": "Nextdoor Business Page", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://business.nextdoor.com/", "retrieved_on": "2026-12-23", "action_needed": "Create free neighborhood business page covering Lithonia, Decatur, Stone Mountain & Tucker." },
+    { "name": "Foursquare Places", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://foursquare.com/", "retrieved_on": "2026-12-23", "action_needed": "Submit/claim free POI listing using paste-ready NAP block." },
+    { "name": "Angi (Angie's List)", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.angi.com/", "retrieved_on": "2026-12-23", "action_needed": "Create free basic listing only (decline paid leads)." },
+    { "name": "Thumbtack", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.thumbtack.com/", "retrieved_on": "2026-12-23", "action_needed": "Optional free profile setup (no paid lead spend without approval)." },
+    { "name": "Porch", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://porch.com/", "retrieved_on": "2026-12-23", "action_needed": "Claim/create free inspector listing." },
+    { "name": "InspectorPages", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.inspectorpages.com/", "retrieved_on": "2026-12-23", "action_needed": "Submit free inspector directory listing with CMI #MICB-1082." },
+    { "name": "Zillow / Manta / DeKalb Chamber", "exists": false, "nap_match": "not_found_in_search", "source_url": "https://www.dekalbchamber.org/", "retrieved_on": "2026-12-23", "action_needed": "Check Zillow/Manta free listings; note DeKalb Chamber membership is paid (owner decision)." }
+  ],
+  "note": "search_web found no indexed third-party profiles for Yelp, BBB, Angi, Thumbtack, Porch, Nextdoor, Foursquare, Bing Places, Apple Maps, InspectorPages, Zillow, Manta, or DeKalb Chamber as of 2026-12-23. That does not guarantee zero unindexed accounts, so check logins before creating duplicates."
+}

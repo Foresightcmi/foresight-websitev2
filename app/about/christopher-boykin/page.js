@@ -489,6 +489,13 @@ export default function ChristopherBoykinCvPage() {
                 Instant Quote (From $345)
               </Link>
               <Link
+                href="/research/atlanta-home-inspection-findings-2026"
+                className="btn btn-outline-light"
+                style={{ padding: '0.9rem 1.5rem', borderColor: 'rgba(212, 175, 55, 0.7)', color: '#FDE047' }}
+              >
+                2026 Field Study (n=567)
+              </Link>
+              <Link
                 href="/"
                 className="btn btn-outline-light"
                 style={{ padding: '0.9rem 1.5rem', borderColor: 'rgba(212, 175, 55, 0.45)', color: '#FDE047' }}

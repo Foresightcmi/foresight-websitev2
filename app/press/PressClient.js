@@ -114,7 +114,21 @@ export default function PressClient() {
             >
               Ready-to-Cite Quotes &rarr;
             </a>
+            <a
+              href="/research/atlanta-home-inspection-findings-2026"
+              className="btn btn-outline"
+              style={{ padding: '0.95rem 2.25rem', fontSize: '1.1rem', borderColor: '#FFFFFF', color: '#FFFFFF', fontWeight: 700 }}
+            >
+              2026 Field Study (n=567) &rarr;
+            </a>
           </div>
+          <p style={{ color: '#CBD5E1', fontSize: '0.95rem', marginTop: '1.25rem' }}>
+            Original Research &amp; Open CSV:{' '}
+            <a href="/research/atlanta-home-inspection-findings-2026" style={{ color: '#FDE047', textDecoration: 'underline' }}>Metro Atlanta Study (n=567)</a>{' '}|{' '}
+            <a href="/research/dekalb-county-home-inspection-findings" style={{ color: '#FDE047', textDecoration: 'underline' }}>DeKalb County (n=113)</a>{' '}|{' '}
+            <a href="/research/atlanta-new-construction-pre-drywall-findings" style={{ color: '#FDE047', textDecoration: 'underline' }}>New Construction (n=104)</a>{' '}|{' '}
+            <a href="/research/metro-atlanta-home-repair-credit-guide" style={{ color: '#FDE047', textDecoration: 'underline' }}>Repair Credit Guide</a>
+          </p>
         </div>
       </section>
 

@@ -1,0 +1,56 @@
+{
+  "retrieved_on": "2026-12-23",
+  "headshot_path": "C:\\Users\\fores\\.gemini\\antigravity\\scratch\\foresight-website\\public\\images\\Christopher_Boykin.jpg",
+  "headshot_public_url": "https://www.fhinspectionsatl.com/images/Christopher_Boykin.jpg",
+  "bios": {
+    "bio_50_words": "Christopher Boykin is a Certified Master Inspector (CMI #MICB-1082) and founder of Foresight Home Inspections, LLC in Metro Atlanta. He leads two-inspector teams across 20 Georgia counties and published an anonymized 2022–2026 field study of 567 completed home inspections covering new construction, DeKalb County, and common repair findings.",
+    "bio_150_words": "Christopher Boykin is a Board-Certified Master Inspector (CMI #MICB-1082) and InterNACHI Certified Professional Inspector (#NACHI18051119) who founded Foresight Home Inspections, LLC in Metro Atlanta, Georgia. With a background in electronic engineering and building science, he deploys two certified inspectors on every full residential home across 87 cities in 20 Georgia counties, pairing infrared thermal scans and 4K aerial roof checks with same-day interactive digital reports. In 2026, Boykin published an open, anonymized field-findings dataset drawn from 567 completed Metro Atlanta inspections (2022–2026), including 113 DeKalb County homes and 104 new construction builds. Reporters and producers can reach him for plain-spoken commentary on Georgia real estate due diligence, red-clay drainage, new-build quality, electrical safety, and DeKalb County low-flow compliance at (678) 480-2110 or inspect@foresightcmi.com."
+  },
+  "active_free_platforms": [
+    {
+      "name": "Connectively (HARO Relaunch / Featured Digest)",
+      "status": "active_2026",
+      "free_tier": "Free daily journalist email digests with tiered paid options.",
+      "signup_url": "https://www.helpareporter.com/",
+      "source_url": "search_web:HARO Connectively Qwoted Featured SourceBottle active free journalist query platforms 2026",
+      "retrieved_on": "2026-12-23",
+      "best_use": "Monitor daily Real Estate / Housing / Consumer queries and reply fast with n=567 data points."
+    },
+    {
+      "name": "Qwoted",
+      "status": "active_2026",
+      "free_tier": "Free plan includes a limited monthly pitch allowance (typically 2 free pitches/month).",
+      "signup_url": "https://www.qwoted.com/",
+      "source_url": "search_web:HARO Connectively Qwoted Featured SourceBottle active free journalist query platforms 2026",
+      "retrieved_on": "2026-12-23",
+      "best_use": "Reserve free monthly pitches for high-tier real estate, housing, and personal finance stories."
+    },
+    {
+      "name": "Featured",
+      "status": "active_2026",
+      "free_tier": "Free basic tier with limited monthly answers.",
+      "signup_url": "https://featured.com/",
+      "source_url": "search_web:HARO Connectively Qwoted Featured SourceBottle active free journalist query platforms 2026",
+      "retrieved_on": "2026-12-23",
+      "best_use": "Answer short homebuying, inspection, and homeowner Q&A prompts with specific field numbers."
+    },
+    {
+      "name": "SourceBottle",
+      "status": "active_2026",
+      "free_tier": "Free source alert emails and basic submissions.",
+      "signup_url": "https://www.sourcebottle.com/",
+      "source_url": "search_web:HARO Connectively Qwoted Featured SourceBottle active free journalist query platforms 2026",
+      "retrieved_on": "2026-12-23",
+      "best_use": "Catch consumer housing and property maintenance blogger/journalist requests."
+    },
+    {
+      "name": "Help a B2B Writer",
+      "status": "active_2026",
+      "free_tier": "Free targeted email digest for B2B writers.",
+      "signup_url": "https://helpab2bwriter.com/",
+      "source_url": "search_web:HARO Connectively Qwoted Featured SourceBottle active free journalist query platforms 2026",
+      "retrieved_on": "2026-12-23",
+      "best_use": "Lower relevance for consumer homebuying; useful mainly for real-estate tech / AI workflow stories."
+    }
+  ]
+}
