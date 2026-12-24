@@ -1,0 +1,42 @@
+name: 24/7 Cloud Warm-Reply & Opt-Out Watcher (PC-Off Failover)
+
+on:
+  schedule:
+    # Every 20 min from 7:00 AM to 9:40 PM ET (12:00-02:59 UTC), 7 days/week
+    - cron: '*/20 12-23,0-2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: foresight-main-branch-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch-replies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Scan Inbox Read-Only for Warm Replies & Opt-Outs
+        run: node scripts/cloud-reply-watcher.mjs
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER || 'inspect@foresightcmi.com' }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+
+      - name: Commit Updated Watcher State & Suppressions
+        run: |
+          git config user.name "Foresight Cloud Reply Watcher"
+          git config user.email "bot@fhinspectionsatl.com"
+          git add data/cloud-reply-watcher-state.json data/unsubscribed_contacts.json
+          git diff --cached --quiet || (git commit -m "chore(imap): sync cloud warm-reply watcher state [skip ci]" && git pull --rebase -X theirs origin main && git push origin main) || echo "Clean"
