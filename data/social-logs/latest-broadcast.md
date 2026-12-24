@@ -1,7 +1,7 @@
-# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-6gob
+# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-bzr5
 **Title:** undefined  
-**Topic:** DeKalb County Low-Flow Plumbing Certificate (Call for Quote)  
-**Generated At:** 2026-12-23T21:27:27.633Z  
+**Topic:** Phase 1 Pre-Drywall New Construction ($275+)  
+**Generated At:** 2026-12-24T21:23:48.076Z  
 **Target Booking Link:** [undefined](undefined)  
 **High-Res Image Asset:** [undefined](undefined)  
 **Webhook Status:** `skipped`
@@ -38,4 +38,4 @@ undefined
 ```
 
 ---
-*Next post in rotation:* **Post #cli-1792902140239-bzr5: "undefined"**
+*Next post in rotation:* **Post #cli-1792902140239-527y: "undefined"**
