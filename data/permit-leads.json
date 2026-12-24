@@ -1,5 +1,27 @@
 [
   {
+    "recordId": "DKB-3193272",
+    "jurisdiction": "DeKalb County",
+    "permitName": "HOLLOWAY RESIDENCE",
+    "permitType": "New Construction",
+    "address": "2555 Henderson Mill RD, DeKalb County, GA",
+    "jobValue": null,
+    "status": "Open",
+    "statusDate": "2026-12-23",
+    "parcel": "1576559",
+    "quadrant": "District 1",
+    "primaryContactType": "1",
+    "ownerName": "Roger Holloway",
+    "ownerEmail": "holloway_10@yahoo.com",
+    "ownerPhone": "(678)395-7646",
+    "comments": null,
+    "acaLink": "https://aca-prod.accela.com/DEKALB/Cap/GlobalSearchResults.aspx?QueryText=3193272",
+    "streetView": "https://www.google.com/maps/search/?api=1&query=2555%20Henderson%20Mill%20RD%20",
+    "inspectionOpportunity": "Pre-Drywall Inspection + 11-Month Builder Warranty + DeKalb Low-Flow Certificate",
+    "estimatedInspectionFee": "Pre-Drywall From $275 | Final From $345 | 11-Month From $345 | Low-Flow: Call (678) 480-2110 for Quote",
+    "harvestedAt": "2026-12-24T19:55:35.743Z"
+  },
+  {
     "recordId": "COB-2026-006865",
     "jurisdiction": "Cobb County (Marietta / Smyrna / West Metro)",
     "permitName": "Cobb New Home Permit #2026-006865",
