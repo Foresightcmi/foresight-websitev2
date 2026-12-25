@@ -3,8 +3,24 @@ import path from 'node:path';
 import dns from 'node:dns/promises';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
-import { buildConstructionEmail, LIST_UNSUBSCRIBE_HEADER } from './permit-email-templates.mjs';
+import { buildConstructionEmail, buildFollowUpEmail, LIST_UNSUBSCRIBE_HEADER } from './permit-email-templates.mjs';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
+import { isHighBounceRisk } from './lib/bounce-risk-filter.mjs';
+import {
+  nextTouch,
+  loadSequenceStopSignals,
+  countGlobalFollowUpsToday,
+  GLOBAL_FOLLOWUP_DAILY_CAP,
+  HOLIDAY_BLACKOUT_DATES,
+  computeNcBatchSize,
+  readBounceMetrics7d
+} from './lib/nurture-sequences.mjs';
+
+function inferNcStage(lead) {
+  const cs = String(lead?.constructionStage || lead?.permitType || '').toLowerCase();
+  if (/pre[- ]?drywall|framing|under construction|rough|foundation/.test(cs)) return 'PRE_DRYWALL';
+  return 'FINAL_NEW_CONSTRUCTION';
+}
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -146,6 +162,7 @@ export function selectActionableNewConstructionLeads({
     const em = String(l.ownerEmail).toLowerCase().trim();
     const dom = em.split('@')[1] || '';
     if (EXCLUDED_BUILDER_DOMAINS.has(dom)) return false;
+    if (isHighBounceRisk(em, { source: 'newconstruction' })) return false;
     if (suppressedEmails.has(em) || contactedEmails.has(em) || recent14d.has(em) || seenEmailsInBatch.has(em)) return false;
     seenEmailsInBatch.add(em);
     return true;
@@ -347,6 +364,10 @@ async function main() {
     console.log(`🛡️ [New Construction Outreach] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP sends.`);
     return;
   }
+  if (HOLIDAY_BLACKOUT_DATES.has(netClock.easternDateStr)) {
+    console.log(`🛡️ [New Construction Outreach] Zero-Holiday blackout active (${netClock.easternDateStr}). Skipping SMTP sends.`);
+    return;
+  }
   const govCap = readGovernorCeiling(ROOT_DIR);
   if (!govCap.allowSend) {
     console.log(`🛡️ [New Construction Outreach] Governor Safety Gate blocked sends (${govCap.reason}). Skipping SMTP.`);
@@ -396,10 +417,45 @@ async function main() {
     nowMs: liveNowMs()
   });
 
+  const bounceMetrics = await readBounceMetrics7d(undefined, liveNowMs());
+  const batchCap = computeNcBatchSize(bounceMetrics);
+  console.log(`📈 [New Construction Outreach] Gated batch cap: ${batchCap} (7d filtered bounce=${bounceMetrics.bounceRate7d === null ? 'n/a' : (bounceMetrics.bounceRate7d * 100).toFixed(2) + '%'}, raw=${bounceMetrics.rawBounceRate7d === null ? 'n/a' : (bounceMetrics.rawBounceRate7d * 100).toFixed(2) + '%'}, cleanDays=${bounceMetrics.cleanDays}).`);
+
+  const stopSignals = await loadSequenceStopSignals({ rootDir: ROOT_DIR });
+  const followUpsAlreadyToday = countGlobalFollowUpsToday({ rootDir: ROOT_DIR, easternDateStr: netClock.easternDateStr });
+  const followUpBudget = Math.max(0, GLOBAL_FOLLOWUP_DAILY_CAP - followUpsAlreadyToday);
+
+  // Build eligible follow-up queue (touch 2 & 3) across previously contacted leads
+  const leadById = new Map(leads.map((l) => [l.recordId, l]));
+  const followUpCandidates = [];
+  const seenFollowUpEmails = new Set();
+  if (followUpBudget > 0) {
+    for (const entry of outreachLog) {
+      const em = String(entry?.recipient || entry?.recipientEmail || '').toLowerCase().trim();
+      if (!em || seenFollowUpEmails.has(em) || suppressedEmails.has(em)) continue;
+      const dom = em.split('@')[1] || '';
+      if (EXCLUDED_BUILDER_DOMAINS.has(dom)) continue;
+      if (isHighBounceRisk(em, { source: 'newconstruction' })) continue;
+      const lead = leadById.get(entry.recordId) || {
+        recordId: entry.recordId,
+        address: entry.address,
+        ownerEmail: em,
+        stage: entry.stage || 'FINAL_NEW_CONSTRUCTION'
+      };
+      const stage = entry.stage || inferNcStage(lead);
+      const plan = nextTouch({ ...lead, ownerEmail: em }, outreachLog, liveNowMs(), { stage, stopSignals });
+      if (!plan) continue;
+      seenFollowUpEmails.add(em);
+      followUpCandidates.push({ lead: { ...lead, ownerEmail: em }, stage, touch: plan.touch });
+      if (followUpCandidates.length >= followUpBudget) break;
+    }
+  }
+  console.log(`🔁 [New Construction Outreach] Due follow-ups: ${followUpCandidates.length} (global remaining today: ${followUpBudget}/${GLOBAL_FOLLOWUP_DAILY_CAP}).`);
+
   console.log(`📬 [New Construction Outreach] Actionable email leads ready for dispatch: ${actionableLeads.length}`);
 
-  if (actionableLeads.length === 0) {
-    console.log('ℹ️ [New Construction Outreach] No uncontacted email leads currently in queue.');
+  if (actionableLeads.length === 0 && followUpCandidates.length === 0) {
+    console.log('ℹ️ [New Construction Outreach] No uncontacted email leads or due follow-ups currently in queue.');
     console.log('🏁 [New Construction Outreach] Run complete.');
     return;
   }
@@ -411,19 +467,19 @@ async function main() {
     return;
   }
 
-  // Filter deliverable recipients (7-day disk-cached MX verification) up to 5 per run
+  // Filter deliverable recipients (7-day disk-cached MX verification) up to gated batchCap
   const deliverableLeads = [];
   for (const lead of actionableLeads) {
-    if (deliverableLeads.length >= 5) break;
+    if (deliverableLeads.length >= batchCap) break;
     if (!(await isDeliverableRecipient(lead.ownerEmail, liveNowMs()))) {
       console.log(`🛡️ [MX Gate] Skipped non-deliverable recipient: ${lead.ownerEmail}`);
       continue;
     }
     deliverableLeads.push(lead);
   }
-  const batch = deliverableLeads.slice(0, 5);
-  if (batch.length === 0) {
-    console.log('ℹ️ [New Construction Outreach] No MX-deliverable leads currently in queue.');
+  const batch = deliverableLeads.slice(0, batchCap);
+  if (batch.length === 0 && followUpCandidates.length === 0) {
+    console.log('ℹ️ [New Construction Outreach] No MX-deliverable leads or due follow-ups currently in queue.');
     console.log('🏁 [New Construction Outreach] Run complete.');
     return;
   }
@@ -446,11 +502,13 @@ async function main() {
     return;
   }
 
-  // Send batch (up to 5 per run) with 18.5s pacing between sends
+  let cooldownTripped = false;
+  // Send touch-1 batch (up to gated batchCap per run) with 18.5s pacing between sends
   for (let i = 0; i < batch.length; i++) {
     const lead = batch[i];
-    const emailData = buildConstructionEmail(lead);
-    console.log(`📨 [New Construction Outreach] Transmitting intro for ${lead.address} to ${lead.ownerEmail}...`);
+    const stage = inferNcStage(lead);
+    const emailData = buildConstructionEmail(lead, { utmSource: 'newconstruction', stage, touch: 1 });
+    console.log(`📨 [New Construction Outreach] Transmitting touch 1 (${stage}) for ${lead.address} to ${lead.ownerEmail}...`);
 
     try {
       const info = await transporter.sendMail({
@@ -473,6 +531,8 @@ async function main() {
         recipient: lead.ownerEmail,
         messageId: info.messageId,
         dossierUrl: emailData.dossierUrl,
+        stage,
+        touch: 1,
         sentAt: liveIso()
       });
       fs.writeFileSync(OUTREACH_FILE, JSON.stringify(outreachLog, null, 2), 'utf8');
@@ -503,7 +563,7 @@ async function main() {
         console.warn('⚠️ Push notification failed:', e.message);
       }
 
-      if (i < batch.length - 1) {
+      if (i < batch.length - 1 || followUpCandidates.length > 0) {
         await new Promise(r => setTimeout(r, 18500));
       }
     } catch (err) {
@@ -511,7 +571,51 @@ async function main() {
       if (SMTP_COOLDOWN_ERROR_RX.test(String(err?.message || err || ''))) {
         setSharedCooldown(`New Construction SMTP Send Error (${lead.ownerEmail}): ${err.message}`, liveNowMs());
         console.warn('⚠️ [New Construction Outreach] Locked shared 24.25h SMTP circuit breaker and halting batch.');
+        cooldownTripped = true;
         break;
+      }
+    }
+  }
+
+  // Send due touch 2/3 follow-ups within global 20/day cap
+  if (!cooldownTripped) {
+    for (let i = 0; i < followUpCandidates.length; i++) {
+      const { lead, stage, touch } = followUpCandidates[i];
+      if (!(await isDeliverableRecipient(lead.ownerEmail, liveNowMs()))) continue;
+      const emailData = buildFollowUpEmail(lead, { touch, stage, utmSource: 'newconstruction' });
+      console.log(`📨 [New Construction Outreach] Transmitting touch ${touch} (${stage}) to ${lead.ownerEmail}...`);
+      try {
+        const info = await transporter.sendMail({
+          from: `"Christopher Boykin, CMI® - Foresight Inspections" <${user}>`,
+          to: lead.ownerEmail,
+          subject: emailData.subject,
+          text: emailData.bodyText,
+          html: emailData.html,
+          headers: {
+            'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER,
+            'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+          }
+        });
+        outreachLog.push({
+          recordId: lead.recordId,
+          address: lead.address,
+          recipient: lead.ownerEmail,
+          messageId: info.messageId,
+          dossierUrl: emailData.dossierUrl,
+          stage,
+          touch,
+          sentAt: liveIso()
+        });
+        fs.writeFileSync(OUTREACH_FILE, JSON.stringify(outreachLog, null, 2), 'utf8');
+        if (i < followUpCandidates.length - 1) {
+          await new Promise(r => setTimeout(r, 18500));
+        }
+      } catch (err) {
+        console.error(`❌ [New Construction Outreach] Follow-up failed for ${lead.ownerEmail}:`, err.message);
+        if (SMTP_COOLDOWN_ERROR_RX.test(String(err?.message || err || ''))) {
+          setSharedCooldown(`New Construction Follow-up SMTP Error (${lead.ownerEmail}): ${err.message}`, liveNowMs());
+          break;
+        }
       }
     }
   }

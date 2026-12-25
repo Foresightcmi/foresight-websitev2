@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import dns from 'node:dns/promises';
+import { resolveMxWithFallback } from './mx-resolver.mjs';
 
 export function normEmail(e) {
   if (!e) return '';
@@ -220,29 +220,6 @@ export function loadOutreachGuardContext(
   return { suppressedEmails, suppressedPhones, ownedByOtherQueues, lastSentMap, prSent, cooldownMs };
 }
 
-function hasRealMx(records) {
-  return Array.isArray(records) && records.some(
-    (r) => r && typeof r.exchange === 'string' && r.exchange.trim() !== '' && r.exchange.trim() !== '.' && r.exchange.includes('.')
-  );
-}
-
-async function resolveMxWithTimeout(resolverFn, domain, timeoutMs = 8000) {
-  let timer;
-  try {
-    const res = await Promise.race([
-      resolverFn(domain),
-      new Promise((_, reject) => {
-        timer = setTimeout(() => reject(new Error('MX_TIMEOUT')), timeoutMs);
-      })
-    ]);
-    return hasRealMx(res);
-  } catch {
-    return null;
-  } finally {
-    if (timer) clearTimeout(timer);
-  }
-}
-
 export async function verifyDomainsMx(domains) {
   const unique = [...new Set(
     Array.from(domains || [])
@@ -252,23 +229,14 @@ export async function verifyDomainsMx(domains) {
   const results = new Map();
   if (unique.length === 0) return results;
 
-  const fallbackResolver = new dns.Resolver();
-  try {
-    fallbackResolver.setServers(['8.8.8.8', '1.1.1.1']);
-  } catch {}
-
   let cursor = 0;
   const concurrency = Math.min(8, unique.length);
 
   async function worker() {
     while (cursor < unique.length) {
       const domain = unique[cursor++];
-      let ok = await resolveMxWithTimeout((d) => dns.resolveMx(d), domain, 8000);
-      if (ok !== true) {
-        const fb = await resolveMxWithTimeout((d) => fallbackResolver.resolveMx(d), domain, 8000);
-        ok = fb === true;
-      }
-      results.set(domain, Boolean(ok));
+      const res = await resolveMxWithFallback(domain);
+      results.set(domain, res.status !== 'NXDOMAIN' && res.status !== 'NO_MX');
     }
   }
 

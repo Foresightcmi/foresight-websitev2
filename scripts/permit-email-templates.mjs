@@ -13,6 +13,8 @@ const PHONE = '(678) 480-2110';
 const EMAIL = 'inspect@foresightcmi.com';
 const POSTAL = 'Foresight Home Inspections, LLC | 1816 S Deshon Rd, Lithonia, GA 30058 | Serving Metro Atlanta';
 
+import { withUtm } from './lib/campaign-links.mjs';
+
 export const LIST_UNSUBSCRIBE_HEADER = `<mailto:${EMAIL}?subject=unsubscribe>`;
 
 function esc(s) {
@@ -90,11 +92,16 @@ function wrapHtml(paragraphsHtml, agencyName) {
 
 // New construction permits ONLY (remodels, additions, and alterations excluded).
 // Optional third-party inspection note. No legal-requirement claims.
-export function buildConstructionEmail(lead) {
+export function buildConstructionEmail(lead, { utmSource = 'permit', stage = 'PRE_DRYWALL', touch = 1 } = {}) {
   const greeting = firstNameOrGreeting(lead.ownerName);
   const addr = cleanAddress(lead.address);
   const agencyName = resolveAgencyName(lead.jurisdiction || '');
-  const dossierLink = `${SITE}/dossiers/${encodeURIComponent(lead.recordId)}.html`;
+  const stageSlug = String(stage || 'PRE_DRYWALL').toLowerCase();
+  const campaign = `${stageSlug}-t${touch}`;
+  const rawDossierLink = `${SITE}/dossiers/${encodeURIComponent(lead.recordId)}.html`;
+  const dossierLink = withUtm(rawDossierLink, { source: utmSource, medium: 'email', campaign, content: 'dossier' });
+  const serviceUrl = withUtm(`${SITE}/services/new-construction-inspection`, { source: utmSource, medium: 'email', campaign, content: 'service' });
+  const quoteUrl = withUtm(`${SITE}/quote?service=${encodeURIComponent(stageSlug === 'final_new_construction' ? 'final-new-construction' : 'pre-drywall')}&prop=${encodeURIComponent(addr)}`, { source: utmSource, medium: 'email', campaign, content: 'quote' });
 
   const subject = `Independent pre-drywall & new construction inspection for ${addr} - Foresight Home Inspections`;
 
@@ -118,7 +125,7 @@ Straightforward starting prices:
 - Single-Family Homes From $345 (complete resale or pre-listing home inspection)
 - DeKalb Low-Flow Certificate: Call (678) 480-2110 for Quote
 
-If you've already lined up an independent inspector, you're in good shape and can ignore this note. To get on our schedule for pre-drywall or final walkthroughs, reply with your target week or call/text me at ${PHONE}. You can also review phase details at ${SITE}/services/new-construction-inspection.
+If you've already lined up an independent inspector, you're in good shape and can ignore this note. To get on our schedule for pre-drywall or final walkthroughs, reply with your target week, book at ${quoteUrl}, or call/text me at ${PHONE}. You can also review phase details at ${serviceUrl}.
 
 Warm regards,
 
@@ -153,19 +160,22 @@ ${disclosureText(agencyName)}`;
       <li><strong>Single-Family Homes From $345</strong> (complete resale or pre-listing home inspection)</li>
       <li><strong>DeKalb Low-Flow Certificate:</strong> Call (678) 480-2110 for Quote</li>
     </ul>
-    <p style="margin:0 0 14px;">If you've already lined up an independent inspector, you're in good shape and can ignore this note. To get on our schedule for pre-drywall or final walkthroughs, reply with your target week or call/text me at <a href="tel:6784802110" style="color:#0f172a;font-weight:600;">${PHONE}</a>. You can also review phase details at <a href="${SITE}/services/new-construction-inspection" style="color:#0f172a;">fhinspectionsatl.com/services/new-construction-inspection</a>.</p>
+    <p style="margin:0 0 14px;">If you've already lined up an independent inspector, you're in good shape and can ignore this note. To get on our schedule for pre-drywall or final walkthroughs, reply with your target week, <a href="${esc(quoteUrl)}" style="color:#0f52ba;font-weight:600;text-decoration:underline;">request a slot online</a>, or call/text me at <a href="tel:6784802110" style="color:#0f172a;font-weight:600;">${PHONE}</a>. You can also review phase details at <a href="${esc(serviceUrl)}" style="color:#0f172a;">fhinspectionsatl.com/services/new-construction-inspection</a>.</p>
   `, agencyName);
 
-  return { subject, bodyText, html, dossierUrl: `${SITE}/dossiers/${lead.recordId}.html` };
+  return { subject, bodyText, html, dossierUrl: rawDossierLink, trackedDossierUrl: dossierLink, quoteUrl };
 }
 
 // City of Atlanta short-term rental licenses.
 // The City's STR license relies on owner affidavits and doesn't require a third-party inspection.
-export function buildSTREmail(lead) {
+export function buildSTREmail(lead, { utmSource = 'permit', stage = 'STR', touch = 1 } = {}) {
   const greeting = firstNameOrGreeting(lead.ownerName);
   const addr = cleanAddress(lead.address);
   const agencyName = 'the City of Atlanta';
-  const dossierLink = `${SITE}/dossiers/${encodeURIComponent(lead.recordId)}.html`;
+  const campaign = `${String(stage || 'str').toLowerCase()}-t${touch}`;
+  const rawDossierLink = `${SITE}/dossiers/${encodeURIComponent(lead.recordId)}.html`;
+  const dossierLink = withUtm(rawDossierLink, { source: utmSource, medium: 'email', campaign, content: 'dossier' });
+  const strChecklistUrl = withUtm(`${SITE}/service-areas/atlanta-str-compliance`, { source: utmSource, medium: 'email', campaign, content: 'checklist' });
 
   const subject = `Short-term rental safety & guest readiness check for ${addr} - Foresight Home Inspections`;
 
@@ -191,7 +201,7 @@ Straightforward starting prices:
 - 11-Month Builder Warranty From $345 (for newly built rentals still under a one-year builder warranty)
 - DeKalb Low-Flow Certificate: Call (678) 480-2110 for Quote
 
-If you've already handled your safety walkthroughs for the season, you're all set and can ignore this note. To book an optional STR safety check between guest turnovers, reply with an open date or call/text me at ${PHONE}. You can also see our host checklist at ${SITE}/service-areas/atlanta-str-compliance.
+If you've already handled your safety walkthroughs for the season, you're all set and can ignore this note. To book an optional STR safety check between guest turnovers, reply with an open date or call/text me at ${PHONE}. You can also see our host checklist at ${strChecklistUrl}.
 
 Warm regards,
 
@@ -227,18 +237,143 @@ ${disclosureText(agencyName)}`;
       <li><strong>11-Month Builder Warranty From $345</strong> (for newly built rentals still under a one-year builder warranty)</li>
       <li><strong>DeKalb Low-Flow Certificate:</strong> Call (678) 480-2110 for Quote</li>
     </ul>
-    <p style="margin:0 0 14px;">If you've already handled your safety walkthroughs for the season, you're all set and can ignore this note. To book an optional STR safety check between guest turnovers, reply with an open date or call/text me at <a href="tel:6784802110" style="color:#0f172a;font-weight:600;">${PHONE}</a>. You can also see our host checklist at <a href="${SITE}/service-areas/atlanta-str-compliance" style="color:#0f172a;">fhinspectionsatl.com/service-areas/atlanta-str-compliance</a>.</p>
+    <p style="margin:0 0 14px;">If you've already handled your safety walkthroughs for the season, you're all set and can ignore this note. To book an optional STR safety check between guest turnovers, reply with an open date or call/text me at <a href="tel:6784802110" style="color:#0f172a;font-weight:600;">${PHONE}</a>. You can also see our host checklist at <a href="${esc(strChecklistUrl)}" style="color:#0f172a;">fhinspectionsatl.com/service-areas/atlanta-str-compliance</a>.</p>
   `, agencyName);
 
-  return { subject, bodyText, html, dossierUrl: `${SITE}/dossiers/${lead.recordId}.html` };
+  return { subject, bodyText, html, dossierUrl: rawDossierLink, trackedDossierUrl: dossierLink };
+}
+
+/**
+ * Builds touch 2 (short plain-text-style bump, 3-4 sentences) or touch 3 (one concrete offer)
+ * follow-up email with Tri-Logo header, CAN-SPAM footer, and UTM-tagged links.
+ */
+export function buildFollowUpEmail(lead = {}, { touch = 2, stage = 'PRE_DRYWALL', utmSource = 'permit' } = {}) {
+  const greeting = firstNameOrGreeting(lead.ownerName || lead.name || '');
+  const addr = cleanAddress(lead.address || '');
+  const normStage = String(stage || 'PRE_DRYWALL').toUpperCase();
+  const stageSlug = normStage.toLowerCase();
+  const campaign = `${stageSlug}-t${touch}`;
+  const agencyName = resolveAgencyName(lead.jurisdiction || '');
+
+  const serviceParam =
+    normStage === 'ELEVEN_MONTH_WARRANTY'
+      ? '11-month-warranty'
+      : normStage === 'FINAL_NEW_CONSTRUCTION'
+        ? 'final-new-construction'
+        : 'pre-drywall';
+
+  const quoteUrl = withUtm(
+    `${SITE}/quote?service=${encodeURIComponent(serviceParam)}&prop=${encodeURIComponent(addr)}`,
+    { source: utmSource, medium: 'email', campaign, content: 'quote' }
+  );
+  const rawDossierLink = lead.dossierUrl
+    ? String(lead.dossierUrl)
+    : (lead.recordId ? `${SITE}/dossiers/${encodeURIComponent(lead.recordId)}.html` : '');
+  const dossierLink = rawDossierLink
+    ? withUtm(rawDossierLink, { source: utmSource, medium: 'email', campaign, content: 'dossier' })
+    : '';
+
+  const isWarranty = normStage === 'ELEVEN_MONTH_WARRANTY' || normStage === 'VIP_AGENT';
+  const isFinal = normStage === 'FINAL_NEW_CONSTRUCTION';
+
+  let subject;
+  let sentences;
+
+  if (Number(touch) === 2) {
+    if (isWarranty) {
+      subject = `Quick follow-up on ${addr} before the one-year window closes`;
+      sentences = [
+        `Just circling back on ${addr} in case my earlier note got buried.`,
+        `Once the builder's 365-day window wraps up, workmanship items like settling drywall, loose trim, or HVAC balancing usually shift to the homeowner.`,
+        `Our 11-Month Builder Warranty inspection (From $345) brings Two Certified Master Inspectors, $35,000 combined protection, and a 4.8-star Google rating (53 reviews).`,
+        `If you still need a walkthrough on the books, reply here with a good day, pick a slot at ${quoteUrl}, or call ${PHONE}.`
+      ];
+    } else if (isFinal) {
+      subject = `Quick follow-up on the final walkthrough at ${addr}`;
+      sentences = [
+        `Bumping my last note on ${addr} in case closing prep got busy this week.`,
+        `Getting a private look at the roof, attic, electrical panel, and HVAC before signing gives you clear photos while the builder still has crews on site.`,
+        `Our Final New Construction inspection (From $345) includes Two Certified Master Inspectors, $35,000 combined protection, and a 4.8-star Google rating (53 reviews).`,
+        `If you haven't booked one yet, reply with your target week, grab a time at ${quoteUrl}, or text me at ${PHONE}.`
+      ];
+    } else {
+      subject = `Quick check-in on pre-drywall timing at ${addr}`;
+      sentences = [
+        `Just checking back in on ${addr} since insulation and drywall move fast once framing passes.`,
+        `If the studs are still open, a quick rough-in check helps catch framing, plumbing, and wiring issues before they disappear behind finished walls.`,
+        `Our Pre-Drywall inspection (From $275) includes Two Certified Master Inspectors, $35,000 combined protection, and a 4.8-star Google rating (53 reviews).`,
+        `Reply with your target week, request a slot at ${quoteUrl}, or call ${PHONE} if you'd like us to take a look.`
+      ];
+    }
+  } else {
+    // Touch 3: one concrete offer
+    if (isWarranty || isFinal) {
+      subject = normStage === 'VIP_AGENT'
+        ? `Ready-to-forward 11-month checklist for your past buyers`
+        : `One helpful checklist for ${addr}`;
+      sentences = [
+        normStage === 'VIP_AGENT'
+          ? `Last quick note from me this month. If you have past new-build buyers coming up on month 11, reply "checklist" and I'll send a short homeowner checklist you can forward under your name.`
+          : `I'll keep this last note brief. If your closing or one-year warranty date is still ahead at ${addr}, reply "checklist" and I'll send our plain-English 11-month walkthrough checklist.`,
+        `When you want our team on site, Final New Construction and 11-Month Warranty inspections start From $345 (Pre-Drywall From $275). Both include Two Certified Master Inspectors, $35,000 combined protection, and a 4.8-star Google rating (53 reviews).`,
+        `No pressure either way. Book online at ${quoteUrl} or reach me directly at ${PHONE}.`
+      ];
+    } else {
+      subject = `Same-week pre-drywall slot open for ${addr}`;
+      sentences = [
+        `One quick final note on ${addr}. We keep a same-week pre-drywall slot open each week for builders and buyers racing an insulation inspection.`,
+        `Our Two Certified Master Inspectors walk framing while it's still open and deliver a same-day photo list. Pre-Drywall starts From $275 and Final New Construction starts From $345, backed by $35,000 combined protection and a 4.8-star Google rating (53 reviews).`,
+        `Reply "pre-drywall" with your target drywall date if you'd like that slot. You can also book at ${quoteUrl} or call ${PHONE} anytime.`
+      ];
+    }
+  }
+
+  const bodyText = `${greeting},
+
+${sentences.join('\n\n')}${dossierLink ? `\n\nProperty summary: ${dossierLink}` : ''}
+
+Warm regards,
+
+Christopher Boykin, CMI
+Lead Inspector & Founder | Foresight Home Inspections, LLC
+${PHONE} | ${EMAIL}
+${SITE}
+
+---
+${disclosureText(agencyName)}`;
+
+  const escapeWithLinkify = (text) => {
+    const escaped = esc(text);
+    return escaped.replace(/(https?:\/\/[^\s<]+)/g, (u) => `<a href="${u}" style="color:#0f52ba;text-decoration:underline;word-break:break-all;">${u}</a>`);
+  };
+
+  const paragraphsHtml = [
+    `<p style="margin:0 0 14px;">${esc(greeting)},</p>`,
+    ...sentences.map((s) => `<p style="margin:0 0 14px;">${escapeWithLinkify(s)}</p>`),
+    dossierLink
+      ? `<p style="margin:0 0 14px;font-size:14px;color:#334155;">Property summary: <a href="${esc(dossierLink)}" style="color:#0f52ba;text-decoration:underline;word-break:break-all;">${esc(dossierLink)}</a></p>`
+      : ''
+  ].filter(Boolean).join('\n    ');
+
+  const html = wrapHtml(paragraphsHtml, agencyName);
+
+  return {
+    subject,
+    bodyText,
+    text: bodyText,
+    html,
+    dossierUrl: rawDossierLink,
+    trackedDossierUrl: dossierLink,
+    quoteUrl
+  };
 }
 
 // Decides whether a permit lead should get an email at all, and which one.
 // Strictly restricted to New Construction (or City of Atlanta STR).
 // Remodels, additions, alterations, and repairs are permanently excluded.
-export function routePermitLead(lead) {
+export function routePermitLead(lead, options = {}) {
   const isSTR = (lead.jurisdiction || '').includes('Short-Term Rental') || (lead.recordId || '').startsWith('STR-');
-  if (isSTR) return buildSTREmail(lead);
+  if (isSTR) return buildSTREmail(lead, { ...options, stage: options.stage || 'STR' });
 
   const type = String(lead.permitType || '').toLowerCase();
   // Strictly New Construction ONLY — never additions, alterations, remodels, or repairs.
@@ -246,6 +381,6 @@ export function routePermitLead(lead) {
   const isExcluded = /addition|alteration|remodel|repair|renovation|demolition|water meter|sewer tap|sign|fence|pool|roof|solar|generator|mobile home|accessory/i.test(type);
   if (!isNewConstruction || isExcluded) return null;
 
-  return buildConstructionEmail(lead);
+  return buildConstructionEmail(lead, options);
 }
 

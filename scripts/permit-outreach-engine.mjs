@@ -2,8 +2,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
-import { routePermitLead, buildConstructionEmail, buildSTREmail, LIST_UNSUBSCRIBE_HEADER } from './permit-email-templates.mjs';
+import { routePermitLead, buildConstructionEmail, buildSTREmail, buildFollowUpEmail, LIST_UNSUBSCRIBE_HEADER } from './permit-email-templates.mjs';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
+import { isHighBounceRisk } from './lib/bounce-risk-filter.mjs';
+import {
+  nextTouch,
+  loadSequenceStopSignals,
+  countGlobalFollowUpsToday,
+  GLOBAL_FOLLOWUP_DAILY_CAP,
+  HOLIDAY_BLACKOUT_DATES
+} from './lib/nurture-sequences.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -94,7 +102,8 @@ function cleanHeader(str) {
  * because they implied legal requirements that did not apply to the recipients.
  */
 function buildDueDiligenceEmail(lead) {
-  return routePermitLead(lead);
+  const isSTR = (lead?.jurisdiction || '').includes('Short-Term Rental') || (lead?.recordId || '').startsWith('STR-');
+  return routePermitLead(lead, { utmSource: 'permit', stage: isSTR ? 'STR' : 'PRE_DRYWALL', touch: 1 });
 }
 
 /**
@@ -175,6 +184,10 @@ async function main() {
   }
   if (!netClock.isDaytimeWindow) {
     console.log(`🛡️ [Outreach Engine] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP sends.`);
+    return;
+  }
+  if (HOLIDAY_BLACKOUT_DATES.has(netClock.easternDateStr)) {
+    console.log(`🛡️ [Outreach Engine] Zero-Holiday blackout active (${netClock.easternDateStr}). Skipping SMTP sends.`);
     return;
   }
   const govCap = readGovernorCeiling(ROOT_DIR);
@@ -314,6 +327,7 @@ async function main() {
     if (contactedEmails.has(normEmail) || seenEmailsInQueue.has(normEmail)) return false;
     if (normName && (contactedNames.has(normName) || seenNamesInQueue.has(normName))) return false;
     if (suppressedEmails.has(normEmail)) return false;
+    if (isHighBounceRisk(normEmail, { source: 'permit' })) return false;
     if (!routePermitLead(l)) return false; // Strictly New Construction or STR only (remodels/additions excluded)
 
     const type = (l.permitType || '').toLowerCase();
@@ -343,9 +357,16 @@ async function main() {
   }).slice(0, batchLimit);
   console.log(`📬 [Outreach Engine] Found ${queue.length} actionable high-intent verified New Construction / STR Property Owner leads in queue (Batch Limit: ${batchLimit === Infinity ? 'ALL' : batchLimit}).`);
 
+  const stopSignals = await loadSequenceStopSignals({ rootDir: ROOT_DIR });
+  const followUpsAlreadyToday = countGlobalFollowUpsToday({ rootDir: ROOT_DIR, easternDateStr: netClock.easternDateStr });
+  const followUpBudget = Math.max(0, GLOBAL_FOLLOWUP_DAILY_CAP - followUpsAlreadyToday);
+
+  let cooldownTripped = false;
   for (const lead of queue) {
     const emailData = buildDueDiligenceEmail(lead);
-    console.log(`\n📨 [Outreach Engine] Transmitting email to ${lead.ownerName} (${lead.ownerEmail})...`);
+    const isSTRLead = (lead.jurisdiction || '').includes('Short-Term Rental') || (lead.recordId || '').startsWith('STR-');
+    const stage = isSTRLead ? 'STR' : 'PRE_DRYWALL';
+    console.log(`\n📨 [Outreach Engine] Transmitting touch 1 (${stage}) to ${lead.ownerName} (${lead.ownerEmail})...`);
 
     const mailOptions = {
       from: `"Christopher Boykin, CMI® - Foresight Home Inspections" <${user}>`,
@@ -353,15 +374,16 @@ async function main() {
       subject: emailData.subject,
       text: emailData.bodyText,
       html: emailData.html,
-      headers: { 'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER }
+      headers: {
+        'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER,
+        'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+      }
     };
 
     try {
       const info = await transporter.sendMail(mailOptions);
       console.log(`🎉 [Outreach Engine] Email SENT successfully! Message ID: ${info.messageId}`);
 
-      const isDeKalbLead = (lead.jurisdiction || '').includes('DeKalb') || (lead.recordId || '').startsWith('DKB-');
-      const isSTRLead = (lead.jurisdiction || '').includes('Short-Term Rental') || (lead.recordId || '').startsWith('STR-');
       const inspectionTarget = isSTRLead ? 'Optional STR Safety Check (Starts at $395)' : 'Optional Construction Inspection (Pre-Drywall from $275)';
 
       const entry = {
@@ -374,6 +396,8 @@ async function main() {
         dossierUrl: emailData.dossierUrl,
         messageId: info.messageId,
         status: 'SENT',
+        stage,
+        touch: 1,
         dispatchedAt: liveIso(),
         inspectionTarget
       };
@@ -395,9 +419,75 @@ async function main() {
       if (sendErr.message.includes('550') || sendErr.message.includes('454') || sendErr.message.includes('Daily user sending limit exceeded')) {
         setSharedCooldown(`Permit Outreach 550/454 limit reached (${lead.ownerEmail}): ${sendErr.message}`, liveNowMs());
         console.warn('\n⚠️ [Outreach Engine] Google SMTP daily quota reached. Locked shared 24h circuit breaker and halting immediately.');
+        cooldownTripped = true;
         break;
       }
     }
+  }
+
+  // Send due touch 2/3 follow-ups for non-STR new-construction leads within global 20/day cap
+  if (!cooldownTripped && followUpBudget > 0) {
+    const leadById = new Map(enrichedLeads.map((l) => [l.recordId, l]));
+    const seenFu = new Set();
+    let fuSent = 0;
+    for (const row of [...outreachLog]) {
+      if (fuSent >= followUpBudget) break;
+      if (row.status !== 'SENT') continue;
+      if ((row.recordId || '').startsWith('STR-') || String(row.stage || '').toUpperCase() === 'STR') continue;
+      const normEmail = String(row.recipientEmail || '').trim().toLowerCase();
+      if (!normEmail || seenFu.has(normEmail) || suppressedEmails.has(normEmail)) continue;
+      if (isHighBounceRisk(normEmail, { source: 'permit' })) continue;
+      const baseLead = leadById.get(row.recordId) || {
+        recordId: row.recordId,
+        ownerName: row.recipientName,
+        ownerEmail: normEmail,
+        address: row.address,
+        dossierUrl: row.dossierUrl
+      };
+      const stage = row.stage || 'PRE_DRYWALL';
+      const plan = nextTouch({ ...baseLead, ownerEmail: normEmail }, outreachLog, liveNowMs(), { stage, stopSignals });
+      if (!plan) continue;
+      seenFu.add(normEmail);
+      const emailData = buildFollowUpEmail({ ...baseLead, ownerEmail: normEmail }, { touch: plan.touch, stage, utmSource: 'permit' });
+      try {
+        const info = await transporter.sendMail({
+          from: `"Christopher Boykin, CMI® - Foresight Home Inspections" <${user}>`,
+          to: normEmail,
+          subject: emailData.subject,
+          text: emailData.bodyText,
+          html: emailData.html,
+          headers: {
+            'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER,
+            'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+          }
+        });
+        outreachLog.unshift({
+          recordId: row.recordId,
+          recipientName: row.recipientName,
+          recipientEmail: normEmail,
+          address: row.address,
+          jobValue: row.jobValue,
+          subject: emailData.subject,
+          dossierUrl: emailData.dossierUrl,
+          messageId: info.messageId,
+          status: 'SENT',
+          stage,
+          touch: plan.touch,
+          dispatchedAt: liveIso(),
+          inspectionTarget: row.inspectionTarget || 'Optional Construction Inspection (Pre-Drywall from $275)'
+        });
+        fs.writeFileSync(OUTREACH_FILE, JSON.stringify(outreachLog, null, 2), 'utf8');
+        fuSent++;
+        await new Promise(r => setTimeout(r, 20000));
+      } catch (sendErr) {
+        console.error(`❌ [Outreach Engine] Follow-up failed for ${normEmail}:`, sendErr.message);
+        if (sendErr.message.includes('550') || sendErr.message.includes('454') || sendErr.message.includes('Daily user sending limit exceeded')) {
+          setSharedCooldown(`Permit Follow-up 550/454 (${normEmail}): ${sendErr.message}`, liveNowMs());
+          break;
+        }
+      }
+    }
+    if (fuSent > 0) console.log(`🔁 [Outreach Engine] Sent ${fuSent} follow-up touch(es).`);
   }
 
   transporter.close();

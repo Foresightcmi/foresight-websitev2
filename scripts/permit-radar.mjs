@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { syncNetworkClock } from './lib/network-clock.mjs';
+import { scoreLithoniaRing, normalizeStreetKey } from './lib/lithonia-radius-scoring.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -41,7 +42,7 @@ async function fetchAtlantaPermits() {
       outFields: '*',
       returnGeometry: 'false',
       orderByFields: 'StatusDate DESC',
-      resultRecordCount: '25',
+      resultRecordCount: '200',
       f: 'json'
     });
 
@@ -89,6 +90,27 @@ async function fetchAtlantaPermits() {
 
 const TRADE_SUBCONTRACTOR_REGEX = /plumb|electr|hvac|heat|air|roof|solar|drain|rooter|sewer|mech|generator|dekalbcountyga\.gov|expedit|sign|pool|fence|paving|grading|demo|fire|alarm|sprinkler|restore|remediat|mitigat|llc|inc\b|corp|homes|builders|construction|development|holdings|mhp|boavida/i;
 
+const EXCLUDED_BUILDER_DOMAINS = new Set([
+  'ansleyre.com', 'ansleyatlanta.com', 'mckinleyhomes.com', 'drhorton.com', 'pulte.com', 'pultegroup.com',
+  'lennar.com', 'ashtonwoods.com', 'stanleymartin.com', 'centurycommunities.com', 'beazer.com',
+  'adamshomes.com', 'rocklynhomes.com', 'meritagehomes.com', 'tollbrothers.com', 'kbhome.com',
+  'taylormorrison.com', 'smithdouglas.com', 'chafincommunities.com', 'chafinrealtyinc.com', 'paranhomes.com',
+  'dwhomes.com', 'metrobrokers.com', 'cbcmetrobrokers.com', 'peachtreetc.com', 'cgrealtyinc.com',
+  'theprovidencegroup.com', 'relianthomes.com', 'odwyerhomes.com', 'cstonega.com'
+]);
+
+const FULTON_PARCELS_URL = 'https://services1.arcgis.com/AQDHTHDrZzfsFsB5/arcgis/rest/services/Tax_Parcels/FeatureServer/0/query';
+const DEKALB_PARCELS_URL = 'https://dcgis.dekalbcountyga.gov/mapping/rest/services/TaxParcels/FeatureServer/0/query';
+const MAX_PARCEL_LOOKUPS = 60;
+const PARCEL_CONCURRENCY = 6;
+const PARCEL_TIMEOUT_MS = 8000;
+
+function toIsoDateOrNull(val) {
+  if (val === null || val === undefined || val === '') return null;
+  const d = new Date(val);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString().split('T')[0];
+}
+
 /**
  * 2. Queries DeKalb County Building Permit Applications GIS FeatureServer
  * Strictly filters for primaryContactType = '1' AND WorkTypeDescription = 'New Construction'
@@ -132,6 +154,7 @@ async function fetchDeKalbPermits() {
       const date = a.applicationDateTime 
         ? new Date(a.applicationDateTime).toISOString().split('T')[0] 
         : (a.issuedDateTime ? new Date(a.issuedDateTime).toISOString().split('T')[0] : 'Unknown');
+      const coDate = toIsoDateOrNull(a.cooIssuedDateTime);
       
       const valuation = parseFloat(a.declaredValuation || a.calculatedValuation || 0) || 0;
       const typeDesc = a.WorkTypeDescription || 'New Construction';
@@ -145,6 +168,7 @@ async function fetchDeKalbPermits() {
         jobValue: valuation > 0 ? valuation : null,
         status: a.status || 'Active',
         statusDate: date,
+        coDate,
         parcel: a.commonId || 'N/A',
         quadrant: `District ${a.District || 'DeKalb'}`,
         primaryContactType: String(a.primaryContactType || '1'),
@@ -176,7 +200,7 @@ async function fetchAlpharettaPermits() {
       outFields: '*',
       returnGeometry: 'false',
       orderByFields: 'created_date DESC',
-      resultRecordCount: '75',
+      resultRecordCount: '150',
       f: 'json'
     });
 
@@ -240,7 +264,7 @@ async function fetchJohnsCreekPermits() {
       outFields: '*',
       returnGeometry: 'false',
       orderByFields: 'ISSUE_DATE DESC, OBJECTID DESC',
-      resultRecordCount: '75',
+      resultRecordCount: '150',
       f: 'json'
     });
 
@@ -371,7 +395,7 @@ async function fetchForsythPermits() {
       outFields: 'OBJECTID,PARCELID,SITEADDRESS,CNVYNAME,PSTLADDRESS,PSTLCITY,PSTLZIP5,RESYRBLT,RESFLRAREA,CNTASSDVAL',
       returnGeometry: 'false',
       orderByFields: 'CNTASSDVAL DESC',
-      resultRecordCount: '40',
+      resultRecordCount: '200',
       f: 'json'
     });
     const url = `https://geo.forsythco.com/gis/rest/services/Public/Tax_Parcel/FeatureServer/0/query?${params.toString()}`;
@@ -392,6 +416,8 @@ async function fetchForsythPermits() {
         const subdiv = a.CNVYNAME ? a.CNVYNAME.trim() : 'Forsyth Subdivision';
         const sqft = Math.round(Number(a.RESFLRAREA || 2600));
         const yr = Math.round(Number(a.RESYRBLT || 2025));
+        const pstlAddr = a.PSTLADDRESS ? String(a.PSTLADDRESS).trim() : '';
+        const mailingAddr = pstlAddr ? `${pstlAddr}, ${city}, GA ${zip}`.trim() : null;
         results.push({
           recordId: `FOR-${pid}`,
           jurisdiction: 'Forsyth County (Cumming / North Metro)',
@@ -406,6 +432,7 @@ async function fetchForsythPermits() {
           ownerName: `${subdiv} Homeowner`,
           ownerEmail: null,
           ownerPhone: null,
+          ownerMailingAddress: mailingAddr,
           acaLink: 'https://geo.forsythco.com/gis/rest/services/Public/Tax_Parcel/FeatureServer/0',
           streetView: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr)}`,
           inspectionOpportunity: '11-Month Builder Warranty Inspection (2 Certified Inspectors + 4K Drone + Thermal)',
@@ -431,7 +458,7 @@ async function fetchCobbPermits() {
       outFields: 'OBJECTID,PermitNo,PermitType,DateIssued,ParcelNo,StreetNo,StreetName,StreetType,PermitStatus,CommDist,JobValueCalc',
       returnGeometry: 'false',
       orderByFields: 'OBJECTID DESC',
-      resultRecordCount: '40',
+      resultRecordCount: '200',
       f: 'json'
     });
     const url = `https://gis.cobbcounty.gov/gisserver/rest/services/comdev/Accela_PermitsDashboard/FeatureServer/4/query?${params.toString()}`;
@@ -605,6 +632,268 @@ async function fetchSandySpringsPermits() {
   }
 }
 
+function isExcludedBuilderEmail(email) {
+  const parts = String(email || '').toLowerCase().trim().split('@');
+  if (parts.length !== 2) return false;
+  return EXCLUDED_BUILDER_DOMAINS.has(parts[1]);
+}
+
+function extractRecordsArray(parsed) {
+  if (Array.isArray(parsed)) return parsed;
+  if (!parsed || typeof parsed !== 'object') return [];
+  for (const key of ['leads', 'records', 'contacts', 'unsubscribed', 'emails', 'suppressed']) {
+    const val = parsed[key];
+    if (Array.isArray(val)) return val;
+    if (val && typeof val === 'object') return Object.values(val);
+  }
+  return [];
+}
+
+function loadSuppressedEmails() {
+  const set = new Set();
+  for (const rel of [
+    'data/unsubscribed_contacts.json',
+    '../email-campaign-engine/unsubscribed_contacts.json',
+    'data/permit-suppression.json'
+  ]) {
+    try {
+      const p = path.join(ROOT_DIR, rel);
+      if (!fs.existsSync(p)) continue;
+      const parsed = JSON.parse(fs.readFileSync(p, 'utf8'));
+      for (const item of extractRecordsArray(parsed)) {
+        const raw = typeof item === 'string' ? item : (item?.email || item?.ownerEmail || '');
+        const em = String(raw || '').toLowerCase().trim();
+        if (em && em.includes('@')) set.add(em);
+      }
+    } catch {}
+  }
+  return set;
+}
+
+function buildMlsAddressEmailMap(suppressedEmails) {
+  const mlsAddressEmailMap = new Map();
+  let archiveMatches = 0;
+  for (const srcRel of [
+    'data/under-contract-realtors.json',
+    'data/new-construction-leads.json',
+    'data/archive-under-contract-realtors.json'
+  ]) {
+    try {
+      const p = path.join(ROOT_DIR, srcRel);
+      if (!fs.existsSync(p)) continue;
+      let rows = extractRecordsArray(JSON.parse(fs.readFileSync(p, 'utf8')));
+      let added = 0;
+      for (const r of rows) {
+        if (!r || typeof r !== 'object') continue;
+        const em = String(r.email || r.ownerEmail || '').toLowerCase().trim();
+        if (!em || !em.includes('@')) continue;
+        if (suppressedEmails.has(em) || isExcludedBuilderEmail(em)) continue;
+        const normKey = normalizeStreetKey(r.address || '');
+        if (!normKey || mlsAddressEmailMap.has(normKey)) continue;
+        mlsAddressEmailMap.set(normKey, {
+          email: em,
+          name: r.name || r.ownerName || '',
+          phone: r.phone || r.agentPhone || null
+        });
+        added++;
+      }
+      if (srcRel.includes('archive-')) archiveMatches = added;
+      rows = null;
+    } catch (err) {
+      console.warn(`⚠️ [Permit Radar] MLS source skipped (${srcRel}):`, err.message);
+    }
+  }
+  console.log(`📇 [Permit Radar] MLS cross-match index ready: ${mlsAddressEmailMap.size} street keys (${archiveMatches} from archive).`);
+  return mlsAddressEmailMap;
+}
+
+function buildAddressLikePrefix(address) {
+  const norm = normalizeStreetKey(address).toUpperCase();
+  const tokens = norm.split(' ').filter(Boolean);
+  if (tokens.length < 2 || !/^\d+$/.test(tokens[0])) return '';
+  return `${tokens[0]} ${tokens[1]}`.replace(/'/g, "''");
+}
+
+function isDeKalbParcelFormat(parcel) {
+  return /^\d{2}\s+\d{3}\s+\d{2}\s+\d{3}$/.test(String(parcel || '').trim());
+}
+
+function isFultonParcelFormat(parcel) {
+  const p = String(parcel || '').trim();
+  if (!p || p === 'N/A' || isDeKalbParcelFormat(p)) return false;
+  return /^\d{2}\s+[A-Z0-9\s]{4,}$/i.test(p);
+}
+
+function pickBestParcelFeature(features, leadAddress, addrField) {
+  if (!Array.isArray(features) || features.length === 0) return null;
+  const targetNorm = normalizeStreetKey(leadAddress);
+  if (targetNorm) {
+    const exact = features.find((f) => normalizeStreetKey(f.attributes?.[addrField] || '') === targetNorm);
+    if (exact) return exact.attributes;
+  }
+  const targetNum = targetNorm.split(' ')[0];
+  if (targetNum && /^\d+$/.test(targetNum)) {
+    const numMatch = features.find((f) => normalizeStreetKey(f.attributes?.[addrField] || '').split(' ')[0] === targetNum);
+    if (numMatch) return numMatch.attributes;
+  }
+  return features[0].attributes || null;
+}
+
+function getParcelCountyTarget(lead) {
+  const j = String(lead.jurisdiction || '');
+  const rid = String(lead.recordId || '');
+  if (j.includes('DeKalb') || rid.startsWith('DKB-') || isDeKalbParcelFormat(lead.parcel)) return 'dekalb';
+  if (
+    j.includes('Fulton') ||
+    j.includes('Atlanta') ||
+    j.includes('Alpharetta') ||
+    j.includes('Johns Creek') ||
+    j.includes('Sandy Springs') ||
+    rid.startsWith('ATL-') ||
+    rid.startsWith('ALP-') ||
+    rid.startsWith('JCK-') ||
+    rid.startsWith('SSP-') ||
+    isFultonParcelFormat(lead.parcel)
+  ) {
+    return 'fulton';
+  }
+  return null;
+}
+
+async function queryTaxParcelForLead(lead, countyTarget) {
+  const parcelStr = String(lead.parcel || '').trim().replace(/'/g, "''");
+  const prefix = buildAddressLikePrefix(lead.address);
+  let url = null;
+  let addrField = 'Address';
+
+  if (countyTarget === 'fulton') {
+    const where = isFultonParcelFormat(lead.parcel)
+      ? `ParcelID = '${parcelStr}'`
+      : (prefix ? `UPPER(Address) LIKE '${prefix}%'` : null);
+    if (!where) return null;
+    const params = new URLSearchParams({
+      where,
+      outFields: 'ParcelID,Address,Owner,OwnerAddr1,OwnerAddr2,Subdiv',
+      returnGeometry: 'false',
+      resultRecordCount: '3',
+      f: 'json'
+    });
+    url = `${FULTON_PARCELS_URL}?${params.toString()}`;
+    addrField = 'Address';
+  } else if (countyTarget === 'dekalb') {
+    const where = isDeKalbParcelFormat(lead.parcel)
+      ? `PARCELID = '${parcelStr}'`
+      : (prefix ? `UPPER(SITEADDRESS) LIKE '${prefix}%'` : null);
+    if (!where) return null;
+    const params = new URLSearchParams({
+      where,
+      outFields: 'PARCELID,SITEADDRESS,CNVYNAME,OWNERNME1,PSTLADDRESS,PSTLCITY,PSTLZIP5',
+      returnGeometry: 'false',
+      resultRecordCount: '3',
+      f: 'json'
+    });
+    url = `${DEKALB_PARCELS_URL}?${params.toString()}`;
+    addrField = 'SITEADDRESS';
+  } else {
+    return null;
+  }
+
+  const res = await fetch(url, {
+    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+    signal: AbortSignal.timeout(PARCEL_TIMEOUT_MS)
+  });
+  if (!res.ok) return null;
+  const json = await res.json();
+  if (json.error || !Array.isArray(json.features) || json.features.length === 0) return null;
+  const attrs = pickBestParcelFeature(json.features, lead.address, addrField);
+  if (!attrs) return null;
+
+  if (countyTarget === 'fulton') {
+    const mailing = [attrs.OwnerAddr1, attrs.OwnerAddr2].map((v) => String(v || '').trim()).filter(Boolean).join(', ');
+    return {
+      mailingAddress: mailing || null,
+      ownerName: attrs.Owner ? String(attrs.Owner).trim() : null,
+      subdivision: attrs.Subdiv ? String(attrs.Subdiv).trim() : null
+    };
+  }
+  const street = attrs.PSTLADDRESS ? String(attrs.PSTLADDRESS).trim() : '';
+  const city = attrs.PSTLCITY ? String(attrs.PSTLCITY).trim() : '';
+  const zip = attrs.PSTLZIP5 ? String(attrs.PSTLZIP5).trim() : '';
+  const tail = [city ? `${city}, GA` : 'GA', zip].filter(Boolean).join(' ');
+  const mailing = street ? `${street}, ${tail}`.trim() : null;
+  return {
+    mailingAddress: mailing || null,
+    ownerName: attrs.OWNERNME1 ? String(attrs.OWNERNME1).trim() : null,
+    subdivision: attrs.CNVYNAME ? String(attrs.CNVYNAME).trim() : null
+  };
+}
+
+async function enrichParcelMailingAddresses(leads) {
+  const candidates = [];
+  for (const lead of leads) {
+    if (!lead || lead.ownerMailingAddress) continue;
+    const target = getParcelCountyTarget(lead);
+    if (!target) continue;
+    const hasLookupKey =
+      (target === 'fulton' && (isFultonParcelFormat(lead.parcel) || Boolean(buildAddressLikePrefix(lead.address)))) ||
+      (target === 'dekalb' && (isDeKalbParcelFormat(lead.parcel) || Boolean(buildAddressLikePrefix(lead.address))));
+    if (hasLookupKey) candidates.push({ lead, target });
+    if (candidates.length >= MAX_PARCEL_LOOKUPS) break;
+  }
+
+  if (candidates.length === 0) return { attempted: 0, enriched: 0, failed: 0 };
+
+  let cursor = 0;
+  let enriched = 0;
+  let failed = 0;
+  const workerCount = Math.min(PARCEL_CONCURRENCY, candidates.length);
+
+  await Promise.all(
+    Array.from({ length: workerCount }, async () => {
+      while (cursor < candidates.length) {
+        const idx = cursor++;
+        const { lead, target } = candidates[idx];
+        try {
+          const hit = await queryTaxParcelForLead(lead, target);
+          if (hit?.mailingAddress) {
+            lead.ownerMailingAddress = hit.mailingAddress;
+            enriched++;
+          }
+          if (hit?.ownerName && (!lead.ownerName || /homeowner|property owner|owner|tbd/i.test(lead.ownerName)) && !TRADE_SUBCONTRACTOR_REGEX.test(hit.ownerName)) {
+            lead.ownerName = hit.ownerName;
+          }
+          if (hit?.subdivision && !lead.subdivision) {
+            lead.subdivision = hit.subdivision;
+          }
+        } catch {
+          failed++;
+        }
+      }
+    })
+  );
+
+  console.log(`🏡 [Permit Radar] TaxParcels enrichment: ${enriched}/${candidates.length} mailing addresses matched (${failed} errors).`);
+  return { attempted: candidates.length, enriched, failed };
+}
+
+function applyLithoniaScoring(lead) {
+  if (!('ownerMailingAddress' in lead)) lead.ownerMailingAddress = null;
+  const scored = scoreLithoniaRing({
+    city: lead.city || '',
+    county: lead.jurisdiction || lead.county || '',
+    address: lead.address || '',
+    jobValue: Number(lead.jobValue || 0),
+    hasEmail: Boolean(lead.ownerEmail && String(lead.ownerEmail).trim()),
+    hasPhone: Boolean(lead.ownerPhone && String(lead.ownerPhone).trim()),
+    hasMailingAddress: Boolean(lead.ownerMailingAddress && String(lead.ownerMailingAddress).trim())
+  });
+  lead.distanceMiles = scored.distanceMiles;
+  lead.lithoniaRing = scored.ring;
+  lead.inRadius = scored.inRadius;
+  lead.priorityScore = scored.priorityScore;
+  return lead;
+}
+
 export function mergePermitLeads(newlyDiscovered = [], existingLeads = [], allHarvestedLength = 0, baseCap = 1500) {
   const byId = new Map();
   for (const lead of [...newlyDiscovered, ...existingLeads]) {
@@ -615,7 +904,11 @@ export function mergePermitLeads(newlyDiscovered = [], existingLeads = [], allHa
     }
   }
   const hasEmail = (l) => Boolean(l && String(l.ownerEmail || '').trim());
-  const deduped = [...byId.values()].sort((a, b) => Number(hasEmail(b)) - Number(hasEmail(a)));
+  const deduped = [...byId.values()].sort((a, b) => {
+    const emailDiff = Number(hasEmail(b)) - Number(hasEmail(a));
+    if (emailDiff !== 0) return emailDiff;
+    return (Number(b?.priorityScore) || 0) - (Number(a?.priorityScore) || 0);
+  });
   const cap = Math.max(baseCap, allHarvestedLength);
   return deduped.slice(0, cap);
 }
@@ -689,33 +982,20 @@ async function main() {
       }
     }
 
-    // Cross-match active MLS contracts & new builds to populate missing Realtor/Agent contacts on Alpharetta/Johns Creek/Forsyth permits
-    const mlsAddressEmailMap = new Map();
-    for (const srcRel of ['data/under-contract-realtors.json', 'data/new-construction-leads.json']) {
-      try {
-        const p = path.join(ROOT_DIR, srcRel);
-        if (!fs.existsSync(p)) continue;
-        const rows = JSON.parse(fs.readFileSync(p, 'utf8'));
-        for (const r of (Array.isArray(rows) ? rows : [])) {
-          const normAddr = String(r.address || '').split(',')[0].toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
-          const em = String(r.email || r.ownerEmail || '').toLowerCase().trim();
-          if (normAddr && em && em.includes('@') && !mlsAddressEmailMap.has(normAddr)) {
-            mlsAddressEmailMap.set(normAddr, { email: em, name: r.name || r.ownerName || '', phone: r.phone || r.agentPhone || null });
-          }
-        }
-      } catch {}
-    }
+    // Cross-match active + archived MLS contracts & new builds to populate missing Realtor/Agent contacts
+    const suppressedEmails = loadSuppressedEmails();
+    const mlsAddressEmailMap = buildMlsAddressEmailMap(suppressedEmails);
     const enrichPermitLead = (l) => {
       if (!l.ownerEmail && l.address) {
-        const key = String(l.address).split(',')[0].toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
-        const hit = mlsAddressEmailMap.get(key);
-        if (hit) {
+        const key = normalizeStreetKey(l.address);
+        const hit = key ? mlsAddressEmailMap.get(key) : null;
+        if (hit && !suppressedEmails.has(hit.email) && !isExcludedBuilderEmail(hit.email)) {
           l.ownerEmail = hit.email;
           if (!l.ownerName || /homeowner|owner|tbd/i.test(l.ownerName)) l.ownerName = hit.name || l.ownerName;
           if (!l.ownerPhone && hit.phone) l.ownerPhone = hit.phone;
         }
       }
-      return l;
+      return applyLithoniaScoring(l);
     };
 
     const existingIds = new Set(existingLeads.map(l => l.recordId));
@@ -727,6 +1007,17 @@ async function main() {
         newlyDiscovered.push(l);
       }
     }
+    existingLeads.forEach(enrichPermitLead);
+
+    // Best-effort Fulton & DeKalb TaxParcels owner/mailing enrichment (capped <= 60 lookups, concurrency <= 6, timeout 8000ms)
+    const parcelPriority = [...newlyDiscovered, ...existingLeads]
+      .filter(l => !l.ownerMailingAddress)
+      .sort((a, b) => (Number(b.priorityScore) || 0) - (Number(a.priorityScore) || 0));
+    await enrichParcelMailingAddresses(parcelPriority);
+
+    // Re-score after parcel enrichment so newly attached ownerMailingAddress adds the +10 contactability bonus
+    newlyDiscovered.forEach(applyLithoniaScoring);
+    existingLeads.forEach(applyLithoniaScoring);
 
     console.log(`✨ [Permit Radar] ${newlyDiscovered.length} NEWLY DISCOVERED high-intent permits across Metro Atlanta.`);
 
@@ -735,10 +1026,10 @@ async function main() {
       statsByJurisdiction[l.jurisdiction] = (statsByJurisdiction[l.jurisdiction] || 0) + 1;
     });
 
-    // Merge deduplicated by recordId, keeping ownerEmail leads first (cap >= 1500 and >= allHarvested.length)
+    // Merge deduplicated by recordId, keeping ownerEmail leads first then priorityScore DESC (cap >= 1500 and >= allHarvested.length)
     const combined = mergePermitLeads(
-      newlyDiscovered.map(enrichPermitLead),
-      existingLeads.map(enrichPermitLead),
+      newlyDiscovered,
+      existingLeads,
       allHarvested.length,
       1500
     );

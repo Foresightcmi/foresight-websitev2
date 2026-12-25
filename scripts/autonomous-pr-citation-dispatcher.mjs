@@ -11,10 +11,10 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import dns from 'node:dns/promises';
 import nodemailer from 'nodemailer';
 import { fileURLToPath } from 'node:url';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -87,8 +87,8 @@ export async function runAutonomousPrCitationDispatch({ dryRun = !process.argv.i
   let sentCount = 0;
   try {
     for (const c of batch) {
-      const mx = await dns.resolveMx(c.to.split('@')[1]).catch(() => []);
-      if (!mx.length) continue;
+      const mx = await resolveMxWithFallback(c.to.split('@')[1]);
+      if (mx.status === 'NXDOMAIN' || mx.status === 'NO_MX') continue;
       const info = await transporter.sendMail({
         from: `"Christopher Boykin, CMI" <${user}>`,
         to: c.to,

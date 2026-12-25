@@ -3,6 +3,16 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import nodemailer from 'nodemailer';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
+import { LIST_UNSUBSCRIBE_HEADER, buildFollowUpEmail } from './permit-email-templates.mjs';
+import { withUtm } from './lib/campaign-links.mjs';
+import { isHighBounceRisk } from './lib/bounce-risk-filter.mjs';
+import {
+  nextTouch,
+  loadSequenceStopSignals,
+  countGlobalFollowUpsToday,
+  GLOBAL_FOLLOWUP_DAILY_CAP,
+  HOLIDAY_BLACKOUT_DATES
+} from './lib/nurture-sequences.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -10,12 +20,132 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 
 const CRM_FILE = path.join(ROOT_DIR, 'data', 'warranty-tracker-crm.json');
 const LOG_FILE = path.join(ROOT_DIR, 'data', 'warranty-outreach-log.json');
+const MAIL_QUEUE_CSV = path.join(ROOT_DIR, 'data', 'private', 'warranty-homeowner-mail-queue.csv');
+const DATA_UNSUB_FILE = path.join(ROOT_DIR, 'data', 'unsubscribed_contacts.json');
+const ENGINE_UNSUB_FILE = path.resolve(ROOT_DIR, '..', 'email-campaign-engine', 'unsubscribed_contacts.json');
+const PERMIT_SUPP_FILE = path.join(ROOT_DIR, 'data', 'permit-suppression.json');
+const SHARED_COOLDOWN_FILE = path.resolve(ROOT_DIR, '..', 'email-campaign-engine', 'smtp_cooldown_state.json');
 const ENV_LOCAL_FILE = path.join(ROOT_DIR, '.env.local');
 const NTFY_TOPIC = 'fores-antigravity-alerts-77';
 
+const SITE = 'https://www.fhinspectionsatl.com';
+const PHONE = '(678) 480-2110';
+const EMAIL = 'inspect@foresightcmi.com';
+const POSTAL_ADDRESS = 'Foresight Home Inspections, LLC | 1816 S Deshon Rd, Lithonia, GA 30058';
+
+export const EXCLUDED_WARRANTY_DOMAINS = new Set([
+  'drhorton.com',
+  'pulte.com',
+  'lennar.com',
+  'ashtonwoods.com',
+  'stanleymartin.com',
+  'centurycommunities.com',
+  'beazer.com',
+  'adamshomes.com',
+  'rocklynhomes.com',
+  'meritagehomes.com',
+  'tollbrothers.com',
+  'kbhome.com',
+  'taylormorrison.com',
+  'smithdouglas.com',
+  'chafincommunities.com',
+  'paranhomes.com',
+  'dwhomes.com',
+  'ansleyre.com',
+  'ansleyatlanta.com'
+]);
+
+function esc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function cleanPhone(phone) {
+  const digits = String(phone || '').replace(/\D/g, '');
+  if (digits.length === 11 && digits.startsWith('1')) return digits.slice(1);
+  return digits.length === 10 ? digits : '';
+}
+
+function normalizeAddrKey(addr) {
+  return String(addr || '')
+    .split(',')[0]
+    .toLowerCase()
+    .replace(/\b(street|st|drive|dr|lane|ln|road|rd|court|ct|circle|cir|way|place|pl|parkway|pkwy|boulevard|blvd|trail|trl|avenue|ave|terrace|ter)\b/g, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function isExcludedDomain(email) {
+  const em = String(email || '').toLowerCase().trim();
+  const atIdx = em.indexOf('@');
+  if (atIdx === -1) return false;
+  const domain = em.slice(atIdx + 1);
+  for (const blocked of EXCLUDED_WARRANTY_DOMAINS) {
+    if (domain === blocked || domain.endsWith(`.${blocked}`)) return true;
+  }
+  return false;
+}
+
+export function loadSuppressionSets(files = [DATA_UNSUB_FILE, ENGINE_UNSUB_FILE, PERMIT_SUPP_FILE]) {
+  const emails = new Set();
+  const phones = new Set(['6788780215', '0000000000', '6784802110']);
+  const addresses = new Set();
+
+  for (const file of files) {
+    if (!fs.existsSync(file)) continue;
+    try {
+      const items = JSON.parse(fs.readFileSync(file, 'utf8'));
+      for (const item of (Array.isArray(items) ? items : [])) {
+        if (typeof item === 'string') {
+          const emailMatch = item.match(/email=([^;\s}]+)/i);
+          const em = (emailMatch ? emailMatch[1] : item).toLowerCase().trim().replace(/^%20/, '');
+          if (em.includes('@')) emails.add(em);
+          const phoneMatch = item.match(/phone=([^;\s}]+)/i);
+          if (phoneMatch) {
+            const cp = cleanPhone(phoneMatch[1]);
+            if (cp) phones.add(cp);
+          }
+        } else if (item && typeof item === 'object') {
+          if (item.email) emails.add(String(item.email).toLowerCase().trim());
+          const cp = cleanPhone(item.phone);
+          if (cp) phones.add(cp);
+          if (item.address) {
+            const ak = normalizeAddrKey(item.address);
+            if (ak) addresses.add(ak);
+          }
+        }
+      }
+    } catch {}
+  }
+
+  return { emails, phones, addresses };
+}
+
+export function isSuppressedWarrantyLead(lead, suppressionSets) {
+  const em = String(lead?.email || '').toLowerCase().trim();
+  if (em && (em.includes('foresightcmi.com') || isExcludedDomain(em) || suppressionSets?.emails?.has(em))) {
+    return true;
+  }
+  const cp = cleanPhone(lead?.cleanPhone || lead?.phone || '');
+  if (cp && suppressionSets?.phones?.has(cp)) return true;
+  const ak = normalizeAddrKey(lead?.address || '');
+  if (ak && suppressionSets?.addresses?.has(ak)) return true;
+  return false;
+}
+
+export function classifyWarrantyChannel(lead, { allowConsumerColdEmail = false } = {}) {
+  if (allowConsumerColdEmail === true) return 'email';
+  if (lead?.isWarmClient === true || lead?.isBuyerAgent === true) return 'email';
+  return 'mail_queue';
+}
+
 function getEmailCredentials() {
   let pass = process.env.EMAIL_PASSWORD; // ggignore
-  let user = process.env.EMAIL_USER || 'inspect@foresightcmi.com'; // ggignore
+  let user = process.env.EMAIL_USER || EMAIL; // ggignore
 
   if (!pass && fs.existsSync(ENV_LOCAL_FILE)) {
     const content = fs.readFileSync(ENV_LOCAL_FILE, 'utf8');
@@ -54,149 +184,245 @@ function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-function buildWarrantyEmailHtml(lead) {
-  const safeName = lead.name || 'Homeowner';
-  const firstName = lead.firstName || safeName.split(' ')[0] || 'Homeowner';
-  const safeAddress = lead.address || 'Metro Atlanta Area';
-  const safeCity = lead.city || 'Atlanta';
-  const deadlineStr = lead.metrics?.deadlineStr || 'Late 2026';
-  const daysRemaining = lead.metrics?.daysUntilDeadline || 30;
-  const dossierUrl = lead.dossierUrl || `https://fhinspectionsatl.com/dossiers/warranty-${lead.id}.html`;
-  const bookingUrl = `https://fhinspectionsatl.com/quote?prop=${encodeURIComponent(`${safeAddress}, ${safeCity}, GA`)}&service=11-month-warranty`;
+function greetingForLead(lead) {
+  if (lead?.isBuyerAgent === true) {
+    const first = String(lead.firstName || lead.name || '').trim().split(/\s+/)[0];
+    return first && first.length >= 2 ? `Hi ${first}` : 'Hello';
+  }
+  const raw = String(lead?.firstName || lead?.name || '').trim();
+  if (!raw || /\d|llc|inc|homes|builders|corp|company|lot\s*\d|trust|properties|holdings|owner|homeowner|buyer/i.test(raw)) {
+    return 'Hello';
+  }
+  const first = raw.replace(/^(mr|mrs|ms|dr)\.?\s+/i, '').split(/\s+/)[0];
+  if (!first || first.length < 2) return 'Hello';
+  return `Hi ${first.charAt(0).toUpperCase()}${first.slice(1).toLowerCase()}`;
+}
 
-  const urgencyText = daysRemaining <= 30
-    ? `expires in less than 30 days (${deadlineStr})`
-    : `expires in approximately ${Math.max(1, Math.round(daysRemaining / 7))} weeks (${deadlineStr})`;
+export function buildWarrantyEmailHtml(lead = {}, { touch = 1, stage = 'ELEVEN_MONTH_WARRANTY' } = {}) {
+  const greeting = greetingForLead(lead);
+  const safeAddress = String(lead.address || 'your new home').replace(/\*/g, '').trim();
+  const safeCity = String(lead.city || 'Metro Atlanta').replace(/\*/g, '').trim();
+  const deadlineStr = String(lead.metrics?.deadlineStr || '').replace(/\*/g, '').trim();
+  const daysRemaining = Number(lead.metrics?.daysUntilDeadline);
+  const isBuyerAgent = lead.isBuyerAgent === true;
+  const campaign = `${String(stage || 'ELEVEN_MONTH_WARRANTY').toLowerCase()}-t${touch}`;
 
-  const subject = `🛡️ 11-Month Builder Warranty Notice: ${safeAddress}, ${safeCity} | Action Required Before Day 365`;
+  const rawDossierUrl = lead.dossierUrl
+    ? String(lead.dossierUrl).replace(/\*/g, '')
+    : `${SITE}/dossiers/warranty-${encodeURIComponent(String(lead.id || 'property'))}.html`;
+  const dossierUrl = withUtm(rawDossierUrl, { source: 'warranty', medium: 'email', campaign, content: 'dossier' });
+  const bookingUrl = withUtm(
+    `${SITE}/quote?prop=${encodeURIComponent(`${safeAddress}, ${safeCity}, GA`)}&service=11-month-warranty`,
+    { source: 'warranty', medium: 'email', campaign, content: 'quote' }
+  );
+
+  let timingPhrase = 'your 365-day builder warranty deadline is coming up soon';
+  if (deadlineStr) {
+    if (Number.isFinite(daysRemaining) && daysRemaining <= 0) {
+      timingPhrase = `your 365-day builder warranty cutoff (${deadlineStr}) is right here`;
+    } else if (Number.isFinite(daysRemaining) && daysRemaining <= 30) {
+      timingPhrase = `your 365-day builder warranty deadline is about ${daysRemaining} days away (${deadlineStr})`;
+    } else if (Number.isFinite(daysRemaining)) {
+      timingPhrase = `your 365-day builder warranty deadline is about ${Math.max(1, Math.round(daysRemaining / 7))} weeks away (${deadlineStr})`;
+    } else {
+      timingPhrase = `your 365-day builder warranty deadline falls around ${deadlineStr}`;
+    }
+  }
+
+  const openingLine = isBuyerAgent
+    ? `Your buyers at ${safeAddress} (${safeCity}) are coming up on their 365-day builder warranty deadline${deadlineStr ? ` around ${deadlineStr}` : ''}. Sharing a quick heads-up now gives them time to submit a documented punch list before the builder's one-year window closes.`
+    : `Checking in ahead of your 365-day builder warranty deadline at ${safeAddress} (${safeCity}): ${timingPhrase}. Once day 365 passes, most builders close the door on one-year workmanship and settling items, leaving future repairs on the homeowner.`;
+
+  const subject = isBuyerAgent
+    ? `Your buyers' 365-day builder warranty deadline at ${safeAddress}, ${safeCity}`
+    : `Your 365-day builder warranty deadline at ${safeAddress}, ${safeCity}`;
+
+  const text = `${greeting},
+
+${openingLine}
+
+I'm Christopher Boykin, CMI, with Foresight Home Inspections here in Metro Atlanta. Over the first year of a new build, wood dries out, soil settles around the foundation, and small HVAC or plumbing issues start showing up. Getting those items documented before day 365 lets you hand your builder a clear list with photos while they are still responsible for fixing them.
+
+You can view the property timeline and checklist we put together here:
+${dossierUrl}
+
+What's included in our 11-Month Builder Warranty inspection (From $345):
+- Two Certified Master Inspectors walking the home together, with dedicated structural/exterior and mechanical/interior focus and zero solo-inspector fatigue.
+- Calibrated infrared thermal camera scan to spot hidden moisture, missing insulation, and attic duct leaks.
+- Same-day interactive digital report with clear photos and our Digital Repair Request Builder ready to share with your builder.
+- Backed by $35,000 combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee).
+- 4.8-star Google rating (53 reviews) from Metro Atlanta homeowners and buyers.
+
+If you've already had an 11-month walkthrough done, you're in good shape and can ignore this note. If you'd like to grab a spot before day 365, book online at ${bookingUrl} or call/text me at ${PHONE}.
+
+Warm regards,
+
+Christopher Boykin, CMI
+Foresight Home Inspections, LLC
+${PHONE} | ${EMAIL}
+${SITE}
+
+---
+Foresight Home Inspections, LLC is an independent, privately owned firm and is not affiliated with, endorsed by, or representing any government agency.
+To opt out of future emails, reply "unsubscribe" or email ${EMAIL} with "unsubscribe" in the subject line.
+${POSTAL_ADDRESS}`;
 
   const html = `<!DOCTYPE html>
 <html>
 <head>
   <meta charset="utf-8">
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; color: #0f172a; margin: 0; padding: 20px; line-height: 1.6; }
-    .card { max-width: 650px; margin: 0 auto; background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
-    .header { background: #0f172a; padding: 25px 30px; text-align: center; }
-    .header img { height: 60px; width: auto; }
-    .banner { background: #d4af37; color: #0f172a; padding: 8px 15px; font-size: 13px; font-weight: 800; text-align: center; letter-spacing: 0.5px; }
-    .alert-box { background: #fef2f2; border-left: 4px solid #ef4444; padding: 14px 18px; margin: 20px 0; border-radius: 4px; font-size: 14px; color: #991b1b; }
-    .content { padding: 30px; }
-    .highlight-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 18px; margin: 20px 0; font-size: 14px; }
-    .vector-item { padding: 8px 0; border-bottom: 1px solid #f1f5f9; }
-    .vector-item:last-child { border-bottom: none; }
-    .vector-title { font-weight: 700; color: #0f172a; }
-    .vector-desc { font-size: 13px; color: #64748b; margin-top: 2px; }
-    .btn { display: inline-block; background: #d4af37; color: #0f172a !important; font-weight: 800; font-size: 14.5px; padding: 14px 28px; text-decoration: none; border-radius: 8px; margin: 18px 0; text-align: center; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.35); }
-    .footer { background: #0f172a; color: #94a3b8; padding: 25px 30px; font-size: 12px; text-align: center; line-height: 1.5; }
-    .footer a { color: #d4af37; text-decoration: none; }
-  </style>
 </head>
-<body>
-  <div class="card">
-    <div style="background-color:#0f172a;border-bottom:3px solid #d4af37;padding:16px 22px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td valign="middle" style="padding-right:12px;"><img src="https://www.fhinspectionsatl.com/images/Logopng.png" alt="Foresight Home Inspections" height="44" style="display:block;height:52px;background:#ffffff;padding:4px 8px;border-radius:6px;width:auto;border:0;" /><div style="font-size:11px;font-weight:700;color:#d4af37;letter-spacing:0.5px;margin-top:6px;">CERTIFIED MASTER INSPECTOR (#MICB-1082) &bull; INTER-NACHI CPI &bull; TWO-INSPECTOR TEAM</div></td><td valign="middle" align="right" style="white-space:nowrap;"><img src="https://www.fhinspectionsatl.com/images/cmi_logo.png" alt="Certified Master Inspector (CMI)" height="46" width="46" style="display:inline-block;height:46px;width:46px;border:0;vertical-align:middle;margin-right:6px;" /><img src="https://www.fhinspectionsatl.com/images/cpi_logo.png" alt="InterNACHI Certified Professional Inspector (CPI)" height="46" width="46" style="display:inline-block;height:46px;width:46px;border:0;vertical-align:middle;" /></td></tr></table></div>
-    <div class="banner">
-      🏛️ INDEPENDENT BUILDING SCIENCE &amp; BUILDER WARRANTY INSPECTION
+<body style="margin:0;padding:24px;background-color:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#0f172a;line-height:1.65;font-size:15px;">
+  <div style="max-width:620px;margin:0 auto;background-color:#ffffff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;">
+    <div style="background-color:#FFFFFF;border-bottom:3px solid #D4AF37;padding:18px 20px;text-align:center;">
+      <img src="https://www.fhinspectionsatl.com/images/Logopng.png" alt="Foresight Home Inspections" height="70" style="height:70px;width:auto;vertical-align:middle;margin:0 10px;border:0;" />
+      <img src="https://www.fhinspectionsatl.com/images/cmi_logo.png" alt="Certified Master Inspector (CMI)" height="78" style="height:78px;width:auto;vertical-align:middle;margin:0 10px;border:0;" />
+      <img src="https://www.fhinspectionsatl.com/images/cpi_logo.png" alt="InterNACHI Certified Professional Inspector (CPI)" height="70" style="height:70px;width:auto;vertical-align:middle;margin:0 10px;border:0;" />
     </div>
-    <div class="content">
-      <h2 style="margin-top:0; font-size:20px; color:#0f172a;">
-        Confidential 11-Month Warranty Due Diligence Notice
-      </h2>
-
-      <p style="font-size:15px; color:#334155;">
-        Dear <strong>${safeName}</strong>,
-      </p>
-
-      <div class="alert-box">
-        <strong>⚠️ 365-Day Builder Warranty Expiration Notice:</strong><br>
-        Your home's 1-year builder warranty for <strong>${safeAddress}, ${safeCity}, GA</strong> ${urgencyText}.
+    <div style="padding:28px 28px 24px;color:#0f172a;">
+      <p style="margin:0 0 14px;">${esc(greeting)},</p>
+      <p style="margin:0 0 14px;">${esc(openingLine)}</p>
+      <p style="margin:0 0 14px;">I'm Christopher Boykin, CMI, with Foresight Home Inspections here in Metro Atlanta. During a new home's first year, framing dries out, soil settles along the perimeter, and small HVAC or plumbing issues start showing up. Documenting them before day 365 gives you a clear, photo-backed list to hand your builder while they are still responsible for taking care of those repairs.</p>
+      <div style="margin:18px 0;padding:14px 16px;background-color:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #D4AF37;border-radius:6px;">
+        <div style="font-size:13px;font-weight:700;color:#0f172a;margin-bottom:4px;">11-Month Warranty Property Summary</div>
+        <a href="${esc(dossierUrl)}" style="color:#0f52ba;font-weight:600;text-decoration:underline;word-break:break-all;">${esc(dossierUrl)}</a>
       </div>
-
-      <p style="font-size:14.5px; color:#334155;">
-        In Georgia (under OCGA § 8-2-35 et seq. and standard residential builder warranties), the homebuilder is legally obligated to repair latent structural settlement, drywall truss uplift, plumbing deflections, and HVAC duct plenum failures at their expense—<strong>provided deficiencies are formally documented and submitted before Day 365</strong>.
-      </p>
-
-      <p style="font-size:14.5px; color:#334155;">
-        Once that 365-day cutoff date strikes, the builder is legally released from liability, and all repair costs permanently become your personal financial responsibility.
-      </p>
-
-      <div class="highlight-box">
-        <div style="font-weight:800; text-transform:uppercase; font-size:11px; color:#64748b; margin-bottom:8px;">
-          Top Month-11 Building Science Vectors We Inspect:
-        </div>
-        <div class="vector-item">
-          <div class="vector-title">1. Drywall Truss Uplift &amp; Ceiling Cracks</div>
-          <div class="vector-desc">Winter attic thermal contraction bowing roof truss bottom chords off wall plates.</div>
-        </div>
-        <div class="vector-item">
-          <div class="vector-title">2. Foundation Perimeter Backfill Settlement</div>
-          <div class="vector-desc">Loose soil trench compaction reversing grade and trapping stormwater against masonry.</div>
-        </div>
-        <div class="vector-item">
-          <div class="vector-title">3. Attic Duct Plenum Separation (Infrared Thermal Scan)</div>
-          <div class="vector-desc">Chilled AC air dumping into 140°F Georgia attics causing hot spots and high power bills.</div>
-        </div>
-        <div class="vector-item">
-          <div class="vector-title">4. Drain Line Deflection &amp; Concealed Plumbing Seepage</div>
-          <div class="vector-desc">Initial slab settling straining PVC drain stacks behind vanities and kitchen islands.</div>
-        </div>
+      <p style="margin:0 0 8px;"><strong>What's included in our 11-Month Builder Warranty inspection (From $345):</strong></p>
+      <ul style="margin:0 0 16px;padding-left:20px;color:#1e293b;">
+        <li style="margin-bottom:6px;"><strong>Two Certified Master Inspectors</strong> walking the home together, split between structural/exterior and mechanical/interior systems with zero solo-inspector fatigue.</li>
+        <li style="margin-bottom:6px;"><strong>Calibrated infrared thermal camera</strong> scan to check for hidden moisture, missing insulation, and attic duct leaks.</li>
+        <li style="margin-bottom:6px;">Same-day interactive digital report with HD photos and our <strong>Digital Repair Request Builder</strong> ready to send to your builder.</li>
+        <li style="margin-bottom:6px;"><strong>$35,000 combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee)</strong>.</li>
+        <li style="margin-bottom:0;"><strong>4.8-star Google rating (53 reviews)</strong> from Metro Atlanta homeowners and buyers.</li>
+      </ul>
+      <div style="text-align:center;margin:22px 0;">
+        <a href="${esc(bookingUrl)}" style="display:inline-block;background-color:#D4AF37;color:#0f172a;font-weight:700;font-size:14px;padding:12px 24px;text-decoration:none;border-radius:6px;">Schedule an 11-Month Walkthrough</a>
       </div>
-
-      <p style="font-size:14.5px; color:#334155;">
-        Builders routinely dismiss handwritten homeowner lists as <em>"normal cosmetic settling"</em>. However, builder superintendents legally must respond to an official <strong>InterNACHI Certified Master Inspector® (CMI)</strong> engineering punch list supported by calibrated infrared thermal imaging and building code citations.
-      </p>
-
-      <div style="text-align:center; margin:25px 0;">
-        <a href="${dossierUrl}" class="btn">
-          👉 View Your Property's 11-Month Warranty Dossier
-        </a>
-        <div style="font-size:12px; color:#64748b; margin-top:6px;">
-          Includes live 365-day countdown clock and settlement diagnostics.
-        </div>
-      </div>
-
-      <p style="font-size:14px; color:#334155;">
-        If you would like to reserve your inspection slot before your builder cutoff date, you can lock in your date directly through your dossier or contact me personally:
-      </p>
-
-      <p style="font-size:14px; color:#0f172a; font-weight:600;">
-        Christopher Boykin, CMI®<br>
-        <span style="color:#64748b; font-weight:400;">Certified Master Inspector® &bull; InterNACHI®</span><br>
-        Direct: <a href="tel:+16784802110" style="color:#0f172a; text-decoration:none;">(678) 480-2110</a><br>
-        Web: <a href="https://fhinspectionsatl.com" style="color:#d4af37;">https://fhinspectionsatl.com</a>
+      <p style="margin:0 0 14px;font-size:14px;color:#334155;">If you've already had your 11-month walkthrough completed, you're all set and can disregard this note. Otherwise, reply here or call/text me directly at <a href="tel:+16784802110" style="color:#0f172a;font-weight:600;text-decoration:none;">${PHONE}</a> with a day that works.</p>
+      <p style="margin:22px 0 0;font-size:14px;color:#0f172a;">
+        Warm regards,<br><br>
+        <strong>Christopher Boykin, CMI</strong><br>
+        Foresight Home Inspections, LLC<br>
+        <a href="tel:+16784802110" style="color:#0f172a;text-decoration:none;font-weight:600;">${PHONE}</a> &middot; <a href="mailto:${EMAIL}" style="color:#0f172a;text-decoration:none;">${EMAIL}</a><br>
+        <a href="${SITE}" style="color:#0f172a;text-decoration:none;">www.fhinspectionsatl.com</a>
       </p>
     </div>
-    <div class="footer">
-      <p>
-        <strong>Foresight Home Inspections</strong> &bull; Metro Atlanta, GA<br>
-        InterNACHI® Certified Master Inspector Team &bull; $100,000 Buy-Back Guarantee &bull; 5.0★ Google Verified
-      </p>
-      <p style="margin-top:10px; font-size:11px; color:#64748b;">
-        This advisory is sent as a consumer protection building science notice regarding 1-year builder warranty covenants. If you no longer own this property, you may disregard this notice.
-      </p>
+    <div style="background-color:#f8fafc;border-top:1px solid #e2e8f0;padding:18px 28px;font-size:12px;color:#64748b;line-height:1.55;">
+      <p style="margin:0 0 8px;">Foresight Home Inspections, LLC is an independent, privately owned firm and is <strong>not affiliated with, endorsed by, or representing any government agency</strong>.</p>
+      <p style="margin:0 0 8px;">To opt out of future emails, reply "unsubscribe" or email <a href="mailto:${EMAIL}?subject=unsubscribe" style="color:#64748b;">${EMAIL}</a> with "unsubscribe" in the subject line.</p>
+      <p style="margin:0;">${POSTAL_ADDRESS}</p>
     </div>
   </div>
 </body>
 </html>`;
 
-  return { subject, html };
+  return { subject, html, text };
+}
+
+function csvCell(val) {
+  return `"${String(val ?? '').replace(/"/g, '""')}"`;
+}
+
+function parseCsvLine(line) {
+  const out = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        cur += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === ',' && !inQuotes) {
+      out.push(cur);
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur);
+  return out;
+}
+
+function appendMailQueueCsv(leads, csvPath = MAIL_QUEUE_CSV) {
+  if (!leads.length) return { added: 0, total: 0 };
+  const headers = ['leadId', 'name', 'address', 'city', 'deadlineStr', 'daysUntilDeadline', 'dossierUrl', 'source', 'channel'];
+  const seenAddresses = new Set();
+  const existingLines = [];
+
+  if (fs.existsSync(csvPath)) {
+    const raw = fs.readFileSync(csvPath, 'utf8').split(/\r?\n/).filter(Boolean);
+    for (let i = 1; i < raw.length; i++) {
+      const cols = parseCsvLine(raw[i]);
+      const addrKey = normalizeAddrKey(cols[2] || '');
+      if (addrKey) seenAddresses.add(addrKey);
+      existingLines.push(raw[i]);
+    }
+  }
+
+  let added = 0;
+  for (const lead of leads) {
+    const addrKey = normalizeAddrKey(lead.address || '');
+    if (!addrKey || seenAddresses.has(addrKey)) continue;
+    seenAddresses.add(addrKey);
+    const row = [
+      lead.id || '',
+      lead.name || '',
+      lead.address || '',
+      lead.city || '',
+      lead.metrics?.deadlineStr || '',
+      lead.metrics?.daysUntilDeadline ?? '',
+      lead.dossierUrl || '',
+      lead.source || '',
+      'mail_queue'
+    ].map(csvCell).join(',');
+    existingLines.push(row);
+    added++;
+  }
+
+  fs.mkdirSync(path.dirname(csvPath), { recursive: true });
+  fs.writeFileSync(csvPath, [headers.join(','), ...existingLines].join('\n') + '\n', 'utf8');
+  return { added, total: existingLines.length };
 }
 
 async function main() {
-  console.log('🚀 [Warranty Email Engine] Initializing Autonomous Email Dispatch (Homeowners Only)...');
+  const allowConsumerColdEmail = process.argv.includes('--allow-consumer-email');
+  console.log(`🚀 [Warranty Email Engine] Initializing (allowConsumerColdEmail=${allowConsumerColdEmail})...`);
+
   const netClock = await syncNetworkClock();
   const localStartMs = performance.now();
   const liveIso = () => (netClock.ok ? new Date(netClock.nowMs + Math.round(performance.now() - localStartMs)).toISOString() : null);
+
+  const suppressionSets = loadSuppressionSets();
+  console.log(`🛡️ [Suppression] Loaded ${suppressionSets.emails.size} emails, ${suppressionSets.phones.size} phones, ${suppressionSets.addresses.size} addresses (+ ${EXCLUDED_WARRANTY_DOMAINS.size} blocked builder/broker domains).`);
 
   const { user, pass } = getEmailCredentials();
   let transporter = null;
   let canSendEmail = false;
   const govCap = readGovernorCeiling(ROOT_DIR);
+  const liveNowMs = () => (netClock.ok ? netClock.nowMs + Math.round(performance.now() - localStartMs) : Date.now());
+  let smtpCooldownActive = false;
+  try {
+    if (fs.existsSync(SHARED_COOLDOWN_FILE)) {
+      const cd = JSON.parse(fs.readFileSync(SHARED_COOLDOWN_FILE, 'utf8'));
+      if (cd?.cooldownUntil && new Date(cd.cooldownUntil).getTime() > liveNowMs()) {
+        smtpCooldownActive = true;
+        console.log(`🛡️ [Warranty Email Engine] Shared SMTP Circuit Breaker active until ${cd.cooldownUntil}. Skipping SMTP.`);
+      }
+    }
+  } catch {}
 
   if (!netClock.ok) {
     console.log('🛡️ [Warranty Email Engine] Network clock unavailable. Fail-closed: skipping SMTP.');
   } else if (!netClock.isDaytimeWindow) {
     console.log(`🛡️ [Warranty Email Engine] Outside 9:00 AM - 6:00 PM ET window (Real ET Hour: ${netClock.easternHour}). Skipping SMTP.`);
+  } else if (HOLIDAY_BLACKOUT_DATES.has(netClock.easternDateStr)) {
+    console.log(`🛡️ [Warranty Email Engine] Zero-Holiday blackout active (${netClock.easternDateStr}). Skipping SMTP.`);
+  } else if (smtpCooldownActive) {
+    // already logged above
   } else if (!govCap.allowSend) {
     console.log(`🛡️ [Warranty Email Engine] Governor Safety Gate blocked sends (${govCap.reason}). Skipping SMTP.`);
   } else if (!pass) {
@@ -204,7 +430,6 @@ async function main() {
     console.log('ℹ️ [Warranty Email Engine] Running in CRM Cohort Verification mode (email dispatch handled by authenticated local daemon).');
   } else {
     try {
-      // Shared Workspace base daily 24h SMTP quota cap reference: 1200 (governor-enforced)
       const testTransporter = nodemailer.createTransport({
         service: 'gmail',
         auth: { user, pass }
@@ -225,13 +450,12 @@ async function main() {
   }
 
   const crm = JSON.parse(fs.readFileSync(CRM_FILE, 'utf8'));
-  const allHomeowners = [
+  const allLeads = [
     ...(crm.cohorts?.urgent || []),
     ...(crm.cohorts?.upcoming || []),
     ...(crm.cohorts?.pipeline || [])
   ];
 
-  // Load Outreach Log to prevent duplicate sends
   let outreachLog = [];
   if (fs.existsSync(LOG_FILE)) {
     try {
@@ -240,43 +464,71 @@ async function main() {
       outreachLog = [];
     }
   }
-  const contactedEmails = new Set(outreachLog.map(o => o.email.toLowerCase()));
+  const contactedEmails = new Set(outreachLog.map(o => String(o.email || '').toLowerCase()).filter(Boolean));
   const contactedLeadIds = new Set(outreachLog.map(o => o.leadId).filter(Boolean));
 
-  console.log(`📋 Total external homeowner leads in CRM: ${allHomeowners.length}`);
-  console.log(`📜 Previously contacted homeowners in log: ${contactedEmails.size}`);
+  const mailQueueLeads = [];
+  const eligibleEmailLeads = [];
+  let suppressedCount = 0;
 
-  // Strict homeowner filter: valid email, non-contractor, non-internal
-  const eligibleHomeowners = allHomeowners.filter(lead => {
-    if (!lead.email || !lead.email.includes('@')) return false;
-    const cleanEmail = lead.email.toLowerCase().trim();
-    if (cleanEmail.includes('foresightcmi.com')) return false;
-    return !contactedEmails.has(cleanEmail) && !contactedLeadIds.has(lead.id);
-  });
+  for (const lead of allLeads) {
+    if (isSuppressedWarrantyLead(lead, suppressionSets)) {
+      suppressedCount++;
+      continue;
+    }
+    if (contactedLeadIds.has(lead.id)) continue;
 
-  console.log(`🎯 Eligible verified homeowners ready for dispatch: ${eligibleHomeowners.length}`);
+    const channel = classifyWarrantyChannel(lead, { allowConsumerColdEmail });
+    if (channel === 'mail_queue') {
+      mailQueueLeads.push(lead);
+      continue;
+    }
 
-  if (eligibleHomeowners.length === 0) {
-    console.log('✨ All current verified homeowners have already received their dossiers! Standing by.');
+    const cleanEmail = String(lead.email || '').toLowerCase().trim();
+    if (!cleanEmail || !cleanEmail.includes('@')) continue;
+    if (isHighBounceRisk(cleanEmail, { source: lead.isWarmClient ? 'warm_client' : 'warranty' })) continue;
+    if (contactedEmails.has(cleanEmail)) continue;
+    eligibleEmailLeads.push(lead);
+  }
+
+  if (mailQueueLeads.length > 0) {
+    const mqStats = appendMailQueueCsv(mailQueueLeads);
+    console.log(`📬 [Mail Queue] Cold homeowners routed to ${MAIL_QUEUE_CSV}: +${mqStats.added} added (${mqStats.total} unique addresses total).`);
+  }
+
+  console.log(`📋 Total leads: ${allLeads.length} | Suppressed: ${suppressedCount} | Mail queue: ${mailQueueLeads.length} | Eligible email: ${eligibleEmailLeads.length}`);
+
+  if (eligibleEmailLeads.length === 0) {
+    console.log('✨ No eligible email leads queued for dispatch right now.');
     return;
   }
 
   let sentCount = 0;
-  const BATCH_LIMIT = 5; // Safe daily pacing
+  const BATCH_LIMIT = 5;
+  const stopSignals = await loadSequenceStopSignals({ rootDir: ROOT_DIR });
+  const followUpsAlreadyToday = countGlobalFollowUpsToday({ rootDir: ROOT_DIR, easternDateStr: netClock.easternDateStr || undefined });
+  const followUpBudget = Math.max(0, GLOBAL_FOLLOWUP_DAILY_CAP - followUpsAlreadyToday);
 
   if (canSendEmail && transporter) {
-    for (const lead of eligibleHomeowners) {
+    let cooldownTripped = false;
+    for (const lead of eligibleEmailLeads) {
       const targetEmail = lead.email.trim();
-      const { subject, html } = buildWarrantyEmailHtml(lead);
+      const stage = 'ELEVEN_MONTH_WARRANTY';
+      const { subject, html, text } = buildWarrantyEmailHtml(lead, { touch: 1, stage });
 
-      console.log(`📤 Dispatching Homeowner Warranty Dossier to: ${lead.name} <${targetEmail}> at ${lead.address}...`);
+      console.log(`📤 Dispatching touch 1 (11-Month Warranty) to: ${lead.name} <${targetEmail}> at ${lead.address}...`);
 
       try {
         await transporter.sendMail({
-          from: `"Christopher Boykin, CMI® - Foresight Home Inspections" <${user}>`,
+          from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`,
           to: targetEmail,
           subject,
-          html
+          text,
+          html,
+          headers: {
+            'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER,
+            'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+          }
         });
 
         contactedEmails.add(targetEmail.toLowerCase());
@@ -288,17 +540,30 @@ async function main() {
           city: lead.city,
           email: targetEmail,
           dossierUrl: lead.dossierUrl,
-          type: 'permit_homeowner',
+          type: lead.isBuyerAgent === true ? 'buyer_agent' : (lead.isWarmClient === true ? 'warm_client' : 'permit_homeowner'),
+          stage,
+          touch: 1,
           timestamp: liveIso()
         });
 
         lead.emailAutomatedSent = true;
         lead.status = 'email_sent';
         sentCount++;
-        console.log(`  ✓ Transmitted successfully to homeowner ${targetEmail}`);
-        await sleep(2500); // 2.5s safe spacing between sends
+        console.log(`  ✓ Transmitted successfully to ${targetEmail}`);
+        await sleep(2500);
       } catch (e) {
-        console.error(`  ❌ Failed to send homeowner email to ${targetEmail}:`, e.message);
+        console.error(`  ❌ Failed to send email to ${targetEmail}:`, e.message);
+        if (/454|550|534|Daily user sending limit/i.test(String(e?.message || ''))) {
+          try {
+            fs.writeFileSync(SHARED_COOLDOWN_FILE, JSON.stringify({
+              triggeredAt: new Date(liveNowMs()).toISOString(),
+              cooldownUntil: new Date(liveNowMs() + 24.25 * 3600 * 1000).toISOString(),
+              reason: `Warranty Engine SMTP Error (${targetEmail}): ${e.message}`
+            }, null, 2), 'utf8');
+          } catch {}
+          cooldownTripped = true;
+          break;
+        }
       }
 
       if (sentCount >= BATCH_LIMIT) {
@@ -306,16 +571,86 @@ async function main() {
         break;
       }
     }
+
+    // Send due touch 2/3 follow-ups for eligible warm/agent leads within global 20/day cap (stops at warranty day 350)
+    if (!cooldownTripped && followUpBudget > 0) {
+      const leadById = new Map(allLeads.map((l) => [l.id, l]));
+      const seenFu = new Set();
+      let fuSent = 0;
+      for (const row of [...outreachLog]) {
+        if (fuSent >= followUpBudget) break;
+        const em = String(row.email || '').toLowerCase().trim();
+        if (!em || seenFu.has(em)) continue;
+        const lead = leadById.get(row.leadId) || {
+          id: row.leadId,
+          name: row.name,
+          address: row.address,
+          city: row.city,
+          email: em,
+          dossierUrl: row.dossierUrl,
+          isBuyerAgent: row.type === 'buyer_agent',
+          isWarmClient: row.type === 'warm_client'
+        };
+        if (isSuppressedWarrantyLead(lead, suppressionSets)) continue;
+        if (isHighBounceRisk(em, { source: lead.isWarmClient ? 'warm_client' : 'warranty' })) continue;
+        if (classifyWarrantyChannel(lead, { allowConsumerColdEmail }) !== 'email') continue;
+        const daysLeft = Number(lead.metrics?.daysUntilDeadline);
+        const warrantyDay = Number.isFinite(daysLeft) ? Math.round(365 - daysLeft) : null;
+        const stage = row.stage || 'ELEVEN_MONTH_WARRANTY';
+        const plan = nextTouch({ ...lead, email: em }, outreachLog, liveNowMs(), { stage, warrantyDay, stopSignals });
+        if (!plan) continue;
+        seenFu.add(em);
+        const emailData = buildFollowUpEmail({ ...lead, ownerEmail: em, ownerName: lead.name }, { touch: plan.touch, stage, utmSource: 'warranty' });
+        try {
+          await transporter.sendMail({
+            from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`,
+            to: em,
+            subject: emailData.subject,
+            text: emailData.bodyText,
+            html: emailData.html,
+            headers: {
+              'List-Unsubscribe': LIST_UNSUBSCRIBE_HEADER,
+              'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click'
+            }
+          });
+          outreachLog.push({
+            leadId: lead.id,
+            name: lead.name,
+            address: lead.address,
+            city: lead.city,
+            email: em,
+            dossierUrl: lead.dossierUrl,
+            type: row.type || (lead.isBuyerAgent === true ? 'buyer_agent' : 'warm_client'),
+            stage,
+            touch: plan.touch,
+            timestamp: liveIso()
+          });
+          fuSent++;
+          sentCount++;
+          await sleep(2500);
+        } catch (e) {
+          console.error(`  ❌ Follow-up failed for ${em}:`, e.message);
+          if (/454|550|534|Daily user sending limit/i.test(String(e?.message || ''))) {
+            try {
+              fs.writeFileSync(SHARED_COOLDOWN_FILE, JSON.stringify({
+                triggeredAt: new Date(liveNowMs()).toISOString(),
+                cooldownUntil: new Date(liveNowMs() + 24.25 * 3600 * 1000).toISOString(),
+                reason: `Warranty Follow-up SMTP Error (${em}): ${e.message}`
+              }, null, 2), 'utf8');
+            } catch {}
+            break;
+          }
+        }
+      }
+      if (fuSent > 0) console.log(`🔁 [Warranty Email Engine] Sent ${fuSent} follow-up touch(es).`);
+    }
   } else {
-    console.log('  ℹ️ Email dispatch inactive in cloud environment; homeowner CRM cohorts verified.');
+    console.log('  ℹ️ Email dispatch inactive; cohorts verified.');
   }
 
-  // Save updated outreach log
   fs.writeFileSync(LOG_FILE, JSON.stringify(outreachLog, null, 2), 'utf8');
   console.log(`💾 Saved updated outreach log to: ${LOG_FILE}`);
 
-  // Update CRM records & sync mobile dispatcher portal
-  const DISPATCH_HTML_FILE = path.join(ROOT_DIR, 'public', 'warranty-dispatch.html');
   if (sentCount > 0) {
     for (const cohortKey of Object.keys(crm.cohorts || {})) {
       for (const item of (crm.cohorts[cohortKey] || [])) {
@@ -325,38 +660,26 @@ async function main() {
         }
       }
     }
-
     fs.writeFileSync(CRM_FILE, JSON.stringify(crm, null, 2), 'utf8');
     console.log(`💾 Saved updated CRM to: ${CRM_FILE}`);
-
-    if (fs.existsSync(DISPATCH_HTML_FILE)) {
-      let dispatchHtml = fs.readFileSync(DISPATCH_HTML_FILE, 'utf8');
-      const cohortsJson = JSON.stringify(crm.cohorts || {});
-      const lines = dispatchHtml.split('\n');
-      const cohortLineIdx = lines.findIndex(l => l.includes('const cohorts = '));
-      if (cohortLineIdx !== -1) {
-        lines[cohortLineIdx] = `    const cohorts = ${cohortsJson};`;
-        fs.writeFileSync(DISPATCH_HTML_FILE, lines.join('\n'), 'utf8');
-        console.log(`💾 Synced updated cohorts into: ${DISPATCH_HTML_FILE}`);
-      }
-    }
   }
 
-  // Send smartphone push notification
   if (canSendEmail && sentCount > 0) {
-    const pushTitle = `📧 Homeowner Warranty Dossiers Dispatched: ${sentCount} Emailed!`;
-    const pushMsg = `Autonomous Email Engine sent ${sentCount} 11-Month Warranty Dossiers to verified homeowners via inspect@foresightcmi.com.\n\nRemaining queue: ${eligibleHomeowners.length - sentCount}\nCheck dispatcher portal for SMS tracking.`;
+    const pushTitle = `📧 11-Month Warranty Emails Dispatched: ${sentCount}`;
+    const pushMsg = `Autonomous Email Engine sent ${sentCount} 11-Month Warranty emails via ${user}.\n\nRemaining email queue: ${eligibleEmailLeads.length - sentCount}`;
     await sendPushNotification(pushTitle, pushMsg, 'default');
   } else if (!canSendEmail && process.argv.includes('--push')) {
-    const pushTitle = `🛡️ Warranty Engine: CRM Cohorts Verified`;
-    const pushMsg = `Autonomous Warranty Engine verified ${eligibleHomeowners.length} eligible homeowners in CRM queue.\nEmail dispatch handled by local daemon engine.`;
+    const pushTitle = `🛡️ Warranty Engine: Cohorts Verified`;
+    const pushMsg = `Verified ${eligibleEmailLeads.length} email-eligible and ${mailQueueLeads.length} mail-queue leads.`;
     await sendPushNotification(pushTitle, pushMsg, 'default');
   }
 
-  console.log(`🏁 [Warranty Email Engine] Cycle complete: ${sentCount} homeowner dossiers emailed.`);
+  console.log(`🏁 [Warranty Email Engine] Cycle complete: ${sentCount} emails sent.`);
 }
 
-main().catch(async (err) => {
-  console.error('⚠️ [Warranty Email Engine] Engine completed with warning:', err.message);
-  process.exit(0);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
+  main().catch(async (err) => {
+    console.error('⚠️ [Warranty Email Engine] Engine completed with warning:', err.message);
+    process.exit(0);
+  });
+}

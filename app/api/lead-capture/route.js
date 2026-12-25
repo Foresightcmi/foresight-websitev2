@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { recordLead } from '../../../lib/leads';
 import { detectAgentSource } from '../../../lib/agentAttribution';
+import { sanitizeQuoteAttribution, formatCampaignTag } from '../../../lib/quoteAttribution';
 import { enforceApiSecurity } from '../../../lib/apiSecurity.js';
 
 export async function POST(request) {
@@ -29,6 +30,7 @@ export async function POST(request) {
       source,
       attributionChannel,
       howFound,
+      campaign: rawCampaign,
     } = data;
 
     if (!name || (!email && !phone)) {
@@ -50,6 +52,12 @@ export async function POST(request) {
     const enrichedSource = detectedChannel && !baseSource.includes(detectedChannel)
       ? `${baseSource} [Via: ${detectedChannel}${selfTag}]`
       : (howFound ? `${baseSource} [Reported: ${howFound}]` : baseSource);
+    // Campaign attribution from /quote URL params (re-sanitized server-side; never trust the client)
+    const campaign = sanitizeQuoteAttribution(rawCampaign);
+    const campaignTag = formatCampaignTag(campaign);
+    const sourceWithCampaign = campaignTag
+      ? `${String(enrichedSource).slice(0, Math.max(0, 239 - campaignTag.length))} ${campaignTag}`.slice(0, 240)
+      : String(enrichedSource).slice(0, 240);
 
     const result = await recordLead({
       name: String(name).slice(0, 120),
@@ -67,7 +75,8 @@ export async function POST(request) {
       estimatedTotal: String(estimatedTotal || '').slice(0, 60),
       message: String(message || notes || '').slice(0, 3000),
       honeypot: String(honeypot || _hp || '').slice(0, 200),
-      source: String(enrichedSource).slice(0, 240),
+      source: sourceWithCampaign,
+      campaign: Object.keys(campaign).length ? campaign : null,
     });
 
     return NextResponse.json({

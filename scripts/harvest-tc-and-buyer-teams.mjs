@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import dns from 'node:dns';
 import { fileURLToPath } from 'node:url';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -75,13 +75,9 @@ async function resolveMxCached(email) {
   const domain = String(email || '').split('@')[1]?.toLowerCase() || '';
   if (!domain) return false;
   if (mxCache.has(domain)) return mxCache.get(domain);
-  let ok = false;
-  try {
-    const records = await dns.promises.resolveMx(domain);
-    ok = Array.isArray(records) && records.some((r) => r && r.exchange);
-  } catch {
-    ok = false;
-  }
+  const res = await resolveMxWithFallback(domain);
+  if (res.status === 'TRANSIENT') return true; // Fail-open without caching transient failures.
+  const ok = res.status === 'OK';
   mxCache.set(domain, ok);
   return ok;
 }

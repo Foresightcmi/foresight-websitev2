@@ -9,6 +9,8 @@ import nodemailer from 'nodemailer';
 import { harvestLiveDueDiligence } from './harvest-live-due-diligence.mjs';
 import { discoverLocalOpenSmsPhone, sendOpenSmsWithDhcpFallback } from './lib/opensms-fallback.mjs';
 import { syncNetworkClock, readGovernorCeiling } from './lib/network-clock.mjs';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
+import { isHighBounceRisk } from './lib/bounce-risk-filter.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -31,31 +33,18 @@ const DOH_FALLBACK_DNS_CODES = new Set(['EREFUSED', 'ETIMEOUT', 'ETIMEDOUT', 'EC
 let ddMxCache = null;
 
 export async function resolveMxViaDoH(domain, fetchImpl = globalThis.fetch) {
-  if (typeof fetchImpl !== 'function') return { status: 'TRANSIENT', valid: false, code: 'NO_FETCH' };
-  const endpoints = [
-    `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
-    `https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=MX`
-  ];
-  let lastCode = 'DOH_ERROR';
-  for (const url of endpoints) {
-    try {
-      const res = await fetchImpl(url, {
-        headers: { Accept: 'application/dns-json' },
-        signal: AbortSignal.timeout(4000)
-      });
-      if (!res || !res.ok) { lastCode = `DOH_HTTP_${res?.status || 0}`; continue; }
-      const data = await res.json();
-      if (data?.Status === 3) return { status: 'NXDOMAIN', valid: false, code: 'NXDOMAIN' };
-      if (data?.Status === 0) {
-        const valid = Array.isArray(data.Answer) && data.Answer.some((a) => a && a.type === 15);
-        return { status: 'OK', valid, code: valid ? 'OK_DOH_MX' : 'ENODATA' };
-      }
-      lastCode = `DOH_STATUS_${data?.Status}`;
-    } catch (err) {
-      lastCode = err?.name === 'TimeoutError' || err?.name === 'AbortError' ? 'DOH_TIMEOUT' : String(err?.code || 'DOH_ERROR');
+  const res = await resolveMxWithFallback(domain, {
+    fetchImpl,
+    resolveMx: async () => {
+      const err = new Error('EREFUSED');
+      err.code = 'EREFUSED';
+      throw err;
     }
-  }
-  return { status: 'TRANSIENT', valid: false, code: lastCode };
+  });
+  if (res.status === 'OK') return { status: 'OK', valid: true, code: 'OK_DOH_MX', via: res.via };
+  if (res.status === 'NO_MX') return { status: 'OK', valid: false, code: 'ENODATA', via: res.via };
+  if (res.status === 'NXDOMAIN') return { status: 'NXDOMAIN', valid: false, code: 'NXDOMAIN', via: res.via };
+  return { status: 'TRANSIENT', valid: false, code: 'DOH_ERROR', via: null };
 }
 
 export async function isDeliverableRecipient(rawEmail, nowMs, {
@@ -81,30 +70,17 @@ export async function isDeliverableRecipient(rawEmail, nowMs, {
     cache[domain] = entry;
     try { fs.mkdirSync(path.dirname(cacheFile), { recursive: true }); fs.writeFileSync(cacheFile, JSON.stringify(cache, null, 2), 'utf8'); } catch {}
   };
-  try {
-    const recs = await resolveMx(domain);
-    const valid = Array.isArray(recs) && recs.length > 0;
-    persist({ valid, checkedMs: nowMs });
-    return valid;
-  } catch (err) {
-    const code = String(err?.code || '');
-    if (DOH_FALLBACK_DNS_CODES.has(code)) {
-      const doh = await resolveMxViaDoH(domain, fetchImpl);
-      if (doh.status === 'OK') {
-        persist({ valid: doh.valid, checkedMs: nowMs, via: 'doh' });
-        return doh.valid;
-      }
-      if (doh.status === 'NXDOMAIN') {
-        persist({ valid: false, checkedMs: nowMs, code: 'NXDOMAIN', via: 'doh' });
-        return false;
-      }
-      return false;
-    }
-    if (['ENOTFOUND', 'ENODATA', 'NXDOMAIN'].includes(code)) {
-      persist({ valid: false, checkedMs: nowMs, code });
-    }
+  const mx = await resolveMxWithFallback(domain, { resolveMx, fetchImpl });
+  if (mx.status === 'OK') {
+    persist({ valid: true, checkedMs: nowMs, via: mx.via });
+    return true;
+  }
+  if (mx.status === 'NXDOMAIN' || mx.status === 'NO_MX') {
+    persist({ valid: false, checkedMs: nowMs, code: mx.status, via: mx.via });
     return false;
   }
+  // Fail-open on TRANSIENT DNS/DoH failures; do not cache transient errors.
+  return true;
 }
 const NTFY_TOPIC = 'fores-antigravity-alerts-77';
 
@@ -767,6 +743,10 @@ async function main() {
           console.log(`  🛡️ [Suppression Gate] Bypassed suppressed contact: ${r.name} (${r.email}) [Ansley / Unsubscribed Lockout]`);
           continue;
         }
+        if (isHighBounceRisk(r.email, { source: 'due_diligence' })) {
+          console.log(`  🛡️ [Bounce-Risk Filter] Skipped high-bounce corporate domain: ${r.email}`);
+          continue;
+        }
         if (!(await isDeliverableRecipient(r.email, liveNowMs()))) {
           console.log(`  🛡️ [MX Gate] Skipped non-deliverable recipient: ${r.email}`);
           continue;
@@ -910,7 +890,7 @@ async function main() {
         const normName = String(lo.name || '').trim().toLowerCase();
         const key = `LO_${lo.id}_${lo.email}`;
         if (contactedKeys.has(key) || (normEmail && recentlyContactedEmails14d.has(normEmail))) continue;
-        if (isSuppressed(lo.email, lo.name, lo.company) || !(await isDeliverableRecipient(lo.email, liveNowMs()))) continue;
+        if (isSuppressed(lo.email, lo.name, lo.company) || isHighBounceRisk(lo.email, { source: 'due_diligence' }) || !(await isDeliverableRecipient(lo.email, liveNowMs()))) continue;
 
         console.log(`📤 [Due Diligence Engine] Dispatching Lender Dossier to ${lo.name} (${lo.company}) <${lo.email}>...`);
         const { subject, html } = buildLoanOfficerEmail(lo);
@@ -959,7 +939,7 @@ async function main() {
         const normEmail = String(p.email || '').trim().toLowerCase();
         const normName = String(p.name || '').trim().toLowerCase();
         const key = `B2B_${p.id}_${normEmail}`;
-        if (contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(p.email, p.name, p.company) || !(await isDeliverableRecipient(p.email, liveNowMs()))) continue;
+        if (contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(p.email, p.name, p.company) || isHighBounceRisk(p.email, { source: 'due_diligence' }) || !(await isDeliverableRecipient(p.email, liveNowMs()))) continue;
         let subject = `4-Point, Roof Drone & Moisture Verification for ${p.company} Policyholders`;
         let pitchLine = `When ${p.company} clients in ${p.city || 'Metro Atlanta'} need independent roof/4K drone condition documentation, polybutylene or electrical panel safety checks, or full residential inspections (Homes From $345 / Condos From $295; specialty evaluations Call for Quote), our Two Certified Master Inspectors deliver same-day reports backed by $35,000 in client protection.`;
         let partnerCta = '';
@@ -1040,7 +1020,7 @@ async function main() {
       const normEmail = String(pd.email || '').trim().toLowerCase();
       const normName = String(pd.name || '').trim().toLowerCase();
       const key = `PRICEDROP_${pd.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(pd.email, pd.name, pd.brokerage) || !(await isDeliverableRecipient(pd.email, liveNowMs()))) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(pd.email, pd.name, pd.brokerage) || isHighBounceRisk(pd.email, { source: 'due_diligence' }) || !(await isDeliverableRecipient(pd.email, liveNowMs()))) continue;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">${pd.pitch_body}</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; Reply stop anytime to opt out.</span></p></div></div>`;
       try {
         await transporter.sendMail({ from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`, to: pd.email, subject: pd.subject, text: pd.pitch_body, html });
@@ -1069,7 +1049,7 @@ async function main() {
       const normEmail = String(ml.email || '').trim().toLowerCase();
       const normName = String(ml.name || '').trim().toLowerCase();
       const key = `MICRO_${ml.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(ml.email, ml.name, ml.brokerage) || !(await isDeliverableRecipient(ml.email, liveNowMs()))) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(ml.email, ml.name, ml.brokerage) || isHighBounceRisk(ml.email, { source: 'due_diligence' }) || !(await isDeliverableRecipient(ml.email, liveNowMs()))) continue;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">${ml.pitch_body}</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; Reply stop anytime to opt out.</span></p></div></div>`;
       try {
         await transporter.sendMail({ from: `"Christopher Boykin, CMI - Foresight Home Inspections" <${user}>`, to: ml.email, subject: ml.subject, text: ml.pitch_body, html });
@@ -1100,7 +1080,7 @@ async function main() {
       const normEmail = String(w.buyerAgentEmail || '').trim().toLowerCase();
       const normName = String(w.buyerAgentName || '').trim().toLowerCase();
       const key = `WARRANTY11M_${w.id}_${normEmail}`;
-      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(w.buyerAgentEmail, w.buyerAgentName, w.buyerOfficeName) || !(await isDeliverableRecipient(w.buyerAgentEmail, liveNowMs()))) continue;
+      if (!normEmail || contactedKeys.has(key) || recentlyContactedEmails14d.has(normEmail) || isSuppressed(w.buyerAgentEmail, w.buyerAgentName, w.buyerOfficeName) || isHighBounceRisk(w.buyerAgentEmail, { source: 'due_diligence' }) || !(await isDeliverableRecipient(w.buyerAgentEmail, liveNowMs()))) continue;
       const quoteUrl = `https://www.fhinspectionsatl.com/quote?prop=${encodeURIComponent(w.address || '')}&service=11-month-warranty`;
       const subject = `11-Month Builder Warranty Cutoff for Your Buyers at ${w.address} (${w.city})`;
       const html = `<div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;max-width:600px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;">${TRI_LOGO_HEADER}<div style="padding:24px;"><p style="font-size:15px;line-height:1.6;color:#1e293b;">Hi <strong>${w.buyerAgentFirst || 'there'}</strong>,</p><p style="font-size:15px;line-height:1.6;color:#1e293b;">Your buyers at <strong>${w.address}</strong> in ${w.city} (closed ${w.closeDate}) are approaching their 1-year builder warranty cutoff (${w.warrantyExpirationDate}). Reaching out with an <strong>11-Month Builder Warranty Inspection (From $345)</strong> is a $0 client-for-life touchpoint before builder structural, flashing, attic duct, and cold-weather thermal insulation coverage expires.</p><p style="font-size:15px;line-height:1.6;color:#1e293b;">Our Two Certified Master Inspectors evaluate structural and mechanical systems in parallel with calibrated infrared thermal imaging, 4K aerial roof drone scans, and same-day photo-documented punch-lists (11-Month Warranty From $345, Phase 1 Pre-Drywall From $275, Final New Construction From $345; specialty services Call (678) 480-2110 for Quote) backed by $35,000 combined zero-deductible protection ($10,000 $0-deductible Elite Master Warranty + $25,000 InterNACHI Honor Guarantee). A -$25 courtesy discount applies strictly for Verified Licensed Georgia Realtors (Active GREC License # required).</p><p style="font-size:15px;line-height:1.6;color:#1e293b;"><a href="${quoteUrl}" style="display:inline-block;background:#0f172a;color:#d4af37;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:8px;">Book 11-Month Warranty Inspection</a> &nbsp; or call <strong>(678) 480-2110</strong> (Mon&ndash;Sat; Sunday By Appointment Only).</p><p style="font-size:14px;color:#0f172a;margin-top:16px;"><strong>Christopher Boykin, CMI</strong><br>Founder &amp; Lead Inspector &bull; Foresight Home Inspections<br><span style="font-size:11px;color:#64748b;">Lithonia, GA 30058 &bull; Serving Metro Atlanta &bull; RESPA Section 8 (12 U.S.C. 2607): Zero referral fees or kickbacks; homebuyers are free to choose any qualified inspector. Reply stop anytime to opt out.</span></p></div></div>`;

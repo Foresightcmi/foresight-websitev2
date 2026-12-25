@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import dynamic from 'next/dynamic';
 import { captureBrowserFirstTouch } from '../../lib/agentAttribution';
 import { calculateQuoteDetails, ADDON_PRICING } from '../../lib/pricing';
+import { captureQuoteAttribution, toGa4AttributionParams } from '../../lib/quoteAttribution';
 
 const ValueComparison = dynamic(() => import('../components/ValueComparison'), { ssr: true });
 export default function QuoteClient({ showValueComparison = true }) {
@@ -44,11 +45,13 @@ export default function QuoteClient({ showValueComparison = true }) {
   const [upsellAdded, setUpsellAdded] = useState({}); // { repairEstimates: true, sewer: true, lowFlow: true }
   const [firstTouchChannel, setFirstTouchChannel] = useState('');
   const [howFound, setHowFound] = useState('');
+  const [campaign, setCampaign] = useState({}); // service/sub/zip/prop + utm_* from the landing URL
 
   // Parse URL parameters for initial states & persist first-touch AI / Search attribution
   useEffect(() => {
     if (typeof window !== 'undefined') {
       setFirstTouchChannel(captureBrowserFirstTouch());
+      setCampaign(captureQuoteAttribution(window));
       const params = new URLSearchParams(window.location.search);
       const discountParam = params.get('discount');
       if (discountParam === 'realtor') {
@@ -140,6 +143,7 @@ export default function QuoteClient({ showValueComparison = true }) {
         property_type: propertyType,
         service_type: serviceType,
         sqft: Number(sqft) || 2000,
+        ...toGa4AttributionParams(campaign),
       });
       hasFiredQuoteEventRef.current = true;
     }
@@ -321,6 +325,7 @@ export default function QuoteClient({ showValueComparison = true }) {
           estimatedTotal: savedEstimate,
           attributionChannel: firstTouchChannel,
           howFound,
+          campaign,
           notes: `[Quote Calculator Estimate & 25-Point Buyer Checklist Saved] Estimate: ${isCustom ? savedEstimate : `$${savedEstimate}`} (${sqft} sq ft ${propertyType}, ${serviceType})`,
           source: 'Quote Calculator Saved Estimate & Buyer Checklist'
         })
@@ -358,6 +363,7 @@ export default function QuoteClient({ showValueComparison = true }) {
           estimatedTotal: total,
           attributionChannel: firstTouchChannel,
           howFound,
+          campaign,
           notes: `Client clicked 1-Click Post-Request Add-On Upgrade to attach ${addonLabel} to their tentative request for ${leadAddress || 'their property'}.`,
           source: 'Quote Post-Submission 1-Click Upsell'
         })
@@ -420,6 +426,7 @@ export default function QuoteClient({ showValueComparison = true }) {
           estimatedTotal: total,
           attributionChannel: firstTouchChannel,
           howFound,
+          campaign,
           notes: leadNotes,
           _hp: leadHp,
           source: 'Quote Calculator Online Booking'
@@ -434,6 +441,7 @@ export default function QuoteClient({ showValueComparison = true }) {
             currency: 'USD',
             service_type: serviceType,
             property_type: propertyType,
+            ...toGa4AttributionParams(campaign),
           });
         }
       } else {

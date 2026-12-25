@@ -8,10 +8,10 @@
  * and stages [1]..[N] human-gated pitches for the 8:15 AM Agency Morning Battle Plan.
  */
 
-import dns from 'node:dns/promises';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -59,14 +59,9 @@ export async function stageHeyTonyLinkGapQueue() {
     if (SUPPRESSED_RX.test(`${t.domain} ${t.organization} ${t.draft}`) || unsubRaw.toLowerCase().includes(t.domain.toLowerCase())) {
       continue;
     }
-    let mxValid = false;
-    try {
-      const mx = await dns.resolveMx(t.domain);
-      mxValid = Array.isArray(mx) && mx.length > 0;
-    } catch {
-      mxValid = false;
-    }
-    items.push({ ...t, retrieved_on: today, dnsMxVerified: mxValid, status: 'STAGED_FOR_MORNING_TRIAGE', respaCompliant: true });
+    const mx = await resolveMxWithFallback(t.domain);
+    const mxValid = mx.status === 'OK' || mx.status === 'TRANSIENT';
+    items.push({ ...t, retrieved_on: today, dnsMxVerified: mxValid, dnsMxStatus: mx.status, dnsMxVia: mx.via, status: 'STAGED_FOR_MORNING_TRIAGE', respaCompliant: true });
   }
 
   const out = { generatedAt: new Date().toISOString(), retrieved_on: today, dispatchMode: 'DRAFT_ONLY', count: items.length, items };

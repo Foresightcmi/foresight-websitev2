@@ -1,24 +1,42 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import dns from 'node:dns';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { syncNetworkClock } from './lib/network-clock.mjs';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const OUTPUT_JSON = path.join(ROOT_DIR, 'data', 'eleven-month-deed-leads.json');
-const OUTPUT_HTML = path.join(ROOT_DIR, 'public', 'eleven-month-warranty-dispatch.html');
+const OUTPUT_HTML = path.join(ROOT_DIR, 'data', 'private', 'eleven-month-warranty-dispatch.html');
 const DATA_UNSUB_FILE = path.join(ROOT_DIR, 'data', 'unsubscribed_contacts.json');
 const ENGINE_UNSUB_FILE = path.resolve(ROOT_DIR, '..', 'email-campaign-engine', 'unsubscribed_contacts.json');
 const PERMIT_SUPP_FILE = path.join(ROOT_DIR, 'data', 'permit-suppression.json');
 const MASTER_DB_FILE = path.resolve(ROOT_DIR, '..', 'email-campaign-engine', 'master_realtor_database.json');
 
-const RETRIEVED_ON = '2026-11-14';
-const REF_DATE = new Date('2026-11-14T12:00:00Z');
-const GIS_START_MS = new Date('2025-09-01T00:00:00Z').getTime();
-const GIS_END_MS = new Date('2026-03-15T23:59:59Z').getTime();
+export function computeRollingWarrantyWindow(nowMs = Date.now()) {
+  const refDate = new Date(nowMs);
+  const baseMs = refDate.getTime();
+  const retrievedOn = refDate.toISOString().slice(0, 10);
+  const gisStartMs = baseMs - 400 * 86400000;
+  const gisEndMs = baseMs - 180 * 86400000;
+  const gisStartDate = new Date(gisStartMs);
+  const gisEndDate = new Date(gisEndMs);
+  const gisStartIso = gisStartDate.toISOString().slice(0, 10);
+  const gisEndIso = gisEndDate.toISOString().slice(0, 10);
+  return {
+    refDate,
+    retrievedOn,
+    gisStartDate,
+    gisStartIso,
+    gisStartMs,
+    gisEndDate,
+    gisEndIso,
+    gisEndMs
+  };
+}
 
 const METRO_COUNTIES = new Set([
   'fulton', 'dekalb', 'gwinnett', 'cobb', 'clayton', 'cherokee', 'forsyth',
@@ -192,17 +210,19 @@ async function fetchJson(url, timeoutMs = 15000) {
   return null;
 }
 
-function computeTiming(dateInput, isPermit = false) {
+export function computeTiming(dateInput, isPermit = false, refDate = new Date()) {
   const dt = new Date(dateInput);
   if (isNaN(dt.getTime())) return null;
+  const ref = refDate instanceof Date ? refDate : new Date(refDate);
+  if (isNaN(ref.getTime())) return null;
   const iso = dt.toISOString().slice(0, 10);
-  const diffDays = Math.round((REF_DATE.getTime() - dt.getTime()) / 86400000);
+  const diffDays = Math.round((ref.getTime() - dt.getTime()) / 86400000);
   if (diffDays < 0 || diffDays > 435) return null;
   const monthsElapsed = Number((diffDays / 30.4375).toFixed(1));
   const exp = new Date(dt.getTime());
   exp.setUTCFullYear(exp.getUTCFullYear() + 1);
   const warrantyExpirationDate = exp.toISOString().slice(0, 10);
-  const daysUntilWarrantyExpiry = Math.round((exp.getTime() - REF_DATE.getTime()) / 86400000);
+  const daysUntilWarrantyExpiry = Math.round((exp.getTime() - ref.getTime()) / 86400000);
 
   let cohort = 'RECENT_NEW_BUILD_COHORT';
   if (isPermit) {
@@ -217,7 +237,8 @@ function computeTiming(dateInput, isPermit = false) {
   return { iso, monthsElapsed, warrantyExpirationDate, daysUntilWarrantyExpiry, cohort };
 }
 
-function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
+function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup, window) {
+  const prevYear = window.refDate.getUTCFullYear() - 1;
   if (String(src.StateOrProvince || '').toUpperCase().trim() !== 'GA') return null;
   if (/lease|rental|land|lot|acreage|farm/i.test(String(src.PropertyType || src.PropertySubType || ''))) return null;
   const listPrice = Number(src.ListPrice || 0);
@@ -226,7 +247,7 @@ function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
 
   const yearBuilt = Number(src.YearBuilt || 0);
   const isNew = src.NewConstructionYN === true || String(src.NewConstructionYN || '').toLowerCase() === 'true';
-  if (!(isNew || yearBuilt >= 2025)) return null;
+  if (!(isNew || yearBuilt >= prevYear)) return null;
 
   const countyRaw = String(src.CountyOrParish || '').trim();
   const countyLow = countyRaw.toLowerCase();
@@ -236,7 +257,7 @@ function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
 
   const address = String(src.UnparsedAddress || `${src.StreetNumber || ''} ${src.StreetName || ''} ${src.StreetSuffix || ''}`).trim();
   if (!address || /^0\s+/i.test(address)) return null;
-  const timing = computeTiming(src.CloseDate, false);
+  const timing = computeTiming(src.CloseDate, false, window.refDate);
   if (!timing) return null;
 
   const agentName = String(src.BuyerAgentFullName || '').trim();
@@ -262,7 +283,7 @@ function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
     id: `${feedName === 'GeorgiaMLS' ? 'gamls' : 'fmls'}_11m_${listingId.replace(/[^a-zA-Z0-9_-]/g, '')}`,
     sourceSystem: feedName,
     source_url: sourceUrl,
-    retrieved_on: RETRIEVED_ON,
+    retrieved_on: window.retrievedOn,
     cohort: timing.cohort,
     address,
     city: city || 'Atlanta',
@@ -270,7 +291,7 @@ function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
     state: 'GA',
     postalCode: String(src.PostalCode || '').trim() || null,
     corridor: classifyCorridor(city, countyRaw),
-    yearBuilt: yearBuilt >= 2024 ? yearBuilt : null,
+    yearBuilt: yearBuilt >= (prevYear - 1) ? yearBuilt : null,
     subdivision: String(src.SubdivisionName || '').trim() || null,
     price,
     closeDate: timing.iso,
@@ -297,7 +318,9 @@ function parseMlsLead(src, feedName, sourceUrl, suppressed, masterLookup) {
   };
 }
 
-async function harvestMlsClosed(suppressed, masterLookup) {
+async function harvestMlsClosed(suppressed, masterLookup, window) {
+  const prevYear = window.refDate.getUTCFullYear() - 1;
+  const currYear = window.refDate.getUTCFullYear();
   console.log('📡 [11-Month Warranty Harvester] Querying FMLS + GeorgiaMLS Closed New Construction feeds...');
   const urls = [];
   const fmlsNcOffsets = [0, 600, 1800, 3200, 4800, 5600, 5800, 6000, 6200, 6400, 6600, 6800, 7000, 7200, 7400, 7600, 7800, 8000, 8200, 8400, 8600, 8800, 9000];
@@ -305,17 +328,17 @@ async function harvestMlsClosed(suppressed, masterLookup) {
     urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=FMLS&NewConstructionYN=true`);
   }
   for (const off of [0, 2000, 4000, 6000, 6600, 7200]) {
-    urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=FMLS&YearBuilt=2025`);
+    urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=FMLS&YearBuilt=${prevYear}`);
   }
   for (const off of [0, 200, 400]) {
-    urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=2025`);
+    urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=${prevYear}`);
     urls.push(`https://mls.virtusmart.com/api/search/p?From=${off}&Size=200&StandardStatus=Closed&feed=GeorgiaMLS&NewConstructionYN=true`);
   }
-  urls.push('https://mls.virtusmart.com/api/search/p?From=0&Size=200&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=2026');
+  urls.push(`https://mls.virtusmart.com/api/search/p?From=0&Size=200&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=${currYear}`);
   for (const t of CORRIDOR_TARGETS.slice(0, 18)) {
     const qCity = encodeURIComponent(t.city);
     urls.push(`https://mls.virtusmart.com/api/search/p?From=0&Size=100&StandardStatus=Closed&feed=FMLS&NewConstructionYN=true&City=${qCity}`);
-    urls.push(`https://mls.virtusmart.com/api/search/p?From=0&Size=100&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=2025&City=${qCity}`);
+    urls.push(`https://mls.virtusmart.com/api/search/p?From=0&Size=100&StandardStatus=Closed&feed=GeorgiaMLS&YearBuilt=${prevYear}&City=${qCity}`);
   }
 
   const pages = await mapWithConcurrency(urls, 8, async (url) => {
@@ -327,16 +350,16 @@ async function harvestMlsClosed(suppressed, masterLookup) {
   for (const { url, rows } of pages) {
     const feedName = url.includes('feed=GeorgiaMLS') ? 'GeorgiaMLS' : 'FMLS';
     for (const row of rows) {
-      const lead = parseMlsLead(row?._source || {}, feedName, url, suppressed, masterLookup);
+      const lead = parseMlsLead(row?._source || {}, feedName, url, suppressed, masterLookup, window);
       if (lead) out.push(lead);
     }
   }
   console.log(`✅ [MLS Closed] Parsed ${out.length} candidate Georgia Metro new-build closings.`);
   return out;
 }
-async function harvestDeKalbPermits(suppressed) {
+async function harvestDeKalbPermits(suppressed, window) {
   const params = new URLSearchParams({
-    where: "primaryContactType = '1' AND WorkTypeDescription = 'New Construction' AND (OccupancyTypeDescription LIKE '%Single Family%' OR OccupancyTypeDescription LIKE '%Townhouse%' OR OccupancyTypeDescription LIKE '%Residential%') AND ((cooIssuedDateTime >= DATE '2025-09-01' AND cooIssuedDateTime <= DATE '2026-03-15') OR (issuedDateTime >= DATE '2025-09-01' AND issuedDateTime <= DATE '2026-03-15') OR (applicationDateTime >= DATE '2025-09-01' AND applicationDateTime <= DATE '2026-03-15'))",
+    where: `primaryContactType = '1' AND WorkTypeDescription = 'New Construction' AND (OccupancyTypeDescription LIKE '%Single Family%' OR OccupancyTypeDescription LIKE '%Townhouse%' OR OccupancyTypeDescription LIKE '%Residential%') AND ((cooIssuedDateTime >= DATE '${window.gisStartIso}' AND cooIssuedDateTime <= DATE '${window.gisEndIso}') OR (issuedDateTime >= DATE '${window.gisStartIso}' AND issuedDateTime <= DATE '${window.gisEndIso}') OR (applicationDateTime >= DATE '${window.gisStartIso}' AND applicationDateTime <= DATE '${window.gisEndIso}'))`,
     outFields: 'OBJECTID,applicationNumber,id,locationLine1,primaryContactType,primaryContactName,primaryContactEMailAddress,primaryContactPhone,applicationName,comments,applicationDateTime,issuedDateTime,cooIssuedDateTime,status,declaredValuation,calculatedValuation,commonId,District',
     returnGeometry: 'false',
     orderByFields: 'OBJECTID DESC',
@@ -355,8 +378,8 @@ async function harvestDeKalbPermits(suppressed) {
     const ownerName = String(a.primaryContactName || '').trim();
     const ownerPhone = cleanPhone(a.primaryContactPhone || '');
     if (isSuppressed(suppressed, { email: ownerEmail, name: ownerName, phone: ownerPhone })) continue;
-    const dtMs = [a.cooIssuedDateTime, a.issuedDateTime, a.applicationDateTime].find((t) => t && t >= GIS_START_MS && t <= GIS_END_MS);
-    const timing = dtMs ? computeTiming(dtMs, true) : null;
+    const dtMs = [a.cooIssuedDateTime, a.issuedDateTime, a.applicationDateTime].find((t) => t && t >= window.gisStartMs && t <= window.gisEndMs);
+    const timing = dtMs ? computeTiming(dtMs, true, window.refDate) : null;
     const addr = String(a.locationLine1 || '').trim();
     if (!timing || !addr) continue;
     const val = Number(a.declaredValuation || a.calculatedValuation || 0);
@@ -364,7 +387,7 @@ async function harvestDeKalbPermits(suppressed) {
       id: `dkb_11m_${a.applicationNumber || a.id || a.OBJECTID}`,
       sourceSystem: 'DeKalb_GIS',
       source_url: url,
-      retrieved_on: RETRIEVED_ON,
+      retrieved_on: window.retrievedOn,
       cohort: timing.cohort,
       address: addr,
       city: 'Decatur / DeKalb',
@@ -397,7 +420,7 @@ async function harvestDeKalbPermits(suppressed) {
   return out;
 }
 
-async function harvestAlpharettaPermits(suppressed) {
+async function harvestAlpharettaPermits(suppressed, window) {
   const params = new URLSearchParams({
     where: "CASE_TYPE_DESC LIKE '%Residential%' AND CASE_TYPE_DESC LIKE '%New%'",
     outFields: 'CASE_NUMBER,CASE_NAME,CASE_TYPE_DESC,Location,DATE_ENTERED,ACTUAL_END_DATE,RESULT_CODE,STATUS_CODE,Facility_Id,CWID,CA_OBJECT_ID',
@@ -414,8 +437,8 @@ async function harvestAlpharettaPermits(suppressed) {
     if (NON_NEW_BUILD_DESC_REGEX.test(String(a.CASE_TYPE_DESC || ''))) continue;
     if (TRADE_SUBCONTRACTOR_REGEX.test(`${a.CASE_NAME || ''} ${a.Location || ''}`)) continue;
     if (isSuppressed(suppressed, { name: a.CASE_NAME || '' })) continue;
-    const dtMs = [a.ACTUAL_END_DATE, a.DATE_ENTERED].find((t) => t && t >= GIS_START_MS && t <= GIS_END_MS);
-    const timing = dtMs ? computeTiming(dtMs, true) : null;
+    const dtMs = [a.ACTUAL_END_DATE, a.DATE_ENTERED].find((t) => t && t >= window.gisStartMs && t <= window.gisEndMs);
+    const timing = dtMs ? computeTiming(dtMs, true, window.refDate) : null;
     const rawLoc = String(a.Location || '').trim();
     const streetOnly = rawLoc.split(',')[0].trim();
     if (!timing || !streetOnly) continue;
@@ -424,7 +447,7 @@ async function harvestAlpharettaPermits(suppressed) {
       id: `alp_11m_${String(a.CASE_NUMBER || a.CWID || a.CA_OBJECT_ID).replace(/[^a-zA-Z0-9_-]/g, '')}`,
       sourceSystem: 'Alpharetta_GIS',
       source_url: url,
-      retrieved_on: RETRIEVED_ON,
+      retrieved_on: window.retrievedOn,
       cohort: timing.cohort,
       address: streetOnly,
       city: 'Alpharetta',
@@ -448,9 +471,9 @@ async function harvestAlpharettaPermits(suppressed) {
   console.log(`✅ [Alpharetta GIS] Harvested ${out.length} clean 8-14 month residential permits.`);
   return out;
 }
-async function harvestJohnsCreekPermits(suppressed) {
+async function harvestJohnsCreekPermits(suppressed, window) {
   const params = new URLSearchParams({
-    where: "JobTypeDescription LIKE '%Residential%' AND JobSquareFootage >= 2000 AND ISSUE_DATE >= DATE '2025-09-01' AND ISSUE_DATE <= DATE '2026-03-15'",
+    where: `JobTypeDescription LIKE '%Residential%' AND JobSquareFootage >= 2000 AND ISSUE_DATE >= DATE '${window.gisStartIso}' AND ISSUE_DATE <= DATE '${window.gisEndIso}'`,
     outFields: 'OBJECTID,JobID,JobAddress,JobSquareFootage,JobStatus,ISSUE_DATE,AddrLocationID',
     returnGeometry: 'false',
     orderByFields: 'ISSUE_DATE DESC',
@@ -464,14 +487,14 @@ async function harvestJohnsCreekPermits(suppressed) {
     const a = f.attributes || {};
     const addr = String(a.JobAddress || '').trim();
     if (!addr || TRADE_SUBCONTRACTOR_REGEX.test(addr) || isSuppressed(suppressed, { name: addr })) continue;
-    const timing = a.ISSUE_DATE ? computeTiming(a.ISSUE_DATE, true) : null;
+    const timing = a.ISSUE_DATE ? computeTiming(a.ISSUE_DATE, true, window.refDate) : null;
     if (!timing) continue;
     const sqft = Number(a.JobSquareFootage || 0);
     out.push({
       id: `jck_11m_${String(a.JobID || a.OBJECTID).replace(/[^a-zA-Z0-9_-]/g, '')}`,
       sourceSystem: 'JohnsCreek_GIS',
       source_url: url,
-      retrieved_on: RETRIEVED_ON,
+      retrieved_on: window.retrievedOn,
       cohort: timing.cohort,
       address: addr,
       city: 'Johns Creek',
@@ -531,58 +554,67 @@ async function enrichFultonTaxParcels(leads) {
   });
   console.log(`✅ [Fulton Tax_Parcels] Matched ${matched}/${fultonLeads.length} Fulton County parcels with recorded owner/parcel ID.`);
 }
-async function verifyMxDomains(leads) {
+export async function verifyMxDomains(leads, { resolver = resolveMxWithFallback } = {}) {
   const domains = new Set();
   for (const l of leads) {
     for (const em of [l.email, l.buyerAgentEmail, l.ownerEmail]) {
       if (em && em.includes('@')) domains.add(em.split('@')[1].toLowerCase().trim());
     }
   }
-  console.log(`🌐 [DNS MX] Verifying ${domains.size} unique email domains via dns.promises.resolveMx...`);
-  const fallbackResolver = new dns.promises.Resolver();
-  fallbackResolver.setServers(['8.8.8.8', '1.1.1.1']);
+  console.log(`🌐 [DNS MX] Verifying ${domains.size} unique email domains via resolveMxWithFallback...`);
   const mxMap = new Map();
+  let okDomains = 0;
+  let transientDomains = 0;
+  let droppedDomains = 0;
   await mapWithConcurrency(Array.from(domains), 8, async (domain) => {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      try {
-        const fn = attempt === 0 ? dns.promises.resolveMx(domain) : fallbackResolver.resolveMx(domain);
-        const mx = await Promise.race([
-          fn,
-          new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 8000))
-        ]);
-        mxMap.set(domain, Array.isArray(mx) && mx.length > 0);
-        return;
-      } catch (err) {
-        if (err && (err.code === 'ENOTFOUND' || err.code === 'ENODATA')) {
-          mxMap.set(domain, false);
-          return;
-        }
-      }
-    }
-    mxMap.set(domain, false);
+    const res = await resolver(domain);
+    mxMap.set(domain, res);
+    if (res?.status === 'OK') okDomains++;
+    else if (res?.status === 'TRANSIENT') transientDomains++;
+    else droppedDomains++;
   });
+  const shouldKeep = (status) => status === 'OK' || status === 'TRANSIENT';
   let mxPass = 0;
+  let mxTransient = 0;
   let mxFail = 0;
   const failedDomains = [];
   for (const l of leads) {
-    if (l.buyerAgentEmail && !mxMap.get(l.buyerAgentEmail.split('@')[1])) {
-      failedDomains.push(l.buyerAgentEmail.split('@')[1]);
-      l.buyerAgentEmail = null;
+    if (l.buyerAgentEmail) {
+      const dom = l.buyerAgentEmail.split('@')[1].toLowerCase().trim();
+      const res = mxMap.get(dom);
+      if (res && !shouldKeep(res.status)) {
+        failedDomains.push(dom);
+        l.buyerAgentEmail = null;
+      }
     }
-    if (l.ownerEmail && !mxMap.get(l.ownerEmail.split('@')[1])) {
-      failedDomains.push(l.ownerEmail.split('@')[1]);
-      l.ownerEmail = null;
+    if (l.ownerEmail) {
+      const dom = l.ownerEmail.split('@')[1].toLowerCase().trim();
+      const res = mxMap.get(dom);
+      if (res && !shouldKeep(res.status)) {
+        failedDomains.push(dom);
+        l.ownerEmail = null;
+      }
     }
     l.email = l.buyerAgentEmail || l.ownerEmail || null;
     if (l.email) {
-      l.dns_mx_ok = Boolean(mxMap.get(l.email.split('@')[1]));
-      if (l.dns_mx_ok) mxPass++; else mxFail++;
+      const res = mxMap.get(l.email.split('@')[1].toLowerCase().trim());
+      if (res?.status === 'OK') {
+        l.dns_mx_ok = true;
+        mxPass++;
+      } else if (res?.status === 'TRANSIENT') {
+        l.dns_mx_ok = null;
+        mxTransient++;
+      } else {
+        l.dns_mx_ok = false;
+        mxFail++;
+      }
     } else {
       l.dns_mx_ok = null;
     }
   }
   const uniqFailed = [...new Set(failedDomains)];
-  console.log(`✅ [DNS MX] Verified: ${mxPass} leads with MX-valid email (${mxFail} failed; dead domains dropped: ${uniqFailed.join(', ') || 'none'}).`);
+  console.log(`✅ [DNS MX] Domains: ${okDomains} OK, ${transientDomains} TRANSIENT (kept), ${droppedDomains} NXDOMAIN/NO_MX (dropped). Leads: ${mxPass} MX-OK, ${mxTransient} TRANSIENT-kept, ${mxFail} failed (dead domains: ${uniqFailed.join(', ') || 'none'}).`);
+  return { okDomains, transientDomains, droppedDomains, mxPass, mxTransient, mxFail };
 }
 
 function dedupeAndSortLeads(rawLeads) {
@@ -643,7 +675,8 @@ function buildCompactDispatchData(leads) {
   return { sources, rows };
 }
 
-function buildDispatchHtml(leads) {
+function buildDispatchHtml(leads, window = computeRollingWarrantyWindow()) {
+  const currYear = window.refDate.getUTCFullYear();
   const { sources, rows } = buildCompactDispatchData(leads);
   const safeSourcesJson = JSON.stringify(sources).replace(/</g, '\\u003c');
   const safeJson = JSON.stringify(rows).replace(/</g, '\\u003c');
@@ -733,14 +766,14 @@ function buildDispatchHtml(leads) {
   </header>
   <main class="wrap">
     <section class="hero">
-      <span class="pill p-gold">Live Verified Metro Atlanta Deed &amp; Warranty Radar (Retrieved ${RETRIEVED_ON})</span>
+      <span class="pill p-gold">Live Verified Metro Atlanta Deed &amp; Warranty Radar (Retrieved ${window.retrievedOn})</span>
       <h1>11-Month Builder Warranty &amp; New-Construction Dispatch</h1>
       <p class="sub">100% live public FMLS/GeorgiaMLS closings, Fulton County Tax Parcels, and DeKalb / Alpharetta / Johns Creek GIS permits. Strictly $0.00 out-of-pocket dispatch: includes 1-click Buyer-Agent client-for-life touchpoints and $0 Client-Forwardable 11-Month Warranty Alert copy for Agent or direct Email/SMS.</p>
       <div class="stats">
         <div class="stat"><div class="stat-v">${leads.length.toLocaleString()}</div><div class="stat-l">Verified Leads</div></div>
         <div class="stat"><div class="stat-v" style="color:#fca5a5;">${urgentCount.toLocaleString()}</div><div class="stat-l">Urgent 10-12 Mo</div></div>
         <div class="stat"><div class="stat-v" style="color:#fde047;">${upcomingCount.toLocaleString()}</div><div class="stat-l">Upcoming 6-9 Mo</div></div>
-        <div class="stat"><div class="stat-v" style="color:#7dd3fc;">${recentCount.toLocaleString()}</div><div class="stat-l">2026 New Builds</div></div>
+        <div class="stat"><div class="stat-v" style="color:#7dd3fc;">${recentCount.toLocaleString()}</div><div class="stat-l">${currYear} New Builds</div></div>
         <div class="stat"><div class="stat-v" style="color:#6ee7b7;">${fultonCount.toLocaleString()}</div><div class="stat-l">Fulton Deed Owners</div></div>
         <div class="stat"><div class="stat-v" style="color:#6ee7b7;">${agentEmailCount.toLocaleString()}</div><div class="stat-l">MX-OK Agent Emails</div></div>
       </div>
@@ -773,7 +806,7 @@ function buildDispatchHtml(leads) {
     <div class="tabs" id="tabs">
       <button class="tab active" data-tab="URGENT_10_TO_12_MONTHS">Urgent 10-12 Mo (${urgentCount})</button>
       <button class="tab" data-tab="UPCOMING_6_TO_9_MONTHS">Upcoming 6-9 Mo (${upcomingCount})</button>
-      <button class="tab" data-tab="RECENT_NEW_BUILD_COHORT">2026 New Builds (${recentCount})</button>
+      <button class="tab" data-tab="RECENT_NEW_BUILD_COHORT">${currYear} New Builds (${recentCount})</button>
       <button class="tab" data-tab="FULTON_PARCEL">Fulton Deed Owners (${fultonCount})</button>
       <button class="tab" data-tab="GIS_PERMITS">GIS Permits</button>
       <button class="tab" data-tab="ALL">All (${leads.length})</button>
@@ -894,14 +927,19 @@ function buildDispatchClientScript() {
 
 async function main() {
   const start = Date.now();
+  const netClock = await syncNetworkClock();
+  const nowMs = netClock.ok ? netClock.nowMs : Date.now();
+  const window = computeRollingWarrantyWindow(nowMs);
+  console.log(`🕒 [11-Month Warranty Harvester] Ref date: ${window.retrievedOn} (clock: ${netClock.ok ? 'network' : 'system-fallback'}, GIS window: ${window.gisStartIso} to ${window.gisEndIso})`);
+
   const suppressed = loadSuppressed();
   const masterLookup = loadMasterRealtorLookup(suppressed);
 
   const [mlsLeads, dkbLeads, alpLeads, jckLeads] = await Promise.all([
-    harvestMlsClosed(suppressed, masterLookup),
-    harvestDeKalbPermits(suppressed),
-    harvestAlpharettaPermits(suppressed),
-    harvestJohnsCreekPermits(suppressed)
+    harvestMlsClosed(suppressed, masterLookup, window),
+    harvestDeKalbPermits(suppressed, window),
+    harvestAlpharettaPermits(suppressed, window),
+    harvestJohnsCreekPermits(suppressed, window)
   ]);
 
   let leads = dedupeAndSortLeads([...mlsLeads, ...dkbLeads, ...alpLeads, ...jckLeads]);
@@ -918,10 +956,28 @@ async function main() {
     });
   });
 
+  const newEmailCount = leads.filter((l) => l.email || l.buyerAgentEmail || l.ownerEmail).length;
+  let existingEmailCount = 0;
+  if (fs.existsSync(OUTPUT_JSON)) {
+    try {
+      const existing = JSON.parse(fs.readFileSync(OUTPUT_JSON, 'utf8'));
+      if (Array.isArray(existing)) {
+        existingEmailCount = existing.filter((l) => l.email || l.buyerAgentEmail || l.ownerEmail).length;
+      }
+    } catch {}
+  }
+  if (existingEmailCount > 0 && newEmailCount < existingEmailCount * 0.8) {
+    const rejectedPath = path.join(ROOT_DIR, 'data', 'private', 'eleven-month-deed-leads.rejected.json');
+    fs.mkdirSync(path.dirname(rejectedPath), { recursive: true });
+    fs.writeFileSync(rejectedPath, JSON.stringify(leads, null, 2), 'utf8');
+    console.error(`🛑 [11-Month Warranty Harvest GUARD] New email count (${newEmailCount}) is < 80% of existing (${existingEmailCount}). Wrote rejected output to ${rejectedPath} and left ${OUTPUT_JSON} untouched.`);
+    process.exit(1);
+  }
+
   fs.mkdirSync(path.dirname(OUTPUT_JSON), { recursive: true });
   fs.writeFileSync(OUTPUT_JSON, JSON.stringify(leads, null, 2), 'utf8');
 
-  const html = buildDispatchHtml(leads);
+  const html = buildDispatchHtml(leads, window);
   if (html.includes('*') || /\baudit(s|ed|ing)?\b|\b(F404|F201|HomeGauge|CRL|RSMeans|FLIR|postcard|postage)\b|1816\s+South\s+Deshon/i.test(html)) {
     throw new Error('Dispatch HTML failed brand/copy guardrail check.');
   }
@@ -930,6 +986,8 @@ async function main() {
 
   const stats = {
     total: leads.length,
+    retrievedOn: window.retrievedOn,
+    gisWindow: `${window.gisStartIso}..${window.gisEndIso}`,
     urgent: leads.filter((l) => l.cohort === 'URGENT_10_TO_12_MONTHS').length,
     upcoming: leads.filter((l) => l.cohort === 'UPCOMING_6_TO_9_MONTHS').length,
     recent: leads.filter((l) => l.cohort === 'RECENT_NEW_BUILD_COHORT').length,
@@ -946,7 +1004,9 @@ async function main() {
   console.log('🏁 [11-Month Warranty Harvest Complete]', JSON.stringify(stats, null, 2));
 }
 
-main().catch((err) => {
-  console.error('❌ [11-Month Warranty Harvest Fatal]', err);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
+  main().catch((err) => {
+    console.error('❌ [11-Month Warranty Harvest Fatal]', err);
+    process.exit(1);
+  });
+}

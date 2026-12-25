@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import dns from 'node:dns';
 import { fileURLToPath } from 'node:url';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -88,28 +88,9 @@ async function resolveMxCached(email) {
   const domain = String(email || '').split('@')[1]?.toLowerCase() || '';
   if (!domain) return false;
   if (mxCache.has(domain)) return mxCache.get(domain);
-  let ok = false;
-  for (const dohUrl of [
-    `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
-    `https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=MX`,
-  ]) {
-    try {
-      const r = await fetch(dohUrl, { headers: { Accept: 'application/dns-json' }, signal: AbortSignal.timeout(6000) });
-      if (r.ok) {
-        const j = await r.json();
-        if (j.Status === 0 && Array.isArray(j.Answer) && j.Answer.some((a) => a.type === 15 && a.data)) {
-          ok = true;
-          break;
-        }
-      }
-    } catch {}
-  }
-  if (!ok) {
-    try {
-      const records = await dns.promises.resolveMx(domain);
-      ok = Array.isArray(records) && records.some((r) => r && r.exchange);
-    } catch { ok = false; }
-  }
+  const res = await resolveMxWithFallback(domain);
+  if (res.status === 'TRANSIENT') return true; // Fail-open without caching transient failures.
+  const ok = res.status === 'OK';
   mxCache.set(domain, ok);
   return ok;
 }

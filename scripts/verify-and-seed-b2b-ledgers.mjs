@@ -11,8 +11,8 @@
 
 import fs from 'fs';
 import path from 'path';
-import dns from 'dns/promises';
 import { fileURLToPath } from 'url';
+import { resolveMxWithFallback } from './lib/mx-resolver.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -86,12 +86,8 @@ async function checkUrlHttp200(url) {
 async function checkEmailMx(email) {
   if (!email || !email.includes('@')) return false;
   const domain = email.split('@')[1].trim();
-  try {
-    const mx = await dns.resolveMx(domain);
-    return Array.isArray(mx) && mx.length > 0;
-  } catch {
-    return false;
-  }
+  const mx = await resolveMxWithFallback(domain);
+  return mx.status !== 'NXDOMAIN' && mx.status !== 'NO_MX';
 }
 
 async function verifyRecord(record, unsubSet) {

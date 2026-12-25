@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
+import { resolveMxWithFallback } from './mx-resolver.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -241,10 +242,8 @@ export async function verifyRecord({ sourceUrl, email }) {
   }
   if (email && email.includes('@')) {
     const domain = email.split('@')[1].trim().toLowerCase();
-    try {
-      const mx = await dns.resolveMx(domain);
-      mxOk = Array.isArray(mx) && mx.length > 0;
-    } catch { mxOk = false; }
+    const mx = await resolveMxWithFallback(domain);
+    mxOk = mx.status !== 'NXDOMAIN' && mx.status !== 'NO_MX';
     try {
       const txt = await dns.resolveTxt(domain);
       spfOk = txt.flat().some((s) => /v=spf1/i.test(s));

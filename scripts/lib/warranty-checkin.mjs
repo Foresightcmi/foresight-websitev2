@@ -4,6 +4,9 @@ import path from 'node:path';
 import { digits10, firstName, normalizeAddressKey, buildCanceledIndex, isCanceledEntry } from './review-requests.mjs';
 
 const DAY_MS = 86400000;
+export const PRE_DRYWALL_FINAL_MIN_DAYS = 45;
+export const PRE_DRYWALL_FINAL_MAX_DAYS = 120;
+export const WARRANTY_CHECKIN_DAILY_CAP = 4;
 const IGNORED_EMAILS = new Set(['inspect@foresightcmi.com', 'christopher@fhinspectionsatl.com', 'info@fhinspectionsatl.com']);
 const BLOCKED_BROKER_RX = /ansley|chapman\s+group|amy\s+fuchs|joe\s+chapman/i;
 
@@ -135,9 +138,21 @@ export function mineWarmWarrantyAndFinalCohorts({
     if (isFinalOrNewBuildService(r.service) && ageDays >= 270 && ageDays <= 395) {
       keys.forEach((k) => seenOutKeys.add(k));
       cohort11Month.push({ ...r, email, cohort: '11_month_warranty', ageDays: Math.round(ageDays) });
-    } else if (isPreDrywallService(r.service) && ageDays >= 30 && ageDays <= 160) {
-      keys.forEach((k) => seenOutKeys.add(k));
-      cohortFinal.push({ ...r, email, cohort: 'final_walkthrough', ageDays: Math.round(ageDays) });
+    } else if (isPreDrywallService(r.service)) {
+      const closeRaw = r.closingDate || r.closeDate || '';
+      const closeMs = closeRaw ? Date.parse(closeRaw) : NaN;
+      if (Number.isFinite(closeMs) && closeMs <= nowMs) {
+        const closeAgeDays = (nowMs - closeMs) / DAY_MS;
+        if (closeAgeDays >= 270 && closeAgeDays <= 395) {
+          keys.forEach((k) => seenOutKeys.add(k));
+          cohort11Month.push({ ...r, email, cohort: '11_month_warranty', ageDays: Math.round(closeAgeDays), clockAnchor: 'closing_date' });
+          continue;
+        }
+      }
+      if (ageDays >= PRE_DRYWALL_FINAL_MIN_DAYS && ageDays <= PRE_DRYWALL_FINAL_MAX_DAYS) {
+        keys.forEach((k) => seenOutKeys.add(k));
+        cohortFinal.push({ ...r, email, cohort: 'final_walkthrough', ageDays: Math.round(ageDays), clockAnchor: 'pre_drywall_date' });
+      }
     }
   }
 

@@ -1,0 +1,53 @@
+name: Weekly Lithonia 50-Mile Enrichment (11-Month, VIP & Mail Batches)
+
+on:
+  schedule:
+    # Mondays 13:30 UTC (8:30 AM EST / 9:30 AM EDT), ahead of daily outreach
+    - cron: '30 13 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: foresight-main-branch-commit
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  enrich-lithonia-cohorts:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh 11-Month Builder Warranty Cohort (Rolling Network Clock)
+        run: node scripts/harvest-11month-builder-warranty.mjs
+
+      - name: Build Repeat New-Build VIP Buyer's Agents List
+        run: node scripts/build-new-build-vip-agents.mjs
+
+      - name: Export Subdivision Postcard Mail Batches
+        run: node scripts/export-subdivision-mail-batches.mjs
+
+      - name: Upload Private Enrichment Artifacts (Zero PII Committed to Git)
+        uses: actions/upload-artifact@v4
+        with:
+          name: lithonia-enrichment-batches
+          retention-days: 14
+          if-no-files-found: warn
+          path: |
+            data/private/vip-new-build-agents.csv
+            data/private/vip-new-build-agents.json
+            data/private/mail-batches/ring1-ring2-postcard-drop.csv
+            data/private/mail-batches/subdivision-cohorts-summary.json
+            data/eleven-month-deed-leads.json
