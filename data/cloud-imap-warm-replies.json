@@ -75,9 +75,23 @@
     "bewilson698@gmail.com|Re: Your Client's Inspection Has Been Scheduled",
     "eric@georgiaseocompany.com|Re: Current Metro Atlanta home inspection rates for Georgia Cost",
     "laurenkimrealtor@gmail.com|=?UTF-8?Q?Re=3A_InterNACHI_Certifications_=E2=80=93_Upcoming_Inspectio?=",
-    "gerdony@gmail.com|Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME"
+    "gerdony@gmail.com|Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME",
+    "noreply@notices.perplexity.ai|=?utf-8?B?V2UncmUgdXBkYXRpbmcgb3VyIFRlcm1zIG9mIFNlcnZpY2U=?=",
+    "thienan@anfluencemarketing.com|=?UTF-8?B?UmU6IPCfmqggW05FVyBMRUFEXSBBbiBOZ3V5ZW4gLSBMaXRob25pYQ==?="
   ],
   "recentReplies": [
+    {
+      "email": "thienan@anfluencemarketing.com",
+      "subject": "=?UTF-8?B?UmU6IPCfmqggW05FVyBMRUFEXSBBbiBOZ3V5ZW4gLSBMaXRob25pYQ==?=",
+      "snippet": "essage-ID: <CAPH2yA6TA5xioQfbVMg_OPHJ6f5gtinMQRh3XznmXv69se2etg@mail.gmail.com> Subject: =?UTF-8?B?UmU6IPCfmqggW05FVyBMRUFEXSBBbiBOZ3V5ZW4gLSBMaXRob25pYQ==?= ) A4 OK Success",
+      "detectedAt": "2026-12-25T19:20:20.398Z"
+    },
+    {
+      "email": "noreply@notices.perplexity.ai",
+      "subject": "=?utf-8?B?V2UncmUgdXBkYXRpbmcgb3VyIFRlcm1zIG9mIFNlcnZpY2U=?=",
+      "snippet": "ty.ai> Message-ID: <010001a2ac64d56a-042f82b0-4cc5-44ad-ae36-2aeb5a5c57d8-000000@email.amazonses.com> Subject: =?utf-8?B?V2UncmUgdXBkYXRpbmcgb3VyIFRlcm1zIG9mIFNlcnZpY2U=?= )",
+      "detectedAt": "2026-12-25T19:20:20.292Z"
+    },
     {
       "email": "gerdony@gmail.com",
       "subject": "Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME",
@@ -365,18 +379,6 @@
       "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
       "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB13545E1D4F20F292F84DE94EAF04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
       "detectedAt": "2026-12-02T11:50:58.623Z"
-    },
-    {
-      "email": "hannah.tipping@danads.se",
-      "subject": "Re: Welcome to Zillow Media Manager!",
-      "snippet": "ng <hannah.tipping@danads.se> Message-ID: <CA+S2wVQoj9By_Sh0GBxd1Aq6fReE8k--Jqmu68mXp3q7P3n1TQ@mail.gmail.com> Subject: Re: Welcome to Zillow Media Manager! ) A4 OK Success",
-      "detectedAt": "2026-12-01T03:54:55.823Z"
-    },
-    {
-      "email": "aws-marketing-email-replies@amazon.com",
-      "subject": "Watch AWS re:Invent live this week",
-      "snippet": "keting-email-replies@amazon.com> Message-ID: <010001a22d286110-50e4f6ad-2905-4e10-aba9-a35157222a7b-000000@email.amazonses.com> Subject: Watch AWS re:Invent live this week )",
-      "detectedAt": "2026-12-01T03:54:55.648Z"
     }
   ]
 }
