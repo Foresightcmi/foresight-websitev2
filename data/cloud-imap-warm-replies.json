@@ -74,9 +74,16 @@
     "feliweeks@gmail.com|Re: Please Forward Inspection 8852 Churchill Pl",
     "bewilson698@gmail.com|Re: Your Client's Inspection Has Been Scheduled",
     "eric@georgiaseocompany.com|Re: Current Metro Atlanta home inspection rates for Georgia Cost",
-    "laurenkimrealtor@gmail.com|=?UTF-8?Q?Re=3A_InterNACHI_Certifications_=E2=80=93_Upcoming_Inspectio?="
+    "laurenkimrealtor@gmail.com|=?UTF-8?Q?Re=3A_InterNACHI_Certifications_=E2=80=93_Upcoming_Inspectio?=",
+    "gerdony@gmail.com|Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME"
   ],
   "recentReplies": [
+    {
+      "email": "gerdony@gmail.com",
+      "subject": "Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME",
+      "snippet": "m> Message-ID: <CABX63HzMTo-tX+kvEHU8hX5YYZH=xmnpqED8HOmsA_1yvRs4=Q@mail.gmail.com> Subject: Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME INSPECTIONS, LLC )",
+      "detectedAt": "2026-12-25T01:29:24.765Z"
+    },
     {
       "email": "laurenkimrealtor@gmail.com",
       "subject": "=?UTF-8?Q?Re=3A_InterNACHI_Certifications_=E2=80=93_Upcoming_Inspectio?=",
@@ -370,12 +377,6 @@
       "subject": "Watch AWS re:Invent live this week",
       "snippet": "keting-email-replies@amazon.com> Message-ID: <010001a22d286110-50e4f6ad-2905-4e10-aba9-a35157222a7b-000000@email.amazonses.com> Subject: Watch AWS re:Invent live this week )",
       "detectedAt": "2026-12-01T03:54:55.648Z"
-    },
-    {
-      "email": "newsletters@clark.com",
-      "subject": "Warning: Mystery Amazon deliveries, How often you should re-shop your",
-      "snippet": "d <newsletters@clark.com> Message-ID: <Ybk42FvpToSNgPzZ7u92ng@geopod-ismtpd-152> Subject: Warning: Mystery Amazon deliveries, How often you should re-shop your insurance )",
-      "detectedAt": "2026-12-01T03:54:55.425Z"
     }
   ]
 }
