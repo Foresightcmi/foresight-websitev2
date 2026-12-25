@@ -37,6 +37,15 @@ test('exempts warm/reply/repeat-agent sources even on high-bounce domains', () =
   }
 });
 
+test('exempts recently active contacts within 90 days and blocks stale or undated ones', () => {
+  const nowMs = Date.parse('2026-12-25T12:00:00Z');
+  assert.equal(isHighBounceRisk('fresh@kw.com', { source: 'kw_west_atlanta', lastActiveAt: '2026-12-18', nowMs }), false);
+  assert.equal(isHighBounceRisk('boundary@harrynorman.com', { source: 'deal_preserver', lastActiveAt: nowMs - 90 * 86400000, nowMs }), false);
+  assert.equal(isHighBounceRisk('stale@kw.com', { source: 'kw_west_atlanta', lastActiveAt: nowMs - 91 * 86400000, nowMs }), true);
+  assert.equal(isHighBounceRisk('nodate@kw.com', { source: 'deal_preserver', lastActiveAt: null, nowMs }), true);
+  assert.equal(isHighBounceRisk('baddate@kw.com', { source: 'deal_preserver', lastActiveAt: 'not-a-date', nowMs }), true);
+});
+
 test('handles malformed or empty emails safely', () => {
   assert.equal(isHighBounceRisk(''), false);
   assert.equal(isHighBounceRisk(null), false);

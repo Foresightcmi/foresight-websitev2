@@ -39,6 +39,16 @@ export const WARM_EXEMPT_SOURCES = new Set([
   'inbound'
 ]);
 
+export const FRESH_ACTIVITY_WINDOW_MS = 90 * 24 * 60 * 60 * 1000;
+
+function isRecentlyActive(lastActiveAt, nowMs) {
+  if (lastActiveAt === null || lastActiveAt === undefined || lastActiveAt === '') return false;
+  const activeMs = typeof lastActiveAt === 'number' ? lastActiveAt : Date.parse(String(lastActiveAt));
+  if (!Number.isFinite(activeMs)) return false;
+  const refMs = Number.isFinite(nowMs) ? nowMs : Date.now();
+  return activeMs <= refMs + 86400000 && (refMs - activeMs) <= FRESH_ACTIVITY_WINDOW_MS;
+}
+
 function extractDomain(email) {
   const clean = String(email || '').trim().toLowerCase();
   const at = clean.lastIndexOf('@');
@@ -57,10 +67,14 @@ function matchHighBounceDomain(domain) {
 /**
  * Return a reason string if sending cold outreach to `email` carries elevated
  * hard-bounce risk, or null if safe to send.
+ *
+ * When `lastActiveAt` (active FMLS listing, contract, or closing date) is within
+ * 90 days of `nowMs`, the address is exempted because the agent is recently active.
  */
-export function getBounceRiskReason(email, { source = 'cold' } = {}) {
+export function getBounceRiskReason(email, { source = 'cold', lastActiveAt = null, nowMs = Date.now() } = {}) {
   const src = String(source || 'cold').trim().toLowerCase();
   if (WARM_EXEMPT_SOURCES.has(src)) return null;
+  if (isRecentlyActive(lastActiveAt, nowMs)) return null;
   const domain = extractDomain(email);
   const matched = matchHighBounceDomain(domain);
   if (!matched) return null;
@@ -69,8 +83,8 @@ export function getBounceRiskReason(email, { source = 'cold' } = {}) {
 
 /**
  * Pure pre-send filter: returns true when `email` should be skipped for cold outreach
- * due to verified >= 5% corporate domain hard-bounce rate.
+ * due to verified >= 5% corporate domain hard-bounce rate without recent activity.
  */
-export function isHighBounceRisk(email, { source = 'cold' } = {}) {
-  return getBounceRiskReason(email, { source }) !== null;
+export function isHighBounceRisk(email, options = {}) {
+  return getBounceRiskReason(email, options) !== null;
 }
