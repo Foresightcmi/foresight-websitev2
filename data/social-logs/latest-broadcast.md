@@ -1,7 +1,7 @@
-# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-bzr5
+# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-527y
 **Title:** undefined  
-**Topic:** Phase 1 Pre-Drywall New Construction ($275+)  
-**Generated At:** 2026-12-24T21:23:48.076Z  
+**Topic:** 11-Month Builder Warranty Inspection ($345+)  
+**Generated At:** 2026-12-25T21:27:30.200Z  
 **Target Booking Link:** [undefined](undefined)  
 **High-Res Image Asset:** [undefined](undefined)  
 **Webhook Status:** `skipped`
@@ -38,4 +38,4 @@ undefined
 ```
 
 ---
-*Next post in rotation:* **Post #cli-1792902140239-527y: "undefined"**
+*Next post in rotation:* **Post #cli-1792902140239-irlk: "undefined"**
