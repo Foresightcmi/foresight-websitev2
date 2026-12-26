@@ -502,5 +502,13 @@
       "status": "skipped",
       "reason": "no_webhook_configured"
     }
+  },
+  {
+    "postId": "cli-1792902140239-irlk",
+    "publishedAt": "2026-12-26T20:16:15.131Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    }
   }
 ]

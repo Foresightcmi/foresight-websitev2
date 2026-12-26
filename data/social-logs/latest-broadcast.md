@@ -1,7 +1,7 @@
-# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-527y
+# 📣 Active Multi-Channel Broadcast: Post #cli-1792902140239-irlk
 **Title:** undefined  
-**Topic:** 11-Month Builder Warranty Inspection ($345+)  
-**Generated At:** 2026-12-25T21:27:30.200Z  
+**Topic:** Pre-Listing Seller Inspection ($345+)  
+**Generated At:** 2026-12-26T20:16:15.131Z  
 **Target Booking Link:** [undefined](undefined)  
 **High-Res Image Asset:** [undefined](undefined)  
 **Webhook Status:** `skipped`
@@ -38,4 +38,4 @@ undefined
 ```
 
 ---
-*Next post in rotation:* **Post #cli-1792902140239-irlk: "undefined"**
+*Next post in rotation:* **Post #28: "3:00 AM Homebuyer Red-Flag Translator & 6 Free Inspection Benefits"**
