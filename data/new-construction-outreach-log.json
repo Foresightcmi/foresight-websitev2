@@ -1694,5 +1694,55 @@
     "messageId": "<41b303bb-e399-13a8-204f-bff1250a7664@foresightcmi.com>",
     "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7763976.html",
     "sentAt": "2026-12-24T19:55:34.613Z"
+  },
+  {
+    "recordId": "NC-7860203",
+    "address": "4671 E Conway Dr NW, Sandy Springs, GA 30327",
+    "recipient": "altonmoss@gmail.com",
+    "messageId": "<ba2324a7-95d0-d0f6-8727-faa3f3332c1e@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7860203.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-27T22:50:22.909Z"
+  },
+  {
+    "recordId": "NC-7871115",
+    "address": "4246 Karenwood Circle, Powder Springs, GA 30127",
+    "recipient": "hreside@tratonhomes.com",
+    "messageId": "<4d48340d-8729-ba21-1ced-2d944149e7d4@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7871115.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-27T22:50:45.351Z"
+  },
+  {
+    "recordId": "NC-7869228",
+    "address": "1294 Six Sisters Street, Dacula, GA 30019",
+    "recipient": "contracts@breg.homes",
+    "messageId": "<15cc7ca1-435b-f461-e714-bca33a10f0de@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869228.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-27T22:51:06.608Z"
+  },
+  {
+    "recordId": "NC-7856088",
+    "address": "635 Mayfair Court, Alpharetta, GA 30009",
+    "recipient": "georgialana1@gmail.com",
+    "messageId": "<99c3d229-92d2-1869-d652-470fa5d83848@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856088.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-27T22:51:29.031Z"
+  },
+  {
+    "recordId": "NC-7871482",
+    "address": "1535 Ferno Drive NW, Atlanta, GA 30318",
+    "recipient": "tom@tombreedenhomes.com",
+    "messageId": "<34dac6bd-af7e-ce93-6dd4-d611065e39ae@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7871482.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-27T22:51:49.200Z"
   }
 ]
