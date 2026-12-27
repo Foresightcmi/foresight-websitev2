@@ -237,7 +237,7 @@ export default function UnifiedForesightStudioPage() {
                 <div style={{ background: '#090d16', border: '1px solid #1e293b', borderRadius: '10px', padding: '0.85rem' }}>
                   <img src="/social/omnichannel-pack/gbp-store-264545-card.png" alt="Foresight GBP Store 264545 Update Card" style={{ width: '100%', height: 'auto', borderRadius: '8px', display: 'block' }} />
                   <div style={{ fontSize: '0.78rem', color: '#94a3b8', marginTop: '0.5rem' }}>
-                    1200x900 (4:3) • Tri-Logo Verified (Unmodified Logopng.png on #FFFFFF + Optical CMI 122px &gt; CPI 112px) • CTA Link: https://www.fhinspectionsatl.com/homebuyer-red-flags
+                    1200x900 (4:3) • Tri-Logo Verified (Unmodified Logopng.png on #FFFFFF + Optical CMI = CPI (1:1 parity, 93.6% fill)) • CTA Link: https://www.fhinspectionsatl.com/homebuyer-red-flags
                   </div>
                 </div>
 

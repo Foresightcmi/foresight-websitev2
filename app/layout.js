@@ -114,6 +114,11 @@ export default function RootLayout({ children }) {
           }
         ],
         "hasMap": "https://maps.google.com/?cid=7877073596469852578",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "GooglePlaceId",
+          "value": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
+        },
         "logo": "https://www.fhinspectionsatl.com/images/Logopng.png",
         "image": "https://www.fhinspectionsatl.com/images/Logopng.png",
         "additionalType": [
@@ -283,7 +288,7 @@ export default function RootLayout({ children }) {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "11-Month Builder Warranty Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection" }, "price": "275.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "275.00", "unitText": "starting" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Final Inspection" }, "price": "345.00", "priceCurrency": "USD", "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01", "priceSpecification": { "@type": "UnitPriceSpecification", "priceCurrency": "USD", "price": "345.00", "unitText": "starting" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Mold & Air Quality, DeKalb Low-Flow Certificate, Repair Cost Estimates, Radon, Sewer Scope, Termite/WDO, Pool & Spa, STR Compliance)" }, "description": "In-house fixed add-ons: Mold Testing $295, DeKalb Low-Flow Verification $75, Repair Cost Estimates $85. Radon Testing starts From $175 (call to confirm distance). Sewer Scope, Termite/WDO, and Pool inspections are partner-performed or access-dependent — call (678) 480-2110 for quote.", "url": "https://www.fhinspectionsatl.com/quote" }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Auxiliary & Specialty Diagnostics (Mold & Air Quality, DeKalb Low-Flow Certificate, Repair Cost Estimates, Radon, Sewer Scope, Termite/WDO, Pool & Spa, STR Compliance)" }, "description": "In-house fixed add-ons: Mold Testing $295, DeKalb Low-Flow Verification $75 (unincorporated DeKalb only), Repair Cost Estimates $85. Radon Testing starts From $175 (call to confirm distance). Sewer Scope, Termite/WDO, and Pool inspections are partner-performed or access-dependent — call (678) 480-2110 for quote.", "url": "https://www.fhinspectionsatl.com/quote" }
       ]
     },
     "subjectOf": [
@@ -542,6 +547,7 @@ export default function RootLayout({ children }) {
               <div>
                 <h3>Company &amp; Contact</h3>
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                  <li><Link prefetch={false} href="/videos" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Field Inspection Videos</Link></li>
                   <li><Link prefetch={false} href="/quote" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Instant Quote Calculator</Link></li>
                   <li><Link prefetch={false} href="/risk-scanner" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Property Risk Scanner</Link></li>
                   <li><Link prefetch={false} href="/repair-credit-calculator">Repair Credit Calculator</Link></li>

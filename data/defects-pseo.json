@@ -97,7 +97,7 @@
         "a": "Yes. Infrared thermal cameras spot invisible heat buildup from loose aluminum connections before smoke or fire starts."
       }
     ],
-    "image": "/images/thermal-1.webp",
+    "image": "/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp",
     "imageCaption": "Calibrated infrared thermal scan detecting electrical hotspot and terminal overheating on single-strand aluminum branch circuit wiring in an Atlanta home"
   },
   {
@@ -248,7 +248,7 @@
     "blufSummary": "Over 80% of roof leaks in Metro Atlanta originate at flashing junctures (chimneys, valleys, plumbing boots, roof-to-wall intersections) rather than shingle failure. Unsealed flashings channel stormwater behind roof decking, rotting structural rafters and attic insulation undetected for years.",
     "statisticalBenchmarks": {
       "riskMetric": "80%+ of residential roof water leaks occur at flashing transitions (NRCA)",
-      "diagnosticThreshold": "Infrared Thermal evaporative delta ΔT ≥ 6.0°F in attic sheathing + aerial 4K aerial evaluation",
+      "diagnosticThreshold": "Infrared Thermal evaporative delta ΔT ≥ 6.0°F in attic sheathing + 4K aerial evaluation",
       "authorityCitation": "National Roofing Contractors Association (NRCA) & IRC Section R905",
       "remediationCost": "$300 – $1,500 (Flashing retrofit) to $8,000+ (if decking is rotted)"
     },
@@ -282,7 +282,7 @@
       }
     ],
     "image": "/images/roof-1.webp",
-    "imageCaption": "Aerial 4K aerial and roof flashing inspection evaluating chimney counter-flashing, valleys, and roof penetrations in Atlanta, Georgia"
+    "imageCaption": "4K aerial and roof flashing inspection evaluating chimney counter-flashing, valleys, and roof penetrations in Atlanta, Georgia"
   },
   {
     "slug": "polybutylene-pipe-plumbing-defect-inspection",

@@ -131,6 +131,7 @@ export default function VideosHub() {
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
             <Link href="/quote" className="btn btn-primary" style={{ minHeight: '44px' }}>Get Instant Quote (From $345)</Link>
             <a href="tel:678-480-2110" data-call-source="videos_hero" className="btn btn-outline" style={{ borderColor: 'var(--color-gold)', color: 'var(--color-gold)', fontWeight: 700, minHeight: '44px' }}>Call (678) 480-2110</a>
+            <a href="https://www.youtube.com/@fhinspectionsatl" target="_blank" rel="noopener noreferrer" className="btn btn-outline-light" style={{ minHeight: '44px', fontWeight: 700 }}>Watch More on YouTube (@fhinspectionsatl) &rarr;</a>
           </div>
         </header>
 

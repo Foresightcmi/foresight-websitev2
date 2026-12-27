@@ -17,7 +17,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.9243",
     "Longitude": "-84.3785",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Alpharetta",
@@ -37,7 +38,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "34.0754",
     "Longitude": "-84.2941",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Johns Creek",
@@ -57,7 +59,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "34.0289",
     "Longitude": "-84.1986",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Roswell",
@@ -77,7 +80,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "34.0234",
     "Longitude": "-84.3616",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Dunwoody",
@@ -97,7 +101,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.9462",
     "Longitude": "-84.3346",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Marietta",
@@ -117,7 +122,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.9526",
     "Longitude": "-84.5499",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Smyrna",
@@ -137,7 +143,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.8839",
     "Longitude": "-84.5144",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Kennesaw",
@@ -148,7 +155,7 @@
     "Services HTML": "<ul><li>Rental and investor property checks aimed at deferred maintenance and safety hazards.</li><li>Townhome and single-family buyer inspections near Kennesaw State University.</li><li>Move-up family home inspections across Kennesaw's established subdivisions.</li><li>Foundation settling and sloped-lot drainage checks for northwest Cobb terrain.</li><li data-gsc=\"home\">Need a <a href=\"/services/buyer-inspection/kennesaw\">home inspection</a> in Kennesaw, GA? Our two-inspector team handles it From $345 (condos From $295) with a same-day digital report.</li><li data-gsc=\"mold\">Want <a href=\"/services/mold-testing/kennesaw\">mold and air quality testing</a> in Kennesaw, GA? We quote it per property (call 678-480-2110) and deliver results the same day.</li><li data-gsc=\"warranty\">Booking an <a href=\"/services/11-month-warranty-inspection/kennesaw\">11-month builder warranty inspection</a> in Kennesaw, GA? Our two-inspector team handles it From $345 with a same-day interactive report.</li></ul>",
     "Benefits HTML": "<ul><li>Practical experience spotting wear patterns on former student rentals and investment homes.</li><li>Calibrated thermal imaging and 4K aerial roof views included on every visit.</li><li>Clear, prioritized defect summaries that separate safety items from routine upkeep.</li><li>Honest guidance on Cobb County clay drainage, grading, and crawlspace moisture.</li></ul>",
     "CTA HTML": "<p>From starter townhomes near KSU to larger family houses, our two-inspector team gives you honest answers. Call or schedule online.</p><p><a href='tel:678-480-2110' class='call-now-button'>Call Now: 678-480-2110</a></p><p><a href='/quote' class='button'>Schedule Consultation</a></p>",
-    "Nearby Cities HTML": "<p style=\"margin-bottom: 0.75rem; color: var(--color-gray-dark);\">Nearby communities we serve: <a href=\"/service-areas/marietta\" style=\"text-decoration: underline; font-weight: 600;\">Marietta</a>, <a href=\"/service-areas/smyrna\" style=\"text-decoration: underline; font-weight: 600;\">Smyrna</a>, <a href=\"/service-areas/acworth\" style=\"text-decoration: underline; font-weight: 600;\">Acworth</a>.</p><div style=\"margin-top: 1.25rem; font-size: 0.95rem; background: var(--color-red-light); padding: 1rem; border-left: 4px solid var(--color-red); border-radius: var(--radius-sm); text-align: left; color: var(--color-dark);\">\n  ✓ <strong>Kennesaw Underground Sewer Check:</strong> Tree roots and shifting northwest Cobb clay often crack or clog main sewer lines before symptoms appear inside. Avoid $5,000+ excavation costs by adding a camera <strong>Sewer Scope Inspection (Call for Quote)</strong>. <a href=\"/services#sewer-scope-inspections\" style=\"color: var(--color-red); text-decoration: underline; font-weight: 700;\">Explore Sewer Services &rarr;</a>\n</div>",
+    "Nearby Cities HTML": "<p style=\"margin-bottom: 0.75rem; color: var(--color-gray-dark);\">Nearby communities we serve: <a href=\"/service-areas/marietta\" style=\"text-decoration: underline; font-weight: 600;\">Marietta</a>, <a href=\"/service-areas/smyrna\" style=\"text-decoration: underline; font-weight: 600;\">Smyrna</a>, <a href=\"/service-areas/acworth\" style=\"text-decoration: underline; font-weight: 600;\">Acworth</a>.</p><div style=\"margin-top: 1.25rem; font-size: 0.95rem; background: var(--color-red-light); padding: 1rem; border-left: 4px solid var(--color-red); border-radius: var(--radius-sm); text-align: left; color: var(--color-dark);\">\n  ✓ <strong>Kennesaw Underground Sewer Check:</strong> Tree roots and shifting northwest Cobb clay often crack or clog main sewer lines before you notice backups inside. Avoid $5,000+ excavation costs by adding a camera <strong>Sewer Scope Inspection (Call for Quote)</strong>. <a href=\"/services#sewer-scope-inspections\" style=\"color: var(--color-red); text-decoration: underline; font-weight: 700;\">Explore Sewer Services &rarr;</a>\n</div>",
     "Zip": "30144",
     "Meta Title": "Kennesaw, GA Inspection Guide: Local Risks & Services",
     "Meta Description": "Kennesaw, GA local housing risks, every inspection service we offer, and pricing. 2-inspector team, home inspections from $345.",
@@ -157,7 +164,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "34.0234",
     "Longitude": "-84.6155",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Acworth",
@@ -177,7 +185,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "34.0660",
     "Longitude": "-84.6769",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Decatur",
@@ -198,7 +207,8 @@
     "Latitude": "33.7748",
     "Longitude": "-84.2963",
     "Title Strategy": "hub-local-guide-v1",
-    "Manual Override": true
+    "Manual Override": true,
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Brookhaven",
@@ -218,7 +228,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.8584",
     "Longitude": "-84.3402",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Tucker",
@@ -238,7 +249,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.8545",
     "Longitude": "-84.2171",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Peachtree City",
@@ -258,7 +270,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.3968",
     "Longitude": "-84.5958",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Newnan",
@@ -278,7 +291,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.3807",
     "Longitude": "-84.7997",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Fayetteville",
@@ -298,7 +312,8 @@
     "Last Refreshed": "2026-12-27",
     "Latitude": "33.4487",
     "Longitude": "-84.4549",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Lithonia",
@@ -319,7 +334,8 @@
     "Longitude": "-84.1052",
     "Title Strategy": "hub-local-guide-v1",
     "Manual Override": true,
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Stonecrest",
@@ -340,7 +356,8 @@
     "Longitude": "-84.1485",
     "Title Strategy": "hub-local-guide-v1",
     "Manual Override": true,
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Conyers",
@@ -361,7 +378,8 @@
     "Longitude": "-84.0177",
     "Title Strategy": "hub-local-guide-v1",
     "Manual Override": true,
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Stone Mountain",
@@ -381,7 +399,8 @@
     "Latitude": "33.8082",
     "Longitude": "-84.1702",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Loganville",
@@ -401,7 +420,8 @@
     "Latitude": "33.8390",
     "Longitude": "-83.9007",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Lilburn",
@@ -421,7 +441,8 @@
     "Latitude": "33.8901",
     "Longitude": "-84.1430",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Avondale Estates",
@@ -441,7 +462,8 @@
     "Latitude": "33.7715",
     "Longitude": "-84.2838",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Grayson",
@@ -461,7 +483,8 @@
     "Latitude": "33.8943",
     "Longitude": "-83.9560",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Atlanta",
@@ -470,7 +493,7 @@
     "Zip": "30303",
     "Intro": "Atlanta's neighborhoods range from 1910s Craftsman bungalows in Inman Park and Grant Park to Buckhead estates and Midtown high-rise condos. Every property type hides different risks, from brick foundation settlement to rushed condo remodels. We serve Intown Atlanta with two certified inspectors on every single job.",
     "Local Risks HTML": "<p>Intown Atlanta bungalows often carry century-old crawlspaces, spliced wiring from decades of updates, and water pooling against brick piers. Meanwhile, newly built townhomes and condos in Midtown or Westside can hide rushed plumbing vents, HVAC imbalances, and flashing leaks. We test every system so you buy with clear facts.</p>",
-    "Services HTML": "<ul><li>Single-family, townhome, and condo inspections across Intown Atlanta neighborhoods.</li><li>Historic bungalow crawlspace, pier foundation, and older electrical checks.</li><li>New construction phase checks and pre-listing inspections before you list.</li><li data-gsc=\"sewer\"><a href=\"/services/sewer-scope-inspection/atlanta\">Sewer scope inspection</a> in Atlanta, GA is custom-quoted per property (call 678-480-2110). Two certified inspectors include infrared imaging and send your report within 24 hours.</li><li data-gsc=\"home\">Need a <a href=\"/services/buyer-inspection/atlanta\">home inspection</a> in Atlanta, GA? Our two-inspector team handles it From $345 (condos From $295) with a same-day digital report.</li><li data-gsc=\"pool\">Atlanta buyers and agents book our <a href=\"/services/pool-inspection/atlanta\">pool and spa inspection</a> (Call (678) 480-2110 for Quote) to clear due diligence on time, backed by $35,000 in warranty protection.</li></ul>",
+    "Services HTML": "<ul><li>Single-family, townhome, and condo inspections across Intown Atlanta neighborhoods.</li><li>Historic bungalow crawlspace, pier foundation, and older electrical checks.</li><li>New construction phase checks and pre-listing inspections before you list.</li><li data-gsc=\"sewer\"><a href=\"/services/sewer-scope-inspection\">Sewer scope inspection</a> in Atlanta, GA is custom-quoted per property (call 678-480-2110). Two certified inspectors include infrared imaging and send your report within 24 hours.</li><li data-gsc=\"home\">Need a <a href=\"/services/buyer-inspection/atlanta\">home inspection</a> in Atlanta, GA? Our two-inspector team handles it From $345 (condos From $295) with a same-day digital report.</li><li data-gsc=\"pool\">Atlanta buyers and agents book our <a href=\"/services/pool-inspection\">pool and spa inspection</a> (Call (678) 480-2110 for Quote) to clear due diligence on time, backed by $35,000 in warranty protection.</li></ul>",
     "Benefits HTML": "<ul><li>Broad experience across Buckhead, Midtown, Inman Park, Druid Hills, and Grant Park.</li><li>Infrared thermal scans and 4K aerial roof photos included on every inspection.</li><li>Clear, photo-backed findings built for fast Intown Georgia Repair Amendment requests.</li></ul>",
     "Nearby Cities HTML": "<p style=\"margin-bottom: 0.75rem; color: var(--color-gray-dark);\">Nearby communities we serve: <a href=\"/service-areas/sandy-springs\" style=\"text-decoration: underline; font-weight: 600;\">Sandy Springs</a>, <a href=\"/service-areas/alpharetta\" style=\"text-decoration: underline; font-weight: 600;\">Alpharetta</a>, <a href=\"/service-areas/johns-creek\" style=\"text-decoration: underline; font-weight: 600;\">Johns Creek</a>.</p><div style=\"margin-top: 1.25rem; font-size: 0.95rem; background: var(--color-red-light); padding: 1rem; border-left: 4px solid var(--color-red); border-radius: var(--radius-sm); text-align: left; color: var(--color-dark);\">\n  ✓ <strong>Intown Atlanta Sewer Lateral Warning:</strong> Pre-1970 clay and terracotta sewer lines across Intown Atlanta frequently suffer root breaks under sidewalks and mature trees. Skip $5,000+ street excavations with a <strong>Sewer Scope Inspection (Call for Quote)</strong>. <a href=\"/services#sewer-scope-inspections\" style=\"color: var(--color-red); text-decoration: underline; font-weight: 700;\">Explore Sewer Services &rarr;</a>\n</div>",
     "Meta Title": "Atlanta, GA Inspection Guide: Local Risks & Services",
@@ -481,7 +504,8 @@
     "Latitude": "33.7490",
     "Longitude": "-84.3880",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Covington",
@@ -501,7 +525,8 @@
     "Latitude": "33.5968",
     "Longitude": "-83.8602",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Snellville",
@@ -521,7 +546,8 @@
     "Latitude": "33.8573",
     "Longitude": "-84.0199",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Lawrenceville",
@@ -541,7 +567,8 @@
     "Latitude": "33.9562",
     "Longitude": "-83.9880",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Stockbridge",
@@ -561,7 +588,8 @@
     "Latitude": "33.5443",
     "Longitude": "-84.2338",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "McDonough",
@@ -581,7 +609,8 @@
     "Latitude": "33.4473",
     "Longitude": "-84.1469",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Duluth",
@@ -601,7 +630,8 @@
     "Latitude": "34.0029",
     "Longitude": "-84.1446",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Norcross",
@@ -621,7 +651,8 @@
     "Latitude": "33.9412",
     "Longitude": "-84.2135",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Chamblee",
@@ -641,7 +672,8 @@
     "Latitude": "33.8920",
     "Longitude": "-84.2988",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Doraville",
@@ -661,7 +693,8 @@
     "Latitude": "33.9015",
     "Longitude": "-84.2791",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Jonesboro",
@@ -681,7 +714,8 @@
     "Latitude": "33.5215",
     "Longitude": "-84.3538",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Morrow",
@@ -701,7 +735,8 @@
     "Latitude": "33.5843",
     "Longitude": "-84.3396",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Forest Park",
@@ -721,7 +756,8 @@
     "Latitude": "33.6212",
     "Longitude": "-84.3688",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Redan",
@@ -741,7 +777,8 @@
     "Latitude": "33.7465",
     "Longitude": "-84.1688",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Monroe",
@@ -761,7 +798,8 @@
     "Latitude": "33.7929",
     "Longitude": "-83.7132",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Oxford",
@@ -781,7 +819,8 @@
     "Latitude": "33.6190",
     "Longitude": "-83.8696",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Porterdale",
@@ -801,7 +840,8 @@
     "Latitude": "33.5715",
     "Longitude": "-83.8985",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Dacula",
@@ -821,7 +861,8 @@
     "Latitude": "34.0045",
     "Longitude": "-83.9018",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Milton",
@@ -841,7 +882,8 @@
     "Latitude": "34.1321",
     "Longitude": "-84.3005",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Mountain Park",
@@ -861,7 +903,8 @@
     "Latitude": "34.0848",
     "Longitude": "-84.4266",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "East Point",
@@ -881,7 +924,8 @@
     "Latitude": "33.6795",
     "Longitude": "-84.4394",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "College Park",
@@ -901,7 +945,8 @@
     "Latitude": "33.6534",
     "Longitude": "-84.4494",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Hapeville",
@@ -921,7 +966,8 @@
     "Latitude": "33.6601",
     "Longitude": "-84.4102",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Union City",
@@ -941,7 +987,8 @@
     "Latitude": "33.5857",
     "Longitude": "-84.5424",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Fairburn",
@@ -961,7 +1008,8 @@
     "Latitude": "33.5671",
     "Longitude": "-84.5810",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Palmetto",
@@ -981,7 +1029,8 @@
     "Latitude": "33.5187",
     "Longitude": "-84.6702",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "South Fulton",
@@ -1001,7 +1050,8 @@
     "Latitude": "33.6429",
     "Longitude": "-84.6052",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Chattahoochee Hills",
@@ -1021,7 +1071,8 @@
     "Latitude": "33.5457",
     "Longitude": "-84.7330",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Clarkston",
@@ -1041,7 +1092,8 @@
     "Latitude": "33.8101",
     "Longitude": "-84.2402",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Pine Lake",
@@ -1061,7 +1113,8 @@
     "Latitude": "33.7937",
     "Longitude": "-84.2052",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Powder Springs",
@@ -1081,7 +1134,8 @@
     "Latitude": "33.8595",
     "Longitude": "-84.6838",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Austell",
@@ -1101,7 +1155,8 @@
     "Latitude": "33.8126",
     "Longitude": "-84.6344",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Suwanee",
@@ -1121,7 +1176,8 @@
     "Latitude": "34.0526",
     "Longitude": "-84.0713",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Buford",
@@ -1141,7 +1197,8 @@
     "Latitude": "34.1207",
     "Longitude": "-84.0044",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Sugar Hill",
@@ -1161,7 +1218,8 @@
     "Latitude": "34.1068",
     "Longitude": "-84.0335",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Peachtree Corners",
@@ -1181,7 +1239,8 @@
     "Latitude": "33.9698",
     "Longitude": "-84.2216",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Berkeley Lake",
@@ -1201,7 +1260,8 @@
     "Latitude": "33.9857",
     "Longitude": "-84.1855",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Hampton",
@@ -1221,7 +1281,8 @@
     "Latitude": "33.3829",
     "Longitude": "-84.2863",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Locust Grove",
@@ -1241,7 +1302,8 @@
     "Latitude": "33.3457",
     "Longitude": "-84.1096",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Tyrone",
@@ -1261,7 +1323,8 @@
     "Latitude": "33.4734",
     "Longitude": "-84.5977",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Brooks",
@@ -1281,7 +1344,8 @@
     "Latitude": "33.2946",
     "Longitude": "-84.4594",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Woolsey",
@@ -1301,7 +1365,8 @@
     "Latitude": "33.3601",
     "Longitude": "-84.4105",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Senoia",
@@ -1321,7 +1386,8 @@
     "Latitude": "33.3004",
     "Longitude": "-84.5538",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Sharpsburg",
@@ -1341,7 +1407,8 @@
     "Seasonal Tip": "<strong>Sharpsburg, GA (Coweta County ZIP 30277 • 32 mi from Downtown Atlanta, South-West Metro Corridor):</strong> Across Sharpsburg, our two Certified Inspectors prioritize historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/sharpsburg\">Home Inspection in Sharpsburg, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Haralson",
@@ -1361,7 +1428,8 @@
     "Seasonal Tip": "<strong>Haralson, GA (Coweta County ZIP 30229 • 37.6 mi from Downtown Atlanta, South-West Metro Corridor):</strong> Across Haralson, our two Certified Inspectors prioritize historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/haralson\">Home Inspection in Haralson, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Turin",
@@ -1381,7 +1449,8 @@
     "Seasonal Tip": "<strong>Turin, GA (Coweta County ZIP 30289 • 32.4 mi from Downtown Atlanta, South-West Metro Corridor):</strong> Across Turin, our two Certified Inspectors prioritize historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks, backing up $1,250–$14,200+ in common Atlanta repair requests. Local buyers often search \"home services turin ga\". Book your <a href=\"/services/buyer-inspection/turin\">Home Inspection in Turin, GA (From $345)</a> early in your Georgia due-diligence window.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Moreland",
@@ -1401,7 +1470,8 @@
     "Seasonal Tip": "<strong>Moreland, GA (Coweta County ZIP 30259 • 38.9 mi from Downtown Atlanta, South-West Metro Corridor):</strong> Across Moreland, our two Certified Inspectors prioritize historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/moreland\">Home Inspection in Moreland, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Grantville",
@@ -1421,7 +1491,8 @@
     "Seasonal Tip": "<strong>Grantville, GA (Coweta County ZIP 30220 • 43.7 mi from Downtown Atlanta, South-West Metro Corridor):</strong> Across Grantville, our two Certified Inspectors prioritize historic crawlspace pier foundations, new I-85 framing checks, and subterranean termite risks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/grantville\">Home Inspection in Grantville, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Mansfield",
@@ -1441,7 +1512,8 @@
     "Seasonal Tip": "<strong>Mansfield, GA (Newton County ZIP 30055 • 40.8 mi from Downtown Atlanta, South-East Metro Corridor):</strong> Across Mansfield, our two Certified Inspectors prioritize Alcovy and Yellow River crawlspace humidity, wood-rot prevention, and worn roof pipe boots, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/mansfield\">Home Inspection in Mansfield, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Newborn",
@@ -1461,7 +1533,8 @@
     "Seasonal Tip": "<strong>Newborn, GA (Newton County ZIP 30056 • 43 mi from Downtown Atlanta, South-East Metro Corridor):</strong> Across Newborn, our two Certified Inspectors prioritize Alcovy and Yellow River crawlspace humidity, wood-rot prevention, and worn roof pipe boots, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/newborn\">Home Inspection in Newborn, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Walnut Grove",
@@ -1481,7 +1554,8 @@
     "Seasonal Tip": "<strong>Walnut Grove, GA (Walton County ZIP 30052 • 30.4 mi from Downtown Atlanta, East Metro Corridor):</strong> Across Walnut Grove, our two Certified Inspectors prioritize expanding red-clay foundation settling, brick lintels, and plumbing, heating, and wiring safety checks, backing up $1,250–$14,200+ in common Atlanta repair requests. Local buyers often search \"home inspector walnut grove ga\". Book your <a href=\"/services/buyer-inspection/walnut-grove\">Home Inspection in Walnut Grove, GA (From $345)</a> early in your Georgia due-diligence window.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Between",
@@ -1501,7 +1575,8 @@
     "Seasonal Tip": "<strong>Between, GA (Walton County ZIP 30052 • 33.4 mi from Downtown Atlanta, East Metro Corridor):</strong> Across Between, our two Certified Inspectors prioritize expanding red-clay foundation settling, brick lintels, and plumbing, heating, and wiring safety checks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/between\">Home Inspection in Between, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Good Hope",
@@ -1521,7 +1596,8 @@
     "Seasonal Tip": "<strong>Good Hope, GA (Walton County ZIP 30641 • 44.6 mi from Downtown Atlanta, East Metro Corridor):</strong> Across Good Hope, our two Certified Inspectors prioritize expanding red-clay foundation settling, brick lintels, and plumbing, heating, and wiring safety checks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/good-hope\">Home Inspection in Good Hope, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Jersey",
@@ -1541,7 +1617,8 @@
     "Seasonal Tip": "<strong>Jersey, GA (Walton County ZIP 30055 • 33.9 mi from Downtown Atlanta, East Metro Corridor):</strong> Across Jersey, our two Certified Inspectors prioritize expanding red-clay foundation settling, brick lintels, and plumbing, heating, and wiring safety checks, backing up $1,250–$14,200+ in common Atlanta repair requests. Schedule our two-inspector <a href=\"/services/buyer-inspection/jersey\">Home Inspection in Jersey, GA (From $345)</a> with same-day digital reports before due diligence closes.",
     "Last Refreshed": "2026-12-27",
     "Title Strategy": "hub-local-guide-v1",
-    "CTA HTML": ""
+    "CTA HTML": "",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Woodstock",
@@ -1561,7 +1638,8 @@
     "Latitude": "34.1015",
     "Longitude": "-84.5194",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Canton",
@@ -1581,7 +1659,8 @@
     "Latitude": "34.2368",
     "Longitude": "-84.4908",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Cumming",
@@ -1601,7 +1680,8 @@
     "Latitude": "34.2073",
     "Longitude": "-84.1402",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Douglasville",
@@ -1621,7 +1701,8 @@
     "Latitude": "33.7515",
     "Longitude": "-84.7477",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Dallas",
@@ -1641,7 +1722,8 @@
     "Latitude": "33.9237",
     "Longitude": "-84.8408",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Gainesville",
@@ -1661,7 +1743,8 @@
     "Latitude": "34.2979",
     "Longitude": "-83.8241",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Cartersville",
@@ -1681,7 +1764,8 @@
     "Latitude": "34.1651",
     "Longitude": "-84.7999",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Carrollton",
@@ -1701,7 +1785,8 @@
     "Latitude": "33.5801",
     "Longitude": "-85.0766",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Griffin",
@@ -1721,7 +1806,8 @@
     "Latitude": "33.2468",
     "Longitude": "-84.2641",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   },
   {
     "City Name": "Winder",
@@ -1741,6 +1827,7 @@
     "Latitude": "33.9926",
     "Longitude": "-83.7202",
     "Last Refreshed": "2026-12-27",
-    "Title Strategy": "hub-local-guide-v1"
+    "Title Strategy": "hub-local-guide-v1",
+    "placeId": "ChIJycv6lQ6v9YgRorkxk7P8UG0"
   }
 ]

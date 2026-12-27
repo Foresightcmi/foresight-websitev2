@@ -475,7 +475,24 @@ export default async function ServiceHubPage({ params }) {
     ...scenarioFaqs,
   ];
 
-  const matchedVideo = getVideoForServiceSlug(canonicalService);
+  const matchedVideo = getVideoForServiceSlug(canonicalService) || (
+    (canonicalService === 'buyer-inspection' || canonicalService === 'pre-listing-inspection')
+      ? {
+          slug: 'complete-home-systems-diagnostic',
+          title: 'Foresight Home Inspections: Complete Home Systems Walkthrough Video',
+          description: 'Lead Certified Master Inspector® Christopher Boykin walks through a two-inspector Metro Atlanta check covering HVAC, 200A breaker panels, crawlspaces, and infrared thermal scans.',
+          videoUrl: '/videos/foresight-home-systems.mp4',
+          posterUrl: '/images/home-systems-poster.webp',
+          durationIso: 'PT1M19S',
+          durationDisplay: '1:19',
+          uploadDate: '2026-09-13T22:00:00Z',
+          takeaways: [
+            'Two certified inspectors split structural/roof/crawlspace and mechanical/electrical/thermal systems in parallel.',
+            'Includes calibrated infrared thermal camera scans and 4K aerial roof checks with same-day interactive digital reporting.',
+          ],
+        }
+      : null
+  );
 
   const serviceImages = {
     'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.webp`,
@@ -491,7 +508,7 @@ export default async function ServiceHubPage({ params }) {
     'pre-listing-inspection': `${SITE_URL}/images/crawlspace.webp`,
     'new-construction-inspection': `${SITE_URL}/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp`,
     'pre-drywall-inspection': `${SITE_URL}/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp`,
-    'commercial-property-inspection': `${SITE_URL}/images/drone-remote.webp`,
+    'commercial-property-inspection': `${SITE_URL}/images/drone-2.webp`,
     'buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`,
     'home-buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`
   };

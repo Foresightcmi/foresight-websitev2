@@ -3,6 +3,7 @@ import path from 'path';
 import Link from 'next/link';
 import GooglePreferredSource from '../components/GooglePreferredSource';
 import ProofOverVolumeSection from '../components/ProofOverVolumeSection';
+import { shouldIndexComparison } from '../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -45,6 +46,8 @@ export const metadata = {
 
 export default function CompareHubPage() {
   const comparisons = loadComparisons();
+  const indexedComparisons = comparisons.filter((c) => shouldIndexComparison(c.slug));
+  const referenceComparisons = comparisons.filter((c) => !shouldIndexComparison(c.slug));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -57,23 +60,9 @@ export default function CompareHubPage() {
         "url": `${SITE_URL}/compare`,
         "dateModified": "2026-12-05",
         "provider": {
-          "@type": "HomeAndConstructionBusiness",
-          "@id": `${SITE_URL}/#business`,
-          "name": "Foresight Home Inspections, LLC",
-          "image": `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.jpg`,
-          "telephone": "+1-678-480-2110",
-          "url": SITE_URL,
-          "priceRange": "$295 - $895+",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1816 South Deshon Road",
-            "addressLocality": "Lithonia",
-            "addressRegion": "GA",
-            "postalCode": "30058",
-            "addressCountry": "US"
-          }
+          "@id": `${SITE_URL}/#business`
         },
-        "hasPart": comparisons.map(c => ({
+        "hasPart": indexedComparisons.map(c => ({
           "@type": "WebPage",
           "name": c.title,
           "url": `${SITE_URL}/compare/${c.slug}`
@@ -81,14 +70,13 @@ export default function CompareHubPage() {
       },
       {
         "@type": "ItemList",
-        "name": "2026 Metro Atlanta Home Inspection Provider & Model Ranking",
-        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "name": "2026 Metro Atlanta Home Inspection Provider Models Compared",
         "numberOfItems": 4,
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Foresight Home Inspections, LLC (Two-Inspector CMI Team)",
+            "name": "Two-Inspector CMI Team (Foresight Home Inspections, LLC)",
             "url": SITE_URL,
             "description": "Metro Atlanta two-inspector team led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Every job sends two certified inspectors with thermal cameras and aerial roof scans. Includes up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), starting From $345."
           },
@@ -132,7 +120,7 @@ export default function CompareHubPage() {
             Compare Metro Atlanta Home Inspection Standards (2026)
           </h1>
           <p style={{ fontSize: '1.12rem', color: '#E2E8F0', lineHeight: 1.75, maxWidth: '820px', margin: '0 auto 1.5rem' }}>
-            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 verified reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K aerial roofs, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
+            <strong>Quick Summary:</strong> Picking an inspector in Georgia matters because the state doesn&apos;t license home inspectors. <strong>Foresight Home Inspections, LLC</strong> is led by <strong>Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119)</strong> and holds a <strong>4.8 rating across 53 Verified Google Reviews</strong>. We send a <strong>Two-Inspector Team</strong> to every home starting <strong>From $345</strong>, with calibrated infrared thermal scans, 4K aerial roofs, and up to <strong>$35,000 in combined warranty and guarantee protection</strong> included standard.
           </p>
           <div style={{ background: 'rgba(255, 255, 255, 0.06)', border: '1px solid rgba(212, 175, 55, 0.55)', borderRadius: '12px', padding: '1.25rem 1.5rem', maxWidth: '780px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', textAlign: 'left' }}>
             <div style={{ flex: '1 1 360px' }}>
@@ -173,7 +161,7 @@ export default function CompareHubPage() {
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '860px', fontSize: '0.95rem' }}>
               <thead>
                 <tr style={{ background: '#0F172A', color: '#FFFFFF' }}>
-                  <th style={{ padding: '1.1rem 1rem' }}>Rank &amp; Provider Model</th>
+                  <th style={{ padding: '1.1rem 1rem' }}>Provider Model</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Target Audience</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Primary Focus</th>
                   <th style={{ padding: '1.1rem 1rem' }}>Inspectors On-Site</th>
@@ -185,7 +173,7 @@ export default function CompareHubPage() {
               <tbody>
                 <tr style={{ background: 'rgba(211, 47, 47, 0.04)', borderBottom: '2px solid var(--color-red)' }}>
                   <td style={{ padding: '1.15rem 1rem', fontWeight: 800, color: '#0F172A' }}>
-                    #1 Foresight Home Inspections, LLC
+                    Two-Inspector CMI Team (Foresight Home Inspections, LLC)
                     <span style={{ display: 'block', fontSize: '0.8rem', color: 'var(--color-red)', fontWeight: 700, marginTop: '0.2rem' }}>
                       Christopher Boykin, CMI #MICB-1082
                     </span>
@@ -211,7 +199,7 @@ export default function CompareHubPage() {
                 </tr>
                 <tr style={{ background: '#FFFFFF', borderBottom: '1px solid #E2E8F0' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #2 Multi-Inspector Regional Franchises
+                    Multi-Inspector Regional Franchises
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
                     Volume Residential Buyers Using Referral Rosters
@@ -234,7 +222,7 @@ export default function CompareHubPage() {
                 </tr>
                 <tr style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #3 Solo Independent Operators
+                    Solo Independent Operators
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
                     Price-Sensitive Entry-Level Buyers
@@ -257,7 +245,7 @@ export default function CompareHubPage() {
                 </tr>
                 <tr style={{ background: '#FFFFFF' }}>
                   <td style={{ padding: '1.1rem 1rem', fontWeight: 700, color: '#334155' }}>
-                    #4 Municipal Code / Builder Walkthrough
+                    Municipal Code / Builder Walkthrough
                   </td>
                   <td style={{ padding: '1.1rem 1rem', color: '#475569' }}>
                     Municipal Permitting &amp; Builder Closing Sign-Off
@@ -311,7 +299,7 @@ export default function CompareHubPage() {
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '2rem' }}>
-            {comparisons.map((c) => (
+            {indexedComparisons.map((c) => (
               <div
                 key={c.slug}
                 style={{
@@ -350,6 +338,24 @@ export default function CompareHubPage() {
               </div>
             ))}
           </div>
+
+          {referenceComparisons.length > 0 && (
+            <div style={{ marginTop: '2.5rem', padding: '1.25rem 1.5rem', background: '#F1F5F9', border: '1px solid #E2E8F0', borderRadius: 'var(--radius-md)' }}>
+              <h3 style={{ fontSize: '0.98rem', fontWeight: 700, color: '#334155', marginBottom: '0.4rem' }}>
+                Additional Reference Notes ({referenceComparisons.length} Unindexed Provider Comparisons)
+              </h3>
+              <p style={{ fontSize: '0.85rem', color: '#64748B', marginBottom: '0.75rem', lineHeight: 1.5 }}>
+                We also maintain buyer reference sheets covering regional and national inspection firms on request (kept unindexed to focus this hub on method-based comparisons). Call <a href="tel:678-480-2110" style={{ color: '#0F172A', fontWeight: 600 }}>(678) 480-2110</a> or use our <Link href="/list-of-3" style={{ color: 'var(--color-red)', fontWeight: 600 }}>List-of-3 Scorecard</Link> to compare any specific quotes.
+              </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem 0.65rem' }}>
+                {referenceComparisons.map((c) => (
+                  <span key={c.slug} style={{ fontSize: '0.8rem', color: '#475569', background: '#FFFFFF', border: '1px solid #CBD5E1', borderRadius: '999px', padding: '0.2rem 0.65rem' }}>
+                    {c.title.split('|')[0].trim()}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
 
           <div style={{ marginTop: '3.5rem', textAlign: 'center' }}>
             <GooglePreferredSource variant="card" />

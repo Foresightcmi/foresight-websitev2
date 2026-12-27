@@ -63,7 +63,7 @@ export default function InstantAuditDelivery() {
           Stripe Session Verification Required
         </div>
         <p style={{ fontSize: '0.86rem', color: '#CBD5E1', margin: '0 0 1rem', lineHeight: 1.5 }}>
-          To unlock your branded PDF exhibit, CSV worksheet, and Georgia Repair Amendment wording, complete the $49 instant checkout on the calculator page (or open the confirmation link sent to your email).
+          To open your branded PDF exhibit, CSV worksheet, and Georgia Repair Amendment wording, complete the $49 instant checkout on the calculator page (or open the confirmation link sent to your email).
         </p>
         <Link href="/repair-credit-calculator" style={{ display: 'inline-block', background: '#D4AF37', color: '#0F172A', padding: '8px 16px', borderRadius: '8px', fontSize: '0.82rem', fontWeight: 800, textDecoration: 'none' }}>
           Open $49 Repair Cost Exhibit Tool &rarr;
@@ -148,7 +148,7 @@ export default function InstantAuditDelivery() {
       </p>
       {sessionDetails?.serviceType === 'cmi-reviewed-audit' && (
         <div style={{ background: 'rgba(16, 185, 129, 0.12)', border: '1px solid rgba(16, 185, 129, 0.45)', borderRadius: '10px', padding: '0.85rem 1rem', marginBottom: '1.25rem', fontSize: '0.82rem', color: '#A7F3D0', lineHeight: 1.5 }}>
-          <strong style={{ color: '#34D399' }}>CMI Personal Review Included ($99 Tier):</strong> Your instant PDF &amp; CSV exhibit is unlocked below right now. Certified Master Inspector Christopher Boykin will also personally review your submitted report and follow up <strong>Same Business Day / Next Business Morning</strong>.
+          <strong style={{ color: '#34D399' }}>CMI Personal Review Included ($99 Tier):</strong> Your instant PDF &amp; CSV exhibit is ready below right now. Certified Master Inspector Christopher Boykin will also personally review your submitted report and follow up <strong>Same Business Day / Next Business Morning</strong>.
         </div>
       )}
 

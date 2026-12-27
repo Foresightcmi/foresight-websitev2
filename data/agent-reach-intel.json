@@ -3,16 +3,16 @@
   "retrieved_on": "2026-12-26",
   "cadence": "twice_daily_0730_1230_ET",
   "counts": {
-    "youtubeRealtors": 10,
-    "verifiedYoutubeEmails": 6,
-    "buyerTeamSpecialists": 0,
-    "instagramNewBuildTours": 0,
+    "youtubeRealtors": 13,
+    "verifiedYoutubeEmails": 11,
+    "buyerTeamSpecialists": 10,
+    "instagramNewBuildTours": 4,
     "buyerIntentThreads": 8,
     "unseenBuyerThreads": 0,
-    "investigativeNewsAndSubstacks": 9,
-    "warrantySubdivisionCohorts": 6,
-    "socialMarketHooks": 3,
-    "realtorSocialSignals": 5
+    "investigativeNewsAndSubstacks": 10,
+    "warrantySubdivisionCohorts": 7,
+    "socialMarketHooks": 4,
+    "realtorSocialSignals": 6
   },
   "youtubeRealtors": [
     {
@@ -30,10 +30,18 @@
       "channel_author": "New Homes In Georgia by Shonnie Alridge",
       "video_title": "Living In Hoschton, GA | Modern New Construction | 2 Primary Suites | Home Tour | Atlanta New Homes",
       "source_url": "https://www.youtube.com/watch?v=1ecfj1hXARE",
-      "retrieved_on": "2026-12-26",
-      "view_count": 94629,
+      "retrieved_on": "2026-12-25",
+      "view_count": 94432,
       "transcript_excerpt": "BASE: $1799900 as of the publishing of this video. Home price is subject to change. Exclusively Listed by: Debora Refec, Wynd ...",
-      "verified_contact": null
+      "verified_contact": {
+        "name": "Shonnie Alridge",
+        "first": "Shonnie",
+        "brokerage": "EXP Realty, LLC.",
+        "city": "Loganville",
+        "email": "shonnie.alridge@exprealty.com",
+        "phone": "6784728808",
+        "profile_source_url": "https://www.youtube.com/watch?v=1ecfj1hXARE"
+      }
     },
     {
       "medium": "youtube_relocation_realtor",
@@ -50,10 +58,18 @@
       "channel_author": "New Homes In Georgia by Shonnie Alridge",
       "video_title": "Living In Palmetto, GA | Dream Finders | Model Home Tour | Hemingway Plan | Atlanta New Homes",
       "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
-      "retrieved_on": "2026-12-26",
-      "view_count": 3453,
+      "retrieved_on": "2026-12-25",
+      "view_count": 3451,
       "transcript_excerpt": "BASE: $442990 as of the publishing of this video. Home price is subject to change. The stylish, classic design of the Hemingway ...",
-      "verified_contact": null
+      "verified_contact": {
+        "name": "Shonnie Alridge",
+        "first": "Shonnie",
+        "brokerage": "EXP Realty, LLC.",
+        "city": "Loganville",
+        "email": "shonnie.alridge@exprealty.com",
+        "phone": "6784728808",
+        "profile_source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw"
+      }
     },
     {
       "medium": "youtube_relocation_realtor",
@@ -162,10 +178,240 @@
         "phone": "678-673-3303",
         "profile_source_url": "https://angelomirville.com/"
       }
+    },
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "Erin Coker - Atlanta Real Estate ",
+      "video_title": "NEVER Buy a New Construction Home in Georgia",
+      "source_url": "https://www.youtube.com/watch?v=Olh9tcYXBlA",
+      "retrieved_on": "2026-12-25",
+      "view_count": 25973,
+      "transcript_excerpt": "Making a Move? Let's Connect! Call or Text Erin Directly: 404-956-0956 Book a Call: https://calendly.com/erincoker Not in ...",
+      "verified_contact": {
+        "name": "Erin Coker",
+        "first": "Erin",
+        "brokerage": "Compass",
+        "city": "Atlanta",
+        "email": "erin.coker@compass.com",
+        "phone": "404-956-0956",
+        "profile_source_url": "https://www.compass.com/agents/erin-coker/"
+      }
+    },
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "New Homes In Georgia by Shonnie Alridge",
+      "video_title": "Living In Dacula, GA | Custom Built Luxury Marvel | Home Tour | Gated Home | Atlanta New Homes",
+      "source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU",
+      "retrieved_on": "2026-12-25",
+      "view_count": 128516,
+      "transcript_excerpt": "BASE: $2100000 as of the publishing of this video. Home price is subject to change. Exclusively Listed by Daniel Peret,EXP ...",
+      "verified_contact": {
+        "name": "Shonnie Alridge",
+        "first": "Shonnie",
+        "brokerage": "EXP Realty, LLC.",
+        "city": "Loganville",
+        "email": "shonnie.alridge@exprealty.com",
+        "phone": "6784728808",
+        "profile_source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU"
+      }
+    },
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "Tim Trevathan - Atlanta Georgia Living",
+      "video_title": "How to Buy a New Construction Home in Georgia: Step-By-Step Guide (PART 2)",
+      "source_url": "https://www.youtube.com/watch?v=MCOwTJu8OMs",
+      "retrieved_on": "2026-12-25",
+      "view_count": 509,
+      "transcript_excerpt": "Looking for PART 1? ✓ ✓ Click here: https://youtu.be/ByD5ESa4hXA?feature=shared How to Buy a New Construction Home in ...",
+      "verified_contact": {
+        "name": "Tim Trevathan",
+        "first": "Tim",
+        "brokerage": "Virtual Properties Realty (Tim Trevathan Homes)",
+        "city": "Duluth",
+        "email": "realtortimt@gmail.com",
+        "phone": "770-906-0748",
+        "profile_source_url": "https://timtrevathanhomes.com/contact/"
+      }
     }
   ],
-  "buyerTeamSpecialists": [],
-  "instagramNewBuildTours": [],
+  "buyerTeamSpecialists": [
+    {
+      "medium": "buyer_team_specialist",
+      "name": "Lali Ortiz",
+      "first": "Lali",
+      "brokerage": "Compass",
+      "city": "Douglasville",
+      "email": "lali.ortiz@compass.com",
+      "phone": "2036412404",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/lali-ortiz/",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "Stephanie Houchin",
+      "first": "Stephanie",
+      "brokerage": "Compass",
+      "city": "Lavonia",
+      "email": "stephanie.houchin@compass.com",
+      "phone": "4044270631",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/stephanie-houchin/",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "PATTY WEBB",
+      "first": "PATTY",
+      "brokerage": "Compass",
+      "city": "Atlanta",
+      "email": "patty.webb@compass.com",
+      "phone": "4044147644",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.compass.com/agents/patty-webb/",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "DIONNE SANFORD",
+      "first": "DIONNE",
+      "brokerage": "EXP Realty, LLC.",
+      "city": "Locust Grove",
+      "email": "dionne.sanford@gmail.com",
+      "phone": "4045329825",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://dionnesanford.exprealty.com/agents/42243/Dionne+Sanford",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "JOEL ROBERTS",
+      "first": "JOEL",
+      "brokerage": "Keller Williams Rlty, First Atlanta",
+      "city": "Roswell",
+      "email": "joelsellsatl@gmail.com",
+      "phone": "4043163295",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.kw.com/agent/joel-roberts/384308",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "Hannah Fleshel",
+      "first": "Hannah",
+      "brokerage": "Keller Williams Realty Peachtree Rd.",
+      "city": "Decatur",
+      "email": "hannahfleshel@kw.com",
+      "phone": "8054500594",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.kw.com/agent/hannah-fleshel/470093",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "Shannon Williams",
+      "first": "Shannon",
+      "brokerage": "Keller Williams Premier",
+      "city": "Auburn",
+      "email": "shannonw@kw.com",
+      "phone": "4707672422",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://elementsatlanta.kw.com/agent/shannon-williams/445723",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "CYNTHIA PIERCE",
+      "first": "CYNTHIA",
+      "brokerage": "Keller Williams Realty Atl Perimeter",
+      "city": "Brookhaven",
+      "email": "cynthia@youratlagents.com",
+      "phone": "7707570001",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://kw.com/agent/cynthia-pierce/32790",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "Lisa Gallagher",
+      "first": "Lisa",
+      "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+      "city": "Roswell",
+      "email": "lisa.gallagher@bhhsgeorgia.com",
+      "phone": "7703358213",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://www.bhhsgeorgia.com/bio/lisagallagher",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "buyer_team_specialist",
+      "name": "LESLIE SPENNATO",
+      "first": "LESLIE",
+      "brokerage": "Berkshire Hathaway HomeServices Georgia Properties",
+      "city": "Canton",
+      "email": "leslie@leslieshouses.com",
+      "phone": "7703300291",
+      "mxOk": true,
+      "spfOk": false,
+      "dmarcOk": false,
+      "verified": true,
+      "source_url": "https://lesliespennato.bhhsgeorgia.com/",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
+  "instagramNewBuildTours": [
+    {
+      "medium": "instagram_new_build_tour",
+      "title": "Atlanta New Construction Home Tour | Capitol View Manor | Near Beltline | THenry Realtor",
+      "source_url": "https://www.linkedin.com/posts/thenryrealtor_inside-a-brand-new-atlanta-home-near-the-activity-7374589851037351936-UPXL",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "instagram_new_build_tour",
+      "title": "Your next address could start with this walkthrough. 🏡Take a look inside the 3030 floor plan at Mirror Lake in Villa Rica, GA, and picture the possibilities. | Abeni Acosta, REALTOR®",
+      "source_url": "https://www.linkedin.com/posts/abeniacosta_tour-the-3030-floor-plan-mirror-lake-activity-7512963709472796672-boYW",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "instagram_new_build_tour",
+      "title": "🏡 7 New Home Floor Plans in Senoia GA | Keg Creek Landing by Chadwick Homes Tour",
+      "source_url": "https://www.youtube.com/watch",
+      "retrieved_on": "2026-12-25"
+    },
+    {
+      "medium": "instagram_new_build_tour",
+      "title": "Meet Vision Home Crafters, Your Local Homebuilder",
+      "source_url": "https://www.psponline.com/blog/meet-vision-home-crafters-your-local-homebuilder.html",
+      "retrieved_on": "2026-12-25"
+    }
+  ],
   "buyerIntentThreads": [
     {
       "platform": "biggerpockets",
@@ -309,6 +555,15 @@
       "source_url": "https://www.tiktok.com/@apahomeinspections",
       "published_at": null,
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "platform": "facebook",
+      "author": "",
+      "title": "Pre-Listing Home Inspection in Atlanta | Jiles Inspections",
+      "excerpt": "# Pre-Listing Inspection in Metro Atlanta Sell smarter. A pre-listing inspection lets you find and handle problems on your own timeline instead of the buyer's, which supports a smoother closing at a stronger price. ## How our pre-listing inspection works Most buyers in metro Atlanta hire their own inspector during due diligence. If that i",
+      "source_url": "https://www.jilesinspections.com/services/pre-listing-inspection",
+      "published_at": null,
+      "retrieved_on": "2026-12-25"
     }
   ],
   "investigativeNewsAndSubstacks": [
@@ -392,6 +647,15 @@
       "source_url": "https://ponderingplace.substack.com/p/demographic-and-housing-trends-in",
       "retrieved_on": "2026-12-26",
       "excerpt": "Highlights: ### Following Historic Trends in the Region's Cities Trevor Butler Apr 23, 2025 ... The article got me curious about a few things ... While Dougherty’s article is just about sprawl in general, what it really made me think about was the impact of fractured local controls over land use and the way that this i"
+    },
+    {
+      "kind": "atlanta_substack",
+      "title": "Atlanta Multifamily Report - 3Q 2025 - by Kyle Matthews",
+      "author": "Kyle Matthews",
+      "published_at": "2025-08-25T13:51:38.000Z",
+      "source_url": "https://matthewsreisresearch.substack.com/p/atlanta-multifamily-report-3q-2025",
+      "retrieved_on": "2026-12-25",
+      "excerpt": "# Atlanta Multifamily Report - 3Q 2025 Kyle Matthews Aug 25, 2025 Atlanta's multifamily market is at a pivotal moment, shaped by strong in-migration and a historic development boom. The arrival of major corporate headquarters and innovation hubs for companies like Newell Brands, Mercedes-Benz, and Cargill signals susta"
     }
   ],
   "warrantySubdivisionCohorts": [
@@ -442,6 +706,14 @@
       "source_url": "https://www.linkedin.com/posts/valor-communities_thank-you-to-all-the-vip-realtors-and-brokerages-activity-7387243371871772673-pfcv",
       "retrieved_on": "2026-12-26",
       "excerpt": "Highlights: # Thank you to all the VIP Realtors and Brokerages that attended our Grand Opening event at Bishop Meadows, South Fulton, Georgia yesterday! We are so proud to be launching our first of … | Valor Communities · LinkedIn · 2025-10-23T00:00:00+00:00 Valor Communities"
+    },
+    {
+      "medium": "11_month_warranty_subdivision_cohort",
+      "title": "Toll Brothers Announces New Luxury Community, Emberly, Now Open for Sale in Alpharetta, Georgia, by @GlobeNewswire",
+      "published_at": "2025-10-01T00:00:00.000Z",
+      "source_url": "https://ceo.ca/@GlobeNewswire/toll-brothers-announces-new-luxury-community-emberly",
+      "retrieved_on": "2026-12-25",
+      "excerpt": "by @GlobeNewswire on 1 Oct 2025, 14:52 # Toll Brothers Announces New Luxury Community, Emberly, Now Open for Sale in Alpharetta, Georgia ALPHARETTA, Ga., Oct. 01, 2025 (GLOBE NEWSWIRE) -- Toll Brothers, Inc. (NYSE:TOL), the nation’s leading builder of luxury homes, today announce"
     }
   ],
   "socialMarketHooks": [
@@ -474,6 +746,16 @@
       "pricing_anchor": "11-Month Builder Warranty Inspection From $345 (2 Certified Inspectors + 4K Drone + Thermal)",
       "source_url": "https://www.atlantarealestateforum.com/grand-opening-of-decaturs-celesta-set-for-june-21/",
       "retrieved_on": "2026-12-26"
+    },
+    {
+      "id": "hook_new_build_defects_atl",
+      "defect_category": "structural_framing_and_ductwork",
+      "theme_title": "Metro Atlanta New Construction Defect Alert: What Municipal Code Checks Miss",
+      "hook_headline": "Local Housing Alert: \"Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta\" — Why Phase 1 Pre-Drywall (From $275) & Final New Construction (From $345) Inspections Pay for Themselves",
+      "negotiation_leverage": "$2,400–$9,800+ in pre-closing builder punch-list repairs (disconnected attic exhausts, missing kick-out flashing, unsealed penetrations)",
+      "pricing_anchor": "Pre-Drywall From $275 | Final New Construction From $345",
+      "source_url": "https://www.wsbtv.com/news/local/atlanta/water-mold-rotting-wood-owners-builder-battle-over-damage-multimillion-dollar-metro-home/RNTOX5UORRDCJLYOVEBNRK3A54/",
+      "retrieved_on": "2026-12-25"
     }
   ]
 }

@@ -3,6 +3,7 @@ import { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 
 export default function DashboardClient({ 
+  isAdmin = false,
   initialKeywords = [], 
   inventory = {}, 
   citationsData = null, 
@@ -1325,7 +1326,7 @@ export default function DashboardClient({
                         </button>
                       </div>
                       <p style={{ color: '#ffffff', fontSize: '0.95rem', fontWeight: 600, lineHeight: 1.4, margin: 0 }}>
-                        {linkedInProfile?.profileLandingPage?.headline || 'Founder & Certified Master Inspector® @ Foresight Home Inspections | Protecting $1M+ Buyers & Elite Atlanta Realtors from $50,000 Blindspots | 2-Inspector Team Protocol | Same-Day Due Diligence Reports'}
+                        {linkedInProfile?.profileLandingPage?.headline || 'Founder & Certified Master Inspector® @ Foresight Home Inspections | Protecting $1M+ Buyers & Active Atlanta Realtors from $50,000 Blindspots | 2-Inspector Team Protocol | Same-Day Due Diligence Reports'}
                       </p>
                     </div>
 
@@ -1796,16 +1797,18 @@ export default function DashboardClient({
                     <div style={{ color: '#ffffff', fontWeight: 600, fontSize: '0.9rem', marginTop: '0.25rem' }}>{profile.phone || '678-480-2110'}</div>
                   </div>
 
-                  <div 
-                    onClick={() => handleCopyText('1816 South Deshon Road, Lithonia, GA 30058', 'nap_address')}
-                    style={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 'var(--radius-sm)', padding: '0.75rem', cursor: 'pointer' }}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', color: '#94a3b8', fontSize: '0.75rem' }}>
-                      <span>VERIFIED ADDRESS</span>
-                      <span style={{ color: copiedKey === 'nap_address' ? '#4ade80' : '#38bdf8' }}>{copiedKey === 'nap_address' ? '✓ Copied' : 'Copy'}</span>
+                  {isAdmin && (
+                    <div 
+                      onClick={() => handleCopyText(profile.address || '', 'nap_address')}
+                      style={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 'var(--radius-sm)', padding: '0.75rem', cursor: 'pointer' }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', color: '#94a3b8', fontSize: '0.75rem' }}>
+                        <span>VERIFIED ADDRESS (SAB ADMIN ONLY)</span>
+                        <span style={{ color: copiedKey === 'nap_address' ? '#4ade80' : '#38bdf8' }}>{copiedKey === 'nap_address' ? '✓ Copied' : 'Copy'}</span>
+                      </div>
+                      <div style={{ color: '#ffffff', fontWeight: 600, fontSize: '0.9rem', marginTop: '0.25rem' }}>{profile.address || 'Lithonia, GA 30058 (verification address hidden)'}</div>
                     </div>
-                    <div style={{ color: '#ffffff', fontWeight: 600, fontSize: '0.9rem', marginTop: '0.25rem' }}>1816 South Deshon Road, Lithonia, GA 30058</div>
-                  </div>
+                  )}
 
                   <div 
                     onClick={() => handleCopyText(profile.website || 'https://www.fhinspectionsatl.com', 'nap_web')}

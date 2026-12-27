@@ -262,7 +262,7 @@ export default function HomebuyerRedFlagsPage() {
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>Specialty &amp; Commercial Services</div>
                 <p style={{ color: '#CBD5E1', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
-                  Sewer Scope, Radon, Pool &amp; Spa, Termite/WDO, Mold &amp; Air Quality, STR Compliance, DeKalb Low-Flow, Commercial PCA, and Repair Cost Estimates: Call (678) 480-2110 for Quote.
+                  In-house add-ons: Mold &amp; Air Quality $295 bundled / $395 standalone, DeKalb Low-Flow $75 bundled / $125 standalone (unincorporated DeKalb only), Repair Cost Estimates $85 bundled / $125 standalone. Partner &amp; distance-dependent (Radon From $175, Sewer Scope, Pool &amp; Spa, Termite/WDO, STR Compliance, Commercial PCA): Call (678) 480-2110 for Quote.
                 </p>
               </div>
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>

@@ -193,7 +193,7 @@ export default function HomeVideoPlayer() {
     <div className="vid-theater">
       {/* Main Stage Column */}
       <div className="vid-stage-col">
-        <div className="vid-stage-frame">
+        <div className={activeVideo.portrait ? 'vid-stage-frame is-portrait' : 'vid-stage-frame'}>
           {isPlaying ? (
             <>
               {activeVideo.portrait && (
@@ -215,7 +215,6 @@ export default function HomeVideoPlayer() {
                 className={activeVideo.portrait ? 'vid-stage-video vid-stage-video-portrait' : 'vid-stage-video'}
               >
                 <source src={activeVideo.videoUrl} type="video/mp4" />
-                <track kind="captions" srcLang="en" label="English" default />
                 Your browser does not support the video tag.
               </video>
             </>
@@ -313,6 +312,14 @@ export default function HomeVideoPlayer() {
             <Link prefetch={false} href={activeVideo.videoPageHref} className="vid-transcript-link">
               Read Transcript &amp; Guide &rarr;
             </Link>
+            <a
+              href="https://www.youtube.com/@fhinspectionsatl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="vid-transcript-link"
+            >
+              Watch More on YouTube (@fhinspectionsatl) &rarr;
+            </a>
           </div>
         </div>
       </div>

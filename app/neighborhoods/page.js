@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
+import { shouldIndexNeighborhood } from '../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -60,7 +61,7 @@ export default function NeighborhoodsIndexPage() {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Metro Atlanta Neighborhood Home Inspection Guides',
-    itemListElement: neighborhoods.map((n, i) => ({
+    itemListElement: neighborhoods.filter((n) => shouldIndexNeighborhood(n.slug)).map((n, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: `${n.name}, ${n.city} GA Home Inspection`,
@@ -148,15 +149,17 @@ export default function NeighborhoodsIndexPage() {
       <section className="section bg-light" style={{ padding: '4rem 0' }}>
         <div className="container">
           <div className="grid grid-2" style={{ gap: '2rem' }}>
-            {neighborhoods.map((hood) => (
+            {neighborhoods.map((hood) => {
+              const isIndexed = shouldIndexNeighborhood(hood.slug);
+              return (
               <div
                 key={hood.slug}
                 className="card card-premium"
                 style={{
-                  background: 'var(--color-white)',
+                  background: isIndexed ? 'var(--color-white)' : '#F8FAFC',
                   padding: '2.25rem',
                   borderRadius: '12px',
-                  borderTop: '4px solid var(--color-red)',
+                  borderTop: isIndexed ? '4px solid var(--color-red)' : '4px solid #CBD5E1',
                   display: 'flex',
                   flexDirection: 'column',
                   height: '100%'
@@ -172,9 +175,13 @@ export default function NeighborhoodsIndexPage() {
                 </div>
 
                 <h2 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '0.75rem' }}>
-                  <Link href={`/neighborhoods/${hood.slug}`} style={{ color: 'var(--color-dark)', textDecoration: 'none' }}>
-                    {hood.name}
-                  </Link>
+                  {isIndexed ? (
+                    <Link href={`/neighborhoods/${hood.slug}`} style={{ color: 'var(--color-dark)', textDecoration: 'none' }}>
+                      {hood.name}
+                    </Link>
+                  ) : (
+                    <span style={{ color: '#334155' }}>{hood.name}</span>
+                  )}
                 </h2>
 
                 <p style={{ color: 'var(--color-gray-dark)', fontSize: '0.98rem', lineHeight: 1.6, flexGrow: 1, marginBottom: '1.25rem' }}>
@@ -194,16 +201,23 @@ export default function NeighborhoodsIndexPage() {
                   <span style={{ fontSize: '0.85rem', color: 'var(--color-gold)', fontWeight: 700 }}>
                     Era: {hood.era}
                   </span>
-                  <Link
-                    href={`/neighborhoods/${hood.slug}`}
-                    className="btn btn-primary"
-                    style={{ padding: '0.5rem 1.25rem', fontSize: '0.9rem', fontWeight: 700 }}
-                  >
-                    View Due Diligence Guide →
-                  </Link>
+                  {isIndexed ? (
+                    <Link
+                      href={`/neighborhoods/${hood.slug}`}
+                      className="btn btn-primary"
+                      style={{ padding: '0.5rem 1.25rem', fontSize: '0.9rem', fontWeight: 700 }}
+                    >
+                      View Due Diligence Guide →
+                    </Link>
+                  ) : (
+                    <span style={{ fontSize: '0.82rem', color: '#475569', background: '#E2E8F0', padding: '0.35rem 0.75rem', borderRadius: '999px', fontWeight: 600 }}>
+                      Served Area &bull; Covered Daily
+                    </span>
+                  )}
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

@@ -1668,11 +1668,11 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                 }}
               >
                 <picture>
-                  <source srcSet="/images/jordan-avatar.webp" type="image/webp" />
+                  <source srcSet="/images/Christopher_Boykin.webp" type="image/webp" />
                   <img 
-                    src="/images/jordan-avatar.jpg" 
-                    alt="Foresight Live Receptionist"
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                    src="/images/Christopher_Boykin.jpg" 
+                    alt="Christopher Boykin, Certified Master Inspector"
+                    style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 20%' }}
                   />
                 </picture>
               </div>
@@ -2193,7 +2193,7 @@ export default function VoiceAgentModal({ isOpen, onClose }) {
                   { key: 'radon', label: 'Radon (Call (678) 480-2110 for Quote)' },
                   { key: 'termite', label: 'Termite (Call (678) 480-2110 for Quote)' },
                   { key: 'pool', label: 'Pool/Spa (Call (678) 480-2110 for Quote)' },
-                  { key: 'lowFlow', label: 'DeKalb Low-Flow (Call (678) 480-2110 for Quote)' }
+                  { key: 'lowFlow', label: 'DeKalb Low-Flow ($75 bundled / $125 standalone — unincorporated DeKalb only)' }
                 ].map(item => {
                   const isSelected = (liveLeadForm.addons || []).includes(item.key);
                   return (

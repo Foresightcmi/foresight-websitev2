@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
 import CitySearch from '../components/CitySearch';
+import { shouldIndexCityGuide } from '../../lib/pseoIndexPolicy';
 
 export const metadata = {
   title: { absolute: 'Home Inspection Service Areas Atlanta | 87 Cities' },
@@ -106,8 +107,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 48-hour continuous electronic radon monitoring for granite-zone foundations.
               </p>
-              <Link href="/services/radon-testing/atlanta" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Atlanta Radon Testing &rarr;
+              <Link href="/services/radon-testing" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View Metro Atlanta Radon Testing &rarr;
               </Link>
             </div>
 
@@ -117,8 +118,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 Official Georgia Wood Infestation Reports for loan closing and pest defense.
               </p>
-              <Link href="/services/termite-inspection/alpharetta" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Alpharetta Termite Clearances &rarr;
+              <Link href="/services/termite-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View Georgia Termite Clearances &rarr;
               </Link>
             </div>
 
@@ -128,8 +129,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 Fiber-optic underground lateral pipe evaluations to locate roots and collapses.
               </p>
-              <Link href="/services/sewer-scope-inspection/decatur" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Decatur Sewer Scopes &rarr;
+              <Link href="/services/sewer-scope-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View Metro Atlanta Sewer Scopes &rarr;
               </Link>
             </div>
 
@@ -139,8 +140,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 Independent builder punch-list inspections for pre-drywall and final phase.
               </p>
-              <Link href="/services/new-construction-inspection/johns-creek" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Johns Creek New Construction &rarr;
+              <Link href="/services/new-construction-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View New Construction Inspections &rarr;
               </Link>
             </div>
 
@@ -150,8 +151,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 Complete shell, pump, heater, hydraulic, and electrical bonding evaluations.
               </p>
-              <Link href="/services/pool-inspection/roswell" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Roswell Pool Inspections &rarr;
+              <Link href="/services/pool-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View Pool &amp; Spa Inspections &rarr;
               </Link>
             </div>
 
@@ -161,8 +162,8 @@ export default function ServiceAreasDirectory() {
               <p style={{ fontSize: '0.9rem', color: 'var(--color-gray-dark)', marginBottom: '1rem' }}>
                 Identify defects before hitting MLS to protect asking price and speed closing.
               </p>
-              <Link href="/services/pre-listing-inspection/marietta" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
-                View Marietta Pre-Listing Inspections &rarr;
+              <Link href="/services/pre-listing-inspection" style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.875rem' }}>
+                View Pre-Listing Seller Inspections &rarr;
               </Link>
             </div>
           </div>
@@ -190,9 +191,15 @@ export default function ServiceAreasDirectory() {
                         const slug = city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
                         return (
                           <li key={slug}>
-                            <Link href={`/service-areas/${slug}`} style={{ color: '#334155', textDecoration: 'none', fontSize: '0.95rem' }}>
-                              {city['City Name']} Home Inspections
-                            </Link>
+                            {shouldIndexCityGuide(slug) ? (
+                              <Link href={`/service-areas/${slug}`} style={{ color: '#334155', textDecoration: 'none', fontSize: '0.95rem', fontWeight: 600 }}>
+                                {city['City Name']} Home Inspections
+                              </Link>
+                            ) : (
+                              <span style={{ display: 'inline-block', color: '#475569', fontSize: '0.9rem', background: '#f1f5f9', border: '1px solid #e2e8f0', borderRadius: '999px', padding: '0.15rem 0.65rem' }}>
+                                {city['City Name']}, GA
+                              </span>
+                            )}
                           </li>
                         );
                       })}

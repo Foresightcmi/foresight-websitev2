@@ -129,7 +129,10 @@ export function runLiveAnalyticsPseoSync() {
     }
   }
 
+  let contentChangedCities = 0;
   for (const c of cities) {
+    const { 'Last Refreshed': prevLastRefreshed, ...prevContent } = c;
+    const prevSnapshot = JSON.stringify(prevContent);
     const name = c['City Name'];
     const slug = c.Slug || name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     const county = c.County || 'Metro Atlanta';
@@ -163,7 +166,6 @@ export function runLiveAnalyticsPseoSync() {
       c['Services HTML'] = c['Services HTML'].replace('</ul>', `<li data-gsc="home"><a href="/services/buyer-inspection/${slug}">Home inspection in ${name}, GA</a> starts From $345 ($295 condos) with two certified inspectors, infrared thermal scans, and $35,000 combined protection.</li></ul>`);
     }
     c['Seasonal Tip'] = `<strong>${name}, GA (${county} County ZIP ${zip} • ${milesAtl} mi from Downtown Atlanta, ${corridor}):</strong> Across ${name}${hoodClause}, our two Certified Inspectors prioritize ${focus}, backing up $1,250–$14,200+ in common Atlanta repair requests. ${demandNote}`;
-    c['Last Refreshed'] = today;
 
     if (c['JSON-LD Schema']) {
       const ld = typeof c['JSON-LD Schema'] === 'string' ? JSON.parse(c['JSON-LD Schema']) : c['JSON-LD Schema'];
@@ -175,6 +177,14 @@ export function runLiveAnalyticsPseoSync() {
       ld.priceRange = '$295 - $895+';
       c['JSON-LD Schema'] = JSON.stringify(ld);
     }
+
+    const { 'Last Refreshed': _ignoredLr, ...nextContent } = c;
+    if (JSON.stringify(nextContent) !== prevSnapshot) {
+      c['Last Refreshed'] = today;
+      contentChangedCities++;
+    } else if (prevLastRefreshed) {
+      c['Last Refreshed'] = prevLastRefreshed;
+    }
   }
 
   fs.writeFileSync(citiesPath, JSON.stringify(cities, null, 2) + '\n', 'utf8');
@@ -185,7 +195,8 @@ export function runLiveAnalyticsPseoSync() {
     gscQueryPageRowsSynced: gscRows.length,
     citiesWithLiveGscSignals: new Set([...cityResGscMap.keys(), ...cityCommGscMap.keys()]).size,
     ga4SnapshotPresent: Object.keys(ga4).length > 0,
-    citiesUpdated: cities.length
+    citiesUpdated: contentChangedCities,
+    citiesScanned: cities.length
   };
   fs.writeFileSync(path.join(ROOT, 'data', 'live-unison-sync-receipt.json'), JSON.stringify(receipt, null, 2) + '\n', 'utf8');
   return receipt;

@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
+import { shouldIndexCityGuide } from '../../lib/pseoIndexPolicy';
 
 export default function CitySearch({ cities }) {
   const [query, setQuery] = useState('');
@@ -56,12 +57,9 @@ export default function CitySearch({ cities }) {
 
       {/* City Results Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: '1rem' }}>
-        {filtered.slice(0, 40).map(c => (
-          <Link
-            key={c['City Name']}
-            href={`/service-areas/${toSlug(c['City Name'])}`}
-            style={{ textDecoration: 'none' }}
-          >
+        {filtered.slice(0, 40).map(c => {
+          const slug = toSlug(c['City Name']);
+          const cardContent = (
             <div
               className="card"
               style={{
@@ -73,11 +71,13 @@ export default function CitySearch({ cities }) {
                 textAlign: 'left',
               }}
               onMouseEnter={(e) => {
+                if (!shouldIndexCityGuide(slug)) return;
                 e.currentTarget.style.transform = 'translateY(-3px)';
                 e.currentTarget.style.borderColor = 'var(--color-red)';
                 e.currentTarget.style.boxShadow = 'var(--shadow-md)';
               }}
               onMouseLeave={(e) => {
+                if (!shouldIndexCityGuide(slug)) return;
                 e.currentTarget.style.transform = 'translateY(0)';
                 e.currentTarget.style.borderColor = 'var(--color-gray-mid)';
                 e.currentTarget.style.boxShadow = 'none';
@@ -90,8 +90,22 @@ export default function CitySearch({ cities }) {
                 {c.County} County {c.Zip ? `• ${c.Zip}` : ''}
               </span>
             </div>
-          </Link>
-        ))}
+          );
+
+          return shouldIndexCityGuide(slug) ? (
+            <Link
+              key={c['City Name']}
+              href={`/service-areas/${slug}`}
+              style={{ textDecoration: 'none' }}
+            >
+              {cardContent}
+            </Link>
+          ) : (
+            <div key={c['City Name']}>
+              {cardContent}
+            </div>
+          );
+        })}
       </div>
 
       {filtered.length === 0 && (

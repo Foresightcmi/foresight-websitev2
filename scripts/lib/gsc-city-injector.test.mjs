@@ -6,9 +6,9 @@ import { detectIntent, applyQueryToCity, buildSentence, managedIntents, matchCit
 const legacy = '<ul><li>Dock evaluations</li><li>Certified <strong>home inspection acworth ga</strong> and full residential property diagnostics ($345+ homes, $450 flat-rate sewer camera scope, 2-inspector CMI team)</li><li>Certified <strong>home inspector in acworth, ga</strong> and full residential property diagnostics ($345+ homes, $450 flat-rate sewer camera scope, 2-inspector CMI team)</li></ul>';
 
 test('intent detection maps services to correct truth.json pricing', () => {
-  assert.equal(detectIntent('indoor air quality testing service college park').price, 'from $450');
+  assert.equal(detectIntent('indoor air quality testing service college park').price, '($295 bundled / $395 standalone)');
   assert.equal(detectIntent('dallas pre drywall inspection').id, 'predrywall');
-  assert.equal(detectIntent('radon testing decatur').price, 'a $250 flat rate');
+  assert.equal(detectIntent('radon testing decatur').price, '(From $175, call to confirm distance)');
   assert.equal(detectIntent('home inspector in acworth, ga').id, 'home');
 });
 
@@ -22,10 +22,10 @@ test('legacy duplicate bullets collapse into one natural sentence', () => {
   assert.equal(city['Meta Title'], 'Keep Me');
 });
 
-test('caps managed sentences per city at 2', () => {
+test('caps managed sentences per city at 3', () => {
   const city = { 'City Name': 'Tucker', 'Services HTML': '<ul></ul>' };
   for (const q of ['home inspection tucker ga', 'radon tucker', 'sewer scope tucker', 'pool inspection tucker']) applyQueryToCity(city, q);
-  assert.equal(managedIntents(city['Services HTML']).length, 2);
+  assert.equal(managedIntents(city['Services HTML']).length, 3);
 });
 
 test('every template links the service, including capitalized sentence starts', () => {

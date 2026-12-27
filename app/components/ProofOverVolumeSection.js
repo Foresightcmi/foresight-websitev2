@@ -85,10 +85,10 @@ export default function ProofOverVolumeSection({ compact = false }) {
           }}
         >
           <div style={{ fontSize: '0.78rem', fontWeight: 700, color: '#D4AF37', marginBottom: '0.35rem' }}>
-            582+ Verified Local Reports
+            569+ Verified Local Reports
           </div>
           <p style={{ margin: 0, fontSize: '0.88rem', color: '#E2E8F0', lineHeight: 1.55 }}>
-            582 completed Metro Atlanta inspection reports across 94 cities and 20 counties, tracked from real local field records (not pooled multi-state franchise totals).
+            569 completed Metro Atlanta inspection reports across 94 cities and 20 counties, tracked from real local field records (not pooled multi-state franchise totals).
           </p>
         </div>
 

@@ -236,6 +236,7 @@ export default async function DashboardPage({ searchParams }) {
 
   return (
     <DashboardClient 
+      isAdmin={isAdmin}
       initialKeywords={allKeywords}
       inventory={inventory}
       citationsData={citationsData}

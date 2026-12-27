@@ -10,7 +10,7 @@ Framework: **Todd Anderson 7-Step Chameleonic Benchmarking** + **Be-Picked 5-Pil
 | Metric | Foresight Home Inspections | Metro Atlanta Competitor Field | Strategic Advantage |
 | :--- | :--- | :--- | :--- |
 | **Chameleonic Composite Score** | **100 / 100** | **19 / 100 avg** | **+81 pt Structural Lead** |
-| **Upfront Starting Price Transparency** | **Yes** (Homes From `$345`, Condos From `$295`, Pre-Drywall From `$275`, New Construction From `$400`) | **5 / 16** show any prices | Eliminates 3:00 AM buyer friction |
+| **Upfront Starting Price Transparency** | **Yes** (Homes From `$345`, Condos From `$295`, Pre-Drywall From `$275`, New Construction From `$345`) | **5 / 16** show any prices | Eliminates 3:00 AM buyer friction |
 | **2 Certified Inspectors on Every Home** | **100% Standard** (Led by CMI `#MICB-1082`) | **0 / 16** | Double verification, zero solo fatigue |
 | **Free Thermal + Free 4K Drone Roof** | **Included at `$0` Extra Charge** | Upsold or excluded at most rivals | Immediate `$250–$350` client value gap |
 | **Warranty & Guarantee Protection** | **`$35,000` Combined (`$0` Deductible)** | `$0` (disclaimed) to `$10,000` cap | **3.5x** corporate franchise protection |
@@ -23,7 +23,7 @@ Framework: **Todd Anderson 7-Step Chameleonic Benchmarking** + **Be-Picked 5-Pil
 
 | Company | Domain | Score | Upfront Pricing | 2-Inspector Team | Thermal & Drone | Warranty Ceiling | Rich Schema |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Foresight Home Inspections, LLC** | `fhinspectionsatl.com` | **100 / 100** | Yes (From $345 / $295 / $275 / $400) | **Yes (Every Home)** | **Free Thermal + 4K Drone** | **$35,000 ($0 Ded.)** | **Product + FAQ + Person + MCP** |
+| **Foresight Home Inspections, LLC** | `fhinspectionsatl.com` | **100 / 100** | Yes (From $345 / $295 / $275 / $345) | **Yes (Every Home)** | **Free Thermal + 4K Aerial** | **$35,000 ($0 Ded.)** | **Product + FAQ + Person + MCP** |
 | Ally Property Inspections | `allypropertyinspections.com` | 58 / 100 | Yes ($350, $215) | No (Solo) | Thermal Only | Limited / Unspecified | FAQ |
 | Atlanta Premier Home Inspections | `atlantapremierhomeinspections.com` | 48 / 100 | Yes ($150, $200) | No (Solo) | Thermal Only | Limited / Unspecified | FAQ |
 | Residential Inspector of America (RIA) | `atlanta.residentialinspector.com` | 45 / 100 | Yes ($20) | No (Solo) | Both Mentioned | Limited / Unspecified | Basic / None |

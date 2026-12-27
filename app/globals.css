@@ -165,15 +165,18 @@ a:hover {
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 1.75rem;
+  gap: 1.25rem;
   align-items: center;
 }
 
 .nav-links a {
   color: var(--color-slate-dark);
   font-weight: 600;
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .nav-links a:hover {
@@ -958,23 +961,26 @@ main > section.hp-intent-sec {
     height: 100vh;
     background: var(--color-white);
     flex-direction: column;
-    padding: 6rem 2rem 2rem;
+    padding: 5.25rem 2rem 6rem;
     gap: 0;
     box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
-    z-index: 1000;
+    z-index: 1002;
     overflow-y: auto;
   }
 
   .nav-links.nav-open { display: flex; }
 
   .nav-links li {
-    padding: 1rem 0;
+    padding: 0.25rem 0;
     border-bottom: 1px solid var(--color-gray-mid);
     list-style: none;
   }
 
   .nav-links a {
-    font-size: 1.2rem !important;
+    font-size: 1.15rem !important;
+    display: flex;
+    align-items: center;
+    min-height: 44px;
   }
 
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
@@ -2160,6 +2166,33 @@ main > section.hp-intent-sec {
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.75);
+}
+
+.vid-stage-frame.is-portrait {
+  aspect-ratio: 9 / 16;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+@media (min-width: 921px) {
+  .vid-stage-col:has(.vid-stage-frame.is-portrait) {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 1.15rem;
+    align-items: stretch;
+  }
+  .vid-stage-frame.is-portrait {
+    max-width: 280px;
+    height: 100%;
+    margin: 0;
+  }
+  .vid-stage-col:has(.vid-stage-frame.is-portrait) .vid-portrait-poster-wrap {
+    width: 100%;
+    height: 100%;
+    left: 0;
+    transform: none;
+    aspect-ratio: auto;
+  }
 }
 
 .vid-stage-blur-bg {

@@ -622,7 +622,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                 color: 'var(--color-gray-dark)', 
                 lineHeight: 1.45 
               }}>
-                • <strong>Property Complexity Fees:</strong> We add <strong>$75</strong> for an unfinished crawlspace and <strong>$75</strong> for an unfinished or partially finished basement.
+                • <strong>Property Complexity Fees:</strong> We add <strong>$75</strong> for an unfinished crawlspace, <strong>$75</strong> for an unfinished or partially finished basement, and <strong>$75</strong> for a home 50+ years old.
               </div>
             )}
 
@@ -814,10 +814,11 @@ export default function QuoteClient({ showValueComparison = true }) {
                   </p>
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.75rem' }}>
                     <div>
-                      <label style={{ fontSize: '0.75rem', fontWeight: 700, display: 'block', marginBottom: '4px', color: 'var(--color-dark)' }}>
+                      <label htmlFor="realtor-grec-license" style={{ fontSize: '0.75rem', fontWeight: 700, display: 'block', marginBottom: '4px', color: 'var(--color-dark)' }}>
                         GREC License # (Required)
                       </label>
                       <input 
+                        id="realtor-grec-license"
                         type="text" 
                         placeholder="e.g. 412093 (5-7 digits)" 
                         value={realtorLicense} 
@@ -831,10 +832,11 @@ export default function QuoteClient({ showValueComparison = true }) {
                       />
                     </div>
                     <div>
-                      <label style={{ fontSize: '0.75rem', fontWeight: 700, display: 'block', marginBottom: '4px', color: 'var(--color-dark)' }}>
+                      <label htmlFor="realtor-brokerage-firm" style={{ fontSize: '0.75rem', fontWeight: 700, display: 'block', marginBottom: '4px', color: 'var(--color-dark)' }}>
                         Active Brokerage / Firm (Required)
                       </label>
                       <input 
+                        id="realtor-brokerage-firm"
                         type="text" 
                         placeholder="e.g. Keller Williams Atlanta / Compass" 
                         value={realtorBrokerage} 
@@ -1144,7 +1146,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                           data-call-source="quote_concierge"
                           onClick={() => {
                             if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-                              window.gtag('event', 'phone_call_click', { event_category: 'quote_concierge', value: typeof total === 'number' ? total : 345 });
+                              window.gtag('event', 'phone_call_click', { event_category: 'quote_concierge', value: typeof total === 'number' ? total : 345, ...toGa4AttributionParams(campaign) });
                             }
                           }}
                           style={{
@@ -1161,7 +1163,7 @@ export default function QuoteClient({ showValueComparison = true }) {
                           href={`sms:+16784802110?body=${encodeURIComponent(`Hi Christopher, I calculated a Foresight inspection estimate (${isCustom ? total : '$' + total}) on fhinspectionsatl.com/quote and would like to check availability.`)}`}
                           onClick={() => {
                             if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
-                              window.gtag('event', 'sms_quote_click', { event_category: 'quote_concierge', value: typeof total === 'number' ? total : 345 });
+                              window.gtag('event', 'sms_quote_click', { event_category: 'quote_concierge', value: typeof total === 'number' ? total : 345, ...toGa4AttributionParams(campaign) });
                             }
                           }}
                           style={{
@@ -1304,8 +1306,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                       </div>
 
                       <div>
-                        <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Your Full Name (Required)</label>
+                        <label htmlFor="lead-full-name" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Your Full Name (Required)</label>
                         <input 
+                          id="lead-full-name"
                           type="text" 
                           placeholder="e.g. Alex Morgan" 
                           required 
@@ -1317,8 +1320,9 @@ export default function QuoteClient({ showValueComparison = true }) {
 
                       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem' }}>
                         <div>
-                          <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Phone Number (Required)</label>
+                          <label htmlFor="lead-phone" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Phone Number (Required)</label>
                           <input 
+                            id="lead-phone"
                             type="tel" 
                             placeholder="(678) 000-0000" 
                             required 
@@ -1328,8 +1332,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                           />
                         </div>
                         <div>
-                          <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Email Address (Required)</label>
+                          <label htmlFor="lead-email" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Email Address (Required)</label>
                           <input 
+                            id="lead-email"
                             type="email" 
                             placeholder="alex@example.com" 
                             required 
@@ -1341,8 +1346,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                       </div>
 
                       <div>
-                        <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Property Address / City (Required)</label>
+                        <label htmlFor="lead-property-address" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Property Address / City (Required)</label>
                         <input 
+                          id="lead-property-address"
                           type="text" 
                           placeholder="e.g. 123 Peachtree St, Atlanta, GA" 
                           required 
@@ -1353,8 +1359,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                       </div>
 
                       <div>
-                        <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Referring Real Estate Agent &amp; Brokerage (Optional)</label>
+                        <label htmlFor="lead-referring-agent" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Referring Real Estate Agent &amp; Brokerage (Optional)</label>
                         <input 
+                          id="lead-referring-agent"
                           type="text" 
                           placeholder="e.g. Austin Landers - Dorsey Alston (GREC #412093)" 
                           value={leadRealtor} 
@@ -1367,8 +1374,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                       </div>
 
                       <div>
-                        <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Preferred Inspection Date &amp; Window</label>
+                        <label htmlFor="lead-preferred-date" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Preferred Inspection Date &amp; Window</label>
                         <input 
+                          id="lead-preferred-date"
                           type="text" 
                           placeholder="e.g. Tomorrow morning (9-10 AM) or Thursday afternoon" 
                           value={leadPreferredDate} 
@@ -1378,8 +1386,9 @@ export default function QuoteClient({ showValueComparison = true }) {
                       </div>
 
                       <div>
-                        <label style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Special Instructions / Lockbox / Questions (Optional)</label>
+                        <label htmlFor="lead-notes" style={{ fontSize: '0.75rem', color: 'var(--color-gray-mid)', display: 'block', marginBottom: '2px' }}>Special Instructions / Lockbox / Questions (Optional)</label>
                         <textarea 
+                          id="lead-notes"
                           rows="2"
                           placeholder="Any gate codes, SUPRA key access details, or questions... (Zillow / Redfin / MLS links welcome)" 
                           value={leadNotes} 

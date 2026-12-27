@@ -736,7 +736,7 @@ export default function Services() {
             <div className="card card-premium" style={{ background: 'var(--color-gray-light)', display: 'flex', gap: '1.5rem', alignItems: 'center', borderTop: '4px solid var(--color-red)' }}>
               <div style={{ position: 'relative', width: '90px', height: '90px', flexShrink: 0, overflow: 'hidden', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)' }}>
                 <Image
-                  src="/images/drone-remote.webp"
+                  src="/images/drone-2.webp"
                   alt="Christopher Boykin and a second certified inspector using an aerial roof controller in Metro Atlanta, GA"
                   fill
                   sizes="90px"

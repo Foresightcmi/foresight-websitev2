@@ -9,8 +9,9 @@
   - Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345.
   - Condos & Townhomes: From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft).
   - Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 ($275 up to 2,500 sq ft; $300 for 2,501+ sq ft).
-  - Final New Construction Inspection: From $400 ($200 Repair Re-Inspections).
-  - Auxiliary & Commercial Add-Ons: Strictly Call for Quote or Call (678) 480-2110 for Quote. That includes sewer scope, radon, pool and spa, Termite/WDO, mold lab testing, STR compliance, unincorporated DeKalb low-flow certificates, commercial PCA, and repair cost estimates.
+  - Final New Construction Inspection: From $345 ($150 Repair Re-Inspections).
+  - In-House Fixed Add-Ons: Mold & Air Quality Lab Testing $295 bundled / $395 standalone (+$75/extra sample); DeKalb Low-Flow Certificate $75 bundled / $125 standalone (unincorporated DeKalb only); Itemized Contractor Repair Cost Estimate $85 bundled / $125 standalone. Radon starts From $175 (Call to Confirm Distance); Detached Building starts From $150 (Call to Confirm Scope).
+  - Partner & Variable Services: Strictly Call for Quote or Call (678) 480-2110 for Quote. That includes sewer scope, pool and spa, Termite/WDO, STR compliance, and commercial PCA.
   - Complexity Adjustments & Realtor Discount: +$75 each for an unfinished crawlspace, unfinished basement, or 50+ yr vintage home. Verified Licensed Georgia Realtors receive a -$25 courtesy discount with an active GREC License #. No non-Realtor discounts apply.
   - Services Not Offered: We don't perform ADA assessments, EIFS, synthetic stucco, or hard-coat stucco inspections.
 

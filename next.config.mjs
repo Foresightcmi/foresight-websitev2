@@ -175,7 +175,7 @@ const nextConfig = {
           },
           {
             key: 'Vary',
-            value: 'Accept',
+            value: 'Accept, rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch',
           },
           {
             key: 'Content-Security-Policy-Report-Only',

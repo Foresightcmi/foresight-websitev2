@@ -27,7 +27,7 @@ export default function TrueValueComparison() {
                 <tr className="tvc-thead-row">
                   <th className="tvc-th">Inspection Deliverable</th>
                   <th className="tvc-th-solo">Standard Solo Inspector ($320)</th>
-                  <th className="tvc-th-fh">Foresight Two-Inspector Team ($345)</th>
+                  <th className="tvc-th-fh">Foresight Two-Inspector Team (From $345)</th>
                 </tr>
               </thead>
               <tbody>

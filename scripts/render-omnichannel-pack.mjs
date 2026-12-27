@@ -4,15 +4,15 @@
  * Foresight Home Inspections, LLC (https://www.fhinspectionsatl.com)
  *
  * Renders 100% Brand-Locked Tri-Logo Assets into public/social/omnichannel-pack/:
- *   1. gbp-store-264545-card.png         (1200x900 4:3 GBP Update Card — CMI 122px > CPI 112px)
- *   2. slide_1.png .. slide_5.png        (1080x1350 4:5 Carousel Slides — CMI 115px > CPI 106px header; 90px > 82px Slide 5 dock)
+ *   1. gbp-store-264545-card.png         (1200x900 4:3 GBP Update Card — CMI 120px = CPI 120px)
+ *   2. slide_1.png .. slide_5.png        (1080x1350 4:5 Carousel Slides — CMI 112px = CPI 112px header; 88px = 88px Slide 5 dock)
  *   3. linkedin_carousel_deck.pdf        (5-Page 1080x1350 LinkedIn Document Carousel PDF)
  *   4. reel-3am-homebuyer-red-flags-30s.mp4 (1080x1920 9:16 30s Vertical Reel scored with foresight-anthem-30s-hook.mp3)
  *   5. pack-manifest.json                (Structured metadata + ready-to-paste captions for /studio)
  *
  * Strictly enforces AGENTS.md §1 & §6:
  *   - Logopng.png unmodified (filter: none) on #FFFFFF header pill/bar
- *   - Optical CMI > CPI sizing across every surface
+ *   - Optical CMI = CPI (1:1 parity) sizing across every surface
  *   - Unclipped 1.67:1 Christopher_Boykin.jpg portrait
  *   - Zero asterisks (*), zero banned tokens, From $345 / From $295 / From $275 / From $345 + Call for Quote
  */
@@ -109,7 +109,7 @@ function baseCss() {
 }
 
 function buildGbpCardHtml() {
-  // 1200 x 900 (4:3 GBP Card: CMI 122px vs CPI 112px)
+  // 1200 x 900 (4:3 GBP Card: CMI 120px = CPI 120px)
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
     ${baseCss()}
     .canvas { width: 1200px; height: 900px; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(145deg, #0B132B 0%, #131F3E 60%, #091024 100%); }
@@ -129,14 +129,14 @@ function buildGbpCardHtml() {
       <div class="tri-header">
         <img class="brand-logo" src="${IMG.logo}" alt="Foresight Home Inspections" style="height: 88px; filter: none;" />
         <div class="tri-badges">
-          <img src="${IMG.cmi}" alt="CMI MICB-1082" style="height: 122px; width: auto; object-fit: contain;" />
-          <img src="${IMG.cpi}" alt="InterNACHI CPI" style="height: 112px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cmi}" alt="CMI MICB-1082" style="height: 120px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cpi}" alt="InterNACHI CPI" style="height: 120px; width: auto; object-fit: contain;" />
         </div>
       </div>
       <div class="body-grid">
         <div>
           <span class="pill">4.8 Stars • 53 Verified Google Reviews • 20 Metro Counties</span>
-          <h1>2 Certified Inspectors on Every Home + <span class="gold">$0 Free Thermal &amp; 4K Drone</span></h1>
+          <h1>2 Certified Inspectors on Every Home + <span class="gold">$0 Free Thermal &amp; 4K Aerial</span></h1>
           <ul class="checks">
             <li><span class="dot"></span>Dedicated Structural + Mechanical Parallel Focus (Zero Solo Fatigue)</li>
             <li><span class="dot"></span>Same-Day Interactive Report + 1-Click Repair Request Builder</li>
@@ -216,9 +216,9 @@ const CAROUSEL_SLIDES = [
     title: 'Why Solo Walkthroughs Miss <span class="gold">$1,500–$9,000+</span> in Defects',
     subtitle: 'County code officials spend 10–15 minutes checking minimums. Foresight sends Two Certified Inspectors on every property:',
     photo: IMG.drone,
-    photoCaption: '4K Aerial Drone Roof Valley & Flashing Scan — Included Free on Full Inspections',
+    photoCaption: '4K Aerial Roof Valley & Flashing Scan — Included Free on Full Inspections',
     bullets: [
-      'Free Calibrated Infrared Thermal Imaging + Free 4K Drone Roof Photography.',
+      'Free Calibrated Infrared Thermal Imaging + Free 4K Aerial Roof Photography.',
       'Same-Day Interactive Digital Report + 1-Click Digital Repair Request Builder.',
       '$35,000 Combined Protection ($10,000 Elite Master Warranty $0 Deductible + $25,000 Honor Guarantee).'
     ]
@@ -226,7 +226,7 @@ const CAROUSEL_SLIDES = [
 ];
 
 function buildCarouselSlideHtml(slideIdx) {
-  // 1080 x 1350 (4:5 Carousel: CMI 115px > CPI 106px header; Slide 5 dock 90px > 82px)
+  // 1080 x 1350 (4:5 Carousel: CMI 112px = CPI 112px header; Slide 5 dock 88px = 88px)
   if (slideIdx < 4) {
     const s = CAROUSEL_SLIDES[slideIdx];
     return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
@@ -298,8 +298,8 @@ function buildCarouselSlideHtml(slideIdx) {
       <div class="tri-header">
         <img class="brand-logo" src="${IMG.logo}" alt="Foresight Home Inspections" style="height: 82px; filter: none;" />
         <div class="tri-badges">
-          <img src="${IMG.cmi}" alt="CMI MICB-1082" style="height: 115px; width: auto; object-fit: contain;" />
-          <img src="${IMG.cpi}" alt="InterNACHI CPI" style="height: 106px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cmi}" alt="CMI MICB-1082" style="height: 112px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cpi}" alt="InterNACHI CPI" style="height: 112px; width: auto; object-fit: contain;" />
         </div>
       </div>
       <div class="main">
@@ -333,8 +333,8 @@ function buildCarouselSlideHtml(slideIdx) {
             <div style="font-size: 21.5px; font-weight: 800; color: #F8FAFC; margin-top: 4px; white-space: nowrap;">Instant Quote: fhinspectionsatl.com/quote • (678) 480-2110</div>
           </div>
           <div class="dock">
-            <img src="${IMG.cmi}" alt="CMI" style="height: 90px; width: auto; object-fit: contain;" />
-            <img src="${IMG.cpi}" alt="CPI" style="height: 82px; width: auto; object-fit: contain;" />
+            <img src="${IMG.cmi}" alt="CMI" style="height: 88px; width: auto; object-fit: contain;" />
+            <img src="${IMG.cpi}" alt="CPI" style="height: 88px; width: auto; object-fit: contain;" />
           </div>
         </div>
       </div>
@@ -388,10 +388,10 @@ function buildVerticalReelFrameHtml(idx) {
     },
     {
       pill: '6 Free Inclusions ($0 Extra Charge)',
-      h1: 'Free Thermal + Free 4K Drone + <span class="gold">$35,000 Protection</span>',
+      h1: 'Free Thermal + Free 4K Aerial + <span class="gold">$35,000 Protection</span>',
       sub: '$10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee + Same-Day Interactive Report.',
       img: IMG.drone,
-      cap: '4K Aerial Drone Roof Valley & Flashing Photography Included Standard'
+      cap: '4K Aerial Roof Valley & Flashing Photography Included Standard'
     },
     {
       pill: 'Transparent Upfront Starting Rates',
@@ -418,8 +418,8 @@ function buildVerticalReelFrameHtml(idx) {
       <div class="tri-header" style="padding: 24px 42px;">
         <img class="brand-logo" src="${IMG.logo}" alt="Foresight" style="height: 86px; filter: none;" />
         <div class="tri-badges">
-          <img src="${IMG.cmi}" alt="CMI" style="height: 115px; width: auto; object-fit: contain;" />
-          <img src="${IMG.cpi}" alt="CPI" style="height: 106px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cmi}" alt="CMI" style="height: 112px; width: auto; object-fit: contain;" />
+          <img src="${IMG.cpi}" alt="CPI" style="height: 112px; width: auto; object-fit: contain;" />
         </div>
       </div>
       <div class="body">

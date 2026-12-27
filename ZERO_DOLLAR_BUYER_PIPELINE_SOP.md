@@ -11,7 +11,7 @@ Owner Mandate: $0.00 out-of-pocket marketing spend. Zero Google Ads, zero paid l
 - Direct Phone: (678) 480-2110
 - Direct Email: inspect@foresightcmi.com
 - Verified Google Rating: 4.8 out of 5 across 53 verified reviews
-- Direct Google CID: https://maps.google.com/?cid=10862078652033010531
+- Direct Google CID: https://maps.google.com/?cid=7877073596469852578
 - Direct Google Review Link: https://g.page/r/CaK5MZOz_FBtEBM/review
 - Review Landing Page: https://www.fhinspectionsatl.com/review
 - Sunday Hours: By Appointment Only
@@ -30,21 +30,21 @@ Store code 264545 captures high-intent Metro Atlanta buyers without enabling Goo
    - Appointment URL: https://www.fhinspectionsatl.com/list-of-3 (captures buyers comparing 3 Realtor-recommended names and routes straight into instant quote or direct online booking)
    - Instant Quote URL (Products / Services CTAs): https://www.fhinspectionsatl.com/quote
 3. GBP Services & Products Sync (Locked Rates — Update Zero Legacy Figures):
-   - Standard Single-Family Home Inspection: From $345 (includes two Certified Inspectors in parallel, calibrated infrared thermal sweep, 4K aerial roof drone scan, same-day interactive digital report, and $35,000 combined zero-deductible protection)
+   - Standard Single-Family Home Inspection: From $345 (includes two Certified Inspectors in parallel, calibrated infrared thermal sweep, 4K aerial roof scan, same-day interactive digital report, and $35,000 combined zero-deductible protection)
    - Condos & Townhomes Inspection: From $295
    - Pre-Listing Seller Inspection: From $345
    - 11-Month Builder Warranty Inspection: From $345
    - Phase 1 Pre-Drywall Inspection: From $275
-   - Final New Construction Inspection: From $400
-   - Repair Re-Inspection: $200
+   - Final New Construction Inspection: From $345
+   - Repair Re-Inspection: $150
    - Property Complexity Surcharges: +$75 Unfinished Crawlspace, +$75 Unfinished Basement, +$75 Homes 50+ Years Old
    - Specialty Testing & Certificates (Sewer Scope, Radon, Termite/WDO, Mold/IAQ, Pool & Spa, Short-Term Rental, Unincorporated DeKalb County Low-Flow Plumbing Certificate): Display strictly as Call (678) 480-2110 for Quote
    - Verified Realtor Courtesy: -$25 strictly for Verified Licensed Georgia Realtors (Active GREC License # required)
 4. Weekly Free GBP Update Posts (Monday Morning Cadence):
-   - Publish 1 GBP Update post weekly highlighting zero-upcharge thermal + 4K aerial roof drone inspection coverage, the two-inspector CMI parallel method, and the 60-second buyer scorecard at https://www.fhinspectionsatl.com/list-of-3 with CTA button set to Book -> https://www.fhinspectionsatl.com/quote.
+   - Publish 1 GBP Update post weekly highlighting zero-upcharge thermal + 4K aerial roof inspection coverage, the two-inspector CMI parallel method, and the 60-second buyer scorecard at https://www.fhinspectionsatl.com/list-of-3 with CTA button set to Book -> https://www.fhinspectionsatl.com/quote.
    - Alternate weekly topics across Georgia 5-to-10 day Due Diligence repair negotiation protection ($1,250-$14,200+ typical credits), 11-Month Builder Warranty expiration checks, and Fulton / DeKalb / Gwinnett / Cobb / Cherokee / Forsyth coverage.
 5. Free GBP Q&A Seeding & Review Velocity Loop:
-   - Seed buyer questions covering two-inspector staffing, included calibrated thermal and 4K roof drone imaging, $35,000 zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), active SUPRA eKEY access, and Sunday By Appointment Only availability.
+   - Seed buyer questions covering two-inspector staffing, included calibrated thermal and 4K aerial roof imaging, $35,000 zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), active SUPRA eKEY access, and Sunday By Appointment Only availability.
    - After every delivered inspection report, route happy buyers to https://www.fhinspectionsatl.com/review or https://g.page/r/CaK5MZOz_FBtEBM/review and reply within 24 hours to grow past the verified 4.8 / 53 review baseline without purchasing paid review tools.
 
 ## 3. Channel 2 — Free Organic SERP & AI Search Capture (/list-of-3 + /compare)
@@ -53,7 +53,7 @@ Every buyer handed three names by an agent searches Google, Google Maps, or an A
 
 1. Dedicated Buyer Scorecard Landing Page (/list-of-3 via app/list-of-3/page.js):
    - Direct BLUF top-30% summary plus a 60-second 3-column comparison scorecard contrasting Foresight Two-Inspector CMI Team against Solo Inspector on the List and Regional Multi-Inspector Franchise.
-   - Highlights verified differentiators: 2 Certified Inspectors working in parallel with dedicated structural and mechanical focus, Christopher Boykin CMI #MICB-1082 / InterNACHI #NACHI18051119, 4.8 out of 5 across 53 verified reviews, calibrated infrared thermal and 4K aerial roof drone coverage at $0 upcharge, $35,000 combined zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), same-day interactive digital report protecting $1,250-$14,200+ in typical Georgia repair credits, and active SUPRA eKEY access.
+   - Highlights verified differentiators: 2 Certified Inspectors working in parallel with dedicated structural and mechanical focus, Christopher Boykin CMI #MICB-1082 / InterNACHI #NACHI18051119, 4.8 out of 5 across 53 verified reviews, calibrated infrared thermal and 4K aerial roof coverage at $0 upcharge, $35,000 combined zero-deductible protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee), same-day interactive digital report protecting $1,250-$14,200+ in typical Georgia repair credits, and active SUPRA eKEY access.
    - Prompts buyers with 5 high-signal verification questions to ask the other 2 names on their list before booking, backed by locked data/truth.json pricing and GooglePreferredSource markup.
    - Embeds FAQPage and Service JSON-LD using @type UnitPriceSpecification (price 345.00 USD) while keeping the business street address strictly inside JSON-LD rather than visible HTML.
 2. Programmatic SEO Comparison Page & Hub Callout (/compare/realtor-list-of-3-inspector-comparison):

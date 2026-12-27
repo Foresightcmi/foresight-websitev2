@@ -1,7 +1,7 @@
 /**
  * GSC City Injector — natural, deduplicated striking-distance enrichment for city hubs.
  * Replaces the legacy "Certified <strong>exact phrase</strong> and full residential..." bullets.
- * Rules: one sentence per city per service intent, max 2 managed sentences per city,
+ * Rules: one sentence per city per service intent, max 3 managed sentences per city,
  * correct per-service pricing (data/truth.json), never touch Meta Title / Description.
  */
 
@@ -12,8 +12,8 @@ export const MAX_MANAGED_PER_CITY = 3;
 // Order matters: first match wins.
 export const INTENTS = [
   { id: 'sewer', re: /sewer|lateral|camera/, label: 'sewer scope inspection', price: '(Call (678) 480-2110 for Quote)', path: '/services/sewer-scope-inspection' },
-  { id: 'radon', re: /radon/, label: 'radon testing', price: '(Call (678) 480-2110 for Quote)', path: '/services/radon-testing' },
-  { id: 'mold', re: /mold|air quality|iaq/, label: 'mold and air quality testing', price: '(Call (678) 480-2110 for Quote)', path: '/services/mold-testing' },
+  { id: 'radon', re: /radon/, label: 'radon testing', price: '(From $175, call to confirm distance)', path: '/services/radon-testing' },
+  { id: 'mold', re: /mold|air quality|iaq/, label: 'mold and air quality testing', price: '($295 bundled / $395 standalone)', path: '/services/mold-testing' },
   { id: 'termite', re: /termite|wdo|wood destroying/, label: 'termite and WDO inspection', price: '(Call (678) 480-2110 for Quote)', path: '/services/termite-inspection' },
   { id: 'pool', re: /pool|spa/, label: 'pool and spa inspection', price: '(Call (678) 480-2110 for Quote)', path: '/services/pool-inspection' },
   { id: 'warranty', re: /11 month|11-month|warranty/, label: '11-month builder warranty inspection', price: 'from $345', path: '/services/11-month-warranty-inspection' },

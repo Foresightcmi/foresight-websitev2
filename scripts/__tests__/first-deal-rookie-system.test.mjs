@@ -144,7 +144,7 @@ test('7. omni-video-publisher wires 4-item new_realtor_first_deal_track.json whi
     const raw = JSON.stringify(item);
     assert.ok(!raw.includes('*'), `${item.id}: contains *`);
     assert.ok(!/\b(flir|homegauge|rsmeans|f404|f201|crl|gar)\b/i.test(raw), `${item.id}: contains banned term`);
-    assert.ok(item.reel_script.trim().endsWith('Hindsight can be expensive ... Call Foresight!'), `${item.id}: missing closing signature`);
+    assert.ok(item.reel_script.trim().endsWith('Hindsight is expensive... call Foresight!'), `${item.id}: missing closing signature`);
     for (const idx of [0, 1, 3, 4]) {
       assert.ok(item.carousel_slides[idx].toLowerCase().includes('fhinspectionsatl.com'), `${item.id}: slide ${idx + 1} missing domain`);
     }

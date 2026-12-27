@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 const NAV_ITEMS = [
+  { href: '/videos', label: 'Videos' },
   { href: '/services', label: 'Services' },
   { href: '/quote', label: 'Pricing' },
   { href: '/service-areas', label: 'Service Areas' },

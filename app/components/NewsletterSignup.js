@@ -95,7 +95,7 @@ export default function NewsletterSignup() {
                   gap: '0.4rem'
                 }}
               >
-                Calculate Instant Online Quote ($345+) &rarr;
+                Calculate Instant Online Quote (From $345) &rarr;
               </a>
             </div>
           </div>

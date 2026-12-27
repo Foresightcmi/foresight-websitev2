@@ -9,7 +9,7 @@ import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryC
 import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
 import { buildCityHousingProfile, buildCityGuideFaqs } from '../../../lib/pseoLocalSynthesis';
 import { buildSocialMeta } from '../../../lib/pseoMetadata';
-import { shouldIndexCityGuide, shouldIndexServiceCity } from '../../../lib/pseoIndexPolicy';
+import { shouldIndexCityGuide, shouldIndexServiceCity, shouldIndexNeighborhood } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -599,10 +599,10 @@ export default async function CityPage({ params }) {
           </h2>
           <div className="grid grid-3" style={{ gap: '0.75rem', marginBottom: '2.25rem' }}>
             {[
-              { serviceSlug: 'buyer-inspection', label: `Buyer Inspection — ${cityName} ($345+)` },
-              { serviceSlug: 'pre-listing-inspection', label: `Pre-Listing — ${cityName} ($345+)` },
+              { serviceSlug: 'buyer-inspection', label: `Buyer Inspection — ${cityName} (From $345)` },
+              { serviceSlug: 'pre-listing-inspection', label: `Pre-Listing — ${cityName} (From $345)` },
               { serviceSlug: '11-month-warranty-inspection', label: `11-Month Warranty — ${cityName}` },
-              { serviceSlug: 'pre-drywall-inspection', label: `Pre-Drywall — ${cityName} ($275+)` },
+              { serviceSlug: 'pre-drywall-inspection', label: `Pre-Drywall — ${cityName} (From $275)` },
               { serviceSlug: 'new-construction-inspection', label: `New Construction — ${cityName} (From $345)` },
               { serviceSlug: 'radon-testing', label: `Radon Testing — ${cityName}` },
               { serviceSlug: 'sewer-scope-inspection', label: `Sewer Scope — ${cityName}` },
@@ -688,14 +688,24 @@ export default async function CityPage({ params }) {
               </h2>
               <div className="grid grid-3" style={{ gap: '0.85rem' }}>
                 {localNeighborhoods.map((hood) => (
-                  <Link
-                    key={hood.slug}
-                    href={`/neighborhoods/${hood.slug}`}
-                    style={{ display: 'block', padding: '0.9rem 1rem', background: '#ffffff', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', textDecoration: 'none', color: 'var(--color-dark)' }}
-                  >
-                    <strong style={{ display: 'block', fontSize: '0.93rem', marginBottom: '0.2rem' }}>{hood.name}</strong>
-                    <span style={{ fontSize: '0.8rem', color: '#475569', display: 'block' }}>{hood.city}, GA &bull; {hood.era}</span>
-                  </Link>
+                  shouldIndexNeighborhood(hood.slug) ? (
+                    <Link
+                      key={hood.slug}
+                      href={`/neighborhoods/${hood.slug}`}
+                      style={{ display: 'block', padding: '0.9rem 1rem', background: '#ffffff', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', textDecoration: 'none', color: 'var(--color-dark)' }}
+                    >
+                      <strong style={{ display: 'block', fontSize: '0.93rem', marginBottom: '0.2rem' }}>{hood.name}</strong>
+                      <span style={{ fontSize: '0.8rem', color: '#475569', display: 'block' }}>{hood.city}, GA &bull; {hood.era}</span>
+                    </Link>
+                  ) : (
+                    <div
+                      key={hood.slug}
+                      style={{ display: 'block', padding: '0.9rem 1rem', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-md)', color: '#334155' }}
+                    >
+                      <strong style={{ display: 'block', fontSize: '0.93rem', marginBottom: '0.2rem' }}>{hood.name}</strong>
+                      <span style={{ fontSize: '0.8rem', color: '#64748b', display: 'block' }}>{hood.city}, GA &bull; {hood.era}</span>
+                    </div>
+                  )
                 ))}
               </div>
             </div>

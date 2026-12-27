@@ -139,11 +139,22 @@ export default async function BlogPost({ params }) {
     }
   ];
 
+  // Normalize FAQ list from either post.faq ([{question, answer}]) or post.faqs ([{q, a}])
+  const rawFaqs = Array.isArray(post.faq) && post.faq.length > 0
+    ? post.faq
+    : (Array.isArray(post.faqs) && post.faqs.length > 0 ? post.faqs : []);
+  const faqList = rawFaqs
+    .map((item) => ({
+      question: item?.question || item?.q || '',
+      answer: item?.answer || item?.a || '',
+    }))
+    .filter((item) => item.question && item.answer);
+
   // Add FAQPage schema if the post has FAQ data
-  if (post.faq && post.faq.length > 0) {
+  if (faqList.length > 0) {
     schemaGraph.push({
       "@type": "FAQPage",
-      "mainEntity": post.faq.map(item => ({
+      "mainEntity": faqList.map(item => ({
         "@type": "Question",
         "name": item.question,
         "acceptedAnswer": {
@@ -332,13 +343,13 @@ export default async function BlogPost({ params }) {
           />
 
           {/* Visible FAQ Section matching FAQPage JSON-LD 1:1 */}
-          {post.faq && post.faq.length > 0 && (
+          {faqList.length > 0 && (
             <section style={{ marginTop: '2.5rem', padding: '1.75rem', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-md)' }}>
               <h2 style={{ fontSize: '1.45rem', color: '#0f172a', marginBottom: '1rem' }}>
                 Frequently Asked Questions
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
-                {post.faq.map((item, idx) => (
+                {faqList.map((item, idx) => (
                   <details key={idx} open={idx === 0} style={{ border: '1px solid #e2e8f0', borderRadius: 'var(--radius-sm)', padding: '1rem 1.25rem', background: '#f8fafc' }}>
                     <summary style={{ fontWeight: 700, cursor: 'pointer', color: '#0f172a', fontSize: '1.02rem' }}>
                       {item.question}

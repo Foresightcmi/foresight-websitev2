@@ -220,7 +220,7 @@ export default function RealtorsClient() {
             <span className="badge" style={{ marginBottom: '1rem' }}>How We Support You</span>
             <h2 style={{ fontSize: '2.5rem', fontWeight: 800 }}>The Foresight Realtor Advantage</h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
-              Your reputation rides on every vendor you recommend. Our reports explain real issues calmly so you and your buyers can negotiate repairs or credits with clear facts, not alarmist guesswork.
+              Your reputation rides on every vendor you recommend. Our reports explain real issues calmly so you and your buyers can negotiate repairs or credits with clear facts, not fear-based guesswork.
             </p>
           </div>
 
@@ -471,12 +471,13 @@ export default function RealtorsClient() {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem' }}>
                 {requestMode === 'credit' && (
                   <div>
-                    <label style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
+                    <label htmlFor="gar-credit-amount" style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
                       Credit Amount ($ USD)
                     </label>
                     <div style={{ position: 'relative' }}>
                       <span style={{ position: 'absolute', left: '12px', top: '50%', transform: 'translateY(-50%)', color: '#94A3B8', fontWeight: 700 }}>$</span>
                       <input
+                        id="gar-credit-amount"
                         type="number"
                         value={creditAmount}
                         onChange={(e) => setCreditAmount(e.target.value)}
@@ -496,10 +497,11 @@ export default function RealtorsClient() {
                   </div>
                 )}
                 <div>
-                  <label style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
+                  <label htmlFor="gar-property-address" style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
                     Property Address
                   </label>
                   <input
+                    id="gar-property-address"
                     type="text"
                     value={propertyAddress}
                     onChange={(e) => setPropertyAddress(e.target.value)}
@@ -516,10 +518,11 @@ export default function RealtorsClient() {
                   />
                 </div>
                 <div>
-                  <label style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
+                  <label htmlFor="gar-buyer-name" style={{ display: 'block', color: '#E2E8F0', fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>
                     Buyer / Client Name
                   </label>
                   <input
+                    id="gar-buyer-name"
                     type="text"
                     value={buyerName}
                     onChange={(e) => setBuyerName(e.target.value)}
@@ -692,13 +695,13 @@ export default function RealtorsClient() {
           }}>
             <div style={{ maxWidth: '700px' }}>
               <span style={{ background: 'rgba(212, 175, 55, 0.2)', color: 'var(--color-gold)', fontWeight: 800, fontSize: '0.75rem', textTransform: 'uppercase', padding: '0.2rem 0.6rem', borderRadius: '4px', letterSpacing: '0.05em' }}>
-                Optional Realtor Negotiation Service &bull; Call (678) 480-2110 for Quote
+                Optional Realtor Negotiation Service &bull; $85 bundled / $125 standalone
               </span>
               <h3 style={{ color: '#FFFFFF', fontSize: '1.35rem', fontWeight: 800, margin: '0.5rem 0 0.25rem 0' }}>
-                Itemized Contractor Repair Cost Estimates &amp; Outside Report Reviews (Call (678) 480-2110 for Quote)
+                Itemized Contractor Repair Cost Estimates &amp; Outside Report Reviews ($85 bundled / $125 standalone)
               </h3>
               <p style={{ color: '#CBD5E1', fontSize: '0.92rem', margin: 0, lineHeight: 1.5 }}>
-                Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. When you need local trade numbers for a Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote)</strong> built from regional Atlanta contractor cost data. <em>We also offer a 4-hour standalone review if your client already used another inspector.</em>
+                Standard Georgia inspections note problems under InterNACHI rules without contractor pricing. When you need local trade numbers for a Georgia Repair Amendment, we offer an optional <strong>Itemized Contractor Repair Cost Estimate ($85 bundled / $125 standalone)</strong> built from regional Atlanta contractor cost data. <em>We also offer a 4-hour standalone review if your client already used another inspector.</em>
               </p>
             </div>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -1097,7 +1100,7 @@ export default function RealtorsClient() {
                 </div>
               </div>
               <button
-                onClick={() => handleCopyBadge('badge-cmi', '<a href="https://www.fhinspectionsatl.com" target="_blank" rel="noopener" title="Foresight Home Inspections - Atlanta Certified Master Inspector"><img src="https://www.fhinspectionsatl.com/images/cmi-badge.png" alt="Foresight Home Inspections - Certified Master Inspector Atlanta" width="200" height="70" /></a>')}
+                onClick={() => handleCopyBadge('badge-cmi', '<a href="https://www.fhinspectionsatl.com" target="_blank" rel="noopener" title="Foresight Home Inspections - Atlanta Certified Master Inspector"><img src="https://www.fhinspectionsatl.com/images/cmi_logo.png" alt="Foresight Home Inspections - Certified Master Inspector Atlanta" width="110" height="110" /></a>')}
                 style={{
                   background: copiedBadgeId === 'badge-cmi' ? '#22C55E' : 'var(--color-gold)',
                   color: '#0F172A',

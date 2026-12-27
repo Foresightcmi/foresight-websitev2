@@ -92,8 +92,8 @@ export default function LiveAvatar3D({
     : '#D4AF37';
 
   const isReceptionist = persona === 'receptionist' || persona === 'jordan';
-  const avatarSrc = isReceptionist ? '/images/jordan-avatar.webp' : '/images/Christopher_Boykin.webp';
-  const avatarFallbackSrc = isReceptionist ? '/images/jordan-avatar.jpg' : '/images/Christopher_Boykin.jpg';
+  const avatarSrc = '/images/Christopher_Boykin.webp';
+  const avatarFallbackSrc = '/images/Christopher_Boykin.jpg';
 
   return (
     <div
@@ -110,8 +110,8 @@ export default function LiveAvatar3D({
         userSelect: 'none',
         WebkitTapHighlightColor: 'transparent'
       }}
-      title={isListening ? 'Listening to you... Tap to pause' : isSpeaking ? `${isReceptionist ? 'Receptionist' : 'Christopher'} is speaking... Tap to interrupt` : `${isReceptionist ? 'Foresight Receptionist' : 'Christopher Boykin, CMI®'} • Tap to speak`}
-      aria-label={`Interactive Live Avatar of ${isReceptionist ? 'Foresight Virtual Receptionist' : 'Christopher Boykin, Certified Master Inspector'}`}
+      title={isListening ? 'Listening to you... Tap to pause' : isSpeaking ? `${isReceptionist ? 'Christopher' : 'Christopher'} is speaking... Tap to interrupt` : 'Christopher Boykin, CMI® • Tap to speak'}
+      aria-label="Interactive Live Avatar of Christopher Boykin, Certified Master Inspector"
       role="button"
       tabIndex={0}
       onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onClick(); } }}

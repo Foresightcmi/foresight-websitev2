@@ -9,7 +9,7 @@ import FieldVisualProofStrip from '../../../components/FieldVisualProofStrip';
 import PractitionerProofCard from '../../../components/PractitionerProofCard';
 import { buildServiceCitySeoMeta, buildServiceCityOfferSchema, buildSocialMeta } from '../../../../lib/pseoMetadata';
 import { buildServiceCitySynthesis } from '../../../../lib/pseoLocalSynthesis';
-import { shouldIndexServiceCity } from '../../../../lib/pseoIndexPolicy';
+import { shouldIndexServiceCity, shouldIndexNeighborhood } from '../../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 
@@ -742,9 +742,9 @@ const SERVICE_SOCIAL_IMAGES = {
   'sewer-scope-inspection': '/images/sewer-scope.png',
   'pool-spa-inspection': '/images/pool-inspecting.png',
   'pool-inspection': '/images/pool-inspecting.png',
-  'thermal-imaging': '/images/thermal-1.png',
-  'mold-testing': '/images/thermal-1.png',
-  'mold-inspection': '/images/thermal-1.png',
+  'thermal-imaging': '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
+  'mold-testing': '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
+  'mold-inspection': '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp',
   'termite-inspection': '/images/crawlspace.png',
   'termite-wdo-inspection': '/images/crawlspace.png',
   '11-month-warranty-inspection': '/images/luxury-home.jpg',
@@ -861,8 +861,10 @@ export default async function ServiceCityPage({ params }) {
   const processedFaqs = [...baseFaqs, ...(deepSection?.faqs || [])];
 
   const svcIdx = Math.max(0, services.findIndex(s => s.slug === normalizedService));
-  const otherServices = services.filter(s => s.slug !== normalizedService);
-  const rotatedServices = [...otherServices.slice(svcIdx % otherServices.length), ...otherServices.slice(0, svcIdx % otherServices.length)];
+  const otherServices = services.filter(s => s.slug !== normalizedService && shouldIndexServiceCity(s.slug, resolvedParams.city));
+  const rotatedServices = otherServices.length
+    ? [...otherServices.slice(svcIdx % otherServices.length), ...otherServices.slice(0, svcIdx % otherServices.length)]
+    : [];
   const buyerSvc = otherServices.find(s => s.slug === 'buyer-inspection');
   const relatedCityServices = [
     ...(buyerSvc ? [buyerSvc] : []),
@@ -873,9 +875,9 @@ export default async function ServiceCityPage({ params }) {
     'sewer-scope-inspection': `${SITE_URL}/images/sewer-scope.png`,
     'pool-spa-inspection': `${SITE_URL}/images/pool-inspecting.png`,
     'pool-inspection': `${SITE_URL}/images/pool-inspecting.png`,
-    'thermal-imaging': `${SITE_URL}/images/thermal-1.png`,
-    'mold-testing': `${SITE_URL}/images/thermal-1.png`,
-    'mold-inspection': `${SITE_URL}/images/thermal-1.png`,
+    'thermal-imaging': `${SITE_URL}/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp`,
+    'mold-testing': `${SITE_URL}/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp`,
+    'mold-inspection': `${SITE_URL}/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp`,
     'termite-inspection': `${SITE_URL}/images/crawlspace.png`,
     'termite-wdo-inspection': `${SITE_URL}/images/crawlspace.png`,
     '11-month-warranty-inspection': `${SITE_URL}/images/luxury-home.jpg`,
@@ -984,8 +986,11 @@ export default async function ServiceCityPage({ params }) {
     ]
   };
 
-  // Select nearby cities for footer cross-linking (rotated per city so county peers vary order)
-  const countySiblings = cities.filter(c => toSlug(c['City Name']) !== resolvedParams.city && c.County === county);
+  // Select nearby indexable cities for footer cross-linking (rotated per city so county peers vary order)
+  const countySiblings = cities.filter(c => {
+    const cs = toSlug(c['City Name']);
+    return cs !== resolvedParams.city && c.County === county && shouldIndexServiceCity(normalizedService, cs);
+  });
   const cityRotIdx = cities.findIndex(c => toSlug(c['City Name']) === resolvedParams.city);
   const rotOff = countySiblings.length ? Math.max(0, cityRotIdx) % countySiblings.length : 0;
   const nearbyCities = [...countySiblings.slice(rotOff), ...countySiblings.slice(0, rotOff)].slice(0, 8);
@@ -1369,9 +1374,15 @@ export default async function ServiceCityPage({ params }) {
                 {cityName} Risk Guide &rarr;
               </Link>
               {profile?.exactNeighborhoods?.map((n) => (
-                <Link key={n.slug} href={`/neighborhoods/${n.slug}`} style={{ fontSize: '0.84rem', background: '#f1f5f9', color: '#0f172a', padding: '0.25rem 0.65rem', borderRadius: '999px', textDecoration: 'none', border: '1px solid #cbd5e1' }}>
-                  {n.name}
-                </Link>
+                shouldIndexNeighborhood(n.slug) ? (
+                  <Link key={n.slug} href={`/neighborhoods/${n.slug}`} style={{ fontSize: '0.84rem', background: '#f1f5f9', color: '#0f172a', padding: '0.25rem 0.65rem', borderRadius: '999px', textDecoration: 'none', border: '1px solid #cbd5e1' }}>
+                    {n.name}
+                  </Link>
+                ) : (
+                  <span key={n.slug} style={{ fontSize: '0.84rem', background: '#f8fafc', color: '#475569', padding: '0.25rem 0.65rem', borderRadius: '999px', border: '1px solid #e2e8f0' }}>
+                    {n.name}
+                  </span>
+                )
               ))}
             </div>
           </div>
@@ -1478,7 +1489,7 @@ export default async function ServiceCityPage({ params }) {
               </Link>
               {relatedCityServices.map(s => (
                 <Link key={s.slug} href={`/services/${s.slug}/${resolvedParams.city}`} className="btn btn-outline" style={{ fontSize: '0.85rem', background: 'white' }}>
-                  {s.slug === 'buyer-inspection' ? `Buyer Inspection ${cityName} ($345+)` : `${s.name} — ${cityName}`}
+                  {s.slug === 'buyer-inspection' ? `Buyer Inspection ${cityName} (From $345)` : `${s.name} — ${cityName}`}
                 </Link>
               ))}
               {serviceData.relatedBlogSlug && (

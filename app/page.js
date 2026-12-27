@@ -745,7 +745,7 @@ export default function Home() {
               </span>
             </div>
             <p style={{ color: '#334155', fontSize: '0.96rem', lineHeight: 1.7, margin: 0 }}>
-              Georgia doesn&apos;t require state licensing for residential home inspectors, so you need verified credentials before your 5-to-10 day due diligence window closes. Every Foresight evaluation follows InterNACHI Standards of Practice under Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082). That work is backed by 582 completed Metro Atlanta reports and a 4.8 rating across 53 verified Google reviews. Across 20 counties, our two-inspector teams screen for documented local risks like EPA Radon Zone 1 granite bedrock (4.0 pCi/L action level) across Fulton, DeKalb, Gwinnett, Cobb, Cherokee, Forsyth, Rockdale, and Hall counties. We also check for aging polybutylene supply pipes and 1965–1973 aluminum branch wiring flagged under U.S. CPSC Pub #516. With calibrated infrared thermal scans and same-day digital reports, you&apos;ll negotiate your Georgia Repair Amendment with clear proof.
+              Georgia doesn&apos;t require state licensing for residential home inspectors, so you need verified credentials before your 5-to-10 day due diligence window closes. Every Foresight evaluation follows InterNACHI Standards of Practice under Lead Certified Master Inspector Christopher Boykin (CMI #MICB-1082). That work is backed by 569 completed Metro Atlanta reports and a 4.8 rating across 53 verified Google reviews. Across 20 counties, our two-inspector teams screen for documented local risks like EPA Radon Zone 1 granite bedrock (4.0 pCi/L action level) across Fulton, DeKalb, Gwinnett, Cobb, Cherokee, Forsyth, Rockdale, and Hall counties. We also check for aging polybutylene supply pipes and 1965–1973 aluminum branch wiring flagged under U.S. CPSC Pub #516. With calibrated infrared thermal scans and same-day digital reports, you&apos;ll negotiate your Georgia Repair Amendment with clear proof.
             </p>
           </div>
         </div>
@@ -765,7 +765,7 @@ export default function Home() {
           <div className="grid grid-2 hp-equip-grid">
             <div className="card card-premium hp-equip-card">
               <div className="hp-equip-thumb">
-                <Image src="/images/thermal-1.webp" alt="Infrared Thermal Imaging camera inspecting home electrical heat profile" fill sizes="90px" loading="lazy" className="hp-equip-img" />
+                <Image src="/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp" alt="Two certified Foresight inspectors performing an infrared thermal scan in Metro Atlanta, GA" fill sizes="90px" loading="lazy" className="hp-equip-img-top" />
               </div>
               <div>
                 <div className="hp-equip-row">
