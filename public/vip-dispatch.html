@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">4</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">6</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (4)</option>
+          <option value="ALL">📍 All Cities (6)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_79d88dee69","role":"LIST_AGENT","name":"AZIZI PENNY","first":"AZIZI","phone":"(404) 539-7081","clean_phone":"4045397081","brokerage":"HomeSmart","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"3053 Wembley Ridge","price":"$589,900","raw_price":589900,"date":"2026-12-26"},{"id":"fmls_pending_3d31063e29","role":"LIST_AGENT","name":"Vera French","first":"Vera","phone":"(678) 619-7626","clean_phone":"6786197626","brokerage":"Zach Taylor Real Estate","city":"Hampton","quadrant":"SOUTH","mlsFeed":"FMLS","address":"617 Pine Needle Road","price":"$560,000","raw_price":560000,"date":"2026-12-26"},{"id":"fmls_pending_1ef42f47a2","role":"LIST_AGENT","name":"Reshmi Gomes","first":"Reshmi","phone":"(626) 483-8785","clean_phone":"6264838785","brokerage":"McKinley Properties, LLC.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"7376 ROCKLIN LANE","price":"$424,900","raw_price":424900,"date":"2026-12-26"},{"id":"fmls_pending_24df210564","role":"LIST_AGENT","name":"Nicole Knowles","first":"Nicole","phone":"(770) 252-2266","clean_phone":"7702522266","brokerage":"Keller Williams Realty Atl Partners","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"3761 Starlight Trail","price":"$239,900","raw_price":239900,"date":"2026-12-26"}];
+    const underContractFilers = [{"id":"fmls_pending_b0cadb5032","role":"BUYER_AGENT","name":"Queteria Kinnebrew","first":"Queteria","phone":"(404) 660-6234","clean_phone":"4046606234","brokerage":"Keller Williams Realty West Atlanta","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"6451 Alford Circle","price":"$247,000","raw_price":247000,"date":"2026-12-27"},{"id":"fmls_pending_3d31063e29","role":"LIST_AGENT","name":"Vera French","first":"Vera","phone":"(678) 619-7626","clean_phone":"6786197626","brokerage":"Zach Taylor Real Estate","city":"Hampton","quadrant":"SOUTH","mlsFeed":"FMLS","address":"617 Pine Needle Road","price":"$560,000","raw_price":560000,"date":"2026-12-26"},{"id":"fmls_pending_1ef42f47a2","role":"LIST_AGENT","name":"Reshmi Gomes","first":"Reshmi","phone":"(626) 483-8785","clean_phone":"6264838785","brokerage":"McKinley Properties, LLC.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"7376 ROCKLIN LANE","price":"$424,900","raw_price":424900,"date":"2026-12-26"},{"id":"fmls_pending_f51aad0642","role":"BUYER_AGENT","name":"Amiee Barahona","first":"Amiee","phone":"(678) 414-1503","clean_phone":"6784141503","brokerage":"Anderson Cash Realty","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"8536 Westchester Drive","price":"$120,000","raw_price":120000,"date":"2026-12-27"},{"id":"fmls_pending_79d88dee69","role":"LIST_AGENT","name":"AZIZI PENNY","first":"AZIZI","phone":"(404) 539-7081","clean_phone":"4045397081","brokerage":"HomeSmart","city":"Atlanta","quadrant":"EAST","mlsFeed":"FMLS","address":"3053 Wembley Ridge","price":"$589,900","raw_price":589900,"date":"2026-12-26"},{"id":"fmls_pending_24df210564","role":"LIST_AGENT","name":"Nicole Knowles","first":"Nicole","phone":"(770) 252-2266","clean_phone":"7702522266","brokerage":"Keller Williams Realty Atl Partners","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"3761 Starlight Trail","price":"$239,900","raw_price":239900,"date":"2026-12-26"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
