@@ -135,7 +135,7 @@ export default function About() {
       <section className="section bg-dark text-white text-center" style={{ padding: '6rem 0' }}>
         <div className="container">
           <p className="slogan-heading">
-            &ldquo;Hindsight is expensive... <span className="slogan-accent">Choose Foresight!</span>&rdquo;
+            &ldquo;Hindsight is expensive... <span className="slogan-accent">call Foresight!</span>&rdquo;
           </p>
           <h1 style={{ color: '#FFFFFF', marginBottom: '1rem', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
             About <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.4)' }}>Foresight Home Inspections</span>

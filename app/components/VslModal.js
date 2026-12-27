@@ -169,7 +169,7 @@ export default function VslModal({ isOpen, onClose }) {
           {/* Slogan & SER Trigger */}
           <div style={{ textAlign: 'center', marginBottom: '1.25rem' }}>
             <p style={{ margin: 0, fontStyle: 'italic', fontSize: '0.95rem', color: '#E2E8F0' }}>
-              &ldquo;Because hindsight is expensive... <span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Choose Foresight!</span>&rdquo;
+              &ldquo;Because hindsight is expensive... <span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>call Foresight!</span>&rdquo;
             </p>
             <span style={{ fontSize: '0.78rem', color: '#94A3B8', marginTop: '0.25rem', display: 'block' }}>
               Google &ldquo;Foresight Home Inspections&rdquo; to see our 4.8-star rating across 53 verified client reviews.

@@ -1336,7 +1336,7 @@ export default function DashboardClient({
                         Background Banner Copy &amp; Concept
                       </span>
                       <div style={{ color: '#ffffff', fontSize: '1rem', fontWeight: 700, marginBottom: '0.5rem' }}>
-                        "Hindsight is expensive... Choose Foresight."
+                        "Hindsight is expensive... call Foresight!"
                       </div>
                       <ul style={{ color: '#cbd5e1', fontSize: '0.85rem', margin: 0, paddingLeft: '1.2rem', lineHeight: 1.6 }}>
                         <li>Two Certified Inspectors on Every Job</li>

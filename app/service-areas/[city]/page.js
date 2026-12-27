@@ -399,7 +399,7 @@ export default async function CityPage({ params }) {
           </div>
 
           <p className="slogan-heading">
-            &ldquo;Hindsight is expensive... <span className="slogan-accent">Choose Foresight!</span>&rdquo;
+            &ldquo;Hindsight is expensive... <span className="slogan-accent">call Foresight!</span>&rdquo;
           </p>
           <div className="hero-content">
             <h1 style={{ marginBottom: '1rem', color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
