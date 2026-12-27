@@ -1440,39 +1440,45 @@ const nextConfig = {
         destination: '/vcard/christopher-boykin.vcf',
         permanent: true,
       },
+      // Truncated social-caption URL 308 rescue (all unambiguous prefixes; never matches canonical route)
       {
-        source: '/due-dil',
+        source: '/:slug(due|due-|due-d|due-di|due-dil|due-dili|due-dilig|due-dilige|due-diligen|due-diligenc)',
         destination: '/due-diligence',
         permanent: true,
       },
       {
-        source: '/free-utility-s',
+        source: '/:slug(free|free-|free-u|free-ut|free-uti|free-util|free-utili|free-utilit|free-utility|free-utility-|free-utility-s|free-utility-se|free-utility-set|free-utility-setu)',
         destination: '/free-utility-setup',
         permanent: true,
       },
       {
-        source: '/risk',
+        source: '/:slug(ris|risk|risk-|risk-s|risk-sc|risk-sca|risk-scan|risk-scann|risk-scanne)',
         destination: '/risk-scanner',
         permanent: true,
       },
       {
-        source: '/risk-sc',
-        destination: '/risk-scanner',
-        permanent: true,
-      },
-      {
-        source: '/risk-sca',
-        destination: '/risk-scanner',
-        permanent: true,
-      },
-      {
-        source: '/real',
+        source: '/:slug(real|realt|realto|realtor)',
         destination: '/realtors',
         permanent: true,
       },
       {
-        source: '/rep',
+        source: '/:slug(rep|repa|repai|repair|repair-|repair-c|repair-cr|repair-cre|repair-cred|repair-credi|repair-credit|repair-credit-|repair-credit-c|repair-credit-ca|repair-credit-cal|repair-credit-calc|repair-credit-calcu|repair-credit-calcul|repair-credit-calcula|repair-credit-calculat|repair-credit-calculato)',
         destination: '/repair-credit-calculator',
+        permanent: true,
+      },
+      {
+        source: '/:slug(quo|quot)',
+        destination: '/quote',
+        permanent: true,
+      },
+      {
+        source: '/:slug(list|list-|list-o|list-of|list-of-)',
+        destination: '/list-of-3',
+        permanent: true,
+      },
+      {
+        source: '/:slug(homeb|homebu|homebuy|homebuye|homebuyer|homebuyer-|homebuyer-r|homebuyer-re|homebuyer-red|homebuyer-red-|homebuyer-red-f|homebuyer-red-fl|homebuyer-red-fla|homebuyer-red-flag)',
+        destination: '/homebuyer-red-flags',
         permanent: true,
       },
       {
