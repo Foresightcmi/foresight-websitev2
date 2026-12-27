@@ -31,7 +31,7 @@ Store code 264545 captures high-intent Metro Atlanta buyers without enabling Goo
    - Instant Quote URL (Products / Services CTAs): https://www.fhinspectionsatl.com/quote
 3. GBP Services & Products Sync (Locked Rates — Update Zero Legacy Figures):
    - Standard Single-Family Home Inspection: From $345 (includes two Certified Inspectors in parallel, calibrated infrared thermal sweep, 4K aerial roof scan, same-day interactive digital report, and $35,000 combined zero-deductible protection)
-   - Condos & Townhomes Inspection: From $295
+   - Condos Inspection (Interior / HOA Exterior): From $295 (townhomes share Single-Family From $345 schedule)
    - Pre-Listing Seller Inspection: From $345
    - 11-Month Builder Warranty Inspection: From $345
    - Phase 1 Pre-Drywall Inspection: From $275

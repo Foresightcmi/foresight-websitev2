@@ -37,6 +37,8 @@
   },
   "pricing": {
     "singleFamily": "$345",
+    "townhome": "$345",
+    "condo": "$295",
     "condoTownhome": "$295",
     "newConstruction": "$345",
     "preListing": "$345",

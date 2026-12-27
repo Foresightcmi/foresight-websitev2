@@ -64,7 +64,7 @@ function cleanText(str) {
 // Legacy entries that shipped with only two FAQs get two neighborhood-specific additions.
 const LEGACY_FAQ_TOPUPS = {
   'oakhurst-winnona-park-decatur': [
-    ['How much does an inspection cost for an Oakhurst or Winnona Park bungalow?', 'Single-family homes start From $345. Most bungalows here are 50 years or older and many sit over crawlspaces, so expect $75 for each of those that applies. Townhomes and condos start From $295.'],
+    ['How much does an inspection cost for an Oakhurst or Winnona Park bungalow?', 'Single-family homes start From $345. Most bungalows here are 50 years or older and many sit over crawlspaces, so expect $75 for each of those that applies. townhomes start From $345 and condos From $295.'],
     ['Do big oaks in Decatur really damage sewer lines?', 'They can. Roots follow moisture into joints of old clay and cast iron laterals, which leads to slow drains and backups. A camera scope before closing shows the line condition. Call (678) 480-2110 for Quote.'],
   ],
   'smoke-rise-lavista-park-dekalb': [
@@ -73,7 +73,7 @@ const LEGACY_FAQ_TOPUPS = {
   ],
   'peachtree-city-golf-cart-villages': [
     ['Do older Peachtree City homes still have polybutylene pipe?', 'Some 1970s through mid-1990s homes do. Gray polybutylene supply pipe can fail at fittings without warning, and some insurers ask about it. We identify the visible pipe type and note it plainly.'],
-    ['How much is an inspection in Peachtree City?', 'Single-family homes start From $345, scaled by square footage. Condos and townhomes start From $295. Pre-Drywall inspections start From $275 and New Construction finals From $345.'],
+    ['How much is an inspection in Peachtree City?', 'Single-family homes and townhomes start From $345, scaled by square footage. Condos start From $295. Pre-Drywall inspections start From $275 and New Construction finals From $345.'],
   ],
   'eagles-landing-lake-dow-henry': [
     ['Do you check stucco and stone veneer on Eagles Landing homes?', 'Yes. We look at weep screeds, window and roof flashing, and cracks, and scan walls with our infrared camera for hidden moisture. If readings point to trapped water, we recommend invasive stucco testing by a specialist.'],
@@ -81,7 +81,7 @@ const LEGACY_FAQ_TOPUPS = {
   ],
   'summergrove-serenbe-trilith-south': [
     ['How do you inspect a conditioned crawlspace?', 'We check the sealed liner, dehumidifier operation, supply air or drain setup, and moisture readings on framing. A conditioned crawlspace only helps when it stays dry, so we confirm it is working.'],
-    ['How much does an inspection cost in Newnan?', 'Single-family homes start From $345. Townhomes and condos start From $295. An unfinished basement or crawlspace adds $75.'],
+    ['How much does an inspection cost in Newnan?', 'Single-family homes and townhomes start From $345. Condos start From $295. An unfinished basement or crawlspace adds $75.'],
   ],
   'hamilton-mill-chateau-elan-northeast': [
     ['Should I test for radon in a Hamilton Mill terrace level?', 'Yes. Granite runs under much of Gwinnett, and finished terrace levels sit right against the soil. A 48-hour continuous test is the only way to know your level. Call (678) 480-2110 for Quote.'],

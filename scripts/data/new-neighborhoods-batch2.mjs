@@ -19,7 +19,7 @@ export default [
     services: ['buyer-inspection', 'termite-inspection', 'sewer-scope-inspection', '11-month-warranty-inspection'],
     faqs: [
       ['Do you inspect historic homes in Roswell?', 'Yes. We regularly inspect older homes and explain the difference between normal age and real defects, so you can plan upkeep instead of panicking about every crack.'],
-      ['Are Canton Street townhomes worth inspecting if they are new?', 'Yes. New townhomes still come with builder misses. Condos and townhomes start From $295 up to 1,000 square feet, and 11-Month Builder Warranty inspections start From $345.'],
+      ['Are Canton Street townhomes worth inspecting if they are new?', 'Yes. New townhomes still come with builder misses. Townhomes follow the Single-Family tiers starting From $345 (condos start From $295 up to 1,000 sq ft), and 11-Month Builder Warranty inspections start From $345.'],
       ["What's the fee for a single-family home in Historic Roswell?", 'Single-family homes start From $345 and scale with square footage. Homes 50 years or older add $75, and so does an unfinished crawlspace or basement.'],
       ['Do you check sewer lines in Old Roswell?', 'We recommend a camera scope on older homes because original lines can crack or fill with roots. Call (678) 480-2110 for Quote.'],
     ],
@@ -41,7 +41,7 @@ export default [
     ],
     services: ['buyer-inspection', 'sewer-scope-inspection', 'mold-testing', 'radon-testing'],
     faqs: [
-      ['How much is a Vinings condo inspection?', 'Condos and townhomes start From $295 up to 1,000 square feet and $325 above that. Single-family homes start From $345.'],
+      ['How much is a Vinings condo inspection?', 'Townhomes follow the Single-Family schedule starting From $345. Condos start From $295 up to 1,000 square feet ($335 up to 1,500; $375 up to 2,000; +$45 per 500 sq ft above). Single-family homes start From $345.'],
       ['Do you inspect the whole building or just my unit?', 'We inspect your unit and anything you are responsible for. We also note visible issues with shared parts like roofs, siding, and parking so you can ask the HOA about repair plans.'],
       ['Can moisture testing help in a Vinings townhome?', 'Yes. Our calibrated infrared camera finds hidden moisture behind walls. If we see signs of mold, we offer lab-tested air sampling. Call (678) 480-2110 for Quote.'],
       ['How quickly can I get the report?', 'Most reports are delivered the same day as an interactive digital report with photos and a repair request tool.'],
@@ -88,7 +88,7 @@ export default [
     services: ['buyer-inspection', 'radon-testing', 'pool-inspection', '11-month-warranty-inspection'],
     faqs: [
       ['Do you inspect boat docks on Lake Lanier?', 'Our home inspection covers the house and its systems. Docks on Lanier fall under U.S. Army Corps of Engineers permits, so ask the seller for the dock permit and consider a marine contractor review.'],
-      ['How much is a Cumming home inspection?', 'Single-family homes start From $345, scaled by size. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75.'],
+      ['How much is a Cumming home inspection?', 'Single-family homes and townhomes start From $345, scaled by size. Condos start From $295. An unfinished basement or crawlspace adds $75.'],
       ['Do you inspect new Forsyth County construction?', 'Yes. Pre-Drywall from $275 and New Construction from $345. Forsyth keeps building, and these inspections catch problems while the builder is still on the hook.'],
       ['Should I test for radon in a Forsyth basement?', 'Yes, testing is the only way to know. Our 48-hour continuous monitors give hourly readings. Call (678) 480-2110 for Quote.'],
     ],
@@ -226,7 +226,7 @@ export default [
     services: ['buyer-inspection', 'radon-testing', 'mold-testing', '11-month-warranty-inspection'],
     faqs: [
       ['Do you inspect homes at Sterling on the Lake?', 'Yes. We inspect resale and newer homes throughout the community and across Hall County.'],
-      ['How much is a Gainesville home inspection?', 'Single-family homes start From $345. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75.'],
+      ['How much is a Gainesville home inspection?', 'Single-family homes and townhomes start From $345. Condos start From $295. An unfinished basement or crawlspace adds $75.'],
       ['Can you test for mold in a lake home?', 'We look for moisture on every inspection and offer lab-analyzed air sampling when signs point to mold. Call (678) 480-2110 for Quote.'],
       ['Do you inspect boat docks?', 'Docks are outside the home inspection. On Lake Lanier, ask for the Corps of Engineers dock permit and consider a marine contractor.'],
     ],
@@ -295,7 +295,7 @@ export default [
     services: ['buyer-inspection', 'termite-inspection', 'radon-testing', 'pre-listing-inspection'],
     faqs: [
       ['Do you inspect rental properties near UWG?', 'Yes. We inspect investment and rental homes and focus on safety, durability, and the big-ticket systems that affect your returns.'],
-      ['How much is a Carrollton home inspection?', 'Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75.'],
+      ['How much is a Carrollton home inspection?', 'Single-family homes and townhomes start From $345. Condos start From $295. Homes 50 years or older add $75.'],
       ['Do you inspect homes in Oak Mountain?', 'Yes. We inspect homes across Oak Mountain and the rest of Carroll County.'],
       ['Should I inspect before listing my Carrollton home?', 'A Pre-Listing inspection, From $345, lets you see what a buyer will see and fix things on your terms.'],
     ],

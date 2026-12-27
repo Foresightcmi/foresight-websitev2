@@ -55,7 +55,7 @@ When invoked manually or on schedule, execute this exact sequence in `C:\Users\f
 
 ## 3. Non-Negotiable `data/truth.json` & Brand Guardrails
 
-- **Pricing**: Single-Family Homes (Buyer, Pre-Listing, 11-Month Warranty, Final New Construction) = **`From $345`**; Condos/Townhomes = **`From $295`**; Phase 1 Pre-Drywall = **`From $275`** (always include `From`); Repair Re-Inspection = **`$150`**; Unfinished Crawlspace / Basement / `50+` yr Vintage = **`+$75`**; **`-$25`** discount strictly for **Verified Licensed Georgia Realtors only**.
+- **Pricing**: Single-Family Homes & Townhomes (Buyer, Pre-Listing, 11-Month Warranty, Final New Construction) = **`From $345`** (unified sq-ft tiers); Condos (interior/HOA exterior only) = **`From $295`**; Phase 1 Pre-Drywall = **`From $275`** (always include `From`); Repair Re-Inspection = **`$150`**; Unfinished Crawlspace / Basement / `50+` yr Vintage = **`+$75`**; **`-$25`** discount strictly for **Verified Licensed Georgia Realtors only**.
 - **In-House Fixed Add-Ons**: Mold/IAQ **`$295` bundled / `$395` standalone** (`+$75`/extra sample); Unincorporated DeKalb Low-Flow **`$75` bundled / `$125` standalone**; Repair Cost Estimates **`$85` bundled / `$125` standalone**. **Radon** **`From $175`** (confirm distance); **Detached Building** **`From $150`** (confirm scope).
 - **Partner & Variable Services**: Sewer Scope, Pool & Spa, Termite/WDO, STR Compliance, Commercial PCA = **`Call for Quote` / `Call (678) 480-2110 for Quote`** (never flat dollar rates).
 - **Copy & Visual Hygiene**:

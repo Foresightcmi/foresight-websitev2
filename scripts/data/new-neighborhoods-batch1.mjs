@@ -19,7 +19,7 @@ export default [
     ],
     services: ['buyer-inspection', 'sewer-scope-inspection', 'mold-testing', 'termite-inspection'],
     faqs: [
-      ['How much is a condo inspection in Midtown Atlanta?', 'Condos and townhomes start From $295 for up to 1,000 square feet and $325 above that. Single-family homes in the historic Garden District start From $345, with a $75 adjustment for homes 50 years or older or with an unfinished crawlspace.'],
+      ['How much is a condo inspection in Midtown Atlanta?', 'Townhomes follow the Single-Family schedule starting From $345. Condos start From $295 up to 1,000 square feet ($335 up to 1,500; $375 up to 2,000; +$45 per 500 sq ft above). Single-family homes in the historic Garden District start From $345, with a $75 adjustment for homes 50 years or older or with an unfinished crawlspace.'],
       ['What do you look at inside a Midtown high-rise unit?', 'Everything inside your walls: the fan coil or heat pump, water heater, electrical panel, plumbing fixtures, dryer vent, windows, doors, and appliances. Shared parts like the roof, elevators, and garage belong to the association, so we point you to its reserve study for those.'],
       ['Should I get a sewer scope on an older Midtown house?', 'Yes, on most pre-1980 homes. Original clay or cast iron lines under the yard can crack or fill with roots from mature street trees. A camera run shows the condition before you own the repair. Call (678) 480-2110 for Quote.'],
       ['Can you get into a Midtown building with a concierge desk?', 'Usually, yes. We coordinate with the listing agent and building management ahead of time for elevator access, parking, and any move-in rules so your inspection window is not lost at the front desk.'],
@@ -205,7 +205,7 @@ export default [
     faqs: [
       ['Are Cabbagetown shotgun houses hard to inspect?', 'They take patience. Crawlspaces can be tight and attics are small. We bring the right tools, and two inspectors let one focus on the structure underneath while the other covers the systems inside.'],
       ['Does Cabbagetown have special historic rules?', 'Cabbagetown is a City of Atlanta landmark district, so exterior changes usually need review. We do not handle permits, but we note exterior items like windows and siding that might need approved repairs.'],
-      ['How much does a Poncey-Highland inspection cost?', 'Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75, which covers most houses in both neighborhoods.'],
+      ['How much does a Poncey-Highland inspection cost?', 'Single-family homes and townhomes start From $345. Condos start From $295. Homes 50 years or older add $75, which covers most houses in both neighborhoods.'],
       ['Will the report help me ask the seller for repairs?', 'Yes. Every report includes a Digital Repair Request Builder so your agent can pick findings and turn them into a Georgia Repair Amendment request without retyping.'],
     ],
   },
@@ -226,7 +226,7 @@ export default [
     ],
     services: ['buyer-inspection', '11-month-warranty-inspection', 'sewer-scope-inspection', 'radon-testing'],
     faqs: [
-      ['Do you inspect West Midtown townhomes before closing?', 'Yes. Townhomes start From $295 up to 1,000 square feet and $325 above that. Our online quote tool shows the exact price for your unit.'],
+      ['Do you inspect West Midtown townhomes before closing?', 'Yes. Townhomes follow the Single-Family square-footage tiers starting From $345 (condos start From $295 up to 1,000 sq ft). Our online quote tool shows the exact price for your unit.'],
       ['My West Midtown townhome is almost a year old. What should I do?', 'Book an 11-Month Builder Warranty inspection, From $345, before your coverage ends. We document defects so your builder fixes them at their cost, not yours.'],
       ['What do you watch for in Collier Hills ranches?', 'Drainage near the creeks, original plumbing and electrical, crawlspace moisture, and roof age. These houses are solid brick, but the systems inside have usually been replaced in pieces over the years.'],
       ['Do loft conversions need anything extra?', 'Lofts get the same full inspection, plus extra attention to old masonry, large windows, exhaust venting, and how HVAC was fitted into an industrial shell.'],
@@ -245,11 +245,11 @@ export default [
       ['Polybutylene & Early CPVC Supply Lines', 'Some homes from this era were plumbed with gray polybutylene pipe, which can fail at fittings without warning. We identify visible supply pipe types and flag any that insurers may ask about.'],
       ['Hardboard Siding & Window Trim Rot', 'Pressed hardboard siding and wood trim from the 1980s swell and rot where paint fails. We probe the lower courses, window sills, and door frames for soft spots.'],
       ['Aging HVAC Paired With Original Ductwork', 'Systems are often on their second or third replacement, but the ductwork in the attic may be original. We look for crushed, disconnected, or poorly insulated ducts that waste energy.'],
-      ['Georgetown Condo & Townhome Shared Systems', 'In older Georgetown complexes, roofs, siding, and sewer lines are often shared. We cover your unit fully and note shared items for the HOA, and suggest asking for reserve fund records.'],
+      ['Georgetown Condo Shared Systems', 'In older Georgetown complexes, roofs, siding, and sewer lines are often shared. We cover your unit fully and note shared items for the HOA, and suggest asking for reserve fund records.'],
     ],
     services: ['buyer-inspection', 'radon-testing', 'sewer-scope-inspection', 'termite-inspection'],
     faqs: [
-      ['What does an inspection cost in Dunwoody?', 'Single-family homes start From $345. Condos and townhomes in Georgetown start From $295 up to 1,000 square feet. Homes 50 years or older add $75, which now includes some of the earliest 1970s Dunwoody houses.'],
+      ['What does an inspection cost in Dunwoody?', 'Single-family homes start From $345. Townhomes in Georgetown follow the Single-Family tiers starting From $345, and condos start From $295 up to 1,000 square feet. Homes 50 years or older add $75, which now includes some of the earliest 1970s Dunwoody houses.'],
       ['Is radon common in Dunwoody homes?', 'DeKalb County sits on granite-rich ground, and basements are common in Dunwoody. Radon varies house to house, so a 48-hour continuous test is the only way to know. Call (678) 480-2110 for Quote.'],
       ['Does the DeKalb low-flow certificate apply in Dunwoody?', 'Dunwoody is in DeKalb County, so ask your closing attorney whether the low-flow plumbing fixture certificate is required for your sale. We can check fixtures and provide it. Call (678) 480-2110 for Quote.'],
       ['Do you check basements in Dunwoody Club Forest homes?', 'Yes. Many homes here have full or partial basements. We check walls for cracks and water, look at sump pumps, and note any finished basement work that may need permit records.'],
@@ -296,7 +296,7 @@ export default [
     services: ['buyer-inspection', 'radon-testing', 'termite-inspection', 'sewer-scope-inspection'],
     faqs: [
       ['Is radon a real concern near Arabia Mountain?', 'It is worth testing. The granite under eastern DeKalb can raise radon levels, and only a test tells you your number. Our 48-hour continuous monitor gives you hourly readings. Call (678) 480-2110 for Quote.'],
-      ['How much does an inspection cost in Lithonia?', 'Single-family homes start From $345, and condos and townhomes start From $295. A crawlspace or unfinished basement adds $75. Licensed Georgia Realtors get a $25 courtesy discount.'],
+      ['How much does an inspection cost in Lithonia?', 'Single-family homes and townhomes start From $345, and condos start From $295. A crawlspace or unfinished basement adds $75. Licensed Georgia Realtors get a $25 courtesy discount.'],
       ['Do you serve Lithonia often?', 'Yes. Lithonia is part of our core eastern DeKalb service area, so scheduling here is usually quick and flexible.'],
       ['What does a split-foyer inspection focus on?', 'The lower level gets extra attention for water entry, egress windows in bedrooms, and the joint where the upper floor framing sits on the foundation walls.'],
     ],
@@ -342,7 +342,7 @@ export default [
     services: ['buyer-inspection', 'sewer-scope-inspection', 'radon-testing', 'termite-inspection'],
     faqs: [
       ['What should I know about buying a 1970s split-level in Lilburn?', 'Expect some systems to be original or near the end of their life: water heater, electrical panel, windows, and sewer line are the common ones. The inspection shows which have already been replaced.'],
-      ['How much is a home inspection in Lilburn?', 'Single-family homes start From $345. Homes 50 years or older add $75, which applies to a growing number of Lilburn houses. Townhomes in Old Town start From $295 up to 1,000 square feet.'],
+      ['How much is a home inspection in Lilburn?', 'Single-family homes start From $345. Homes 50 years or older add $75, which applies to a growing number of Lilburn houses. Townhomes in Old Town follow the Single-Family tiers starting From $345 (condos start From $295 up to 1,000 square feet).'],
       ['Is a sewer scope worth it on an older Lilburn home?', 'For a house this age, yes. Replacing a failed sewer lateral costs far more than the scope. Call (678) 480-2110 for Quote.'],
       ['Can you inspect on short notice?', 'Usually. Two inspectors and SUPRA eKEY access give us flexible scheduling across Gwinnett, and most reports arrive the same day.'],
     ],

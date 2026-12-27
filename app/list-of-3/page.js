@@ -135,7 +135,7 @@ const listOf3ServiceSchema = {
       price: '345.00',
       priceCurrency: 'USD',
       unitText: 'starting',
-      description: 'Single-Family Homes from $345, Condos & Townhomes from $295, Phase 1 Pre-Drywall from $275, Final New Construction from $345, 11-Month Builder Warranty from $345, Repair Re-Inspection $150.',
+      description: 'Single-Family Homes from $345, Condos from $295, Phase 1 Pre-Drywall from $275, Final New Construction from $345, 11-Month Builder Warranty from $345, Repair Re-Inspection $150.',
     },
     priceValidUntil: '2027-12-31',
     validThrough: '2027-12-31',
@@ -230,7 +230,7 @@ const FIVE_QUESTIONS = [
 
 const CORE_RATES = [
   { label: 'Single-Family Homes', price: 'From $345' },
-  { label: 'Condos & Townhomes', price: 'From $295' },
+  { label: 'Condos (Interior / HOA)', price: 'From $295' },
   { label: 'Pre-Listing Inspection', price: 'From $345' },
   { label: '11-Month Builder Warranty', price: 'From $345' },
   { label: 'Phase 1 Pre-Drywall', price: 'From $275' },

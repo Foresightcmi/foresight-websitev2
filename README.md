@@ -24,7 +24,7 @@ Foresight Home Inspections, LLC is Georgia's premier Certified Master Inspector-
 
 | Service Category | Starting Price | Key Inclusions |
 | :--- | :--- | :--- |
-| **Condo / Townhome Buyer Inspection** | **From $295** | 2 Inspectors, infrared thermal scan, interior systems, $35K combined protection |
+| **Condo Buyer Inspection (Interior / HOA Exterior)** | **From $295** | 2 Inspectors, infrared thermal scan, interior systems, $35K combined protection (townhomes share Single-Family From $345 schedule) |
 | **Single-Family Home Buyer Inspection** | **From $345** | 2 Inspectors, roof, foundation, attic, HVAC, electrical, $35K combined protection |
 | **Pre-Listing Seller Inspection** | **From $345** | Full pre-MLS evaluation to prevent negotiation surprises & speed closing |
 | **11-Month Builder Warranty Inspection** | **From $345** | Comprehensive punch list before 1-year builder coverage expires |

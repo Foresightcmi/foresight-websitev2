@@ -22,7 +22,7 @@ Included at $0 extra charge on every full residential inspection:
 
 Transparent Starting Pricing:
 • Single-Family Homes (Buyer, Pre-Listing, 11-Month Warranty): From $345
-• Condos & Townhomes: From $295
+• Condos: From $295 (Townhomes From $345)
 • Phase 1 Pre-Drywall Framing: From $275 | Final New Construction: From $345
 • Sewer Scope, Radon, Termite/WDO, Pool & Spa, Mold/Air Quality, Unincorporated DeKalb Low-Flow & Commercial PCA: Call (678) 480-2110 for Quote
 
@@ -35,7 +35,7 @@ Question:
 What free tools and protections are included with a Foresight Home Inspection in Metro Atlanta, and what does an inspection cost?
 
 Owner Answer:
-Single-family residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos and Townhomes start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345 (with auxiliary Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Red-Flag Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.
+Single-family and townhome residential inspections (Buyer, Pre-Listing, and 11-Month Builder Warranty) start From $345, Condos start From $295, Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345 (with auxiliary Sewer Scope, 48-Hr Radon, Termite/WDO, Pool & Spa, Mold/IAQ, Unincorporated DeKalb Low-Flow Certificates, and Commercial PCA custom-quoted at 678-480-2110). Every full residential inspection includes Two Certified Inspectors led by CMI Christopher Boykin (#MICB-1082), free calibrated infrared thermal imaging, free 4K aerial roof photography, same-day interactive digital reporting with our Digital Repair Request Builder, and $35,000 in combined protection ($0 deductible). Buyers and Realtors can also use our free Red-Flag Translator (https://www.fhinspectionsatl.com/homebuyer-red-flags) and Repair Credit Calculator (https://www.fhinspectionsatl.com/repair-credit-calculator) 24/7.
 ```
 
 ---

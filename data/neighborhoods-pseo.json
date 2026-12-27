@@ -552,7 +552,7 @@
       },
       {
         "question": "How much does an inspection cost for an Oakhurst or Winnona Park bungalow?",
-        "answer": "Single-family homes start From $345, and condos or townhomes start From $295. Many bungalows here are 50+ years old or have unfinished crawlspaces, which add +$75 each when applicable."
+        "answer": "Single-family homes and townhomes start From $345, and condos start From $295. Many bungalows here are 50+ years old or have unfinished crawlspaces, which add +$75 each when applicable."
       },
       {
         "question": "Do big oaks in Decatur really damage sewer lines?",
@@ -607,7 +607,7 @@
       },
       {
         "question": "How much is a home inspection in Tucker or Stone Mountain?",
-        "answer": "Single-family homes start From $345, and condos or townhomes start From $295. Homes 50+ years old add +$75, and an unfinished basement or crawlspace adds +$75. Verified Licensed Georgia Realtors receive a -$25 courtesy discount."
+        "answer": "Single-family homes and townhomes start From $345, and condos start From $295. Homes 50+ years old add +$75, and an unfinished basement or crawlspace adds +$75. Verified Licensed Georgia Realtors receive a -$25 courtesy discount."
       }
     ]
   },
@@ -658,7 +658,7 @@
       },
       {
         "question": "How much is an inspection in Peachtree City?",
-        "answer": "Single-family homes start From $345, scaled by square footage, and condos or townhomes start From $295. Pre-Drywall starts From $275, and Final New Construction starts From $345."
+        "answer": "Single-family homes and townhomes start From $345, scaled by square footage, and condos start From $295. Pre-Drywall starts From $275, and Final New Construction starts From $345."
       }
     ]
   },
@@ -709,7 +709,7 @@
       },
       {
         "question": "How much is a home inspection in McDonough?",
-        "answer": "Single-family homes start From $345, and condos or townhomes start From $295. Pre-Drywall from $275, Final New Construction starts From $345, and 11-Month Warranty checks start From $345."
+        "answer": "Single-family homes and townhomes start From $345, and condos start From $295. Pre-Drywall from $275, Final New Construction starts From $345, and 11-Month Warranty checks start From $345."
       }
     ]
   },
@@ -760,7 +760,7 @@
       },
       {
         "question": "How much does an inspection cost in Newnan?",
-        "answer": "Single-family homes start From $345, and townhomes or condos start From $295. An unfinished basement or crawlspace adds +$75."
+        "answer": "Single-family homes and townhomes start From $345, and condos start From $295. An unfinished basement or crawlspace adds +$75."
       }
     ]
   },
@@ -811,7 +811,7 @@
       },
       {
         "question": "How much is a home inspection in Dacula?",
-        "answer": "Single-family homes start From $345 by square footage, and condos or townhomes start From $295. An unfinished basement adds +$75, and Final New Construction starts From $345."
+        "answer": "Single-family homes and townhomes start From $345 by square footage, and condos start From $295. An unfinished basement adds +$75, and Final New Construction starts From $345."
       }
     ]
   },
@@ -862,7 +862,7 @@
       },
       {
         "question": "What does a full Stonecrest single-family inspection include and cost?",
-        "answer": "Single-family inspections start From $345, and condos or townhomes start From $295. Every full inspection includes two certified inspectors, infrared thermal scans, 4K aerial roof photos, a same-day digital report, and $35,000 in combined protection."
+        "answer": "Single-family and townhome inspections start From $345, and condos start From $295. Every full inspection includes two certified inspectors, infrared thermal scans, 4K aerial roof photos, a same-day digital report, and $35,000 in combined protection."
       }
     ]
   },
@@ -1011,7 +1011,7 @@
       },
       {
         "question": "How much does a home inspection cost in Snellville?",
-        "answer": "Single-family buyer, pre-listing, and 11-month builder warranty inspections start From $345, and condos or townhomes start From $295. Add +$75 each for unfinished crawlspaces, unfinished basements, or 50+ yr vintage homes."
+        "answer": "Single-family, townhome, pre-listing, and 11-month builder warranty inspections start From $345, and condos start From $295. Add +$75 each for unfinished crawlspaces, unfinished basements, or 50+ yr vintage homes."
       },
       {
         "question": "Do licensed Georgia Realtors get a courtesy discount in Snellville?",
@@ -1156,7 +1156,7 @@
     "faqs": [
       {
         "question": "How much does a home or townhome inspection cost in Towne Lake and Downtown Woodstock?",
-        "answer": "Single-family inspections in Woodstock start From $345, and townhomes or condos start From $295. Every full inspection includes two certified inspectors, infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection."
+        "answer": "Single-family and townhome inspections in Woodstock start From $345, and condos start From $295. Every full inspection includes two certified inspectors, infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection."
       },
       {
         "question": "Why do Woodstock buyers often add mold and moisture testing for finished basements?",
@@ -1207,7 +1207,7 @@
     "faqs": [
       {
         "question": "What comes with a Buyer Home Inspection in Acworth, GA?",
-        "answer": "Single-family inspections start From $345 (condos and townhomes From $295). You get two certified inspectors on site, calibrated infrared thermal scans, 4K aerial roof photos, a same-day digital report, and $35,000 in combined protection."
+        "answer": "Single-family and townhome inspections start From $345 (condos From $295). You get two certified inspectors on site, calibrated infrared thermal scans, 4K aerial roof photos, a same-day digital report, and $35,000 in combined protection."
       },
       {
         "question": "Can Foresight arrange gate entry at Governors Towne Club and Lake Acworth communities?",
@@ -1258,7 +1258,7 @@
     "faqs": [
       {
         "question": "How much do home and new-build inspections cost in Powder Springs and Lost Mountain?",
-        "answer": "Single-family buyer, pre-listing, and 11-month warranty inspections start From $345, and condos or townhomes start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
+        "answer": "Single-family, townhome, pre-listing, and 11-month warranty inspections start From $345, and condos start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
       },
       {
         "question": "Why do Powder Springs buyers often order 48-hour radon testing?",
@@ -1309,7 +1309,7 @@
     "faqs": [
       {
         "question": "Do you inspect both homes and commercial properties in Peachtree Corners?",
-        "answer": "Yes. Single-family homes start From $345 (townhomes and condos From $295). We also run Commercial Property Condition Assessments around Technology Park and Spalding Drive; Call (678) 480-2110 for Quote."
+        "answer": "Yes. Single-family homes and townhomes start From $345 (condos From $295). We also run Commercial Property Condition Assessments around Technology Park and Spalding Drive; Call (678) 480-2110 for Quote."
       },
       {
         "question": "Why should Amberfield, River Station, and Neely Farm buyers consider a sewer scope?",
@@ -1360,7 +1360,7 @@
     "faqs": [
       {
         "question": "How much does a home inspection cost in Lawrenceville, GA?",
-        "answer": "Single-family inspections in Lawrenceville start From $345, and townhomes or condos start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
+        "answer": "Single-family and townhome inspections in Lawrenceville start From $345, and condos start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
       },
       {
         "question": "Why does Foresight send two certified inspectors to every Lawrenceville home?",
@@ -1419,7 +1419,7 @@
       },
       {
         "question": "How much do Brookhaven home, townhome, and new construction inspections cost?",
-        "answer": "Single-family resales and 11-month builder warranty checks start From $345, and townhomes or condos start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
+        "answer": "Single-family and townhome resales plus 11-month builder warranty checks start From $345, and condos start From $295. Pre-Drywall from $275, and Final New Construction starts From $345."
       },
       {
         "question": "How does Foresight inspect steep slate, tile, or three-story infill roofs in Historic Brookhaven?",
@@ -1463,7 +1463,7 @@
     "faqs": [
       {
         "question": "How much is a condo inspection in Midtown Atlanta?",
-        "answer": "Condos and townhomes start From $295 for up to 1,000 square feet and $325 above that. Single-family homes in the historic Garden District start From $345, with a $75 adjustment for homes 50 years or older or with an unfinished crawlspace."
+        "answer": "Townhomes follow the Single-Family schedule starting From $345. Condos start From $295 up to 1,000 square feet ($335 up to 1,500; $375 up to 2,000; +$45 per 500 sq ft above). Single-family homes in the historic Garden District start From $345, with a $75 adjustment for homes 50 years or older or with an unfinished crawlspace."
       },
       {
         "question": "What do you look at inside a Midtown high-rise unit?",
@@ -1887,7 +1887,7 @@
       },
       {
         "question": "How much does a Poncey-Highland inspection cost?",
-        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75, which covers most houses in both neighborhoods."
+        "answer": "Single-family homes and townhomes start From $345. Condos start From $295. Homes 50 years or older add $75, which covers most houses in both neighborhoods."
       },
       {
         "question": "Will the report help me ask the seller for repairs?",
@@ -1931,7 +1931,7 @@
     "faqs": [
       {
         "question": "Do you inspect West Midtown townhomes before closing?",
-        "answer": "Yes. Townhomes start From $295 up to 1,000 square feet and $325 above that. Our online quote tool shows the exact price for your unit."
+        "answer": "Yes. Townhomes follow the Single-Family square-footage tiers starting From $345 (condos start From $295 up to 1,000 sq ft). Our online quote tool shows the exact price for your unit."
       },
       {
         "question": "My West Midtown townhome is almost a year old. What should I do?",
@@ -1970,7 +1970,7 @@
         "description": "Systems are often on their second or third replacement, but the ductwork in the attic may be original. We look for crushed, disconnected, or poorly insulated ducts that waste energy."
       },
       {
-        "title": "Georgetown Condo & Townhome Shared Systems",
+        "title": "Georgetown Condo Shared Systems",
         "description": "In older Georgetown complexes, roofs, siding, and sewer lines are often shared. We cover your unit fully and note shared items for the HOA, and suggest asking for reserve fund records."
       }
     ],
@@ -1983,7 +1983,7 @@
     "faqs": [
       {
         "question": "What does an inspection cost in Dunwoody?",
-        "answer": "Single-family homes start From $345. Condos and townhomes in Georgetown start From $295 up to 1,000 square feet. Homes 50 years or older add $75, which now includes some of the earliest 1970s Dunwoody houses."
+        "answer": "Single-family homes start From $345. Townhomes in Georgetown follow the Single-Family tiers starting From $345, and condos start From $295 up to 1,000 square feet. Homes 50 years or older add $75, which now includes some of the earliest 1970s Dunwoody houses."
       },
       {
         "question": "Is radon common in Dunwoody homes?",
@@ -2091,7 +2091,7 @@
       },
       {
         "question": "How much does an inspection cost in Lithonia?",
-        "answer": "Single-family homes start From $345, and condos and townhomes start From $295. A crawlspace or unfinished basement adds $75. Licensed Georgia Realtors get a $25 courtesy discount."
+        "answer": "Single-family homes and townhomes start From $345, and condos start From $295. A crawlspace or unfinished basement adds $75. Licensed Georgia Realtors get a $25 courtesy discount."
       },
       {
         "question": "Do you serve Lithonia often?",
@@ -2195,7 +2195,7 @@
       },
       {
         "question": "How much is a home inspection in Lilburn?",
-        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, which applies to a growing number of Lilburn houses. Townhomes in Old Town start From $295 up to 1,000 square feet."
+        "answer": "Single-family homes start From $345. Homes 50 years or older add $75, which applies to a growing number of Lilburn houses. Townhomes in Old Town follow the Single-Family tiers starting From $345 (condos start From $295 up to 1,000 square feet)."
       },
       {
         "question": "Is a sewer scope worth it on an older Lilburn home?",
@@ -2299,7 +2299,7 @@
       },
       {
         "question": "Are Canton Street townhomes worth inspecting if they're new?",
-        "answer": "Yes. New townhomes still come with builder misses. Condos and townhomes start From $295 up to 1,000 square feet, and 11-Month Builder Warranty inspections start From $345."
+        "answer": "Yes. New townhomes still come with builder misses. Townhomes follow the Single-Family tiers starting From $345 (condos start From $295 up to 1,000 sq ft), and 11-Month Builder Warranty inspections start From $345."
       },
       {
         "question": "What's the fee for a single-family home in Historic Roswell?",
@@ -2347,7 +2347,7 @@
     "faqs": [
       {
         "question": "How much is a Vinings condo inspection?",
-        "answer": "Condos and townhomes start From $295 up to 1,000 square feet and $325 above that. Single-family homes start From $345."
+        "answer": "Townhomes follow the Single-Family schedule starting From $345. Condos start From $295 up to 1,000 square feet ($335 up to 1,500; $375 up to 2,000; +$45 per 500 sq ft above). Single-family homes start From $345."
       },
       {
         "question": "Do you inspect the whole building or just my unit?",
@@ -2455,7 +2455,7 @@
       },
       {
         "question": "How much is a Cumming home inspection?",
-        "answer": "Single-family homes start From $345, scaled by size. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75."
+        "answer": "Single-family homes and townhomes start From $345, scaled by size. Condos start From $295. An unfinished basement or crawlspace adds $75."
       },
       {
         "question": "Do you inspect new Forsyth County construction?",
@@ -2767,7 +2767,7 @@
       },
       {
         "question": "How much is a Gainesville home inspection?",
-        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. An unfinished basement or crawlspace adds $75."
+        "answer": "Single-family homes and townhomes start From $345. Condos start From $295. An unfinished basement or crawlspace adds $75."
       },
       {
         "question": "Can you test for mold in a lake home?",
@@ -2923,7 +2923,7 @@
       },
       {
         "question": "How much is a Carrollton home inspection?",
-        "answer": "Single-family homes start From $345. Condos and townhomes start From $295. Homes 50 years or older add $75."
+        "answer": "Single-family homes and townhomes start From $345. Condos start From $295. Homes 50 years or older add $75."
       },
       {
         "question": "Do you inspect homes in Oak Mountain?",

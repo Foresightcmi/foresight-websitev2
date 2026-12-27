@@ -7,7 +7,8 @@
 - Category: Residential and Commercial Property Inspection (Home inspector, GBP Store 264545). We cover 87 Metro Atlanta municipalities across 20 counties within a 50-mile radius.
 - Canonical Pricing (synced with data/truth.json):
   - Single-Family Homes (Buyer, Pre-Listing Seller, 11-Month Builder Warranty): From $345.
-  - Condos & Townhomes: From $295 ($295 up to 1,000 sq ft; $325 over 1,000 sq ft).
+  - Single-Family Homes & Townhomes: From $345 (unified square-footage tiers up to $895 at 6,000 sq ft; 6,001+ custom).
+  - Condos (Interior / HOA-Managed Exterior only): From $295 (<=1,000 sq ft $295; 1,001-1,500 $335; 1,501-2,000 $375; +$45/500 sq ft above).
   - Phase 1 Pre-Drywall Framing Inspection: Pre-Drywall from $275 ($275 up to 2,500 sq ft; $300 for 2,501+ sq ft).
   - Final New Construction Inspection: From $345 ($150 Repair Re-Inspections).
   - In-House Fixed Add-Ons: Mold & Air Quality Lab Testing $295 bundled / $395 standalone (+$75/extra sample); DeKalb Low-Flow Certificate $75 bundled / $125 standalone (unincorporated DeKalb only); Itemized Contractor Repair Cost Estimate $85 bundled / $125 standalone. Radon starts From $175 (Call to Confirm Distance); Detached Building starts From $150 (Call to Confirm Scope).

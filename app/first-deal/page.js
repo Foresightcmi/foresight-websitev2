@@ -49,7 +49,7 @@ const firstDealFaqSchema = {
       name: 'What does a regular inspection include and cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Single-Family homes start From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345. Every full inspection includes two certified inspectors, calibrated infrared thermal camera scans, 4K aerial roof scans, and $35,000 in combined zero-deductible protection.',
+        text: 'Single-Family homes and townhomes start From $345, Condos From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345. Every full inspection includes two certified inspectors, calibrated infrared thermal camera scans, 4K aerial roof scans, and $35,000 in combined zero-deductible protection.',
       },
     },
     {
@@ -113,7 +113,7 @@ export default function FirstDealPage() {
             </a>
           </div>
           <p style={{ color: '#CBD5E1', fontSize: '0.92rem', marginTop: '1.5rem' }}>
-            Single-Family From $345 &bull; Condos &amp; Townhomes From $295 &bull; Phase 1 Pre-Drywall From $275 &bull; Final New Construction From $345 &bull; Auxiliary Tests: Call (678) 480-2110 for Quote &bull; Sunday By Appointment Only
+            Single-Family From $345 &bull; Condos From $295 &bull; Phase 1 Pre-Drywall From $275 &bull; Final New Construction From $345 &bull; Auxiliary Tests: Call (678) 480-2110 for Quote &bull; Sunday By Appointment Only
           </p>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function FirstDealPage() {
               Quick Summary: First-Deal Georgia Inspection Essentials
             </h2>
             <p style={{ margin: 0, color: '#334155', fontSize: '0.96rem', lineHeight: 1.65 }}>
-              Every full inspection sends two certified inspectors with active SUPRA eKEY access, thermal and 4K aerial roof scans, and up to $35,000 in zero-deductible combined protection: Single-Family From $345, Condos and Townhomes From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $345, and auxiliary tests Call (678) 480-2110 for Quote. Per O.C.G.A. &sect; 15-19-51, field findings and cost ranges remain educational only, with final Repair Amendment language drafted by your Managing Broker or closing attorney.
+              Every full inspection sends two certified inspectors with active SUPRA eKEY access, thermal and 4K aerial roof scans, and up to $35,000 in zero-deductible combined protection: Single-Family & Townhomes From $345, Condos From $295, Phase 1 Pre-Drywall From $275, Final New Construction From $345, and auxiliary tests Call (678) 480-2110 for Quote. Per O.C.G.A. &sect; 15-19-51, field findings and cost ranges remain educational only, with final Repair Amendment language drafted by your Managing Broker or closing attorney.
             </p>
           </div>
         </div>

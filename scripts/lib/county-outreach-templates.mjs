@@ -58,7 +58,7 @@ const SEGMENTS = {
       paras: [
         `Your listing at ${c.where} may fall under DeKalb County's Low-Flow Plumbing Certificate rule if the house was built before 1993.`,
         `That certificate is one more item between a signed contract and a closing, and it is easy to miss until the buyer's attorney asks for it.`,
-        `Low-Flow Plumbing Certificate pricing: ${QUOTE}. A full home inspection starts From $345, or From $295 for condos and townhomes.`,
+        `Low-Flow Plumbing Certificate pricing: ${QUOTE}. A full home inspection starts From $345 for houses and townhomes, or From $295 for condos.`,
         `I carry an active SUPRA eKEY, so access is simple once the showing agent confirms.`,
         TEAM,
         PROTECTION,
@@ -73,7 +73,7 @@ const SEGMENTS = {
       paras: [
         `I found the ${what} for ${c.where} in DeKalb County's public records.`,
         `Projects like that can open up wiring, plumbing, or roof questions nobody planned for. A second look before the work gets covered up costs far less than a surprise later.`,
-        `A full home inspection starts From $345, or From $295 for condos and townhomes. A pre-listing seller inspection is the same From $345.`,
+        `A full home inspection starts From $345 for houses and townhomes, or From $295 for condos. A pre-listing seller inspection is the same From $345.`,
         TEAM,
         PROTECTION
       ]
@@ -88,7 +88,7 @@ Object.assign(SEGMENTS, {
       paras: [
         `Your listing at ${c.where} is the kind of house a buyer's inspector will go through room by room.`,
         `Getting ahead of that visit tends to keep a contract calm. A pre-listing seller inspection shows you what the buyer will find, while there is still time to fix it or price around it.`,
-        `Homes start From $345, condos and townhomes From $295, and the 11-month warranty inspection is From $345.`,
+        `Homes and townhomes start From $345, condos From $295, and the 11-month warranty inspection is From $345.`,
         `I carry an active SUPRA eKEY, so scheduling does not slow your showings.`,
         TEAM,
         PROTECTION,
@@ -103,7 +103,7 @@ Object.assign(SEGMENTS, {
       paras: [
         `${who} lean on you the moment an inspection report comes back with surprises.`,
         `The Digital Repair Request Builder turns each finding into a repair request, ready for the Georgia Repair Amendment to the Purchase Agreement, with regional contractor cost data beside every item.`,
-        `Homes start From $345, condos and townhomes From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345.`,
+        `Homes and townhomes start From $345, condos From $295, Phase 1 Pre-Drywall From $275, and Final New Construction From $345.`,
         `Active SUPRA eKEY access means we can start as soon as the listing side confirms.`,
         TEAM,
         PROTECTION,

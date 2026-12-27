@@ -321,8 +321,8 @@ function buildCarouselSlideHtml(slideIdx) {
           </div>
         </div>
         <div class="price-grid">
-          <div class="p-card"><div class="p-label">Single-Family Homes (Buyer / Seller / 11-Mo)</div><div class="p-val">From $345</div></div>
-          <div class="p-card"><div class="p-label">Condos &amp; Townhomes</div><div class="p-val">From $295</div></div>
+          <div class="p-card"><div class="p-label">Homes &amp; Townhomes (Buyer / Seller / 11-Mo)</div><div class="p-val">From $345</div></div>
+          <div class="p-card"><div class="p-label">Condos (Interior / HOA Exterior)</div><div class="p-val">From $295</div></div>
           <div class="p-card"><div class="p-label">Phase 1 Pre-Drywall / Final New Build</div><div class="p-val">From $275 / From $345</div></div>
           <div class="p-card"><div class="p-label">Sewer, Radon, WDO, Pool, Mold &amp; PCA</div><div class="p-val" style="font-size: 25px;">Call (678) 480-2110</div></div>
         </div>

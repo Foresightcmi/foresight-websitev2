@@ -86,7 +86,7 @@ const HOMEOWNER_FAQS = [
   },
   {
     q: 'When should new-build homeowners schedule an 11-Month Builder Warranty Inspection?',
-    a: 'Book your Month-11 Builder Warranty Inspection in Month 10 or early Month 11, about 2 to 4 weeks before your 365-day builder warranty ends. Starting From $345 for single-family homes (From $295 condos/townhomes), our two inspectors give you a photo punch list with thermal and 4K aerial scans.',
+    a: 'Book your Month-11 Builder Warranty Inspection in Month 10 or early Month 11, about 2 to 4 weeks before your 365-day builder warranty ends. Starting From $345 for single-family homes and townhomes (From $295 condos), our two inspectors give you a photo punch list with thermal and 4K aerial scans.',
   },
   {
     q: 'Why does crawlspace humidity below 60% matter so much in Metro Atlanta?',
@@ -362,7 +362,7 @@ export default function HomeownerCarePage() {
                   New-Build Homeowners: Month-11 Builder Warranty Inspection (From $345)
                 </h2>
                 <p style={{ color: '#334155', lineHeight: 1.65, marginBottom: '1rem' }}>
-                  Your first year of Georgia heat and rain brings out grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow issues. Don&apos;t let Day 365 turn $1,250–$14,200+ in builder defects into your own repair bill. Our two-inspector team gives you a photo-backed punch list (Single-Family From $345, Condos/Townhomes From $295, $150 Repair Re-Inspection).
+                  Your first year of Georgia heat and rain brings out grading erosion, unsealed roof flashings, drywall nail pops, and HVAC airflow issues. Don&apos;t let Day 365 turn $1,250–$14,200+ in builder defects into your own repair bill. Our two-inspector team gives you a photo-backed punch list (Single-Family From $345, Condos From $295, $150 Repair Re-Inspection).
                 </p>
               </div>
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>

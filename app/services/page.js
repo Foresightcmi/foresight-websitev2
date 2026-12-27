@@ -315,7 +315,7 @@ export default function Services() {
       "name": "Home Inspection Services",
       "itemListElement": [
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Standard Buyer Home Inspection", "description": "Full home inspection covering structure, roof, electrical, plumbing, HVAC, and all major systems with two certified inspectors and a $10,000 warranty." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo & Townhome Inspection", "description": "Focused interior and mechanical inspection made for condos and townhomes." }, "price": "295.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "295.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Condo Inspection", "description": "Focused interior and mechanical inspection made for condos. Townhomes share the Single-Family From $345 schedule." }, "price": "295.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "295.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Listing Seller Inspection", "description": "Spot repairs before listing so your closing goes smoothly and buyers stay confident." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phase 1 Pre-Drywall Framing Inspection", "description": "Independent third-party structural framing, rough plumbing, electrical, and HVAC evaluation before drywall installation." }, "price": "275.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "275.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Inspection", "description": "Independent third-party quality assurance for your newly built home with complete builder punch list." }, "price": "345.00", "priceCurrency": "USD", "priceSpecification": { "@type": "UnitPriceSpecification", "price": "345.00", "priceCurrency": "USD", "unitText": "starting" }, "priceValidUntil": "2027-12-31", "validThrough": "2027-12-31", "validFrom": "2026-01-01" },
@@ -435,7 +435,7 @@ export default function Services() {
             Transparent pricing based on actual square footage. We provide Certified Master Inspector®-led inspections with thermal imaging included, plus a full range of specialty assessments. All inspections are conducted to InterNACHI Standards of Practice.
           </p>
           <p id="aeo-direct-answer" style={{ color: '#E2E8F0', maxWidth: '720px', margin: '1rem auto 0', fontSize: '1.025rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            A home inspection with Foresight starts From $345 for a house and From $295 for a condo or townhome. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
+            A home inspection with Foresight starts From $345 for a house or townhome and From $295 for a condo. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
           </p>
         </div>
       </section>
@@ -456,7 +456,7 @@ export default function Services() {
               </thead>
               <tbody>
                 <tr style={{ borderBottom: '1px solid #e2e8f0' }}>
-                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Condo / Townhome Buyer Inspection</td>
+                  <td style={{ padding: '0.55rem 0.9rem', fontWeight: 600 }}>Condo Buyer Inspection (Interior / HOA)</td>
                   <td style={{ padding: '0.55rem 0.9rem', fontWeight: 700, color: '#15803d' }}>From $295</td>
                   <td style={{ padding: '0.55rem 0.9rem' }}>2 Certified Inspectors + Free Thermal + Up to $35,000 Protection ($0 Deductible)</td>
                 </tr>

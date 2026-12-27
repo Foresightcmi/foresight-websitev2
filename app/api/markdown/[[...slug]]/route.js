@@ -21,7 +21,7 @@ const fmtPct = (n) => (n === null || n === undefined ? 'N/A' : `${Number(n).toFi
 const STATIC_PAGES = {
   '/quote': {
     title: 'Instant Metro Atlanta Home Inspection Fee Calculator',
-    summary: 'See your exact Metro Atlanta inspection fee in 30 seconds. Single-family homes, Pre-Listing, and 11-Month Builder Warranty start From $345; Condos/Townhomes From $295; Pre-Drywall From $275; Final New Construction From $345. Add +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr homes. -$25 courtesy discount is strictly for Verified Licensed Georgia Realtors (active GREC license). Auxiliary services: Call (678) 480-2110 for Quote.',
+    summary: 'See your exact Metro Atlanta inspection fee in 30 seconds. Single-family homes, Pre-Listing, and 11-Month Builder Warranty start From $345; Condos From $295; Pre-Drywall From $275; Final New Construction From $345. Add +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr homes. -$25 courtesy discount is strictly for Verified Licensed Georgia Realtors (active GREC license). Auxiliary services: Call (678) 480-2110 for Quote.',
   },
   '/realtors': {
     title: 'Realtor Partner VIP Support Hub',

@@ -67,7 +67,7 @@ flowchart TD
 
 ## 💰 4. Inviolable Commercial Pricing (Must Be Preserved Across All SEO Edits)
 
-- Single-family home inspections (Buyer, Pre-Listing, 11-Month Warranty): Starting from __$345__ (condos/townhomes from __$295__)
+- Single-family home & townhome inspections (Buyer, Pre-Listing, 11-Month Warranty, Final New Construction): Starting from __$345__ (condos from __$295__)
 - Phase 1 Pre-Drywall framing inspections: Starting from __$275__
 - Final New Construction inspections: Starting from __$400__
 - Repair Re-Inspections: __$200__

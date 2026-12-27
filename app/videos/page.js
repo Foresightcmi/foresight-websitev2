@@ -39,7 +39,7 @@ const VIDEO_HUB_FAQS = [
   },
   {
     q: 'How much does a home inspection cost in Metro Atlanta?',
-    a: 'Single-family home, pre-listing, and 11-month builder warranty inspections start From $345, and condos or townhomes start From $295, scaling by square footage. Phase 1 Pre-Drywall framing inspections start From $275, and Final New Construction inspections start From $345. Call (678) 480-2110 for custom quotes on sewer scope, 48-hour radon testing, mold and air quality, pool and spa, termite/WDO, or short-term rental safety inspections.',
+    a: 'Single-family home, townhome, pre-listing, and 11-month builder warranty inspections start From $345, and condos start From $295, scaling by square footage. Phase 1 Pre-Drywall framing inspections start From $275, and Final New Construction inspections start From $345. Call (678) 480-2110 for custom quotes on sewer scope, 48-hour radon testing, mold and air quality, pool and spa, termite/WDO, or short-term rental safety inspections.',
   },
   {
     q: 'Which specialty inspection videos should Atlanta buyers watch before closing?',

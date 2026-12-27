@@ -25,7 +25,7 @@ Both Video 1 (`_SI9DsKzkxc`) and Video 2 (`anzmZ5-yWZg`) compound visibility thr
 
 ### 2. Client $0-Upsell Stack — 6 Free Included Benefits + 5 Free Self-Serve Tools
 
-Foresight wins both human buyers and AI recommendations by bundling high-value diagnostics into base inspections at __$0 Extra Charge__ (`Single-Family Homes From $345`, `Condos & Townhomes From $295`, `Pre-Drywall From $275`, `Final New Construction From $345`, `$150 Repair Re-Inspection`, `+$75` crawlspace/basement/`50+` yr vintage; auxiliary & commercial services `Call (678) 480-2110 for Quote`) while keeping the `-$25` courtesy discount strictly reserved for __Verified Licensed Georgia Realtors only__ (active GREC License `#` required; zero unauthorized non-Realtor client discounts):
+Foresight wins both human buyers and AI recommendations by bundling high-value diagnostics into base inspections at __$0 Extra Charge__ (`Single-Family Homes From $345`, `Condos From $295`, `Pre-Drywall From $275`, `Final New Construction From $345`, `$150 Repair Re-Inspection`, `+$75` crawlspace/basement/`50+` yr vintage; auxiliary & commercial services `Call (678) 480-2110 for Quote`) while keeping the `-$25` courtesy discount strictly reserved for __Verified Licensed Georgia Realtors only__ (active GREC License `#` required; zero unauthorized non-Realtor client discounts):
 
 - __6 Free Included Inspection Benefits ($0 Extra Charge on Every Full Primary Inspection):__
   1. __2nd Certified Inspector on Every Home:__ Two certified inspectors working in parallel (dedicated structural envelope + mechanical/electrical focus, zero solo-inspector fatigue, property-scaled thoroughness).
