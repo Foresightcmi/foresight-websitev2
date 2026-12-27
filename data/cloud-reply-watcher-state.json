@@ -69,9 +69,11 @@
     "<Foresightcmi/foresight-websitev2/check-suites/CS_kwDOSiflZ88AAAAguYHLQA/1798311832@github.com>",
     "<GY1gKhu_TfGEckDLengS-g@geopod-ismtpd-10>",
     "<010101a2b49cf50a-baf96efc-d3f1-475d-9ae7-a06fd0413e71-000000@us-west-2.amazonses.com>",
-    "<a21789f9-efc8-472e-9469-d2a36ea5f84e@facebookmail.com>"
+    "<a21789f9-efc8-472e-9469-d2a36ea5f84e@facebookmail.com>",
+    "<010001a2b55600f0-3f746f00-7f7c-4772-9dc1-90053b8c3129-000000@email.amazonses.com>",
+    "<010101a2b56cc0ec-dd61e851-643b-4d54-91e2-461e934853db-000000@us-west-2.amazonses.com>"
   ],
-  "lastRunUtc": "2026-12-27T00:56:48.289Z",
+  "lastRunUtc": "2026-12-27T07:00:06.240Z",
   "totalWarmAlerts": 0,
   "totalOptOuts": 1
 }
