@@ -71,9 +71,22 @@
     "<010101a2b49cf50a-baf96efc-d3f1-475d-9ae7-a06fd0413e71-000000@us-west-2.amazonses.com>",
     "<a21789f9-efc8-472e-9469-d2a36ea5f84e@facebookmail.com>",
     "<010001a2b55600f0-3f746f00-7f7c-4772-9dc1-90053b8c3129-000000@email.amazonses.com>",
-    "<010101a2b56cc0ec-dd61e851-643b-4d54-91e2-461e934853db-000000@us-west-2.amazonses.com>"
+    "<010101a2b56cc0ec-dd61e851-643b-4d54-91e2-461e934853db-000000@us-west-2.amazonses.com>",
+    "<nUChgb4pTNifBKYjKuRFRg@geopod-ismtpd-112>",
+    "<32dgLDE9SZqDdFArpXmRxA@geopod-ismtpd-19>",
+    "<6b311c91.03d3f10b.d4311.6592.GMR@mx.google.com>",
+    "<6b311d0d.2fd43556.551c4.7bcf.GMR@mx.google.com>",
+    "<9856fa05-41eb-4b4c-ab0f-fe3a81b1b822@IA1PR14MB6269.namprd14.prod.outlook.com>",
+    "<91UBdYfdReymLsK0fXbohg@geopod-ismtpd-2>",
+    "<1460341134.152678635.1798387221375@insideapple.apple.com>",
+    "<SFGLKifmRPeH4cq3iv-OTw@geopod-ismtpd-29>",
+    "<mvu6zvnr8ps5h9qx595fmhrrg4geeb3hv0l@convertkit-mail4.com>",
+    "<CAP29d_mAXXa3sifMxOcGmwPCzd53bDfHGY+ipvEv+WXt-okM9w@mail.gmail.com>",
+    "<010101a2b86efd68-d1a9d228-a53a-4119-87e5-c0fe3b2de3bb-000000@us-west-2.amazonses.com>",
+    "<bbfd11f7-49cd-3106-b2d3-8850a541cde6@digital.costco.com>",
+    "<rMcSKkZfTUGdihbB-1W8eg@geopod-ismtpd-119>"
   ],
-  "lastRunUtc": "2026-12-27T07:00:06.240Z",
+  "lastRunUtc": "2026-12-27T17:55:02.079Z",
   "totalWarmAlerts": 0,
-  "totalOptOuts": 1
+  "totalOptOuts": 3
 }
