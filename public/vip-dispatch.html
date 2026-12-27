@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">5</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (5)</option>
+          <option value="ALL">📍 All Cities (2)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_93cd617749","role":"BUYER_AGENT","name":"Donald Schmidt","first":"Donald","phone":"(678) 687-3468","clean_phone":"6786873468","brokerage":"Keller Williams Realty Atlanta Partners","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"7376 ROCKLIN LANE","price":"$424,900","raw_price":424900,"date":"2026-12-26"},{"id":"fmls_pending_cd6ea7335b","role":"LIST_AGENT","name":"Hardeman Team","first":"Hardeman","phone":"(678) 608-2546","clean_phone":"6786082546","brokerage":"Hardeman Real Estate LLC","city":"Alpharetta","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"2704 Wander Lane","price":"$329,995","raw_price":329995,"date":"2026-12-25"},{"id":"fmls_pending_cfd37d0dba","role":"LIST_AGENT","name":"Marna Friedman","first":"Marna","phone":"(678) 920-3099","clean_phone":"6789203099","brokerage":"Atlanta Communities","city":"Acworth","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"5084 Dillingham Drive NW","price":"$625,000","raw_price":625000,"date":"2026-12-26"},{"id":"fmls_pending_74f4c79cdf","role":"BUYER_AGENT","name":"Whitney Agee","first":"Whitney","phone":"(470) 345-1668","clean_phone":"4703451668","brokerage":"EXP Realty, LLC.","city":"Winder","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"112 Platte Street","price":"$350,000","raw_price":350000,"date":"2026-12-26"},{"id":"fmls_pending_1ef42f47a2","role":"LIST_AGENT","name":"Reshmi Gomes","first":"Reshmi","phone":"(626) 483-8785","clean_phone":"6264838785","brokerage":"McKinley Properties, LLC.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"7376 ROCKLIN LANE","price":"$424,900","raw_price":424900,"date":"2026-12-26"}];
+    const underContractFilers = [{"id":"fmls_pending_1ef42f47a2","role":"LIST_AGENT","name":"Reshmi Gomes","first":"Reshmi","phone":"(626) 483-8785","clean_phone":"6264838785","brokerage":"McKinley Properties, LLC.","city":"Flowery Branch","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"7376 ROCKLIN LANE","price":"$424,900","raw_price":424900,"date":"2026-12-26"},{"id":"fmls_pending_24df210564","role":"LIST_AGENT","name":"Nicole Knowles","first":"Nicole","phone":"(770) 252-2266","clean_phone":"7702522266","brokerage":"Keller Williams Realty Atl Partners","city":"Douglasville","quadrant":"WEST","mlsFeed":"FMLS","address":"3761 Starlight Trail","price":"$239,900","raw_price":239900,"date":"2026-12-26"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
