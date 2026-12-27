@@ -66,9 +66,12 @@
     "<6b300c2058e95_11c128043111c@accountsecurityworker-7cb797d5db-sk2nn.mail>",
     "<6b300f37e8477_df1280503130@accountsecurityworker-6c95ddbb4-cgdsx.mail>",
     "<010101a2b3bc05c8-99502a9e-611c-4c0b-8b1b-50953156b127-000000@us-west-2.amazonses.com>",
-    "<Foresightcmi/foresight-websitev2/check-suites/CS_kwDOSiflZ88AAAAguYHLQA/1798311832@github.com>"
+    "<Foresightcmi/foresight-websitev2/check-suites/CS_kwDOSiflZ88AAAAguYHLQA/1798311832@github.com>",
+    "<GY1gKhu_TfGEckDLengS-g@geopod-ismtpd-10>",
+    "<010101a2b49cf50a-baf96efc-d3f1-475d-9ae7-a06fd0413e71-000000@us-west-2.amazonses.com>",
+    "<a21789f9-efc8-472e-9469-d2a36ea5f84e@facebookmail.com>"
   ],
-  "lastRunUtc": "2026-12-26T21:05:03.635Z",
+  "lastRunUtc": "2026-12-27T00:56:48.289Z",
   "totalWarmAlerts": 0,
   "totalOptOuts": 1
 }
