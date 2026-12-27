@@ -510,5 +510,15 @@
       "status": "skipped",
       "reason": "no_webhook_configured"
     }
+  },
+  {
+    "postId": 28,
+    "title": "3:00 AM Homebuyer Red-Flag Translator & 6 Free Inspection Benefits",
+    "publishedAt": "2026-12-27T20:53:05.781Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/homebuyer-red-flags"
   }
 ]
