@@ -1744,5 +1744,55 @@
     "stage": "PRE_DRYWALL",
     "touch": 1,
     "sentAt": "2026-12-27T22:51:49.200Z"
+  },
+  {
+    "recordId": "NC-7827608",
+    "address": "2242 Acworth Due West Road NW, Acworth, GA 30101",
+    "recipient": "kellykramb@gmail.com",
+    "messageId": "<a2329a80-1d7c-fb72-1aaa-4551fc12eaa7@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7827608.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-28T18:49:35.563Z"
+  },
+  {
+    "recordId": "NC-7869209",
+    "address": "152 Lumby Lane, Stockbridge, GA 30281",
+    "recipient": "chris.hunter@evghomes.com",
+    "messageId": "<cb8cbacb-0e36-d092-215e-77d5afb0c43c@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7869209.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-28T18:49:55.256Z"
+  },
+  {
+    "recordId": "NC-7856709",
+    "address": "4901 Cambridge Drive, Dunwoody, GA 30338",
+    "recipient": "inna@setrealestategroup.com",
+    "messageId": "<64c6f5ba-b8a8-3466-66ea-f195871ce8f5@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7856709.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-28T18:50:15.962Z"
+  },
+  {
+    "recordId": "NC-7820307",
+    "address": "121 Forest Berry Court, Newnan, GA 30265",
+    "recipient": "alexandra.gomez@agtproperties.com",
+    "messageId": "<9b0a9cca-e10e-ca1b-c922-1e28a4de2e01@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7820307.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-28T18:50:35.739Z"
+  },
+  {
+    "recordId": "NC-7845630",
+    "address": "5376 Elliott Meadow Drive, Powder Springs, GA 30127",
+    "recipient": "vwainwright@tratonhomes.com",
+    "messageId": "<c4542f8a-b50d-6b3b-7a48-ed7d55e2812b@foresightcmi.com>",
+    "dossierUrl": "https://www.fhinspectionsatl.com/dossiers/NC-7845630.html",
+    "stage": "PRE_DRYWALL",
+    "touch": 1,
+    "sentAt": "2026-12-28T18:50:55.450Z"
   }
 ]
