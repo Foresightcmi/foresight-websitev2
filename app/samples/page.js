@@ -163,7 +163,7 @@ export default function SampleReports() {
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-dark)' }}>
                 <div style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>2. Why It Matters (What Could This Mean)</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  Calm, plain-English context on how an item could affect daily comfort, safety, or future upkeep, without guesswork or alarmist wording.
+                  Calm, plain-English context on how an item could affect daily comfort, safety, or future upkeep, without guesswork or scare tactics.
                 </p>
               </div>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid #34d399' }}>
