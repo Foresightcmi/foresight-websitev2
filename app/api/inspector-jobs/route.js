@@ -1,5 +1,6 @@
 import tls from 'node:tls';
 import { checkSlidingRateLimit, safeEqualSecret } from '../../../lib/apiSecurity.js';
+import { INSPECTOR_JOB_OVERRIDES, applyInspectorJobOverrides } from '../../../lib/inspectorJobOverrides.js';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -171,6 +172,11 @@ function parseHgNotifierEmail(rawEmail) {
     ? 'Crawlspace'
     : (/UNFINISHED\s*BASEMENT/i.test(text) && !/Unfinished\s*Basement\?\s*:\s*no/i.test(text) ? 'Basement' : 'Slab');
 
+  const directionsRaw = text.match(/Directions[ \t]*:[ \t]*([^\r\n]*)/i)?.[1]?.trim() || '';
+  const directions = directionsRaw && !/^(?:Customer|Real\s*Estate|Service|Report\s*ID)\b/i.test(directionsRaw) ? directionsRaw : '';
+  const lotMatch = propertyAddress.match(/\b(Lot\s+[A-Za-z0-9\-]+)\b/i);
+  const subdivisionLot = lotMatch ? lotMatch[1].trim() : undefined;
+
   const rooms = text.match(/Rooms[ \t]*:[ \t]*([^\r\n]*)/i)?.[1]?.trim() || '';
   const mls = text.match(/MLS\s*#[ \t]*:[ \t]*([^\r\n]*)/i)?.[1]?.trim() || '';
   const pets = text.match(/Pet\s*Instructions[ \t]*:[ \t]*([^\r\n]*)/i)?.[1]?.trim() || '';
@@ -179,6 +185,7 @@ function parseHgNotifierEmail(rawEmail) {
 
   const noteParts = [
     reportId ? `Report ID: ${reportId}` : '',
+    directions ? `Directions: ${directions}` : '',
     rooms && !/^Privacy/i.test(rooms) ? `Rooms: ${rooms}` : '',
     mls && !/^Property/i.test(mls) ? `MLS #: ${mls}` : '',
     pets && !/^Year/i.test(pets) ? `Pets: ${pets}` : '',
@@ -204,9 +211,10 @@ function parseHgNotifierEmail(rawEmail) {
     inspectionTime,
     yearBuilt,
     squareFootage,
+    ...(subdivisionLot ? { subdivisionLot } : {}),
     foundationType,
     inspectionFee,
-    dueDiligenceDays: 7,
+    dueDiligenceDays: primaryMode === 'pre_drywall' ? 0 : 7,
     dueDiligenceNotes: noteParts.join(' • '),
     servicesOrdered,
     status: 'active'
@@ -215,11 +223,11 @@ function parseHgNotifierEmail(rawEmail) {
 
 async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
   return new Promise((resolve) => {
-    const socket = tls.connect(993, 'imap.gmail.com', { servername: 'imap.gmail.com', timeout: 14000 });
+    const socket = tls.connect(993, 'imap.gmail.com', { servername: 'imap.gmail.com', timeout: 16000 });
     let buffer = '';
     let step = 0;
     let hgRawBuffer = '';
-    const sinceStr = getImapSinceDate(21);
+    const sinceStr = getImapSinceDate(45);
 
     const finish = (jobs, canceledIds = []) => {
       try {
@@ -229,7 +237,7 @@ async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
       resolve({ jobs, canceledIds });
     };
 
-    const timer = setTimeout(() => finish([]), 14000);
+    const timer = setTimeout(() => finish([]), 16000);
     socket.on('error', () => {
       clearTimeout(timer);
       resolve({ jobs: [], canceledIds: [] });
@@ -262,6 +270,7 @@ async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
           });
         }
       }
+      applyInspectorJobOverrides(activeByAddr, canceledSet, INSPECTOR_JOB_OVERRIDES);
       const todayIso = getEasternTodayIso();
       const allActive = Array.from(activeByAddr.values()).filter(
         j => includePast || (j.inspectionDate || '') >= todayIso
@@ -297,7 +306,7 @@ async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
           clearTimeout(timer);
           return finish([]);
         }
-        const recentIds = ids.slice(-20).join(',');
+        const recentIds = ids.slice(-40).join(',');
         step = 4; buffer = '';
         socket.write(`A4 FETCH ${recentIds} (BODY.PEEK[])\r\n`);
       } else if (step === 4 && (buffer.includes('A4 OK') || buffer.includes('A4 BAD') || buffer.includes('A4 NO'))) {
@@ -309,7 +318,7 @@ async function fetchRecentHgJobsFromImap(user, pass, includePast = false) {
         const pIds = searchLine ? searchLine[1].trim().split(/\s+/).filter(Boolean) : [];
         if (pIds.length === 0) return finalizeMessages('');
         step = 6; buffer = '';
-        socket.write(`A6 FETCH ${pIds.slice(-20).join(',')} (BODY.PEEK[HEADER.FIELDS (SUBJECT)])\r\n`);
+        socket.write(`A6 FETCH ${pIds.slice(-30).join(',')} (BODY.PEEK[HEADER.FIELDS (SUBJECT)])\r\n`);
       } else if (step === 6 && (buffer.includes('A6 OK') || buffer.includes('A6 BAD') || buffer.includes('A6 NO'))) {
         return finalizeMessages(buffer);
       }
