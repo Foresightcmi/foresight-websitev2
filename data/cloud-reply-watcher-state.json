@@ -99,9 +99,17 @@
     "<6b319502.8da0aad4.1646f4.7ae7@mx.google.com>",
     "<CANEGgBnDGOHPxTnChaipAj6vb6raNVKBDB2wPjf8bp01U1P8_Q@mail.gmail.com>",
     "<6b31970d.679b5be5.84bc2.b105@mx.google.com>",
-    "<f86ece51-365d-30a1-9f15-048c497a0c40@digital.costco.com>"
+    "<f86ece51-365d-30a1-9f15-048c497a0c40@digital.costco.com>",
+    "<lJIPSuiBScqklVPX5ifbpw@geopod-ismtpd-canary-0>",
+    "<08p11g00000000000njguu0006mf82z60mjidhg6oo30c1g6gojichj@mail.gmail.com>",
+    "<11457d4b-b84e-47e5-b4d9-07c413ab2d6c@facebookmail.com>",
+    "<1798436202.192622@dmarc.yahoo.com>",
+    "<1798438893.50812@dmarc.yahoo.com>",
+    "<1798439561.506878@dmarc.yahoo.com>",
+    "<73f908d1-4700-4449-9cb7-aa2f52f5c5be@us-4.mimecastreport.com>",
+    "<1798442600.896969@dmarc.yahoo.com>"
   ],
-  "lastRunUtc": "2026-12-28T02:02:25.289Z",
+  "lastRunUtc": "2026-12-28T09:58:46.474Z",
   "totalWarmAlerts": 0,
   "totalOptOuts": 6
 }
