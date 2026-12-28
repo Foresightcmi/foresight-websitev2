@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">6</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (2)</option>
+          <option value="ALL">📍 All Cities (6)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_b0cadb5032","role":"BUYER_AGENT","name":"Queteria Kinnebrew","first":"Queteria","phone":"(404) 660-6234","clean_phone":"4046606234","brokerage":"Keller Williams Realty West Atlanta","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"6451 Alford Circle","price":"$247,000","raw_price":247000,"date":"2026-12-27"},{"id":"fmls_pending_1407067e33","role":"BUYER_AGENT","name":"Eric Helm","first":"Eric","phone":"(404) 732-2195","clean_phone":"4047322195","brokerage":"Keller Williams Realty West Atlanta","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"3251 Basil Oak Drive","price":"$359,990","raw_price":359990,"date":"2026-12-28"}];
+    const underContractFilers = [{"id":"fmls_pending_b0cadb5032","role":"BUYER_AGENT","name":"Queteria Kinnebrew","first":"Queteria","phone":"(404) 660-6234","clean_phone":"4046606234","brokerage":"Keller Williams Realty West Atlanta","city":"Lithonia","quadrant":"EAST","mlsFeed":"FMLS","address":"6451 Alford Circle","price":"$247,000","raw_price":247000,"date":"2026-12-27"},{"id":"fmls_pending_e2bdb0505d","role":"BUYER_AGENT","name":"Esra Morgan","first":"Esra","phone":"(404) 916-0623","clean_phone":"4049160623","brokerage":"Berkshire Hathaway HomeServices Georgia Properties","city":"Roswell","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"255 Hembree Forest Circle","price":"$385,000","raw_price":385000,"date":"2026-12-28"},{"id":"fmls_pending_f17ad8689c","role":"BUYER_AGENT","name":"Christy Taylor","first":"Christy","phone":"(470) 485-3736","clean_phone":"4704853736","brokerage":"Your Home Sold Guaranteed Realty, LLC.","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"2848 Lost Lakes Way","price":"$405,000","raw_price":405000,"date":"2026-12-28"},{"id":"fmls_pending_e36850b729","role":"BUYER_AGENT","name":"RYAN C ASSAD","first":"RYAN","phone":"(678) 520-8661","clean_phone":"6785208661","brokerage":"Keller Williams Realty Atlanta Partners","city":"Roswell","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"2065 Darien Park Drive","price":"$715,000","raw_price":715000,"date":"2026-12-27"},{"id":"fmls_pending_1407067e33","role":"BUYER_AGENT","name":"Eric Helm","first":"Eric","phone":"(404) 732-2195","clean_phone":"4047322195","brokerage":"Keller Williams Realty West Atlanta","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"3251 Basil Oak Drive","price":"$359,990","raw_price":359990,"date":"2026-12-28"},{"id":"fmls_pending_d797016ea3","role":"LIST_AGENT","name":"Mary Rose Perez","first":"Mary","phone":"(404) 237-5000","clean_phone":"4042375000","brokerage":"Atlanta Fine Homes Sotheby's International","city":"Roswell","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"2065 Darien Park Drive","price":"$715,000","raw_price":715000,"date":"2026-12-27"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
