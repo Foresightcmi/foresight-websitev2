@@ -11,6 +11,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { PROTECTED_SERVICE_CITY_PATHS } from '../lib/pseoIndexPolicy.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -39,6 +40,12 @@ async function main() {
   }
 
   urls.push(
+    `${SITE_URL}/research`,
+    `${SITE_URL}/research/atlanta-home-inspection-findings-2026`,
+    `${SITE_URL}/research/atlanta-new-construction-pre-drywall-findings`,
+    `${SITE_URL}/research/dekalb-county-home-inspection-findings`,
+    `${SITE_URL}/research/metro-atlanta-home-repair-credit-guide`,
+    `${SITE_URL}/developers`,
     `${SITE_URL}/ai-fact-sheet`,
     `${SITE_URL}/.well-known/brand-facts.json`,
     `${SITE_URL}/llms.txt`,
@@ -58,6 +65,11 @@ async function main() {
     `${SITE_URL}/privacy`,
     `${SITE_URL}/terms`
   );
+
+  // Add every protected Top-3 & priority service-city URL (rescued to index,follow)
+  for (const protectedPath of PROTECTED_SERVICE_CITY_PATHS) {
+    urls.push(`${SITE_URL}${protectedPath}`);
+  }
 
   // Add all canonical service hubs and Atlanta commercial pages
   const servicesFile = path.join(__dirname, '..', 'data', 'services-pseo.json');

@@ -37,3 +37,9 @@ jobs:
 
       - name: Verify Clean Production Build
         run: npm run build
+
+      - name: Run Core SEO, pSEO Quality & Swarm Regression Gates
+        run: |
+          node scripts/audit-core-seo.mjs
+          node scripts/audit-pseo-quality.mjs --strict
+          node --test scripts/__tests__/swarm-*.test.mjs
