@@ -38,7 +38,7 @@
   - Write like a trusted, knowledgeable neighbor across all five audiences: first-time buyers, buyers' agents, sellers, investors, and new construction buyers. Never sound like an ad agency.
   - Keep it warm, plain-spoken, and confident. Use contractions and short sentences (12-20 words average, max 35). Explain any building code term in plain English right beside it.
   - Always open with the buyer's or agent's real worry first (for example, "Buying a home is a big decision"), never with our company. Explain what we check and what it can save them.
-  - Close video scripts with: "Hindsight can be expensive ... Call Foresight!" (0.9s natural pause).
+  - Close video scripts with: "Hindsight is expensive... call Foresight!" (0.9s natural pause).
   - Skip all hype superlatives, empty guarantees, and AI clichés listed in GEMINI.md and AGENTS.md. The only exception is naming our official $10,000 Elite Master Warranty.
   - Keep copy free of visible asterisks, em-dash chains, contrast framing, broetry, and our street address.
   - Always use our approved plain-English terms from GEMINI.md: calibrated infrared thermal camera, interactive digital report, Digital Repair Request Builder, Georgia Repair Amendment, Purchase Agreement, and regional contractor cost data.

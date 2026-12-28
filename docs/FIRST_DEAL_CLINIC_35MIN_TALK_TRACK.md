@@ -75,4 +75,4 @@ Every full residential inspection also carries $35,000 in combined zero-deductib
 
 Bookmark our free field sheet and tools at fhinspectionsatl.com/first-deal, and feel free to scan the QR code on your handout anytime. What questions do you have about your first upcoming inspection?
 
-Hindsight can be expensive ... Call Foresight!
+Hindsight is expensive... call Foresight!

@@ -26,7 +26,7 @@ const RC_URL = `${SITE}/research/metro-atlanta-home-repair-credit-guide`;
 const OUT_JSON = path.join(ROOT, 'data', 'authority', 'omnipresence-content-pack-2026.json');
 const OUT_MD = path.join(ROOT, 'data', 'authority', 'omnipresence-content-pack-2026.md');
 
-const CLOSE = 'Hindsight can be expensive ... Call Foresight!';
+const CLOSE = 'Hindsight is expensive... call Foresight!';
 
 const youtubeScripts = [
   {
