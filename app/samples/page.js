@@ -87,7 +87,7 @@ export default function SampleReports() {
                   Browse Sample Reports by Home Style
                 </h2>
                 <p style={{ color: 'var(--color-gray-dark)', margin: 0, fontSize: '1.05rem', maxWidth: '750px', lineHeight: 1.6 }}>
-                  Pick a home style below to look through a real interactive digital report delivered in Metro Atlanta. Every finding uses plain-English high-school reading level notes sorted into Observation, What This Could Mean, and Recommendation—paired with photos, videos, and infrared thermal scans. <em>(We&apos;ve removed street addresses, house numbers, and client names to protect privacy.)</em>
+                  Pick a home style below to look through a real interactive digital report delivered in Metro Atlanta. Every finding uses calm, plain-English notes sorted into What We Found (Observation), Why It Matters (What Could This Mean), and How to Resolve It Smoothly (Recommendations), paired with photos, videos, and infrared thermal scans. <em>(We&apos;ve removed street addresses, house numbers, and client names to protect privacy.)</em>
                 </p>
               </div>
 
@@ -155,21 +155,21 @@ export default function SampleReports() {
 
             <div className="grid grid-3" style={{ gap: '1.5rem' }}>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-red)' }}>
-                <div style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>1. The Observation</div>
+                <div style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>1. What We Found (Observation)</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  We show you clearly what we found, like moisture staining in the attic, an outdated breaker panel, or a missing GFCI (ground-fault safety) outlet.
+                  Plain, clear factual notes describing what we saw, while also pointing out what looks solid and intact from our visible vantage point.
                 </p>
               </div>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid var(--color-dark)' }}>
-                <div style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>2. What This Means</div>
+                <div style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>2. Why It Matters (What Could This Mean)</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  We explain the real-world impact, potential safety hazard, or risk of future costly structural or mechanical damage.
+                  Calm, plain-English context on how an item could affect daily comfort, safety, or future upkeep, without guesswork or alarmist wording.
                 </p>
               </div>
               <div style={{ background: 'var(--color-white)', padding: '1.5rem', borderRadius: 'var(--radius-md)', borderLeft: '4px solid #34d399' }}>
-                <div style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>3. Recommended Action</div>
+                <div style={{ fontSize: '1.15rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--color-dark)' }}>3. How to Resolve It Smoothly (Recommendations)</div>
                 <p style={{ fontSize: '0.95rem', color: 'var(--color-gray-dark)', lineHeight: 1.5 }}>
-                  We provide a clear recommendation on the exact licensed trade contractor to evaluate further and repair before closing.
+                  Straightforward, constructive next steps naming the right qualified licensed trade pro to evaluate and address each item before closing.
                 </p>
               </div>
             </div>
