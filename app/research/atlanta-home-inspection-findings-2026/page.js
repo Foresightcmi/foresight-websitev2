@@ -10,12 +10,11 @@ import {
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/research/atlanta-home-inspection-findings-2026`;
-const CSV_URL = `${SITE_URL}/research/atlanta-home-inspection-findings-2026.csv`;
 
 export const metadata = {
-  title: 'Metro Atlanta Home Inspection Findings (2022–2026, n=567)',
+  title: { absolute: 'Metro Atlanta Home Inspection Findings (n=567, 2022-2026)' },
   description:
-    'Original field data from 567 completed Metro Atlanta home inspections across 11 counties, including DeKalb (n=113) and new construction (n=104). Download the open CSV.',
+    'Findings from 567 completed Metro Atlanta home inspections across 11 counties, with an open CSV you can download and cite.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'Metro Atlanta Home Inspection Findings Study (n=567)',
@@ -38,6 +37,7 @@ export default function AtlantaFieldFindingsStudyPage() {
     datePublished: '2026-12-23',
     dateModified: study.generatedOn,
     mainEntityOfPage: PAGE_URL,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#aeo-direct-answer'] },
     author: {
       '@type': 'Person',
       name: 'Christopher Boykin',
@@ -56,38 +56,10 @@ export default function AtlantaFieldFindingsStudyPage() {
     },
   };
 
-  const datasetJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Dataset',
-    name: 'Metro Atlanta Home Inspection Field Findings Dataset (2022–2026)',
-    description:
-      'Anonymized aggregate summary of 567 completed residential home inspections in Metro Atlanta (2022-01-18 to 2026-11-02). Subgroups under n=10 are suppressed.',
-    url: PAGE_URL,
-    creator: {
-      '@type': 'Person',
-      name: 'Christopher Boykin',
-      url: `${SITE_URL}/about/christopher-boykin`,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Foresight Home Inspections, LLC',
-      url: SITE_URL,
-    },
-    temporalCoverage: `${methodology.dateRange.from}/${methodology.dateRange.to}`,
-    spatialCoverage: 'Metro Atlanta, Georgia, USA',
-    distribution: [
-      {
-        '@type': 'DataDownload',
-        encodingFormat: 'text/csv',
-        contentUrl: CSV_URL,
-      },
-    ],
-  };
 
   return (
     <main style={{ background: '#FFFFFF', color: '#0F172A', overflowX: 'clip' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd).replace(/</g, '\\u003c') }} />
 
       <section style={{ background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 100%)', color: '#FFFFFF', padding: '3.5rem 0 3rem' }}>
         <div className="container" style={{ maxWidth: '980px' }}>
@@ -99,8 +71,9 @@ export default function AtlantaFieldFindingsStudyPage() {
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(1.9rem, 4vw, 2.85rem)', lineHeight: 1.18, margin: '0 0 1rem', fontWeight: 800 }}>
             Metro Atlanta Home Inspection Field Findings (2022–2026)
           </h1>
+          <h2 style={{ color: '#FFFFFF', fontSize: '1.3rem', fontWeight: 800, lineHeight: 1.3, margin: '0 0 0.6rem' }}>How many Metro Atlanta homes have findings worth fixing?</h2>
           <p id="aeo-direct-answer" style={{ color: '#F1F5F9', fontSize: '1.1rem', lineHeight: 1.65, margin: '0 0 1.5rem' }}>
-            Across {methodology.studyN} completed Metro Atlanta home inspections between January 2022 and November 2026, 99.8% had at least one summary-flagged item, 93.3% had 5 or more, and 70.7% had 10 or more (median 13 items per home, mean {overall.meanSummaryItemsPerHome}). Even among {byBuildStatus.newConstruction.n} new construction homes, 100% had at least one summary item (median {byBuildStatus.newConstruction.medianSummaryItemsPerHome}).
+            Across 567 completed Metro Atlanta home inspections from January 2022 to November 2026, 99.8% had at least one item flagged in the report summary. Overall, 93.3% had five or more and 70.7% had ten or more. The median home carried 13 flagged items, and the average was 13.3. Interiors, doors and windows came up most often at 94.5% of homes, followed by plumbing at 91.9% and exterior drainage at 88.9%. Even the 104 new construction homes in the study all had at least one flagged item, with a median of 7. Electrical items appeared in 82.9% of homes and roofing in 70.9%. Older homes carried more flagged items than newer ones. DeKalb County supplied the largest sample at 113 homes. These numbers come from one Metro Atlanta inspection firm, so treat them as a local picture and not a statewide survey. You can download the open CSV and quote any figure with attribution.
           </p>
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
             <a href="/research/atlanta-home-inspection-findings-2026.csv" download className="btn btn-gold" style={{ padding: '0.75rem 1.25rem', fontWeight: 800 }}>

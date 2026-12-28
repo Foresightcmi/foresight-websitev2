@@ -12,9 +12,9 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/research/dekalb-county-home-inspection-findings`;
 
 export const metadata = {
-  title: 'DeKalb County Home Inspection Findings (n=113) & Low-Flow Guide',
+  title: { absolute: 'DeKalb County Home Inspection Findings (n=113)' },
   description:
-    'Real inspection findings from 113 completed DeKalb County homes across Decatur, Lithonia, Stone Mountain, and Tucker, plus unincorporated DeKalb Low-Flow rules.',
+    'What 113 DeKalb County home inspections found, plus the unincorporated DeKalb Low-Flow certificate rules for buyers.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'DeKalb County Home Inspection Findings (n=113)',
@@ -40,6 +40,7 @@ export default function DeKalbFindingsPage() {
     datePublished: '2026-12-23',
     dateModified: study.generatedOn,
     mainEntityOfPage: PAGE_URL,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#aeo-direct-answer'] },
     author: {
       '@type': 'Person',
       name: 'Christopher Boykin',
@@ -66,8 +67,9 @@ export default function DeKalbFindingsPage() {
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(1.9rem, 4vw, 2.75rem)', lineHeight: 1.18, margin: '0 0 1rem', fontWeight: 800 }}>
             DeKalb County Home Inspection Findings (n={dekalb.n})
           </h1>
+          <h2 style={{ color: '#FFFFFF', fontSize: '1.3rem', fontWeight: 800, lineHeight: 1.3, margin: '0 0 0.6rem' }}>What do DeKalb County home inspections usually find?</h2>
           <p id="aeo-direct-answer" style={{ color: '#F1F5F9', fontSize: '1.1rem', lineHeight: 1.65, margin: '0 0 1.4rem' }}>
-            DeKalb County accounts for the largest share of our Metro Atlanta study ({dekalb.n} completed inspections from {study.methodology.dateRange.from} to {study.methodology.dateRange.to}). DeKalb homes averaged {dekalb.meanSummaryItemsPerHome} summary-flagged items with a median of {dekalb.medianSummaryItemsPerHome}, higher than our overall Metro Atlanta median of {study.overall.medianSummaryItemsPerHome}.
+            Across 113 completed DeKalb County home inspections, the median home had 15 flagged summary items and the average was 14.7, compared with a Metro Atlanta median of 13. Interiors, doors and windows and plumbing each appeared in 96.5% of homes, electrical in 90.3%, exterior and drainage in 85.8%, and heating and cooling in 82.3%. Fulton averaged 12.9 items, Gwinnett 14.3, and Cobb 11.9, while Rockdale and Clayton, two smaller samples, ran higher at 15.6 and 15.1. DeKalb is the largest county in our 567-home study, though it is still one firm&apos;s sample and not a random survey. If you are closing on a home in unincorporated DeKalb, the county also asks for a signed Low-Flow Plumbing Fixture Certificate before water service transfers. We check fixture flow rates and sign it for $75 with a home inspection or $125 on its own.
           </p>
           <a href="/guides/dekalb-county-homebuyer-low-flow-guide-2026.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.75rem 1.25rem', fontWeight: 800 }}>
             Download DeKalb Buyer &amp; Low-Flow PDF Guide

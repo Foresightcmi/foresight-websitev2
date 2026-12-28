@@ -48,9 +48,20 @@ const GF4_MUL = [
   [0, 3, 1, 2],
 ];
 
-function makeOrthoPicker(rank) {
+function fnvSeedIdx(seed, salt, modulo) {
+  let h = 2166136261 >>> 0;
+  const s = `${seed}|${salt}`;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h % modulo;
+}
+
+function makeOrthoPicker(seedInput) {
   const seen = {};
   const byKey = {};
+  const baseSeed = String(seedInput ?? '0');
   return (arr, key = null) => {
     const n = arr.length;
     if (n <= 1) return arr[0];
@@ -60,26 +71,8 @@ function makeOrthoPicker(rank) {
     }
     const m = seen[n] || 0;
     seen[n] = m + 1;
-    let idx;
-    if (n === 4) {
-      const lo = rank & 3;
-      const hi = (rank >> 2) & 3;
-      const k = m % 5;
-      idx = k === 0 ? lo : k === 1 ? hi : (lo ^ GF4_MUL[k - 1][hi]);
-    } else if (n === 5) {
-      const lo = rank % 5;
-      const hi = Math.floor(rank / 5) % 5;
-      const k = m % 6;
-      idx = k === 0 ? lo : k === 1 ? hi : ((lo + (k - 1) * hi) % 5);
-    } else if (n === 3) {
-      const lo = rank % 3;
-      const hi = Math.floor(rank / 3) % 3;
-      const g = Math.floor(rank / 9) % 3;
-      const k = m % 4;
-      idx = k === 0 ? (lo + g) % 3 : k === 1 ? (hi + g * 2) % 3 : k === 2 ? (lo + hi + g) % 3 : (lo + 2 * hi + g * 2) % 3;
-    } else {
-      idx = (rank + m) % n;
-    }
+    const salt = groupKey || `slot_${n}_${m}`;
+    const idx = fnvSeedIdx(baseSeed, salt, n);
     if (groupKey) byKey[groupKey] = idx;
     return arr[idx];
   };
@@ -842,13 +835,10 @@ export default async function ServiceCityPage({ params }) {
 
   const synthesis = buildServiceCitySynthesis(normalizedService, resolvedParams.city);
   const profile = synthesis?.profile || null;
-  const uniqueCounties = [...new Set(cities.map(c => c.County))];
-  const countyIdx = Math.max(0, uniqueCounties.indexOf(county));
-  const countyMembers = cities.filter(c => c.County === county);
-  const countyRank = Math.max(0, countyMembers.findIndex(c => toSlug(c['City Name']) === resolvedParams.city));
-  const orthoRank = (countyRank + countyIdx * 3) % 16;
-  const protocol = buildServiceCityProtocol(normalizedService, cityName, county, zip, profile, orthoRank);
-  const deepSection = buildServiceCityDeepSection(normalizedService, cityName, county, zip, profile, orthoRank);
+  const orthoSeed = `${resolvedParams.city}|${normalizedService}|${zip}|${county}`;
+  const protocol = buildServiceCityProtocol(normalizedService, cityName, county, zip, profile, orthoSeed);
+  const deepSection = buildServiceCityDeepSection(normalizedService, cityName, county, zip, profile, orthoSeed);
+  const ui = synthesis?.uiCopy || null;
   const countyCensusList = loadCountyCensus();
   const countyWikidataUri = countyCensusList.find(
     c => c.slug === countySlug || String(c.county || '').toLowerCase() === county.toLowerCase()
@@ -1079,7 +1069,7 @@ export default async function ServiceCityPage({ params }) {
             {serviceData.icon} {serviceData.badge}
           </span>
           <h1 style={{ fontSize: '2.75rem', marginBottom: '1.25rem', lineHeight: 1.2, color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
-            {serviceData.h1Title ? serviceData.h1Title.replace(/{city}/g, cityName) : `${cityName}, GA ${serviceName}`}: <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.35)' }}>Certified 2-Inspector Team</span>
+            {serviceData.h1Title ? serviceData.h1Title.replace(/{city}/g, cityName) : `${cityName}, GA ${serviceName}`}: <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.35)' }}>{ui?.h1Suffix || 'Certified 2-Inspector Team'}</span>
           </h1>
           <p style={{ maxWidth: '750px', margin: '0 auto 2.5rem', fontSize: '1.15rem', lineHeight: 1.6, color: '#F1F5F9', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             {synthesis?.headlineSummary || serviceData.heroSub.replace(/{city}/g, cityName)}
@@ -1143,21 +1133,17 @@ export default async function ServiceCityPage({ params }) {
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                What does a {serviceName.toLowerCase()} in {cityName}, GA cost and cover?
+                {ui?.aeoHeading || `What does a ${serviceName.toLowerCase()} in ${cityName}, GA cost and cover?`}
               </h2>
               <span style={{ fontSize: '0.78rem', background: '#f8fafc', color: '#334155', border: '1px solid #cbd5e1', padding: '0.2rem 0.6rem', borderRadius: '4px', fontWeight: 600 }}>
                 Reviewed by Christopher Boykin, CMI #MICB-1082
               </span>
             </div>
             <p id="aeo-direct-answer" style={{ fontSize: '1.02rem', lineHeight: 1.6, color: '#0f172a', fontWeight: 500, margin: '0 0 0.75rem 0' }}>
-              {keepLegacyDirectAnswer ? (
-                <><strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) performs 4.8★ {serviceName.toLowerCase()} in {cityName}, GA ({serviceData.price === 'Call for Quote' ? 'Call 678-480-2110 for Quote' : serviceData.price.replace(/^From\s+/i, 'from ')}) with two inspectors on site and 24-hour digital reporting.</>
-              ) : (
-                buildCityDirectAnswer()
-              )}
+              {synthesis?.aioCitableBlock || buildCityDirectAnswer()}
             </p>
             <p style={{ fontSize: '0.84rem', color: '#475569', margin: '0 0 0.75rem 0', paddingLeft: '0.7rem', borderLeft: '3px solid #cbd5e1' }}>
-              Two inspectors working in parallel keep {cityName} appointments thorough without solo fatigue, and same-day reporting protects your Georgia due diligence clock.
+              {ui?.aeoSubnote || `Two inspectors working in parallel keep ${cityName} appointments thorough without solo fatigue, and same-day reporting protects your Georgia due diligence clock.`}
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', paddingTop: '0.75rem', borderTop: '1px solid #f1f5f9', fontSize: '0.875rem', color: '#475569' }}>
               <div><strong>Price:</strong> {serviceData.price}</div>
@@ -1205,10 +1191,10 @@ export default async function ServiceCityPage({ params }) {
                 {synthesis?.paragraphs?.[0]?.body || serviceData.overview.replace(/{city}/g, cityName)}
               </p>
               <p style={{ color: '#475569', fontSize: '0.9rem', lineHeight: 1.55, margin: '0 0 0.5rem' }}>
-                <strong>Standards:</strong> {serviceData.standards}
+                <strong>{ui?.standardsLabel || 'Standards:'}</strong> {ui?.standardsLine || serviceData.standards}
               </p>
               <p style={{ color: '#475569', fontSize: '0.9rem', lineHeight: 1.55, margin: 0 }}>
-                <strong>Equipment:</strong> {serviceData.equipment}
+                <strong>{ui?.equipmentLabel || 'Equipment:'}</strong> {ui?.equipmentLine || serviceData.equipment}
               </p>
             </div>
 
@@ -1218,12 +1204,16 @@ export default async function ServiceCityPage({ params }) {
                 {serviceData.price}
               </div>
               <p style={{ color: '#E2E8F0', fontSize: '0.9rem', marginBottom: '1.25rem' }}>
-                {serviceData.priceDetails}
+                {ui?.cardSub || serviceData.priceDetails}
               </p>
               <ul style={{ textAlign: 'left', listStyle: 'none', padding: 0, margin: '0 0 1.25rem 0', color: '#F8FAFC', fontSize: '0.9rem', display: 'grid', gap: '0.45rem' }}>
-                <li><span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>✓</span> {serviceData.price === 'Call for Quote' ? '$35,000 Combined Warranty — Included when bundled with a Full Residential Inspection' : '$35,000 Combined Protection ($0 Deductible)'}</li>
-                <li><span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>✓</span> Certified Master Inspector® Led Team</li>
-                <li><span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>✓</span> Interactive Digital Report Within 24 Hours</li>
+                {(ui?.cardBullets || [
+                  serviceData.price === 'Call for Quote' ? '$35,000 Combined Warranty — Included when bundled with a Full Residential Inspection' : '$35,000 Combined Protection ($0 Deductible)',
+                  'Certified Master Inspector® Led Team',
+                  'Interactive Digital Report Within 24 Hours'
+                ]).map((b, idx) => (
+                  <li key={idx}><span style={{ color: 'var(--color-gold)', fontWeight: 700 }}>✓</span> {b}</li>
+                ))}
               </ul>
               <Link href="/quote" className="btn btn-primary" style={{ width: '100%', display: 'block' }}>
                 {serviceData.price === 'Call for Quote' ? 'Request Custom Quote' : 'Calculate Instant Quote'}
@@ -1260,19 +1250,65 @@ export default async function ServiceCityPage({ params }) {
             </div>
           )}
 
+          {synthesis?.localWalkthrough && (
+            <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid #0f172a', borderRadius: 'var(--radius-md)', padding: '1.5rem 1.75rem', marginBottom: '2rem' }}>
+              <h2 style={{ fontSize: '1.3rem', color: '#0f172a', margin: '0 0 0.75rem' }}>{synthesis.localWalkthrough.heading}</h2>
+              {synthesis.localWalkthrough.paragraphs.map((para, idx) => (
+                <p key={idx} style={{ fontSize: '0.95rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.75rem' }}>{para}</p>
+              ))}
+              <ul style={{ margin: '0 0 0.85rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.45rem', fontSize: '0.92rem', lineHeight: 1.55, color: '#334155' }}>
+                {synthesis.localWalkthrough.checkpoints.map((pt, i) => (
+                  <li key={i}>{pt}</li>
+                ))}
+              </ul>
+              <p style={{ margin: 0, fontSize: '0.9rem', color: '#0f172a', fontWeight: 600 }}>{synthesis.localWalkthrough.deliverable}</p>
+            </div>
+          )}
+
+          {synthesis?.fieldFindingsSection && (
+            <div style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', padding: '1.5rem 1.75rem', marginBottom: '2rem' }}>
+              <h2 style={{ fontSize: '1.3rem', color: '#0f172a', margin: '0 0 0.75rem' }}>{synthesis.fieldFindingsSection.heading}</h2>
+              {synthesis.fieldFindingsSection.paragraphs.map((para, idx) => (
+                <p key={idx} style={{ fontSize: '0.95rem', lineHeight: 1.65, color: '#334155', margin: idx === synthesis.fieldFindingsSection.paragraphs.length - 1 ? 0 : '0 0 0.8rem' }}>{para}</p>
+              ))}
+            </div>
+          )}
+
+          {synthesis?.neighborComparisonBrief && (
+            <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderTop: '4px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.5rem 1.75rem', marginBottom: '2rem' }}>
+              <h2 style={{ fontSize: '1.28rem', color: '#0f172a', margin: '0 0 0.7rem' }}>{synthesis.neighborComparisonBrief.heading}</h2>
+              <p style={{ fontSize: '0.94rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.85rem' }}>{synthesis.neighborComparisonBrief.concessionLine}</p>
+              <ul style={{ margin: '0 0 0.9rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.4rem', fontSize: '0.9rem', lineHeight: 1.55, color: '#334155' }}>
+                {synthesis.neighborComparisonBrief.neighborSentences.map((s, idx) => (
+                  <li key={idx}>{s}</li>
+                ))}
+              </ul>
+              <ul style={{ margin: '0 0 0.9rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.4rem', fontSize: '0.9rem', lineHeight: 1.55, color: '#334155' }}>
+                {synthesis.neighborComparisonBrief.eraReplacementLines.map((s, idx) => (
+                  <li key={idx}>{s}</li>
+                ))}
+              </ul>
+              <ul style={{ margin: 0, paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.88rem', lineHeight: 1.5, color: '#475569' }}>
+                {synthesis.neighborComparisonBrief.tradeLines.map((s, idx) => (
+                  <li key={idx}>{s}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {profile && (
             <div style={{ border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
               <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.75rem 1.25rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
-                <h2 style={{ fontSize: '1rem', margin: 0, color: '#ffffff' }}>2024 Census Housing Stock — {cityName} ({profile.medianYearBuilt} Med. Year &bull; {fmtMoney(profile.medianHomeValue)} Med. Value)</h2>
+                <h2 style={{ fontSize: '1rem', margin: 0, color: '#ffffff' }}>{ui?.censusTitle || `2024 Census Housing Stock — ${cityName} (${profile.medianYearBuilt} Med. Year • ${fmtMoney(profile.medianHomeValue)} Med. Value)`}</h2>
                 <span style={{ fontSize: '0.78rem', color: '#fbbf24', fontWeight: 600 }}>{fmtPct(profile.pctSingleFamilyDetached)} Detached &bull; {profile.radonZoneLabel}</span>
               </div>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.86rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th style={{ padding: '0.5rem 0.95rem' }}>{cityName} Era</th>
-                      <th style={{ padding: '0.5rem 0.95rem' }}>Homes</th>
-                      <th style={{ padding: '0.5rem 0.95rem' }}>Share</th>
+                      <th style={{ padding: '0.5rem 0.95rem' }}>{ui?.eraCols?.[0] || `${cityName} Era`}</th>
+                      <th style={{ padding: '0.5rem 0.95rem' }}>{ui?.eraCols?.[1] || 'Homes'}</th>
+                      <th style={{ padding: '0.5rem 0.95rem' }}>{ui?.eraCols?.[2] || 'Share'}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1307,17 +1343,17 @@ export default async function ServiceCityPage({ params }) {
           {synthesis?.defectRiskMatrix?.length > 0 && (
             <div style={{ marginBottom: '2rem', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
               <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.8rem 1.25rem', fontWeight: 700, fontSize: '1rem' }}>
-                {cityName} {serviceName} Risk Matrix ({county} County{zip ? ` • ZIP ${zip}` : ''})
+                {ui?.riskMatrixTitle || `${cityName} ${serviceName} Risk Matrix (${county} County${zip ? ` • ZIP ${zip}` : ''})`}
               </div>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.86rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th style={{ padding: '0.55rem 0.85rem' }}>System Priority</th>
-                      <th style={{ padding: '0.55rem 0.85rem' }}>Risk</th>
-                      <th style={{ padding: '0.55rem 0.85rem' }}>Local Trigger</th>
-                      <th style={{ padding: '0.55rem 0.85rem' }}>Field Verification</th>
-                      <th style={{ padding: '0.55rem 0.85rem' }}>ZIP Credit Range</th>
+                      <th style={{ padding: '0.55rem 0.85rem' }}>{ui?.riskCols?.[0] || 'System Priority'}</th>
+                      <th style={{ padding: '0.55rem 0.85rem' }}>{ui?.riskCols?.[1] || 'Risk'}</th>
+                      <th style={{ padding: '0.55rem 0.85rem' }}>{ui?.riskCols?.[2] || 'Local Trigger'}</th>
+                      <th style={{ padding: '0.55rem 0.85rem' }}>{ui?.riskCols?.[3] || 'Field Verification'}</th>
+                      <th style={{ padding: '0.55rem 0.85rem' }}>{ui?.riskCols?.[4] || 'ZIP Credit Range'}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1339,7 +1375,7 @@ export default async function ServiceCityPage({ params }) {
           {synthesis?.repairCreditScenarios?.length > 0 && (
             <div style={{ marginBottom: '2rem' }}>
               <h2 style={{ fontSize: '1.4rem', color: '#0f172a', marginBottom: '1rem' }}>
-                ZIP {zip || cityName} Repair Credit Scenarios
+                {ui?.creditHeading || `ZIP ${zip || cityName} Repair Credit Scenarios`}
               </h2>
               <div className="grid grid-3" style={{ gap: '1rem', marginBottom: '1.25rem' }}>
                 {synthesis.repairCreditScenarios.map((sc) => (
@@ -1414,7 +1450,7 @@ export default async function ServiceCityPage({ params }) {
       <section className="section bg-white" style={{ borderTop: '1px solid #e2e8f0' }}>
         <div className="container" style={{ maxWidth: '880px' }}>
           <div className="section-title text-center">
-            <h2>{serviceName} FAQs for <span style={{ color: 'var(--color-red)' }}>{cityName}, GA</span></h2>
+            <h2>{ui?.faqHeading || `${serviceName} FAQs for ${cityName}, GA`}</h2>
           </div>
           <div>
             {processedFaqs.map((faq, i) => (
@@ -1458,7 +1494,7 @@ export default async function ServiceCityPage({ params }) {
         <div className="container" style={{ maxWidth: '940px' }}>
           <div style={{ marginBottom: '2rem' }}>
             <h2 style={{ fontSize: '1.3rem', marginBottom: '1rem', color: 'var(--color-dark)', textAlign: 'center' }}>
-              Related {serviceName} Defect Guides for {cityName}
+              {ui?.relatedHeading || `Related ${serviceName} Defect Guides for ${cityName}`}
             </h2>
             <div style={{ display: 'flex', gap: '0.65rem', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '1.15rem' }}>
               {(SERVICE_DEFECT_MAP[normalizedService] || SERVICE_DEFECT_MAP['buyer-inspection']).map((item, idx) => (
@@ -1504,7 +1540,7 @@ export default async function ServiceCityPage({ params }) {
           </div>
 
           <h3 style={{ fontSize: '1.15rem', marginBottom: '0.9rem', textAlign: 'center' }}>
-            {serviceName} Nearby in {county} County
+            {ui?.nearbyHeading || `${serviceName} Nearby in ${county} County`}
           </h3>
           <div style={{ display: 'flex', gap: '0.65rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href={`/service-areas/counties/${countySlug}`} className="btn btn-outline" style={{ fontSize: '0.86rem', background: 'white', borderColor: 'var(--color-red)', color: 'var(--color-red)' }}>

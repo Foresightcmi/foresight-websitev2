@@ -32,7 +32,7 @@ const FROZEN_ANCHORS = {
     h1: 'Atlanta Full Home Inspections Two Certified Inspectors on Every Job.',
   },
   '/about': {
-    title: 'Meet Christopher Boykin CMI | Certified Master Inspector Atlanta | Foresight',
+    title: 'Christopher Boykin, CMI | Master Inspector | Foresight',
     h1: 'About Foresight Home Inspections',
   },
   '/blog': {

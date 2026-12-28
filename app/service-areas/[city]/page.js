@@ -405,7 +405,7 @@ export default async function CityPage({ params }) {
             <h1 style={{ marginBottom: '1rem', color: '#FFFFFF', textShadow: '0 2px 16px rgba(0,0,0,0.6)' }}>
               {cityName}, GA Local Housing Risks &amp; Inspection Services:{' '}
               <br />
-              <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.35)' }}>Two Certified Inspectors on Every Job (From $345)</span>
+              <span style={{ color: 'var(--color-gold)', textShadow: '0 2px 14px rgba(212, 175, 55, 0.35)' }}>{profile?.uiCopy?.heroH1Sub || 'Two Certified Inspectors on Every Job (From $345)'}</span>
             </h1>
             <p style={{ maxWidth: '750px', margin: '0 auto 2rem', fontSize: '1.12rem', lineHeight: 1.65, color: '#F1F5F9', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
               {introParagraph}
@@ -436,19 +436,18 @@ export default async function CityPage({ params }) {
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)', marginBottom: '1.75rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: 0 }}>
-                What local housing risks and inspection costs should buyers expect in {cityName}, GA?
+                {profile?.uiCopy?.aeoHeading || `What local housing risks and inspection costs should buyers expect in ${cityName}, GA?`}
               </h2>
               <Link href={`/service-areas/counties/${countySlug}`} style={{ fontSize: '0.85rem', color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>
                 {county} County Hub &rarr;
               </Link>
             </div>
             <p id="aeo-direct-answer" className="city-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (CMI Christopher Boykin, #MICB-1082) serves {cityName}, GA ({county} County{zip ? `, ZIP ${zip}` : ''}) From $345 ($295 condos) with two inspectors, infrared thermal scans, 4K aerial scans, and $35,000 combined protection.
-              {profile ? ` 2020-2024 Census data counts ${fmtNum(profile.housingUnits)} homes in ${cityName} (${profile.medianYearBuilt} median year, ${fmtMoney(profile.medianHomeValue)} median value, ${fmtPct(profile.pctBuiltBefore1980)} pre-1980).` : ''}
+              {profile?.aioCitableBlock || `Foresight Home Inspections, LLC (CMI Christopher Boykin, #MICB-1082) serves ${cityName}, GA (${county} County${zip ? `, ZIP ${zip}` : ''}) From $345 ($295 condos) with two inspectors, infrared thermal scans, 4K aerial roof views, and $35,000 combined protection.`}
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem', background: '#fff7ed', border: '1px solid #fed7aa', borderRadius: 'var(--radius-sm)', padding: '0.7rem 1rem', marginBottom: '0.9rem' }}>
               <div style={{ fontSize: '0.88rem', color: '#0f172a' }}>
-                <strong>Buying in {cityName}?</strong> Single-family homes &amp; townhomes From $345 • Condos From $295.
+                {profile?.uiCopy?.calloutText || `Buying in ${cityName}? Single-family homes & townhomes From $345 • Condos From $295.`}
               </div>
               <Link href={`/services/buyer-inspection/${slug}`} className="btn btn-primary" style={{ padding: '0.45rem 0.95rem', fontSize: '0.84rem', fontWeight: 700, whiteSpace: 'nowrap' }}>
                 {cityName} Buyer Inspection &rarr;
@@ -466,16 +465,16 @@ export default async function CityPage({ params }) {
           {profile && (
             <div style={{ border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
               <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.8rem 1.25rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
-                <h2 style={{ fontSize: '1.05rem', margin: 0, color: '#ffffff' }}>2024 U.S. Census Housing Stock &amp; Era Distribution — {cityName}, GA</h2>
+                <h2 style={{ fontSize: '1.05rem', margin: 0, color: '#ffffff' }}>{profile.uiCopy?.censusTableTitle || `2024 U.S. Census Housing Stock & Era Distribution — ${cityName}, GA`}</h2>
                 <span style={{ fontSize: '0.8rem', color: '#fbbf24', fontWeight: 600 }}>{profile.cohortLabel}</span>
               </div>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.87rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Construction Era ({cityName})</th>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Share of {cityName} Stock</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{profile.uiCopy?.eraCol1 || `Construction Era (${cityName})`}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{profile.uiCopy?.eraCol2 || 'Housing Units'}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{profile.uiCopy?.eraCol3 || `Share of ${cityName} Stock`}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -495,6 +494,33 @@ export default async function CityPage({ params }) {
                 </div>
                 <div style={{ fontSize: '0.76rem', color: '#64748b' }}>Source: {profile.sourceCitation}</div>
               </div>
+            </div>
+          )}
+
+          {profile?.localFieldSections?.length > 0 && (
+            <div style={{ marginTop: '1.75rem', display: 'grid', gap: '1.15rem' }}>
+              {profile.localFieldSections.map((sec, idx) => (
+                <div key={idx} style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: idx % 2 === 0 ? '4px solid var(--color-red)' : '4px solid #0f172a', borderRadius: 'var(--radius-md)', padding: '1.35rem 1.5rem' }}>
+                  <h2 style={{ fontSize: '1.18rem', color: '#0f172a', margin: '0 0 0.55rem' }}>{sec.heading}</h2>
+                  <p style={{ fontSize: '0.94rem', lineHeight: 1.65, color: '#334155', margin: 0 }}>{sec.body}</p>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {profile?.neighborComparisonBrief && (
+            <div style={{ marginTop: '1.75rem', background: '#ffffff', border: '1px solid #cbd5e1', borderTop: '4px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.4rem 1.5rem' }}>
+              <h2 style={{ fontSize: '1.2rem', color: '#0f172a', margin: '0 0 0.6rem' }}>{profile.neighborComparisonBrief.heading}</h2>
+              <p style={{ fontSize: '0.93rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.8rem' }}>{profile.neighborComparisonBrief.concessionLine}</p>
+              <ul style={{ margin: '0 0 0.85rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.89rem', lineHeight: 1.55, color: '#334155' }}>
+                {profile.neighborComparisonBrief.neighborSentences.map((s, idx) => <li key={idx}>{s}</li>)}
+              </ul>
+              <ul style={{ margin: '0 0 0.85rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.89rem', lineHeight: 1.55, color: '#334155' }}>
+                {profile.neighborComparisonBrief.eraReplacementLines.map((s, idx) => <li key={idx}>{s}</li>)}
+              </ul>
+              <ul style={{ margin: 0, paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.87rem', lineHeight: 1.5, color: '#475569' }}>
+                {profile.neighborComparisonBrief.tradeLines.map((s, idx) => <li key={idx}>{s}</li>)}
+              </ul>
             </div>
           )}
         </div>
@@ -517,9 +543,9 @@ export default async function CityPage({ params }) {
         <section className="section bg-gray-light">
           <div className="container">
             <div className="section-title">
-              <h2>Local Housing Risks in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
+              <h2>{profile?.uiCopy?.risksHeading || `Local Housing Risks in ${cityName}`}</h2>
               <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto' }}>
-                Every Georgia town has its own quirks. Here&apos;s what our inspectors commonly find in {cityName} homes.
+                {profile?.uiCopy?.risksSub || `Every Georgia town has its own quirks. Here's what our inspectors commonly find in ${cityName} homes.`}
               </p>
             </div>
             <div
@@ -538,16 +564,26 @@ export default async function CityPage({ params }) {
         <section className="section">
           <div className="container">
             <div className="section-title">
-              <h2>Our Specialized Services in <span style={{ color: 'var(--color-red)' }}>{cityName}</span></h2>
+              <h2>{profile?.uiCopy?.servicesHeading || `Our Specialized Services in ${cityName}`}</h2>
               <p style={{ color: 'var(--color-gray-dark)', maxWidth: '700px', margin: '0 auto' }}>
-                Inspection services matched to what {cityName} buyers, sellers, and homeowners need most.
+                {profile?.uiCopy?.servicesSub || `Inspection services matched to what ${cityName} buyers, sellers, and homeowners need most.`}
               </p>
             </div>
             <div
               className="card"
-              style={{ maxWidth: '800px', margin: '0 auto', padding: '2rem' }}
+              style={{ maxWidth: '800px', margin: '0 auto 1.5rem', padding: '2rem' }}
               dangerouslySetInnerHTML={{ __html: cityData['Services HTML'] }}
             />
+            {profile?.cityServiceScopes?.length > 0 && (
+              <div className="grid grid-2" style={{ maxWidth: '880px', margin: '0 auto', gap: '1rem' }}>
+                {profile.cityServiceScopes.map((sc, idx) => (
+                  <div key={idx} className="card" style={{ padding: '1.25rem', background: '#f8fafc', borderTop: '3px solid var(--color-red)' }}>
+                    <h3 style={{ fontSize: '1.02rem', margin: '0 0 0.4rem', color: '#0f172a' }}>{sc.title}</h3>
+                    <p style={{ fontSize: '0.9rem', lineHeight: 1.55, color: '#334155', margin: 0 }}>{sc.body}</p>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         </section>
       )}
@@ -559,12 +595,13 @@ export default async function CityPage({ params }) {
         <div className="container" style={{ maxWidth: '950px' }}>
           <div className="grid grid-2" style={{ alignItems: 'center', gap: '2rem', marginBottom: '2.5rem' }}>
             <div className="card card-premium">
-              <h2 style={{ fontSize: '1.6rem', marginBottom: '0.85rem' }}>Why {cityName} Buyers Choose Foresight</h2>
+              <h2 style={{ fontSize: '1.6rem', marginBottom: '0.85rem' }}>{profile?.uiCopy?.whyHeading || `Why ${cityName} Buyers Choose Foresight`}</h2>
               {cityData?.['Benefits HTML'] ? (
                 <div className="cms-content" style={{ marginBottom: '1rem' }} dangerouslySetInnerHTML={{ __html: cityData['Benefits HTML'] }} />
-              ) : (
-                <p style={{ color: 'var(--color-gray-dark)', lineHeight: 1.65 }}>
-                  Two certified inspectors led by CMI Christopher Boykin, calibrated infrared thermal scans, 4K aerial roofs, and $35,000 combined protection ($0 deductible).
+              ) : null}
+              {profile?.cityBenefitsBrief && (
+                <p style={{ color: '#334155', fontSize: '0.94rem', lineHeight: 1.65, margin: '0 0 0.75rem' }}>
+                  {profile.cityBenefitsBrief}
                 </p>
               )}
               <p className="county-bluf-summary" style={{ fontSize: '0.93rem', lineHeight: 1.65, color: '#334155', margin: '0.75rem 0 0', paddingTop: '0.75rem', borderTop: '1px solid #e2e8f0' }}>
@@ -738,9 +775,9 @@ export default async function CityPage({ params }) {
 
       <section className="section bg-white" style={{ borderTop: '1px solid var(--color-gray-mid)', textAlign: 'center' }}>
         <div className="container" style={{ maxWidth: '760px' }}>
-          <h2 style={{ marginBottom: '0.75rem' }}>Book Your {cityName}, GA Inspection</h2>
+          <h2 style={{ marginBottom: '0.75rem' }}>{profile?.uiCopy?.ctaHeading || `Book Your ${cityName}, GA Inspection`}</h2>
           <p style={{ color: 'var(--color-gray-dark)', marginBottom: '1.5rem', fontSize: '1rem' }}>
-            Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.
+            {profile?.uiCopy?.ctaBody || 'Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.'}
           </p>
           <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/quote" className="btn btn-primary" style={{ padding: '0.9rem 2rem', fontSize: '1rem', minHeight: '44px' }}>Instant Quote &amp; Book</Link>

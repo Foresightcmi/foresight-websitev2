@@ -12,9 +12,9 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/research/atlanta-new-construction-pre-drywall-findings`;
 
 export const metadata = {
-  title: 'Atlanta New Construction Inspection Findings (n=104 Builds)',
+  title: { absolute: 'Atlanta New Construction Inspection Findings (n=104)' },
   description:
-    'Data from 104 completed Metro Atlanta new construction inspections: 100% had at least one summary item and 83.7% had 5 or more. Pre-Drywall From $275, Final From $345.',
+    'What 104 Metro Atlanta new construction inspections found: every home had flagged items and 83.7% had five or more.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'Atlanta New Construction Inspection Findings (n=104)',
@@ -38,6 +38,7 @@ export default function NewConstructionFindingsPage() {
     datePublished: '2026-12-23',
     dateModified: study.generatedOn,
     mainEntityOfPage: PAGE_URL,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#aeo-direct-answer'] },
     author: {
       '@type': 'Person',
       name: 'Christopher Boykin',
@@ -63,8 +64,9 @@ export default function NewConstructionFindingsPage() {
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(1.9rem, 4vw, 2.75rem)', lineHeight: 1.18, margin: '0 0 1rem', fontWeight: 800 }}>
             New Construction Findings: {nc.n} Brand-New Metro Atlanta Homes
           </h1>
+          <h2 style={{ color: '#FFFFFF', fontSize: '1.3rem', fontWeight: 800, lineHeight: 1.3, margin: '0 0 0.6rem' }}>Do brand-new Atlanta homes still need an independent inspection?</h2>
           <p id="aeo-direct-answer" style={{ color: '#F1F5F9', fontSize: '1.1rem', lineHeight: 1.65, margin: '0 0 1.4rem' }}>
-            Buying a brand-new home feels reassuring, yet across {nc.n} completed new construction inspections in our archive, 100% had at least one summary-flagged item, 83.7% had 5 or more, and 22.1% had 10 or more (median {nc.medianSummaryItemsPerHome}, mean {nc.meanSummaryItemsPerHome}). Municipal code checks cover minimum permitting rules, not a full buyer punch list.
+            Yes. Across 104 completed new construction inspections in our Metro Atlanta archive, 100% had at least one item flagged in the report summary, 83.7% had five or more, and 22.1% had ten or more. The median new build had 7 flagged items and the average was 7.6, about half the 14.7 average on 457 resale homes. Interiors, doors and windows led at 89.4%, followed by exterior and drainage at 78.8% and plumbing at 75%. Electrical items showed up in 51.9% of new builds, and structure and foundation items in 23.1%. Garages and roofs matter too, with 29.8% of new builds showing garage items and 42.3% showing roofing items. A city code check covers minimum permit rules, not the punch list a buyer cares about. A Phase 1 Pre-Drywall inspection From $275 catches framing and rough-in problems before drywall hides them, and a final inspection From $345 checks the finished home.
           </p>
           <a href="/guides/atlanta-new-construction-pre-drywall-guide-2026.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-gold" style={{ padding: '0.75rem 1.25rem', fontWeight: 800 }}>
             Download New Construction PDF Guide

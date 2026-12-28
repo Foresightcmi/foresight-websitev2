@@ -12,9 +12,9 @@ const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/research/metro-atlanta-home-repair-credit-guide`;
 
 export const metadata = {
-  title: 'Metro Atlanta Home Repair Credit Guide (Anonymized Field Data)',
+  title: { absolute: 'Metro Atlanta Home Repair Credit Guide: Cost Ranges' },
   description:
-    'Regional Metro Atlanta contractor repair cost ranges paired with anonymized inspection findings. Use real numbers before your Georgia Repair Amendment deadline.',
+    'Typical Metro Atlanta repair cost ranges by system, paired with anonymized inspection findings for your Georgia Repair Amendment.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: 'Metro Atlanta Home Repair Credit Guide',
@@ -38,6 +38,7 @@ export default function RepairCreditGuidePage() {
     datePublished: '2026-12-23',
     dateModified: rc.retrieved_on,
     mainEntityOfPage: PAGE_URL,
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#aeo-direct-answer'] },
     author: {
       '@type': 'Person',
       name: 'Christopher Boykin',
@@ -63,8 +64,9 @@ export default function RepairCreditGuidePage() {
           <h1 style={{ color: '#FFFFFF', fontSize: 'clamp(1.9rem, 4vw, 2.75rem)', lineHeight: 1.18, margin: '0 0 1rem', fontWeight: 800 }}>
             Metro Atlanta Home Repair Credit Guide
           </h1>
+          <h2 style={{ color: '#FFFFFF', fontSize: '1.3rem', fontWeight: 800, lineHeight: 1.3, margin: '0 0 0.6rem' }}>How much do common Metro Atlanta home repairs cost?</h2>
           <p id="aeo-direct-answer" style={{ color: '#F1F5F9', fontSize: '1.1rem', lineHeight: 1.65, margin: '0 0 1.4rem' }}>
-            In an anonymized subset of {rc.reportsWithCostlyLeverage} inspection reports that contained high-cost system findings (from {rc.reportsWithNarratives} narrative-indexed reports), estimated Metro Atlanta repair credit ranges averaged {rc.avgPerReportNegotiationRange} per report using regional contractor cost data. Actual quotes always require a licensed trade contractor.
+            In a targeted subset of 34 inspection reports with high-cost findings, drawn from 267 reports with searchable narratives, estimated repair credit ranges averaged $2,632 to $8,399 per report. Typical Metro Atlanta planning ranges run from $4,800 to $14,200 for roofing, $2,800 to $9,800 for structural framing, and $1,850 to $7,400 for HVAC. Crawlspace moisture runs $2,200 to $6,800, electrical $1,250 to $3,850, plumbing $1,350 to $3,200, and roof and envelope work $1,400 to $4,600. Crawlspace and moisture was the most common high-cost category in the subset, at 13 reports. These are regional contractor cost ranges, not quotes, so treat each range as a planning figure only, and the sample leans toward homes with expensive problems. Get written bids from licensed Georgia contractors before you finalize a Georgia Repair Amendment. We offer an itemized repair estimate for $85 with a home inspection or $125 on its own.
           </p>
           <Link href="/repair-credit-calculator" className="btn btn-gold" style={{ padding: '0.75rem 1.25rem', fontWeight: 800 }}>
             Open Interactive Repair Credit Calculator
@@ -115,7 +117,7 @@ export default function RepairCreditGuidePage() {
             </table>
           </div>
           <p style={{ fontSize: '0.86rem', color: '#64748B', marginTop: '0.75rem' }}>
-            Source: {rc.pricingIndexSource}. {rc.privacyStatus}. Note: These {rc.reportsWithCostlyLeverage} reports are a targeted subset with high-cost findings, not a random average across every home inspected. Estimates are planning ranges only; always obtain written bids from licensed Georgia contractors before finalizing a Georgia Repair Amendment.
+            Source: Metro Atlanta regional contractor cost data (1.04x to 1.08x index). All examples are 100% anonymized, with no client names, street addresses, report dates, or report IDs. Note: These {rc.reportsWithCostlyLeverage} reports are a targeted subset with high-cost findings, not a random average across every home inspected. Estimates are planning ranges only; always obtain written bids from licensed Georgia contractors before finalizing a Georgia Repair Amendment.
           </p>
         </section>
 

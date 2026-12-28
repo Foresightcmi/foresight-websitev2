@@ -17,7 +17,7 @@ export const metadata = {
   title: {
     absolute: 'Atlanta Home Inspection & Certified Inspectors | From $345',
   },
-  description: '4.8★ full home inspections in Atlanta, GA from $345 ($295 condos). Two certified inspectors on every home, free thermal & aerial scans, and $35,000 coverage.',
+  description: '4.8★ Metro Atlanta home inspections from $345 ($295 condos). Two certified inspectors on every home, free thermal & aerial scans, and $35,000 in coverage.',
   keywords: [
     'full home inspection',
     'home inspection Atlanta GA',
@@ -364,34 +364,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* INTERACTIVE 9-VIDEO FIELD THEATER (Promoted Directly Below Hero) */}
-      <section id="field-video" className="section bg-dark text-white hp-vid-sec">
-        <div className="container">
-          <div className="section-title text-center hp-vid-hdr">
-            <span className="badge hp-vid-badge">
-              Prefer to Watch Instead of Read? &bull; 9 Short Field Videos
-            </span>
-            <h2 className="hp-vid-h2">
-              Watch Our Two-Inspector Team in the Field
-            </h2>
-            <p className="hp-vid-lead">
-              Skip the long read. Pick any 30-to-79-second clip below to see how Certified Master Inspector® Christopher Boykin and our team inspect Atlanta homes.
-            </p>
-          </div>
-
-          <HomeVideoPlayer />
-
-          <div className="hp-vid-links hp-vid-footer-row">
-            <Link prefetch={false} href="/videos" className="hp-vid-link-gold">
-              Browse All 9 Atlanta Home Inspection Videos &rarr;
-            </Link>
-            <Link prefetch={false} href="/videos/complete-home-systems-diagnostic" className="hp-vid-link-sub">
-              Watch Full Systems Walkthrough &amp; Transcript &rarr;
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* ── AEO / GEO QUANTITATIVE EVIDENCE STRIP (First 30% LLM Scrape Anchor) ── */}
       <section className="hp-aeo-sec">
         <div className="container hp-aeo-wrap">
@@ -400,11 +372,27 @@ export default function Home() {
               What does a certified two-inspector home inspection cost in Atlanta, GA?
             </h2>
             <p id="aeo-direct-answer" className="hp-aeo-p">
-              A home inspection with Foresight starts From $345 for a house or townhome and From $295 for a condo, scaling with square footage. Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Mold testing is $295, DeKalb low-flow verification is $75, repair estimates are $85, radon starts From $175 by distance, and sewer scope, termite, or pool inspections are quoted at (678) 480-2110.
+              Our Metro Atlanta field study of 567 home inspections (n=567) shows what buyers actually face, and it shapes how we price. A full home inspection starts From $345 for a house or townhome and From $295 for a condo. Phase 1 Pre-Drywall starts From $275, and Final New Construction starts From $345. Homes 50 or more years old, unfinished crawlspaces, and unfinished basements add $75 each. Mold testing is $295, DeKalb low-flow verification is $75, repair estimates are $85, and radon starts From $175 by distance. Two certified inspectors, led by Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119), cover every home together. Defects we find often support repair credits from $1,250 to $14,200+, and $35,000 in zero-deductible protection comes with every inspection. Sewer scope, termite, and pool work are quoted at (678) 480-2110. Your digital report arrives the same day or within 24 hours, so you can use your Georgia due diligence time well.
             </p>
             <p className="hp-aeo-sub">
               Led by Christopher Boykin, Certified Master Inspector (CMI #MICB-1082) &bull; Two inspectors give every roof, crawlspace, and electrical panel focused attention before your Georgia due diligence deadline closes.
             </p>
+            <table className="hp-aeo-table" style={{ width: '100%', borderCollapse: 'collapse', marginTop: '1rem', fontSize: '0.92rem' }}>
+              <caption style={{ textAlign: 'left', fontWeight: 700, paddingBottom: '0.4rem' }}>Foresight starting prices (Metro Atlanta)</caption>
+              <thead>
+                <tr>
+                  <th scope="col" style={{ textAlign: 'left', padding: '0.35rem 0.5rem', borderBottom: '1px solid rgba(148,163,184,0.5)' }}>Service</th>
+                  <th scope="col" style={{ textAlign: 'left', padding: '0.35rem 0.5rem', borderBottom: '1px solid rgba(148,163,184,0.5)' }}>Starting price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style={{ padding: '0.35rem 0.5rem' }}>House or townhome</td><td style={{ padding: '0.35rem 0.5rem' }}>From $345</td></tr>
+                <tr><td style={{ padding: '0.35rem 0.5rem' }}>Condo</td><td style={{ padding: '0.35rem 0.5rem' }}>From $295</td></tr>
+                <tr><td style={{ padding: '0.35rem 0.5rem' }}>Phase 1 Pre-Drywall</td><td style={{ padding: '0.35rem 0.5rem' }}>From $275</td></tr>
+                <tr><td style={{ padding: '0.35rem 0.5rem' }}>Final New Construction</td><td style={{ padding: '0.35rem 0.5rem' }}>From $345</td></tr>
+                <tr><td style={{ padding: '0.35rem 0.5rem' }}>Mold and air quality testing</td><td style={{ padding: '0.35rem 0.5rem' }}>$295</td></tr>
+              </tbody>
+            </table>
           </div>
           <div className="hp-aeo-grid">
             <div className="hp-aeo-item">
@@ -431,6 +419,34 @@ export default function Home() {
               <div className="hp-aeo-num hp-aeo-num-red">87 Cities</div>
               <div className="hp-aeo-lbl">Across 20 Metro Atlanta Counties</div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* INTERACTIVE 9-VIDEO FIELD THEATER (Promoted Directly Below Hero) */}
+      <section id="field-video" className="section bg-dark text-white hp-vid-sec">
+        <div className="container">
+          <div className="section-title text-center hp-vid-hdr">
+            <span className="badge hp-vid-badge">
+              Prefer to Watch Instead of Read? &bull; 9 Short Field Videos
+            </span>
+            <h2 className="hp-vid-h2">
+              Watch Our Two-Inspector Team in the Field
+            </h2>
+            <p className="hp-vid-lead">
+              Skip the long read. Pick any 30-to-79-second clip below to see how Certified Master Inspector® Christopher Boykin and our team inspect Atlanta homes.
+            </p>
+          </div>
+
+          <HomeVideoPlayer />
+
+          <div className="hp-vid-links hp-vid-footer-row">
+            <Link prefetch={false} href="/videos" className="hp-vid-link-gold">
+              Browse All 9 Atlanta Home Inspection Videos &rarr;
+            </Link>
+            <Link prefetch={false} href="/videos/complete-home-systems-diagnostic" className="hp-vid-link-sub">
+              Watch Full Systems Walkthrough &amp; Transcript &rarr;
+            </Link>
           </div>
         </div>
       </section>

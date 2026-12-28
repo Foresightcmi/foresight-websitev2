@@ -384,10 +384,10 @@ export default async function CountyPage({ params }) {
         <div className="container" style={{ maxWidth: '900px' }}>
           <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderLeft: '5px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.5rem', boxShadow: '0 2px 6px rgba(0,0,0,0.03)' }}>
             <h2 style={{ fontSize: '1.15rem', color: '#0f172a', margin: '0 0 0.75rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              What does a certified home inspection in {county.name}, GA include and cost?
+              {synthesis?.uiCopy?.aeoHeading || `What does a certified home inspection in ${county.name}, GA include and cost?`}
             </h2>
             <p id="aeo-direct-answer" className="county-bluf-summary" style={{ fontSize: '0.95rem', color: '#334155', lineHeight: 1.6, margin: '0 0 1rem' }}>
-              <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) serves all of {county.name}, GA. We send <strong>two certified inspectors</strong> on every job starting From $345 ($295 condos) with free thermal imaging, 4K aerial scans, and <strong>$35,000 protection</strong> ($0 deductible).
+              {synthesis?.aioCitableBlock || `Foresight Home Inspections, LLC (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) serves all of ${county.name}, GA with two certified inspectors starting From $345 ($295 condos), thermal imaging, 4K aerial roof views, and $35,000 protection ($0 deductible).`}
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(165px, 1fr))', gap: '0.65rem', fontSize: '0.84rem', color: '#475569', background: '#f1f5f9', padding: '0.8rem', borderRadius: 'var(--radius-sm)' }}>
               <div><strong>Housing Units:</strong> {synthesis ? fmtNum(synthesis.housingUnits) : 'Countywide'}</div>
@@ -405,7 +405,7 @@ export default async function CountyPage({ params }) {
           {synthesis?.summaryParagraphs?.length > 0 && (
             <div style={{ marginBottom: '2.25rem', display: 'grid', gap: '1rem' }}>
               <h2 style={{ fontSize: '1.6rem', color: '#0f172a', margin: 0 }}>
-                {county.name} Housing Stock &amp; Field Overview ({synthesis.cohortLabel})
+                {synthesis.uiCopy?.overviewHeading || `${county.name} Housing Stock & Field Overview (${synthesis.cohortLabel})`}
               </h2>
               {synthesis.summaryParagraphs.map((p, idx) => (
                 <p key={idx} style={{ fontSize: '1rem', lineHeight: 1.7, color: '#334155', margin: 0 }}>{p}</p>
@@ -413,19 +413,53 @@ export default async function CountyPage({ params }) {
             </div>
           )}
 
+          {synthesis?.citySpreadBrief && (
+            <div style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderLeft: '4px solid var(--color-red)', borderRadius: 'var(--radius-md)', padding: '1.4rem 1.6rem', marginBottom: '2rem', display: 'grid', gap: '0.85rem' }}>
+              <h2 style={{ fontSize: '1.35rem', color: '#0f172a', margin: 0 }}>{synthesis.citySpreadBrief.heading}</h2>
+              {synthesis.citySpreadBrief.paragraphs.map((p, idx) => (
+                <p key={idx} style={{ fontSize: '0.96rem', lineHeight: 1.65, color: '#334155', margin: 0 }}>{p}</p>
+              ))}
+            </div>
+          )}
+
+          {synthesis?.marketBenchmarkBrief && (
+            <div style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderTop: '4px solid var(--color-gold)', borderRadius: 'var(--radius-md)', padding: '1.5rem 1.65rem', marginBottom: '2.25rem' }}>
+              <h2 style={{ fontSize: '1.3rem', color: '#0f172a', margin: '0 0 0.7rem' }}>{synthesis.marketBenchmarkBrief.heading}</h2>
+              <p style={{ fontSize: '0.95rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.85rem' }}>{synthesis.marketBenchmarkBrief.concessionLine}</p>
+              {synthesis.marketBenchmarkBrief.citySnapshots?.length > 0 && (
+                <ul style={{ margin: '0 0 0.9rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.9rem', lineHeight: 1.55, color: '#334155' }}>
+                  {synthesis.marketBenchmarkBrief.citySnapshots.map((line, idx) => <li key={idx}>{line}</li>)}
+                </ul>
+              )}
+              {synthesis.marketBenchmarkBrief.eraLines?.length > 0 && (
+                <ul style={{ margin: '0 0 0.9rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.88rem', lineHeight: 1.5, color: '#475569' }}>
+                  {synthesis.marketBenchmarkBrief.eraLines.map((line, idx) => <li key={idx}>{line}</li>)}
+                </ul>
+              )}
+              {synthesis.marketBenchmarkBrief.top5CategoryLines?.length > 0 && (
+                <ul style={{ margin: '0 0 0.9rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.89rem', lineHeight: 1.5, color: '#0f172a' }}>
+                  {synthesis.marketBenchmarkBrief.top5CategoryLines.map((line, idx) => <li key={idx}>{line}</li>)}
+                </ul>
+              )}
+              <ul style={{ margin: 0, paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.88rem', lineHeight: 1.5, color: '#475569' }}>
+                {synthesis.marketBenchmarkBrief.tradeLines.map((line, idx) => <li key={idx}>{line}</li>)}
+              </ul>
+            </div>
+          )}
+
           {synthesis?.eraRows?.length > 0 && (
             <div style={{ border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff', marginBottom: '2.25rem' }}>
               <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.8rem 1.25rem', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                <h2 style={{ fontSize: '1.05rem', margin: 0, color: '#ffffff' }}>2024 U.S. Census Housing Era Distribution — {county.name}, GA</h2>
+                <h2 style={{ fontSize: '1.05rem', margin: 0, color: '#ffffff' }}>{synthesis.uiCopy?.eraTitle || `2024 U.S. Census Housing Era Distribution — ${county.name}, GA`}</h2>
                 <span style={{ fontSize: '0.8rem', color: '#fbbf24', fontWeight: 600 }}>{fmtNum(synthesis.population)} Residents</span>
               </div>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.87rem', textAlign: 'left' }}>
                   <thead>
                     <tr style={{ background: '#f1f5f9', borderBottom: '1px solid #cbd5e1', color: '#0f172a' }}>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Construction Era</th>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Housing Units</th>
-                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>Share of {county.name}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{synthesis.uiCopy?.eraCols?.[0] || 'Construction Era'}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{synthesis.uiCopy?.eraCols?.[1] || 'Housing Units'}</th>
+                      <th scope="col" style={{ padding: '0.55rem 1rem' }}>{synthesis.uiCopy?.eraCols?.[2] || `Share of ${county.name}`}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -448,7 +482,7 @@ export default async function CountyPage({ params }) {
           {/* Clean Structured Risk Cards (Zero Stuttered Prefix) */}
           <div style={{ marginBottom: '2.25rem' }}>
             <h2 style={{ fontSize: '1.4rem', color: '#991b1b', marginBottom: '1rem' }}>
-              Key Property Defect Risks in {county.name}
+              {synthesis?.uiCopy?.risksHeading || `Key Property Defect Risks in ${county.name}`}
             </h2>
             <div className="grid grid-2" style={{ gap: '1rem' }}>
               {county.keyRisks.map((risk, idx) => (
@@ -473,7 +507,7 @@ export default async function CountyPage({ params }) {
           {synthesis?.cityComparisonRows?.length > 0 && (
             <div style={{ marginTop: '2.25rem', marginBottom: '2.5rem', border: '1px solid #cbd5e1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: '#ffffff' }}>
               <div style={{ background: '#0f172a', color: '#ffffff', padding: '0.8rem 1.25rem', fontWeight: 700, fontSize: '1.02rem' }}>
-                {county.name} Cities — 2024 Housing Ages, Values &amp; Direct Inspection Hubs
+                {synthesis.uiCopy?.cityTableTitle || `${county.name} Cities — 2024 Housing Ages, Values & Direct Inspection Hubs`}
               </div>
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem', textAlign: 'left' }}>
@@ -559,7 +593,7 @@ export default async function CountyPage({ params }) {
           {/* FAQ Accordion (6 County-Differentiated FAQs) */}
           <div style={{ marginBottom: '2.5rem' }}>
             <h2 style={{ fontSize: '1.6rem', marginBottom: '1.25rem', color: '#0f172a', textAlign: 'center' }}>
-              {county.name}, GA Home Inspection FAQs
+              {synthesis?.uiCopy?.faqHeading || `${county.name}, GA Home Inspection FAQs`}
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
               {faqs.map((faq, i) => (
@@ -582,10 +616,10 @@ export default async function CountyPage({ params }) {
 
           <div style={{ background: 'linear-gradient(135deg, #1e293b 0%, #0f172a 100%)', color: '#ffffff', padding: '2rem', borderRadius: 'var(--radius-lg)', textAlign: 'center', border: '2px solid var(--color-red)', marginTop: '2.5rem' }}>
             <h2 style={{ fontSize: '1.65rem', color: '#ffffff', marginBottom: '0.65rem', fontWeight: 800 }}>
-              Schedule Your {county.name} Inspection
+              {synthesis?.uiCopy?.ctaHeading || `Schedule Your ${county.name} Inspection`}
             </h2>
             <p style={{ color: '#cbd5e1', fontSize: '0.98rem', margin: '0 auto 1.35rem', maxWidth: '600px' }}>
-              Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.
+              {synthesis?.uiCopy?.ctaBody || 'Single-family homes and townhomes From $345, condos From $295 — two certified inspectors led by Christopher Boykin, CMI.'}
             </p>
             <div style={{ display: 'flex', gap: '0.85rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/quote" className="btn btn-primary" style={{ padding: '0.85rem 1.85rem', fontSize: '1rem', fontWeight: 700, minHeight: '44px' }}>Calculate Instant Quote</Link>

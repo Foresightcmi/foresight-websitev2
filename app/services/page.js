@@ -434,8 +434,9 @@ export default function Services() {
           <p style={{ color: '#F1F5F9', maxWidth: '700px', margin: '0 auto', fontSize: '1.15rem', lineHeight: 1.7, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
             Transparent pricing based on actual square footage. We provide Certified Master Inspector®-led inspections with thermal imaging included, plus a full range of specialty assessments. All inspections are conducted to InterNACHI Standards of Practice.
           </p>
+          <h2 style={{ color: '#FFFFFF', maxWidth: '720px', margin: '1.75rem auto 0', fontSize: '1.3rem', lineHeight: 1.35, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>How much does a home inspection cost in Atlanta?</h2>
           <p id="aeo-direct-answer" style={{ color: '#E2E8F0', maxWidth: '720px', margin: '1rem auto 0', fontSize: '1.025rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            A home inspection with Foresight starts From $345 for a house or townhome and From $295 for a condo. The price rises with square footage. Homes 50 or more years old, and unfinished crawlspaces or basements, add $75 each. Radon, sewer scope, mold and termite work are quoted by phone at (678) 480-2110.
+            A home inspection with Foresight starts From $345 for a house or townhome and From $295 for a condo. The price rises with square footage, and homes 50 or more years old, unfinished crawlspaces and unfinished basements add $75 each. Pre-listing and 11-month warranty inspections start From $345, a final new construction inspection starts From $345, and a pre-drywall visit starts From $275. Two certified inspectors work together on every job, and free infrared thermal imaging is included. You get an interactive digital report within 24 hours, often the same day, with photos and plain-English notes. Up to $35,000 in protection comes with a $0 deductible. Mold and air quality testing is $295 with an inspection, or $395 on its own. Repair estimates are $85 with an inspection, or $125 on their own. Radon starts From $175. Sewer scope, termite and pool work are quoted by phone at (678) 480-2110.
           </p>
         </div>
       </section>

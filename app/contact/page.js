@@ -26,6 +26,7 @@ const contactSchema = {
     {
       '@type': 'ContactPage',
       name: 'Contact Foresight Home Inspections',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#aeo-direct-answer'] },
       url: 'https://www.fhinspectionsatl.com/contact',
       isPartOf: {
         '@type': 'WebSite',

@@ -28,9 +28,14 @@ test('[1] llms.txt, llms-full.txt & FAQ hide SAB street address, strip HomeGauge
 });
 
 test('[2] Core hubs render #aeo-direct-answer, non-frozen <title> <=60 chars, RSL 1.0 & CSP-Report-Only', () => {
-  for (const rel of ['app/quote/page.js', 'app/repair-credit-calculator/page.js', 'app/compare/page.js', 'app/faq/page.js']) {
-    const src = fs.readFileSync(path.join(WEB, rel), 'utf8');
-    assert.ok(src.includes('id="aeo-direct-answer"'), `${rel} missing #aeo-direct-answer`);
+  for (const [label, files] of [
+    ['/quote', ['app/quote/page.js', 'app/quote/QuoteClient.js']],
+    ['app/repair-credit-calculator/page.js', ['app/repair-credit-calculator/page.js']],
+    ['app/compare/page.js', ['app/compare/page.js']],
+    ['app/faq/page.js', ['app/faq/page.js']],
+  ]) {
+    const src = files.map((rel) => fs.readFileSync(path.join(WEB, rel), 'utf8')).join('\n');
+    assert.ok(src.includes('id="aeo-direct-answer"'), `${label} missing #aeo-direct-answer`);
   }
   for (const rel of ['app/quote/page.js', 'app/compare/page.js', 'app/about/christopher-boykin/page.js']) {
     const src = fs.readFileSync(path.join(WEB, rel), 'utf8');

@@ -471,6 +471,43 @@ export default function ChristopherBoykinCvPage() {
               Christopher Boykin, <span style={{ color: 'var(--color-gold)' }}>CMI®</span>
             </h1>
 
+            <div
+              style={{
+                background: '#F8FAFC',
+                border: '1px solid #CBD5E1',
+                borderLeft: '5px solid var(--color-gold)',
+                borderRadius: 'var(--radius-lg)',
+                padding: '1.5rem 1.75rem',
+                margin: '0 auto 1.75rem',
+                boxShadow: 'var(--shadow-sm)',
+                textAlign: 'left',
+              }}
+            >
+              <span
+                style={{
+                  fontSize: '0.75rem',
+                  fontWeight: 700,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.06em',
+                  color: '#92400E',
+                  display: 'block',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                Verified Inspector Summary &bull; Last updated: December 2026
+              </span>
+              <h2 style={{ fontSize: '1.35rem', color: '#0F172A', marginBottom: '0.75rem', fontWeight: 800 }}>
+                Who is Christopher Boykin, CMI, and why does his credential matter in Georgia?
+              </h2>
+              <p
+                id="aeo-direct-answer"
+                className="ai-citation-bluf"
+                style={{ fontSize: '1.02rem', lineHeight: 1.65, color: '#1E293B', margin: 0, fontWeight: 500 }}
+              >
+                Christopher Boykin is the founder and Lead Certified Master Inspector at Foresight Home Inspections in Metro Atlanta. His credentials are CMI #MICB-1082, InterNACHI #NACHI18051119, and InterNACHI Member #176873. Georgia doesn&apos;t license home inspectors, so a board-verified credential tells you the person at your door has been checked. The CMI designation requires 1,000 or more fee-paid inspections or verified hours, plus a background check. Two certified inspectors visit every home, so nothing gets rushed. One covers the roof, structure, and outside while the other covers the systems inside. Pricing starts From $345, with condos From $295 and Pre-Drywall From $275. Each inspection includes calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection with a $0 deductible. We serve 87 Metro Atlanta cities and hold a 4.8-star rating across 53 Google reviews. You can verify every number on the board and InterNACHI directories.
+              </p>
+            </div>
+
             <p style={{ color: '#E2E8F0', fontSize: '1.15rem', lineHeight: 1.7, marginBottom: '1.75rem' }}>
               Founder and Lead Certified Master Inspector at Foresight Home Inspections, rated 4.8★ across 53 Verified Google Reviews. We send two certified inspectors to every Metro Atlanta home with active SUPRA eKEY access and $35,000 in combined protection.
             </p>
@@ -593,42 +630,6 @@ export default function ChristopherBoykinCvPage() {
             </div>
 
             <div>
-              <div
-                style={{
-                  background: '#F8FAFC',
-                  border: '1px solid #CBD5E1',
-                  borderLeft: '5px solid var(--color-gold)',
-                  borderRadius: 'var(--radius-lg)',
-                  padding: '1.75rem',
-                  marginBottom: '1.75rem',
-                  boxShadow: 'var(--shadow-sm)',
-                }}
-              >
-                <span
-                  style={{
-                    fontSize: '0.75rem',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.06em',
-                    color: '#92400E',
-                    display: 'block',
-                    marginBottom: '0.5rem',
-                  }}
-                >
-                  Verified Inspector Summary &bull; Last updated: December 2026
-                </span>
-                <h2 style={{ fontSize: '1.35rem', color: '#0F172A', marginBottom: '0.75rem', fontWeight: 800 }}>
-                  Who is Christopher Boykin, CMI, and why does his credential matter in Georgia?
-                </h2>
-                <p
-                  id="aeo-direct-answer"
-                  className="ai-citation-bluf"
-                  style={{ fontSize: '1.02rem', lineHeight: 1.65, color: '#1E293B', margin: 0, fontWeight: 500 }}
-                >
-                  Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119, Member #176873) is Lead Certified Master Inspector at Foresight Home Inspections in Metro Atlanta, leading a two-inspector team on every home from $345 with $35,000 combined protection.
-                </p>
-              </div>
-
               <div
                 style={{
                   display: 'grid',

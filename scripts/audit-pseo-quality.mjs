@@ -72,7 +72,8 @@ function extractHtmlMeta(headHtml) {
     || headHtml.match(/<meta\s+content=["']([^"']*)["']\s+name=["']description["']/i);
   const canM = headHtml.match(/<link\b[^>]*?\brel=["']canonical["'][^>]*?\bhref=["']([^"']*)["']/i)
     || headHtml.match(/<link\b[^>]*?\bhref=["']([^"']*)["'][^>]*?\brel=["']canonical["']/i);
-  const robotsM = headHtml.match(/<meta\s+name=["']robots["']\s+content=["']([^"']*)["']/i);
+  const robotsM = headHtml.match(/<meta\s+name=["']robots["']\s+content=["']([^"']*)["']/i)
+    || headHtml.match(/<meta\s+content=["']([^"']*)["']\s+name=["']robots["']/i);
   return {
     title: decodeEntities(titleM?.[1] || '').trim(),
     description: decodeEntities(descM?.[1] || '').trim(),
@@ -285,7 +286,7 @@ function walkHtmlFiles(dir, out = []) {
 }
 
 export function auditBuiltHtml(citySlugs) {
-  if (!fs.existsSync(SERVER_APP_DIR)) return { built: false, totalHtmlRoutes: 0, families: {}, linkGraph: {} };
+  if (!fs.existsSync(SERVER_APP_DIR)) return { built: false, totalHtmlRoutes: 0, families: {}, linkGraph: {}, noindexRoutes: new Set() };
   const files = walkHtmlFiles(SERVER_APP_DIR);
   const routeMap = new Map();
   for (const file of files) {
@@ -297,6 +298,7 @@ export function auditBuiltHtml(citySlugs) {
   const outLinks = new Map();
   const inLinks = new Map([...routeMap.keys()].map((r) => [r, 0]));
   const familyBuckets = new Map();
+  const noindexRoutes = new Set();
 
   for (const [route, file] of routeMap.entries()) {
     const raw = fs.readFileSync(file, 'utf8');
@@ -307,6 +309,9 @@ export function auditBuiltHtml(citySlugs) {
     const headHtml = headEnd !== -1 ? domPart.slice(0, headEnd) : domPart;
     const bodyHtml = headEnd !== -1 ? domPart.slice(headEnd) : domPart;
 
+    const meta = extractHtmlMeta(headHtml);
+    if (meta.noindex) noindexRoutes.add(route);
+
     const links = extractInternalHrefs(bodyHtml);
     const validTargets = new Set([...links].filter((u) => routeMap.has(u) && u !== route));
     outLinks.set(route, validTargets);
@@ -315,7 +320,6 @@ export function auditBuiltHtml(citySlugs) {
     const famInfo = classifyFamily(route, citySlugs);
     if (!famInfo) continue;
 
-    const meta = extractHtmlMeta(headHtml);
     const { text, words } = extractMainWords(bodyHtml);
     const h1M = bodyHtml.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
     const h1 = decodeEntities((h1M?.[1] || '').replace(/<[^>]+>/g, '')).trim();
@@ -351,7 +355,7 @@ export function auditBuiltHtml(citySlugs) {
     }
   }
 
-  return { built: true, routeMap, inLinks, depth, familyBuckets };
+  return { built: true, routeMap, inLinks, depth, familyBuckets, noindexRoutes };
 }
 
 function countDuplicates(items) {
@@ -395,12 +399,12 @@ function summarizeFamilies(htmlAudit) {
   return { familySummaries, allDocs };
 }
 
-function computeScorecard(dataAudit, famResult, htmlAudit) {
+export function computeScorecard(dataAudit, famResult, htmlAudit) {
   const { familySummaries, allDocs } = famResult;
   const fams = Object.values(familySummaries);
   const allRoutes = htmlAudit.built ? [...htmlAudit.routeMap.keys()] : [];
-  const orphans = allRoutes.filter((r) => !NON_PSEO_UTILITY_ROUTES.has(r) && (!htmlAudit.depth.has(r) || htmlAudit.inLinks.get(r) === 0));
-  const deepRoutes = allRoutes.filter((r) => (htmlAudit.depth.get(r) || 0) > 3);
+  const orphans = allRoutes.filter((r) => !NON_PSEO_UTILITY_ROUTES.has(r) && (!htmlAudit.noindexRoutes || !htmlAudit.noindexRoutes.has(r)) && (!htmlAudit.depth.has(r) || htmlAudit.inLinks.get(r) === 0));
+  const deepRoutes = allRoutes.filter((r) => !NON_PSEO_UTILITY_ROUTES.has(r) && (!htmlAudit.noindexRoutes || !htmlAudit.noindexRoutes.has(r)) && (htmlAudit.depth.get(r) || 0) > 3);
 
   const dupTitles = countDuplicates(allDocs.map((d) => d.title));
   const dupDescs = countDuplicates(allDocs.map((d) => d.description));

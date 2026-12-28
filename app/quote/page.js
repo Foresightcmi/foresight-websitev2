@@ -32,6 +32,7 @@ const webAppSchema = {
       "name": "Atlanta Home Inspection Cost & Quote Calculator | From $345",
       "description": "Official Metro Atlanta home inspection square-footage fee schedule and instant pricing calculator.",
       "dateModified": "2026-12-22",
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#aeo-direct-answer"] },
       "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
       "about": { "@id": "https://www.fhinspectionsatl.com/#business" }
     },
@@ -103,13 +104,6 @@ export default function QuotePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema).replace(/</g, '\\u003c') }}
       />
       <QuoteClient />
-      <section style={{ background: '#0B1120', borderTop: '1px solid rgba(212, 175, 55, 0.25)', borderBottom: '1px solid rgba(212, 175, 55, 0.18)', padding: '1.5rem 1.5rem' }}>
-        <div style={{ maxWidth: '1080px', margin: '0 auto' }}>
-          <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.95rem', lineHeight: 1.55, color: '#E2E8F0' }}>
-            Buying in Metro Atlanta shouldn&apos;t come with surprise inspection fees. Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) prices single-family homes, townhomes, and final new construction From $345 (up to $895 at 6,000 sq ft; estates 6,001+ sq ft start at $895 + $0.20/sq ft custom quote), condos From $295, and Phase 1 Pre-Drywall From $275 across 87 cities. You get two certified inspectors led by Christopher Boykin, CMI (#MICB-1082), with calibrated infrared thermal scans and $35,000 combined protection. Call (678) 480-2110 for partner or distance-dependent add-on quotes.
-          </p>
-        </div>
-      </section>
       <details className="quote-details-accordion">
         <summary>View Full Square-Footage Fee Schedule &amp; Add-On Table</summary>
       <section style={{ background: '#0F172A', color: '#F8FAFC', padding: '3rem 1.5rem 3.5rem' }}>

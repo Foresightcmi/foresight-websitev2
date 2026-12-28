@@ -38,6 +38,10 @@ const calculatorFaqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   url: `${SITE_URL}/repair-credit-calculator`,
+  speakable: {
+    '@type': 'SpeakableSpecification',
+    cssSelector: ['#aeo-direct-answer'],
+  },
   mainEntity: [
     {
       '@type': 'Question',
@@ -60,7 +64,7 @@ const calculatorFaqSchema = {
       name: 'Can I get an official repair cost evaluation if I hired another home inspector?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. We offer a standalone Due Diligence Repair Cost Evaluation (Call (678) 480-2110 for Quote). Send us any outside inspection report, and our Certified Master Inspector team will price defects using regional contractor cost data for your Georgia Repair Amendment.',
+        text: 'Yes. We offer a standalone Due Diligence Repair Cost Evaluation (Contractor Repair Cost Estimate, $125 standalone). Send us any outside inspection report, and our Certified Master Inspector team will price defects using regional contractor cost data for your Georgia Repair Amendment.',
       },
     },
     {
@@ -68,7 +72,7 @@ const calculatorFaqSchema = {
       name: 'Does Foresight provide contractor repair estimates for every inspection?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'No. Standard Georgia home inspections are diagnostic under InterNACHI standards and don\'t include repair pricing. When you want line-item contractor cost ranges for your Georgia Repair Amendment, you can add our Contractor Repair Cost Estimate (Call (678) 480-2110 for Quote) or book a standalone review.',
+        text: 'No. Standard Georgia home inspections are diagnostic under InterNACHI standards and don\'t include repair pricing. When you want line-item contractor cost ranges for your Georgia Repair Amendment, you can add our Contractor Repair Cost Estimate ($85 bundled with a home inspection, $125 standalone) or book a standalone review.',
       },
     },
     {
@@ -150,8 +154,9 @@ export default function RepairCreditCalculatorPage() {
             </span>
           </h1>
 
+          <h2 style={{ fontSize: '1.3rem', fontWeight: 800, color: '#FFFFFF', margin: '0 0 0.75rem' }}>How much of a repair credit can I ask the seller for in Metro Atlanta?</h2>
           <p id="aeo-direct-answer" style={{ fontSize: '1.05rem', color: '#CBD5E1', maxWidth: '820px', lineHeight: '1.6', margin: '0 0 1.5rem' }}>
-            Trying to price inspection defects before your Georgia due-diligence clock runs out? Foresight Home Inspections, LLC breaks down typical Metro Atlanta repair ranges ($1,250 to $14,200+ across roof, HVAC, plumbing, electrical, and structure) so you and your Realtor can negotiate fair closing credits.
+            Trying to price inspection defects before your Georgia due diligence clock runs out? Typical Metro Atlanta repair credits run from $1,250 to $14,200+, depending on whether the problem is roof, HVAC, plumbing, electrical, or structure. This calculator gives you contractor-style ranges, a seller closing credit target, and sample Georgia Repair Amendment wording, so you and your Realtor can negotiate with numbers. Foresight sends two certified inspectors on every home, led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082), starting From $345 for a house or townhome and From $295 for a condo. Our Contractor Repair Cost Estimate adds itemized line costs for $85 bundled with an inspection or $125 standalone. Cash-in-lieu credits usually open near 85% of the contractor total and settle near 70 to 75%. Start with the benchmark table below, then plug your own findings into the calculator. Call (678) 480-2110 with questions.
           </p>
 
           <GooglePreferredSource />
@@ -197,13 +202,33 @@ export default function RepairCreditCalculatorPage() {
 
             <div style={{ background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.08)', borderRadius: '14px', padding: '1.75rem' }}>
               <h2 style={{ fontSize: '1.15rem', color: '#FDE047', fontWeight: 800, margin: '0 0 0.75rem' }}>
-                4. Optional Contractor Cost Estimates (Call (678) 480-2110 for Quote)
+                4. Optional Contractor Cost Estimates ($85 bundled / $125 standalone)
               </h2>
               <p style={{ fontSize: '0.88rem', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
-                Standard home inspections find and explain what&apos;s broken without quoting repairs. When you want itemized labor ($95–$165/hr) and material numbers, add our estimate service or send an outside report for review (Call (678) 480-2110 for Quote).
+                Standard home inspections find and explain what&apos;s broken without quoting repairs. When you want itemized labor ($95–$165/hr) and material numbers, add our estimate service or send an outside report for review ($85 bundled with an inspection, $125 standalone).
               </p>
             </div>
           </div>
+        </section>
+
+        <section style={{ maxWidth: '1280px', margin: '3rem auto 0', padding: '0 1.5rem' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.92rem', textAlign: 'left', background: 'rgba(255, 255, 255, 0.03)', border: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <caption style={{ textAlign: 'left', fontWeight: 800, color: '#D4AF37', padding: '0 0 0.75rem', fontSize: '1.05rem' }}>Metro Atlanta defect repair credit benchmarks ($1,250–$14,200+)</caption>
+            <thead>
+              <tr style={{ color: '#FFFFFF' }}>
+                <th scope="col" style={{ padding: '0.7rem 0.9rem', borderBottom: '1px solid rgba(255, 255, 255, 0.2)' }}>Defect category</th>
+                <th scope="col" style={{ padding: '0.7rem 0.9rem', borderBottom: '1px solid rgba(255, 255, 255, 0.2)' }}>Typical credit range</th>
+                <th scope="col" style={{ padding: '0.7rem 0.9rem', borderBottom: '1px solid rgba(255, 255, 255, 0.2)' }}>What drives the cost</th>
+              </tr>
+            </thead>
+            <tbody style={{ color: '#CBD5E1' }}>
+              <tr><td style={{ padding: '0.7rem 0.9rem' }}>Moisture and subfloor rot</td><td style={{ padding: '0.7rem 0.9rem' }}>$3,500–$12,000+</td><td style={{ padding: '0.7rem 0.9rem' }}>Encapsulation, dehumidifiers, French drains, joist sistering</td></tr>
+              <tr><td style={{ padding: '0.7rem 0.9rem' }}>Foundation and siding movement</td><td style={{ padding: '0.7rem 0.9rem' }}>$4,200–$14,200+</td><td style={{ padding: '0.7rem 0.9rem' }}>Helical piers, rim-joist sistering, siding and flashing repairs</td></tr>
+              <tr><td style={{ padding: '0.7rem 0.9rem' }}>Active leaks and HVAC drains</td><td style={{ padding: '0.7rem 0.9rem' }}>$1,250–$9,800+</td><td style={{ padding: '0.7rem 0.9rem' }}>Roof age, ceiling repairs, condensate drain work</td></tr>
+              <tr><td style={{ padding: '0.7rem 0.9rem' }}>Aging electrical panel or grey plumbing</td><td style={{ padding: '0.7rem 0.9rem' }}>$1,800–$12,000+</td><td style={{ padding: '0.7rem 0.9rem' }}>1970s to 1990s panels and grey plumbing pipes</td></tr>
+              <tr><td style={{ padding: '0.7rem 0.9rem' }}>New construction oversights</td><td style={{ padding: '0.7rem 0.9rem' }}>$1,500–$8,500+</td><td style={{ padding: '0.7rem 0.9rem' }}>Builder punch-list items the county sign-off missed</td></tr>
+            </tbody>
+          </table>
         </section>
 
         {/* Bottom Booking CTA Banner */}

@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import GooglePreferredSource from '../../components/GooglePreferredSource';
 import ThermalSlider from '../../components/ThermalSlider';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
+import { buildComparisonSynthesis } from '../../../lib/pseoLocalSynthesis';
 import { shouldIndexComparison } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -34,6 +35,13 @@ export async function generateMetadata({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/compare/${resolvedParams.slug}`;
+  const compSynthesis = buildComparisonSynthesis(item);
+  const cui = compSynthesis.uiCopy;
+  const fv = compSynthesis.fieldVerificationCard;
+  const dg = compSynthesis.decisionGuide;
+  const sb = compSynthesis.scenarioBreakdown;
+  const bc = compSynthesis.buyerChecklist;
+  const dcb = compSynthesis.deepComparisonBrief;
   const title = clampTitle(item.metaTitle, 60);
   const description = clampDescription(item.metaDescription, 158);
 
@@ -73,6 +81,13 @@ export default async function ComparisonPage({ params }) {
   }
 
   const canonicalUrl = `${SITE_URL}/compare/${resolvedParams.slug}`;
+  const compSynthesis = buildComparisonSynthesis(item);
+  const cui = compSynthesis.uiCopy;
+  const fv = compSynthesis.fieldVerificationCard;
+  const dg = compSynthesis.decisionGuide;
+  const sb = compSynthesis.scenarioBreakdown;
+  const bc = compSynthesis.buyerChecklist;
+  const dcb = compSynthesis.deepComparisonBrief;
   const isCurrentIndexable = shouldIndexComparison(item.slug);
   const pool = isCurrentIndexable
     ? comparisons.filter(c => shouldIndexComparison(c.slug))
@@ -211,10 +226,10 @@ export default async function ComparisonPage({ params }) {
               {item.questionHeading || `Why choose Foresight Home Inspections for ${item.title.split('|')[0].trim()}?`}
             </h2>
             <p id="aeo-direct-answer" style={{ fontSize: '1rem', lineHeight: 1.6, color: '#1e293b', margin: 0, fontWeight: 500 }}>
-              {item.directAnswerBluf || item.summary}
+              {compSynthesis.aioCitableBlock}
             </p>
             <p style={{ fontSize: '0.82rem', lineHeight: 1.5, color: '#475569', margin: '0.75rem 0 0 0', paddingTop: '0.6rem', borderTop: '1px solid #e2e8f0' }}>
-              Disclosure: Published by Foresight Home Inspections using verifiable credentials, scope, and published pricing. We also note services we don&apos;t offer, such as EIFS/stucco evaluations and ADA assessments.
+              {cui.disclosure}
             </p>
           </div>
         </div>
@@ -237,20 +252,20 @@ export default async function ComparisonPage({ params }) {
               </div>
               <div>
                 <span className="badge" style={{ background: 'rgba(211,47,47,0.1)', color: 'var(--color-red)', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
-                  Field Verification
+                  {fv.badge}
                 </span>
                 <h2 style={{ fontSize: '1.85rem', fontWeight: 800, marginBottom: '1rem', lineHeight: 1.25 }}>
-                  Two Certified Inspectors. Twice the Focus.
+                  {fv.heading}
                 </h2>
                 <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.025rem', lineHeight: 1.65, marginBottom: '1.25rem' }}>
-                  While one inspector tests your mechanicals, electrical panel, and HVAC, the second checks the roof, foundation, crawlspace, and exterior side by side.
+                  {fv.body}
                 </p>
                 <div style={{ padding: '1rem 1.25rem', background: '#FFFFFF', borderRadius: '8px', borderLeft: '4px solid var(--color-gold)', boxShadow: '0 2px 8px rgba(0,0,0,0.04)' }}>
                   <strong style={{ color: '#0F172A', display: 'block', marginBottom: '0.25rem' }}>
-                    ✓ Zero Solo Fatigue, Cross-Checked Findings
+                    ✓ {fv.calloutTitle}
                   </strong>
                   <p style={{ margin: 0, fontSize: '0.92rem', color: '#475569', lineHeight: 1.5 }}>
-                    Having two sets of eyes helps you catch safety hazards and costly repairs before your Georgia due diligence period ends.
+                    {fv.calloutBody}
                   </p>
                 </div>
               </div>
@@ -299,9 +314,9 @@ export default async function ComparisonPage({ params }) {
       <section className="section bg-white">
         <div className="container" style={{ maxWidth: '900px' }}>
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
-            <h2>Feature Comparison Matrix</h2>
+            <h2>{cui.matrixHeading}</h2>
             <p style={{ color: 'var(--color-gray-dark)', fontSize: '1.1rem' }}>
-              See how Foresight Home Inspections compares against standard home inspection options in Georgia.
+              {cui.matrixSub}
             </p>
           </div>
 
@@ -309,9 +324,9 @@ export default async function ComparisonPage({ params }) {
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', minWidth: '600px' }}>
               <thead>
                 <tr style={{ background: 'var(--color-dark)', color: 'white' }}>
-                  <th style={{ padding: '1.25rem', fontSize: '1.05rem' }}>Evaluation Feature</th>
-                  <th style={{ padding: '1.25rem', fontSize: '1.05rem', background: 'var(--color-red)', color: 'white' }}>Foresight Standard</th>
-                  <th style={{ padding: '1.25rem', fontSize: '1.05rem' }}>Ordinary Inspector / Alternative</th>
+                  <th style={{ padding: '1.25rem', fontSize: '1.05rem' }}>{cui.col1}</th>
+                  <th style={{ padding: '1.25rem', fontSize: '1.05rem', background: 'var(--color-red)', color: 'white' }}>{cui.col2}</th>
+                  <th style={{ padding: '1.25rem', fontSize: '1.05rem' }}>{cui.col3}</th>
                 </tr>
               </thead>
               <tbody>
@@ -328,9 +343,33 @@ export default async function ComparisonPage({ params }) {
             </table>
           </div>
 
+          {/* Objective Decision Guide, Scenarios & Verification Checklist */}
+          <div style={{ background: '#f8fafc', border: '1px solid #cbd5e1', borderLeft: '4px solid #0f172a', borderRadius: '10px', padding: '1.6rem 1.75rem', marginBottom: '2.5rem' }}>
+            <h2 style={{ fontSize: '1.4rem', color: '#0f172a', margin: '0 0 0.75rem' }}>{dg.heading}</h2>
+            {dg.paragraphs.map((p, idx) => (
+              <p key={idx} style={{ fontSize: '0.96rem', lineHeight: 1.65, color: '#334155', margin: '0 0 0.8rem' }}>{p}</p>
+            ))}
+            <h3 style={{ fontSize: '1.18rem', color: '#0f172a', margin: '1rem 0 0.55rem' }}>{sb.heading}</h3>
+            <ul style={{ margin: '0 0 0.85rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.92rem', lineHeight: 1.55, color: '#334155' }}>
+              {sb.points.map((pt, idx) => <li key={idx}>{pt}</li>)}
+            </ul>
+            <p style={{ fontSize: '0.93rem', lineHeight: 1.6, color: '#334155', margin: '0 0 1rem' }}>{sb.summary}</p>
+            <h3 style={{ fontSize: '1.15rem', color: '#0f172a', margin: '0 0 0.5rem' }}>{bc.heading}</h3>
+            <ul style={{ margin: '0 0 1rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.91rem', lineHeight: 1.55, color: '#334155' }}>
+              {bc.items.map((pt, idx) => <li key={idx}>{pt}</li>)}
+            </ul>
+            <h3 style={{ fontSize: '1.12rem', color: '#0f172a', margin: '0 0 0.45rem' }}>{dcb.heading}</h3>
+            <ul style={{ margin: '0 0 0.75rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.89rem', lineHeight: 1.5, color: '#475569' }}>
+              {dcb.rowTakeaways.map((line, idx) => <li key={idx}>{line}</li>)}
+            </ul>
+            <ul style={{ margin: 0, paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.88rem', lineHeight: 1.5, color: '#475569' }}>
+              {dcb.peerCompLines.map((line, idx) => <li key={idx}>{line}</li>)}
+            </ul>
+          </div>
+
           {/* Key Benefits */}
           <div className="section-title text-center" style={{ marginBottom: '2rem' }}>
-            <h2>Why This Matters to Your Wallet & Safety</h2>
+            <h2>{cui.benefitsHeading}</h2>
           </div>
           <div className="grid grid-3" style={{ gap: '1.5rem', marginBottom: '3.5rem' }}>
             {item.benefits.map((benefit, i) => {
@@ -346,7 +385,7 @@ export default async function ComparisonPage({ params }) {
 
           {/* FAQs */}
           <div className="section-title text-center" style={{ marginBottom: '2rem' }}>
-            <h2>Frequently Asked Questions</h2>
+            <h2>{cui.faqHeading}</h2>
           </div>
           <div style={{ marginBottom: '3.5rem' }}>
             {item.faqs.map((faq, i) => (
@@ -375,7 +414,7 @@ export default async function ComparisonPage({ params }) {
             <div style={{ marginTop: '3rem', marginBottom: '2.5rem', padding: '2rem', background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 'var(--radius-lg)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1.25rem' }}>
                 <h2 style={{ fontSize: '1.35rem', margin: 0, color: 'var(--color-dark)' }}>
-                  Related Home Inspection Comparisons
+                  {cui.relatedHeading}
                 </h2>
                 <div style={{ display: 'flex', gap: '0.9rem', flexWrap: 'wrap', fontSize: '0.88rem' }}>
                   <Link href="/compare" style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'none' }}>All Comparisons &rarr;</Link>
@@ -418,10 +457,10 @@ export default async function ComparisonPage({ params }) {
           {/* Call to Action */}
           <div className="card card-premium" style={{ textAlign: 'center', background: 'var(--color-dark)', color: 'white', padding: '2.5rem', borderRadius: 'var(--radius-lg)' }}>
             <h2 style={{ color: 'white', fontSize: '1.85rem', marginBottom: '0.75rem' }}>
-              Book Two Certified Inspectors for Your Home
+              {cui.ctaHeading}
             </h2>
             <p style={{ color: 'var(--color-gray-mid)', fontSize: '1.1rem', marginBottom: '1.5rem', maxWidth: '650px', margin: '0 auto 1.5rem' }}>
-              Every full inspection includes two certified inspectors, calibrated infrared thermal scans, and up to $35,000 in combined protection. You can book online in minutes.
+              {cui.ctaBody}
             </p>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a href="https://schedulenow.homegauge.com/11ec7d41-999d-45c5-9ccd-df7d23ece8b6/schedule" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>

@@ -492,6 +492,13 @@ export default function QuoteClient({ showValueComparison = true }) {
           </p>
         </div>
 
+        <div style={{ maxWidth: '820px', margin: '0 auto 2.25rem', textAlign: 'left' }}>
+          <h2 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 0.6rem', color: 'var(--color-dark)', lineHeight: 1.25 }}>How much does a certified home inspection cost in Metro Atlanta?</h2>
+          <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '1rem', lineHeight: 1.6, color: 'var(--color-gray-dark)' }}>
+            A certified home inspection in Metro Atlanta starts at $345, and the price climbs with finished square footage. Single-family homes, townhomes, and final new construction run from $345 up to $895 at 6,000 sq ft. Homes over 6,000 sq ft get a custom quote of $895 plus $0.20 per sq ft. Condos start at $295, and Phase 1 Pre-Drywall inspections start at $275. Add $75 each for homes 50 or more years old, unfinished crawlspaces, or unfinished basements. Two certified inspectors work every home, led by CMI Christopher Boykin (#MICB-1082). Your fee includes calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 in zero-deductible protection. We serve 87 cities across 20 Metro Atlanta counties. Partner add-ons aren&apos;t flat-rate, so call (678) 480-2110 and we&apos;ll quote them by phone. Use the free calculator below to see your exact total in about 30 seconds, with no phone call needed.
+          </p>
+        </div>
+
         <div className="grid grid-2" style={{ gap: '3rem', alignItems: 'start' }}>
           <div className="card">
             <h2 style={{ marginBottom: '2rem' }}>1. Property Type</h2>

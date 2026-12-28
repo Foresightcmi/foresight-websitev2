@@ -57,6 +57,45 @@ export default function ContactClient() {
 
       <section className="section bg-gray-light">
         <div className="container">
+          <div style={{ maxWidth: '860px', margin: '0 auto 3rem' }}>
+            <h2 style={{ fontSize: '1.5rem', marginBottom: '0.75rem' }}>How fast can I schedule a two-inspector home inspection in Metro Atlanta?</h2>
+            <p id="aeo-direct-answer" style={{ margin: '0 0 1.25rem', fontSize: '1.05rem', lineHeight: 1.65, color: 'var(--color-gray-dark)' }}>
+              In most cases, we can get two certified inspectors out within 24 to 48 hours. During busy spring and summer weeks, book 3 to 5 days ahead for more time slots. Our phone line at (678) 480-2110 is open Monday, Tuesday, Thursday, Friday, and Saturday from 8 AM to 8 PM, and Wednesday from 8 AM to 7 PM. Sunday is by appointment only. Online booking at /quote runs 24/7, so you can pick a slot any hour of the day. Every inspection sends two certified inspectors, led by CMI Christopher Boykin (#MICB-1082), and your $35,000 in protection carries a $0 deductible. Reports usually arrive the same day or within 24 hours. Tell us your due-diligence deadline when you call, and we&apos;ll work backward from it to find the earliest opening. We cover 87 cities across 20 Metro Atlanta counties, within a 50-mile radius. Questions before you book? Ask us anything.
+            </p>
+            <div style={{ overflowX: 'auto', borderRadius: 'var(--radius-lg)', background: 'var(--color-white)', boxShadow: 'var(--shadow-md)' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.95rem' }}>
+                <thead>
+                  <tr style={{ borderBottom: '2px solid var(--color-gray-light)' }}>
+                    <th style={{ padding: '0.75rem 1rem' }}>Day or channel</th>
+                    <th style={{ padding: '0.75rem 1rem' }}>Hours or contact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style={{ borderBottom: '1px solid var(--color-gray-light)' }}>
+                    <td style={{ padding: '0.65rem 1rem' }}>Mon–Tue &amp; Thu–Sat</td>
+                    <td style={{ padding: '0.65rem 1rem' }}>8 AM – 8 PM</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid var(--color-gray-light)' }}>
+                    <td style={{ padding: '0.65rem 1rem' }}>Wednesday</td>
+                    <td style={{ padding: '0.65rem 1rem' }}>8 AM – 7 PM</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid var(--color-gray-light)' }}>
+                    <td style={{ padding: '0.65rem 1rem' }}>Sunday</td>
+                    <td style={{ padding: '0.65rem 1rem' }}>By Appointment Only</td>
+                  </tr>
+                  <tr style={{ borderBottom: '1px solid var(--color-gray-light)' }}>
+                    <td style={{ padding: '0.65rem 1rem' }}>Phone</td>
+                    <td style={{ padding: '0.65rem 1rem' }}><a href="tel:+16784802110">(678) 480-2110</a></td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: '0.65rem 1rem' }}>Online booking</td>
+                    <td style={{ padding: '0.65rem 1rem' }}>24/7 at <a href="/quote">/quote</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
           <div style={{ background: 'var(--color-white)', padding: '2rem', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-md)', marginBottom: '3rem', borderLeft: '4px solid var(--color-red)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '2rem', flexWrap: 'wrap' }}>
             <div style={{ flex: '1 1 500px' }}>
               <h2 style={{ fontSize: '1.75rem', marginBottom: '0.5rem' }}>Ready to Book Online?</h2>

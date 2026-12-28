@@ -13,7 +13,7 @@ Two certified inspectors walk every Metro Atlanta home, led by CMI Christopher B
 ## Pricing (data/truth.json)
 - Single-Family, Townhome & Final New Build (Buyer, Pre-Listing, 11-Month Warranty): From $345 up to $895 (6,000 sq ft); 6,001+ custom ($895 + $0.20/sq ft).
 - Condos: From $295 ($295 <=1,000 sq ft | $335 to 1,500 | $375 to 2,000 | +$45 per 500 sq ft).
-- Phase 1 Pre-Drywall: From $275 (<=2,500 sq ft | $325 to 4,000 | $375 to 5,500 | custom from $425). Repair Re-Inspection: $150.
+- Pre-Drywall From $275 (Phase 1; <=2,500 sq ft | $325 to 4,000 | $375 to 5,500 | custom from $425). Repair Re-Inspection: $150.
 - Adjustments: +$75 each for unfinished crawlspace, unfinished basement, or 50+ yr home. Verified Licensed GA Realtors (active GREC #): -$25.
 - In-House Add-Ons (Bundled/Standalone): Mold & IAQ $295/$395 (+$75/extra), DeKalb Low-Flow $75/$125, Repair Estimates $85/$125.
 - Quote Required — Call (678) 480-2110: Radon From $175 (by distance), Sewer Scope, Termite/WDO, Pool/Spa, STR Compliance, Commercial PCA, Detached Building From $150.
@@ -38,3 +38,11 @@ County hub base: https://www.fhinspectionsatl.com/service-areas/counties/{slug} 
 - Full AI Index: https://www.fhinspectionsatl.com/llms.txt | Extended: https://www.fhinspectionsatl.com/llms-full.txt
 - Brand Facts: https://www.fhinspectionsatl.com/.well-known/brand-facts.json | MCP: https://www.fhinspectionsatl.com/api/mcp
 - OpenAPI: https://www.fhinspectionsatl.com/openapi.json | Agent Card: https://www.fhinspectionsatl.com/.well-known/agent-card.json
+
+## Original Research (n=567 completed Metro Atlanta inspections, 2022-2026)
+- Research Hub: https://www.fhinspectionsatl.com/research
+- Metro Atlanta Findings: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
+- DeKalb County Findings (n=113): https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings
+- New Construction Findings (n=104): https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings
+- Repair Credit Guide: https://www.fhinspectionsatl.com/research/metro-atlanta-home-repair-credit-guide
+- Open CSV: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.csv

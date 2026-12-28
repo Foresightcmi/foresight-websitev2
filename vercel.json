@@ -1,3 +1,17 @@
 {
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- app/ components/ lib/ public/ data/posts.json data/cities.json data/truth.json next.config.mjs package.json vercel.json && exit 0 || exit 1"
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- app/ components/ lib/ public/ data/posts.json data/cities.json data/truth.json next.config.mjs package.json vercel.json && exit 0 || exit 1",
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        { "key": "Vary", "value": "Accept, rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch" }
+      ]
+    },
+    {
+      "source": "/((?!api/|_next/|images/|videos/|audio/|.*\\..*).*)",
+      "headers": [
+        { "key": "Vary", "value": "Accept, rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch" }
+      ]
+    }
+  ]
 }

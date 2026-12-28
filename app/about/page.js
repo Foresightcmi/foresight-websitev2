@@ -117,7 +117,11 @@ export default function About() {
         "dateModified": "2026-12-05T00:00:00-05:00",
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
         "mainEntity": { "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin" },
-        "about": { "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin" }
+        "about": { "@id": "https://www.fhinspectionsatl.com/#person-christopher-boykin" },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["#aeo-direct-answer", "h1"]
+        }
       }
     ]
   };
@@ -159,8 +163,11 @@ export default function About() {
               </span>
               <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Last updated: December 2026</span>
             </div>
+            <h2 style={{ fontSize: '1.3rem', color: '#0F172A', margin: '0 0 0.6rem', fontWeight: 800 }}>
+              Who is Foresight Home Inspections, and why does Christopher Boykin&apos;s credential matter in Georgia?
+            </h2>
             <p id="aeo-direct-answer" style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.65, color: '#1E293B' }}>
-              Foresight Home Inspections, LLC (fhinspectionsatl.com, independent of Full House Inspections) is led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Our record is backed by 582 completed Metro Atlanta reports and a 4.8-star rating across 53 verified Google reviews. Every home gets two certified inspectors across 87 Metro Atlanta cities starting From $345 (From $295 condos, From $275 Pre-Drywall, From $345 Final New Construction). Calibrated infrared thermal scans, 4K aerial roofs, and $35,000 in $0-deductible protection come included.
+              Foresight Home Inspections, LLC (independent of Full House Inspections) is a Metro Atlanta home inspection company led by Certified Master Inspector Christopher Boykin (CMI #MICB-1082, InterNACHI #NACHI18051119). Georgia doesn&apos;t license home inspectors, so a verified credential matters. We&apos;ve finished 582 Metro Atlanta reports and hold a 4.8-star rating across 53 Google reviews. Two certified inspectors come to every job in 87 cities. One checks the roof, structure, and outside while the other checks the systems inside. Pricing starts From $345, with condos From $295 and Pre-Drywall From $275. Every inspection includes calibrated infrared thermal scans, 4K aerial roof photos, and $35,000 in combined protection with a $0 deductible. That&apos;s our $10,000 Elite Master Inspection Warranty plus InterNACHI&apos;s $25,000 Honor Guarantee. Your report arrives within 24 hours with photos and plain-English notes. You can check Christopher&apos;s credentials with the Master Inspector Certification Board and InterNACHI before you book.
             </p>
           </div>
         </div>
@@ -479,6 +486,53 @@ export default function About() {
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '600px', margin: '1rem auto 0', fontSize: '1.1rem' }}>
               Here&apos;s the track record of certifications and standards behind every Metro Atlanta inspection we run.
             </p>
+          </div>
+
+          <div style={{ overflowX: 'auto', marginBottom: '2.5rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', background: '#FFFFFF', border: '1px solid #CBD5E1', fontSize: '0.95rem', lineHeight: 1.55 }}>
+              <caption style={{ captionSide: 'top', textAlign: 'left', fontWeight: 700, padding: '0.75rem 1rem', color: '#0F172A' }}>
+                Christopher Boykin&apos;s verified credentials
+              </caption>
+              <thead>
+                <tr style={{ background: '#0F172A', color: '#FFFFFF', textAlign: 'left' }}>
+                  <th scope="col" style={{ padding: '0.75rem 1rem' }}>Credential</th>
+                  <th scope="col" style={{ padding: '0.75rem 1rem' }}>ID / number</th>
+                  <th scope="col" style={{ padding: '0.75rem 1rem' }}>Issuer and what it means</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Certified Master Inspector (CMI)</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>CMI #MICB-1082</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>Master Inspector Certification Board, September 2024. Needs 1,000+ fee-paid inspections or verified hours and a clean background check.</td>
+                </tr>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Certified Professional Inspector (CPI)</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI #NACHI18051119</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI, 2021. Backs every client with the $25,000 Honor Guarantee.</td>
+                </tr>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Certified New Construction Inspector</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI Member #176873</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI, 2024. Covers new-build framing, code checks, and final walkthroughs.</td>
+                </tr>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Certified Moisture Intrusion Inspector</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI Member #176873</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI, 2024. Finds hidden moisture behind walls and in crawlspaces.</td>
+                </tr>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Infrared Certified Inspector</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI Member #176873</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI. Guides the thermal scans included on every inspection.</td>
+                </tr>
+                <tr style={{ borderTop: '1px solid #CBD5E1' }}>
+                  <th scope="row" style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Certified 11th Month Warranty Inspector</th>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI Member #176873</td>
+                  <td style={{ padding: '0.75rem 1rem' }}>InterNACHI. Covers builder warranty checks before the first year ends.</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>

@@ -557,7 +557,10 @@ export default function RootLayout({ children }) {
                   <li><Link prefetch={false} href="/about/christopher-boykin">Christopher Boykin, CMI</Link></li>
                   <li><Link prefetch={false} href="/compare/two-inspector-team-vs-single-inspector">Why Two Inspectors</Link></li>
                   <li><Link prefetch={false} href="/realtors">Realtors</Link></li>
-                  <li><Link prefetch={false} href="/research/atlanta-home-inspection-findings-2026" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>2026 Field Findings Study</Link></li>
+                  <li><Link prefetch={false} href="/research" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>Field Research (n=567)</Link></li>
+                <li><Link prefetch={false} href="/developers">Developer API</Link></li>
+                <li><Link prefetch={false} href="/mcp">AI &amp; MCP Server</Link></li>
+                <li><Link prefetch={false} href="/research/atlanta-home-inspection-findings-2026" style={{ color: 'var(--color-gold)', fontWeight: 700 }}>2026 Field Findings Study</Link></li>
                   <li><Link prefetch={false} href="/research/dekalb-county-home-inspection-findings">DeKalb County Findings</Link></li>
                   <li><Link prefetch={false} href="/research/atlanta-new-construction-pre-drywall-findings">New Construction Findings</Link></li>
                   <li><Link prefetch={false} href="/research/metro-atlanta-home-repair-credit-guide">Repair Credit Guide</Link></li>

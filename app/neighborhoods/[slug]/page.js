@@ -6,7 +6,7 @@ import LocalDispatchTelemetryCard from '../../components/LocalDispatchTelemetryC
 import FieldVisualProofStrip from '../../components/FieldVisualProofStrip';
 import NeighborhoodBuyerBriefShare from '../../components/NeighborhoodBuyerBriefShare';
 import { clampTitle, clampDescription, buildSocialMeta } from '../../../lib/pseoMetadata';
-import { buildCityHousingProfile } from '../../../lib/pseoLocalSynthesis';
+import { buildCityHousingProfile, buildNeighborhoodSynthesis } from '../../../lib/pseoLocalSynthesis';
 import { shouldIndexNeighborhood } from '../../../lib/pseoIndexPolicy';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
@@ -98,6 +98,8 @@ export default async function NeighborhoodPage({ params }) {
   const citySlug = toSlug(hood.city);
   const countySlug = `${toSlug(hood.county)}-county`;
   const cityProfile = buildCityHousingProfile(citySlug);
+  const hoodSynthesis = buildNeighborhoodSynthesis(hood, cityProfile);
+  const hui = hoodSynthesis.uiCopy;
   const countyCensusList = loadCountyCensus();
   const countyWikidataUri = countyCensusList.find(
     c => c.slug === countySlug || String(c.county || '').toLowerCase() === String(hood.county || '').toLowerCase()
@@ -302,7 +304,7 @@ export default async function NeighborhoodPage({ params }) {
           </h1>
 
           <p style={{ color: '#F1F5F9', maxWidth: '780px', margin: '0 auto 2rem', fontSize: '1.15rem', lineHeight: 1.6, textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            {hood.tagline}. Backed by Lead Certified Master Inspector Christopher Boykin, two certified inspectors on site, infrared thermal scans, 4K aerial roof photos, and $35K combined warranty protection. From $345 ($295 condos).
+            {hui.heroSub}
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -340,10 +342,10 @@ export default async function NeighborhoodPage({ params }) {
                 </span>
               </div>
               <h2 style={{ fontSize: '2.2rem', fontWeight: 800, marginBottom: '1.25rem' }}>
-                What should homebuyers inspect in {hood.name} ({hood.city}, GA) and what does an inspection cost?
+                {hui.overviewH2}
               </h2>
               <p id="aeo-direct-answer" style={{ color: 'var(--color-gray-dark)', fontSize: '1.05rem', lineHeight: 1.7, marginBottom: '0.9rem' }}>
-                <strong>Foresight Home Inspections, LLC</strong> (led by Certified Master Inspector Christopher Boykin, CMI #MICB-1082) inspects {hood.name} single-family homes and townhomes in {hood.city}, GA starting From $345 (condos From $295). Two certified inspectors check {hood.era} construction with free infrared thermal scans, 4K aerial roof views, same-day digital reports, and $35,000 zero-deductible protection.
+                {hoodSynthesis.aioCitableBlock}
               </p>
               <p style={{ color: 'var(--color-gray-dark)', fontSize: '1rem', lineHeight: 1.7, marginBottom: '1.25rem' }}>
                 {hood.intro}
@@ -423,6 +425,30 @@ export default async function NeighborhoodPage({ params }) {
             slug={hood.slug}
             topDefects={(hood.keyDefects || []).slice(0, 3).map((d) => d.title)}
           />
+
+          <div style={{ marginTop: '2rem', background: '#f8fafc', border: '1px solid #cbd5e1', borderLeft: '4px solid var(--color-red)', borderRadius: '10px', padding: '1.5rem 1.75rem' }}>
+            <h2 style={{ fontSize: '1.35rem', color: '#0f172a', margin: '0 0 0.75rem' }}>{hoodSynthesis.localFieldBrief.heading}</h2>
+            {hoodSynthesis.localFieldBrief.paragraphs.map((para, idx) => (
+              <p key={idx} style={{ fontSize: '0.96rem', lineHeight: 1.65, color: '#334155', margin: idx === hoodSynthesis.localFieldBrief.paragraphs.length - 1 ? '0 0 1rem' : '0 0 0.8rem' }}>{para}</p>
+            ))}
+            <div className="grid grid-3" style={{ gap: '0.9rem', marginBottom: '1.25rem' }}>
+              {hoodSynthesis.localFieldBrief.tradeCards.map((tc) => (
+                <div key={tc.tradeId} style={{ background: '#ffffff', border: '1px solid #cbd5e1', borderTop: '3px solid var(--color-red)', borderRadius: '8px', padding: '1rem' }}>
+                  <strong style={{ display: 'block', fontSize: '0.93rem', color: '#0f172a', marginBottom: '0.25rem' }}>{tc.label}</strong>
+                  <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--color-red)', marginBottom: '0.3rem' }}>{tc.rangeText}</div>
+                  <p style={{ margin: 0, fontSize: '0.84rem', lineHeight: 1.5, color: '#475569' }}>{tc.localNote}</p>
+                </div>
+              ))}
+            </div>
+            <h3 style={{ fontSize: '1.15rem', color: '#0f172a', margin: '0 0 0.5rem' }}>{hoodSynthesis.peerComparisonBrief.heading}</h3>
+            <p style={{ fontSize: '0.93rem', lineHeight: 1.6, color: '#334155', margin: '0 0 0.75rem' }}>{hoodSynthesis.peerComparisonBrief.concessionLine}</p>
+            <ul style={{ margin: '0 0 0.75rem', paddingLeft: '1.2rem', display: 'grid', gap: '0.35rem', fontSize: '0.89rem', lineHeight: 1.55, color: '#334155' }}>
+              {hoodSynthesis.peerComparisonBrief.defectWalkLines.map((line, idx) => <li key={idx}>{line}</li>)}
+            </ul>
+            <ul style={{ margin: 0, paddingLeft: '1.2rem', display: 'grid', gap: '0.3rem', fontSize: '0.87rem', lineHeight: 1.5, color: '#475569' }}>
+              {hoodSynthesis.peerComparisonBrief.peerLines.map((line, idx) => <li key={idx}>{line}</li>)}
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -435,10 +461,10 @@ export default async function NeighborhoodPage({ params }) {
           <div className="section-title text-center" style={{ marginBottom: '3rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Local Defect Checklist</span>
             <h2 style={{ fontSize: '2.25rem', fontWeight: 800 }}>
-              Top Issues We Look For in {hood.name} Homes
+              {hui.defectsHeading}
             </h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '650px', margin: '0.5rem auto 0', fontSize: '1rem' }}>
-              Based on real home inspections led by Certified Master Inspector Christopher Boykin in {hood.county} County.
+              {hui.defectsSub}
             </p>
           </div>
 
@@ -472,7 +498,7 @@ export default async function NeighborhoodPage({ params }) {
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Recommended Add-On Checks</span>
             <h2 style={{ fontSize: '2.2rem', fontWeight: 800 }}>
-              Recommended Add-On Services for {hood.name}
+              {hui.addonsHeading}
             </h2>
           </div>
 
@@ -506,6 +532,9 @@ export default async function NeighborhoodPage({ params }) {
                   <h3 style={{ fontSize: '1.05rem', fontWeight: 700, marginBottom: '0.35rem', color: 'var(--color-dark)' }}>
                     {titles[srv] || srv.replace(/-/g, ' ')}
                   </h3>
+                  <p style={{ fontSize: '0.86rem', color: '#475569', lineHeight: 1.5, margin: '0 0 0.5rem' }}>
+                    {hui.svcBlurbs[srv] || descriptions[srv] || ''}
+                  </p>
                   <span style={{ color: 'var(--color-red)', fontWeight: 600, fontSize: '0.86rem' }}>
                     {hood.name} &amp; {hood.city} Scope &rarr;
                   </span>
@@ -529,7 +558,7 @@ export default async function NeighborhoodPage({ params }) {
           <div className="section-title text-center" style={{ marginBottom: '2.5rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Local Questions</span>
             <h2 style={{ fontSize: '2.2rem', fontWeight: 800 }}>
-              {hood.name} Home Inspection FAQs
+              {hui.faqHeading}
             </h2>
           </div>
 
@@ -563,7 +592,7 @@ export default async function NeighborhoodPage({ params }) {
           <div className="section-title text-center" style={{ marginBottom: '2.25rem' }}>
             <span className="badge" style={{ marginBottom: '0.75rem' }}>Concentric Ring Exploration</span>
             <h2 style={{ fontSize: '2.1rem', fontWeight: 800 }}>
-              Adjacent Metro Atlanta Neighborhood Clusters
+              {hui.adjacentHeading}
             </h2>
             <p style={{ color: 'var(--color-gray-dark)', maxWidth: '680px', margin: '0.5rem auto 0', fontSize: '1rem' }}>
               Compare construction eras, radon zones, and structural risks across neighboring {hood.county} County and Metro Atlanta communities.
@@ -611,10 +640,10 @@ export default async function NeighborhoodPage({ params }) {
       <section className="section bg-dark text-white text-center" style={{ padding: '4.5rem 0' }}>
         <div className="container" style={{ maxWidth: '750px' }}>
           <h2 style={{ color: '#FFFFFF', fontSize: '2.4rem', fontWeight: 800, marginBottom: '1rem', textShadow: '0 2px 14px rgba(0,0,0,0.5)' }}>
-            Protect Your {hood.name} Investment
+            {hui.ctaHeading}
           </h2>
           <p style={{ color: '#F1F5F9', fontSize: '1.15rem', lineHeight: 1.6, marginBottom: '2rem', textShadow: '0 1px 4px rgba(0,0,0,0.6)' }}>
-            Book with Georgia's two-inspector team led by Certified Master Inspector Christopher Boykin. Same-day interactive digital reports with the Digital Repair Request Builder included.
+            {hui.ctaBody}
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link
