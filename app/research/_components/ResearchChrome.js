@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export function TriLogoBar({ subtitle = 'Original Metro Atlanta Field Research' }) {
   return (
@@ -8,41 +9,46 @@ export function TriLogoBar({ subtitle = 'Original Metro Atlanta Field Research' 
         alignItems: 'center',
         justifyContent: 'space-between',
         flexWrap: 'wrap',
-        gap: '1rem',
+        gap: '0.75rem',
         background: '#FFFFFF',
         border: '1px solid #E2E8F0',
         borderRadius: '12px',
-        padding: '0.85rem 1.25rem',
-        marginBottom: '1.75rem',
+        padding: '0.65rem 1rem',
+        marginBottom: '1.15rem',
         maxWidth: '100%',
         boxSizing: 'border-box',
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'center', gap: '0.9rem', flexWrap: 'wrap' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
         <Link href="/" aria-label="Foresight Home Inspections home">
-          <img
-            src="https://www.fhinspectionsatl.com/images/Logopng.png"
+          <Image
+            src="/images/Logopng-small.webp"
             alt="Foresight Home Inspections logo"
-            style={{ height: '48px', width: 'auto', display: 'block', filter: 'none' }}
+            width={134}
+            height={40}
+            sizes="134px"
+            style={{ height: '40px', width: 'auto', display: 'block', filter: 'none' }}
           />
         </Link>
         <span style={{ color: '#CBD5E1', fontSize: '1.1rem' }} aria-hidden="true">|</span>
-        <span style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0F172A' }}>{subtitle}</span>
+        <span style={{ fontSize: '0.86rem', fontWeight: 700, color: '#0F172A' }}>{subtitle}</span>
       </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-        <img
-          src="https://www.fhinspectionsatl.com/images/cmi_logo.png"
+      <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+        <Image
+          src="/images/cmi_logo.png"
           alt="Certified Master Inspector seal (CMI #MICB-1082)"
-          width={64}
-          height={64}
-          style={{ width: '64px', height: '64px', objectFit: 'contain', display: 'block' }}
+          width={52}
+          height={52}
+          sizes="52px"
+          style={{ width: '52px', height: '52px', objectFit: 'contain', display: 'block' }}
         />
-        <img
-          src="https://www.fhinspectionsatl.com/images/cpi_logo.png"
+        <Image
+          src="/images/cpi_logo.png"
           alt="InterNACHI Certified Professional Inspector seal (#NACHI18051119)"
-          width={64}
-          height={64}
-          style={{ width: '64px', height: '64px', objectFit: 'contain', display: 'block' }}
+          width={52}
+          height={52}
+          sizes="52px"
+          style={{ width: '52px', height: '52px', objectFit: 'contain', display: 'block' }}
         />
       </div>
     </div>
@@ -109,9 +115,13 @@ export function AuthorCredentialBox() {
         alignItems: 'center',
       }}
     >
-      <img
-        src="/images/Christopher_Boykin.jpg"
+      <Image
+        src="/images/Christopher_Boykin_thumb.webp"
         alt="Christopher Boykin, Certified Master Inspector"
+        width={124}
+        height={124}
+        sizes="124px"
+        loading="lazy"
         style={{
           width: '124px',
           height: '124px',
@@ -147,8 +157,8 @@ export function AuthorCredentialBox() {
         </div>
       </div>
       <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'center' }}>
-        <img src="https://www.fhinspectionsatl.com/images/cmi_logo.png" alt="CMI seal" width={78} height={78} style={{ width: '78px', height: '78px', objectFit: 'contain' }} />
-        <img src="https://www.fhinspectionsatl.com/images/cpi_logo.png" alt="CPI seal" width={78} height={78} style={{ width: '78px', height: '78px', objectFit: 'contain' }} />
+        <Image src="/images/cmi_logo.png" alt="CMI seal" width={78} height={78} sizes="78px" loading="lazy" style={{ width: '78px', height: '78px', objectFit: 'contain' }} />
+        <Image src="/images/cpi_logo.png" alt="CPI seal" width={78} height={78} sizes="78px" loading="lazy" style={{ width: '78px', height: '78px', objectFit: 'contain' }} />
       </div>
     </section>
   );
@@ -162,7 +172,7 @@ export function ResearchSeriesNav({ active }) {
     { slug: 'repair-credit', href: '/research/metro-atlanta-home-repair-credit-guide', label: 'Repair Credit Guide' },
   ];
   return (
-    <nav aria-label="Research reports" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1.5rem' }}>
+    <nav aria-label="Research reports" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginBottom: '1rem' }}>
       {pages.map((p) => {
         const isCurrent = p.slug === active;
         return (
@@ -170,9 +180,9 @@ export function ResearchSeriesNav({ active }) {
             key={p.slug}
             href={p.href}
             style={{
-              padding: '0.45rem 0.9rem',
+              padding: '0.38rem 0.78rem',
               borderRadius: '999px',
-              fontSize: '0.88rem',
+              fontSize: '0.83rem',
               fontWeight: 700,
               textDecoration: 'none',
               background: isCurrent ? '#0F172A' : '#FFFFFF',
