@@ -530,5 +530,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026"
+  },
+  {
+    "postId": 30,
+    "title": "DeKalb County Home Inspection Findings (n=113) & Low-Flow Guide",
+    "publishedAt": "2026-12-29T22:19:37.172Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings"
   }
 ]
