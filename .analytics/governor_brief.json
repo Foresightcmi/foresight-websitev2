@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:20:25.831330+00:00",
+  "generated_at": "2026-12-29T23:16:55.883296+00:00",
   "retrieved_on": "2026-12-29",
   "venture_slug": "foresight-home-inspections",
   "core_update_gate": {
@@ -111,8 +111,8 @@
       "2026-11-01",
       "2026-12-27"
     ],
-    "git_deploys_indexed": 7,
-    "auth_source": "service_account:ga4-key.json",
+    "git_deploys_indexed": 1,
+    "auth_source": "service_account:service-account.json",
     "gsc_rows": 54078,
     "ga4_rows": 1523,
     "could_not_see": [],
