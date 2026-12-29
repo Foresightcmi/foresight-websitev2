@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.19",
+  "version": "2026.12.29",
   "engine": "FirstIndex Autonomous Truth & AEO Operating System",
   "business": {
     "legalName": "Foresight Home Inspections, LLC",
@@ -20,7 +20,7 @@
     "schemaOnlyStreetAddress": "1816 South Deshon Road",
     "rating": {
       "ratingValue": "4.8",
-      "reviewCount": "53"
+      "reviewCount": "54"
     },
     "warranties": {
       "eliteMasterWarranty": "$10,000",
@@ -88,5 +88,14 @@
       "alarmist",
       "non-alarmist"
     ]
+  },
+  "brandStandards": {
+    "closingSlogan": "Hindsight is expensive... call Foresight!",
+    "closingSloganPauseSeconds": 0.9,
+    "logoSizing": {
+      "webAndEmail": "1:1 equal optical height (CMI == CPI, 93.6% symmetric badge fill; 78px in HTML emails and dossiers)",
+      "socialAndVideo": "CMI rendered 7-9% taller than CPI on #FFFFFF headers and 16:9 video end-cards (115px vs 106px on 4:5 carousels; 96px vs 88px on 16:9 decks)"
+    },
+    "voiceCloneFallback": "ResembleAI/chatterbox (MIT commercial-safe; replaces non-commercial CC-BY-NC-4.0 SWivid/F5-TTS)"
   }
 }

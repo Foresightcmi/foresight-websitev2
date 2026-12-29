@@ -7,6 +7,7 @@ import RelatedServiceAreas from '../../../components/RelatedServiceAreas';
 import LocalDispatchTelemetryCard from '../../../components/LocalDispatchTelemetryCard';
 import FieldVisualProofStrip from '../../../components/FieldVisualProofStrip';
 import PractitionerProofCard from '../../../components/PractitionerProofCard';
+import CityYouTubeProofCard from '../../../components/CityYouTubeProofCard';
 import { buildServiceCitySeoMeta, buildServiceCityOfferSchema, buildSocialMeta } from '../../../../lib/pseoMetadata';
 import { buildServiceCitySynthesis } from '../../../../lib/pseoLocalSynthesis';
 import { shouldIndexServiceCity, shouldIndexNeighborhood } from '../../../../lib/pseoIndexPolicy';
@@ -1487,6 +1488,12 @@ export default async function ServiceCityPage({ params }) {
         cityName={cityName}
         citySlug={resolvedParams.city}
         countyName={county}
+      />
+
+      <CityYouTubeProofCard
+        citySlug={cityData.Slug}
+        serviceSlug={serviceData.slug}
+        cityName={cityData['City Name']}
       />
 
       {/* ── SIBLING SERVICES, DIAGNOSTIC GUIDES & NEARBY COMMUNITIES ── */}

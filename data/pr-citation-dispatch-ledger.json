@@ -23,7 +23,11 @@
     "tary@homesbytary.com",
     "sananeyazi@acepremiergroup.com",
     "lucas.carter@cbrealty.com",
-    "tanya.pickens@opendoor.com"
+    "tanya.pickens@opendoor.com",
+    "oliviasekerak@dorseyalston.com",
+    "office@hardemanre.com",
+    "april.streetman@coldwellbankeratlanta.com",
+    "debraconyers@att.net"
   ],
   "history": [
     {
@@ -193,6 +197,34 @@
       "messageId": "<ae12a426-d165-d694-ec76-5f35fe76f4fc@foresightcmi.com>",
       "sentAt": "2026-12-07T14:21:26.208Z",
       "source_url": "https://opendoor.com"
+    },
+    {
+      "to": "oliviasekerak@dorseyalston.com",
+      "kind": "brokerage_resource",
+      "messageId": "<bd1f78f1-2273-4d42-8334-63fce25e7510@foresightcmi.com>",
+      "sentAt": "2026-12-29T14:20:46.602Z",
+      "source_url": "https://dorseyalston.com"
+    },
+    {
+      "to": "office@hardemanre.com",
+      "kind": "brokerage_resource",
+      "messageId": "<7ae732b4-2969-2365-a1fb-25ac36058851@foresightcmi.com>",
+      "sentAt": "2026-12-29T14:21:06.390Z",
+      "source_url": "https://hardemanre.com"
+    },
+    {
+      "to": "april.streetman@coldwellbankeratlanta.com",
+      "kind": "brokerage_resource",
+      "messageId": "<8f203ded-2b12-683e-50ba-73ca30bebaeb@foresightcmi.com>",
+      "sentAt": "2026-12-29T14:21:26.111Z",
+      "source_url": "https://coldwellbankeratlanta.com"
+    },
+    {
+      "to": "debraconyers@att.net",
+      "kind": "brokerage_resource",
+      "messageId": "<9b134d65-5e19-b7c3-6c23-bbb83cdcc244@foresightcmi.com>",
+      "sentAt": "2026-12-29T14:21:45.844Z",
+      "source_url": "https://att.net"
     }
   ]
 }

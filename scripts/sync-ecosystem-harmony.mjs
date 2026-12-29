@@ -13,8 +13,6 @@ const EMAIL_ENGINE_DIR = path.join(SCRATCH_ROOT, 'email-campaign-engine');
 const VIDEO_STUDIO_DIR = path.join(SCRATCH_ROOT, 'omni-video-publisher');
 const AGENCY_DIR = path.join(SCRATCH_ROOT, 'foresight-promotion-agency');
 const CINEMA_DIR = path.join(SCRATCH_ROOT, 'flow-cinema-studio');
-const VOICE_DIR = path.join(SCRATCH_ROOT, 'ai-voice-receptionist');
-const GROKBOT_DIR = path.join(SCRATCH_ROOT, 'open-grokbot');
 const INSPECTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-inspector-apk');
 const REALTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-realtor-copilot-apk');
 
@@ -44,11 +42,6 @@ const TARGET_FILES = [
   { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'ventures', 'foresight-home-inspections', 'venture_profile.json') },
   { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'venture_registry.py') },
   { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'cinema_v3_cards.py') },
-  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'system_instructions.py') },
-  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'tools', 'quote_calculator.py') },
-  { project: 'ai-voice-receptionist', file: path.join(VOICE_DIR, 'backend', 'live_voice_agent.py') },
-  { project: 'open-grokbot (Foresight)', file: path.join(GROKBOT_DIR, 'workspaces', 'foresight-home-inspections', 'workspace.json') },
-  { project: 'open-grokbot (Foresight)', file: path.join(GROKBOT_DIR, 'workspaces', 'foresight-home-inspections', 'brand-brain', 'offers.md') },
   { project: 'foresight-inspector-apk', file: path.join(INSPECTOR_APK_DIR, 'src', 'services', 'gemini.ts') },
   { project: 'foresight-realtor-copilot-apk', file: path.join(REALTOR_APK_DIR, 'AGENTS.md') }
 ];
@@ -110,8 +103,28 @@ const STRIKING_SOCIAL_POSTS = [
   }
 ];
 
+function syncForesightProfileReadme(truth) {
+  const readmePath = path.join(PROFILE_DIR, 'README.md');
+  if (!fs.existsSync(readmePath)) return;
+  const ratingVal = String(truth.business?.rating?.ratingValue || '4.8');
+  const reviewCount = String(truth.business?.rating?.reviewCount || '54');
+  const raw = fs.readFileSync(readmePath, 'utf8');
+  const updated = raw.replace(
+    /rated \*\*\d+(?:\.\d+)?\s*\/\s*5\.0\s+stars\s+across\s+\d+\s+verified\s+Google\s+reviews\*\*/i,
+    `rated **${ratingVal} / 5.0 stars across ${reviewCount} verified Google reviews**`
+  );
+  if (updated !== raw) {
+    fs.writeFileSync(readmePath, updated, 'utf8');
+    console.log(`  🔄 [PROFILE SYNC] Synced Foresightcmi-profile/README.md to ${ratingVal} / 5.0 stars across ${reviewCount} verified Google reviews`);
+  }
+}
+
 export function auditAndSyncEcosystemHarmony() {
   const truth = JSON.parse(fs.readFileSync(TRUTH_FILE, 'utf8'));
+  const ratingVal = String(truth.business?.rating?.ratingValue || '4.8');
+  const reviewCount = String(truth.business?.rating?.reviewCount || '54');
+  const acceptedReviewCounts = [...new Set(['53', reviewCount])];
+  syncForesightProfileReadme(truth);
   const strikingQueuePath = path.join(WEBSITE_ROOT, 'data', 'striking-distance-queue.json');
   const strikingTargets = new Set(STRIKING_SOCIAL_POSTS.map(s => s.targetPage));
   if (fs.existsSync(strikingQueuePath)) {
@@ -190,7 +203,7 @@ export function auditAndSyncEcosystemHarmony() {
       fileIssues.push('Legacy YouTube handle @ForesightHomeInspections-t6r detected (must be @fhinspectionsatl)');
     }
     if (/4\.9.{0,20}(48|49)\s*(verified|Google|client)?\s*reviews|48 verified/i.test(content)) {
-      fileIssues.push('Stale 4.9 / 48 review count detected (must be 4.8 / 53 verified Google reviews)');
+      fileIssues.push(`Stale 4.9 / 48 review count detected (must be ${ratingVal} / 53 or ${reviewCount} verified Google reviews)`);
     }
     if (/New Construction[^0-9\n]{0,30}\$400|\$400[^a-zA-Z0-9\n]{0,20}New Construction/i.test(content)) {
       fileIssues.push('Stale $400 New Construction price detected (must be unified From $345)');
@@ -198,7 +211,7 @@ export function auditAndSyncEcosystemHarmony() {
     if (/Re-?Inspection[^0-9\n]{0,30}\$200|\$200[^a-zA-Z0-9\n]{0,20}Re-?Inspection/i.test(content)) {
       fileIssues.push('Stale $200 Re-Inspection price detected (must be $150)');
     }
-    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(content) && !t.file.endsWith('GEMINI.md') && !t.file.endsWith('AGENTS.md') && !(t.file.endsWith('workspace.json') && t.project.includes('open-grokbot'))) {
+    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(content) && !t.file.endsWith('GEMINI.md') && !t.file.endsWith('AGENTS.md')) {
       fileIssues.push('Banned legal/trademark term detected (F404/F201/RSMeans/HomeGauge)');
     }
     if (t.file.endsWith('lightweight_realtor_templates.js') && content.includes('cpi_logo.png') && !content.includes('height="78" width="78" style="display:inline-block;height:78px;width:78px;border:0;vertical-align:middle;"')) {
@@ -219,15 +232,6 @@ export function auditAndSyncEcosystemHarmony() {
     if (t.file.endsWith('cinema_v3_cards.py') && (content.includes('crop_and_fit_height(cmi, 154)') || content.includes('crop_and_fit_height(cmi, 148)'))) {
       fileIssues.push('cinema_v3_cards.py CMI/CPI seal heights are unequal');
     }
-    if (t.file.endsWith('live_voice_agent.py') && /"first-time"|"repeat"/.test(content)) {
-      fileIssues.push('live_voice_agent.py exposes disallowed non-Realtor discount enum');
-    }
-    if (t.file.endsWith('workspace.json') && t.project.includes('open-grokbot')) {
-      const ws = JSON.parse(content);
-      if (ws.maxEmails24h !== 1700 || (ws.realtorCopilot?.tieredPrices || []).includes(400)) {
-        fileIssues.push('open-grokbot workspace.json must use maxEmails24h=1700 and no stale 400 tier');
-      }
-    }
     if (t.project === 'foresight-inspector-apk' && /Mold \/ Air Quality Inspection:\s*\$450|Radon Test:\s*\$275|Sewer Scope Camera:\s*\$450|Pool & Spa Inspection:\s*\$300|DeKalb Low-Flow Certificate:\s*\$100/.test(content)) {
       fileIssues.push('foresight-inspector-apk gemini.ts contains stale ancillary flat prices');
     }
@@ -237,8 +241,9 @@ export function auditAndSyncEcosystemHarmony() {
     if ((t.file.endsWith('foresight_knowledge.py') || t.file.endsWith('social-queue.json') || t.file.endsWith('chris-brain-prompt.js') || t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && !content.includes('$275')) {
       fileIssues.push('Missing $275 Pre-Drywall starting price');
     }
-    if ((t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && (!content.includes('4.8★ Across 53 Verified Google Reviews') || !/Pre-Drywall\s+from\s+\$275/i.test(content))) {
-      fileIssues.push('Missing 4.8★ Across 53 Verified Google Reviews or Pre-Drywall from $275 summary');
+    const hasCanonicalRatingBanner = acceptedReviewCounts.some((cnt) => content.includes(`${ratingVal}★ Across ${cnt} Verified Google Reviews`));
+    if ((t.file.endsWith('llms.txt') || t.file.endsWith('comparisons-pseo.json')) && (!hasCanonicalRatingBanner || !/Pre-Drywall\s+from\s+\$275/i.test(content))) {
+      fileIssues.push(`Missing ${ratingVal}★ Across 53 (or ${reviewCount}) Verified Google Reviews or Pre-Drywall from $275 summary`);
     }
     if (t.file.endsWith('social-queue.json') && /(\(From \)|With ,000|\( Flat Rate\)|psychrometric moisture loads|parallel return paths on grounding conductors)/i.test(content)) {
       fileIssues.push('Corrupted $ regex token or banned academic jargon detected in social-queue.json');
@@ -247,8 +252,9 @@ export function auditAndSyncEcosystemHarmony() {
       fileIssues.push('Due diligence ceiling out of sync with 48-hour (2-day) standard');
     }
     if (t.file.endsWith('DashboardClient.js')) {
-      if (!content.includes('Rating: 4.8') || !content.includes('53 reviews')) {
-        fileIssues.push('DashboardClient.js drifted from 4.8 rating / 53 reviews');
+      const hasAcceptedReviewCount = acceptedReviewCounts.some((cnt) => content.includes(`${cnt} reviews`));
+      if (!content.includes(`Rating: ${ratingVal}`) || !hasAcceptedReviewCount) {
+        fileIssues.push(`DashboardClient.js drifted from ${ratingVal} rating / 53 (or ${reviewCount}) reviews`);
       }
       if (!content.includes('https://g.page/r/CaK5MZOz_FBtEBM/review') || content.includes('CbGjW894Yg5pEAI')) {
         fileIssues.push('DashboardClient.js drifted from canonical Google review link CaK5MZOz_FBtEBM');

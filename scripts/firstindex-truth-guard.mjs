@@ -492,7 +492,9 @@ record(
   scriptLdOffenders.length ? `Offenders (${scriptLdOffenders.length}): ${scriptLdOffenders.join(', ')}` : '0 client-hydrated JSON-LD scripts'
 );
 
-const ADA_SCOPE_RE = /\bADA\s+(access|accessibility|path|barriers?|safety|checklist)\b/i;
+const ADA_SCOPE_RE = /\bADA\s+(access|accessibility|path|barriers?|safety|checklist|assessments?|compliance|inspections?|evaluations?)\b/i;
+const ADA_SCOPE_GLOBAL_RE = new RegExp(ADA_SCOPE_RE.source, 'gi');
+const ADA_NEGATION_RE = /\b(?:do not|does not|don['’]t|not\s+(?:perform|offer|include|provide|conduct)|excludes?|no\s+(?:EIFS\/stucco\s+or\s+)?ADA|without\s+ADA|when\s+not\s+to\s+use|services\s+we\s+decline|another\s+(?:provider|inspection\s+specialist)\s+fits\s+better|hire\s+a\s+dedicated\b[^.!?]*\bfirm)\b/i;
 const adaCheckFiles = [
   'app/services/[service]/page.js',
   'app/services/[service]/[city]/page.js',
@@ -500,9 +502,23 @@ const adaCheckFiles = [
   'lib/pseoLocalSynthesis.js',
   'public/llms.txt',
 ];
+function hasPositiveAdaScopeClaim(text) {
+  const clauses = text.split(/(?<=[.!?])\s+|\s*;\s*|\r?\n/);
+  for (const rawClause of clauses) {
+    const cleaned = rawClause.replace(/\(([^()]*)\)/g, (m, inner) => (/\bADA\b/i.test(inner) ? m : ' '));
+    for (const match of cleaned.matchAll(ADA_SCOPE_GLOBAL_RE)) {
+      const prefix = cleaned.slice(0, match.index);
+      const tokenWindow = cleaned.slice(Math.max(0, match.index - 24), match.index + match[0].length);
+      if (!ADA_NEGATION_RE.test(prefix) && !ADA_NEGATION_RE.test(tokenWindow)) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
 const adaOffenders = adaCheckFiles.filter((rel) => {
   const full = path.join(ROOT, rel);
-  return fs.existsSync(full) && ADA_SCOPE_RE.test(fs.readFileSync(full, 'utf8'));
+  return fs.existsSync(full) && hasPositiveAdaScopeClaim(fs.readFileSync(full, 'utf8'));
 });
 record(
   'Zero positive ADA assessment/access scope claims across service pages, pSEO data & llms.txt',

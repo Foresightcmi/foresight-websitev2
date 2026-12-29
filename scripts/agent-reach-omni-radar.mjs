@@ -22,6 +22,7 @@ import {
   verifyRecord
 } from './lib/agent-reach-client.mjs';
 import { syncNetworkClock } from './lib/network-clock.mjs';
+import { extractCompetitorAdHooks, extractSocialEngagerSignals } from './lib/competitor-hook-spy.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_ROOT = path.resolve(__dirname, '..');
@@ -77,7 +78,7 @@ const KNOWN_YT_REALTOR_DIRECTORY = [
 
 function buildCmiEducationalReply(item) {
   const blob = `${item.title || ''} ${item.text || ''}`.toLowerCase();
-  let focusTip = 'On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway.';
+  let focusTip = 'On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial roof views rather than binoculars from the driveway.';
   if (/new\s*(build|construction)|pre-?drywall|builder/i.test(blob)) {
     focusTip = 'Even on brand-new Georgia homes, municipal code officials spend only minutes on-site and routinely miss disconnected attic exhaust ducts, missing kick-out flashing, and crushed sewer laterals. Independent Phase 1 Pre-Drywall inspections (starting From $275) and Final New Construction inspections (From $345) give you documented repair leverage before closing.';
   } else if (/crawl\s*space|water|drainage|foundation|marietta|decatur/i.test(blob)) {
@@ -251,7 +252,7 @@ function buildSocialMarketHooks(mediaItems, threads, warrantyCohorts) {
       theme_title: '2025 Metro Atlanta New-Home Owners: Your 11-Month Builder Warranty Clock Is Ticking',
       hook_headline: sanitizeForTruth(`11-Month Builder Warranty Alert for Recent Closings ("${(topWarranty.title || '2025 Metro Atlanta New Communities').slice(0, 82)}"): Document Hidden Roof, Plumbing & Truss Settlement Before Month 12 Expires`, truth),
       negotiation_leverage: '$1,850–$7,600+ in builder-funded warranty repairs documented before the 1-year fit-and-finish warranty closes',
-      pricing_anchor: '11-Month Builder Warranty Inspection From $345 (2 Certified Inspectors + 4K Drone + Thermal)',
+      pricing_anchor: '11-Month Builder Warranty Inspection From $345 (2 Certified Inspectors + 4K Aerial Roof Views + Thermal)',
       source_url: topWarranty.source_url || 'https://fhinspectionsatl.com/services/11-month-warranty-inspection',
       retrieved_on: TODAY
     }
@@ -357,6 +358,26 @@ async function main() {
   const buyerTeamSpecialists = await buyerTeamPromise;
 
   const socialMarketHooks = buildSocialMarketHooks(multiPack.mediaItems, buyerIntentThreads, multiPack.warrantyCohorts);
+  const competitorAdHooks = extractCompetitorAdHooks(
+    [...buyerIntentThreads, ...realtorSocialSignals, ...multiPack.mediaItems],
+    truth
+  );
+  const socialEngagerSignals = extractSocialEngagerSignals(
+    [
+      ...buyerIntentThreads,
+      ...realtorSocialSignals,
+      ...youtubeRealtors.map((y) => ({
+        platform: 'youtube',
+        author: y.channel_author,
+        title: y.video_title,
+        text: y.transcript_excerpt,
+        email: y.verified_contact?.email || '',
+        source_url: y.source_url,
+        retrieved_on: y.retrieved_on
+      }))
+    ],
+    { suppressedSet: unsubSet }
+  );
   let prevSeen = { seenUrls: [] };
   if (fs.existsSync(SEEN_LEDGER)) {
     const rawSeen = fs.readFileSync(SEEN_LEDGER, 'utf8');
@@ -398,7 +419,9 @@ async function main() {
       investigativeNewsAndSubstacks: multiPack.mediaItems.length,
       warrantySubdivisionCohorts: multiPack.warrantyCohorts.length,
       socialMarketHooks: socialMarketHooks.length,
-      realtorSocialSignals: realtorSocialSignals.length
+      realtorSocialSignals: realtorSocialSignals.length,
+      competitorAdHooks: competitorAdHooks.length,
+      socialEngagerSignals: socialEngagerSignals.length
     },
     youtubeRealtors,
     buyerTeamSpecialists,
@@ -407,7 +430,9 @@ async function main() {
     realtorSocialSignals,
     investigativeNewsAndSubstacks: multiPack.mediaItems,
     warrantySubdivisionCohorts: multiPack.warrantyCohorts,
-    socialMarketHooks
+    socialMarketHooks,
+    competitorAdHooks,
+    socialEngagerSignals
   };
   fs.writeFileSync(INTEL_OUT, JSON.stringify(payload, null, 2));
   console.log(`✅ Wrote ${INTEL_OUT}:`, JSON.stringify(payload.counts));

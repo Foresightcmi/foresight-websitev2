@@ -3,18 +3,38 @@
   "retrieved_on": "2026-12-28",
   "cadence": "twice_daily_0730_1230_ET",
   "counts": {
-    "youtubeRealtors": 10,
-    "verifiedYoutubeEmails": 7,
+    "youtubeRealtors": 12,
+    "verifiedYoutubeEmails": 9,
     "buyerTeamSpecialists": 0,
     "instagramNewBuildTours": 4,
-    "buyerIntentThreads": 8,
+    "buyerIntentThreads": 9,
     "unseenBuyerThreads": 0,
-    "investigativeNewsAndSubstacks": 9,
+    "investigativeNewsAndSubstacks": 10,
     "warrantySubdivisionCohorts": 6,
     "socialMarketHooks": 3,
-    "realtorSocialSignals": 7
+    "realtorSocialSignals": 9,
+    "competitorAdHooks": 28,
+    "socialEngagerSignals": 29
   },
   "youtubeRealtors": [
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "New Homes In Georgia by Shonnie Alridge",
+      "video_title": "Living In Dacula, GA | Custom Built Luxury Marvel | Home Tour | Gated Home | Atlanta New Homes",
+      "source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU",
+      "retrieved_on": "2026-12-28",
+      "view_count": 129109,
+      "transcript_excerpt": "BASE: $2100000 as of the publishing of this video. Home price is subject to change. Exclusively Listed by Daniel Peret,EXP ...",
+      "verified_contact": {
+        "name": "Shonnie Alridge",
+        "first": "Shonnie",
+        "brokerage": "EXP Realty, LLC.",
+        "city": "Loganville",
+        "email": "shonnie.alridge@exprealty.com",
+        "phone": "6784728808",
+        "profile_source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU"
+      }
+    },
     {
       "medium": "youtube_relocation_realtor",
       "channel_author": "New Homes In Georgia by Shonnie Alridge",
@@ -37,39 +57,11 @@
     },
     {
       "medium": "youtube_relocation_realtor",
-      "channel_author": "New Homes In Georgia by Shonnie Alridge",
-      "video_title": "Living In Palmetto, GA | Dream Finders | Model Home Tour | Hemingway Plan | Atlanta New Homes",
-      "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
-      "retrieved_on": "2026-12-28",
-      "view_count": 3490,
-      "transcript_excerpt": "BASE: $442990 as of the publishing of this video. Home price is subject to change. The stylish, classic design of the Hemingway ...",
-      "verified_contact": null
-    },
-    {
-      "medium": "youtube_relocation_realtor",
       "channel_author": "Erin Coker - Atlanta Real Estate ",
       "video_title": "NEVER Buy a New Construction Home in Georgia",
       "source_url": "https://www.youtube.com/watch?v=Olh9tcYXBlA",
       "retrieved_on": "2026-12-28",
       "view_count": 25998,
-      "transcript_excerpt": "Making a Move? Let's Connect! Call or Text Erin Directly: 404-956-0956 Book a Call: https://calendly.com/erincoker Not in ...",
-      "verified_contact": {
-        "name": "Erin Coker",
-        "first": "Erin",
-        "brokerage": "Compass",
-        "city": "Atlanta",
-        "email": "erin.coker@compass.com",
-        "phone": "404-956-0956",
-        "profile_source_url": "https://www.compass.com/agents/erin-coker/"
-      }
-    },
-    {
-      "medium": "youtube_relocation_realtor",
-      "channel_author": "Erin Coker - Atlanta Real Estate ",
-      "video_title": "Atlanta Condo NIGHTMARE! Can't Sell. Can't Rent. Can't Keep It!",
-      "source_url": "https://www.youtube.com/watch?v=cD8JpGOc3H0",
-      "retrieved_on": "2026-12-28",
-      "view_count": 286696,
       "transcript_excerpt": "Making a Move? Let's Connect! Call or Text Erin Directly: 404-956-0956 Book a Call: https://calendly.com/erincoker Not in ...",
       "verified_contact": {
         "name": "Erin Coker",
@@ -101,6 +93,24 @@
     },
     {
       "medium": "youtube_relocation_realtor",
+      "channel_author": "Erin Coker - Atlanta Real Estate ",
+      "video_title": "Atlanta Condo NIGHTMARE! Can't Sell. Can't Rent. Can't Keep It!",
+      "source_url": "https://www.youtube.com/watch?v=cD8JpGOc3H0",
+      "retrieved_on": "2026-12-28",
+      "view_count": 286696,
+      "transcript_excerpt": "Making a Move? Let's Connect! Call or Text Erin Directly: 404-956-0956 Book a Call: https://calendly.com/erincoker Not in ...",
+      "verified_contact": {
+        "name": "Erin Coker",
+        "first": "Erin",
+        "brokerage": "Compass",
+        "city": "Atlanta",
+        "email": "erin.coker@compass.com",
+        "phone": "404-956-0956",
+        "profile_source_url": "https://www.compass.com/agents/erin-coker/"
+      }
+    },
+    {
+      "medium": "youtube_relocation_realtor",
       "channel_author": "Tim Trevathan - Atlanta Georgia Living",
       "video_title": "The Future of Atlanta Real Estate Will SHOCK You. My 2027 Market Prediction.",
       "source_url": "https://www.youtube.com/watch?v=wA4D9Hl8UiM",
@@ -120,11 +130,11 @@
     {
       "medium": "youtube_relocation_realtor",
       "channel_author": "Tim Trevathan - Atlanta Georgia Living",
-      "video_title": "Why Everyone Is LEAVING Atlanta: What Buyers and Sellers Need To Know",
-      "source_url": "https://www.youtube.com/watch?v=7kX1BfCpNWs",
+      "video_title": "BEST UPGRADES on New Construction Homes in Atlanta, GA!",
+      "source_url": "https://www.youtube.com/watch?v=aQsTLU3eyNw",
       "retrieved_on": "2026-12-28",
-      "view_count": 42193,
-      "transcript_excerpt": "✅Download My FREE Relocation Guide Here!✅ https://www.gyrec.app/l/wsm4tn 📞🏠 Book Your FREE Real Estate Consultation Call ...",
+      "view_count": 453,
+      "transcript_excerpt": "BEST UPGRADES on New Construction Homes in Atlanta, GA! ✓ How to Buy a New Construction Home in Georgia Step-by-Step ...",
       "verified_contact": {
         "name": "Tim Trevathan",
         "first": "Tim",
@@ -170,6 +180,34 @@
         "phone": "678-673-3303",
         "profile_source_url": "https://angelomirville.com/"
       }
+    },
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "New Homes In Georgia by Shonnie Alridge",
+      "video_title": "Living In Palmetto, GA | Dream Finders | Model Home Tour | Hemingway Plan | Atlanta New Homes",
+      "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
+      "retrieved_on": "2026-12-28",
+      "view_count": 3490,
+      "transcript_excerpt": "BASE: $442990 as of the publishing of this video. Home price is subject to change. The stylish, classic design of the Hemingway ...",
+      "verified_contact": null
+    },
+    {
+      "medium": "youtube_relocation_realtor",
+      "channel_author": "Tim Trevathan - Atlanta Georgia Living",
+      "video_title": "Why Everyone Is LEAVING Atlanta: What Buyers and Sellers Need To Know",
+      "source_url": "https://www.youtube.com/watch?v=7kX1BfCpNWs",
+      "retrieved_on": "2026-12-28",
+      "view_count": 42193,
+      "transcript_excerpt": "✅Download My FREE Relocation Guide Here!✅ https://www.gyrec.app/l/wsm4tn 📞🏠 Book Your FREE Real Estate Consultation Call ...",
+      "verified_contact": {
+        "name": "Tim Trevathan",
+        "first": "Tim",
+        "brokerage": "Virtual Properties Realty (Tim Trevathan Homes)",
+        "city": "Duluth",
+        "email": "realtortimt@gmail.com",
+        "phone": "770-906-0748",
+        "profile_source_url": "https://timtrevathanhomes.com/contact/"
+      }
     }
   ],
   "buyerTeamSpecialists": [],
@@ -200,6 +238,54 @@
     }
   ],
   "buyerIntentThreads": [
+    {
+      "platform": "nextdoor",
+      "title": "Seeking Reliable Home Inspector Recommendations in Marietta, GA",
+      "source_url": "https://nextdoor.com/p/G6CnRPt3yjTM/",
+      "retrieved_on": "2026-12-28",
+      "published_at": "2026-04-17T21:08:37.000Z",
+      "age_hours": 6121,
+      "is_fresh_72h": false,
+      "mentions_foresight": false,
+      "excerpt": "Seeking Reliable Home Inspector Recommendations in Marietta, GA # Marietta, Georgia M. I. 17 Apr Snellville, GA Hello neighbors, I am looking for recommendations for a house inspector. Any suggestions for a reliable home inspector or anyone who is a home inspector? Feel free to DM me. Thanks! P. G. Marietta, GA· 17 Apr I am a home inspect",
+      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
+    },
+    {
+      "platform": "nextdoor",
+      "title": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA",
+      "source_url": "https://nextdoor.com/p/TDFM4T4qr74g/",
+      "retrieved_on": "2026-12-28",
+      "published_at": "2025-11-13T15:06:25.000Z",
+      "age_hours": 9847,
+      "is_fresh_72h": false,
+      "mentions_foresight": false,
+      "excerpt": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA # Atlanta, Georgia S S. G. 13 Nov 25 Atlanta, GA Need certified home inspector to see some properties for the market serious only thanks. Pm me Thanks!! S. R. Alpharetta, GA· 13 Nov 25 Are you looking for a home inspector? S. G. Atlanta, GA· 13 Nov 25 Steven yes correc",
+      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
+    },
+    {
+      "platform": "nextdoor",
+      "title": "Looking for certified electrician for home inspection - Buford, GA",
+      "source_url": "https://nextdoor.com/p/S4ybWR3yCdwD/",
+      "retrieved_on": "2026-12-28",
+      "published_at": "2025-09-26T22:13:08.000Z",
+      "age_hours": 10991,
+      "is_fresh_72h": false,
+      "mentions_foresight": false,
+      "excerpt": "# Buford, Georgia G. A. 26 Sep 25 Buford, GA Am looking for a certified Electrician to do an inspection on the electrical in my home/office. He needs to be able to do a verifiable report and also help to fix a few exits sign. I don’t have very much to pay. Pls if anyone has any good suggestions l would appreciate it. Thank you. ... H. Flo",
+      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
+    },
+    {
+      "platform": "nextdoor",
+      "title": "Seeking reliable contractor for home projects in Decatur, GA",
+      "source_url": "https://nextdoor.com/p/H5g-jt4SWG7k/",
+      "retrieved_on": "2026-12-28",
+      "published_at": "2026-04-15T19:21:02.000Z",
+      "age_hours": 6166,
+      "is_fresh_72h": false,
+      "mentions_foresight": false,
+      "excerpt": "Highlights: # Decatur, Georgia S. H. 15 Apr Decatur, GA Hello neighbors, I’m currently looking for a skilled home improvement professional or experienced contractor to complete a few projects in my home. Scope of work includes: • Installation of 4 interior doors",
+      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
+    },
     {
       "platform": "biggerpockets",
       "title": "Home inspection Companies in Atlanta",
@@ -250,42 +336,6 @@
     },
     {
       "platform": "nextdoor",
-      "title": "Seeking Reliable Home Inspector Recommendations in Marietta, GA",
-      "source_url": "https://nextdoor.com/p/G6CnRPt3yjTM/",
-      "retrieved_on": "2026-12-28",
-      "published_at": "2026-04-17T21:08:37.000Z",
-      "age_hours": 6121,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "Seeking Reliable Home Inspector Recommendations in Marietta, GA # Marietta, Georgia M. I. 17 Apr Snellville, GA Hello neighbors, I am looking for recommendations for a house inspector. Any suggestions for a reliable home inspector or anyone who is a home inspector? Feel free to DM me. Thanks! P. G. Marietta, GA· 17 Apr I am a home inspect",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. In Georgia red clay neighborhoods, standing crawlspace moisture and negative yard grading routinely trigger $3,500 to $8,500+ waterproofing negotiations during due diligence. Always insist on full crawlspace entry and calibrated infrared thermal moisture scanning. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA",
-      "source_url": "https://nextdoor.com/p/TDFM4T4qr74g/",
-      "retrieved_on": "2026-12-28",
-      "published_at": "2025-11-13T15:06:25.000Z",
-      "age_hours": 9847,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA # Atlanta, Georgia S S. G. 13 Nov 25 Atlanta, GA Need certified home inspector to see some properties for the market serious only thanks. Pm me Thanks!! S. R. Alpharetta, GA· 13 Nov 25 Are you looking for a home inspector? S. G. Atlanta, GA· 13 Nov 25 Steven yes correc",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
-      "title": "Looking for certified electrician for home inspection - Buford, GA",
-      "source_url": "https://nextdoor.com/p/S4ybWR3yCdwD/",
-      "retrieved_on": "2026-12-28",
-      "published_at": "2025-09-26T22:13:08.000Z",
-      "age_hours": 10991,
-      "is_fresh_72h": false,
-      "mentions_foresight": false,
-      "excerpt": "# Buford, Georgia G. A. 26 Sep 25 Buford, GA Am looking for a certified Electrician to do an inspection on the electrical in my home/office. He needs to be able to do a verifiable report and also help to fix a few exits sign. I don’t have very much to pay. Pls if anyone has any good suggestions l would appreciate it. Thank you. ... H. Flo",
-      "cmiDraftReply": "Certified Master Inspector (CMI #MICB-1082) here in Metro Atlanta — happy to share a quick checklist whether you hire us or another independent firm: 1. On Metro Atlanta homes, ask whether your inspector physically enters accessible crawlspaces and attics, scans moisture gradients with a calibrated infrared thermal camera, and evaluates roof flashings via 4K aerial drone rather than binoculars from the driveway. 2. Walk the property onsite during the final summary so your inspector shows you what is a true $2,500–$10,000+ structural/mechanical negotiation item versus routine $20 homeowner upkeep. At Foresight Home Inspections (owner-operated, never private-equity), we send Two Certified Inspectors to every home (Homes From $345 / Condos From $295) for dedicated structural + mechanical depth with zero solo fatigue, same-day interactive digital reports, and $35,000 in combined protection (fhinspectionsatl.com | 678-480-2110)."
-    },
-    {
-      "platform": "nextdoor",
       "title": "Seeking reputable home inspectors in Birmingham, AL",
       "source_url": "https://nextdoor.com/p/k-cTkHtQ9NdP/",
       "retrieved_on": "2026-12-28",
@@ -310,24 +360,6 @@
     {
       "platform": "tiktok",
       "author": "",
-      "title": "What Homebuyers Need to Know About Polybutylene Piping | TikTok",
-      "excerpt": "What Homebuyers Need to Know About Polybutylene Piping | TikTok ... Most people don’t even think to check this when buying a house… …and it can cost you thousands. Polybutylene piping. If the home was built in the late 80s to mid 90s, there’s a real chance it’s hiding behind the walls. And here’s the scary part… It doesn’t usually leak sl",
-      "source_url": "https://www.tiktok.com/@codydodgere/video/7626232577950633230",
-      "published_at": null,
-      "retrieved_on": "2026-12-28"
-    },
-    {
-      "platform": "tiktok",
-      "author": "",
-      "title": "A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises after closing.    #HomeInspection    #RealEstateTips    #TikTokRealtor    #FYP    #homebuyer      #TheCutlerRealEstate",
-      "excerpt": "dena.thecutlerrealestateDena Cutler · 2-4 Follow more # A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises afte",
-      "source_url": "https://www.tiktok.com/@dena.thecutlerrealestate/video/7467392368942206254",
-      "published_at": null,
-      "retrieved_on": "2026-12-28"
-    },
-    {
-      "platform": "tiktok",
-      "author": "",
       "title": "TikTok - Make Your Day",
       "excerpt": "# Dr. Willie M Carpenter,CMI❌ ## apahomeinspections 2898 Following 3122 Followers 9388 Likes ## Minister, Certified Master Home Inspector, Author and Realtor. Serving people with faith, facts, and integrity—helping families protect their homes and peace. ---",
       "source_url": "https://www.tiktok.com/@apahomeinspections",
@@ -340,6 +372,42 @@
       "title": "Jamiil (@realitourshow) | TikTok",
       "excerpt": "Jamiil (@realitourshow) | TikTok © 2026 TikTok # Jamiil ## realitourshow 763 Following 1807 Followers 26.8K Likes ## Atlanta Realtor focused on your success: First homes, new builds, and strong partnerships—your trusted guide to winning in real estate! Www.jamiilw.kw.com",
       "source_url": "https://www.tiktok.com/@realitourshow",
+      "published_at": null,
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "excerpt": "Highlights: TikTok - Make Your Day # Leviece | The Realtor ## keyswithleviece 717 Following 2129 Followers 10.4K Likes ## 📍 Metro Atlanta & North Georgia 📲 Call/Text: 404-984-0793 🏢 BHGRE® Metro Brokers 📊 19,489 homeowners served Leviececrawford.metrobrokers.com ---",
+      "source_url": "https://www.tiktok.com/@keyswithleviece",
+      "published_at": "N/A",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "excerpt": "Highlights: © 2026 TikTok # Erika French ATL🍑 Realtor 1114 Following 1889 Followers 3023 Likes ## The 🔥HONEST🔥 Realtor in Metro ATL Helping SELLERS get more 💰 Helping BUYERS pay less 💰 Text or call 404-496-0934 IG @heyerikafrench www.erikafrench.com Oldest",
+      "source_url": "https://www.tiktok.com/@heyerikafrench",
+      "published_at": "N/A",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "",
+      "title": "What Homebuyers Need to Know About Polybutylene Piping | TikTok",
+      "excerpt": "What Homebuyers Need to Know About Polybutylene Piping | TikTok ... Most people don’t even think to check this when buying a house… …and it can cost you thousands. Polybutylene piping. If the home was built in the late 80s to mid 90s, there’s a real chance it’s hiding behind the walls. And here’s the scary part… It doesn’t usually leak sl",
+      "source_url": "https://www.tiktok.com/@codydodgere/video/7626232577950633230",
+      "published_at": null,
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "",
+      "title": "A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises after closing.    #HomeInspection    #RealEstateTips    #TikTokRealtor    #FYP    #homebuyer      #TheCutlerRealEstate",
+      "excerpt": "dena.thecutlerrealestateDena Cutler · 2-4 Follow more # A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a well-informed investment. It also provides negotiation leverage if needed as well as peace of mind, protecting you from unexpected surprises afte",
+      "source_url": "https://www.tiktok.com/@dena.thecutlerrealestate/video/7467392368942206254",
       "published_at": null,
       "retrieved_on": "2026-12-28"
     },
@@ -389,6 +457,15 @@
       "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-residents-face-numerous-issues-one-stop-shop-homes/SAGIST57QJC4BLG6OFDIM5MOGI/",
       "retrieved_on": "2026-12-28",
       "excerpt": "SOUTH FULTON, Ga. — Darlean Williams says she owns a shell of a house, after being forced to move out of her brand new home because of ongoing defects. “Since I’ve moved in, it’s been issues from day one, I have not been able to get comfortable in my dream home,” Williams said. Months after purchasing her home, she say"
+    },
+    {
+      "kind": "investigative_tv_print",
+      "title": "‘Bamboozled:’ Owner says developer sold her a defective metro Atlanta home – WSB-TV Channel 2 - Atlanta",
+      "author": "Ashli Lincoln",
+      "published_at": "2025-01-14T23:22:08.000Z",
+      "source_url": "https://www.wsbtv.com/news/local/fayette-county/bamboozled-owner-says-developer-sold-her-defective-metro-atlanta-home/GHYJS7PEPFEYNBMP5FG7CFG5UE/",
+      "retrieved_on": "2026-12-28",
+      "excerpt": "Highlights: FAYETTEVILLE, Ga. — A Fayetteville homeowner says she’s been forced to live in a hotel for nearly two years after she says she was sold a defective home. Emoral Farmer says it’s been two years since she’s been able to live in what was once her dream home. “Bamboozled, like I’ve been played on what we call t"
     },
     {
       "kind": "investigative_tv_print",
@@ -524,6 +601,845 @@
       "negotiation_leverage": "$1,850–$7,600+ in builder-funded warranty repairs documented before the 1-year fit-and-finish warranty closes",
       "pricing_anchor": "11-Month Builder Warranty Inspection From $345 (2 Certified Inspectors + 4K Drone + Thermal)",
       "source_url": "https://www.atlantarealestateforum.com/grand-opening-of-decaturs-celesta-set-for-june-21/",
+      "retrieved_on": "2026-12-28"
+    }
+  ],
+  "competitorAdHooks": [
+    {
+      "id": "comp_hook_pricing_1",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "nextdoor",
+      "source_headline": "Seeking Reliable Home Inspector Recommendations in Marietta, GA",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://nextdoor.com/p/G6CnRPt3yjTM/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_2",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "nextdoor",
+      "source_headline": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://nextdoor.com/p/TDFM4T4qr74g/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_3",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "nextdoor",
+      "source_headline": "Looking for certified electrician for home inspection - Buford, GA",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://nextdoor.com/p/S4ybWR3yCdwD/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_4",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "nextdoor",
+      "source_headline": "Seeking reliable contractor for home projects in Decatur, GA",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://nextdoor.com/p/H5g-jt4SWG7k/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_5",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "biggerpockets",
+      "source_headline": "Home inspection Companies in Atlanta",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.biggerpockets.com/forums/647/topics/848554-home-inspection-companies-in-atlanta",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_6",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "biggerpockets",
+      "source_headline": "Seeking a reliable Home Inspector in ATL",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.biggerpockets.com/forums/52/topics/887739-seeking-a-reliable-home-inspector-in-atl",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_7",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "biggerpockets",
+      "source_headline": "Home inspector in Kennesaw GA?",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.biggerpockets.com/forums/647/topics/642205-home-inspector-in-kennesaw-ga",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_8",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "biggerpockets",
+      "source_headline": "Home inspection in Atlanta Georgia",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.biggerpockets.com/forums/311/topics/820183-home-inspection-in-atlanta-georgia",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_9",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "nextdoor",
+      "source_headline": "Seeking reputable home inspectors in Birmingham, AL",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://nextdoor.com/p/k-cTkHtQ9NdP/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_10",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "tiktok",
+      "source_headline": "PeachPro Home Inspection (@peachpro.home.ins) | TikTok",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@peachpro.home.ins",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_11",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "tiktok",
+      "source_headline": "TikTok - Make Your Day",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@apahomeinspections",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_12",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "tiktok",
+      "source_headline": "Jamiil (@realitourshow) | TikTok",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@realitourshow",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_13",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "N/A",
+      "source_headline": "TikTok - Make Your Day",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@keyswithleviece",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_14",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "N/A",
+      "source_headline": "TikTok - Make Your Day",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@heyerikafrench",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_thermal_aerial_15",
+      "category": "thermal_aerial",
+      "is_rival_mention": false,
+      "competitor_or_source": "tiktok",
+      "source_headline": "What Homebuyers Need to Know About Polybutylene Piping | TikTok",
+      "blind_spot": "Many regional franchises charge extra upcharges for infrared thermal cameras or rely on binoculars from the driveway.",
+      "counter_hook": "Skipping roof flashings or charging extra for infrared scans leaves buyers guessing. Foresight includes calibrated infrared thermal imaging and 4K aerial roof views at no extra charge on full inspections (Homes From $345, Condos From $295) with up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@codydodgere/video/7626232577950633230",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_16",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "tiktok",
+      "source_headline": "A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a w",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.tiktok.com/@dena.thecutlerrealestate/video/7467392368942206254",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_17",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "facebook",
+      "source_headline": "Podcast - Episode 1",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://sageandgracere.com/podcast-ep-1",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_realtor_speed_18",
+      "category": "realtor_speed",
+      "is_rival_mention": false,
+      "competitor_or_source": "facebook",
+      "source_headline": "Pre-Listing Home Inspection in Atlanta | Jiles Inspections",
+      "blind_spot": "Slow solo scheduling and messy PDFs squeeze Georgia due-diligence windows for buyers and agents.",
+      "counter_hook": "Tight Georgia due-diligence clocks need two sets of eyes and fast answers. Foresight deploys two certified inspectors per property (Homes From $345, Condos From $295, Pre-Drywall From $275), delivers interactive digital reports the same day, and backs qualifying homes with up to $35,000 in protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.jilesinspections.com/services/pre-listing-inspection",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_crawlspace_moisture_19",
+      "category": "crawlspace_moisture",
+      "is_rival_mention": false,
+      "competitor_or_source": "Justin Gray",
+      "source_headline": "Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Generic visual walk-throughs often avoid tight Georgia crawlspaces and skip calibrated infrared moisture checks.",
+      "counter_hook": "Georgia red clay pushes water straight toward crawlspaces and foundations. Foresight puts two certified inspectors on every home (Homes From $345, Condos From $295) with full accessible crawlspace entry, infrared moisture scans, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/atlanta/water-mold-rotting-wood-owners-builder-battle-over-damage-multimillion-dollar-metro-home/RNTOX5UORRDCJLYOVEBNRK3A54/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_20",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Ashli Lincoln",
+      "source_headline": "South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-homeowners-say-theyre-stuck-with-defective-homes-after-failed-property-inspections/QXPIIWMWTNBC3DSI2ALJNJR6H4/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_21",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Ashli Lincoln",
+      "source_headline": "South Fulton residents face numerous issues from ‘one-stop shop’ homes – WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/south-fulton-county/south-fulton-residents-face-numerous-issues-one-stop-shop-homes/SAGIST57QJC4BLG6OFDIM5MOGI/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_22",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Ashli Lincoln",
+      "source_headline": "‘Bamboozled:’ Owner says developer sold her a defective metro Atlanta home – WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/fayette-county/bamboozled-owner-says-developer-sold-her-defective-metro-atlanta-home/GHYJS7PEPFEYNBMP5FG7CFG5UE/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_new_construction_23",
+      "category": "new_construction",
+      "is_rival_mention": false,
+      "competitor_or_source": "Justin Gray",
+      "source_headline": "‘$2.2 million teardown’: New home’s safety, structural issues would cost $1M+ to fix – WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Many low-bid or municipal walkthroughs rush framing before insulation goes up and skip disconnected ducts, flashing, or hidden truss gaps.",
+      "counter_hook": "Building in Metro Atlanta? Municipal code checks take minutes and miss punch-list repairs. Foresight sends two certified inspectors for Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345), with same-day photo lists and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/cobb-county/22-million-teardown-new-homes-safety-structural-issues-would-cost-1m-fix/H2GKHLZM2FEY3LMHT4TDZWWV2I/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_new_construction_24",
+      "category": "new_construction",
+      "is_rival_mention": false,
+      "competitor_or_source": "Ashli Lincoln",
+      "source_headline": "Douglasville woman bought a new home for her family. Now she says it could cost $534K to fix – WSB-TV Channel 2 - Atlanta",
+      "blind_spot": "Many low-bid or municipal walkthroughs rush framing before insulation goes up and skip disconnected ducts, flashing, or hidden truss gaps.",
+      "counter_hook": "Building in Metro Atlanta? Municipal code checks take minutes and miss punch-list repairs. Foresight sends two certified inspectors for Phase 1 Pre-Drywall (From $275) and Final New Construction (From $345), with same-day photo lists and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://www.wsbtv.com/news/local/douglaville-woman-bought-new-home-her-family-now-she-says-it-could-cost-534k-fix/GMEMIAWOZJCDZOTM5BVUFBNSYA/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_25",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Deep Gap Journal",
+      "source_headline": "ATL Real Estate Report | Substack",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://atlantarealestate.substack.com/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_26",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Conor Sen",
+      "source_headline": "The Housing Correction Visualized in the Two Atlantas",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://conorsen.substack.com/p/the-housing-correction-visualized",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_27",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Aziz Sunderji",
+      "source_headline": "Atlanta City Limits - by Aziz Sunderji - Home Economics",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://homeeconomics.substack.com/p/atlanta-city-limits",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "id": "comp_hook_pricing_28",
+      "category": "pricing",
+      "is_rival_mention": false,
+      "competitor_or_source": "Kevin Erdmann",
+      "source_headline": "21st Century Housing in Three Atlanta Suburbs",
+      "blind_spot": "Teaser base quotes often hide add-on charges for thermal imaging, aerial roof views, or weak single-inspector coverage.",
+      "counter_hook": "Watch for teaser quotes that tack on thermal and roof photo fees later. Foresight posts clear starting rates upfront: Homes From $345, Condos From $295, Pre-Drywall From $275, with two certified inspectors, free thermal and 4K aerial roof views, and up to $35,000 in combined protection. Hindsight is expensive... call Foresight!",
+      "pricing_anchors": {
+        "singleFamily": "From $345",
+        "condo": "From $295",
+        "preDrywall": "From $275",
+        "combinedProtection": "$35,000"
+      },
+      "source_url": "https://kevinerdmann.substack.com/p/21st-century-housing-in-three-atlanta",
+      "retrieved_on": "2026-12-28"
+    }
+  ],
+  "socialEngagerSignals": [
+    {
+      "platform": "youtube",
+      "author": "Living in North Atlanta- Sheena Faust",
+      "title": "Luxury Homes in Milton GA | New Construction at The Ridge at Sweet Apple | Atlanta Real Estate",
+      "score": 70,
+      "intent_tags": [
+        "active_request",
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "priority_cmi_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=ymV7F85QdaM",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "biggerpockets",
+      "author": "Public Thread Participant",
+      "title": "Seeking a reliable Home Inspector in ATL",
+      "score": 65,
+      "intent_tags": [
+        "active_request",
+        "referral_partner",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.biggerpockets.com/forums/52/topics/887739-seeking-a-reliable-home-inspector-in-atl",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "facebook",
+      "author": "Public Thread Participant",
+      "title": "Pre-Listing Home Inspection in Atlanta | Jiles Inspections",
+      "score": 60,
+      "intent_tags": [
+        "due_diligence",
+        "high_ticket_scope",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.jilesinspections.com/services/pre-listing-inspection",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "nextdoor",
+      "author": "Public Thread Participant",
+      "title": "Seeking Reliable Home Inspector Recommendations in Marietta, GA",
+      "score": 55,
+      "intent_tags": [
+        "active_request",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://nextdoor.com/p/G6CnRPt3yjTM/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "nextdoor",
+      "author": "Public Thread Participant",
+      "title": "Certified Home Inspector Needed for Property Inspection in Atlanta, GA",
+      "score": 55,
+      "intent_tags": [
+        "active_request",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://nextdoor.com/p/TDFM4T4qr74g/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "nextdoor",
+      "author": "Public Thread Participant",
+      "title": "Seeking reliable contractor for home projects in Decatur, GA",
+      "score": 55,
+      "intent_tags": [
+        "active_request",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://nextdoor.com/p/H5g-jt4SWG7k/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "biggerpockets",
+      "author": "Public Thread Participant",
+      "title": "Home inspection Companies in Atlanta",
+      "score": 55,
+      "intent_tags": [
+        "active_request",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.biggerpockets.com/forums/647/topics/848554-home-inspection-companies-in-atlanta",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "biggerpockets",
+      "author": "Public Thread Participant",
+      "title": "Home inspection in Atlanta Georgia",
+      "score": 55,
+      "intent_tags": [
+        "active_request",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.biggerpockets.com/forums/311/topics/820183-home-inspection-in-atlanta-georgia",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "nextdoor",
+      "author": "Public Thread Participant",
+      "title": "Looking for certified electrician for home inspection - Buford, GA",
+      "score": 45,
+      "intent_tags": [
+        "active_request"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://nextdoor.com/p/S4ybWR3yCdwD/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "New Homes In Georgia by Shonnie Alridge",
+      "title": "Living In Hoschton, GA | Modern New Construction | 2 Primary Suites | Home Tour | Atlanta New Homes",
+      "score": 45,
+      "intent_tags": [
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=1ecfj1hXARE",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Erin Coker - Atlanta Real Estate",
+      "title": "NEVER Buy a New Construction Home in Georgia",
+      "score": 45,
+      "intent_tags": [
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=Olh9tcYXBlA",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Tim Trevathan - Atlanta Georgia Living",
+      "title": "BEST UPGRADES on New Construction Homes in Atlanta, GA!",
+      "score": 45,
+      "intent_tags": [
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=aQsTLU3eyNw",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Living in Atlanta GA - Angelo Mirville",
+      "title": "NEW Construction Home Tour in Atlanta GA | Addison Floor Plan at Eastside Parc",
+      "score": 45,
+      "intent_tags": [
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=EAvaYzpw6G8",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Living in Atlanta GA - Angelo Mirville",
+      "title": "New Construction Homes by Rockhaven In Atlanta, Ga | Whisper Creek Subdivision Clifton (floorplan)",
+      "score": 45,
+      "intent_tags": [
+        "new_construction",
+        "metro_atlanta"
+      ],
+      "recommended_action": "educational_reply_draft",
+      "source_url": "https://www.youtube.com/watch?v=oeQKk0-KK6s",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "biggerpockets",
+      "author": "Public Thread Participant",
+      "title": "Home inspector in Kennesaw GA?",
+      "score": 40,
+      "intent_tags": [
+        "referral_partner",
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.biggerpockets.com/forums/647/topics/642205-home-inspector-in-kennesaw-ga",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "Public Thread Participant",
+      "title": "Jamiil (@realitourshow) | TikTok",
+      "score": 40,
+      "intent_tags": [
+        "referral_partner",
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@realitourshow",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "facebook",
+      "author": "Public Thread Participant",
+      "title": "Podcast - Episode 1",
+      "score": 40,
+      "intent_tags": [
+        "referral_partner",
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://sageandgracere.com/podcast-ep-1",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "Public Thread Participant",
+      "title": "TikTok - Make Your Day",
+      "score": 30,
+      "intent_tags": [
+        "referral_partner"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@apahomeinspections",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "N/A",
+      "title": "TikTok - Make Your Day",
+      "score": 30,
+      "intent_tags": [
+        "referral_partner"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@heyerikafrench",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "New Homes In Georgia by Shonnie Alridge",
+      "title": "Living In Dacula, GA | Custom Built Luxury Marvel | Home Tour | Gated Home | Atlanta New Homes",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=V2UWFQHc-TU",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Erin Coker - Atlanta Real Estate",
+      "title": "Sellers REFUSE To Sell In Atlanta (Market Update November 2026)",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=0vZQnqkW-Tc",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Erin Coker - Atlanta Real Estate",
+      "title": "Atlanta Condo NIGHTMARE! Can't Sell. Can't Rent. Can't Keep It!",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=cD8JpGOc3H0",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Tim Trevathan - Atlanta Georgia Living",
+      "title": "The Future of Atlanta Real Estate Will SHOCK You. My 2027 Market Prediction.",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=wA4D9Hl8UiM",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "New Homes In Georgia by Shonnie Alridge",
+      "title": "Living In Palmetto, GA | Dream Finders | Model Home Tour | Hemingway Plan | Atlanta New Homes",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=A6GxVNgAKVw",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "youtube",
+      "author": "Tim Trevathan - Atlanta Georgia Living",
+      "title": "Why Everyone Is LEAVING Atlanta: What Buyers and Sellers Need To Know",
+      "score": 30,
+      "intent_tags": [
+        "metro_atlanta"
+      ],
+      "recommended_action": "monitor",
+      "source_url": "https://www.youtube.com/watch?v=7kX1BfCpNWs",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "nextdoor",
+      "author": "Public Thread Participant",
+      "title": "Seeking reputable home inspectors in Birmingham, AL",
+      "score": 20,
+      "intent_tags": [],
+      "recommended_action": "monitor",
+      "source_url": "https://nextdoor.com/p/k-cTkHtQ9NdP/",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "Public Thread Participant",
+      "title": "PeachPro Home Inspection (@peachpro.home.ins) | TikTok",
+      "score": 20,
+      "intent_tags": [],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@peachpro.home.ins",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "Public Thread Participant",
+      "title": "What Homebuyers Need to Know About Polybutylene Piping | TikTok",
+      "score": 20,
+      "intent_tags": [],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@codydodgere/video/7626232577950633230",
+      "retrieved_on": "2026-12-28"
+    },
+    {
+      "platform": "tiktok",
+      "author": "Public Thread Participant",
+      "title": "A home inspection by a reputable, licensed inspector helps uncover hidden issues that could cost thousands in repairs, ensuring you make a w",
+      "score": 20,
+      "intent_tags": [],
+      "recommended_action": "monitor",
+      "source_url": "https://www.tiktok.com/@dena.thecutlerrealestate/video/7467392368942206254",
       "retrieved_on": "2026-12-28"
     }
   ]
