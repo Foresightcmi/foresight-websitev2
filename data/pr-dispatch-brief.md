@@ -1,24 +1,24 @@
 # Autonomous Digital PR & Media Pitch Dispatch Brief
 
-> **Generated**: Dec 25, 2026
+> **Generated**: Dec 29, 2026
 > **Lead Expert**: Christopher Boykin, Certified Master Inspector® (CMI)
 > **Status**: 13 Turnkey Pitches Ready for Immediate Media Placement
 
 ---
 
-### 1. [Reactive Builder Defect Commentary] CMI Commentary on: South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta
+### 1. [Reactive Builder Defect Commentary] CMI Commentary on: Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta
 
-- **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "South Fulton homeowners say they’re stuck with defective homes" — Certified Master Inspector Field Notes`
+- **Channel**: Georgia / Atlanta Housing Desk (Justin Gray)
+- **Subject Line**: `Follow-up Data on "Sandy Springs homeowners face legal battle over moldy home - W" — Certified Master Inspector Field Notes`
 - **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
 - **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 2. [Reactive Builder Defect Commentary] CMI Commentary on: Sandy Springs homeowners face legal battle over moldy home - WSB-TV Channel 2 - Atlanta
+### 2. [Reactive Builder Defect Commentary] CMI Commentary on: South Fulton homeowners say they’re stuck with defective homes after failed property inspections – WSB-TV Channel 2 - Atlanta
 
-- **Channel**: Georgia / Atlanta Housing Desk (Justin Gray)
-- **Subject Line**: `Follow-up Data on "Sandy Springs homeowners face legal battle over moldy home - W" — Certified Master Inspector Field Notes`
+- **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
+- **Subject Line**: `Follow-up Data on "South Fulton homeowners say they’re stuck with defective homes" — Certified Master Inspector Field Notes`
 - **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
 - **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
@@ -42,19 +42,19 @@
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 5. [Reactive Builder Defect Commentary] CMI Commentary on: ‘Bamboozled:’ Owner says developer sold her a defective metro Atlanta home – WSB-TV Channel 2 - Atlanta
+### 5. [Reactive Builder Defect Commentary] CMI Commentary on: Douglasville woman bought a new home for her family. Now she says it could cost $534K to fix – WSB-TV Channel 2 - Atlanta
 
 - **Channel**: Georgia / Atlanta Housing Desk (Ashli Lincoln)
-- **Subject Line**: `Follow-up Data on "‘Bamboozled:’ Owner says developer sold her a defective metro " — Certified Master Inspector Field Notes`
+- **Subject Line**: `Follow-up Data on "Douglasville woman bought a new home for her family. Now she s" — Certified Master Inspector Field Notes`
 - **Core Soundbite**: "In our archive of 104 completed Metro Atlanta new construction inspections, 100% had at least one summary-flagged item and 83.7% had 5 or more (median 7 items; 78.8% exterior/drainage, 75.0% plumbing, 51.9% electrical). Municipal code checks cover minimum permitting rules, not a full buyer punch list."
 - **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)
 - **Press Kit Reference**: [https://www.fhinspectionsatl.com/press](https://www.fhinspectionsatl.com/press)
 
-### 6. [Substack Housing Data Commentary] CMI Commentary on: The Housing Correction Visualized in the Two Atlantas
+### 6. [Substack Housing Data Commentary] CMI Commentary on: ATL Real Estate Report | Substack
 
-- **Channel**: Regional Substack (Conor Sen)
-- **Subject Line**: `Follow-up Data on "The Housing Correction Visualized in the Two Atlantas" — Certified Master Inspector Field Notes`
+- **Channel**: Regional Substack (Deep Gap Journal)
+- **Subject Line**: `Follow-up Data on "ATL Real Estate Report | Substack" — Certified Master Inspector Field Notes`
 - **Core Soundbite**: "Across 567 completed Metro Atlanta inspections (2022–2026), our team logged a median of 13 summary-flagged items per home, led by interiors/doors/windows (94.5%), plumbing (91.9%), exterior/drainage (88.9%), and electrical (82.9%). In DeKalb County (n=113), the median climbed to 15 items per home."
 - **Hard Data Metric**: Original field data (n=567 completed Metro Atlanta inspections, 2022–2026): median 13 summary items/home overall; 15 in DeKalb County (n=113); 7 in new construction (n=104). Open CSV at fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026.
 - **Target Backlink URL**: [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)

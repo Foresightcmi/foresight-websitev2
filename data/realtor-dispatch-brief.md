@@ -1,5 +1,5 @@
 # Metro Atlanta VIP Brokerage Outreach Dispatch Brief
-Generated: 2026-12-25 20:21:19
+Generated: 2026-12-29 00:00:51
 
 This brief contains tailored partnership outreach packages for top Metro Atlanta brokerage offices.
 Equip their managing brokers, team leaders, and productivity coaches with our free interactive Due Diligence tools and CMI dual-team standard.
