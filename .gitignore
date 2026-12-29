@@ -54,3 +54,7 @@ data/eleven-month-deed-leads.json
 
 __pycache__/
 *.pyc
+
+# SEO/AEO/AIO/GEO quality gate reports
+/reports/quality-gates/
+/.lighthouseci/

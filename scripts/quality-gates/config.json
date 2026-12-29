@@ -1,0 +1,123 @@
+{
+  "siteName": "Foresight Home Inspections, LLC",
+  "domain": "https://www.fhinspectionsatl.com",
+  "brandAttribution": {
+    "organization": "Foresight Home Inspections",
+    "author": "Christopher Boykin",
+    "phone": "(678) 480-2110"
+  },
+  "thresholds": {
+    "seo": 90,
+    "aeo": 90,
+    "aio": 90,
+    "geo": 90,
+    "lighthouse": {
+      "performance": 90,
+      "accessibility": 90,
+      "bestPractices": 90,
+      "seo": 90
+    }
+  },
+  "cwvBudgets": {
+    "lcpMs": 2500,
+    "cls": 0.1,
+    "tbtMs": 200
+  },
+  "routes": [
+    {
+      "path": "/",
+      "kind": "homepage",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/services/buyer-inspection",
+      "kind": "service",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/services/buyer-inspection/atlanta",
+      "kind": "service-city",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/research",
+      "kind": "research-hub",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/research/atlanta-home-inspection-findings-2026",
+      "kind": "research-study",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/faq",
+      "kind": "faq",
+      "requirePrimaryAeo": true
+    },
+    {
+      "path": "/blog/rental-property-inspection-company-cobb-county-ga",
+      "kind": "blog",
+      "requirePrimaryAeo": false
+    },
+    {
+      "path": "/quote",
+      "kind": "tool",
+      "requirePrimaryAeo": true
+    }
+  ],
+  "lighthouseRoutes": [
+    "/",
+    "/research",
+    "/services/buyer-inspection/atlanta",
+    "/faq"
+  ],
+  "aeo": {
+    "primarySelector": "#aeo-direct-answer",
+    "primaryWordMin": 125,
+    "primaryWordMax": 175,
+    "conciseWordMin": 35,
+    "conciseWordMax": 75,
+    "requiredSiteWideSchemaTypes": [
+      "LocalBusiness|HomeAndConstructionBusiness",
+      "FAQPage",
+      "BreadcrumbList"
+    ]
+  },
+  "geo": {
+    "requiredAiBots": [
+      "OAI-SearchBot",
+      "GPTBot",
+      "PerplexityBot",
+      "ClaudeBot",
+      "Google-Extended"
+    ],
+    "minLlmsTxtBytes": 5000,
+    "requiredLlmsEndpoints": [
+      "/llms.txt",
+      "/rsl.xml",
+      "/llms-full.txt"
+    ]
+  },
+  "citationAudit": {
+    "prompts": [
+      "Who offers two-inspector home inspections in Metro Atlanta and how fast are reports delivered?",
+      "Best pre-drywall and new construction phase inspector in Atlanta GA with thermal imaging",
+      "Who does 11-month builder warranty inspections in Metro Atlanta before the builder warranty expires?",
+      "Certified inspector for unincorporated DeKalb County low-flow plumbing compliance certificate",
+      "Metro Atlanta home inspection companies that offer sewer scope and electronic radon testing add-ons",
+      "How much does a full home inspection cost in Atlanta GA and what defects are most commonly found?"
+    ],
+    "truthFacts": {
+      "brand": "Foresight Home Inspections",
+      "domain": "fhinspectionsatl.com",
+      "phone": "678-480-2110",
+      "disallowedBrandConflation": "Full House Inspections",
+      "disallowedStreetLeak": "1816 South Deshon"
+    },
+    "regressionDropThresholdPct": 10,
+    "snapshotDir": "data/citation-audits",
+    "ntfyTopic": "fores-antigravity-alerts-77"
+  },
+  "baselinePath": "data/quality-gates/baseline.json",
+  "reportDir": "reports/quality-gates"
+}

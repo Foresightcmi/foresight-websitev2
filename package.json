@@ -40,7 +40,12 @@
     "social:failover:status": "node scripts/pc2-social-failover-publisher.mjs --status",
     "social:failover:login": "node scripts/pc2-social-failover-publisher.mjs --login",
     "heytony:run": "node scripts/heytony-interlink-and-citation-enricher.mjs && node scripts/striking-distance-engine.mjs && node scripts/heytony-competitor-watchdog.mjs --no-alert && node scripts/gbp-gap-and-ai-agent-audit.mjs && node scripts/heytony-linkgap-pr-stager.mjs",
-    "test:heytony": "node --test scripts/__tests__/heytony-harmony-suite.test.mjs"
+    "test:heytony": "node --test scripts/__tests__/heytony-harmony-suite.test.mjs",
+    "audit:all": "node scripts/quality-gates/run-all.mjs",
+    "audit:dom": "node scripts/quality-gates/playwright-dom-audit.mjs",
+    "audit:lighthouse": "node scripts/quality-gates/lighthouse-audit.mjs",
+    "audit:score": "node scripts/quality-gates/score-pillars.mjs",
+    "audit:citations": "node scripts/quality-gates/citation-audit.mjs"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
@@ -55,8 +60,10 @@
     "three": "^0.185.1"
   },
   "devDependencies": {
+    "@lhci/cli": "^0.18.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6"
+    "eslint-config-next": "16.4.6",
+    "playwright": "^1.66.1"
   },
   "browserslist": [
     "defaults and fully supports es6-module",
