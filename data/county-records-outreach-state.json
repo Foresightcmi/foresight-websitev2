@@ -1,17 +1,17 @@
 {
   "lastSentByEmail": {
-    "georgiadreamhome@gmail.com": "2026-12-15T15:00:27.322Z",
-    "info@covenantpropertiesrealty.com": "2026-12-15T15:00:49.020Z",
-    "impactbrokerageco@gmail.com": "2026-12-15T15:01:10.361Z",
-    "nhkeenan@gmail.com": "2026-12-15T15:01:32.893Z",
-    "ilg3rd@gmail.com": "2026-12-15T15:01:54.311Z",
-    "zenagray778@gmail.com": "2026-12-15T15:02:15.943Z",
-    "markf@excaliburhomes.com": "2026-12-15T15:02:37.104Z",
+    "georgiadreamhome@gmail.com": "2026-12-29T22:42:22.194Z",
+    "info@covenantpropertiesrealty.com": "2026-12-29T22:42:43.613Z",
+    "impactbrokerageco@gmail.com": "2026-12-29T22:43:04.996Z",
+    "nhkeenan@gmail.com": "2026-12-29T22:43:26.328Z",
+    "ilg3rd@gmail.com": "2026-12-29T22:43:47.866Z",
+    "zenagray778@gmail.com": "2026-12-29T22:44:09.208Z",
+    "markf@excaliburhomes.com": "2026-12-29T22:44:30.560Z",
     "jcb@jcbradfordrealty.com": "2026-12-15T15:02:58.303Z",
-    "kebreabrs@gmail.com": "2026-12-15T15:03:19.794Z",
-    "treynewtonsells@gmail.com": "2026-12-15T15:03:41.118Z",
-    "phplamb@gmail.com": "2026-12-15T15:04:02.241Z",
-    "rivertherealtor@gmail.com": "2026-12-15T15:04:23.429Z",
+    "kebreabrs@gmail.com": "2026-12-29T22:44:51.904Z",
+    "treynewtonsells@gmail.com": "2026-12-29T22:45:13.278Z",
+    "phplamb@gmail.com": "2026-12-29T22:45:34.678Z",
+    "rivertherealtor@gmail.com": "2026-12-29T22:45:56.023Z",
     "carlagomez191@gmail.com": "2026-12-17T21:12:22.040Z",
     "tamala.mitchell@kw.com": "2026-12-17T21:12:43.249Z",
     "parker@parkersmithrealtor.com": "2026-12-17T21:13:04.451Z",
@@ -83,12 +83,13 @@
     "mark@combinedservicesinc.com": "2026-12-25T21:59:29.389Z",
     "rewilliams39@gmail.com": "2026-12-25T21:59:51.873Z",
     "kmackinder1@gmail.com": "2026-12-25T22:00:14.335Z",
-    "slamauto@yahoo.com": "2026-12-25T22:00:38.090Z"
+    "slamauto@yahoo.com": "2026-12-25T22:00:38.090Z",
+    "lashan_banks@yahoo.com": "2026-12-29T22:46:17.387Z"
   },
-  "totalSent": 84,
-  "lastRunAt": "2026-12-25T22:00:38.090Z",
+  "totalSent": 96,
+  "lastRunAt": "2026-12-29T22:46:17.387Z",
   "bySegment": {
-    "res_unincorporated_dekalb_lowflow": 68,
-    "res_dekalb_homeowner_projects": 16
+    "res_unincorporated_dekalb_lowflow": 79,
+    "res_dekalb_homeowner_projects": 17
   }
 }
