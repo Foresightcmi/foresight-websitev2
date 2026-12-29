@@ -520,5 +520,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/homebuyer-red-flags"
+  },
+  {
+    "postId": 29,
+    "title": "Metro Atlanta Field Study (n=567): What Actually Shows Up Before Closing",
+    "publishedAt": "2026-12-29T00:43:50.677Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026"
   }
 ]
