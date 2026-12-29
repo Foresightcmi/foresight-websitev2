@@ -73,5 +73,11 @@ jobs:
         run: |
           git config user.name "Foresight SEO Bot"
           git config user.email "bot@fhinspectionsatl.com"
-          git add data/ public/ docs/youtube-growth-swarm/ .analytics/experiments_ledger.jsonl
-          git diff --cached --quiet || (git commit -m "chore(seo): weekly automated SearchAgent OS, SEO Governor & truth sync [skip actions]" && git pull --rebase -X theirs origin main && git push origin main) || echo "SEO records clean or push bypassed."
+          git add data/ public/ docs/youtube-growth-swarm/ .analytics/experiments_ledger.jsonl .analytics/governor_brief.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(seo): weekly automated SearchAgent OS, SEO Governor & truth sync [skip actions]"
+            git pull --rebase --autostash -X theirs origin main
+            git push origin main
+          else
+            echo "SEO records clean."
+          fi

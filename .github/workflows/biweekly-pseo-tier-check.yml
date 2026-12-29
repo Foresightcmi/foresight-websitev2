@@ -74,7 +74,7 @@ jobs:
         run: |
           git config user.name "Foresight SEO Bot"
           git config user.email "bot@fhinspectionsatl.com"
-          git add lib/pseoIndexPolicy.js data/pseo-tier-check-latest.json
+          git add lib/pseoIndexPolicy.js data/pseo-tier-check-latest.json data/analytics/gsc-query-page-latest.json .analytics/governor_brief.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
@@ -84,5 +84,5 @@ jobs:
           else
             git commit -m "chore(seo): bi-weekly GSC check & tiered pSEO governor [skip ci]"
           fi
-          git pull --rebase -X theirs origin main
+          git pull --rebase --autostash -X theirs origin main
           git push origin main

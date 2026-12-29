@@ -62,8 +62,14 @@ jobs:
       run: |
         git config --global user.name "Foresight SEO Bot"
         git config --global user.email "seo-bot@fhinspectionsatl.com"
-        git add data/
-        git diff --cached --quiet || (git commit -m "chore(seo): automated Sunday keyword discovery, ecosystem harmony & Rank Math audit [skip ci]" && git pull --rebase -X theirs origin main && git push origin main) || echo "No changes to commit."
+        git add data/ .analytics/governor_brief.json .analytics/experiments_ledger.jsonl
+        if ! git diff --cached --quiet; then
+          git commit -m "chore(seo): automated Sunday keyword discovery, ecosystem harmony & Rank Math audit [skip ci]"
+          git pull --rebase --autostash -X theirs origin main
+          git push origin main
+        else
+          echo "No changes to commit."
+        fi
 
     - name: Run Search Engine Pinger (IndexNow & Google)
       run: node scripts/ping-indexnow.mjs
