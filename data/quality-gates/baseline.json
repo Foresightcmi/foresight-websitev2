@@ -1,0 +1,23 @@
+{
+  "updatedAt": "2026-12-29T04:12:14.380Z",
+  "pillars": {
+    "seo": 100,
+    "aeo": 100,
+    "aio": 100,
+    "geo": 100
+  },
+  "lighthouse": {
+    "averages": {
+      "performance": 99,
+      "accessibility": 99,
+      "bestPractices": 96,
+      "seo": 100
+    },
+    "minimums": {
+      "performance": 98,
+      "accessibility": 96,
+      "bestPractices": 96,
+      "seo": 100
+    }
+  }
+}
