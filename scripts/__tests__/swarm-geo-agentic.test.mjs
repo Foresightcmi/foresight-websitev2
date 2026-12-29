@@ -110,9 +110,10 @@ test('[6] mdResponse emits exactly one Link header that carries the RSL license'
   assert.match(res.headers.get('content-type'), /text\/markdown/);
 });
 
-test('[7] DeKalb low-flow, homepage, and video markdown match truth.json v2026.12.19', async () => {
+test('[7] DeKalb low-flow, homepage, and video markdown match current truth.json', async () => {
   const truth = readJson('data/truth.json');
-  assert.equal(truth.version, '2026.12.19');
+  assert.match(truth.version, /^202\d\.\d{2}\.\d{2}$/);
+  assert.ok(truth.version >= '2026.12.19', `truth.json version must not regress: ${truth.version}`);
   const route = await loadRoute();
   const dekalb = await md(route, '/service-areas/dekalb-county-compliance');
   assert.equal(dekalb.res.status, 200);

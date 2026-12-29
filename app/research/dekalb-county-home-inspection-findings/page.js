@@ -108,6 +108,34 @@ export default function DeKalbFindingsPage() {
               note: `n=${cy.n}, median ${cy.medianSummaryItemsPerHome}`,
             }))}
           />
+          <div style={{ overflowX: 'auto', border: '1px solid #CBD5E1', borderRadius: '12px', marginTop: '1.25rem' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.94rem', textAlign: 'left' }}>
+              <thead>
+                <tr style={{ background: '#0F172A', color: '#FFFFFF' }}>
+                  <th style={{ padding: '0.85rem 1rem' }}>County</th>
+                  <th style={{ padding: '0.85rem 1rem' }}>Homes (n)</th>
+                  <th style={{ padding: '0.85rem 1rem' }}>Mean Items</th>
+                  <th style={{ padding: '0.85rem 1rem' }}>Median Items</th>
+                  <th style={{ padding: '0.85rem 1rem' }}>Safety Terms Flagged</th>
+                  <th style={{ padding: '0.85rem 1rem' }}>Top Flagged System</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[dekalb, gwinnett, fulton, cobb].filter(Boolean).map((cy, idx) => (
+                  <tr key={cy.county} style={{ background: idx % 2 === 0 ? '#FFFFFF' : '#F8FAFC', borderTop: '1px solid #E2E8F0' }}>
+                    <td style={{ padding: '0.8rem 1rem', fontWeight: 700 }}>{cy.county} County</td>
+                    <td style={{ padding: '0.8rem 1rem' }}>{cy.n}</td>
+                    <td style={{ padding: '0.8rem 1rem' }}>{cy.meanSummaryItemsPerHome}</td>
+                    <td style={{ padding: '0.8rem 1rem' }}>{cy.medianSummaryItemsPerHome}</td>
+                    <td style={{ padding: '0.8rem 1rem' }}>{cy.pctWithSafetyKeywordFlag}%</td>
+                    <td style={{ padding: '0.8rem 1rem' }}>
+                      {cy.top5Categories[0] ? `${cy.top5Categories[0].category} (${cy.top5Categories[0].pctHomesFlagged}%)` : 'Suppressed'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section style={{ background: '#FFFBEB', border: '1px solid #F59E0B', borderRadius: '14px', padding: '1.6rem', marginBottom: '2.5rem' }}>
