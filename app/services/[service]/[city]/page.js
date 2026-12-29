@@ -1160,8 +1160,18 @@ export default async function ServiceCityPage({ params }) {
                 </Link>{' '}
                 guide. &bull; Regional hub:{' '}
                 <Link href={`/services/${serviceData.slug}`} style={{ color: 'var(--color-red)', fontWeight: 600, textDecoration: 'underline' }}>
-                  Metro Atlanta &amp; Georgia {serviceName} Hub
+                  {normalizedService === 'commercial-property-inspection'
+                    ? 'Commercial Real Estate Due Diligence Inspection Services (Metro Atlanta Hub)'
+                    : `Metro Atlanta & Georgia ${serviceName} Hub`}
                 </Link>
+                {normalizedService === '11-month-warranty-inspection' && county === 'Cobb' && resolvedParams.city !== 'marietta' && (
+                  <>
+                    {' '}&bull; Marietta &amp; East Cobb:{' '}
+                    <Link href="/services/11-month-warranty-inspection/marietta" style={{ color: 'var(--color-red)', fontWeight: 700, textDecoration: 'underline' }}>
+                      Builder 11-Month Warranty Inspections in Marietta, GA
+                    </Link>
+                  </>
+                )}
                 {['11-month-warranty-inspection', 'pre-listing-inspection', 'commercial-property-inspection'].includes(normalizedService) && (
                   <>
                     {' '}&bull; County guide:{' '}
@@ -1517,7 +1527,7 @@ export default async function ServiceCityPage({ params }) {
                 </Link>
               ) : normalizedService === 'commercial-property-inspection' ? (
                 <Link href="/services/commercial-property-inspection" className="btn btn-primary" style={{ fontSize: '0.85rem' }}>
-                  Georgia Commercial Property Inspection Hub &rarr;
+                  Commercial Real Estate Due Diligence Inspection Services Hub &rarr;
                 </Link>
               ) : (
                 <Link href={`/services/${normalizedService}`} className="btn btn-primary" style={{ fontSize: '0.85rem' }}>

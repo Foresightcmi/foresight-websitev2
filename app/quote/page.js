@@ -2,13 +2,13 @@ import QuoteClient from './QuoteClient';
 
 export const metadata = {
   title: {
-    absolute: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
+    absolute: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
   },
-  description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
-  keywords: ['home inspection cost calculator', 'home inspection cost calculator Atlanta', 'home inspection price quote Georgia', 'Atlanta home inspector cost', 'instant home inspection quote'],
+  description: 'Get a free home inspection quote in 30 seconds with our Atlanta cost calculator. Flat rates from $345 ($295 condos), 2 inspectors, thermal & aerial scans.',
+  keywords: ['home inspection quote', 'free home inspection quote', 'home inspection cost calculator', 'free home inspection estimate', 'home inspection repair cost estimate georgia', 'Atlanta home inspector cost'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
-    title: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
+    title: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
     description: 'See your exact home inspection cost in 30 seconds. Two certified inspectors on every home from $345.',
     url: 'https://www.fhinspectionsatl.com/quote',
     type: 'website',
@@ -16,8 +16,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Atlanta Home Inspection Cost & Quote Calculator | From $345',
-    description: 'See your exact Atlanta home inspection cost in 30 seconds. Flat rates from $345 ($295 condos), with 2 certified inspectors, thermal imaging, and aerial scans.',
+    title: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
+    description: 'Get a free home inspection quote in 30 seconds with our Atlanta cost calculator. Flat rates from $345 ($295 condos), 2 inspectors, thermal & aerial scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
 };
@@ -29,9 +29,9 @@ const webAppSchema = {
       "@type": "WebPage",
       "@id": "https://www.fhinspectionsatl.com/quote#webpage",
       "url": "https://www.fhinspectionsatl.com/quote",
-      "name": "Atlanta Home Inspection Cost & Quote Calculator | From $345",
+      "name": "Home Inspection Quote & Cost Calculator | Atlanta From $345",
       "description": "Official Metro Atlanta home inspection square-footage fee schedule and instant pricing calculator.",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#aeo-direct-answer"] },
       "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
       "about": { "@id": "https://www.fhinspectionsatl.com/#business" }

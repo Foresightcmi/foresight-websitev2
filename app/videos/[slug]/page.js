@@ -145,8 +145,16 @@ export default async function ServiceVideoWatchPage({ params }) {
                 href="/quote"
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', border: '1px solid rgba(255,255,255,0.3)', color: '#F8FAFC', padding: '0.55rem 1.05rem', borderRadius: '8px', fontWeight: 600, fontSize: '0.9rem', textDecoration: 'none' }}
               >
-                Instant Quote Calculator
+                Free Home Inspection Quote
               </Link>
+              {video.slug === '11-month-warranty-inspection' && (
+                <Link
+                  href="/services/11-month-warranty-inspection/marietta"
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', border: '1px solid var(--color-gold)', color: 'var(--color-gold)', padding: '0.55rem 1.05rem', borderRadius: '8px', fontWeight: 600, fontSize: '0.9rem', textDecoration: 'none' }}
+                >
+                  Marietta, GA 11-Month Warranty
+                </Link>
+              )}
             </div>
           )}
         </header>

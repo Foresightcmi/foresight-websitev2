@@ -172,7 +172,7 @@ const SERVICE_MAP = {
     price: 'From $345',
     icon: '06',
     headline: 'Protect Your New Construction Equity Before the 1-Year Builder Warranty Expires',
-    metaTitle: '11-Month Warranty Inspection Atlanta | From $345',
+    metaTitle: '11-Month Builder Warranty Inspection Atlanta | From $345',
     metaDescription: 'Independent 11-month builder warranty inspection in Metro Atlanta from $345. Two certified inspectors, infrared thermal scans & builder punch lists.',
     description: 'Most new homes come with a 1-year builder warranty on materials and workmanship. During year one, lumber shrinks, foundations settle, shingles take weather hits, and attic ducts can pull loose. Our two-inspector team puts together a clear punch list with thermal photos to send straight to your builder.',
     included: [
@@ -236,8 +236,8 @@ const SERVICE_MAP = {
     price: 'Call for Quote',
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
-    metaTitle: '4.8★ Commercial Property Inspection Atlanta GA | PCA',
-    metaDescription: '4.8★ Commercial property inspections and Property Condition Assessments (PCA) in Metro Atlanta led by a CMI. Call (678) 480-2110.',
+    metaTitle: 'Commercial Real Estate Due Diligence Inspection | Atlanta',
+    metaDescription: 'Commercial real estate due diligence inspection services & PCA in Metro Atlanta. 2 CMI-led inspectors, roof thermal scans & reserve tables. (678) 480-2110.',
     description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and exterior drainage. Note: we do not perform ADA assessments.',
     included: [
       'Commercial Property Condition Assessment (PCA) & Baseline Report',
@@ -547,7 +547,7 @@ export default async function ServiceHubPage({ params }) {
       "@type": "WebPage",
       "@id": `${SITE_URL}/services/${canonicalService}#webpage`,
       "url": `${SITE_URL}/services/${canonicalService}`,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-29",
       "reviewedBy": {
         "@type": "Person",
         "@id": `${SITE_URL}/#person-christopher-boykin`,
@@ -747,7 +747,7 @@ export default async function ServiceHubPage({ params }) {
               ) : canonicalService === 'mold-testing' ? (
                 <>Mold and air quality testing is <strong>$295 bundled</strong> with a home inspection and <strong>$395 standalone</strong>. Each extra sample adds $75. Surface swabs and species identification are available if you want them. We collect one outdoor control sample and two indoor spore-trap samples, then send them to an accredited independent lab. Results come back in 24 to 48 hours with spore types and counts for indoor versus outdoor air. Infrared moisture scanning helps us trace damp walls, ceilings and crawlspaces to the source. Tell us which rooms worry you, and we will pick the sample spots with you. Georgia humidity and vented crawlspaces make hidden mold common, so a musty smell is worth checking. If the counts come back high, your report gives you facts to ask for cleanup and moisture repairs before closing. Qualifying full inspections also carry up to $2,250 in mold coverage under our $10,000 Elite Master Warranty.</>
               ) : canonicalService === 'commercial-property-inspection' ? (
-                <>Commercial property inspections are quoted by phone at <strong>(678) 480-2110</strong>. Have the square footage, roof type and tenant count handy when you call. Two certified inspectors, led by Christopher Boykin, complete a property condition assessment. They check flat roofs, rooftop HVAC units, three-phase electrical gear, plumbing, parking drainage and building exteriors. Send us the property address and the closing date, and we will confirm the scope and timing with you. Your report lists urgent safety items first, then repair and replacement cost tables for the next one to five years. Lenders and investors can use those tables for underwriting and lease talks. We deliver the report within 24 to 48 hours. We cover retail, office, medical, warehouse and small multifamily buildings across the 20 Metro Atlanta counties we serve. We do not perform ADA assessments, so plan on a separate specialist for that part of your due diligence.</>
+                <>Commercial real estate due diligence inspection services are quoted by phone at <strong>(678) 480-2110</strong>. Have the square footage, roof type and tenant count handy when you call. Two certified inspectors, led by Christopher Boykin, complete a property condition assessment. They check flat roofs, rooftop HVAC units, three-phase electrical gear, plumbing, parking drainage and building exteriors. Share your address and closing date, and we&apos;ll confirm scope and timing. Your report lists urgent safety items first, then repair and replacement cost tables for the next one to five years. Lenders and investors can use those tables for underwriting and lease talks. We deliver the report within 24 to 48 hours. We cover retail, office, medical, warehouse and small multifamily buildings across the 20 Metro Atlanta counties we serve. We do not perform ADA assessments, so plan on a separate specialist for that part of your due diligence.</>
               ) : canonicalService === '11-month-warranty-inspection' ? (
                 <>An 11-month builder warranty inspection with Foresight starts <strong>From $345</strong> for a house or townhome and <strong>From $295</strong> for a condo. Book it around month 10 or 11, so you have a few weeks before your one-year warranty ends. Year one is when lumber shrinks, foundations settle and roof flashing starts to leak. Two certified inspectors check the attic, roof, HVAC, plumbing, electrical and crawlspace or slab, with free infrared thermal imaging. Typical findings include attic duct leaks, loose flashing, settlement cracks and moisture in crawlspaces. You get a photo-backed punch list sorted by trade, and you can send it straight to your builder&apos;s warranty portal. A clear, dated list with photos is hard for a builder to ignore. The report arrives within 24 hours. The builder then fixes defects at their cost, instead of you paying for them later. Call <strong>(678) 480-2110</strong> if you are not sure of your warranty dates.</>
               ) : canonicalService === 'pre-drywall-inspection' ? (
@@ -829,10 +829,12 @@ export default async function ServiceHubPage({ params }) {
                 <div style={{ flex: 1, minWidth: '240px' }}>
                   <h3 style={{ color: 'var(--color-gold)', margin: 0, fontSize: '1.15rem', fontWeight: 700 }}>InterNACHI® Certified 11th Month Warranty Inspector</h3>
                   <p style={{ margin: '0.35rem 0 0', color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.5 }}>
-                    Built for 1-year builder warranties across Metro Atlanta, including Marietta, East Cobb, Kennesaw, and Cherokee County new-build subdivisions. We check settling, attic trusses, and exterior seals to give you a clear photo list you can upload straight to your builder&apos;s warranty portal before month 12. See{' '}
+                    Built for 1-year builder warranties across Metro Atlanta, including{' '}
+                    <Link href="/services/11-month-warranty-inspection/marietta" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Marietta 11-month builder warranty inspections</Link>, East Cobb,{' '}
+                    <Link href="/services/11-month-warranty-inspection/kennesaw" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Kennesaw 11-month builder warranty inspections</Link>, and Cherokee County new-build subdivisions. We check settling, attic trusses, and exterior seals to give you a clear photo list you can upload straight to your builder&apos;s warranty portal before month 12. See{' '}
                     <Link href="/service-areas/counties/cobb-county" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Cobb County home inspections</Link>{' '}
                     or get pricing in the{' '}
-                    <Link href="/quote" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Atlanta Home Inspection Cost &amp; Quote Calculator</Link>.
+                    <Link href="/quote" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>Home Inspection Quote &amp; Cost Calculator</Link>.
                   </p>
                 </div>
               </div>

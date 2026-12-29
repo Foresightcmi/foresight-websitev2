@@ -137,10 +137,18 @@ export default function Home() {
         "url": "https://www.fhinspectionsatl.com",
         "name": "Foresight Home Inspections | Certified Master Inspector® | Atlanta GA",
         "description": "Two certified inspectors on every job. Led by a Certified Master Inspector® providing thorough home inspections across Metro Atlanta.",
-        "dateModified": "2026-12-05",
+        "dateModified": "2026-12-29",
         "isPartOf": { "@id": "https://www.fhinspectionsatl.com/#website" },
         "about": { "@id": "https://www.fhinspectionsatl.com/#business" },
         "relatedLink": [
+          "https://www.fhinspectionsatl.com/quote",
+          "https://www.fhinspectionsatl.com/services/commercial-property-inspection",
+          "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection",
+          "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/marietta",
+          "https://www.fhinspectionsatl.com/service-areas/counties/fulton-county",
+          "https://www.fhinspectionsatl.com/service-areas/counties/dekalb-county",
+          "https://www.fhinspectionsatl.com/service-areas/counties/cobb-county",
+          "https://www.fhinspectionsatl.com/service-areas/counties/forsyth-county",
           "https://www.fhinspectionsatl.com/videos",
           "https://www.fhinspectionsatl.com/videos/complete-home-systems-diagnostic",
           "https://www.fhinspectionsatl.com/due-diligence",
@@ -208,7 +216,7 @@ export default function Home() {
 
           <div className="hero-cta-group">
             <Link prefetch={false} href="/quote" className="btn btn-gold hero-cta-primary">
-              Get Instant Quote
+              Free Home Inspection Quote
             </Link>
             <a href="tel:678-480-2110" className="btn btn-outline-light hero-cta-secondary">
               Call (678) 480-2110
@@ -554,6 +562,16 @@ export default function Home() {
             <Link prefetch={false} href="/services/buyer-inspection" className="btn btn-gold" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>Buyer Inspections From $345 →</Link>
             <Link prefetch={false} href="/service-areas" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>87 Metro Atlanta Cities →</Link>
             <Link prefetch={false} href="/neighborhoods" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center' }}>77 Neighborhood Clusters →</Link>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', justifyContent: 'center', marginTop: '0.9rem' }}>
+            <Link prefetch={false} href="/quote" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Home Inspection Quote &amp; Cost Calculator</Link>
+            <Link prefetch={false} href="/services/commercial-property-inspection" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Commercial Real Estate Due Diligence Inspection Services</Link>
+            <Link prefetch={false} href="/services/11-month-warranty-inspection" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>11-Month Builder Warranty Inspections</Link>
+            <Link prefetch={false} href="/services/11-month-warranty-inspection/marietta" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Marietta 11-Month Builder Warranty Inspection</Link>
+            <Link prefetch={false} href="/service-areas/counties/fulton-county" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Fulton County Home Inspections</Link>
+            <Link prefetch={false} href="/service-areas/counties/dekalb-county" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>DeKalb County Home Inspections</Link>
+            <Link prefetch={false} href="/service-areas/counties/cobb-county" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Cobb County Home Inspections</Link>
+            <Link prefetch={false} href="/service-areas/counties/forsyth-county" className="btn btn-outline" style={{ minHeight: '44px', display: 'inline-flex', alignItems: 'center', fontSize: '0.88rem' }}>Forsyth County Home Inspections</Link>
           </div>
         </div>
       </section>

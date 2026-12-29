@@ -144,6 +144,17 @@ export default function DueDiligencePage() {
               Call for Rush Slot: (678) 480-2110
             </a>
           </div>
+          <p style={{ marginTop: '1.25rem', marginBottom: 0, fontSize: '0.95rem', color: '#E2E8F0' }}>
+            Residential buyer? Get a{' '}
+            <Link href="/quote" style={{ color: 'var(--color-gold)', fontWeight: 700, textDecoration: 'underline' }}>
+              Free Home Inspection Quote &amp; Cost Calculator
+            </Link>
+            . Commercial acquisition? See our{' '}
+            <Link href="/services/commercial-property-inspection" style={{ color: 'var(--color-gold)', fontWeight: 700, textDecoration: 'underline' }}>
+              Commercial Real Estate Due Diligence Inspection Services
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

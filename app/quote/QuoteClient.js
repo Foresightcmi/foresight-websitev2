@@ -482,7 +482,7 @@ export default function QuoteClient({ showValueComparison = true }) {
       <div className="container">
         <div className="section-title quote-hero-header" style={{ marginBottom: '1.75rem', textAlign: 'center' }}>
           <h1 style={{ fontSize: 'clamp(1.75rem, 3.8vw, 2.65rem)', fontWeight: 800, margin: '0 0 0.6rem', color: 'var(--color-dark)', lineHeight: 1.15 }}>
-            Instant Home Inspection Fee Calculator
+            Free Home Inspection Quote &amp; Cost Calculator
           </h1>
           <span className="badge" style={{ backgroundColor: 'rgba(212, 175, 55, 0.15)', color: '#854d0e', border: '1px solid rgba(212, 175, 55, 0.4)', padding: '0.3rem 0.9rem', borderRadius: '2rem', fontWeight: 700, fontSize: '0.8rem', display: 'inline-block', marginBottom: '0.6rem' }}>
             100% Transparent Flat-Rate Pricing &bull; Two Inspectors Included
