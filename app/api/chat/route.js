@@ -1,6 +1,9 @@
 import { NextResponse } from 'next/server';
 import { CHRIS_SYSTEM_INSTRUCTION } from '../../../lib/chris-brain-prompt';
-import { resolveGeminiPrimaryTextModel } from '../../../lib/gemini-model-resolver.mjs';
+import {
+  resolveGeminiTextModels,
+  buildGeminiGenerationConfig,
+} from '../../../lib/gemini-model-resolver.mjs';
 import { enforceApiSecurity, detectPromptInjection } from '../../../lib/apiSecurity.js';
 import { CONCIERGE_TOOL_DECLARATIONS, executeConciergeTool, OCGA_ESTIMATE_NOTICE } from '../../../lib/conciergeTools.js';
 import { emitAgentTrace } from '../../../lib/agentTraces.js';
@@ -66,37 +69,67 @@ export async function POST(request) {
       parts: [{ text: String(msg.content || '').slice(0, 2000) }],
     }));
 
-    const activeModel = await resolveGeminiPrimaryTextModel(apiKey);
-    const isGemini4 = /^gemini-4/i.test(activeModel);
-    const generationConfig = isGemini4
-      ? { maxOutputTokens: 380, thinkingConfig: { thinkingLevel: 'LOW' } }
-      : { temperature: 0.4, maxOutputTokens: 380 };
-    const geminiPayload = {
-      contents,
-      tools: [{ functionDeclarations: CONCIERGE_TOOL_DECLARATIONS }],
-      systemInstruction: { parts: [{ text: TOOL_AUGMENTED_SYSTEM_PROMPT }] },
-      generationConfig,
-    };
+    const candidateModels = await resolveGeminiTextModels(apiKey);
+    const retryableStatuses = new Set([429, 500, 502, 503, 504]);
 
-    const firstRes = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${activeModel}:generateContent?key=${apiKey}`,
-      {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(geminiPayload),
+    let firstData = null;
+    let winningModel = null;
+    let lastErrorStatus = 502;
+    let lastErrorText = '';
+
+    for (const model of candidateModels) {
+      const generationConfig = buildGeminiGenerationConfig(model, {
+        maxOutputTokens: 512,
+        temperature: 0.4,
+        thinkingLevel: 'low',
+      });
+      const geminiPayload = {
+        contents,
+        tools: [{ functionDeclarations: CONCIERGE_TOOL_DECLARATIONS }],
+        systemInstruction: { parts: [{ text: TOOL_AUGMENTED_SYSTEM_PROMPT }] },
+        generationConfig,
+      };
+
+      try {
+        const res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+          {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'x-goog-api-key': apiKey,
+            },
+            signal: AbortSignal.timeout(15000),
+            body: JSON.stringify(geminiPayload),
+          }
+        );
+
+        if (res.ok) {
+          firstData = await res.json();
+          winningModel = model;
+          break;
+        }
+
+        lastErrorStatus = res.status;
+        lastErrorText = await res.text();
+        console.error('Gemini API Error Response:', model, res.status, lastErrorText);
+        if (!retryableStatuses.has(res.status)) {
+          break;
+        }
+      } catch (err) {
+        lastErrorStatus = 504;
+        lastErrorText = err?.message || String(err);
+        console.warn(`Gemini API request failed for ${model}:`, lastErrorText);
       }
-    );
+    }
 
-    if (!firstRes.ok) {
-      const errorText = await firstRes.text();
-      console.error('Gemini API Error Response:', firstRes.status, errorText);
+    if (!firstData || !winningModel) {
       return NextResponse.json(
-        { error: `Gemini API returned status ${firstRes.status}. Gracefully falling back.` },
+        { error: `Gemini API returned status ${lastErrorStatus}. Gracefully falling back.` },
         { status: 502 }
       );
     }
 
-    const firstData = await firstRes.json();
     const firstParts = firstData.candidates?.[0]?.content?.parts || [];
     const fnCallPart = firstParts.find((p) => p.functionCall);
 
@@ -118,22 +151,46 @@ export async function POST(request) {
         { role: 'user', parts: [{ functionResponse: { name, response: toolOutput } }] },
       ];
 
-      const secondRes = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${activeModel}:generateContent?key=${apiKey}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: followUpContents,
-            systemInstruction: { parts: [{ text: TOOL_AUGMENTED_SYSTEM_PROMPT }] },
-            generationConfig,
-          }),
-        }
-      );
+      const followUpModels = [
+        winningModel,
+        ...candidateModels.filter((m) => m !== winningModel),
+      ];
 
-      if (secondRes.ok) {
-        const secondData = await secondRes.json();
-        finalText = (secondData.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+      for (const model of followUpModels) {
+        const generationConfig = buildGeminiGenerationConfig(model, {
+          maxOutputTokens: 512,
+          temperature: 0.4,
+          thinkingLevel: 'low',
+        });
+        try {
+          const secondRes = await fetch(
+            `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+            {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'x-goog-api-key': apiKey,
+              },
+              signal: AbortSignal.timeout(15000),
+              body: JSON.stringify({
+                contents: followUpContents,
+                systemInstruction: { parts: [{ text: TOOL_AUGMENTED_SYSTEM_PROMPT }] },
+                generationConfig,
+              }),
+            }
+          );
+
+          if (secondRes.ok) {
+            const secondData = await secondRes.json();
+            finalText = (secondData.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+            if (finalText) break;
+          }
+          if (!retryableStatuses.has(secondRes.status)) {
+            break;
+          }
+        } catch (err) {
+          console.warn(`Gemini follow-up request failed for ${model}:`, err?.message || String(err));
+        }
       }
       if (!finalText && toolOutput?.quote) {
         finalText = `For your ${toolOutput.quote.sqft.toLocaleString()} sq ft ${toolOutput.quote.propertyType}, your exact inspection fee is $${toolOutput.quote.total} with our Two-Inspector CMI team (including free infrared thermal and 4K aerial roof scans, plus $35,000 combined protection). ${OCGA_ESTIMATE_NOTICE}`;

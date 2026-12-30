@@ -16,7 +16,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { resolveGeminiTextModels } from '../lib/gemini-model-resolver.mjs';
+import { resolveGeminiTextModels, buildGeminiGenerationConfig } from '../lib/gemini-model-resolver.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const OPPORTUNITIES_FILE = path.join(__dirname, '..', 'data', 'backlink-opportunities.json');
@@ -159,13 +159,20 @@ Return ONLY valid JSON:
   for (const model of models) {
     try {
       const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`,
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
         {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': GEMINI_API_KEY
+          },
           body: JSON.stringify({
             contents: [{ role: 'user', parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.5, maxOutputTokens: 2048 }
+            generationConfig: buildGeminiGenerationConfig(model, {
+              maxOutputTokens: 2048,
+              temperature: 0.5,
+              thinkingLevel: 'low'
+            })
           })
         }
       );

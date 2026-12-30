@@ -2,7 +2,10 @@ import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { recordLead } from '../../../lib/leads';
 import { CHRIS_SYSTEM_INSTRUCTION, JORDAN_SYSTEM_INSTRUCTION, getChrisKnowledgeFallback } from '../../../lib/chris-brain-prompt';
-import { resolveGeminiTextModels } from '../../../lib/gemini-model-resolver.mjs';
+import {
+  resolveGeminiTextModels,
+  buildGeminiGenerationConfig
+} from '../../../lib/gemini-model-resolver.mjs';
 import { calculateQuoteDetails } from '../../../lib/pricing';
 import { enforceApiSecurity, detectPromptInjection } from '../../../lib/apiSecurity.js';
 import { emitAgentTrace } from '../../../lib/agentTraces.js';
@@ -137,16 +140,21 @@ INVIOLABLE PRICING LAW: NEVER quote ranges or brackets (like "$345 to $550" or l
   const models = await resolveGeminiTextModels(apiKey);
   for (const model of models) {
     try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`, {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey
+        },
+        signal: AbortSignal.timeout(15000),
         body: JSON.stringify({
           contents,
           systemInstruction: { parts: [{ text: basePrompt + spokenConstraint }] },
-          generationConfig: {
+          generationConfig: buildGeminiGenerationConfig(model, {
+            maxOutputTokens: 256,
             temperature: 0.7,
-            maxOutputTokens: 120
-          }
+            thinkingLevel: 'low'
+          })
         })
       });
       if (res.ok) {

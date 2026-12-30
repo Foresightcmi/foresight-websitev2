@@ -11,7 +11,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { resolveGeminiTextModels } from '../lib/gemini-model-resolver.mjs';
+import { resolveGeminiTextModels, buildGeminiGenerationConfig } from '../lib/gemini-model-resolver.mjs';
 import { evaluateLiveCoreUpdateGate, appendExperimentLedger } from './lib/seo-ledger-and-gate.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -87,14 +87,19 @@ Return ONLY valid JSON:
   for (const model of modelsToTry) {
     for (let attempt = 1; attempt <= 2; attempt++) {
       try {
-        const genConfig = /^gemini-4/i.test(model)
-          ? { maxOutputTokens: 1024 }
-          : { temperature: 0.7, maxOutputTokens: 1024 };
+        const genConfig = buildGeminiGenerationConfig(model, {
+          maxOutputTokens: 1024,
+          temperature: 0.7,
+          thinkingLevel: 'low'
+        });
         const response = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`,
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
           {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: {
+              'Content-Type': 'application/json',
+              'x-goog-api-key': GEMINI_API_KEY
+            },
             body: JSON.stringify({
               contents: [{ role: 'user', parts: [{ text: prompt }] }],
               generationConfig: genConfig
