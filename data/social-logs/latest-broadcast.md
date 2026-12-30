@@ -1,8 +1,8 @@
-# 📣 Active Multi-Channel Broadcast: Post #30
-**Title:** DeKalb County Home Inspection Findings (n=113) & Low-Flow Guide  
-**Topic:** DeKalb County Research (n=113)  
-**Generated At:** 2026-12-29T22:19:37.172Z  
-**Target Booking Link:** [https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings](https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings)  
+# 📣 Active Multi-Channel Broadcast: Post #31
+**Title:** New Construction Findings (n=104): Why Brand-New Homes Still Need Inspection  
+**Topic:** New Construction Research (n=104)  
+**Generated At:** 2026-12-30T22:20:03.746Z  
+**Target Booking Link:** [https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings](https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings)  
 **High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg](https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg)  
 **Webhook Status:** `skipped`
 
@@ -12,11 +12,11 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-Across 113 completed DeKalb County inspections, homes had a median of 15 summary items (higher than our 13-item Metro median). Closing in unincorporated DeKalb? Ask about our Low-Flow Plumbing Certificate ($75 bundled / $125 standalone). Call (678) 480-2110.
+In our archive of 104 new construction inspections, 100% had at least one summary item and 83.7% had 5 or more (median 7). Phase 1 Pre-Drywall starts From $275, Final New Construction From $345, and 11-Month Builder Warranty From $345. Two certified inspectors on every full home.
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
-**Link:** https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings  
+**Link:** https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings  
 **Photo:** Attach `https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg`
 
 ---
@@ -25,14 +25,15 @@ Across 113 completed DeKalb County inspections, homes had a median of 15 summary
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-DeKalb County buyers: our largest local dataset (n=113) averaged 14.7 summary items per home.
+100% of 104 brand-new Metro Atlanta homes we inspected still had at least one summary-flagged item.
 
-If you sell or represent buyers in Decatur, Lithonia, Stone Mountain, Tucker, or Brookhaven, two things help keep closings smooth:
+Municipal code inspectors check minimum permitting rules. They do not write a buyer punch list.
 
-1. Check plumbing (96.5%) and electrical (90.3%) early inside due diligence.
-2. Confirm unincorporated DeKalb status via the county Tax District field before closing for the Low-Flow Plumbing Certificate ($75 bundled / $125 standalone).
+In our new construction sample (n=104): median 7 summary items, 83.7% had 5+ items, 51.9% flagged electrical, 42.3% flagged roofing.
 
-Free DeKalb guide: https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings
+Phase 1 Pre-Drywall starts From $275. Final New Construction starts From $345.
+
+Read the full report: https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings
 ```
 
 ---
@@ -41,15 +42,16 @@ Free DeKalb guide: https://www.fhinspectionsatl.com/research/dekalb-county-home-
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-DeKalb County buyers: our largest local dataset (n=113) averaged 14.7 summary items per home.
+100% of 104 brand-new Metro Atlanta homes we inspected still had at least one summary-flagged item.
 
-If you sell or represent buyers in Decatur, Lithonia, Stone Mountain, Tucker, or Brookhaven, two things help keep closings smooth:
+Municipal code inspectors check minimum permitting rules. They do not write a buyer punch list.
 
-1. Check plumbing (96.5%) and electrical (90.3%) early inside due diligence.
-2. Confirm unincorporated DeKalb status via the county Tax District field before closing for the Low-Flow Plumbing Certificate ($75 bundled / $125 standalone).
+In our new construction sample (n=104): median 7 summary items, 83.7% had 5+ items, 51.9% flagged electrical, 42.3% flagged roofing.
 
-Free DeKalb guide: https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings
+Phase 1 Pre-Drywall starts From $275. Final New Construction starts From $345.
+
+Read the full report: https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings
 ```
 
 ---
-*Next post in rotation:* **Post #31: "New Construction Findings (n=104): Why Brand-New Homes Still Need Inspection"**
+*Next post in rotation:* **Post #32: "Home Age Progression in Metro Atlanta: 7.3 vs. 16.5 Summary Items"**

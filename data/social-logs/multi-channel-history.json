@@ -540,5 +540,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings"
+  },
+  {
+    "postId": 31,
+    "title": "New Construction Findings (n=104): Why Brand-New Homes Still Need Inspection",
+    "publishedAt": "2026-12-30T22:20:03.746Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings"
   }
 ]
