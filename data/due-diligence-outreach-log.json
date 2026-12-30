@@ -51753,5 +51753,318 @@
     "city": "Dallas",
     "email": "ryan@22onerealty.com",
     "timestamp": "2026-12-29T22:14:32.092Z"
+  },
+  {
+    "key": "CONTRACT_fmls_pending_a33f17abfd_emmett@carrgroupatlanta.com",
+    "type": "UNDER_CONTRACT_DUE_DILIGENCE",
+    "role": "BUYER_AGENT",
+    "targetName": "Emmett Carr",
+    "brokerage": "Keller Williams Realty Signature Partners",
+    "address": "5835 Buckner Creek Drive",
+    "city": "Mableton",
+    "email": "emmett@carrgroupatlanta.com",
+    "phone": "4048318501",
+    "date": "2026-12-29",
+    "timestamp": "2026-12-30T14:02:01.626Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7876788_inhouseinbox@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Dorothy Brown",
+    "brokerage": "InHouse Realty Services",
+    "address": "2547 Locust Grove Rd",
+    "city": "Griffin",
+    "email": "inhouseinbox@gmail.com",
+    "timestamp": "2026-12-30T14:02:31.500Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7812506_savannah@downeyrealtyteam.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Savannah Smith",
+    "brokerage": "Atlanta Communities",
+    "address": "221 Chase Drew Drive SW",
+    "city": "Cartersville",
+    "email": "savannah@downeyrealtyteam.com",
+    "timestamp": "2026-12-30T14:02:52.474Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7822270_jessica@jessicasellsga.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Jessica Rossey",
+    "brokerage": "Georgia Life Realty",
+    "address": "1144 Cedar Log Place",
+    "city": "Austell",
+    "email": "jessica@jessicasellsga.com",
+    "timestamp": "2026-12-30T14:03:14.427Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7774025_nataliaroquerealtor@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Natalia Roque",
+    "brokerage": "Atlanta Communities",
+    "address": "30 Woodlawn Avenue",
+    "city": "Hampton",
+    "email": "nataliaroquerealtor@gmail.com",
+    "timestamp": "2026-12-30T14:03:34.968Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7810534_srtrealty@gmail.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "SHELIA RIDDLE TRAYLOR",
+    "brokerage": "SRT Realty",
+    "address": "1488 Cain Court",
+    "city": "Douglasville",
+    "email": "srtrealty@gmail.com",
+    "timestamp": "2026-12-30T14:03:54.740Z"
+  },
+  {
+    "key": "PRICEDROP_fmls_drop_7854528_mfox@norluxerealty.com",
+    "type": "FMLS_PRICE_DROP",
+    "targetName": "Mekeia Fox",
+    "brokerage": "Norluxe Realty Midtown LLC",
+    "address": "6615 Wansfell Court",
+    "city": "Douglasville",
+    "email": "mfox@norluxerealty.com",
+    "timestamp": "2026-12-30T14:04:15.017Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10877372_adamsunshine@bolst.homes",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Adam Sunshine",
+    "brokerage": "Bolst",
+    "address": "2672 Brook Park WAY",
+    "city": "Doraville",
+    "email": "adamsunshine@bolst.homes",
+    "timestamp": "2026-12-30T14:04:35.361Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10877029_thecranfordteamrealty@gmail.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Crystal Cranford",
+    "brokerage": "Cranford & Co. Realty, Inc.",
+    "address": "721 Dorsey CIR SW",
+    "city": "Lilburn",
+    "email": "thecranfordteamrealty@gmail.com",
+    "timestamp": "2026-12-30T14:04:55.775Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10736120_brent@resatl.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Brent",
+    "brokerage": "One Home Advisors",
+    "address": "380 Biguns BLVD",
+    "city": "Talking Rock",
+    "email": "brent@resatl.com",
+    "timestamp": "2026-12-30T14:05:15.769Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_diagnostic_vintage_sewer_10813993_willsellsrealestate@gmail.com",
+    "type": "FMLS_DIAGNOSTIC_VINTAGE_SEWER",
+    "targetName": "Will Williams",
+    "brokerage": "Realty of America",
+    "address": "2953 Collier DR NW",
+    "city": "Atlanta",
+    "email": "willsellsrealestate@gmail.com",
+    "timestamp": "2026-12-30T14:05:35.188Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10904815_emilyrachelreece@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Emily Assistant",
+    "brokerage": "RE/MAX Town & Country",
+    "address": "76 Serenity PL",
+    "city": "Ellijay",
+    "email": "emilyrachelreece@gmail.com",
+    "timestamp": "2026-12-30T14:05:55.522Z"
+  },
+  {
+    "key": "MICRO_fmls_micro_exchange_1031_10890797_reneesellsatl@gmail.com",
+    "type": "FMLS_EXCHANGE_1031",
+    "targetName": "Renee Keeble Smith",
+    "brokerage": "Atlanta Communities",
+    "address": "3904 Concord Walk DR SE",
+    "city": "Smyrna",
+    "email": "reneesellsatl@gmail.com",
+    "timestamp": "2026-12-30T14:06:15.162Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7640235_bjcannonhomes@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Brenda Joan Cannon",
+    "brokerage": "Virtual Properties Realty.com",
+    "address": "446 Banff Drive",
+    "city": "Winder",
+    "email": "bjcannonhomes@gmail.com",
+    "timestamp": "2026-12-30T14:06:36.193Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7697732_chalisesarazen@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Chalise Sarazen",
+    "brokerage": "RE/MAX Tru",
+    "address": "223 Montview Drive",
+    "city": "Jefferson",
+    "email": "chalisesarazen@gmail.com",
+    "timestamp": "2026-12-30T14:06:56.560Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7702687_greg@hartrealtycollective.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Gregory Hart",
+    "brokerage": "1 Look Real Estate",
+    "address": "852 Kensington Street",
+    "city": "Kingston",
+    "email": "greg@hartrealtycollective.com",
+    "timestamp": "2026-12-30T14:07:16.171Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7698161_sellwithdebbieandtara@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Debbie and Tara Team",
+    "brokerage": "Keller Williams Realty Atlanta Partners",
+    "address": "4007 Streamlet Way 160",
+    "city": "Gainesville",
+    "email": "sellwithdebbieandtara@gmail.com",
+    "timestamp": "2026-12-30T14:07:37.329Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7607660_tonyawillsell@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tonya Horton",
+    "brokerage": "Dwelli Inc.",
+    "address": "133 Willow Bend Road",
+    "city": "Hiram",
+    "email": "tonyawillsell@gmail.com",
+    "timestamp": "2026-12-30T14:07:57.230Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7676990_dgosalvezrosales@outlook.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "David Gosalvez",
+    "brokerage": "La Rosa Realty Georgia",
+    "address": "2506 Sunny Hill Road",
+    "city": "Buford",
+    "email": "dgosalvezrosales@outlook.com",
+    "timestamp": "2026-12-30T14:08:17.583Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7652653_bradley.gentry211@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Bradley Gentry",
+    "brokerage": "Asher Realty, Inc",
+    "address": "203 Daisy Court NE",
+    "city": "Cartersville",
+    "email": "bradley.gentry211@gmail.com",
+    "timestamp": "2026-12-30T14:08:37.956Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7624209_ssabree.wrprestige@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Shahidah Sabree",
+    "brokerage": "Weichert Realtors Prestige Partners",
+    "address": "1751 LaceBark Elm Way",
+    "city": "Lawrenceville",
+    "email": "ssabree.wrprestige@gmail.com",
+    "timestamp": "2026-12-30T14:08:57.364Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7702714_amandawarrenfmls@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Amanda Warren",
+    "brokerage": "Real Broker, LLC.",
+    "address": "16 Jones Ridge Way",
+    "city": "Dallas",
+    "email": "amandawarrenfmls@gmail.com",
+    "timestamp": "2026-12-30T14:09:16.816Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7686133_katherinemarley@bolst.homes",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Katherine Marley",
+    "brokerage": "Bolst, Inc.",
+    "address": "489 Hammons Way",
+    "city": "Atlanta",
+    "email": "katherinemarley@bolst.homes",
+    "timestamp": "2026-12-30T14:09:36.324Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7683148_tonya@tonyasellmyhome.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Tonya Spruill",
+    "brokerage": "Joe Stockdale Real Estate, LLC",
+    "address": "310 Staffin Drive",
+    "city": "Senoia",
+    "email": "tonya@tonyasellmyhome.com",
+    "timestamp": "2026-12-30T14:09:56.824Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7709830_chelsea@eliterealtyunited.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Chelsea Perry",
+    "brokerage": "Elite Realty Group United",
+    "address": "5165 Cascade Road SW",
+    "city": "Atlanta",
+    "email": "chelsea@eliterealtyunited.com",
+    "timestamp": "2026-12-30T14:10:16.391Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7700795_cindy@hillwoodrealty.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Cindy Girardeau",
+    "brokerage": "Hill Wood Realty, LLC.",
+    "address": "2759 S Waterworks Road",
+    "city": "Buford",
+    "email": "cindy@hillwoodrealty.com",
+    "timestamp": "2026-12-30T14:10:36.241Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7696899_jadaismyrealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Jada Jackson",
+    "brokerage": "Keller Williams Realty ATL Part",
+    "address": "622 Bellemeade Avenue NW 9",
+    "city": "Atlanta",
+    "email": "jadaismyrealtor@gmail.com",
+    "timestamp": "2026-12-30T14:10:55.700Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7664594_pwnston1436@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Patricia Winston",
+    "brokerage": "Maximum One Realtor Partners",
+    "address": "5371 Tuscany Drive",
+    "city": "Douglasville",
+    "email": "pwnston1436@gmail.com",
+    "timestamp": "2026-12-30T14:11:15.164Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7644841_cscipak@bellsouth.net",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Hyejin Pak",
+    "brokerage": "Point Honors and Associates, Realtors",
+    "address": "2832 Evanshire Avenue 112",
+    "city": "Duluth",
+    "email": "cscipak@bellsouth.net",
+    "timestamp": "2026-12-30T14:11:34.583Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7677110_krisandrarealtor@gmail.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Krisandra Browne",
+    "brokerage": "The Realty Group",
+    "address": "6070 Marigold Way",
+    "city": "Atlanta",
+    "email": "krisandrarealtor@gmail.com",
+    "timestamp": "2026-12-30T14:11:54.052Z"
+  },
+  {
+    "key": "WARRANTY11M_fmls_11m_7692355_will@willletton.com",
+    "type": "WARRANTY_11M_DRIP",
+    "targetName": "Will Letton",
+    "brokerage": "Peachtree Town & Country",
+    "address": "7219 Thistle Down Way",
+    "city": "Flowery Branch",
+    "email": "will@willletton.com",
+    "timestamp": "2026-12-30T14:12:13.604Z"
   }
 ]

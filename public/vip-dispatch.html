@@ -502,7 +502,7 @@
       <div class="stats-row">
         <span class="stat-label">Due Diligence Agent Outreach:</span>
         <span class="stat-numbers">
-          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">9</span> Contacted
+          <span class="highlight" id="sentCountDisplay">0</span> / <span id="totalCountDisplay">2</span> Contacted
         </span>
       </div>
       <div class="progress-track">
@@ -521,7 +521,7 @@
           <option value="name_asc">👤 Agent Name (A to Z)</option>
         </select>
         <select class="select-ctrl" id="citySelect" onchange="setCity(this.value)">
-          <option value="ALL">📍 All Cities (9)</option>
+          <option value="ALL">📍 All Cities (2)</option>
         </select>
       </div>
     </div>
@@ -547,7 +547,7 @@
   <div id="cardsContainer"></div>
 
   <script>
-    const underContractFilers = [{"id":"fmls_pending_83dc61011b","role":"BUYER_AGENT","name":"Lauren Owens","first":"Lauren","phone":"(404) 395-4327","clean_phone":"4043954327","brokerage":"HomeSmart","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"372 Plantation Boulevard","price":"$290,000","raw_price":290000,"date":"2026-12-29"},{"id":"fmls_pending_e2bdb0505d","role":"BUYER_AGENT","name":"Esra Morgan","first":"Esra","phone":"(404) 916-0623","clean_phone":"4049160623","brokerage":"Berkshire Hathaway HomeServices Georgia Properties","city":"Roswell","quadrant":"NORTH_FULTON","mlsFeed":"FMLS","address":"255 Hembree Forest Circle","price":"$385,000","raw_price":385000,"date":"2026-12-28"},{"id":"fmls_pending_1407067e33","role":"BUYER_AGENT","name":"Eric Helm","first":"Eric","phone":"(404) 732-2195","clean_phone":"4047322195","brokerage":"Keller Williams Realty West Atlanta","city":"Powder Springs","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"3251 Basil Oak Drive","price":"$359,990","raw_price":359990,"date":"2026-12-28"},{"id":"fmls_pending_6689781d7e","role":"BUYER_AGENT","name":"Michelle Johnson","first":"Michelle","phone":"(770) 712-1604","clean_phone":"7707121604","brokerage":"Coldwell Banker Realty","city":"Atlanta","quadrant":"INTOWN","mlsFeed":"FMLS","address":"45 Ivan Allen Jr 1703","price":"$499,000","raw_price":499000,"date":"2026-12-28"},{"id":"fmls_pending_d08c7054ba","role":"BUYER_AGENT","name":"White Simpson","first":"White","phone":"(404) 372-1899","clean_phone":"4043721899","brokerage":"REMAX Center","city":"Clermont","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"8311 Mountain Breeze Court","price":"$389,900","raw_price":389900,"date":"2026-12-28"},{"id":"fmls_pending_53d1b390ca","role":"BUYER_AGENT","name":"Kate Dymond","first":"Kate","phone":"(479) 466-7172","clean_phone":"4794667172","brokerage":"Georgia Dreams Realty","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"914 Riverstone Way","price":"$349,900","raw_price":349900,"date":"2026-12-28"},{"id":"fmls_pending_668eaecc30","role":"BUYER_AGENT","name":"Giovanni A Triana","first":"Giovanni","phone":"(770) 256-0463","clean_phone":"7702560463","brokerage":"Houseitgoing, LLC.","city":"Lawrenceville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"2566 Glen Circle","price":"$339,000","raw_price":339000,"date":"2026-12-28"},{"id":"fmls_pending_fc63bc395d","role":"LIST_AGENT","name":"Kevin Maloney","first":"Kevin","phone":"(770) 356-3230","clean_phone":"7703563230","brokerage":"Atlanta Communities","city":"Woodstock","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"914 Riverstone Way","price":"$349,900","raw_price":349900,"date":"2026-12-28"},{"id":"fmls_pending_255d441453","role":"BUYER_AGENT","name":"Blanca Lopez","first":"Blanca","phone":"(770) 778-4779","clean_phone":"7707784779","brokerage":"Virtual Properties Realty.com","city":"Gainesville","quadrant":"NORTHEAST","mlsFeed":"FMLS","address":"4083 Country Lane","price":"$285,000","raw_price":285000,"date":"2026-12-28"}];
+    const underContractFilers = [{"id":"fmls_pending_09158eb730","role":"BUYER_AGENT","name":"Tori Bryant","first":"Tori","phone":"(404) 740-1315","clean_phone":"4047401315","brokerage":"Keller Williams Realty Atlanta Partners","city":"Covington","quadrant":"EAST","mlsFeed":"FMLS","address":"230 Fieldstone Lane","price":"$289,900","raw_price":289900,"date":"2026-12-29"},{"id":"fmls_pending_51b401350d","role":"LIST_AGENT","name":"Jill Gibbs","first":"Jill","phone":"(770) 310-9554","clean_phone":"7703109554","brokerage":"Keller Williams Lanier Partners","city":"Marietta","quadrant":"NORTHWEST","mlsFeed":"FMLS","address":"1001 Cannongate Crossing SW","price":"$259,900","raw_price":259900,"date":"2026-12-29"}];
 
     // State Persistence across localStorage
     const STORAGE_KEY = 'foresight_due_diligence_sent_v1';
