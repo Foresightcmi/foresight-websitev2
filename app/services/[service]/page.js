@@ -262,6 +262,86 @@ const SERVICE_MAP = {
       'Attic and wall HVAC duct routing, airflow volume checks, and exterior air barrier alignment',
       'Builder-ready digital punch list with high-definition photos delivered within 24 hours'
     ]
+  },
+  'condo-townhome-inspection': {
+    name: 'Condo & Townhome Inspection',
+    price: 'From $295',
+    icon: '12',
+    headline: 'Condo & Townhome Home Inspections Across Metro Atlanta',
+    metaTitle: 'Condo & Townhome Inspection Atlanta GA | From $295',
+    metaDescription: 'Condo inspections from $295 & townhome inspections from $345 in Metro Atlanta. Two CMI-led inspectors, free thermal moisture scans & same-day report.',
+    description: 'Buying a condo or townhome in Atlanta comes with shared walls, HOA rules, and hidden plumbing or roof leaks from neighboring units. Our two-inspector team checks every interior system, electrical panel, HVAC unit, and accessible attic or roof section with calibrated infrared thermal imaging, with condos starting From $295 and townhomes starting From $345.',
+    included: [
+      'Two certified inspectors checking interior plumbing, electrical panels, HVAC, and appliances',
+      'Calibrated infrared thermal scan for ceiling moisture from upstairs units or shared walls',
+      'Townhome roof, flashing, gutter, and party-wall fire separation checks where accessible',
+      'Same-day interactive digital report within 24 hours with clear HOA vs. owner repair notes',
+      'Up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee, $0 deductible)'
+    ]
+  },
+  'rental-property-inspection': {
+    name: 'Rental Property & Landlord Inspection',
+    price: 'From $345',
+    icon: '13',
+    headline: 'Rental Property & Landlord Condition Inspections in Metro Atlanta',
+    metaTitle: 'Rental Property Inspection Atlanta GA | From $345',
+    metaDescription: 'Rental property & landlord inspections across Cobb, DeKalb, Fulton & Gwinnett from $345 ($295 condos). Photo-backed habitability & maintenance reports.',
+    description: 'Whether you are buying a rental house, documenting baseline condition between tenants, or checking long-term maintenance risks across Metro Atlanta, our two-inspector team gives you a clear, photo-backed report within 24 hours. Single-family rentals and townhomes start From $345 and condos start From $295.',
+    included: [
+      'Full two-inspector check of roof, foundation, plumbing, electrical safety, and HVAC performance',
+      'Life-safety verification covering smoke/CO alarms, GFCI outlets, handrails, and water heater TPR valves',
+      'Calibrated infrared thermal imaging to catch slow plumbing leaks and hidden moisture early',
+      'Timestamped interactive digital report for landlord records, lease files, and contractor bids',
+      'Optional Itemized Contractor Repair Cost Estimate ($85 bundled / $125 standalone)'
+    ]
+  },
+  'investor-due-diligence-inspection': {
+    name: 'Real Estate Investor & Cash Buyer Inspection',
+    price: 'From $345',
+    icon: '14',
+    headline: 'Fast Due Diligence Inspections for Atlanta Real Estate Investors & Cash Buyers',
+    metaTitle: 'Investor & Cash Buyer Inspection Atlanta | From $345',
+    metaDescription: 'Investor & cash buyer home inspections in Metro Atlanta from $345. Spot polybutylene, FPE panels, roof & foundation costs fast with same-day reporting.',
+    description: 'Buying an as-is property, flip, or rental in Georgia leaves little time before your due diligence period closes. We dispatch two certified inspectors led by CMI Christopher Boykin to pinpoint major capital expenses first—roof life, foundation movement, polybutylene or cast-iron pipes, aging HVAC, and panel hazards—so you can adjust your offer or walk away with clear numbers.',
+    included: [
+      'Two-inspector parallel coverage focused on high-cost structural, roof, crawlspace, and MEP defects',
+      'Calibrated infrared thermal imaging and 4K aerial roof scans included at $0 extra charge',
+      'Same-day interactive digital report within 24 hours for tight Georgia due diligence deadlines',
+      'Optional Itemized Contractor Repair Cost Estimate ($85 bundled) based on regional contractor cost data',
+      'Direct scheduling for sewer camera scope, mold lab testing ($295 bundled), or radon testing (From $175 locally)'
+    ]
+  },
+  'luxury-estate-inspection': {
+    name: 'Luxury & Large Estate Home Inspection',
+    price: 'From $725',
+    icon: '15',
+    headline: 'CMI-Led Luxury & 5,000+ Sq Ft Estate Inspections in Metro Atlanta',
+    metaTitle: 'Luxury Estate Home Inspection Atlanta GA | From $725',
+    metaDescription: 'Two-inspector CMI-led inspections for 4,500 to 6,000+ sq ft luxury estates in Buckhead, Alpharetta & Milton. Free thermal, 4K aerial & $35,000 warranty.',
+    description: 'Large custom homes in Buckhead, Alpharetta, Milton, Johns Creek, and Sandy Springs pack multiple HVAC zones, electrical sub-panels, complex roof valleys, and specialty plumbing that wear a solo inspector down. Led by Certified Master Inspector Christopher Boykin, our two-inspector team gives large estates parallel structural and mechanical focus, with transparent square-footage pricing from $725 (4,501–5,000 sq ft) up to $895 at 6,000 sq ft and custom quotes above 6,000 sq ft.',
+    included: [
+      'Two certified inspectors led by CMI #MICB-1082 so large estates receive full parallel attention',
+      '4K aerial photography of steep slate, tile, metal, and multi-gable roofs included free',
+      'Calibrated infrared thermal scans across multi-zone HVAC, bathrooms, and exterior walls',
+      'Same-day interactive digital report plus 1-on-1 phone review with your lead inspector',
+      'Up to $35,000 in combined protection ($10,000 Elite Master Warranty + $25,000 InterNACHI Honor Guarantee; note: we do not inspect EIFS or stucco)'
+    ]
+  },
+  'fha-va-loan-home-inspection': {
+    name: 'FHA & VA Loan Home Inspection',
+    price: 'From $345',
+    icon: '16',
+    headline: 'Independent FHA & VA Loan Home Inspections Across Metro Atlanta',
+    metaTitle: 'FHA & VA Loan Home Inspection Atlanta GA | From $345',
+    metaDescription: 'Independent FHA & VA buyer home inspections in Metro Atlanta from $345 ($295 condos). Flag lender safety & repair items early plus WDO clearance.',
+    description: 'An FHA or VA bank appraisal protects the lender, not you. Before the appraiser visits, our two-inspector team walks the roof, crawlspace, electrical, plumbing, and HVAC to catch safety items and costly defects early—so you can negotiate Georgia Repair Amendment credits and avoid last-minute closing delays.',
+    included: [
+      'Two certified inspectors checking roof, structure, attic, crawlspace, electrical, plumbing, and HVAC',
+      'Early flagging of common lender safety items (peeling pre-1978 paint, missing handrails, GFCIs, active leaks)',
+      'Calibrated infrared thermal imaging and 4K aerial roof scans included at no extra cost',
+      'Licensed partner coordination for Official Georgia Termite/WDO clearance letters (Call (678) 480-2110 for Quote)',
+      'Same-day interactive digital report with Digital Repair Request Builder plus $35,000 combined protection'
+    ]
   }
 };
 
@@ -460,6 +540,56 @@ export default async function ServiceHubPage({ params }) {
         a: 'We inspect retail plazas, medical offices, flex warehouses, small multi-family buildings, and light industrial sites across Fulton, DeKalb, Gwinnett, Cobb, and surrounding counties. Call (678) 480-2110 with the square footage, roof type, and tenant count for an accurate quote.'
       },
     ],
+    'condo-townhome-inspection': [
+      {
+        q: 'How much does a condo vs. townhome inspection cost in Metro Atlanta?',
+        a: 'Condos (interior and HOA-managed exterior) start From $295 up to 1,000 sq ft, $335 for 1,001 to 1,500 sq ft, $375 for 1,501 to 2,000 sq ft, and +$45 per 500 sq ft above that. Townhomes follow our Single-Family schedule starting From $345 because we inspect the roof, exterior siding, drainage, and full attic or crawlspace as well.'
+      },
+      {
+        q: 'Why get a condo inspection if the HOA covers the roof and exterior?',
+        a: 'HOA coverage stops at your drywall in most Georgia condo associations. You still pay for HVAC failures, electrical panel hazards, water heater pan leaks, polybutylene supply lines, and concealed moisture from an upstairs unit. Our calibrated infrared thermal scan spots active moisture behind ceilings and walls before closing.'
+      },
+    ],
+    'rental-property-inspection': [
+      {
+        q: 'Can landlords book a rental property inspection in Cobb, DeKalb, Fulton, or Gwinnett counties?',
+        a: 'Yes. We inspect single-family rentals and townhomes starting From $345 and condos starting From $295 across all 20 Metro Atlanta counties. You get a timestamped interactive digital report within 24 hours covering roof, HVAC, plumbing, electrical safety, and moisture checks.'
+      },
+      {
+        q: 'Do you also handle South Fulton rental compliance or short-term rental (STR) inspections?',
+        a: 'Yes. If you operate a South Fulton rental or an Airbnb/VRBO short-term rental in Metro Atlanta, call (678) 480-2110 for a quote on our dedicated compliance and safety checklist inspection.'
+      },
+    ],
+    'investor-due-diligence-inspection': [
+      {
+        q: 'Can I add a repair cost estimate to my investor inspection for rehab budgeting?',
+        a: 'Yes. You can add our Itemized Contractor Repair Cost Estimate for $85 bundled ($125 standalone), priced from regional contractor cost data. You can also preview Metro Atlanta trade ranges right now in our Repair Credit Calculator at /repair-credit-calculator.'
+      },
+      {
+        q: 'What extra fees apply to older fixer-uppers or homes with unfinished crawlspaces?',
+        a: 'Single-family homes start From $345 (scaling by square footage). Add $75 each for an unfinished crawlspace, an unfinished basement, or a vintage home 50+ years old. Sewer scope camera checks, radon testing (From $175 locally), and mold lab testing ($295 bundled) can be scheduled in the same visit.'
+      },
+    ],
+    'luxury-estate-inspection': [
+      {
+        q: 'How is a 5,000+ sq ft luxury estate inspection priced in Metro Atlanta?',
+        a: 'Our transparent square-footage schedule runs $725 for 4,501 to 5,000 sq ft, $810 for 5,001 to 5,500 sq ft, $895 for 5,501 to 6,000 sq ft, and custom quotes from $895 + $0.20/sq ft above 6,000 sq ft. Detached guest houses or pool houses start From $150 (call to confirm scope), and pool and spa checks are quoted at (678) 480-2110.'
+      },
+      {
+        q: 'Does Foresight inspect stucco or EIFS on luxury homes in Atlanta?',
+        a: 'No. We state our scope upfront: Foresight Home Inspections does not perform EIFS, synthetic stucco, hard-coat stucco, or ADA evaluations. If a luxury estate has EIFS or stucco cladding, we recommend pairing our full structural and mechanical inspection with a dedicated stucco moisture specialist.'
+      },
+    ],
+    'fha-va-loan-home-inspection': [
+      {
+        q: 'Does an FHA or VA appraisal replace an independent home inspection in Georgia?',
+        a: 'No. A lender appraisal checks market value and a brief list of minimum property requirements for the bank. It does not crawl the attic, test every breaker, inspect crawlspace joists, or run infrared thermal scans. An independent buyer inspection (From $345 for homes, From $295 for condos) protects your equity and helps you catch items that could delay lender sign-off.'
+      },
+      {
+        q: 'Can Foresight coordinate the Official Georgia Termite/WDO letter required for my VA or FHA loan?',
+        a: 'Yes. Through our licensed pest control partners, we coordinate the Official Georgia Wood Infestation Report (WDO clearance letter) alongside your home inspection so you meet lender closing deadlines. Call (678) 480-2110 for a WDO quote.'
+      },
+    ],
   };
 
   const scenarioFaqs = SCENARIO_FAQS_BY_SERVICE[canonicalService] || [];
@@ -510,7 +640,12 @@ export default async function ServiceHubPage({ params }) {
     'pre-drywall-inspection': `${SITE_URL}/images/christopher-boykin-pre-drywall-new-construction-inspection-atlanta-ga.webp`,
     'commercial-property-inspection': `${SITE_URL}/images/drone-2.webp`,
     'buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`,
-    'home-buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`
+    'home-buyer-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`,
+    'condo-townhome-inspection': `${SITE_URL}/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp`,
+    'rental-property-inspection': `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`,
+    'investor-due-diligence-inspection': `${SITE_URL}/images/crawlspace.webp`,
+    'luxury-estate-inspection': `${SITE_URL}/images/drone-2.webp`,
+    'fha-va-loan-home-inspection': `${SITE_URL}/images/foresight-two-inspector-team-atlanta-ga.webp`
   };
   const serviceFieldPhotos = {
     'radon-testing': { src: '/images/christopher-boykin-radon-testing-atlanta-ga.webp', alt: 'Christopher Boykin placing a 48-hour continuous electronic radon monitor in a Metro Atlanta basement', caption: '48-hour continuous electronic radon monitoring placed on site in Metro Atlanta.' },
@@ -526,6 +661,11 @@ export default async function ServiceHubPage({ params }) {
     'pre-listing-inspection': { src: '/images/crawlspace.webp', alt: 'Two certified Foresight home inspectors checking encapsulated crawlspace joists in Metro Atlanta, GA', caption: 'Two certified inspectors walk your structure and crawlspace before hitting the MLS.' },
     'buyer-inspection': { src: '/images/foresight-two-inspector-team-atlanta-ga.webp', alt: 'Christopher Boykin and Foresight Home Inspections diverse certified two-inspector team in Metro Atlanta, GA', caption: 'Two certified inspectors check structural and mechanical systems together on every home.' },
     'home-buyer-inspection': { src: '/images/foresight-two-inspector-team-atlanta-ga.webp', alt: 'Christopher Boykin and Foresight Home Inspections diverse certified two-inspector team in Metro Atlanta, GA', caption: 'Two certified inspectors check structural and mechanical systems together on every home.' },
+    'condo-townhome-inspection': { src: '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp', alt: 'Christopher Boykin scanning condo ceilings and walls with a calibrated infrared thermal camera in Atlanta, GA', caption: 'Calibrated infrared thermal imaging checks condo ceilings and shared walls for concealed leaks.' },
+    'rental-property-inspection': { src: '/images/two-inspectors-electrical-panel-inspection.webp', alt: 'Two certified Foresight inspectors checking an electrical panel and life-safety systems in a Metro Atlanta rental home', caption: 'Two certified inspectors check electrical panels, HVAC, plumbing, and life-safety items for Metro Atlanta landlords.' },
+    'investor-due-diligence-inspection': { src: '/images/crawlspace.webp', alt: 'Two certified Foresight inspectors checking crawlspace framing and plumbing lines for an Atlanta real estate investor', caption: 'Parallel structural and mechanical evaluation pinpoints high-cost defects before Georgia due diligence closes.' },
+    'luxury-estate-inspection': { src: '/images/drone-2.webp', alt: 'Two certified Foresight home inspectors reviewing 4K aerial roof imagery at a Metro Atlanta luxury estate', caption: 'Two CMI-led inspectors pair 4K aerial roof checks with thermal moisture scans on 4,500 to 6,000+ sq ft estates.' },
+    'fha-va-loan-home-inspection': { src: '/images/foresight-two-inspector-team-atlanta-ga.webp', alt: 'Christopher Boykin and Foresight Home Inspections certified two-inspector team conducting an FHA and VA buyer inspection in Metro Atlanta, GA', caption: 'Independent two-inspector evaluation flags lender safety items and major defects before your FHA or VA appraisal.' },
   };
   const activeFieldPhoto = serviceFieldPhotos[canonicalService] || { src: '/images/christopher-boykin-thermal-imaging-inspection-atlanta-ga.webp', alt: 'Christopher Boykin and a certified inspector scanning a Metro Atlanta home with a calibrated infrared thermal camera', caption: 'Two certified inspectors with calibrated infrared thermal imaging and same-day digital reports.' };
   const primaryProductImage = serviceImages[canonicalService] || `${SITE_URL}/images/two-inspectors-electrical-panel-inspection.webp`;
@@ -615,7 +755,8 @@ export default async function ServiceHubPage({ params }) {
   const isQuoteByPhone = serviceData.price === 'Call for Quote';
   const featuredSlugs = new Set([
     'atlanta', 'alpharetta', 'marietta', 'decatur', 'sandy-springs', 'roswell',
-    'johns-creek', 'smyrna', 'lawrenceville', 'dunwoody', 'kennesaw', 'lithonia'
+    'johns-creek', 'smyrna', 'lawrenceville', 'dunwoody', 'kennesaw', 'lithonia',
+    'peachtree-corners', 'cumming', 'acworth'
   ]);
   const getCitySlug = (city) => city.Slug || city['City Name'].toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const featuredCities = cities.filter((city) => featuredSlugs.has(getCitySlug(city)));

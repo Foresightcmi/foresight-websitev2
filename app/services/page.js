@@ -52,7 +52,7 @@ export default function Services() {
       image: '/images/drone-2.webp',
       imageAlt: 'Two certified Foresight home inspectors reviewing aerial roof imagery at a Metro Atlanta luxury estate',
       slug: 'what-does-home-inspector-look-for-buying-house',
-      serviceSlug: 'buyer-inspection'
+      serviceSlug: 'luxury-estate-inspection'
     },
     {
       title: 'Standard Buyer Inspection',
@@ -925,7 +925,14 @@ export default function Services() {
             <Link href="/services/commercial-property-inspection/duluth" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Duluth Commercial Property Inspection</Link>
             <Link href="/services/commercial-property-inspection/marietta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Marietta Commercial Property Inspection</Link>
             <Link href="/services/commercial-property-inspection/peachtree-corners" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Peachtree Corners Commercial Property Inspection</Link>
+            <Link href="/services/commercial-property-inspection/cumming" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Cumming Commercial Inspection</Link>
             <Link href="/services/commercial-property-inspection/fairburn" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Fairburn Commercial Inspection</Link>
+            <Link href="/services/11-month-warranty-inspection/marietta" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Marietta 11-Month Builder Warranty</Link>
+            <Link href="/services/condo-townhome-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Condo &amp; Townhome Inspection (From $295)</Link>
+            <Link href="/services/rental-property-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Rental Property &amp; Landlord Inspection (From $345)</Link>
+            <Link href="/services/investor-due-diligence-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Investor &amp; Cash Buyer Inspection (From $345)</Link>
+            <Link href="/services/luxury-estate-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>Luxury &amp; 5,000+ Sq Ft Estate Inspection (From $725)</Link>
+            <Link href="/services/fha-va-loan-home-inspection" style={{ color: 'var(--color-red)', fontWeight: 600 }}>FHA &amp; VA Loan Home Inspection (From $345)</Link>
           </div>
         </div>
       </section>

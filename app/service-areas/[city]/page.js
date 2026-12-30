@@ -638,7 +638,7 @@ export default async function CityPage({ params }) {
             {[
               { serviceSlug: 'buyer-inspection', label: `Buyer Inspection — ${cityName} (From $345)` },
               { serviceSlug: 'pre-listing-inspection', label: `Pre-Listing — ${cityName} (From $345)` },
-              { serviceSlug: '11-month-warranty-inspection', label: `11-Month Warranty — ${cityName}` },
+              { serviceSlug: '11-month-warranty-inspection', label: `11-Month Builder Warranty — ${cityName}` },
               { serviceSlug: 'pre-drywall-inspection', label: `Pre-Drywall — ${cityName} (From $275)` },
               { serviceSlug: 'new-construction-inspection', label: `New Construction — ${cityName} (From $345)` },
               { serviceSlug: 'radon-testing', label: `Radon Testing — ${cityName}` },
@@ -646,7 +646,7 @@ export default async function CityPage({ params }) {
               { serviceSlug: 'termite-inspection', label: `Termite & WDO — ${cityName}` },
               { serviceSlug: 'mold-testing', label: `Mold & Air Quality — ${cityName}` },
               { serviceSlug: 'pool-inspection', label: `Pool & Spa — ${cityName}` },
-              { serviceSlug: 'commercial-property-inspection', label: `Commercial PCA — ${cityName}` },
+              { serviceSlug: 'commercial-property-inspection', label: `Commercial Inspection — ${cityName}` },
             ].map((svc) => {
               const href = shouldIndexServiceCity(svc.serviceSlug, slug)
                 ? `/services/${svc.serviceSlug}/${slug}`
