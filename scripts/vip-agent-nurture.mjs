@@ -98,9 +98,11 @@ function topCitiesLabel(agent = {}, limit = 3) {
   return Array.isArray(agent.cities) ? agent.cities.slice(0, limit).join('; ') : '';
 }
 
+export const ROLE_INBOX_RX = /^(info|sales|admin|office|team|hello|contact|support|listings|leads|marketing|closings|noreply|no-reply)@/i;
+
 export function writeVipCallListCsv(agents = [], outPath = VIP_CALL_LIST_CSV) {
   const rows = (Array.isArray(agents) ? agents : [])
-    .filter((a) => a && a.vipTier === 'PLATINUM' && !a.builderSideFlag && !isDomainExcluded(a.email))
+    .filter((a) => a && a.vipTier === 'PLATINUM' && !a.builderSideFlag && !isDomainExcluded(a.email) && !ROLE_INBOX_RX.test(String(a.email || '')))
     .sort((a, b) => {
       if ((b.dealsCount || 0) !== (a.dealsCount || 0)) return (b.dealsCount || 0) - (a.dealsCount || 0);
       const ra = a.closestRing ?? 99;
@@ -156,6 +158,7 @@ export function selectEligibleVipAgents({
     const email = String(agent.email || '').trim().toLowerCase();
     if (!email || !email.includes('@')) continue;
     if (isDomainExcluded(email)) continue;
+    if (ROLE_INBOX_RX.test(email)) continue;
     if (isHighBounceRisk(email, { source: 'vip' })) continue;
     if (suppressedSet.has(email)) continue;
     if (isSequenceStopped(email, {
@@ -277,11 +280,11 @@ export function buildVipTouchEmail(agent = {}, touch = 1) {
   }
 
   const subject = `New-build inspection support for your active buyers (${dealsCount} recent closings)`;
-  const forwardNote = `"Quick reminder as you approach your one-year builder warranty deadline. Foresight Home Inspections (two Certified Master Inspectors, 4.8-star Google rating from 53 reviews) offers an 11-Month Builder Warranty Inspection From $345 with calibrated infrared thermal imaging and $35,000 combined protection. You can pick a morning slot here: ${warrantyChecklistUrl}"`;
+  const forwardNote = `"Quick reminder as you approach your one-year builder warranty deadline. Foresight Home Inspections (two Certified Master Inspectors, 4.8-star Google rating from 54 reviews) offers an 11-Month Builder Warranty Inspection From $345 with calibrated infrared thermal imaging and $35,000 combined protection. You can pick a morning slot here: ${warrantyChecklistUrl}"`;
   const lines = [
     `${greeting},`,
-    `I saw you handle strong new-construction volume across Metro Atlanta (${citySummary}).`,
-    `I run Foresight Home Inspections out of Lithonia with my partner as a two-inspector CMI team. We keep morning and 24-hour turnaround slots open for repeat new-build agents: Pre-Drywall From $275, Final New Construction From $345, and 11-Month Builder Warranty From $345. Every full inspection carries $35,000 combined protection and our 4.8-star Google rating (53 reviews).`,
+    `Tight new-build walkthroughs and 11-month builder warranty deadlines pile up fast when you're juggling multiple closings (${citySummary}).`,
+    `We hold morning and 24-hour turnaround slots for repeat buyer's agents with two certified inspectors on every property: Pre-Drywall From $275, Final New Construction From $345, and 11-Month Builder Warranty From $345. Every full inspection includes calibrated infrared thermal scans, $35,000 combined protection, and our 4.8-star Google rating (54 reviews).`,
     `Feel free to forward this short note to any past buyer nearing month 11:`,
     forwardNote,
     `Whenever your next buyer hits framing or final walkthrough, you can book online here: ${quoteUrl}`,

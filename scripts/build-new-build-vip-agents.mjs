@@ -32,6 +32,12 @@ export const BUILDER_EXCLUSIONS = [
   'dwhomes',
   'metrobrokers',
   'peachtreetc',
+  'lakearrowheadga.com',
+  'jwcsales.com',
+  'jwcollection',
+  'discoverartisan.com',
+  'directresidentialrealty.com',
+  'directresidential',
 ];
 
 export const BUILDER_SIDE_OFFICE_PATTERNS = [
