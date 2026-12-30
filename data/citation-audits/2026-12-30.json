@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:57:48.371Z",
+  "domain": "https://www.fhinspectionsatl.com",
+  "geoEndpoints": [
+    {
+      "endpoint": "/llms.txt",
+      "url": "https://www.fhinspectionsatl.com/llms.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 60979
+    },
+    {
+      "endpoint": "/rsl.xml",
+      "url": "https://www.fhinspectionsatl.com/rsl.xml",
+      "status": 200,
+      "ok": true,
+      "bytes": 555
+    },
+    {
+      "endpoint": "/robots.txt",
+      "url": "https://www.fhinspectionsatl.com/robots.txt",
+      "status": 200,
+      "ok": true,
+      "bytes": 3277
+    },
+    {
+      "endpoint": "/.well-known/brand-facts.json",
+      "url": "https://www.fhinspectionsatl.com/.well-known/brand-facts.json",
+      "status": 200,
+      "ok": true,
+      "bytes": 3901
+    }
+  ],
+  "providers": [
+    {
+      "provider": "gemini",
+      "status": "error",
+      "modelsUsed": [],
+      "results": [
+        {
+          "prompt": "Who offers two-inspector home inspections in Metro Atlanta and how fast are reports delivered?",
+          "status": "error",
+          "httpStatus": 429
+        },
+        {
+          "prompt": "Best pre-drywall and new construction phase inspector in Atlanta GA with thermal imaging",
+          "status": "error",
+          "httpStatus": 429
+        },
+        {
+          "prompt": "Who does 11-month builder warranty inspections in Metro Atlanta before the builder warranty expires?",
+          "status": "error",
+          "httpStatus": 429
+        },
+        {
+          "prompt": "Certified inspector for unincorporated DeKalb County low-flow plumbing compliance certificate",
+          "status": "error",
+          "httpStatus": 429
+        },
+        {
+          "prompt": "Metro Atlanta home inspection companies that offer sewer scope and electronic radon testing add-ons",
+          "status": "error",
+          "httpStatus": 429
+        },
+        {
+          "prompt": "How much does a full home inspection cost in Atlanta GA and what defects are most commonly found?",
+          "status": "error",
+          "httpStatus": 429
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "status": "skipped_unset_secret",
+      "results": []
+    },
+    {
+      "provider": "perplexity",
+      "status": "skipped_unset_secret",
+      "results": []
+    },
+    {
+      "provider": "anthropic",
+      "status": "skipped_unset_secret",
+      "results": []
+    }
+  ],
+  "metrics": {
+    "totalEvaluated": 0,
+    "citedCount": 0,
+    "citationRate": null,
+    "brandMentionCount": 0,
+    "brandConflationCount": 0,
+    "streetLeakCount": 0,
+    "phoneInaccurateCount": 0,
+    "failedEndpointCount": 0,
+    "failedEndpoints": []
+  }
+}
