@@ -14,7 +14,6 @@ const VIDEO_STUDIO_DIR = path.join(SCRATCH_ROOT, 'omni-video-publisher');
 const AGENCY_DIR = path.join(SCRATCH_ROOT, 'foresight-promotion-agency');
 const CINEMA_DIR = path.join(SCRATCH_ROOT, 'flow-cinema-studio');
 const INSPECTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-inspector-apk');
-const REALTOR_APK_DIR = path.join(SCRATCH_ROOT, 'foresight-realtor-copilot-apk');
 
 const TARGET_FILES = [
   { project: 'foresight-website (AI Concierge Brain)', file: path.join(WEBSITE_ROOT, 'lib', 'chris-brain-prompt.js') },
@@ -43,7 +42,7 @@ const TARGET_FILES = [
   { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'venture_registry.py') },
   { project: 'flow-cinema-studio (Foresight)', file: path.join(CINEMA_DIR, 'flow_studio', 'cinema_v3_cards.py') },
   { project: 'foresight-inspector-apk', file: path.join(INSPECTOR_APK_DIR, 'src', 'services', 'gemini.ts') },
-  { project: 'foresight-realtor-copilot-apk', file: path.join(REALTOR_APK_DIR, 'AGENTS.md') }
+  { project: 'foresight-promotion-agency (Social Reply Copilot)', file: path.join(AGENCY_DIR, 'src', 'staff', 'social-reply-copilot.mjs') }
 ];
 
 const STRIKING_SOCIAL_POSTS = [
@@ -211,7 +210,10 @@ export function auditAndSyncEcosystemHarmony() {
     if (/Re-?Inspection[^0-9\n]{0,30}\$200|\$200[^a-zA-Z0-9\n]{0,20}Re-?Inspection/i.test(content)) {
       fileIssues.push('Stale $200 Re-Inspection price detected (must be $150)');
     }
-    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(content) && !t.file.endsWith('GEMINI.md') && !t.file.endsWith('AGENTS.md')) {
+    const contentForBannedCheck = t.file.endsWith('social-reply-copilot.mjs')
+      ? content.replace(/^const BANNED_TOKEN_RX =.*$/m, '')
+      : content;
+    if (/\b(F404|F201|RSMeans|HomeGauge)\b/.test(contentForBannedCheck) && !t.file.endsWith('GEMINI.md') && !t.file.endsWith('AGENTS.md')) {
       fileIssues.push('Banned legal/trademark term detected (F404/F201/RSMeans/HomeGauge)');
     }
     if (t.file.endsWith('lightweight_realtor_templates.js') && content.includes('cpi_logo.png') && !content.includes('height="78" width="78" style="display:inline-block;height:78px;width:78px;border:0;vertical-align:middle;"')) {
