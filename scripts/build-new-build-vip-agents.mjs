@@ -38,6 +38,7 @@ export const BUILDER_EXCLUSIONS = [
   'discoverartisan.com',
   'directresidentialrealty.com',
   'directresidential',
+  'thechathamcompany.com',
 ];
 
 export const BUILDER_SIDE_OFFICE_PATTERNS = [
