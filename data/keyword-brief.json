@@ -1,17 +1,17 @@
 {
-  "targetKeyword": "rental property inspection company in cobb county, ga",
+  "targetKeyword": "pre drywall inspection cost",
   "relatedKeywords": [
-    "rental condition check inspections in canton, ga",
-    "property inspections peachtree corners, ga",
-    "commercial inspections douglasville, ga",
-    "termite inspection near me",
-    "hvac inspection near me"
+    "home inspection services gwinnett county",
+    "radon testing alpharetta, ga",
+    "roof inspection near me",
+    "what is a radon test for home inspection",
+    "what do home inspections cost"
   ],
-  "score": 42,
+  "score": 40,
   "priorityInternalLinkTargets": [
     {
       "url": "/quote",
-      "conversionRatePct": 50,
+      "conversionRatePct": 41.03,
       "gscClicks": 0
     },
     {
@@ -30,34 +30,26 @@
       "gscClicks": 1
     },
     {
-      "url": "/service-areas/dekalb-county-compliance",
-      "conversionRatePct": 33.33,
-      "gscClicks": 0
+      "url": "/services/buyer-inspection/mcdonough",
+      "conversionRatePct": 66.67,
+      "gscClicks": 1
     }
   ],
   "allOpportunities": [
     {
-      "keyword": "rental property inspection company in cobb county, ga",
-      "score": 42
-    },
-    {
-      "keyword": "rental condition check inspections in canton, ga",
-      "score": 42
-    },
-    {
-      "keyword": "property inspections peachtree corners, ga",
+      "keyword": "pre drywall inspection cost",
       "score": 40
     },
     {
-      "keyword": "commercial inspections douglasville, ga",
-      "score": 40
+      "keyword": "home inspection services gwinnett county",
+      "score": 37
     },
     {
-      "keyword": "termite inspection near me",
-      "score": 34
+      "keyword": "radon testing alpharetta, ga",
+      "score": 36
     },
     {
-      "keyword": "hvac inspection near me",
+      "keyword": "roof inspection near me",
       "score": 33
     },
     {
@@ -65,15 +57,15 @@
       "score": 33
     },
     {
-      "keyword": "when to do home inspection on new construction",
-      "score": 33
-    },
-    {
       "keyword": "what do home inspections cost",
       "score": 33
     },
     {
-      "keyword": "commercial inspections gwinnett county",
+      "keyword": "indoor air quality solutions canton ga",
+      "score": 32
+    },
+    {
+      "keyword": "indoor air quality services canton ga",
       "score": 32
     },
     {
@@ -85,8 +77,16 @@
       "score": 32
     },
     {
-      "keyword": "when does a home.inspection need.to be done",
+      "keyword": "is it worth becoming a home inspector",
       "score": 32
+    },
+    {
+      "keyword": "is it worth being a home inspector",
+      "score": 32
+    },
+    {
+      "keyword": "is infrared home inspection worth it",
+      "score": 31
     },
     {
       "keyword": "eifs stucco evaluations",
@@ -97,7 +97,15 @@
       "score": 30
     },
     {
-      "keyword": "pool inspections for home buyers",
+      "keyword": "can you fail a home inspection",
+      "score": 30
+    },
+    {
+      "keyword": "plumbing inspection near me",
+      "score": 28
+    },
+    {
+      "keyword": "new construction inspection cost",
       "score": 27
     },
     {
@@ -105,18 +113,10 @@
       "score": 27
     },
     {
-      "keyword": "when should home inspection be done",
-      "score": 27
-    },
-    {
-      "keyword": "when should you waive a home inspection",
-      "score": 27
-    },
-    {
-      "keyword": "when should i schedule a home inspection",
+      "keyword": "what constitutes a failed home inspection",
       "score": 27
     }
   ],
-  "discoveredAt": "2026-12-23T19:44:45.324Z",
+  "discoveredAt": "2026-12-30T20:29:42.359Z",
   "source": "seo-governor+google-suggest"
 }
