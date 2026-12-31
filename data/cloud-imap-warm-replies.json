@@ -78,9 +78,16 @@
     "gerdony@gmail.com|Re: Home Inspection: 4333 Dunwoody Park from FORESIGHT HOME",
     "noreply@notices.perplexity.ai|=?utf-8?B?V2UncmUgdXBkYXRpbmcgb3VyIFRlcm1zIG9mIFNlcnZpY2U=?=",
     "thienan@anfluencemarketing.com|=?UTF-8?B?UmU6IPCfmqggW05FVyBMRUFEXSBBbiBOZ3V5ZW4gLSBMaXRob25pYQ==?=",
-    "arben@elitemga.com|Re: FORESIGHT HOME INSPECTIONS, LLC (GA) Form: Certificate of"
+    "arben@elitemga.com|Re: FORESIGHT HOME INSPECTIONS, LLC (GA) Form: Certificate of",
+    "friends@facebookmail.com|You're now friends with Karen Hatcher! See her photos, posts and"
   ],
   "recentReplies": [
+    {
+      "email": "friends@facebookmail.com",
+      "subject": "You're now friends with Karen Hatcher! See her photos, posts and",
+      "snippet": "! See her photos, posts and more. From: \"Karen on Facebook\" <friends@facebookmail.com> Message-ID: <5c847175-b02d-42a7-a1be-a0f59b391c38@facebookmail.com> ) A4 OK Success",
+      "detectedAt": "2026-12-31T20:33:37.151Z"
+    },
     {
       "email": "arben@elitemga.com",
       "subject": "Re: FORESIGHT HOME INSPECTIONS, LLC (GA) Form: Certificate of",
@@ -374,12 +381,6 @@
       "subject": "RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
       "snippet": "Homestretch Inspection Opportunity: 4153 Potomac Walk Court, Loganville GA Message-ID: <FT1PR09MB135455D0B057F199AD4C94586F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
       "detectedAt": "2026-12-02T11:50:59.018Z"
-    },
-    {
-      "email": "brandy.wozniak@gwinnettcounty.com",
-      "subject": "=?utf-8?B?UkU6IEhvbWVvd25lciBSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?=",
-      "snippet": "BSZWhhYmlsaXRhdGlvbiBQcm9ncmFtIOKAkyBJbnNw?= =?utf-8?Q?ection_Opportunity?= Message-ID: <FT1PR09MB135451E5E057C4B1324767CF7F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
-      "detectedAt": "2026-12-02T11:50:58.859Z"
     }
   ]
 }
