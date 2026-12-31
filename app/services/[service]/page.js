@@ -237,7 +237,7 @@ const SERVICE_MAP = {
     icon: '10',
     headline: 'Commercial Real Estate Due Diligence Inspection Services in Metro Atlanta',
     metaTitle: 'Commercial Real Estate Due Diligence Inspection | Atlanta',
-    metaDescription: 'Commercial real estate due diligence inspection services & PCA in Metro Atlanta. 2 CMI-led inspectors, roof thermal scans & reserve tables. (678) 480-2110.',
+    metaDescription: 'Commercial real estate due diligence inspection services & PCA in Metro Atlanta. 2 CMI-led inspectors, thermal roof scans, 24-48 hr report.',
     description: 'Buying a commercial building carries serious capital repair risk if a roof or HVAC unit is near the end of its life. We conduct Property Condition Assessments (PCA) following national commercial building assessment standards. Our team checks flat roofs, 3-phase electrical gear, rooftop HVAC units, plumbing, and exterior drainage. Note: we do not perform ADA assessments.',
     included: [
       'Commercial Property Condition Assessment (PCA) & Baseline Report',

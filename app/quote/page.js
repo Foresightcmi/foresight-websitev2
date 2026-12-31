@@ -2,13 +2,13 @@ import QuoteClient from './QuoteClient';
 
 export const metadata = {
   title: {
-    absolute: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
+    absolute: 'Atlanta Home Inspection Quote Calculator | From $345',
   },
   description: 'Get a free home inspection quote in 30 seconds with our Atlanta cost calculator. Flat rates from $345 ($295 condos), 2 inspectors, thermal & aerial scans.',
   keywords: ['home inspection quote', 'free home inspection quote', 'home inspection cost calculator', 'free home inspection estimate', 'home inspection repair cost estimate georgia', 'Atlanta home inspector cost'],
   alternates: { canonical: 'https://www.fhinspectionsatl.com/quote' },
   openGraph: {
-    title: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
+    title: 'Atlanta Home Inspection Quote Calculator | From $345',
     description: 'See your exact home inspection cost in 30 seconds. Two certified inspectors on every home from $345.',
     url: 'https://www.fhinspectionsatl.com/quote',
     type: 'website',
@@ -16,7 +16,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Home Inspection Quote & Cost Calculator | Atlanta From $345',
+    title: 'Atlanta Home Inspection Quote Calculator | From $345',
     description: 'Get a free home inspection quote in 30 seconds with our Atlanta cost calculator. Flat rates from $345 ($295 condos), 2 inspectors, thermal & aerial scans.',
     images: ['https://www.fhinspectionsatl.com/opengraph-image'],
   },
@@ -29,7 +29,7 @@ const webAppSchema = {
       "@type": "WebPage",
       "@id": "https://www.fhinspectionsatl.com/quote#webpage",
       "url": "https://www.fhinspectionsatl.com/quote",
-      "name": "Home Inspection Quote & Cost Calculator | Atlanta From $345",
+      "name": "Atlanta Home Inspection Quote Calculator | From $345",
       "description": "Official Metro Atlanta home inspection square-footage fee schedule and instant pricing calculator.",
       "dateModified": "2026-12-29",
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["#aeo-direct-answer"] },

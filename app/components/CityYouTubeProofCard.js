@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { findMatchingCityVideo, buildVideoObjectSchema } from '../../lib/youtubeCityMatch';
+import { findMatchingCityVideo } from '../../lib/youtubeCityMatch';
+import YouTubeFacade from './YouTubeFacade';
 
 function loadYouTubeEmbeds() {
   try {
@@ -17,8 +18,6 @@ export default function CityYouTubeProofCard({ citySlug, serviceSlug, cityName }
   const video = findMatchingCityVideo({ embedsData, citySlug, serviceSlug });
   if (!video) return null;
 
-  const videoSchema = buildVideoObjectSchema(video, cityName);
-  const embedSrc = `https://www.youtube-nocookie.com/embed/${video.videoId}?rel=0`;
   const watchUrl = `https://www.youtube.com/watch?v=${video.videoId}`;
 
   return (
@@ -30,12 +29,6 @@ export default function CityYouTubeProofCard({ citySlug, serviceSlug, cityName }
         borderTop: '1px solid #E2E8F0',
       }}
     >
-      {videoSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema).replace(/</g, '\\u003c') }}
-        />
-      )}
       <div className="container" style={{ maxWidth: '900px' }}>
         <div
           style={{
@@ -75,21 +68,7 @@ export default function CityYouTubeProofCard({ citySlug, serviceSlug, cityName }
               border: '1px solid #CBD5E1',
             }}
           >
-            <iframe
-              title={video.title}
-              src={embedSrc}
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              referrerPolicy="strict-origin-when-cross-origin"
-              style={{
-                position: 'absolute',
-                inset: 0,
-                width: '100%',
-                height: '100%',
-                border: 0,
-              }}
-            />
+            <YouTubeFacade videoId={video.videoId} title={video.title} />
           </div>
         </div>
       </div>

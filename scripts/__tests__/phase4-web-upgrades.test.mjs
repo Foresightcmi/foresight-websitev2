@@ -300,8 +300,14 @@ test('CityYouTubeProofCard matching returns null on empty fixture, validates liv
 
   const cardSrc = fs.readFileSync(path.join(WEB_ROOT, 'app', 'components', 'CityYouTubeProofCard.js'), 'utf8');
   assert.ok(!cardSrc.includes('next/script'));
-  assert.ok(cardSrc.includes('loading="lazy"'));
+  assert.ok(!cardSrc.includes('application/ld+json'));
+  assert.ok(!cardSrc.includes('<iframe'));
+  assert.ok(cardSrc.includes('YouTubeFacade'));
   assert.ok(cardSrc.includes('aspectRatio'));
+
+  const facadeSrc = fs.readFileSync(path.join(WEB_ROOT, 'app', 'components', 'YouTubeFacade.js'), 'utf8');
+  assert.ok(facadeSrc.includes("'use client'"));
+  assert.ok(facadeSrc.includes('loading="lazy"'));
 
   const pageSrc = fs.readFileSync(path.join(WEB_ROOT, 'app', 'services', '[service]', '[city]', 'page.js'), 'utf8');
   assert.ok(pageSrc.includes('<CityYouTubeProofCard'));
