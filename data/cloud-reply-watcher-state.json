@@ -229,9 +229,24 @@
     "<010101a2ca574bfc-954e8acc-f4fb-4099-8ab4-96c22da83cef-000000@us-west-2.amazonses.com>",
     "<010101a2ca5b7ccb-f4dde735-0b5a-4ec9-9f24-22f0894ede59-000000@us-west-2.amazonses.com>",
     "<812491576.28481.1798691459870@dashboard-74d77cd749-lbgsj>",
-    "<1791288354.471711798691507540.JavaMail.appuser@classic-web-76647bd68-9jxcc>"
+    "<1791288354.471711798691507540.JavaMail.appuser@classic-web-76647bd68-9jxcc>",
+    "<2bb5adc5-61bd-6e22-5fce-060865536fe6@foresightcmi.com>",
+    "<VpnHzcgJRuOw0jY_OjSJjw@geopod-ismtpd-74>",
+    "<50fbXZU_cpH_EdLSdu5x4g@notifications.google.com>",
+    "<V27nzppxYBsVP0cptfRTMg@notifications.google.com>",
+    "<31b3319947736725ea10495daf10abc877c35b56-20376977-337030291@google.com>",
+    "<010001a2cc65b228-5198851b-feb1-4518-b680-3ac2e7f7cf39-000000@email.amazonses.com>",
+    "<AiJQTa-PQZanew7QMXJHUw@geopod-ismtpd-114>",
+    "<CYhbPir0Q0GgzGtettuAnw@geopod-ismtpd-39>",
+    "<D2BLEQOBR-uwb6wjCRGYXQ@geopod-ismtpd-0>",
+    "<5c847175-b02d-42a7-a1be-a0f59b391c38@facebookmail.com>",
+    "<ff60ef739bc675a5aadd81292c97a7b8@frontapp.com>",
+    "<012f53d5-3415-3582-939a-905ee7d4ea77@digital.costco.com>",
+    "<843609038.477921798735447359.JavaMail.appuser@classic-web-76647bd68-9jxcc>",
+    "<NMFFDA72bbd4dd-a6f9-4d8f-acfe-0b41596be4d50094D161lnkd_mid_prod3@em.linkedin.com>",
+    "<ilrG_FXpSXGEgi6WKSF1VQ@geopod-ismtpd-7>"
   ],
-  "lastRunUtc": "2026-12-31T07:21:18.807Z",
+  "lastRunUtc": "2026-12-31T19:41:04.274Z",
   "totalWarmAlerts": 0,
-  "totalOptOuts": 14
+  "totalOptOuts": 15
 }
