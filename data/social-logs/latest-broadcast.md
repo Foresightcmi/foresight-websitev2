@@ -1,8 +1,8 @@
-# 📣 Active Multi-Channel Broadcast: Post #31
-**Title:** New Construction Findings (n=104): Why Brand-New Homes Still Need Inspection  
-**Topic:** New Construction Research (n=104)  
-**Generated At:** 2026-12-30T22:20:03.746Z  
-**Target Booking Link:** [https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings](https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings)  
+# 📣 Active Multi-Channel Broadcast: Post #32
+**Title:** Home Age Progression in Metro Atlanta: 7.3 vs. 16.5 Summary Items  
+**Topic:** Original Field Research (Age Trend)  
+**Generated At:** 2026-12-31T22:03:19.224Z  
+**Target Booking Link:** [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)  
 **High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg](https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg)  
 **Webhook Status:** `skipped`
 
@@ -12,11 +12,11 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-In our archive of 104 new construction inspections, 100% had at least one summary item and 83.7% had 5 or more (median 7). Phase 1 Pre-Drywall starts From $275, Final New Construction From $345, and 11-Month Builder Warranty From $345. Two certified inspectors on every full home.
+Average summary-flagged items jump from 7.3 on brand-new Atlanta homes to 16.5 on homes 26–50 years old (n=567 completed inspections, 2022–2026). Know what to expect before due diligence ends. Call (678) 480-2110 or read the full age breakdown.
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
-**Link:** https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings  
+**Link:** https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026  
 **Photo:** Attach `https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg`
 
 ---
@@ -25,15 +25,13 @@ In our archive of 104 new construction inspections, 100% had at least one summar
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-100% of 104 brand-new Metro Atlanta homes we inspected still had at least one summary-flagged item.
+Average inspection items jump from 7.3 on new builds to 16.5 on homes 26–50 years old.
 
-Municipal code inspectors check minimum permitting rules. They do not write a buyer punch list.
+That comes straight from 567 completed Metro Atlanta inspections.
 
-In our new construction sample (n=104): median 7 summary items, 83.7% had 5+ items, 51.9% flagged electrical, 42.3% flagged roofing.
+Older homes are often great purchases. Buyers just handle due diligence better when they budget for roof, wiring, and plumbing age before day one of negotiations.
 
-Phase 1 Pre-Drywall starts From $275. Final New Construction starts From $345.
-
-Read the full report: https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings
+Full age table: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
 ```
 
 ---
@@ -42,16 +40,14 @@ Read the full report: https://www.fhinspectionsatl.com/research/atlanta-new-cons
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-100% of 104 brand-new Metro Atlanta homes we inspected still had at least one summary-flagged item.
+Average inspection items jump from 7.3 on new builds to 16.5 on homes 26–50 years old.
 
-Municipal code inspectors check minimum permitting rules. They do not write a buyer punch list.
+That comes straight from 567 completed Metro Atlanta inspections.
 
-In our new construction sample (n=104): median 7 summary items, 83.7% had 5+ items, 51.9% flagged electrical, 42.3% flagged roofing.
+Older homes are often great purchases. Buyers just handle due diligence better when they budget for roof, wiring, and plumbing age before day one of negotiations.
 
-Phase 1 Pre-Drywall starts From $275. Final New Construction starts From $345.
-
-Read the full report: https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings
+Full age table: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
 ```
 
 ---
-*Next post in rotation:* **Post #32: "Home Age Progression in Metro Atlanta: 7.3 vs. 16.5 Summary Items"**
+*Next post in rotation:* **Post #33: "Safety Terms Flagged Most Often in 567 Atlanta Inspections"**

@@ -550,5 +550,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings"
+  },
+  {
+    "postId": 32,
+    "title": "Home Age Progression in Metro Atlanta: 7.3 vs. 16.5 Summary Items",
+    "publishedAt": "2026-12-31T22:03:19.224Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026"
   }
 ]
