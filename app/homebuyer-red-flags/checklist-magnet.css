@@ -1,0 +1,310 @@
+.fhi-magnet-section {
+  margin-block-start: 3rem;
+  scroll-margin-block-start: 5rem;
+}
+
+.fhi-magnet-card {
+  --magnet-bg: #ffffff;
+  --magnet-ink: #0f172a;
+  --magnet-muted: #475569;
+  --magnet-border: #cbd5e1;
+  --magnet-input-border: #64748b;
+  --magnet-accent: #1d4ed8;
+  --magnet-accent-hover: #1e40af;
+  --magnet-gold: #d4af37;
+  --magnet-danger: #b91c1c;
+  --magnet-danger-bg: #fef2f2;
+  --magnet-ok: #166534;
+  --magnet-ok-bg: #f0fdf4;
+  background: var(--magnet-bg);
+  color: var(--magnet-ink);
+  border: 2px solid var(--magnet-border);
+  border-block-start: 5px solid var(--magnet-gold);
+  border-radius: 14px;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+
+.fhi-magnet-kicker {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #eab308;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  margin-block-end: 0.75rem;
+}
+
+.fhi-magnet-title {
+  font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+  line-height: 1.25;
+  color: var(--magnet-ink);
+  margin: 0 0 0.5rem;
+}
+
+.fhi-magnet-lead {
+  color: var(--magnet-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+  max-width: 68ch;
+}
+
+.fhi-magnet-form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.fhi-magnet-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.fhi-magnet-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.fhi-magnet-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--magnet-ink);
+  display: inline-block;
+  padding-block: 4px;
+  margin-block: -4px;
+}
+
+.fhi-magnet-hint {
+  font-size: 0.85rem;
+  color: var(--magnet-muted);
+}
+
+.fhi-magnet-input {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.4;
+  min-height: 48px;
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid var(--magnet-input-border);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--magnet-ink);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.fhi-magnet-input:user-invalid,
+.fhi-magnet-input[aria-invalid="true"] {
+  border-color: var(--magnet-danger);
+  background: var(--magnet-danger-bg);
+}
+
+.fhi-magnet-input:focus-visible,
+.fhi-magnet-submit:focus-visible,
+.fhi-magnet-radio-label:has(input:focus-visible),
+.fhi-magnet-print-btn:focus-visible {
+  outline: 3px solid var(--magnet-accent);
+  outline-offset: 2px;
+}
+
+.fhi-magnet-error {
+  color: var(--magnet-danger);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.fhi-magnet-fieldset {
+  border: 1px solid var(--magnet-border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem 1rem;
+  margin: 0;
+}
+
+.fhi-magnet-legend {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--magnet-ink);
+  padding-inline: 0.35rem;
+}
+
+.fhi-magnet-radios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.6rem;
+  margin-block-start: 0.5rem;
+}
+
+.fhi-magnet-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 48px;
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid var(--magnet-border);
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--magnet-ink);
+  background: #f8fafc;
+}
+
+.fhi-magnet-radio-label:has(:checked) {
+  border-color: var(--magnet-accent);
+  background: #eff6ff;
+}
+
+.fhi-magnet-radio-label input[type="radio"] {
+  accent-color: var(--magnet-accent);
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.fhi-magnet-honeypot {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+.fhi-magnet-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.fhi-magnet-submit {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  font-weight: 800;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--magnet-accent);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.fhi-magnet-submit:hover:not(:disabled) {
+  background: var(--magnet-accent-hover);
+}
+
+.fhi-magnet-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.fhi-magnet-note {
+  font-size: 0.86rem;
+  color: var(--magnet-muted);
+  margin: 0;
+}
+
+.fhi-magnet-status {
+  margin-block-start: 0.5rem;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.fhi-magnet-status--error {
+  background: var(--magnet-danger-bg);
+  color: var(--magnet-danger);
+  border: 1px solid #fecaca;
+}
+
+.fhi-magnet-status--ok {
+  background: var(--magnet-ok-bg);
+  color: var(--magnet-ok);
+  border: 1px solid #bbf7d0;
+}
+
+.fhi-checklist-unlocked {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.fhi-checklist-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.fhi-checklist-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.75rem 0.95rem;
+  background: #f8fafc;
+  border: 1px solid var(--magnet-border);
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.fhi-checklist-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #fde047;
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-block-start: 0.1rem;
+}
+
+.fhi-magnet-print-btn {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  min-height: 48px;
+  padding: 0.65rem 1.25rem;
+  border: 1.5px solid #0f172a;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.fhi-magnet-print-btn:hover {
+  background: #f1f5f9;
+}
+
+@media (pointer: coarse) {
+  .fhi-magnet-input,
+  .fhi-magnet-radio-label,
+  .fhi-magnet-submit,
+  .fhi-magnet-print-btn {
+    min-height: 52px;
+  }
+}
+
+@media print {
+  .fhi-magnet-section .fhi-magnet-actions,
+  .fhi-magnet-section .fhi-magnet-note {
+    display: none;
+  }
+}

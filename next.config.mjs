@@ -414,6 +414,12 @@ const nextConfig = {
         destination: '/contact',
         permanent: true,
       },
+      // Short social capture link -> owned-list checklist magnet (zero duplicate-page bloat)
+      {
+        source: '/checklist',
+        destination: '/homebuyer-red-flags#free-checklist',
+        permanent: true,
+      },
       {
         source: '/concierge',
         destination: '/contact',

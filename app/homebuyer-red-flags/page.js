@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import SymptomTranslatorClient from './SymptomTranslatorClient';
+import ChecklistMagnetClient from './ChecklistMagnetClient';
 
 const SITE_URL = 'https://www.fhinspectionsatl.com';
 const PAGE_URL = `${SITE_URL}/homebuyer-red-flags`;
@@ -193,6 +194,9 @@ export default function HomebuyerRedFlagsPage() {
               <Link href="/quote" className="btn btn-outline-light" style={{ padding: '0.9rem 1.75rem' }}>
                 Get Instant Quote (From $345)
               </Link>
+              <a href="#free-checklist" className="btn btn-outline-light" style={{ padding: '0.9rem 1.35rem', color: '#FDE047', borderColor: 'rgba(212, 175, 55, 0.45)' }}>
+                Free Red-Flag Checklist
+              </a>
               <Link href="/" className="btn btn-outline-light" style={{ padding: '0.9rem 1.35rem', color: '#FDE047', borderColor: 'rgba(212, 175, 55, 0.45)' }}>
                 &larr; Home Hub
               </Link>
@@ -233,6 +237,10 @@ export default function HomebuyerRedFlagsPage() {
 
           <SymptomTranslatorClient />
 
+          <section id="free-checklist" className="fhi-magnet-section" aria-labelledby="free-checklist-heading">
+            <ChecklistMagnetClient />
+          </section>
+
           <div
             style={{
               marginTop: '3.5rem',
@@ -268,7 +276,7 @@ export default function HomebuyerRedFlagsPage() {
               <div style={{ background: 'rgba(255,255,255,0.05)', padding: '1.25rem', borderRadius: 'var(--radius-md)' }}>
                 <div style={{ color: 'var(--color-gold)', fontWeight: 800, fontSize: '1.15rem' }}>4.8★ Reviews • $35,000 Backing</div>
                 <p style={{ color: '#CBD5E1', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
-                  53 Verified Google Reviews, active SUPRA eKEY, Sunday hours By Appointment Only, $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.
+                  54 Verified Google Reviews, active SUPRA eKEY, Sunday hours By Appointment Only, $10,000 Elite Master Warranty ($0 deductible) + $25,000 InterNACHI Honor Guarantee.
                 </p>
               </div>
             </div>
