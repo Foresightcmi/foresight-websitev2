@@ -560,5 +560,15 @@
       "reason": "no_webhook_configured"
     },
     "link": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026"
+  },
+  {
+    "postId": 33,
+    "title": "Safety Terms Flagged Most Often in 567 Atlanta Inspections",
+    "publishedAt": "2027-01-01T22:24:58.156Z",
+    "webhookResult": {
+      "status": "skipped",
+      "reason": "no_webhook_configured"
+    },
+    "link": "https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026"
   }
 ]

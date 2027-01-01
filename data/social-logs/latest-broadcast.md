@@ -1,7 +1,7 @@
-# 📣 Active Multi-Channel Broadcast: Post #32
-**Title:** Home Age Progression in Metro Atlanta: 7.3 vs. 16.5 Summary Items  
-**Topic:** Original Field Research (Age Trend)  
-**Generated At:** 2026-12-31T22:03:19.224Z  
+# 📣 Active Multi-Channel Broadcast: Post #33
+**Title:** Safety Terms Flagged Most Often in 567 Atlanta Inspections  
+**Topic:** Original Field Research (Safety Signals)  
+**Generated At:** 2027-01-01T22:24:58.156Z  
 **Target Booking Link:** [https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026)  
 **High-Res Image Asset:** [https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg](https://www.fhinspectionsatl.com/images/two-inspectors-electrical-panel-inspection.jpg)  
 **Webhook Status:** `skipped`
@@ -12,7 +12,7 @@
 *Optimized for Local 3-Pack, local municipal entities, and direct phone/online booking.*
 
 ```text
-Average summary-flagged items jump from 7.3 on brand-new Atlanta homes to 16.5 on homes 26–50 years old (n=567 completed inspections, 2022–2026). Know what to expect before due diligence ends. Call (678) 480-2110 or read the full age breakdown.
+GFCI/AFCI protection (26.3%), missing smoke/CO detectors (18.7%), electrical double-taps/wiring (9.7%), and stair handrails (9.7%) appeared most often across 567 Metro Atlanta inspection summaries. Call (678) 480-2110 for a two-inspector evaluation.
 ```
 
 **GBP Call to Action:** Book Online or Call (678) 480-2110  
@@ -25,13 +25,13 @@ Average summary-flagged items jump from 7.3 on brand-new Atlanta homes to 16.5 o
 *Optimized for social engagement, visual storytelling, consumer trust, and homebuyer education.*
 
 ```text
-Average inspection items jump from 7.3 on new builds to 16.5 on homes 26–50 years old.
+GFCI/AFCI protection showed up in 26.3% of our 567 Metro Atlanta inspection summaries.
 
-That comes straight from 567 completed Metro Atlanta inspections.
+Missing smoke or CO detectors showed up in 18.7%. Double-taps, grounding, or wiring flags hit 9.7%. Stair handrails and trip hazards hit 9.7%.
 
-Older homes are often great purchases. Buyers just handle due diligence better when they budget for roof, wiring, and plumbing age before day one of negotiations.
+Most of these are straightforward to address when caught calmly before closing.
 
-Full age table: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
+Disclosure: narrative safety phrasing expanded in 2025–2026 while total summary items stayed steady (12.2–13.8). Details: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
 ```
 
 ---
@@ -40,14 +40,14 @@ Full age table: https://www.fhinspectionsatl.com/research/atlanta-home-inspectio
 *Optimized for Real Estate Agents, GAR Contract Due Diligence, Investors, Attorneys, and Building Science Authority.*
 
 ```text
-Average inspection items jump from 7.3 on new builds to 16.5 on homes 26–50 years old.
+GFCI/AFCI protection showed up in 26.3% of our 567 Metro Atlanta inspection summaries.
 
-That comes straight from 567 completed Metro Atlanta inspections.
+Missing smoke or CO detectors showed up in 18.7%. Double-taps, grounding, or wiring flags hit 9.7%. Stair handrails and trip hazards hit 9.7%.
 
-Older homes are often great purchases. Buyers just handle due diligence better when they budget for roof, wiring, and plumbing age before day one of negotiations.
+Most of these are straightforward to address when caught calmly before closing.
 
-Full age table: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
+Disclosure: narrative safety phrasing expanded in 2025–2026 while total summary items stayed steady (12.2–13.8). Details: https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026
 ```
 
 ---
-*Next post in rotation:* **Post #33: "Safety Terms Flagged Most Often in 567 Atlanta Inspections"**
+*Next post in rotation:* **Post #34: "Metro Atlanta Repair Credit Guide & Interactive Calculator"**
