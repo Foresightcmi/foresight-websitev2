@@ -79,9 +79,16 @@
     "noreply@notices.perplexity.ai|=?utf-8?B?V2UncmUgdXBkYXRpbmcgb3VyIFRlcm1zIG9mIFNlcnZpY2U=?=",
     "thienan@anfluencemarketing.com|=?UTF-8?B?UmU6IPCfmqggW05FVyBMRUFEXSBBbiBOZ3V5ZW4gLSBMaXRob25pYQ==?=",
     "arben@elitemga.com|Re: FORESIGHT HOME INSPECTIONS, LLC (GA) Form: Certificate of",
-    "friends@facebookmail.com|You're now friends with Karen Hatcher! See her photos, posts and"
+    "friends@facebookmail.com|You're now friends with Karen Hatcher! See her photos, posts and",
+    "sc-noreply@google.com|We're validating your Video indexing issue fixes for site"
   ],
   "recentReplies": [
+    {
+      "email": "sc-noreply@google.com",
+      "subject": "We're validating your Video indexing issue fixes for site",
+      "snippet": "bject: We're validating your Video indexing issue fixes for site https://www.fhinspectionsatl.com/ From: Google Search Console Team <sc-noreply@google.com> ) A4 OK Success",
+      "detectedAt": "2027-01-01T01:58:53.331Z"
+    },
     {
       "email": "friends@facebookmail.com",
       "subject": "You're now friends with Karen Hatcher! See her photos, posts and",
@@ -375,12 +382,6 @@
       "subject": "Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way",
       "snippet": "<scott.ford@trunorthpest.com> Subject: Re: Inspection Scheduled for Dec 2, 2026 - 3639 TraddSprings Way Message-Id: <2DE54767-38E7-466B-847D-08701F53195A@trunorthpest.com> )",
       "detectedAt": "2026-12-03T15:54:37.974Z"
-    },
-    {
-      "email": "brandy.wozniak@gwinnettcounty.com",
-      "subject": "RE: Homestretch Inspection Opportunity: 4153 Potomac Walk Court,",
-      "snippet": "Homestretch Inspection Opportunity: 4153 Potomac Walk Court, Loganville GA Message-ID: <FT1PR09MB135455D0B057F199AD4C94586F04D2@FT1PR09MB13545.namprd09.prod.outlook.com> )",
-      "detectedAt": "2026-12-02T11:50:59.018Z"
     }
   ]
 }
