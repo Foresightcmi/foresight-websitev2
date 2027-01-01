@@ -1,5 +1,5 @@
 {
-  "analyzedAt": "2027-01-01T20:53:02.713Z",
+  "analyzedAt": "2027-01-01T21:44:49.254Z",
   "source_url": "https://www.fhinspectionsatl.com",
   "retrieved_on": "2027-01-01",
   "framework": "Live GSC Striking-Distance + HeyTony Top-3 Freeze & June 2026 AIO Engine (Pos 4.0–25.0)",
@@ -14,44 +14,45 @@
     "/service-areas/counties/paulding-county",
     "/services/11-month-warranty-inspection/marietta",
     "/services/pre-drywall-inspection/alpharetta",
-    "/services/buyer-inspection/hapeville",
-    "/services/radon-testing",
     "/blog/home-construction-inspections-acworth-ga",
+    "/services/radon-testing",
+    "/services/buyer-inspection/hapeville",
     "/service-areas/chattahoochee-hills",
     "/services/termite-inspection/smyrna",
     "/services/pre-listing-inspection/avondale-estates",
-    "/services/pre-listing-inspection/powder-springs",
     "/services/11-month-warranty-inspection/cartersville",
     "/services/new-construction-inspection/brooks",
     "/blog/polybutylene-piping-atlanta-home-inspection-insurance-guide",
+    "/services/pre-listing-inspection/powder-springs",
     "/services/sewer-scope-inspection/griffin",
     "/",
-    "/services/pool-inspection/woodstock",
     "/services/sewer-scope-inspection/austell",
+    "/services/pool-inspection/woodstock",
     "/services/mold-testing/haralson",
-    "/services/mold-testing/dallas",
     "/services",
     "/services/buyer-inspection/grayson",
     "/services/new-construction-inspection/cartersville",
     "/services/commercial-property-inspection/decatur",
     "/services/pool-inspection/dunwoody",
-    "/services/new-construction-inspection/woodstock",
-    "/services/buyer-inspection/lilburn",
     "/services/radon-testing/acworth",
+    "/services/buyer-inspection/lilburn",
     "/faq/radon-testing-and-mitigation-georgia-granite-zone-1",
-    "/services/commercial-property-inspection/carrollton",
-    "/services/pool-inspection/johns-creek",
+    "/services/new-construction-inspection/woodstock",
     "/services/pre-listing-inspection/acworth",
+    "/services/commercial-property-inspection/carrollton",
+    "/services/11-month-warranty-inspection/woodstock",
+    "/services/mold-testing/dallas",
+    "/services/mold-testing/good-hope",
+    "/services/pool-inspection/johns-creek",
     "/services/commercial-property-inspection/union-city",
+    "/services/commercial-property-inspection/peachtree-city",
     "/services/pool-inspection/kennesaw",
     "/services/mold-testing/buford",
-    "/services/pre-listing-inspection/cumming",
     "/services/commercial-property-inspection/alpharetta",
     "/defects/stucco-eifs-moisture-inspection",
     "/services/pool-inspection/powder-springs",
+    "/services/pre-listing-inspection/cumming",
     "/services/radon-testing/cartersville",
-    "/services/commercial-property-inspection/lilburn",
-    "/services/11-month-warranty-inspection/woodstock",
     "/quote",
     "/services/buyer-inspection/fayetteville",
     "/services/buyer-inspection/mcdonough",
@@ -59,14 +60,14 @@
     "/services/sewer-scope-inspection/roswell",
     "/services/commercial-property-inspection/atlanta"
   ],
-  "totalInStrikingDistance": 632,
+  "totalInStrikingDistance": 627,
   "topOpportunitiesCount": 50,
   "opportunities": [
     {
       "rankIndex": 1,
       "query": "eifs stucco evaluations",
-      "currentPosition": 7.1,
-      "impressions": 507,
+      "currentPosition": 6.9,
+      "impressions": 545,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/defects/stucco-eifs-moisture-inspection",
@@ -84,8 +85,8 @@
     {
       "rankIndex": 2,
       "query": "efis stucco evaluations",
-      "currentPosition": 6.8,
-      "impressions": 416,
+      "currentPosition": 6.2,
+      "impressions": 434,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/defects/stucco-eifs-moisture-inspection",
@@ -103,8 +104,8 @@
     {
       "rankIndex": 3,
       "query": "home inspections in acworth, ga",
-      "currentPosition": 18.6,
-      "impressions": 324,
+      "currentPosition": 18.2,
+      "impressions": 320,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/buyer-inspection/acworth",
@@ -122,8 +123,8 @@
     {
       "rankIndex": 4,
       "query": "home inspector in acworth, ga",
-      "currentPosition": 17.6,
-      "impressions": 290,
+      "currentPosition": 17.8,
+      "impressions": 288,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/buyer-inspection/acworth",
@@ -141,8 +142,8 @@
     {
       "rankIndex": 5,
       "query": "home inspection warranty",
-      "currentPosition": 24.8,
-      "impressions": 163,
+      "currentPosition": 23.9,
+      "impressions": 170,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/compare/truth-about-100k-home-inspection-warranties",
@@ -159,28 +160,9 @@
     },
     {
       "rankIndex": 6,
-      "query": "home inspection services douglasville, ga",
-      "currentPosition": 22.4,
-      "impressions": 149,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/douglasville",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/douglasville",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/douglasville"
-      }
-    },
-    {
-      "rankIndex": 7,
       "query": "home inspections in acworth, ga",
-      "currentPosition": 12.9,
-      "impressions": 142,
+      "currentPosition": 12.6,
+      "impressions": 155,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/blog/home-construction-inspections-acworth-ga",
@@ -196,10 +178,29 @@
       }
     },
     {
+      "rankIndex": 7,
+      "query": "home inspection services douglasville, ga",
+      "currentPosition": 21.7,
+      "impressions": 150,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/douglasville",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/douglasville",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/douglasville"
+      }
+    },
+    {
       "rankIndex": 8,
       "query": "commercial inspections cumming, ga",
       "currentPosition": 12.2,
-      "impressions": 133,
+      "impressions": 140,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/service-areas/cumming",
@@ -216,44 +217,6 @@
     },
     {
       "rankIndex": 9,
-      "query": "pre-listing home inspections in powder springs, ga",
-      "currentPosition": 19.1,
-      "impressions": 133,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/powder-springs",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/powder-springs",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/powder-springs"
-      }
-    },
-    {
-      "rankIndex": 10,
-      "query": "home inspections sandy springs, ga",
-      "currentPosition": 17.9,
-      "impressions": 128,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/sandy-springs",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/sandy-springs",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/sandy-springs"
-      }
-    },
-    {
-      "rankIndex": 11,
       "query": "home inspection fayetteville ga",
       "currentPosition": 13.5,
       "impressions": 127,
@@ -272,10 +235,29 @@
       }
     },
     {
-      "rankIndex": 12,
+      "rankIndex": 10,
+      "query": "home inspections sandy springs, ga",
+      "currentPosition": 17.9,
+      "impressions": 127,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/sandy-springs",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/sandy-springs",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/sandy-springs"
+      }
+    },
+    {
+      "rankIndex": 11,
       "query": "home construction inspections acworth, ga",
-      "currentPosition": 18.7,
-      "impressions": 123,
+      "currentPosition": 19.2,
+      "impressions": 124,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/buyer-inspection/acworth",
@@ -291,14 +273,14 @@
       }
     },
     {
-      "rankIndex": 13,
-      "query": "home inspection kennesaw ga",
-      "currentPosition": 16.3,
+      "rankIndex": 12,
+      "query": "pre-listing home inspections in powder springs, ga",
+      "currentPosition": 17.6,
       "impressions": 122,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/11-month-warranty-inspection/kennesaw",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/kennesaw",
+      "targetPage": "/services/buyer-inspection/powder-springs",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/powder-springs",
       "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
@@ -306,11 +288,11 @@
         "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/kennesaw"
+        "day4AnchorRecommendation": "/services/buyer-inspection/powder-springs"
       }
     },
     {
-      "rankIndex": 14,
+      "rankIndex": 13,
       "query": "home inspection cost",
       "currentPosition": 10.7,
       "impressions": 121,
@@ -329,9 +311,47 @@
       }
     },
     {
+      "rankIndex": 14,
+      "query": "builder eleven month warranty inspections in marietta, ga",
+      "currentPosition": 8,
+      "impressions": 119,
+      "clicks": 0,
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/services/11-month-warranty-inspection/marietta",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/marietta",
+      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": true,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/marietta"
+      }
+    },
+    {
       "rankIndex": 15,
+      "query": "home inspection kennesaw ga",
+      "currentPosition": 16.3,
+      "impressions": 118,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/11-month-warranty-inspection/kennesaw",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/kennesaw",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/kennesaw"
+      }
+    },
+    {
+      "rankIndex": 16,
       "query": "commercial inspections powder springs, ga",
-      "currentPosition": 17.4,
+      "currentPosition": 17.5,
       "impressions": 116,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
@@ -348,67 +368,10 @@
       }
     },
     {
-      "rankIndex": 16,
-      "query": "builder eleven month warranty inspections in marietta, ga",
-      "currentPosition": 8.4,
-      "impressions": 114,
-      "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/services/11-month-warranty-inspection/marietta",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/marietta",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/marietta"
-      }
-    },
-    {
       "rankIndex": 17,
-      "query": "pre-listing home inspection checklist cobb county, ga",
-      "currentPosition": 13.3,
-      "impressions": 112,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/service-areas/counties/cobb-county",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/counties/cobb-county",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/service-areas/counties/cobb-county"
-      }
-    },
-    {
-      "rankIndex": 18,
-      "query": "new construction inspections in acworth, ga",
-      "currentPosition": 22,
-      "impressions": 111,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/acworth",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/acworth",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/acworth"
-      }
-    },
-    {
-      "rankIndex": 19,
       "query": "commercial real estate due diligence inspection services",
-      "currentPosition": 8.4,
-      "impressions": 110,
+      "currentPosition": 8.9,
+      "impressions": 112,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/services/commercial-property-inspection",
@@ -424,9 +387,28 @@
       }
     },
     {
-      "rankIndex": 20,
+      "rankIndex": 18,
+      "query": "home inspection smyrna ga",
+      "currentPosition": 11.2,
+      "impressions": 111,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/smyrna",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/smyrna",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/smyrna"
+      }
+    },
+    {
+      "rankIndex": 19,
       "query": "home inspection lilburn ga",
-      "currentPosition": 7.5,
+      "currentPosition": 7.6,
       "impressions": 109,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
@@ -443,7 +425,45 @@
       }
     },
     {
+      "rankIndex": 20,
+      "query": "new construction inspections in acworth, ga",
+      "currentPosition": 22.3,
+      "impressions": 108,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/acworth",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/acworth",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/acworth"
+      }
+    },
+    {
       "rankIndex": 21,
+      "query": "pre-listing home inspection checklist cobb county, ga",
+      "currentPosition": 13.8,
+      "impressions": 108,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/service-areas/counties/cobb-county",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/counties/cobb-county",
+      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": true,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/service-areas/counties/cobb-county"
+      }
+    },
+    {
+      "rankIndex": 22,
       "query": "certified home inspectors woodstock, ga",
       "currentPosition": 20.9,
       "impressions": 107,
@@ -462,29 +482,10 @@
       }
     },
     {
-      "rankIndex": 22,
-      "query": "home inspection smyrna ga",
-      "currentPosition": 11.2,
-      "impressions": 107,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/smyrna",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/smyrna",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/smyrna"
-      }
-    },
-    {
       "rankIndex": 23,
       "query": "builder eleven month warranty inspections in marietta, ga",
-      "currentPosition": 4.8,
-      "impressions": 106,
+      "currentPosition": 5,
+      "impressions": 102,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/services/11-month-warranty-inspection/kennesaw",
@@ -501,9 +502,28 @@
     },
     {
       "rankIndex": 24,
+      "query": "home inspections fayette county, ga",
+      "currentPosition": 24.6,
+      "impressions": 102,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/fayetteville",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/fayetteville",
+      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": true,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/fayetteville"
+      }
+    },
+    {
+      "rankIndex": 25,
       "query": "commercial inspections johns creek, ga",
-      "currentPosition": 22.5,
-      "impressions": 104,
+      "currentPosition": 20.7,
+      "impressions": 101,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/service-areas/johns-creek",
@@ -519,10 +539,10 @@
       }
     },
     {
-      "rankIndex": 25,
+      "rankIndex": 26,
       "query": "commercial inspections cobb county",
-      "currentPosition": 19.4,
-      "impressions": 98,
+      "currentPosition": 19.5,
+      "impressions": 97,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/commercial-property-inspection/marietta",
@@ -538,29 +558,10 @@
       }
     },
     {
-      "rankIndex": 26,
-      "query": "certified home inspectors sandy springs, ga",
-      "currentPosition": 22.7,
-      "impressions": 97,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/sandy-springs",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/sandy-springs",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/sandy-springs"
-      }
-    },
-    {
       "rankIndex": 27,
       "query": "commercial inspections dekalb county",
-      "currentPosition": 11.3,
-      "impressions": 95,
+      "currentPosition": 11.2,
+      "impressions": 96,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/commercial-property-inspection/decatur",
@@ -577,9 +578,28 @@
     },
     {
       "rankIndex": 28,
+      "query": "certified home inspectors sandy springs, ga",
+      "currentPosition": 23.1,
+      "impressions": 95,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/buyer-inspection/sandy-springs",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/sandy-springs",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/buyer-inspection/sandy-springs"
+      }
+    },
+    {
+      "rankIndex": 29,
       "query": "certified home inspectors powder springs, ga",
-      "currentPosition": 13.4,
-      "impressions": 91,
+      "currentPosition": 12.3,
+      "impressions": 92,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/buyer-inspection/powder-springs",
@@ -595,10 +615,48 @@
       }
     },
     {
-      "rankIndex": 29,
-      "query": "property inspections douglasville, ga",
-      "currentPosition": 24.1,
+      "rankIndex": 30,
+      "query": "home inspection woodstock ga",
+      "currentPosition": 8.9,
       "impressions": 91,
+      "clicks": 0,
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/neighborhoods/woodstock-towne-lake-eagle-watch",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/neighborhoods/woodstock-towne-lake-eagle-watch",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "REGIONAL_METRO_OR_STATE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/neighborhoods/woodstock-towne-lake-eagle-watch"
+      }
+    },
+    {
+      "rankIndex": 31,
+      "query": "commercial inspections woodstock, ga",
+      "currentPosition": 24.4,
+      "impressions": 90,
+      "clicks": 0,
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/neighborhoods/woodstock-towne-lake-eagle-watch",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/neighborhoods/woodstock-towne-lake-eagle-watch",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "REGIONAL_METRO_OR_STATE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/neighborhoods/woodstock-towne-lake-eagle-watch"
+      }
+    },
+    {
+      "rankIndex": 32,
+      "query": "home inspections douglasville, ga",
+      "currentPosition": 17.6,
+      "impressions": 90,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/buyer-inspection/douglasville",
@@ -614,9 +672,9 @@
       }
     },
     {
-      "rankIndex": 30,
+      "rankIndex": 33,
       "query": "interior home inspections in cobb county, ga",
-      "currentPosition": 21.2,
+      "currentPosition": 21.1,
       "impressions": 90,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
@@ -633,47 +691,28 @@
       }
     },
     {
-      "rankIndex": 31,
-      "query": "home inspections gwinnett county",
-      "currentPosition": 14.1,
-      "impressions": 89,
+      "rankIndex": 34,
+      "query": "property inspections douglasville, ga",
+      "currentPosition": 23.4,
+      "impressions": 90,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/service-areas/counties/gwinnett-county",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/counties/gwinnett-county",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/service-areas/counties/gwinnett-county"
-      }
-    },
-    {
-      "rankIndex": 32,
-      "query": "commercial inspections woodstock, ga",
-      "currentPosition": 24.3,
-      "impressions": 88,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/neighborhoods/woodstock-towne-lake-eagle-watch",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/neighborhoods/woodstock-towne-lake-eagle-watch",
+      "targetPage": "/services/buyer-inspection/douglasville",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/douglasville",
       "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
         "titleH1Frozen": false,
-        "aioScopeMatch": "REGIONAL_METRO_OR_STATE",
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/neighborhoods/woodstock-towne-lake-eagle-watch"
+        "day4AnchorRecommendation": "/services/buyer-inspection/douglasville"
       }
     },
     {
-      "rankIndex": 33,
+      "rankIndex": 35,
       "query": "commercial inspections woodstock, ga",
-      "currentPosition": 21.9,
+      "currentPosition": 23.1,
       "impressions": 88,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
@@ -690,48 +729,29 @@
       }
     },
     {
-      "rankIndex": 34,
-      "query": "home inspection woodstock ga",
-      "currentPosition": 8.9,
+      "rankIndex": 36,
+      "query": "home inspections gwinnett county",
+      "currentPosition": 12.9,
       "impressions": 88,
       "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/neighborhoods/woodstock-towne-lake-eagle-watch",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/neighborhoods/woodstock-towne-lake-eagle-watch",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "REGIONAL_METRO_OR_STATE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/neighborhoods/woodstock-towne-lake-eagle-watch"
-      }
-    },
-    {
-      "rankIndex": 35,
-      "query": "home inspections douglasville, ga",
-      "currentPosition": 17.8,
-      "impressions": 87,
-      "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/buyer-inspection/douglasville",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/buyer-inspection/douglasville",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "targetPage": "/service-areas/counties/gwinnett-county",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/counties/gwinnett-county",
+      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "titleH1Frozen": true,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/buyer-inspection/douglasville"
+        "day4AnchorRecommendation": "/service-areas/counties/gwinnett-county"
       }
     },
     {
-      "rankIndex": 36,
+      "rankIndex": 37,
       "query": "property inspections milton, ga",
-      "currentPosition": 10.2,
-      "impressions": 86,
+      "currentPosition": 10.3,
+      "impressions": 85,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/service-areas/milton",
@@ -747,10 +767,10 @@
       }
     },
     {
-      "rankIndex": 37,
+      "rankIndex": 38,
       "query": "property inspections peachtree corners, ga",
-      "currentPosition": 6,
-      "impressions": 86,
+      "currentPosition": 5.9,
+      "impressions": 84,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/service-areas/peachtree-corners",
@@ -766,10 +786,10 @@
       }
     },
     {
-      "rankIndex": 38,
+      "rankIndex": 39,
       "query": "termite letter georgia",
       "currentPosition": 23.3,
-      "impressions": 86,
+      "impressions": 84,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/faq/termite-wdo-clearance-letter-inspection-georgia",
@@ -785,29 +805,10 @@
       }
     },
     {
-      "rankIndex": 39,
-      "query": "home inspection fairburn ga",
-      "currentPosition": 7.4,
-      "impressions": 85,
-      "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/service-areas/fairburn",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/fairburn",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/service-areas/fairburn"
-      }
-    },
-    {
       "rankIndex": 40,
       "query": "commercial inspections fulton county",
-      "currentPosition": 16.2,
-      "impressions": 83,
+      "currentPosition": 16.6,
+      "impressions": 82,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
       "targetPage": "/services/commercial-property-inspection/alpharetta",
@@ -824,21 +825,21 @@
     },
     {
       "rankIndex": 41,
-      "query": "home inspection services peachtree corners, ga",
-      "currentPosition": 14.5,
-      "impressions": 82,
+      "query": "home inspection fairburn ga",
+      "currentPosition": 7.4,
+      "impressions": 81,
       "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/services/11-month-warranty-inspection/peachtree-corners",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/peachtree-corners",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/service-areas/fairburn",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/fairburn",
+      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "titleH1Frozen": true,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/peachtree-corners"
+        "day4AnchorRecommendation": "/service-areas/fairburn"
       }
     },
     {
@@ -863,7 +864,7 @@
     {
       "rankIndex": 43,
       "query": "home inspections dekalb county",
-      "currentPosition": 15.3,
+      "currentPosition": 15.1,
       "impressions": 80,
       "clicks": 0,
       "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
@@ -881,6 +882,25 @@
     },
     {
       "rankIndex": 44,
+      "query": "pre drywall inspection cost",
+      "currentPosition": 7.9,
+      "impressions": 80,
+      "clicks": 0,
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/faq/how-much-does-pre-drywall-inspection-cost-atlanta",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/faq/how-much-does-pre-drywall-inspection-cost-atlanta",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "TOPIC_AUTHORITY_SINGLE_PAGE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/faq/how-much-does-pre-drywall-inspection-cost-atlanta"
+      }
+    },
+    {
+      "rankIndex": 45,
       "query": "property inspections sandy springs, ga",
       "currentPosition": 22.7,
       "impressions": 80,
@@ -899,67 +919,67 @@
       }
     },
     {
-      "rankIndex": 45,
-      "query": "pre drywall inspection cost",
-      "currentPosition": 7.9,
+      "rankIndex": 46,
+      "query": "sewer scope inspections alpharetta, ga",
+      "currentPosition": 25,
       "impressions": 78,
       "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/faq/how-much-does-pre-drywall-inspection-cost-atlanta",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/faq/how-much-does-pre-drywall-inspection-cost-atlanta",
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/sewer-scope-inspection/atlanta",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/sewer-scope-inspection/atlanta",
       "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
         "titleH1Frozen": false,
-        "aioScopeMatch": "TOPIC_AUTHORITY_SINGLE_PAGE",
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/faq/how-much-does-pre-drywall-inspection-cost-atlanta"
-      }
-    },
-    {
-      "rankIndex": 46,
-      "query": "home inspections rockdale county, ga",
-      "currentPosition": 5.6,
-      "impressions": 77,
-      "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/service-areas/counties/rockdale-county",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/counties/rockdale-county",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/service-areas/counties/rockdale-county"
+        "day4AnchorRecommendation": "/services/sewer-scope-inspection/atlanta"
       }
     },
     {
       "rankIndex": 47,
-      "query": "indoor air quality solutions canton ga",
-      "currentPosition": 9.9,
-      "impressions": 75,
+      "query": "home inspection services peachtree corners, ga",
+      "currentPosition": 14.2,
+      "impressions": 77,
       "clicks": 0,
-      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
-      "targetPage": "/services/mold-testing/canton",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/services/mold-testing/canton",
-      "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
+      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
+      "targetPage": "/services/11-month-warranty-inspection/peachtree-corners",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/11-month-warranty-inspection/peachtree-corners",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
-        "titleH1Frozen": true,
+        "titleH1Frozen": false,
         "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/services/mold-testing/canton"
+        "day4AnchorRecommendation": "/services/11-month-warranty-inspection/peachtree-corners"
       }
     },
     {
       "rankIndex": 48,
+      "query": "drain camera inspection atlanta ga",
+      "currentPosition": 9.6,
+      "impressions": 76,
+      "clicks": 0,
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/services/sewer-scope-inspection/atlanta",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/sewer-scope-inspection/atlanta",
+      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
+      "status": "OPTIMIZED_AND_LIVE",
+      "heytonyAudit": {
+        "titleH1Frozen": false,
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
+        "consensusNumbersAligned": true,
+        "brandWallClear": true,
+        "day4AnchorRecommendation": "/services/sewer-scope-inspection/atlanta"
+      }
+    },
+    {
+      "rankIndex": 49,
       "query": "certified home inspectors woodstock, ga",
-      "currentPosition": 7.9,
-      "impressions": 74,
+      "currentPosition": 8,
+      "impressions": 75,
       "clicks": 0,
       "tier": "PAGE_1_CLIMBER_TO_TOP_3",
       "targetPage": "/neighborhoods/woodstock-towne-lake-eagle-watch",
@@ -975,41 +995,22 @@
       }
     },
     {
-      "rankIndex": 49,
-      "query": "digital inspection reports georgia",
-      "currentPosition": 11.7,
-      "impressions": 74,
-      "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/samples",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/samples",
-      "action": "THREE_KINGS_INTRO_BLUF_AND_CONTEXTUAL_ANCHOR_UPGRADE",
-      "status": "OPTIMIZED_AND_LIVE",
-      "heytonyAudit": {
-        "titleH1Frozen": false,
-        "aioScopeMatch": "REGIONAL_METRO_OR_STATE",
-        "consensusNumbersAligned": true,
-        "brandWallClear": true,
-        "day4AnchorRecommendation": "/samples"
-      }
-    },
-    {
       "rankIndex": 50,
-      "query": "home maintenance inspections johns creek, ga",
-      "currentPosition": 15.5,
-      "impressions": 74,
+      "query": "indoor air quality solutions canton ga",
+      "currentPosition": 9.9,
+      "impressions": 75,
       "clicks": 0,
-      "tier": "PAGE_2_BREAKTHROUGH_TO_PAGE_1",
-      "targetPage": "/service-areas/johns-creek",
-      "targetUrlFull": "https://www.fhinspectionsatl.com/service-areas/johns-creek",
+      "tier": "PAGE_1_CLIMBER_TO_TOP_3",
+      "targetPage": "/services/mold-testing/canton",
+      "targetUrlFull": "https://www.fhinspectionsatl.com/services/mold-testing/canton",
       "action": "ADDITIVE_INTERNAL_ANCHOR_AND_FAQ_ONLY_TITLE_FROZEN",
       "status": "OPTIMIZED_AND_LIVE",
       "heytonyAudit": {
         "titleH1Frozen": true,
-        "aioScopeMatch": "LOCAL_MUNICIPAL_GUIDE_LOCKED",
+        "aioScopeMatch": "LOCAL_MUNICIPAL_SERVICE",
         "consensusNumbersAligned": true,
         "brandWallClear": true,
-        "day4AnchorRecommendation": "/service-areas/johns-creek"
+        "day4AnchorRecommendation": "/services/mold-testing/canton"
       }
     }
   ]
