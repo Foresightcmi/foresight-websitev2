@@ -312,9 +312,26 @@
     "<435c0a64-db87-8037-9544-bbd446996dbe@foresightcmi.com>",
     "<CfsvRGbPQ6eyz6KjQvlyLQ@geopod-ismtpd-93>",
     "<yVPu7OAz2qvWv2qx57IQo6OZRsjGXGqaEdyC@notify.cloudflare.com>",
-    "<9OahHC4dDoYddmt8NW2rwg98ysSphoDyZQvX@notify.cloudflare.com>"
+    "<9OahHC4dDoYddmt8NW2rwg98ysSphoDyZQvX@notify.cloudflare.com>",
+    "<ZyxdZ3HeJofOKRpt2QREDlBgIySjJ9IgpcKo@notify.cloudflare.com>",
+    "<66865046.46791706.1798854431225@ltx1-app55107.prod.linkedin.com>",
+    "<B7.7E.33474.BFC583B6@i-001bd826599b5503d.mta1vrest.sd.prd.sparkpost>",
+    "<04ccf2c87cac2c8ba8e80d9c00517489b9430bed-20376977-337030291@google.com>",
+    "<a32d95ebb65fd9d4644f026c304a008c11841fa6-20376977-337030291@google.com>",
+    "<61bf8c478a553187c28043f1080f26b740204535-20376977-337030291@google.com>",
+    "<20270102025347.23b9d6b5a4c1d90e@mailbox.gohighlevel.com>",
+    "<20270102025347.6c89f77634678301@mailbox.gohighlevel.com>",
+    "<20270102025349.0baad991cc430401@mailbox.gohighlevel.com>",
+    "<20270102025350.f4b68c19d9d46439@mailbox.gohighlevel.com>",
+    "<2055727855.367053.1798858438844@appr-account-01.gcp.inf-impact.net>",
+    "<20270102025456.ca7b8101ff63666c@mailbox.gohighlevel.com>",
+    "<20270102025847.cbf21aa609ba15b9@mailbox.gohighlevel.com>",
+    "<513371312.75228643.1798859588367@ltx1-app4004.prod.linkedin.com>",
+    "<f292020ddd3b4c27075a40d236ce8d0d59622d13-20417496-111896129@google.com>",
+    "<b6a15895-18be-4acc-9f4e-fb9b759aecb0@mail.instagram.com>",
+    "<1798872936.732003@dmarc.yahoo.com>"
   ],
-  "lastRunUtc": "2027-01-02T00:56:24.357Z",
+  "lastRunUtc": "2027-01-02T07:39:37.015Z",
   "totalWarmAlerts": 0,
-  "totalOptOuts": 17
+  "totalOptOuts": 18
 }
