@@ -329,9 +329,17 @@
     "<513371312.75228643.1798859588367@ltx1-app4004.prod.linkedin.com>",
     "<f292020ddd3b4c27075a40d236ce8d0d59622d13-20417496-111896129@google.com>",
     "<b6a15895-18be-4acc-9f4e-fb9b759aecb0@mail.instagram.com>",
-    "<1798872936.732003@dmarc.yahoo.com>"
+    "<1798872936.732003@dmarc.yahoo.com>",
+    "<rpEvYtb9S8KPS46Gk9mAcA@geopod-ismtpd-9>",
+    "<20270102142614.fadd58e4c52fe4fb@mgic.dekalbcountyga.gov>",
+    "<f3c021ff-15e7-f41f-a6fb-1107141180d0@foresightcmi.com>",
+    "<DM6PR06MB5402F33477EBCC0048CEF2B1B02DA@DM6PR06MB5402.namprd06.prod.outlook.com>",
+    "<N3gvMGPZSQiP2wIxfa5tVg@geopod-ismtpd-7>",
+    "<ZAELO5KqQLqrdfS2lx6oDA@geopod-ismtpd-25>",
+    "<785d078ce922a4a2ed39a4d731e9f95c6f32255f-20417496-111896129@google.com>",
+    "<47b086ac-f56d-32a8-928e-e476503b366a@digital.costco.com>"
   ],
-  "lastRunUtc": "2027-01-02T07:39:37.015Z",
+  "lastRunUtc": "2027-01-02T18:03:27.367Z",
   "totalWarmAlerts": 0,
-  "totalOptOuts": 18
+  "totalOptOuts": 19
 }
