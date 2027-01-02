@@ -1,5 +1,22 @@
 [
   {
+    "timestamp": "2027-01-02T03:31:18.159Z",
+    "action": "Live GSC Query-by-Page Striking-Distance Sweep",
+    "totalInStrikingDistance": 627,
+    "topTargets": [
+      "eifs stucco evaluations (Pos 6.9, 545 impr -> /defects/stucco-eifs-moisture-inspection)",
+      "efis stucco evaluations (Pos 6.2, 434 impr -> /defects/stucco-eifs-moisture-inspection)",
+      "home inspections in acworth, ga (Pos 18.2, 320 impr -> /services/buyer-inspection/acworth)",
+      "home inspector in acworth, ga (Pos 17.8, 288 impr -> /services/buyer-inspection/acworth)",
+      "home inspection warranty (Pos 23.9, 170 impr -> /compare/truth-about-100k-home-inspection-warranties)",
+      "home inspections in acworth, ga (Pos 12.6, 155 impr -> /blog/home-construction-inspections-acworth-ga)",
+      "home inspection services douglasville, ga (Pos 21.7, 150 impr -> /services/buyer-inspection/douglasville)",
+      "commercial inspections cumming, ga (Pos 12.2, 140 impr -> /service-areas/cumming)",
+      "home inspection fayetteville ga (Pos 13.5, 127 impr -> /services/buyer-inspection/fayetteville)",
+      "home inspections sandy springs, ga (Pos 17.9, 127 impr -> /services/buyer-inspection/sandy-springs)"
+    ]
+  },
+  {
     "timestamp": "2027-01-01T21:44:49.254Z",
     "action": "Live GSC Query-by-Page Striking-Distance Sweep",
     "totalInStrikingDistance": 627,
@@ -477,23 +494,6 @@
   },
   {
     "timestamp": "2026-12-25T03:10:04.350Z",
-    "action": "Live GSC Query-by-Page Striking-Distance Sweep",
-    "totalInStrikingDistance": 645,
-    "topTargets": [
-      "eifs stucco evaluations (Pos 5.9, 428 impr -> /defects/stucco-eifs-moisture-inspection)",
-      "efis stucco evaluations (Pos 6.4, 391 impr -> /defects/stucco-eifs-moisture-inspection)",
-      "home inspector in acworth, ga (Pos 16.8, 321 impr -> /services/buyer-inspection/acworth)",
-      "home inspections in acworth, ga (Pos 16.8, 288 impr -> /services/buyer-inspection/acworth)",
-      "commercial real estate due diligence inspection services (Pos 24.9, 261 impr -> /services/commercial-property-inspection/alpharetta)",
-      "home inspection fayetteville ga (Pos 13.2, 140 impr -> /services/buyer-inspection/fayetteville)",
-      "new construction inspections in acworth, ga (Pos 18.4, 139 impr -> /services/buyer-inspection/acworth)",
-      "home inspection kennesaw ga (Pos 14.6, 136 impr -> /services/11-month-warranty-inspection/kennesaw)",
-      "pre-listing home inspections in powder springs, ga (Pos 21.2, 135 impr -> /services/buyer-inspection/powder-springs)",
-      "home inspections sandy springs, ga (Pos 17, 125 impr -> /services/buyer-inspection/sandy-springs)"
-    ]
-  },
-  {
-    "timestamp": "2026-12-25T01:29:24.961Z",
     "action": "Live GSC Query-by-Page Striking-Distance Sweep",
     "totalInStrikingDistance": 645,
     "topTargets": [
