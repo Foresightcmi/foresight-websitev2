@@ -72,3 +72,6 @@
 {"url":"/service-areas/atlanta","template":"/service-areas/*","deployed_at":"2026-12-31","hypothesis":"Seasonal winter city tip refresh for Atlanta","git_sha":"87c92a7","created_at":"2026-12-31T21:42:43.851Z"}
 {"url":"/service-areas/lawrenceville","template":"/service-areas/*","deployed_at":"2026-12-31","hypothesis":"Seasonal winter city tip refresh for Lawrenceville","git_sha":"87c92a7","created_at":"2026-12-31T21:43:16.480Z"}
 {"url":"/service-areas/duluth","template":"/service-areas/*","deployed_at":"2026-12-31","hypothesis":"Seasonal winter city tip refresh for Duluth","git_sha":"87c92a7","created_at":"2026-12-31T21:43:31.455Z"}
+{"url":"/service-areas/fairburn","template":"/service-areas/*","deployed_at":"2027-01-02","hypothesis":"Seasonal winter city tip refresh for Fairburn","git_sha":"9fb36ab","created_at":"2027-01-02T19:15:23.407Z"}
+{"url":"/service-areas/suwanee","template":"/service-areas/*","deployed_at":"2027-01-02","hypothesis":"Seasonal winter city tip refresh for Suwanee","git_sha":"9fb36ab","created_at":"2027-01-02T19:17:05.897Z"}
+{"url":"/service-areas/peachtree-corners","template":"/service-areas/*","deployed_at":"2027-01-02","hypothesis":"Seasonal winter city tip refresh for Peachtree Corners","git_sha":"9fb36ab","created_at":"2027-01-02T19:17:46.509Z"}
